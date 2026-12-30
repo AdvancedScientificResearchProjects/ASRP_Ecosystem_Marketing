@@ -159,6 +159,32 @@ class HubTest(unittest.TestCase):
                 if x[1].get("sale"):
                     self.assertIn(x[1][lang], read("docs/WHAT_ASRP_SELLS" + tail).split("\n## ")[1], "on sale today, but not in the first list")
 
+    def test_russian_and_english_pages_have_the_same_headings_and_page_links(self):
+        """A block written in one language only (a list of projects, a cover, a link to a project page) is a lost block
+        for the reader of the other one. Menus written by the builders are left out: they are checked elsewhere."""
+        import re
+        def body(t):
+            return re.sub(r"<!-- section-nav:start -->.*?<!-- section-nav:end -->|<!-- page-nav:start -->.*?<!-- page-nav:end -->", "", t, flags=re.S)
+        def pages(t):
+            found = set()
+            for u in re.findall(r"\]\(([^)\s]+)\)", t):
+                u = u.split("#")[0]
+                if u and not u.startswith("http") and u.endswith(".md"):
+                    found.add(u.replace(".ru.md", ".md"))
+            return found
+        bad = []
+        import pathlib
+        root = pathlib.Path(ROOT)
+        for ru in sorted(list((root / "docs").glob("*.ru.md")) + list((root / "docs" / "sections").glob("*.ru.md")) + [root / "README.ru.md"]):
+            en = ru.with_name(ru.name.replace(".ru.md", ".md"))
+            a, b = body(ru.read_text(encoding="utf-8")), body(en.read_text(encoding="utf-8"))
+            ha, hb = len(re.findall(r"^#{2,4} ", a, re.M)), len(re.findall(r"^#{2,4} ", b, re.M))
+            if ha != hb:
+                bad.append(f"{ru.name}: {ha} headings in Russian, {hb} in English")
+            if pages(a) != pages(b):
+                bad.append(f"{ru.name}: page links differ: {sorted(pages(a) ^ pages(b))[:4]}")
+        self.assertEqual(bad, [])
+
     def test_link_pictures_carry_the_captions_of_the_data(self):
         """The eight pictures of links are drawn by hand. Each must show, for every link of its group, the number and
         the short caption that docs/data/project_links.json holds (once per end of the link that lies in the group),

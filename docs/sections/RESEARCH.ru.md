@@ -14,7 +14,7 @@
 
 <details><summary>Содержание раздела</summary>
 
-[Шесть направлений нашей научной программы](#шесть-направлений-нашей-научной-программы) · [Проекты и их стадии](#проекты-и-их-стадии) · [Связанные проекты](#связанные-проекты) · [Как мы проверяем гипотезы и публикуем результаты](#как-мы-проверяем-гипотезы-и-публикуем-результаты) · [Четыре метода работы со снами](#четыре-метода-работы-со-снами) · [BCI (нейроинтерфейс)](#bci-нейроинтерфейс) · [Кому это может пригодиться](#кому-это-может-пригодиться) · [Что мы опубликовали и над чем работаем](#что-мы-опубликовали-и-над-чем-работаем) · [Где об этом прочитать](#где-об-этом-прочитать) · [Как результаты меняют наши разработки](#как-результаты-меняют-наши-разработки) · [Что исследования дают другим проектам и что получают](#что-исследования-дают-другим-проектам-и-что-получают) · [Патентные заявки](#патентные-заявки) · [Куда дальше](#куда-дальше)
+[Шесть направлений нашей научной программы](#шесть-направлений-нашей-научной-программы) · [Проекты и их стадии](#проекты-и-их-стадии) · [Связанные проекты](#связанные-проекты) · [Как мы проверяем гипотезы и публикуем результаты](#как-мы-проверяем-гипотезы-и-публикуем-результаты) · [Четыре метода работы со снами](#четыре-метода-работы-со-снами) · [BCI (нейроинтерфейс)](#bci-нейроинтерфейс) · [Кому это может пригодиться](#кому-это-может-пригодиться) · [Что мы опубликовали и над чем работаем](#что-мы-опубликовали-и-над-чем-работаем) · [Где об этом прочитать](#где-об-этом-прочитать) · [Что исследования дают другим проектам и что получают](#что-исследования-дают-другим-проектам-и-что-получают) · [Патентные заявки](#патентные-заявки) · [Куда дальше](#куда-дальше)
 
 </details>
 
@@ -37,22 +37,85 @@
 
 ## Проекты и их стадии
 
-В [Научном хабе](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/README.ru.md) у нас 14 исследований в восьми семействах и 11 публикаций. Пять репозиториев открыты, девять пока закрыты. У каждого исследования в хабе есть паспорт: что это за работа, на какой она стадии и какие у неё результаты. Ниже все 14, ссылка ведёт на паспорт.
-
-- **Гиперболическое поле, шесть исследований.** [Плазма крови](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-blood-plasma.ru.md): открыто, данные доступны. [Дрожжи](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-saccharomyces.ru.md): открыто, данные доступны. [Растения](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-agricultural.ru.md): открыто, фотографии и первые наблюдения выложены, полный опыт запланирован. [Кристалл DAAT](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-daat-crystal.ru.md): закрыто, не опубликовано. [Программы излучателя](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-emitter-programs.ru.md): закрыто, запланировано. [Теоретическая основа](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-platform.ru.md): закрыто, запланировано. На наших страницах: [FBHFS](../PRODUCT_FBHFS.ru.md) и [кристалл DAAT](../PRODUCT_DAAT_CRYSTAL.ru.md).
-- **Неопознанные явления.** [Обратная инженерия UAP](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/uap-reverse-engineering.ru.md): открыто, результаты описательные. Наша страница: [исследование UAP](../PRODUCT_UAP_STUDY.ru.md).
-- **Квантовые сенсоры.** [QTDSA](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/qtdsa.ru.md): открыто; опубликовано описание замысла, рядов измерений нет.
-- **Искусство и сознание.** [ASRP.art](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/axionetic-art.ru.md): закрыто, результаты не опубликованы; площадка для художников уже построена. Наша страница: [ASRP.art](../PRODUCT_ART.ru.md).
-- **GMS и GFS, два исследования.** [Система прогнозирования GFS](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/global-forecasting-system.ru.md) и [ментальная система GMS](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/gms.ru.md): закрыты, запланированы. Наши страницы: [GFS](../PRODUCT_GFS.ru.md) и [GMS](../PRODUCT_GMS.ru.md).
-- **Дыхание.** [Inspira-X](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/inspira-x.ru.md): закрыто, исследование запланировано; первый пилот с дыханием уже [опубликован](https://doi.org/10.66082/asrp-2026-001). Наша страница: [Inspira-X](../PRODUCT_INSPIRA_X.ru.md).
-- **Сновидения.** [Исследование сновидений](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/banchenko-dream-research.ru.md): закрыто, запланировано; с ним связаны журнальные статьи о снах.
-- **Нейроинтеграция.** [ASRP.drift](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/asrp-drift.ru.md): закрыто, опыт запланирован; обзор BCI уже выпущен. Наша страница: [ASRP.drift](../PRODUCT_DRIFT.ru.md).
+В [Научном хабе](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/README.ru.md) у нас 14 исследований в восьми семействах и 11 публикаций. Пять репозиториев открыты, девять пока закрыты. Название каждой плитки ведёт на паспорт исследования в хабе: что это за работа, на какой она стадии и какие у неё результаты.
 
 «Закрыто» и «запланировано» — два разных признака. Закрыт доступ к репозиторию: его материалы пока не опубликованы. Запланирована конкретная работа: опыт ещё не проведён. Ни то, ни другое ничего не говорит о результате.
 
+**Гиперболическое поле: шесть исследований**
+
+<a href="https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-blood-plasma.ru.md"><img align="left" width="84" src="../assets/sections/tile-st-plasma.svg" alt="Поле и плазма крови"></a>
+**[Поле и плазма крови](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-blood-plasma.ru.md)**<br>
+Меняет ли режим излучателя свёртывание плазмы? Мы сравнивали фотографии образцов, оценки делались вслепую. Действие поля не подтверждено. Данные доступны: [открытый репозиторий](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study).<br clear="left">
+
+<a href="https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-saccharomyces.ru.md"><img align="left" width="84" src="../assets/sections/tile-st-yeast.svg" alt="Поле и дрожжи"></a>
+**[Поле и дрожжи](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-saccharomyces.ru.md)**<br>
+Меняет ли поле рост дрожжей? Пилотная серия прошла в апреле 2026 года, отчёт о плотности клеток вышел в июне. Воспроизводимого эффекта нет. Данные доступны: [открытый репозиторий](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study).<br clear="left">
+
+<a href="https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-agricultural.ru.md"><img align="left" width="84" src="../assets/sections/tile-st-plants.svg" alt="Поле и растения"></a>
+**[Поле и растения](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-agricultural.ru.md)**<br>
+Меняет ли поле всхожесть и рост растений? Выложены фотографии и первые взвешивания; полное запланированное сравнение не состоялось. Материалы: [открытый репозиторий](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study).<br clear="left">
+
+<a href="https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-daat-crystal.ru.md"><img align="left" width="84" src="../assets/sections/tile-st-daat.svg" alt="Поле и кристалл DAAT"></a>
+**[Поле и кристалл DAAT](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-daat-crystal.ru.md)**<br>
+Два вопроса: меняется ли рост кристаллов медного купороса при разных режимах излучателя и отличается ли отклик человека на такие образцы. Репозиторий закрыт, результаты не опубликованы. Наша страница: [кристалл DAAT](../PRODUCT_DAAT_CRYSTAL.ru.md).<br clear="left">
+
+<a href="https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-emitter-programs.ru.md"><img align="left" width="84" src="../assets/sections/tile-st-emitter.svg" alt="Программы излучателя"></a>
+**[Программы излучателя](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-emitter-programs.ru.md)**<br>
+Как устроены программы, которые задают режимы излучателя. Номера режимов взяты из арканов Таро: это имена, а не частоты. Репозиторий закрыт, исследование запланировано.<br clear="left">
+
+<a href="https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-platform.ru.md"><img align="left" width="84" src="../assets/sections/tile-st-platform.svg" alt="Теоретическая основа поля"></a>
+**[Теоретическая основа поля](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-platform.ru.md)**<br>
+Общая теория для всех работ о поле; с ней связана патентная заявка KZ 2025/1095.1 (патент не выдан). Репозиторий закрыт, работа запланирована. Наша страница: [FBHFS](../PRODUCT_FBHFS.ru.md).<br clear="left">
+
+**Неопознанные явления**
+
+<a href="https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/uap-reverse-engineering.ru.md"><img align="left" width="84" src="../assets/sections/tile-st-uap.svg" alt="Обратная инженерия UAP"></a>
+**[Обратная инженерия UAP](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/uap-reverse-engineering.ru.md)**<br>
+Что даёт совместный разбор свидетельств, снимков, архивов и лабораторных данных об одном наблюдении? Одиннадцать направлений, результаты описательные, каждое утверждение — гипотеза. Материалы: [открытый репозиторий](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study). Наша страница: [исследование UAP](../PRODUCT_UAP_STUDY.ru.md).<br clear="left">
+
+**Квантовые сенсоры**
+
+<a href="https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/qtdsa.ru.md"><img align="left" width="84" src="../assets/sections/tile-st-qtdsa.svg" alt="Массив сенсоров отклонения времени (QTDSA)"></a>
+**[Массив сенсоров отклонения времени (QTDSA)](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/qtdsa.ru.md)**<br>
+Проект многоканальной системы, которая измеряет отклонения времени и частоты на массивах разнородных осцилляторов. Стадия замысла: есть спецификация и план, оборудование не построено, измерений нет. Материалы: [открытый репозиторий](https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA).<br clear="left">
+
+**Искусство и сознание**
+
+<a href="https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/axionetic-art.ru.md"><img align="left" width="84" src="../assets/sections/tile-st-art.svg" alt="Реакции зрителя на произведение"></a>
+**[Реакции зрителя на произведение](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/axionetic-art.ru.md)**<br>
+Можно ли зарегистрировать отклик зрителя на картину и что такой отклик говорит о самой работе? Репозиторий закрыт, результаты не опубликованы; площадка для художников уже построена. Наша страница: [ASRP.art](../PRODUCT_ART.ru.md).<br clear="left">
+
+**GMS и GFS: два исследования**
+
+<a href="https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/global-forecasting-system.ru.md"><img align="left" width="84" src="../assets/sections/tile-st-gfs.svg" alt="Система прогнозирования GFS"></a>
+**[Система прогнозирования GFS](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/global-forecasting-system.ru.md)**<br>
+Содержат ли записи снов многих людей сведения о будущих событиях сверх случайного совпадения? Репозиторий закрыт, исследование запланировано; ряда прогнозов, записанных до событий, пока нет. Наша страница: [GFS](../PRODUCT_GFS.ru.md).<br clear="left">
+
+<a href="https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/gms.ru.md"><img align="left" width="84" src="../assets/sections/tile-st-gms.svg" alt="Ментальная система GMS"></a>
+**[Ментальная система GMS](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/gms.ru.md)**<br>
+Можно ли записать состояние сознания так, чтобы его удалось узнать на новой записи? Репозиторий закрыт, исследование запланировано; опубликована только концептуальная статья. Наша страница: [GMS](../PRODUCT_GMS.ru.md).<br clear="left">
+
+**Дыхание**
+
+<a href="https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/inspira-x.ru.md"><img align="left" width="84" src="../assets/sections/tile-st-inspira.svg" alt="Inspira-X"></a>
+**[Inspira-X](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/inspira-x.ru.md)**<br>
+Меняет ли тренировка с обратной связью то, как человек дышит? В [первом пилоте](https://doi.org/10.66082/asrp-2026-001) у 77 человек частота дыхания снизилась в среднем с 16,6 до 12,5 в минуту; группы сравнения не было. Исследование прибора запланировано, репозиторий закрыт. Наша страница: [Inspira-X](../PRODUCT_INSPIRA_X.ru.md).<br clear="left">
+
+**Сновидения**
+
+<a href="https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/banchenko-dream-research.ru.md"><img align="left" width="84" src="../assets/sections/tile-st-dreams.svg" alt="Исследование сновидений"></a>
+**[Исследование сновидений](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/banchenko-dream-research.ru.md)**<br>
+Поддаётся ли осознанное сновидение обучению и согласуется ли содержание снов у людей одной группы? С темой связаны журнальные статьи 2023 и 2024 годов. Репозиторий закрыт, новая работа запланирована.<br clear="left">
+
+**Нейроинтеграция**
+
+<a href="https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/asrp-drift.ru.md"><img align="left" width="84" src="../assets/sections/tile-st-drift.svg" alt="ASRP.drift"></a>
+**[ASRP.drift](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/asrp-drift.ru.md)**<br>
+Связана ли согласованность дыхания и сигналов мозга в команде с тем, как она справляется с общей задачей? Обзор систем BCI выпущен, опыт запланирован, репозиторий закрыт. Наша страница: [ASRP.drift](../PRODUCT_DRIFT.ru.md).<br clear="left">
+
 ## Связанные проекты
 
-У четырёх проектов есть своя страница в этом репозитории. Два из них, биофотонная система и EcoMonitor, в список 14 исследований не входят: первый пока описан только в патентной заявке, второй — продукт в разработке.
+У трёх проектов рядом с исследованиями есть своя страница в этом репозитории. FBHFS — общая система, к которой относятся шесть исследований поля. Биофотонная система и EcoMonitor в список 14 исследований не входят: первая пока описана только в патентной заявке, второй — продукт в разработке.
 
 <a href="../PRODUCT_FBHFS.ru.md"><img align="left" width="84" src="../assets/sections/tile-fbhfs.svg" alt="FBHFS, система гиперболических полей"></a>
 **[FBHFS, система гиперболических полей](../PRODUCT_FBHFS.ru.md)** · в планах<br>
@@ -61,10 +124,6 @@
 <a href="../PRODUCT_BIOPHOTONIC.ru.md"><img align="left" width="84" src="../assets/sections/tile-biophotonic.svg" alt="Биофотонная система"></a>
 **[Биофотонная система](../PRODUCT_BIOPHOTONIC.ru.md)** · в планах<br>
 Живая ткань едва заметно светится. Есть ли в свете из области глаза след ритмов мозга? Пока это проект из патентной заявки: измерений ещё не было, первый опыт предложен.<br clear="left">
-
-<a href="../PRODUCT_UAP_STUDY.ru.md"><img align="left" width="84" src="../assets/sections/tile-uap.svg" alt="Открытое исследование UAP"></a>
-**[Открытое исследование UAP](../PRODUCT_UAP_STUDY.ru.md)** · работает<br>
-Одиннадцать направлений о неопознанных аномальных явлениях, открытых каждому. Любое утверждение здесь считается гипотезой, происхождение объекта не установлено. Из исследования растёт инженерный курс.<br clear="left">
 
 <a href="../PRODUCT_ECOMONITOR.ru.md"><img align="left" width="84" src="../assets/sections/tile-eco.svg" alt="ASRP EcoMonitor"></a>
 **[ASRP EcoMonitor](../PRODUCT_ECOMONITOR.ru.md)** · в разработке<br>
@@ -86,7 +145,7 @@
 
 Открытые данные не значат, что гипотеза доказана. Действие поля на плазму не подтверждено, у дрожжей воспроизводимого эффекта пока нет. По растениям есть только первые взвешивания, а полное запланированное сравнение не состоялось. Нужны бóльшие выборки и повторения в чужих лабораториях; для этого мы всё и выложили.
 
-Мы проверяем и сам разбор. Когда модели ИИ оценивали снимки и видели подписи, их ответы менялись: одна модель выбрала один и тот же образец в 8 случаях из 15 вслепую и ни разу с подписями. Теперь мы учитываем только оценки вслепую. Опубликованные числа мы ещё и пересчитываем отдельным открытым кодом и записываем, какие совпали, какие нет и для каких не хватает данных. Это проверка расчёта, а не повтор опыта.
+Мы проверяем и сам разбор. Когда модели ИИ оценивали снимки и видели подписи, их ответы менялись: одна модель вслепую назвала плазму из канала 19 самой свернувшейся в 8 сравнениях из 15 и ни разу, когда видела подписи. Теперь мы учитываем только оценки вслепую. Опубликованные числа мы ещё и пересчитываем отдельным открытым кодом и записываем, какие совпали, какие нет и для каких не хватает данных. Это проверка расчёта, а не повтор опыта.
 
 Нашлась и вторая ловушка: место на снимке. В опыте с плазмой образец одного канала всегда стоял вторым из трёх. Одна модель выбрала его 11 раз из 19, но это нельзя отличить от привычки выбирать второе место ([разбор](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/main/guide/RESULTS.ru.md)). В опыте с растениями мы показали модели одну фотографию лотков с редисом десять раз: пять в исходном виде и пять в зеркальном отражении. Во всех десяти показах она назвала более развитыми обработанные лотки, и её выбор перешёл на другую сторону вместе с ними ([отчёт](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/main/reports/2026-06-16_llm-blind-photo/report_ru.md)). Значит, модель выбирала не сторону экрана. Но вместе с лотками отразились и свет, и всё остальное на снимке, а подсчёт по пикселям не подтвердил того, чем модель объясняла свой выбор. Фотография одна, модель одна. В отчёте это названо предварительным наблюдением: десять ответов говорят о том, как программа смотрит на снимок, а не о том, что растения выросли лучше.
 
@@ -156,13 +215,7 @@ BCI, по-русски нейроинтерфейс, — это устройст
 **[Все научные публикации](../../whitepaper/README.ru.md)**<br>
 Статьи ASRP в разных журналах с авторами и аннотациями: сны, прогнозирование, GMS и GFS, дыхание.<br clear="left">
 
-## Как результаты меняют наши разработки
-
-Результат опыта для нас не только число. Чаще он меняет то, как мы ставим следующий опыт и что строим дальше. Три примера, и в каждом сказано, что уже изменилось, а что пока план.
-
-- **Плазма крови → правило чтения снимков.** Мы показали модели ИИ одни и те же фотографии дважды. Без подписей она назвала плазму из канала 19 самой свернувшейся в 8 случаях из 15, с подписями ни разу. Подпись подсказывала ответ. *Уже изменилось:* при сравнении каналов мы опираемся только на оценки вслепую. Подробности на странице [FBHFS](../PRODUCT_FBHFS.ru.md).
-- **Дыхание → следующий опыт с Inspira-X.** В [пилоте](https://doi.org/10.66082/asrp-2026-001) у 77 человек за четыре недели частота дыхания снизилась в среднем с 16,6 до 12,5 дыхательных движений в минуту. Группы сравнения не было, поэтому причину назвать нельзя. *План:* повторить исследование с группой сравнения; это стоит в списке работ по [Inspira-X](../PRODUCT_INSPIRA_X.ru.md).
-- **Дневники снов → что мы хотим проверить в ASRP.drift.** В дневниках восьми участников мы считали сны, в которых появлялась группа или кто-то из её участников. До того как группа стала вместе смотреть и обсуждать один сериал, таких снов был 21 из 164, с начала просмотра 55 из 202 ([статья 2024 года](https://doi.org/10.33140/IIMJ.02.01.06)). Это наблюдение без группы сравнения, причину оно не называет. В [ASRP.drift](../PRODUCT_DRIFT.ru.md) мы хотим проверить другое: связана ли согласованность дыхания и сигналов мозга участников с тем, как команда справляется с общей задачей. Такого опыта мы ещё не проводили.
+<a name="как-результаты-меняют-наши-разработки"></a>
 
 ## Что исследования дают другим проектам и что получают
 

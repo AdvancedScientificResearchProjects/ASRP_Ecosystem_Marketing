@@ -6,6 +6,10 @@
 
 ## 2026-12-30 — two pictures on the main page, dream studies, pages for FBHFS and the biophotonic system
 
+- “Research and patents”: all 14 studies are shown as tiles in eight families (an icon, the question, the state, a link to the
+  passport, the open repository and our page). The block “How results change what we build” is removed: the one change that
+  has taken place (blind scores only) is described in the block on testing hypotheses. The anchor is kept.
+- The English “Roadmap” and “At a glance” gained the blocks that stood only in the Russian version; three links are evened out.
 - The sales page is called “ASRP products and services”. Its cover shows all 38 items by stage (running, built, in
   development, planned) instead of four chosen ones; the count line is written by the builder from the data.
 - “Partners and patrons”: the block “An investor: understand the picture” is now “Funding and bringing technologies into use”

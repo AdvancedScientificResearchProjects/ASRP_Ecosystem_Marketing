@@ -119,7 +119,7 @@ The [ASRP Research Hub](https://github.com/AdvancedScientificResearchProjects/AS
 
 <img align="left" width="64" src="assets/sections/in-uap-research-116.svg" alt=""> **UAP**, an open study of 11 tracks<br>descriptive results<br>*Application:* none<br>*Leads to:* no product → the engineering ladder (running), then the UAP course (in development) → contour [5](PRODUCT_LINES.md#contour-5-from-the-uap-study-to-engineers)<br clear="left">
 
-**Where the roots meet: hypotheses only.** The two roots first met in print in the July 2024 paper on forecasting from dreams, which is also the earliest public ASRP text on the hyperbolic field. That the field could have something to do with dreams is a hypothesis; nobody has tested it. ASRP also suggests that field and UAP research look at the same phenomena; this is its own unverified reading. In the [long-term vision](ECOSYSTEM.md#long-term-vision) forecasting and UAP research meet in the question of contact; today they share no data and no product.
+**Where the roots meet: hypotheses only.** The two roots first met in print in the July 2024 paper on forecasting from dreams, which is also the earliest public ASRP text on the hyperbolic field. That the field could have something to do with dreams is a hypothesis; nobody has tested it. ASRP also suggests that field and UAP research look at the same phenomena; this is its own unverified reading. In the [long-term vision](ECOSYSTEM.md#long-term-vision) forecasting and the [UAP study](PRODUCT_UAP_STUDY.md) meet in the question of contact; today they share no data and no product.
 
 <a name="research--patents-portfolio"></a>
 ## Research and patent applications

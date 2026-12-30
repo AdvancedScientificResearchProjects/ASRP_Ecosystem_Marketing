@@ -13,7 +13,7 @@
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-at-a-glance-mobile.en.svg"><img src="assets/sections/facts-at-a-glance.en.svg" width="100%" alt="In short. 14 studies: 5 public repositories; 11 publications: and reports; 7 applications: in 6 families; 4 services: online, Q2 2026"></picture>
 
-**On this page:** [The idea in three points](#the-idea-in-three-points) · [At a glance](#at-a-glance) · [How the parts feed each other](#how-the-parts-feed-each-other) · [Proof points](#proof-points) · [How to read the detail pages](#how-to-read-the-detail-pages) · [Where next](#where-next)
+**On this page:** [The idea in three points](#the-idea-in-three-points) · [At a glance](#at-a-glance) · [How the parts feed each other](#how-the-parts-feed-each-other) · [Proof points](#proof-points) · [How to read the detail pages](#how-to-read-the-detail-pages) · [The cover of the main page](#the-cover-of-the-main-page) · [Where next](#where-next)
 
 <!-- section-nav:end -->
 
@@ -141,6 +141,18 @@ Check status legend: **VERIFIED** = checked by an automated request on 17 Novemb
 
 Every detail page ends with its own "Evidence status" section that does the same for the statements on that
 page.
+
+## The cover of the main page
+
+<picture><source media="(max-width: 600px)" srcset="assets/banner/hero-banner-mobile.en.svg"><img src="assets/banner/hero-banner.en.svg" width="100%" alt="A map of the ASRP ecosystem: a night observatory of research by a lake, with a beam rising from its open dome. Above it the ASRP projects shine as constellations, among them ASRP.science, the Arcanum12th school and GFS. The line under a name shows the stage: running, built, in development or planned."></picture>
+
+<details><summary>Figure description</summary>
+
+Banner. Left: night, the Milky Way, mist between the hills, a lake. On a hill stands a research observatory; a crystal shines in its open faceted dome, a beam goes up into the sky and a person on the hill looks up. Light runs from the dome to every project: ASRP's own icons glow as constellations in the colour of their stage, lie on the water and flare as the beam passes. The line under each name shows its stage. Solid, running: Arcanum12th, ASRP.media, ASRP.science, UAP. Double, built: ASRP.art. Dashed, in development: DAAT, Inspira-X, GFS. Dotted, planned: GMS. GFS is joined to GMS, which it is a part of. The size of a constellation means distance, not importance. Right: the ASRP wordmark, 'Ecosystem map', the full name Advanced Scientific Research Projects, a short text and a key to the lines.
+
+</details>
+
+*The observatory of research and the ASRP projects as constellations above it. The line under a name shows the stage from the [list of stages](STATUS_TODAY.md#how-far-each-part-is-built); size means distance, not importance.*
 
 <!-- page-nav:start -->
 <!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->

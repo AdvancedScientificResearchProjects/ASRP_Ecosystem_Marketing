@@ -6,13 +6,13 @@ Generated: `deterministic build (tools/gate0_inventory.py); see git log for the 
 
 ## Summary
 
-- **svg:** 2320
-- **png:** 2323
+- **svg:** 2333
+- **png:** 2336
 - **xml_invalid:** 0
 - **png_twin_missing:** 0
 - **language_twin_missing:** 5
-- **animation_missing:** 2162
-- **review_required:** 2320
+- **animation_missing:** 2175
+- **review_required:** 2333
 
 ## Files
 
@@ -2329,12 +2329,25 @@ Generated: `deterministic build (tools/gate0_inventory.py); see git log for the 
 | `docs/assets/sections/tile-school.svg` | PASS | `0 0 120 120` | 0 | 0 | — | yes | no_svg_animation_tag |
 | `docs/assets/sections/tile-science.svg` | PASS | `0 0 120 120` | 0 | 0 | — | yes | no_svg_animation_tag |
 | `docs/assets/sections/tile-sells.svg` | PASS | `0 0 120 120` | 0 | 0 | — | yes | no_svg_animation_tag |
+| `docs/assets/sections/tile-st-art.svg` | PASS | `0 0 120 120` | 0 | 0 | — | yes | no_svg_animation_tag |
+| `docs/assets/sections/tile-st-daat.svg` | PASS | `0 0 120 120` | 0 | 0 | — | yes | no_svg_animation_tag |
+| `docs/assets/sections/tile-st-dreams.svg` | PASS | `0 0 120 120` | 0 | 0 | — | yes | no_svg_animation_tag |
+| `docs/assets/sections/tile-st-drift.svg` | PASS | `0 0 120 120` | 0 | 0 | — | yes | no_svg_animation_tag |
+| `docs/assets/sections/tile-st-emitter.svg` | PASS | `0 0 120 120` | 0 | 0 | — | yes | no_svg_animation_tag |
+| `docs/assets/sections/tile-st-gfs.svg` | PASS | `0 0 120 120` | 0 | 0 | — | yes | no_svg_animation_tag |
+| `docs/assets/sections/tile-st-gms.svg` | PASS | `0 0 120 120` | 0 | 0 | — | yes | no_svg_animation_tag |
+| `docs/assets/sections/tile-st-inspira.svg` | PASS | `0 0 120 120` | 0 | 0 | — | yes | no_svg_animation_tag |
+| `docs/assets/sections/tile-st-plants.svg` | PASS | `0 0 120 120` | 0 | 0 | — | yes | no_svg_animation_tag |
+| `docs/assets/sections/tile-st-plasma.svg` | PASS | `0 0 120 120` | 0 | 0 | — | yes | no_svg_animation_tag |
+| `docs/assets/sections/tile-st-platform.svg` | PASS | `0 0 120 120` | 0 | 0 | — | yes | no_svg_animation_tag |
+| `docs/assets/sections/tile-st-qtdsa.svg` | PASS | `0 0 120 120` | 0 | 0 | — | yes | no_svg_animation_tag |
+| `docs/assets/sections/tile-st-uap.svg` | PASS | `0 0 120 120` | 0 | 0 | — | yes | no_svg_animation_tag |
+| `docs/assets/sections/tile-st-yeast.svg` | PASS | `0 0 120 120` | 0 | 0 | — | yes | no_svg_animation_tag |
 | `docs/assets/sections/tile-status.svg` | PASS | `0 0 120 120` | 0 | 0 | — | yes | no_svg_animation_tag |
 | `docs/assets/sections/tile-targets.svg` | PASS | `0 0 120 120` | 0 | 0 | — | yes | no_svg_animation_tag |
 | `docs/assets/sections/tile-team.svg` | PASS | `0 0 120 120` | 0 | 0 | — | yes | no_svg_animation_tag |
 | `docs/assets/sections/tile-terms.svg` | PASS | `0 0 120 120` | 0 | 0 | — | yes | no_svg_animation_tag |
 | `docs/assets/sections/tile-track.svg` | PASS | `0 0 120 120` | 0 | 0 | — | yes | no_svg_animation_tag |
-| `docs/assets/sections/tile-uap.svg` | PASS | `0 0 120 120` | 0 | 0 | — | yes | no_svg_animation_tag |
 | `docs/assets/sections/tile-valuation.svg` | PASS | `0 0 120 120` | 0 | 0 | — | yes | no_svg_animation_tag |
 | `docs/assets/sections/tile-wheel.svg` | PASS | `0 0 120 120` | 0 | 0 | — | yes | no_svg_animation_tag |
 | `docs/assets/sections/tile-where.svg` | PASS | `0 0 120 120` | 0 | 0 | — | yes | no_svg_animation_tag |

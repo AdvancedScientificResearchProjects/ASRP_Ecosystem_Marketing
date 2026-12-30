@@ -17,6 +17,54 @@
 
 > Statuses and figures on this page are as of 2026-Q2 unless a date is given. They are our own data; they have not been independently re-verified. Lines dated 29 December 2026 were updated on that day; undated lines still describe Q2 2026.
 
+## All projects: where they are now and what comes next
+
+Each project is given its stage as of 30 December 2026 and its next step. The next steps are plans.
+
+<picture><source media="(max-width: 600px)" srcset="assets/links/launches-2027-mobile.en.svg"><img src="assets/links/launches-2027.en.svg" width="100%" alt="Launches planned for 2027: the DAAT crystal on 12 January, ASRP.art prints on 2 March, Inspira-X on 13 April, Tarot cards in June, the electronics kit in September"></picture>
+
+### Research
+
+- **[The UAP study](PRODUCT_UAP_STUDY.md)** <img src="assets/sections/stage-0.en.svg" height="24" align="absmiddle" alt="running"><br>*Next:* repeat the session under stricter conditions, examine the object in a laboratory, publish a paper.
+- **[The hyperbolic field (FBHFS)](PRODUCT_FBHFS.md)** <img src="assets/sections/stage-3.en.svg" height="24" align="absmiddle" alt="planned"><br>*Next:* an experiment that compares the real device with a dummy.
+- **[The biophotonic system](PRODUCT_BIOPHOTONIC.md)** <img src="assets/sections/stage-3.en.svg" height="24" align="absmiddle" alt="planned"><br>*Next:* a first measurement of light in a dark room.
+
+### School and media
+
+- **[The Arcanum12th school](SCHOOL.md)** <img src="assets/sections/stage-0.en.svg" height="24" align="absmiddle" alt="running"><br>*Next:* new versions of the courses and the launch of the UAP course.
+- **[ASRP.science](PRODUCT_JOURNAL.md)** <img src="assets/sections/stage-0.en.svg" height="24" align="absmiddle" alt="running"><br>*Next:* reviews by outside scientists and new authors.
+- **[ASRP.media](PRODUCT_MEDIA.md)** <img src="assets/sections/stage-0.en.svg" height="24" align="absmiddle" alt="running"><br>*Next:* retell the journal's papers in plain language.
+
+### Devices, teams and nature
+
+- **[Inspira-X](PRODUCT_INSPIRA_X.md)** <img src="assets/sections/stage-2.en.svg" height="24" align="absmiddle" alt="in development"><br>*Next:* finish the device, set a price, launch the campaign on 13 April 2027.
+- **[EcoMonitor](PRODUCT_ECOMONITOR.md)** <img src="assets/sections/stage-2.en.svg" height="24" align="absmiddle" alt="in development"><br>*Next:* finish the new version and open the map with real data.
+- **[ASRP.drift](PRODUCT_DRIFT.md)** <img src="assets/sections/stage-3.en.svg" height="24" align="absmiddle" alt="planned"><br>*Next:* describe the first version and connect one sensor.
+
+### Consciousness economy
+
+- **[GFS](PRODUCT_GFS.md)** <img src="assets/sections/stage-2.en.svg" height="24" align="absmiddle" alt="in development"><br>*Next:* payment for a subscription and a regular forecast for a client.
+- **[Kapusta](PRODUCT_KAPUSTA.md)** <img src="assets/sections/stage-1.en.svg" height="24" align="absmiddle" alt="built"><br>*Next:* paying for subscriptions from the balance and a rule for the reward.
+- **[Global Mental System](PRODUCT_GMS.md)** <img src="assets/sections/stage-3.en.svg" height="24" align="absmiddle" alt="planned"><br>*Next:* a first version of the database with categories and record numbers.
+- **[ASRP.exchange](PRODUCT_EXCHANGE.md)** <img src="assets/sections/stage-3.en.svg" height="24" align="absmiddle" alt="planned"><br>*Next:* describe how one object is recorded and sold, set the commission.
+
+### Art and goods
+
+- **[ASRP.art](PRODUCT_ART.md)** <img src="assets/sections/stage-1.en.svg" height="24" align="absmiddle" alt="built"><br>*Next:* new works, rules for the experts; prints are set for 2 March 2027.
+- **[The DAAT crystal](PRODUCT_DAAT_CRYSTAL.md)** <img src="assets/sections/stage-2.en.svg" height="24" align="absmiddle" alt="in development"><br>*Next:* ship the crystals already ordered and launch the campaign on 12 January 2027.
+- **[The shop and other goods](GOODS_AND_CROWDFUNDING.md)** <img src="assets/sections/stage-2.en.svg" height="24" align="absmiddle" alt="in development"><br>*Next:* Tarot cards in June and the electronics kit in September 2027.
+- **[ASRP.dance](PRODUCT_DANCE.md)** <img src="assets/sections/stage-3.en.svg" height="24" align="absmiddle" alt="planned"><br>*Next:* write one movement down as a protocol and test it in a study.
+- **[ASRP.fashion](PRODUCT_FASHION.md)** <img src="assets/sections/stage-3.en.svg" height="24" align="absmiddle" alt="planned"><br>*Next:* grow a first sample of fabric.
+- **[Body Food System](PRODUCT_BODY_FOOD.md)** <img src="assets/sections/stage-3.en.svg" height="24" align="absmiddle" alt="planned"><br>*Next:* describe the first product and show the method to a nutrition specialist.
+
+### The shared base
+
+- **[asrp.tech](TECH_BACKBONE.md)** <img src="assets/sections/stage-0.en.svg" height="24" align="absmiddle" alt="running"><br>*Next:* connect the shop and GFS to the shared payment.
+- **[AION](AION_AND_AGENTS.md)** <img src="assets/sections/stage-2.en.svg" height="24" align="absmiddle" alt="in development"><br>*Next:* build the full design cycle, which so far is only described.
+- **[Contract engineering](CONTRACT_ENGINEERING.md)** <img src="assets/sections/stage-0.en.svg" height="24" align="absmiddle" alt="running"><br>*Next:* direct part of the income to research (planned).
+
+Below is the plan of Q2 2026 as it was drawn up.
+
 ## Product & R&D Rollout
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/strip-roadmap-mobile.en.svg"><img src="assets/sections/strip-roadmap.en.svg" width="100%" alt="Five phases of the Q2 2026 plan: 0–3 months, test the effect; 3–9 months, target: revenue; 6–18 months, nutrition MVP; 12–24 months, neurosystems; 2+ years, pharma, clinics"></picture>

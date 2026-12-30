@@ -4,13 +4,13 @@
   "scope": "docs/assets/**/*.svg and PNG twins",
   "warning": "Structural inventory is not human visual acceptance.",
   "summary": {
-    "svg": 2320,
-    "png": 2323,
+    "svg": 2333,
+    "png": 2336,
     "xml_invalid": 0,
     "png_twin_missing": 0,
     "language_twin_missing": 5,
-    "animation_missing": 2162,
-    "review_required": 2320
+    "animation_missing": 2175,
+    "review_required": 2333
   },
   "files": [
     {
@@ -59809,6 +59809,426 @@
       ]
     },
     {
+      "path": "docs/assets/sections/tile-st-art.svg",
+      "format": "SVG",
+      "bytes": 1332,
+      "xml_valid": true,
+      "width": "120",
+      "height": "120",
+      "viewBox": "0 0 120 120",
+      "text_count": 0,
+      "path_count": 1,
+      "rect_count": 4,
+      "animation_count": 0,
+      "animateMotion_count": 0,
+      "min_font_size": null,
+      "png_twin": "docs/assets/sections/tile-st-art.png",
+      "png_twin_missing": false,
+      "language": "unpaired",
+      "language_twin": null,
+      "generator_candidates": [
+        "build_diagrams.py",
+        "build_visuals.py",
+        "valuation_visuals.py",
+        "money_engine.py",
+        "money_engine_full.py"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "warnings": [
+        "no_svg_animation_tag"
+      ]
+    },
+    {
+      "path": "docs/assets/sections/tile-st-daat.svg",
+      "format": "SVG",
+      "bytes": 3271,
+      "xml_valid": true,
+      "width": "120",
+      "height": "120",
+      "viewBox": "0 0 120 120",
+      "text_count": 0,
+      "path_count": 9,
+      "rect_count": 4,
+      "animation_count": 0,
+      "animateMotion_count": 0,
+      "min_font_size": null,
+      "png_twin": "docs/assets/sections/tile-st-daat.png",
+      "png_twin_missing": false,
+      "language": "unpaired",
+      "language_twin": null,
+      "generator_candidates": [
+        "build_diagrams.py",
+        "build_visuals.py",
+        "valuation_visuals.py",
+        "money_engine.py",
+        "money_engine_full.py"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "warnings": [
+        "no_svg_animation_tag"
+      ]
+    },
+    {
+      "path": "docs/assets/sections/tile-st-dreams.svg",
+      "format": "SVG",
+      "bytes": 1228,
+      "xml_valid": true,
+      "width": "120",
+      "height": "120",
+      "viewBox": "0 0 120 120",
+      "text_count": 0,
+      "path_count": 1,
+      "rect_count": 4,
+      "animation_count": 0,
+      "animateMotion_count": 0,
+      "min_font_size": null,
+      "png_twin": "docs/assets/sections/tile-st-dreams.png",
+      "png_twin_missing": false,
+      "language": "unpaired",
+      "language_twin": null,
+      "generator_candidates": [
+        "build_diagrams.py",
+        "build_visuals.py",
+        "valuation_visuals.py",
+        "money_engine.py",
+        "money_engine_full.py"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "warnings": [
+        "no_svg_animation_tag"
+      ]
+    },
+    {
+      "path": "docs/assets/sections/tile-st-drift.svg",
+      "format": "SVG",
+      "bytes": 3526,
+      "xml_valid": true,
+      "width": "120",
+      "height": "120",
+      "viewBox": "0 0 120 120",
+      "text_count": 0,
+      "path_count": 15,
+      "rect_count": 4,
+      "animation_count": 0,
+      "animateMotion_count": 0,
+      "min_font_size": null,
+      "png_twin": "docs/assets/sections/tile-st-drift.png",
+      "png_twin_missing": false,
+      "language": "unpaired",
+      "language_twin": null,
+      "generator_candidates": [
+        "build_diagrams.py",
+        "build_visuals.py",
+        "valuation_visuals.py",
+        "money_engine.py",
+        "money_engine_full.py"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "warnings": [
+        "no_svg_animation_tag"
+      ]
+    },
+    {
+      "path": "docs/assets/sections/tile-st-emitter.svg",
+      "format": "SVG",
+      "bytes": 1587,
+      "xml_valid": true,
+      "width": "120",
+      "height": "120",
+      "viewBox": "0 0 120 120",
+      "text_count": 0,
+      "path_count": 2,
+      "rect_count": 4,
+      "animation_count": 0,
+      "animateMotion_count": 0,
+      "min_font_size": null,
+      "png_twin": "docs/assets/sections/tile-st-emitter.png",
+      "png_twin_missing": false,
+      "language": "unpaired",
+      "language_twin": null,
+      "generator_candidates": [
+        "build_diagrams.py",
+        "build_visuals.py",
+        "valuation_visuals.py",
+        "money_engine.py",
+        "money_engine_full.py"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "warnings": [
+        "no_svg_animation_tag"
+      ]
+    },
+    {
+      "path": "docs/assets/sections/tile-st-gfs.svg",
+      "format": "SVG",
+      "bytes": 13503,
+      "xml_valid": true,
+      "width": "120",
+      "height": "120",
+      "viewBox": "0 0 120 120",
+      "text_count": 0,
+      "path_count": 1,
+      "rect_count": 4,
+      "animation_count": 0,
+      "animateMotion_count": 0,
+      "min_font_size": null,
+      "png_twin": "docs/assets/sections/tile-st-gfs.png",
+      "png_twin_missing": false,
+      "language": "unpaired",
+      "language_twin": null,
+      "generator_candidates": [
+        "build_diagrams.py",
+        "build_visuals.py",
+        "valuation_visuals.py",
+        "money_engine.py",
+        "money_engine_full.py"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "warnings": [
+        "no_svg_animation_tag"
+      ]
+    },
+    {
+      "path": "docs/assets/sections/tile-st-gms.svg",
+      "format": "SVG",
+      "bytes": 1248,
+      "xml_valid": true,
+      "width": "120",
+      "height": "120",
+      "viewBox": "0 0 120 120",
+      "text_count": 0,
+      "path_count": 1,
+      "rect_count": 4,
+      "animation_count": 0,
+      "animateMotion_count": 0,
+      "min_font_size": null,
+      "png_twin": "docs/assets/sections/tile-st-gms.png",
+      "png_twin_missing": false,
+      "language": "unpaired",
+      "language_twin": null,
+      "generator_candidates": [
+        "build_diagrams.py",
+        "build_visuals.py",
+        "valuation_visuals.py",
+        "money_engine.py",
+        "money_engine_full.py"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "warnings": [
+        "no_svg_animation_tag"
+      ]
+    },
+    {
+      "path": "docs/assets/sections/tile-st-inspira.svg",
+      "format": "SVG",
+      "bytes": 1919,
+      "xml_valid": true,
+      "width": "120",
+      "height": "120",
+      "viewBox": "0 0 120 120",
+      "text_count": 0,
+      "path_count": 2,
+      "rect_count": 4,
+      "animation_count": 0,
+      "animateMotion_count": 0,
+      "min_font_size": null,
+      "png_twin": "docs/assets/sections/tile-st-inspira.png",
+      "png_twin_missing": false,
+      "language": "unpaired",
+      "language_twin": null,
+      "generator_candidates": [
+        "build_diagrams.py",
+        "build_visuals.py",
+        "valuation_visuals.py",
+        "money_engine.py",
+        "money_engine_full.py"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "warnings": [
+        "no_svg_animation_tag"
+      ]
+    },
+    {
+      "path": "docs/assets/sections/tile-st-plants.svg",
+      "format": "SVG",
+      "bytes": 1586,
+      "xml_valid": true,
+      "width": "120",
+      "height": "120",
+      "viewBox": "0 0 120 120",
+      "text_count": 0,
+      "path_count": 2,
+      "rect_count": 4,
+      "animation_count": 0,
+      "animateMotion_count": 0,
+      "min_font_size": null,
+      "png_twin": "docs/assets/sections/tile-st-plants.png",
+      "png_twin_missing": false,
+      "language": "unpaired",
+      "language_twin": null,
+      "generator_candidates": [
+        "build_diagrams.py",
+        "build_visuals.py",
+        "valuation_visuals.py",
+        "money_engine.py",
+        "money_engine_full.py"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "warnings": [
+        "no_svg_animation_tag"
+      ]
+    },
+    {
+      "path": "docs/assets/sections/tile-st-plasma.svg",
+      "format": "SVG",
+      "bytes": 1586,
+      "xml_valid": true,
+      "width": "120",
+      "height": "120",
+      "viewBox": "0 0 120 120",
+      "text_count": 0,
+      "path_count": 2,
+      "rect_count": 4,
+      "animation_count": 0,
+      "animateMotion_count": 0,
+      "min_font_size": null,
+      "png_twin": "docs/assets/sections/tile-st-plasma.png",
+      "png_twin_missing": false,
+      "language": "unpaired",
+      "language_twin": null,
+      "generator_candidates": [
+        "build_diagrams.py",
+        "build_visuals.py",
+        "valuation_visuals.py",
+        "money_engine.py",
+        "money_engine_full.py"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "warnings": [
+        "no_svg_animation_tag"
+      ]
+    },
+    {
+      "path": "docs/assets/sections/tile-st-platform.svg",
+      "format": "SVG",
+      "bytes": 1588,
+      "xml_valid": true,
+      "width": "120",
+      "height": "120",
+      "viewBox": "0 0 120 120",
+      "text_count": 0,
+      "path_count": 2,
+      "rect_count": 4,
+      "animation_count": 0,
+      "animateMotion_count": 0,
+      "min_font_size": null,
+      "png_twin": "docs/assets/sections/tile-st-platform.png",
+      "png_twin_missing": false,
+      "language": "unpaired",
+      "language_twin": null,
+      "generator_candidates": [
+        "build_diagrams.py",
+        "build_visuals.py",
+        "valuation_visuals.py",
+        "money_engine.py",
+        "money_engine_full.py"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "warnings": [
+        "no_svg_animation_tag"
+      ]
+    },
+    {
+      "path": "docs/assets/sections/tile-st-qtdsa.svg",
+      "format": "SVG",
+      "bytes": 1216,
+      "xml_valid": true,
+      "width": "120",
+      "height": "120",
+      "viewBox": "0 0 120 120",
+      "text_count": 0,
+      "path_count": 1,
+      "rect_count": 4,
+      "animation_count": 0,
+      "animateMotion_count": 0,
+      "min_font_size": null,
+      "png_twin": "docs/assets/sections/tile-st-qtdsa.png",
+      "png_twin_missing": false,
+      "language": "unpaired",
+      "language_twin": null,
+      "generator_candidates": [
+        "build_diagrams.py",
+        "build_visuals.py",
+        "valuation_visuals.py",
+        "money_engine.py",
+        "money_engine_full.py"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "warnings": [
+        "no_svg_animation_tag"
+      ]
+    },
+    {
+      "path": "docs/assets/sections/tile-st-uap.svg",
+      "format": "SVG",
+      "bytes": 4653,
+      "xml_valid": true,
+      "width": "120",
+      "height": "120",
+      "viewBox": "0 0 120 120",
+      "text_count": 0,
+      "path_count": 1,
+      "rect_count": 4,
+      "animation_count": 0,
+      "animateMotion_count": 0,
+      "min_font_size": null,
+      "png_twin": "docs/assets/sections/tile-st-uap.png",
+      "png_twin_missing": false,
+      "language": "unpaired",
+      "language_twin": null,
+      "generator_candidates": [
+        "build_diagrams.py",
+        "build_visuals.py",
+        "valuation_visuals.py",
+        "money_engine.py",
+        "money_engine_full.py"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "warnings": [
+        "no_svg_animation_tag"
+      ]
+    },
+    {
+      "path": "docs/assets/sections/tile-st-yeast.svg",
+      "format": "SVG",
+      "bytes": 1585,
+      "xml_valid": true,
+      "width": "120",
+      "height": "120",
+      "viewBox": "0 0 120 120",
+      "text_count": 0,
+      "path_count": 2,
+      "rect_count": 4,
+      "animation_count": 0,
+      "animateMotion_count": 0,
+      "min_font_size": null,
+      "png_twin": "docs/assets/sections/tile-st-yeast.png",
+      "png_twin_missing": false,
+      "language": "unpaired",
+      "language_twin": null,
+      "generator_candidates": [
+        "build_diagrams.py",
+        "build_visuals.py",
+        "valuation_visuals.py",
+        "money_engine.py",
+        "money_engine_full.py"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "warnings": [
+        "no_svg_animation_tag"
+      ]
+    },
+    {
       "path": "docs/assets/sections/tile-status.svg",
       "format": "SVG",
       "bytes": 1223,
@@ -59943,36 +60363,6 @@
       "animateMotion_count": 0,
       "min_font_size": null,
       "png_twin": "docs/assets/sections/tile-track.png",
-      "png_twin_missing": false,
-      "language": "unpaired",
-      "language_twin": null,
-      "generator_candidates": [
-        "build_diagrams.py",
-        "build_visuals.py",
-        "valuation_visuals.py",
-        "money_engine.py",
-        "money_engine_full.py"
-      ],
-      "status": "REVIEW_REQUIRED",
-      "warnings": [
-        "no_svg_animation_tag"
-      ]
-    },
-    {
-      "path": "docs/assets/sections/tile-uap.svg",
-      "format": "SVG",
-      "bytes": 4650,
-      "xml_valid": true,
-      "width": "120",
-      "height": "120",
-      "viewBox": "0 0 120 120",
-      "text_count": 0,
-      "path_count": 1,
-      "rect_count": 4,
-      "animation_count": 0,
-      "animateMotion_count": 0,
-      "min_font_size": null,
-      "png_twin": "docs/assets/sections/tile-uap.png",
       "png_twin_missing": false,
       "language": "unpaired",
       "language_twin": null,
@@ -62391,12 +62781,25 @@
     "docs/assets/sections/tile-school.png",
     "docs/assets/sections/tile-science.png",
     "docs/assets/sections/tile-sells.png",
+    "docs/assets/sections/tile-st-art.png",
+    "docs/assets/sections/tile-st-daat.png",
+    "docs/assets/sections/tile-st-dreams.png",
+    "docs/assets/sections/tile-st-drift.png",
+    "docs/assets/sections/tile-st-emitter.png",
+    "docs/assets/sections/tile-st-gfs.png",
+    "docs/assets/sections/tile-st-gms.png",
+    "docs/assets/sections/tile-st-inspira.png",
+    "docs/assets/sections/tile-st-plants.png",
+    "docs/assets/sections/tile-st-plasma.png",
+    "docs/assets/sections/tile-st-platform.png",
+    "docs/assets/sections/tile-st-qtdsa.png",
+    "docs/assets/sections/tile-st-uap.png",
+    "docs/assets/sections/tile-st-yeast.png",
     "docs/assets/sections/tile-status.png",
     "docs/assets/sections/tile-targets.png",
     "docs/assets/sections/tile-team.png",
     "docs/assets/sections/tile-terms.png",
     "docs/assets/sections/tile-track.png",
-    "docs/assets/sections/tile-uap.png",
     "docs/assets/sections/tile-valuation.png",
     "docs/assets/sections/tile-wheel.png",
     "docs/assets/sections/tile-where.png",
