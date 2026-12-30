@@ -1,21 +1,25 @@
 **English | [Русский](PRODUCT_JOURNAL.ru.md)**
 
-[ASRP ecosystem](../README.md) → [Media](sections/MEDIA_AND_JOURNAL.md) → **ASRP.science: research and journal**
-
-<!-- section-nav:start -->
-In this section: [ASRP.media](PRODUCT_MEDIA.md) · **ASRP.science: research, journal** · [Channels and press](MEDIA_AND_CHANNELS.md) · [Film (in the making)](VIDEO.md)
-
-<!-- section-nav:end -->
-
-<div align="center">
+[ASRP ecosystem](../README.md) → [Media](sections/MEDIA_AND_JOURNAL.md) → **ASRP.science journal**
 
 # ASRP Ecosystem — ASRP.science journal
 
-</div>
+<!-- section-nav:start -->
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+**Stage:** <img src="assets/sections/stage-0.en.svg" height="24" align="absmiddle" alt="running">
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-journal-mobile.en.svg"><img src="assets/sections/open-product-journal.en.svg" width="100%" alt="Three mailboxes numbered 001, 002 and 003, each with an article inside. This is how a DOI works: it always leads to the article."></picture>
+
+*Three mailboxes numbered 001, 002 and 003, each with an article inside. This is how a DOI works: it always leads to the article.*
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/facts-product-journal-mobile.en.svg"><img src="assets/sections/facts-product-journal.en.svg" width="100%" alt="In short. 3 articles: each with its own DOI (running); 15 languages: of the site interface (running); 10.66082: ASRP&#x27;s own DOI prefix (running); 38 tools: for authors and their AI (running)"></picture>
+
+**On this page:** [Where it sits in the money wheel](#where-it-sits-in-the-money-wheel) · [How it will earn](#how-it-will-earn) · [What is built today](#what-is-built-today) · [How authors and staff work](#how-authors-and-staff-work) · [Numbers](#numbers) · [What is left to do](#what-is-left-to-do) · [How to say it outside](#how-to-say-it-outside) · [Where next](#where-next)
+
+<!-- section-nav:end -->
 
 > Statuses and figures on this page are as of 29 December 2026. No journal revenue figure is on file, so this page describes mechanisms, not income.
-
----
 
 [ASRP.science](https://asrp.science) carries out research and creates new knowledge. The results are published in its own scientific journal, which ASRP publishes itself. The journal gives a study a permanent public form: a text, a DOI and a page that anyone can cite. The studies themselves are on [Research and IP](RESEARCH_AND_IP.md) and in the [ASRP Research Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub).
 
@@ -23,63 +27,81 @@ In this section: [ASRP.media](PRODUCT_MEDIA.md) · **ASRP.science: research, jou
 
 The journal is the first step after research. A study becomes a publication here, and the publication gives the media, the school and the shop something solid to refer to. The path of a sale is on [How ASRP earns](MONEY_WHEEL.md).
 
-| Line | What happens · stage |
-|---|---|
-| Research → journal | A study becomes a publication<br>*Stage:* running |
-| ASRP ID → paid reading | A reader opens a journal document<br>*Stage:* built |
-| Paid reading → ecosystem payment | The reader pays for access<br>*Stage:* built |
-| Journal → media | The media retells a journal article<br>*Stage:* planned |
+<sub>Line · What happens · stage</sub>
+
+<img align="left" width="64" src="assets/sections/in-flask-media.svg" alt=""> **Research → journal**<br>A study becomes a publication<br>*Stage:* <img src="assets/sections/stage-0.en.svg" height="24" align="absmiddle" alt="running"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-key-media.svg" alt=""> **ASRP ID → paid reading**<br>A reader opens a journal document<br>*Stage:* <img src="assets/sections/stage-1.en.svg" height="24" align="absmiddle" alt="built"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-coin-media.svg" alt=""> **Paid reading → ecosystem payment**<br>The reader pays for access<br>*Stage:* <img src="assets/sections/stage-1.en.svg" height="24" align="absmiddle" alt="built"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-media-media.svg" alt=""> **Journal → media**<br>The media retells a journal article<br>*Stage:* <img src="assets/sections/stage-3.en.svg" height="24" align="absmiddle" alt="planned"><br clear="left">
 
 ## How it will earn
 
-| Mechanism | Stage · what is known about amounts |
-|---|---|
-| Paid access to the documents of an article, confirmed by the chief editor | built<br>*What is known about amounts:* No sales figure on file. The common split applies: 80% to the author, 20% to the platform |
-| Author fee for publication | planned<br>*What is known about amounts:* Not set |
+<sub>Mechanism · Stage · what is known about amounts</sub>
+
+<img align="left" width="64" src="assets/sections/in-key-media-92.svg" alt=""> Paid access to the documents of an article, confirmed by the chief editor<br><img src="assets/sections/stage-1.en.svg" height="24" align="absmiddle" alt="built"><br>*What is known about amounts:* No sales figure on file. The common split applies: 80% to the author, 20% to the platform<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-pencil-media.svg" alt=""> **Author fee for publication**<br><img src="assets/sections/stage-3.en.svg" height="24" align="absmiddle" alt="planned"><br>*What is known about amounts:* Not set<br clear="left">
 
 The larger value of the journal is indirect: a published article makes a course, a product or a grant application easier to explain.
 
 ## What is built today
 
-- A journal site with 15 interface languages.
-- DOI registration through Crossref under ASRP's own prefix, 10.66082.
-- Submission and internal editorial review.
-- Paid access to documents, article by article, through [ecosystem payment](TECH_BACKBONE.md).
-- Related materials: an article page can link to a media piece, a course or an artwork.
+<img align="left" width="64" src="assets/sections/in-globe-media.svg" alt=""> A journal site with 15 interface languages.<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-seal-media.svg" alt=""> DOI registration through Crossref under ASRP's own prefix, 10.66082.<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-check-media.svg" alt=""> Submission and internal editorial review.<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-coin-media.svg" alt=""> Paid access to documents, article by article, through [ecosystem payment](TECH_BACKBONE.md).<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-link-media.svg" alt=""> Related materials: an article page can link to a media piece, a course or an artwork.<br clear="left">
 
 Three articles are out. Their texts and sources are kept in a [public repository](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents).
 
-| Article | DOI · read with this in mind |
-|---|---|
-| Inspira-X breathing system | [10.66082/​asrp-2026-001](https://doi.org/10.66082/asrp-2026-001)<br>*Read with this in mind:* A pilot without a comparison group. Inspira-X is a wellness trainer, not a medical device |
-| Reincarnation as an object of interdisciplinary research | [10.66082/​asrp-2026-002](https://doi.org/10.66082/asrp-2026-002)<br>*Read with this in mind:* A theoretical essay; it reports no experiment |
-| Chrono-regulatory effects of the hyperbolic field | [10.66082/​asrp-2026-003](https://doi.org/10.66082/asrp-2026-003)<br>*Read with this in mind:* Preliminary results, not independently replicated |
+<sub>Article · DOI · read with this in mind</sub>
+
+<img align="left" width="64" src="assets/sections/in-inspira-media-92.svg" alt=""> **Inspira-X breathing system**<br>[10.66082/​asrp-2026-001](https://doi.org/10.66082/asrp-2026-001)<br>*Read with this in mind:* A pilot without a comparison group. Inspira-X is a wellness trainer, not a medical device<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-rings-media.svg" alt=""> **Reincarnation as an object of interdisciplinary research**<br>[10.66082/​asrp-2026-002](https://doi.org/10.66082/asrp-2026-002)<br>*Read with this in mind:* A theoretical essay; it reports no experiment<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-plasma-media.svg" alt=""> **Chrono-regulatory effects of the hyperbolic field**<br>[10.66082/​asrp-2026-003](https://doi.org/10.66082/asrp-2026-003)<br>*Read with this in mind:* Preliminary results, not independently replicated<br clear="left">
 
 ## How authors and staff work
 
-- **Web panel.** An author applies for accreditation once on asrp.tech and submits a manuscript. The editors review it and decide on publication. More: [The backbone](TECH_BACKBONE.md).
-- **Personal-key server.** An author can connect their own AI assistant with a personal key. It has 38 tools for drafting, uploading and submitting for review. None of them can publish.
-- **AION.** A journal package for [AION](AION_AND_AGENTS.md) is named among the next ones; it is not built yet. Like every AION package, it would send drafts for review and leave publication to people.
+<img align="left" width="64" src="assets/sections/in-pencil-media.svg" alt=""> **Web panel.**<br>An author applies for accreditation once on asrp.tech and submits a manuscript. The editors review it and decide on publication. More: [The backbone](TECH_BACKBONE.md).<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-key-media-92.svg" alt=""> **Personal-key server.**<br>An author can connect their own AI assistant with a personal key. It has 38 tools for drafting, uploading and submitting for review. None of them can publish.<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-gear-media-92.svg" alt=""> **AION.**<br>A journal package for [AION](AION_AND_AGENTS.md) is named among the next ones; it is not built yet. Like every AION package, it would send drafts for review and leave publication to people.<br clear="left">
 
 ## Numbers
 
-| Figure | Value | Date |
-|---|---|---|
-| Articles with a DOI in the journal | 3 | 29 December 2026 |
-| ASRP works with a DOI, all publishers | 10, of which 6 with outside publishers | 19 December 2026 |
-| Interface languages | 15 | 29 December 2026 |
-| Tools on the author server | 38 | 29 December 2026 |
+<sub>Figure · Value · Date</sub>
+
+<img align="left" width="32" src="assets/sections/in-page-media.svg" alt=""> **Articles with a DOI in the journal**: 3; 29 December 2026<br clear="left">
+
+<img align="left" width="32" src="assets/sections/in-seal-media.svg" alt=""> **ASRP works with a DOI, all publishers**: 10, of which 6 with outside publishers; 19 December 2026<br clear="left">
+
+<img align="left" width="32" src="assets/sections/in-globe-media.svg" alt=""> **Interface languages**: 15; 29 December 2026<br clear="left">
+
+<img align="left" width="32" src="assets/sections/in-key-media.svg" alt=""> **Tools on the author server**: 38; 29 December 2026<br clear="left">
 
 The other publications are listed in [Research, patent applications and accreditations](RESEARCH_AND_IP.md).
 
 ## What is left to do
 
-| Link | What exists · what is missing |
-|---|---|
-| Outside review | Internal editorial review<br>*What is missing:* Documented review by outside scientists |
-| Journal → media | Related-material links are built<br>*What is missing:* A first article retold by [ASRP.media](PRODUCT_MEDIA.md) |
-| Author fee | The idea and the common payment<br>*What is missing:* A price and published terms |
-| More authors | Accreditation, web panel and author server<br>*What is missing:* A steady flow of new articles |
+<sub>Link · What exists · what is missing</sub>
+
+<img align="left" width="64" src="assets/sections/in-eye-media.svg" alt=""> **Outside review**<br>Internal editorial review<br>*What is missing:* Documented review by outside scientists<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-media-media.svg" alt=""> **Journal → media**<br>Related-material links are built<br>*What is missing:* A first article retold by [ASRP.media](PRODUCT_MEDIA.md)<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-coin-media.svg" alt=""> **Author fee**<br>The idea and the common payment<br>*What is missing:* A price and published terms<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-pencil-media.svg" alt=""> **More authors**<br>Accreditation, web panel and author server<br>*What is missing:* A steady flow of new articles<br clear="left">
 
 ## How to say it outside
 
@@ -89,13 +111,29 @@ The other publications are listed in [Research, patent applications and accredit
 - If a fee for authors is introduced, name it openly and keep it apart from the editorial decision.
 
 <!-- page-nav:start -->
-<!-- generated by tools/build_nav.py from docs/data/site_map.json; do not edit by hand -->
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+## Where next
+
+You have seen where an article gets its address. Next: how it becomes a post and a video. **[Channels and press →](MEDIA_AND_CHANNELS.md)**
+
+<a href="MEDIA_AND_CHANNELS.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/go-media-and-channels-mobile.en.svg"><img src="assets/sections/go-media-and-channels.en.svg" width="100%" alt="Channels and press"></picture></a>
+
+**More behind this door**
+
+<a href="PRODUCT_MEDIA.md"><img src="assets/sections/mini-product-media.en.svg" width="148" alt="ASRP.media"></a> <img src="assets/sections/here-product-journal.en.svg" width="148" alt="ASRP.science: research, journal (you are here)"> <a href="MEDIA_AND_CHANNELS.md"><img src="assets/sections/mini-media-and-channels.en.svg" width="148" alt="Channels and press"></a> <a href="VIDEO.md"><img src="assets/sections/mini-video.en.svg" width="148" alt="Film (in the making)"></a>
+
+[ASRP.media](PRODUCT_MEDIA.md) · **ASRP.science: research, journal** · [Channels and press](MEDIA_AND_CHANNELS.md) · [Film (in the making)](VIDEO.md)
+
+**Back to the door:** [Media](sections/MEDIA_AND_JOURNAL.md)
+
+<a href="sections/MEDIA_AND_JOURNAL.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/gate-media-mobile.en.svg"><img src="assets/sections/gate-media.en.svg" width="100%" alt="Media"></picture></a>
+
+**All ten doors:** [Company](sections/COMPANY.md) · [Research and patents](sections/RESEARCH.md) · [Media](sections/MEDIA_AND_JOURNAL.md) · [School](sections/SCHOOL.md) · [Consciousness economy](sections/GMS_AND_GFS.md) · [Art, devices, objects](sections/ART_AND_GOODS.md) · [How ASRP earns](sections/HOW_ASRP_EARNS.md) · [For partners and patrons](sections/PARTNERS_AND_PATRONS.md) · [Technology and AI](sections/TECHNOLOGY_AND_AI.md) · [Memory and hubs](sections/REPOSITORIES.md)
+
+[Main page](../README.md) · [All pages](README.md)
 
 ---
-
-[← ASRP.media](PRODUCT_MEDIA.md) · [Media](sections/MEDIA_AND_JOURNAL.md) · [Media and channels →](MEDIA_AND_CHANNELS.md)
-
-[↑ Main page](../README.md) · [ASRP in five minutes](ASRP_IN_FIVE_MINUTES.md) · [All pages](README.md)
 
 **Last updated:** 2026-12-30 · [↑ Back to top](#asrp-ecosystem--asrpscience-journal) · [EN](PRODUCT_JOURNAL.md) · [RU](PRODUCT_JOURNAL.ru.md)
 

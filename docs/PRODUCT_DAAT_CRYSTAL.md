@@ -2,20 +2,24 @@
 
 [ASRP ecosystem](../README.md) → [Art, devices, objects](sections/ART_AND_GOODS.md) → **DAAT crystal**
 
+# ASRP Ecosystem — DAAT crystal
+
 <!-- section-nav:start -->
-In this section: [Everything on sale and in the plans](WHAT_ASRP_SELLS.md) · [ASRP.art](PRODUCT_ART.md) · [Goods and launch dates](GOODS_AND_CROWDFUNDING.md) · **DAAT crystal** · [Inspira-X](PRODUCT_INSPIRA_X.md) · [ASRP.fashion](PRODUCT_FASHION.md)
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+**Stage:** <img src="assets/sections/stage-2.en.svg" height="24" align="absmiddle" alt="in development">
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-daat-crystal-mobile.en.svg"><img src="assets/sections/open-product-daat-crystal.en.svg" width="100%" alt="A disc of blue copper sulphate crystals on a stand. The tag shows its number in the series: 1 of 32."></picture>
+
+*A disc of blue copper sulphate crystals on a stand. The tag shows its number in the series: 1 of 32.*
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/facts-product-daat-crystal-mobile.en.svg"><img src="assets/sections/facts-product-daat-crystal.en.svg" width="100%" alt="In short. 32 numbers: in the whole series (in development); USD 3,500: list price; Since 2020: one line of crystals; 12 January 2027: campaign start (planned)"></picture>
+
+**On this page:** [Who it is for](#who-it-is-for) · [One line since 2020](#one-line-since-2020) · [Where it stands](#where-it-stands) · [How it will earn](#how-it-will-earn) · [What it takes and gives](#what-it-takes-and-gives) · [What stands behind it](#what-stands-behind-it) · [What is left to do](#what-is-left-to-do) · [Where next](#where-next)
 
 <!-- section-nav:end -->
 
-<div align="center">
-
-# ASRP Ecosystem — DAAT crystal
-
-</div>
-
 > Statuses on this page are as of 29 December 2026. The price is published; orders are owner-stated and not verified; launch dates are plans.
-
----
 
 The DAAT crystal is a disc of copper sulphate, grown by ASRP and sold as an object of art. The series has 32 pieces, each with its own number. The list price is USD 3,500. No effect on thinking or health is claimed.
 
@@ -29,13 +33,17 @@ In October 2020 a school lecture described a grown crystal called DAAT Ver. 2.0.
 
 ## Where it stands
 
-| Step | Stage |
-|---|---|
-| Numbered crystal | in development |
-| Contracts or prepayments for 10 crystals, 3 of them below full price or on prepayment terms; shipment is pending | owner-stated, not verified |
-| Crowdfunding campaign, 12 January 2027 | planned |
-| Sale in the ASRP shop | shop in development |
-| Check of each crystal by a certified operator | planned |
+<sub>Step · Stage</sub>
+
+<img align="left" width="64" src="assets/sections/in-daat-art.svg" alt=""> **Numbered crystal**<br><img src="assets/sections/stage-2.en.svg" height="24" align="absmiddle" alt="in development"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-doc2-art.svg" alt=""> Contracts or prepayments for 10 crystals, 3 of them below full price or on prepayment terms; shipment is pending<br>owner-stated, not verified<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-rocket-art.svg" alt=""> **Crowdfunding campaign, 12 January 2027**<br><img src="assets/sections/stage-3.en.svg" height="24" align="absmiddle" alt="planned"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-cart-art.svg" alt=""> **Sale in the ASRP shop**<br>shop <img src="assets/sections/stage-2.en.svg" height="24" align="absmiddle" alt="in development"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-check-art.svg" alt=""> **Check of each crystal by a certified operator**<br><img src="assets/sections/stage-3.en.svg" height="24" align="absmiddle" alt="planned"><br clear="left">
 
 ## How it will earn
 
@@ -55,9 +63,11 @@ A closed contour of 7 steps: 1. DAAT crystal (numbered, a series of 32; one line
 
 ## What stands behind it
 
-- **The school's lectures of 2020** on artifacts: a teaching, not a scientific finding.
-- **The [DAAT crystal study](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-daat-crystal.md):** designed; no results published.
-- **The patent application** for the field system, KZ 2025/1095.1: filed, not granted. Its text does not mention crystals; the link is ASRP's own statement.
+<img align="left" width="64" src="assets/sections/in-cap-art.svg" alt=""> **The school's lectures of 2020**<br>on artifacts: a teaching, not a scientific finding.<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-flask-art.svg" alt=""> **The [DAAT crystal study](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-daat-crystal.md):**<br>designed; no results published.<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-seal-art.svg" alt=""> **The patent application**<br>for the field system, KZ 2025/1095.1: filed, not granted. Its text does not mention crystals; the link is ASRP's own statement.<br clear="left">
 
 ## What is left to do
 
@@ -67,13 +77,29 @@ A closed contour of 7 steps: 1. DAAT crystal (numbered, a series of 32; one line
 - set the buyer's discount and the operator's share.
 
 <!-- page-nav:start -->
-<!-- generated by tools/build_nav.py from docs/data/site_map.json; do not edit by hand -->
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+## Where next
+
+You have seen an object for a collection. Next: a device for breathing practice. **[Inspira-X →](PRODUCT_INSPIRA_X.md)**
+
+<a href="PRODUCT_INSPIRA_X.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/go-product-inspira-x-mobile.en.svg"><img src="assets/sections/go-product-inspira-x.en.svg" width="100%" alt="Inspira-X"></picture></a>
+
+**More behind this door**
+
+<a href="WHAT_ASRP_SELLS.md"><img src="assets/sections/mini-what-asrp-sells.en.svg" width="148" alt="Everything on sale and in the plans"></a> <a href="PRODUCT_ART.md"><img src="assets/sections/mini-product-art.en.svg" width="148" alt="ASRP.art"></a> <a href="GOODS_AND_CROWDFUNDING.md"><img src="assets/sections/mini-goods-and-crowdfunding.en.svg" width="148" alt="Goods and launch dates"></a> <img src="assets/sections/here-product-daat-crystal.en.svg" width="148" alt="DAAT crystal (you are here)"> <a href="PRODUCT_INSPIRA_X.md"><img src="assets/sections/mini-product-inspira-x.en.svg" width="148" alt="Inspira-X"></a> <a href="PRODUCT_FASHION.md"><img src="assets/sections/mini-product-fashion.en.svg" width="148" alt="ASRP.fashion"></a>
+
+[Everything on sale and in the plans](WHAT_ASRP_SELLS.md) · [ASRP.art](PRODUCT_ART.md) · [Goods and launch dates](GOODS_AND_CROWDFUNDING.md) · **DAAT crystal** · [Inspira-X](PRODUCT_INSPIRA_X.md) · [ASRP.fashion](PRODUCT_FASHION.md)
+
+**Back to the door:** [Art, devices, objects](sections/ART_AND_GOODS.md)
+
+<a href="sections/ART_AND_GOODS.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/gate-art-mobile.en.svg"><img src="assets/sections/gate-art.en.svg" width="100%" alt="Art, devices, objects"></picture></a>
+
+**All ten doors:** [Company](sections/COMPANY.md) · [Research and patents](sections/RESEARCH.md) · [Media](sections/MEDIA_AND_JOURNAL.md) · [School](sections/SCHOOL.md) · [Consciousness economy](sections/GMS_AND_GFS.md) · [Art, devices, objects](sections/ART_AND_GOODS.md) · [How ASRP earns](sections/HOW_ASRP_EARNS.md) · [For partners and patrons](sections/PARTNERS_AND_PATRONS.md) · [Technology and AI](sections/TECHNOLOGY_AND_AI.md) · [Memory and hubs](sections/REPOSITORIES.md)
+
+[Main page](../README.md) · [All pages](README.md)
 
 ---
-
-[← Goods and crowdfunding](GOODS_AND_CROWDFUNDING.md) · [Art, devices, objects](sections/ART_AND_GOODS.md) · [Inspira-X →](PRODUCT_INSPIRA_X.md)
-
-[↑ Main page](../README.md) · [ASRP in five minutes](ASRP_IN_FIVE_MINUTES.md) · [All pages](README.md)
 
 **Last updated:** 2026-12-30 · [↑ Back to top](#asrp-ecosystem--daat-crystal) · [EN](PRODUCT_DAAT_CRYSTAL.md) · [RU](PRODUCT_DAAT_CRYSTAL.ru.md)
 

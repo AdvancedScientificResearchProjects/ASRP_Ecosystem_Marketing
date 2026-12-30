@@ -1,21 +1,25 @@
 **[English](PRODUCT_JOURNAL.md) | Русский**
 
-[Экосистема ASRP](../README.ru.md) → [Медиа](sections/MEDIA_AND_JOURNAL.ru.md) → **ASRP.science: исследования и журнал**
-
-<!-- section-nav:start -->
-В этом разделе: [ASRP.media](PRODUCT_MEDIA.ru.md) · **ASRP.science: исследования, журнал** · [Каналы и пресса](MEDIA_AND_CHANNELS.ru.md) · [Фильм (готовится)](VIDEO.ru.md)
-
-<!-- section-nav:end -->
-
-<div align="center">
+[Экосистема ASRP](../README.ru.md) → [Медиа](sections/MEDIA_AND_JOURNAL.ru.md) → **Журнал ASRP.science**
 
 # Экосистема ASRP — Журнал ASRP.science
 
-</div>
+<!-- section-nav:start -->
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+**Стадия:** <img src="assets/sections/stage-0.ru.svg" height="24" align="absmiddle" alt="работает">
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-journal-mobile.ru.svg"><img src="assets/sections/open-product-journal.ru.svg" width="100%" alt="Три почтовых ящика с номерами 001, 002 и 003, в каждом лежит статья. Так работает DOI: по нему статью находят всегда."></picture>
+
+*Три почтовых ящика с номерами 001, 002 и 003, в каждом лежит статья. Так работает DOI: по нему статью находят всегда.*
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/facts-product-journal-mobile.ru.svg"><img src="assets/sections/facts-product-journal.ru.svg" width="100%" alt="Главное. 3 статьи: у каждой свой DOI (работает); 15 языков: интерфейса сайта (работает); 10.66082: свой префикс DOI (работает); 38 инструментов: для автора и его ИИ (работает)"></picture>
+
+**На этой странице:** [Место в колесе денег](#место-в-колесе-денег) · [Как журнал будет зарабатывать](#как-журнал-будет-зарабатывать) · [Что построено сегодня](#что-построено-сегодня) · [Как работают авторы и сотрудники](#как-работают-авторы-и-сотрудники) · [Цифры](#цифры) · [Что осталось сделать](#что-осталось-сделать) · [Что говорить вне ASRP](#что-говорить-вне-asrp) · [Куда дальше](#куда-дальше)
+
+<!-- section-nav:end -->
 
 > Статусы и цифры на этой странице приведены на 29 декабря 2026 года. Данных о выручке журнала в архиве нет, поэтому страница описывает механизмы, а не доход.
-
----
 
 [ASRP.science](https://asrp.science) проводит исследования и рождает новые знания. Результаты выходят в собственном научном журнале, который ASRP издаёт сама. Журнал закрепляет исследование в открытом виде: текст, DOI и страница, на которую может сослаться любой. Сами исследования — на странице [Исследования и ИС](RESEARCH_AND_IP.ru.md) и в [Научном хабе ASRP](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/README.ru.md).
 
@@ -23,63 +27,81 @@
 
 Журнал — первый шаг после исследования. Здесь исследование становится публикацией, и СМИ, школе и магазину появляется на что опереться. Путь продажи показан на странице [Как зарабатывает ASRP](MONEY_WHEEL.ru.md).
 
-| Линия | Что происходит · стадия |
-|---|---|
-| Исследования → журнал | Исследование становится публикацией<br>*Стадия:* работает |
-| ASRP ID → платное чтение | Читатель открывает документ журнала<br>*Стадия:* построено |
-| Платное чтение → общая оплата | Читатель платит за доступ<br>*Стадия:* построено |
-| Журнал → СМИ | СМИ пересказывает статью журнала<br>*Стадия:* план |
+<sub>Линия · Что происходит · стадия</sub>
+
+<img align="left" width="64" src="assets/sections/in-flask-media.svg" alt=""> **Исследования → журнал**<br>Исследование становится публикацией<br>*Стадия:* <img src="assets/sections/stage-0.ru.svg" height="24" align="absmiddle" alt="работает"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-key-media.svg" alt=""> **ASRP ID → платное чтение**<br>Читатель открывает документ журнала<br>*Стадия:* <img src="assets/sections/stage-1.ru.svg" height="24" align="absmiddle" alt="построено"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-coin-media.svg" alt=""> **Платное чтение → общая оплата**<br>Читатель платит за доступ<br>*Стадия:* <img src="assets/sections/stage-1.ru.svg" height="24" align="absmiddle" alt="построено"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-media-media.svg" alt=""> **Журнал → СМИ**<br>СМИ пересказывает статью журнала<br>*Стадия:* <img src="assets/sections/stage-6.ru.svg" height="24" align="absmiddle" alt="план"><br clear="left">
 
 ## Как журнал будет зарабатывать
 
-| Механизм | Стадия · что известно о суммах |
-|---|---|
-| Платный доступ к документам статьи с подтверждением главного редактора | построено<br>*Что известно о суммах:* Данных о продажах в архиве нет. Действует общее деление: 80 % автору, 20 % платформе |
-| Плата автора за публикацию | план<br>*Что известно о суммах:* Не установлена |
+<sub>Механизм · Стадия · что известно о суммах</sub>
+
+<img align="left" width="64" src="assets/sections/in-key-media-92.svg" alt=""> Платный доступ к документам статьи с подтверждением главного редактора<br><img src="assets/sections/stage-1.ru.svg" height="24" align="absmiddle" alt="построено"><br>*Что известно о суммах:* Данных о продажах в архиве нет. Действует общее деление: 80 % автору, 20 % платформе<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-pencil-media.svg" alt=""> **Плата автора за публикацию**<br><img src="assets/sections/stage-6.ru.svg" height="24" align="absmiddle" alt="план"><br>*Что известно о суммах:* Не установлена<br clear="left">
 
 Главная польза журнала косвенная: когда есть опубликованная статья, проще объяснить курс, товар или заявку на грант.
 
 ## Что построено сегодня
 
-- Сайт журнала с интерфейсом на 15 языках.
-- Регистрация DOI через Crossref под собственным префиксом ASRP — 10.66082.
-- Подача рукописей и внутренняя редакционная проверка.
-- Платный доступ к документам каждой статьи через [общую оплату экосистемы](TECH_BACKBONE.ru.md).
-- Связанные материалы: со страницы статьи можно сослаться на материал СМИ, курс или художественную работу.
+<img align="left" width="64" src="assets/sections/in-globe-media.svg" alt=""> Сайт журнала с интерфейсом на 15 языках.<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-seal-media.svg" alt=""> Регистрация DOI через Crossref под собственным префиксом ASRP — 10.66082.<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-check-media.svg" alt=""> Подача рукописей и внутренняя редакционная проверка.<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-coin-media.svg" alt=""> Платный доступ к документам каждой статьи через [общую оплату экосистемы](TECH_BACKBONE.ru.md).<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-link-media.svg" alt=""> Связанные материалы: со страницы статьи можно сослаться на материал СМИ, курс или художественную работу.<br clear="left">
 
 Вышли три статьи. Тексты и источники лежат в [открытом репозитории](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents).
 
-| Статья | DOI · что учитывать при чтении |
-|---|---|
-| Дыхательная система Inspira-X | [10.66082/​asrp-2026-001](https://doi.org/10.66082/asrp-2026-001)<br>*Что учитывать при чтении:* Пилот без группы сравнения. Inspira-X — тренажёр для хорошего самочувствия, а не медицинское изделие |
-| Реинкарнация как объект междисципли­нарного исследования | [10.66082/​asrp-2026-002](https://doi.org/10.66082/asrp-2026-002)<br>*Что учитывать при чтении:* Теоретическое эссе, эксперимента в нём нет |
-| Хронорегуляторные эффекты гиперболического поля | [10.66082/​asrp-2026-003](https://doi.org/10.66082/asrp-2026-003)<br>*Что учитывать при чтении:* Результаты предварительные, независимо не воспроизведены |
+<sub>Статья · DOI · что учитывать при чтении</sub>
+
+<img align="left" width="64" src="assets/sections/in-inspira-media-92.svg" alt=""> **Дыхательная система Inspira-X**<br>[10.66082/​asrp-2026-001](https://doi.org/10.66082/asrp-2026-001)<br>*Что учитывать при чтении:* Пилот без группы сравнения. Inspira-X — тренажёр для хорошего самочувствия, а не медицинское изделие<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-rings-media.svg" alt=""> **Реинкарнация как объект междисципли­нарного исследования**<br>[10.66082/​asrp-2026-002](https://doi.org/10.66082/asrp-2026-002)<br>*Что учитывать при чтении:* Теоретическое эссе, эксперимента в нём нет<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-plasma-media-92.svg" alt=""> **Хронорегуляторные эффекты гиперболического поля**<br>[10.66082/​asrp-2026-003](https://doi.org/10.66082/asrp-2026-003)<br>*Что учитывать при чтении:* Результаты предварительные, независимо не воспроизведены<br clear="left">
 
 ## Как работают авторы и сотрудники
 
-- **Веб-панель.** Автор один раз проходит аккредитацию на asrp.tech и подаёт рукопись. Редакция проверяет её и решает, публиковать ли. Подробнее: [Хребет](TECH_BACKBONE.ru.md).
-- **Сервер с личным ключом.** Автор может подключить своего ИИ-ассистента по личному ключу. Доступно 38 инструментов: подготовить черновик, загрузить файлы, отправить на проверку. Опубликовать статью ни один из них не может.
-- **AION.** Пакет для журнала назван среди следующих пакетов [AION](AION_AND_AGENTS.ru.md), но ещё не сделан. Как и любой пакет AION, он будет отправлять черновики на проверку, а публикация останется за людьми.
+<img align="left" width="64" src="assets/sections/in-pencil-media.svg" alt=""> **Веб-панель.**<br>Автор один раз проходит аккредитацию на asrp.tech и подаёт рукопись. Редакция проверяет её и решает, публиковать ли. Подробнее: [Хребет](TECH_BACKBONE.ru.md).<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-key-media-92.svg" alt=""> **Сервер с личным ключом.**<br>Автор может подключить своего ИИ-ассистента по личному ключу. Доступно 38 инструментов: подготовить черновик, загрузить файлы, отправить на проверку. Опубликовать статью ни один из них не может.<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-gear-media-92.svg" alt=""> **AION.**<br>Пакет для журнала назван среди следующих пакетов [AION](AION_AND_AGENTS.ru.md), но ещё не сделан. Как и любой пакет AION, он будет отправлять черновики на проверку, а публикация останется за людьми.<br clear="left">
 
 ## Цифры
 
-| Показатель | Значение | Дата |
-|---|---|---|
-| Статьи журнала с DOI | 3 | 29 декабря 2026 |
-| Работы ASRP с DOI у всех издателей | 10, из них 6 у сторонних издателей | 19 декабря 2026 |
-| Языки интерфейса | 15 | 29 декабря 2026 |
-| Инструменты авторского сервера | 38 | 29 декабря 2026 |
+<sub>Показатель · Значение · Дата</sub>
+
+<img align="left" width="32" src="assets/sections/in-page-media.svg" alt=""> **Статьи журнала с DOI**: 3; 29 декабря 2026<br clear="left">
+
+<img align="left" width="32" src="assets/sections/in-seal-media.svg" alt=""> **Работы ASRP с DOI у всех издателей**: 10, из них 6 у сторонних издателей; 19 декабря 2026<br clear="left">
+
+<img align="left" width="32" src="assets/sections/in-globe-media.svg" alt=""> **Языки интерфейса**: 15; 29 декабря 2026<br clear="left">
+
+<img align="left" width="32" src="assets/sections/in-key-media.svg" alt=""> **Инструменты авторского сервера**: 38; 29 декабря 2026<br clear="left">
 
 Остальные публикации перечислены на странице [Исследования, патентные заявки и аккредитации](RESEARCH_AND_IP.ru.md).
 
 ## Что осталось сделать
 
-| Звено | Что есть · чего не хватает |
-|---|---|
-| Внешнее рецензирование | Внутренняя редакционная проверка<br>*Чего не хватает:* Задокументированные рецензии сторонних учёных |
-| Журнал → СМИ | Ссылки «связанные материалы» построены<br>*Чего не хватает:* Первая статья, пересказанная в [ASRP.media](PRODUCT_MEDIA.ru.md) |
-| Плата автора | Замысел и общая оплата<br>*Чего не хватает:* Цена и опубликованные условия |
-| Новые авторы | Аккредитация, веб-панель и авторский сервер<br>*Чего не хватает:* Постоянный поток новых статей |
+<sub>Звено · Что есть · чего не хватает</sub>
+
+<img align="left" width="64" src="assets/sections/in-eye-media.svg" alt=""> **Внешнее рецензирование**<br>Внутренняя редакционная проверка<br>*Чего не хватает:* Задокументированные рецензии сторонних учёных<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-media-media.svg" alt=""> **Журнал → СМИ**<br>Ссылки «связанные материалы» построены<br>*Чего не хватает:* Первая статья, пересказанная в [ASRP.media](PRODUCT_MEDIA.ru.md)<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-coin-media.svg" alt=""> **Плата автора**<br>Замысел и общая оплата<br>*Чего не хватает:* Цена и опубликованные условия<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-pencil-media.svg" alt=""> **Новые авторы**<br>Аккредитация, веб-панель и авторский сервер<br>*Чего не хватает:* Постоянный поток новых статей<br clear="left">
 
 ## Что говорить вне ASRP
 
@@ -89,13 +111,29 @@
 - Если появится плата для авторов, говорим о ней открыто и отделяем её от решения редакции.
 
 <!-- page-nav:start -->
-<!-- generated by tools/build_nav.py from docs/data/site_map.json; do not edit by hand -->
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+## Куда дальше
+
+Вы узнали, где статья получает свой адрес. Дальше: как она превращается в пост и видео. **[Каналы и пресса →](MEDIA_AND_CHANNELS.ru.md)**
+
+<a href="MEDIA_AND_CHANNELS.ru.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/go-media-and-channels-mobile.ru.svg"><img src="assets/sections/go-media-and-channels.ru.svg" width="100%" alt="Каналы и пресса"></picture></a>
+
+**Ещё за этой дверью**
+
+<a href="PRODUCT_MEDIA.ru.md"><img src="assets/sections/mini-product-media.ru.svg" width="148" alt="ASRP.media"></a> <img src="assets/sections/here-product-journal.ru.svg" width="148" alt="ASRP.science: исследования, журнал (вы здесь)"> <a href="MEDIA_AND_CHANNELS.ru.md"><img src="assets/sections/mini-media-and-channels.ru.svg" width="148" alt="Каналы и пресса"></a> <a href="VIDEO.ru.md"><img src="assets/sections/mini-video.ru.svg" width="148" alt="Фильм (готовится)"></a>
+
+[ASRP.media](PRODUCT_MEDIA.ru.md) · **ASRP.science: исследования, журнал** · [Каналы и пресса](MEDIA_AND_CHANNELS.ru.md) · [Фильм (готовится)](VIDEO.ru.md)
+
+**Вернуться к двери:** [Медиа](sections/MEDIA_AND_JOURNAL.ru.md)
+
+<a href="sections/MEDIA_AND_JOURNAL.ru.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/gate-media-mobile.ru.svg"><img src="assets/sections/gate-media.ru.svg" width="100%" alt="Медиа"></picture></a>
+
+**Все десять дверей:** [Компания](sections/COMPANY.ru.md) · [Исследования и патенты](sections/RESEARCH.ru.md) · [Медиа](sections/MEDIA_AND_JOURNAL.ru.md) · [Школа](sections/SCHOOL.ru.md) · [Экономика сознания](sections/GMS_AND_GFS.ru.md) · [Искусство, приборы, вещи](sections/ART_AND_GOODS.ru.md) · [Как мы зарабатываем](sections/HOW_ASRP_EARNS.ru.md) · [Партнёрам и меценатам](sections/PARTNERS_AND_PATRONS.ru.md) · [Технологии и ИИ](sections/TECHNOLOGY_AND_AI.ru.md) · [Память и хабы](sections/REPOSITORIES.ru.md)
+
+[Главная страница](../README.ru.md) · [Все страницы](README.ru.md)
 
 ---
-
-[← ASRP.media](PRODUCT_MEDIA.ru.md) · [Медиа](sections/MEDIA_AND_JOURNAL.ru.md) · [Медиа и каналы →](MEDIA_AND_CHANNELS.ru.md)
-
-[↑ Главная](../README.ru.md) · [ASRP за пять минут](ASRP_IN_FIVE_MINUTES.ru.md) · [Все страницы](README.ru.md)
 
 **Последнее обновление:** 2026-12-30 · [↑ Наверх](#экосистема-asrp--журнал-asrpscience) · [EN](PRODUCT_JOURNAL.md) · [RU](PRODUCT_JOURNAL.ru.md)
 

@@ -2,7 +2,7 @@
   "schema": "asrp.visual_audit.v1",
   "structural_status": "PASS",
   "human_browser_review": "PASS_WITH_RENDERER_WARNING",
-  "svg_count": 1343,
+  "svg_count": 1613,
   "errors": [],
   "warnings": [
     "docs/assets/sections/facts-asrp-in-five-minutes-mobile.en.svg: font below 15px (13.020000000000001)",
@@ -14,15 +14,24 @@
     "docs/assets/sections/facts-ecosystem-mobile.ru.svg: font below 15px (13.020000000000001)",
     "docs/assets/sections/facts-ecosystem.en.svg: font below 15px (13.020000000000001)",
     "docs/assets/sections/facts-ecosystem.ru.svg: font below 15px (13.020000000000001)",
+    "docs/assets/sections/facts-goods-and-crowdfunding-mobile.en.svg: font below 15px (13.020000000000001)",
+    "docs/assets/sections/facts-goods-and-crowdfunding-mobile.ru.svg: font below 15px (13.020000000000001)",
+    "docs/assets/sections/facts-goods-and-crowdfunding.en.svg: font below 15px (13.020000000000001)",
+    "docs/assets/sections/facts-goods-and-crowdfunding.ru.svg: font below 15px (13.020000000000001)",
     "docs/assets/sections/facts-how-projects-connect-mobile.en.svg: font below 15px (13.020000000000001)",
     "docs/assets/sections/facts-how-projects-connect-mobile.ru.svg: font below 15px (13.020000000000001)",
     "docs/assets/sections/facts-how-projects-connect.en.svg: font below 15px (13.020000000000001)",
     "docs/assets/sections/facts-how-projects-connect.ru.svg: font below 15px (13.020000000000001)",
     "docs/assets/sections/facts-legal-entities.ru.svg: font below 15px (14.6)",
+    "docs/assets/sections/facts-media-and-channels.ru.svg: font below 15px (14.6)",
     "docs/assets/sections/facts-page-school-mobile.en.svg: font below 15px (13.020000000000001)",
     "docs/assets/sections/facts-page-school-mobile.ru.svg: font below 15px (13.020000000000001)",
     "docs/assets/sections/facts-page-school.en.svg: font below 15px (13.020000000000001)",
     "docs/assets/sections/facts-page-school.ru.svg: font below 15px (13.020000000000001)",
+    "docs/assets/sections/facts-product-art-mobile.en.svg: font below 15px (13.020000000000001)",
+    "docs/assets/sections/facts-product-art-mobile.ru.svg: font below 15px (13.020000000000001)",
+    "docs/assets/sections/facts-product-art.en.svg: font below 15px (13.020000000000001)",
+    "docs/assets/sections/facts-product-art.ru.svg: font below 15px (13.020000000000001)",
     "docs/assets/sections/facts-product-biophotonic-mobile.en.svg: font below 15px (13.020000000000001)",
     "docs/assets/sections/facts-product-biophotonic-mobile.ru.svg: font below 15px (13.020000000000001)",
     "docs/assets/sections/facts-product-biophotonic.en.svg: font below 15px (13.020000000000001)",
@@ -31,6 +40,10 @@
     "docs/assets/sections/facts-product-body-food-mobile.ru.svg: font below 15px (13.020000000000001)",
     "docs/assets/sections/facts-product-body-food.en.svg: font below 15px (13.020000000000001)",
     "docs/assets/sections/facts-product-body-food.ru.svg: font below 15px (13.020000000000001)",
+    "docs/assets/sections/facts-product-daat-crystal-mobile.en.svg: font below 15px (13.020000000000001)",
+    "docs/assets/sections/facts-product-daat-crystal-mobile.ru.svg: font below 15px (13.020000000000001)",
+    "docs/assets/sections/facts-product-daat-crystal.en.svg: font below 15px (13.020000000000001)",
+    "docs/assets/sections/facts-product-daat-crystal.ru.svg: font below 15px (13.020000000000001)",
     "docs/assets/sections/facts-product-dance-mobile.en.svg: font below 15px (13.020000000000001)",
     "docs/assets/sections/facts-product-dance-mobile.ru.svg: font below 15px (13.020000000000001)",
     "docs/assets/sections/facts-product-dance.en.svg: font below 15px (13.020000000000001)",
@@ -47,6 +60,10 @@
     "docs/assets/sections/facts-product-exchange-mobile.ru.svg: font below 15px (13.020000000000001)",
     "docs/assets/sections/facts-product-exchange.en.svg: font below 15px (13.020000000000001)",
     "docs/assets/sections/facts-product-exchange.ru.svg: font below 15px (13.020000000000001)",
+    "docs/assets/sections/facts-product-fashion-mobile.en.svg: font below 15px (13.020000000000001)",
+    "docs/assets/sections/facts-product-fashion-mobile.ru.svg: font below 15px (13.020000000000001)",
+    "docs/assets/sections/facts-product-fashion.en.svg: font below 15px (13.020000000000001)",
+    "docs/assets/sections/facts-product-fashion.ru.svg: font below 15px (13.020000000000001)",
     "docs/assets/sections/facts-product-fbhfs-mobile.en.svg: font below 15px (13.020000000000001)",
     "docs/assets/sections/facts-product-fbhfs-mobile.ru.svg: font below 15px (13.020000000000001)",
     "docs/assets/sections/facts-product-fbhfs.en.svg: font below 15px (13.020000000000001)",
@@ -59,10 +76,22 @@
     "docs/assets/sections/facts-product-gms-mobile.ru.svg: font below 15px (13.020000000000001)",
     "docs/assets/sections/facts-product-gms.en.svg: font below 15px (13.020000000000001)",
     "docs/assets/sections/facts-product-gms.ru.svg: font below 15px (13.020000000000001)",
+    "docs/assets/sections/facts-product-inspira-x-mobile.en.svg: font below 15px (13.020000000000001)",
+    "docs/assets/sections/facts-product-inspira-x-mobile.ru.svg: font below 15px (13.020000000000001)",
+    "docs/assets/sections/facts-product-inspira-x.en.svg: font below 15px (13.020000000000001)",
+    "docs/assets/sections/facts-product-inspira-x.ru.svg: font below 15px (13.020000000000001)",
+    "docs/assets/sections/facts-product-journal-mobile.en.svg: font below 15px (13.020000000000001)",
+    "docs/assets/sections/facts-product-journal-mobile.ru.svg: font below 15px (13.020000000000001)",
+    "docs/assets/sections/facts-product-journal.en.svg: font below 15px (13.020000000000001)",
+    "docs/assets/sections/facts-product-journal.ru.svg: font below 15px (13.020000000000001)",
     "docs/assets/sections/facts-product-kapusta-mobile.en.svg: font below 15px (13.020000000000001)",
     "docs/assets/sections/facts-product-kapusta-mobile.ru.svg: font below 15px (13.020000000000001)",
     "docs/assets/sections/facts-product-kapusta.en.svg: font below 15px (13.020000000000001)",
     "docs/assets/sections/facts-product-kapusta.ru.svg: font below 15px (13.020000000000001)",
+    "docs/assets/sections/facts-product-media-mobile.en.svg: font below 15px (13.020000000000001)",
+    "docs/assets/sections/facts-product-media-mobile.ru.svg: font below 15px (13.020000000000001)",
+    "docs/assets/sections/facts-product-media.en.svg: font below 15px (13.020000000000001)",
+    "docs/assets/sections/facts-product-media.ru.svg: font below 15px (13.020000000000001)",
     "docs/assets/sections/facts-product-uap-study-mobile.en.svg: font below 15px (13.020000000000001)",
     "docs/assets/sections/facts-product-uap-study-mobile.ru.svg: font below 15px (13.020000000000001)",
     "docs/assets/sections/facts-product-uap-study.en.svg: font below 15px (13.020000000000001)",
@@ -80,6 +109,10 @@
     "docs/assets/sections/facts-status-today-mobile.ru.svg: font below 15px (13.020000000000001)",
     "docs/assets/sections/facts-status-today.en.svg: font below 15px (13.020000000000001)",
     "docs/assets/sections/facts-status-today.ru.svg: font below 15px (13.020000000000001)",
+    "docs/assets/sections/facts-what-asrp-sells-mobile.en.svg: font below 15px (13.020000000000001)",
+    "docs/assets/sections/facts-what-asrp-sells-mobile.ru.svg: font below 15px (13.020000000000001)",
+    "docs/assets/sections/facts-what-asrp-sells.en.svg: font below 15px (13.020000000000001)",
+    "docs/assets/sections/facts-what-asrp-sells.ru.svg: font below 15px (13.020000000000001)",
     "docs/assets/sections/here-art.en.svg: font below 15px (11.5)",
     "docs/assets/sections/here-art.ru.svg: font below 15px (11.5)",
     "docs/assets/sections/here-asrp-in-five-minutes.en.svg: font below 15px (11.5)",
@@ -94,22 +127,30 @@
     "docs/assets/sections/here-ecosystem.ru.svg: font below 15px (11.5)",
     "docs/assets/sections/here-gms.en.svg: font below 15px (11.5)",
     "docs/assets/sections/here-gms.ru.svg: font below 15px (11.5)",
+    "docs/assets/sections/here-goods-and-crowdfunding.en.svg: font below 15px (11.5)",
+    "docs/assets/sections/here-goods-and-crowdfunding.ru.svg: font below 15px (11.5)",
     "docs/assets/sections/here-history-2026q2.en.svg: font below 15px (11.5)",
     "docs/assets/sections/here-history-2026q2.ru.svg: font below 15px (11.5)",
     "docs/assets/sections/here-how-projects-connect.en.svg: font below 15px (11.5)",
     "docs/assets/sections/here-how-projects-connect.ru.svg: font below 15px (11.5)",
     "docs/assets/sections/here-legal-entities.en.svg: font below 15px (11.5)",
     "docs/assets/sections/here-legal-entities.ru.svg: font below 15px (11.5)",
+    "docs/assets/sections/here-media-and-channels.en.svg: font below 15px (11.5)",
+    "docs/assets/sections/here-media-and-channels.ru.svg: font below 15px (11.5)",
     "docs/assets/sections/here-media.en.svg: font below 15px (11.5)",
     "docs/assets/sections/here-media.ru.svg: font below 15px (11.5)",
     "docs/assets/sections/here-page-school.en.svg: font below 15px (11.5)",
     "docs/assets/sections/here-page-school.ru.svg: font below 15px (11.5)",
     "docs/assets/sections/here-partners.en.svg: font below 15px (11.5)",
     "docs/assets/sections/here-partners.ru.svg: font below 15px (11.5)",
+    "docs/assets/sections/here-product-art.en.svg: font below 15px (11.5)",
+    "docs/assets/sections/here-product-art.ru.svg: font below 15px (11.5)",
     "docs/assets/sections/here-product-biophotonic.en.svg: font below 15px (11.5)",
     "docs/assets/sections/here-product-biophotonic.ru.svg: font below 15px (11.5)",
     "docs/assets/sections/here-product-body-food.en.svg: font below 15px (11.5)",
     "docs/assets/sections/here-product-body-food.ru.svg: font below 15px (11.5)",
+    "docs/assets/sections/here-product-daat-crystal.en.svg: font below 15px (11.5)",
+    "docs/assets/sections/here-product-daat-crystal.ru.svg: font below 15px (11.5)",
     "docs/assets/sections/here-product-dance.en.svg: font below 15px (11.5)",
     "docs/assets/sections/here-product-dance.ru.svg: font below 15px (11.5)",
     "docs/assets/sections/here-product-drift.en.svg: font below 15px (11.5)",
@@ -118,14 +159,22 @@
     "docs/assets/sections/here-product-ecomonitor.ru.svg: font below 15px (11.5)",
     "docs/assets/sections/here-product-exchange.en.svg: font below 15px (11.5)",
     "docs/assets/sections/here-product-exchange.ru.svg: font below 15px (11.5)",
+    "docs/assets/sections/here-product-fashion.en.svg: font below 15px (11.5)",
+    "docs/assets/sections/here-product-fashion.ru.svg: font below 15px (11.5)",
     "docs/assets/sections/here-product-fbhfs.en.svg: font below 15px (11.5)",
     "docs/assets/sections/here-product-fbhfs.ru.svg: font below 15px (11.5)",
     "docs/assets/sections/here-product-gfs.en.svg: font below 15px (11.5)",
     "docs/assets/sections/here-product-gfs.ru.svg: font below 15px (11.5)",
     "docs/assets/sections/here-product-gms.en.svg: font below 15px (11.5)",
     "docs/assets/sections/here-product-gms.ru.svg: font below 15px (11.5)",
+    "docs/assets/sections/here-product-inspira-x.en.svg: font below 15px (11.5)",
+    "docs/assets/sections/here-product-inspira-x.ru.svg: font below 15px (11.5)",
+    "docs/assets/sections/here-product-journal.en.svg: font below 15px (11.5)",
+    "docs/assets/sections/here-product-journal.ru.svg: font below 15px (11.5)",
     "docs/assets/sections/here-product-kapusta.en.svg: font below 15px (11.5)",
     "docs/assets/sections/here-product-kapusta.ru.svg: font below 15px (11.5)",
+    "docs/assets/sections/here-product-media.en.svg: font below 15px (11.5)",
+    "docs/assets/sections/here-product-media.ru.svg: font below 15px (11.5)",
     "docs/assets/sections/here-product-uap-study.en.svg: font below 15px (11.5)",
     "docs/assets/sections/here-product-uap-study.ru.svg: font below 15px (11.5)",
     "docs/assets/sections/here-repos.en.svg: font below 15px (11.5)",
@@ -146,6 +195,10 @@
     "docs/assets/sections/here-team.ru.svg: font below 15px (11.5)",
     "docs/assets/sections/here-tech.en.svg: font below 15px (11.5)",
     "docs/assets/sections/here-tech.ru.svg: font below 15px (11.5)",
+    "docs/assets/sections/here-video.en.svg: font below 15px (11.5)",
+    "docs/assets/sections/here-video.ru.svg: font below 15px (11.5)",
+    "docs/assets/sections/here-what-asrp-sells.en.svg: font below 15px (11.5)",
+    "docs/assets/sections/here-what-asrp-sells.ru.svg: font below 15px (11.5)",
     "docs/assets/sections/here-whitepaper-readme.en.svg: font below 15px (11.5)",
     "docs/assets/sections/here-whitepaper-readme.ru.svg: font below 15px (11.5)",
     "docs/assets/sections/mini-art.en.svg: font below 15px (13.5)",
@@ -162,22 +215,30 @@
     "docs/assets/sections/mini-ecosystem.ru.svg: font below 15px (13.5)",
     "docs/assets/sections/mini-gms.en.svg: font below 15px (13.5)",
     "docs/assets/sections/mini-gms.ru.svg: font below 15px (13.5)",
+    "docs/assets/sections/mini-goods-and-crowdfunding.en.svg: font below 15px (13.5)",
+    "docs/assets/sections/mini-goods-and-crowdfunding.ru.svg: font below 15px (13.5)",
     "docs/assets/sections/mini-history-2026q2.en.svg: font below 15px (13.5)",
     "docs/assets/sections/mini-history-2026q2.ru.svg: font below 15px (13.5)",
     "docs/assets/sections/mini-how-projects-connect.en.svg: font below 15px (13.5)",
     "docs/assets/sections/mini-how-projects-connect.ru.svg: font below 15px (13.5)",
     "docs/assets/sections/mini-legal-entities.en.svg: font below 15px (13.5)",
     "docs/assets/sections/mini-legal-entities.ru.svg: font below 15px (13.5)",
+    "docs/assets/sections/mini-media-and-channels.en.svg: font below 15px (13.5)",
+    "docs/assets/sections/mini-media-and-channels.ru.svg: font below 15px (13.5)",
     "docs/assets/sections/mini-media.en.svg: font below 15px (13.5)",
     "docs/assets/sections/mini-media.ru.svg: font below 15px (13.5)",
     "docs/assets/sections/mini-page-school.en.svg: font below 15px (13.5)",
     "docs/assets/sections/mini-page-school.ru.svg: font below 15px (13.5)",
     "docs/assets/sections/mini-partners.en.svg: font below 15px (13.5)",
     "docs/assets/sections/mini-partners.ru.svg: font below 15px (13.5)",
+    "docs/assets/sections/mini-product-art.en.svg: font below 15px (13.5)",
+    "docs/assets/sections/mini-product-art.ru.svg: font below 15px (13.5)",
     "docs/assets/sections/mini-product-biophotonic.en.svg: font below 15px (13.5)",
     "docs/assets/sections/mini-product-biophotonic.ru.svg: font below 15px (13.5)",
     "docs/assets/sections/mini-product-body-food.en.svg: font below 15px (13.5)",
     "docs/assets/sections/mini-product-body-food.ru.svg: font below 15px (13.5)",
+    "docs/assets/sections/mini-product-daat-crystal.en.svg: font below 15px (13.5)",
+    "docs/assets/sections/mini-product-daat-crystal.ru.svg: font below 15px (13.5)",
     "docs/assets/sections/mini-product-dance.en.svg: font below 15px (13.5)",
     "docs/assets/sections/mini-product-dance.ru.svg: font below 15px (13.5)",
     "docs/assets/sections/mini-product-drift.en.svg: font below 15px (13.5)",
@@ -186,14 +247,22 @@
     "docs/assets/sections/mini-product-ecomonitor.ru.svg: font below 15px (13.5)",
     "docs/assets/sections/mini-product-exchange.en.svg: font below 15px (13.5)",
     "docs/assets/sections/mini-product-exchange.ru.svg: font below 15px (13.5)",
+    "docs/assets/sections/mini-product-fashion.en.svg: font below 15px (13.5)",
+    "docs/assets/sections/mini-product-fashion.ru.svg: font below 15px (13.5)",
     "docs/assets/sections/mini-product-fbhfs.en.svg: font below 15px (13.5)",
     "docs/assets/sections/mini-product-fbhfs.ru.svg: font below 15px (13.5)",
     "docs/assets/sections/mini-product-gfs.en.svg: font below 15px (13.5)",
     "docs/assets/sections/mini-product-gfs.ru.svg: font below 15px (13.5)",
     "docs/assets/sections/mini-product-gms.en.svg: font below 15px (13.5)",
     "docs/assets/sections/mini-product-gms.ru.svg: font below 15px (13.5)",
+    "docs/assets/sections/mini-product-inspira-x.en.svg: font below 15px (13.5)",
+    "docs/assets/sections/mini-product-inspira-x.ru.svg: font below 15px (13.5)",
+    "docs/assets/sections/mini-product-journal.en.svg: font below 15px (13.5)",
+    "docs/assets/sections/mini-product-journal.ru.svg: font below 15px (13.5)",
     "docs/assets/sections/mini-product-kapusta.en.svg: font below 15px (13.5)",
     "docs/assets/sections/mini-product-kapusta.ru.svg: font below 15px (13.5)",
+    "docs/assets/sections/mini-product-media.en.svg: font below 15px (13.5)",
+    "docs/assets/sections/mini-product-media.ru.svg: font below 15px (13.5)",
     "docs/assets/sections/mini-product-uap-study.en.svg: font below 15px (13.5)",
     "docs/assets/sections/mini-product-uap-study.ru.svg: font below 15px (13.5)",
     "docs/assets/sections/mini-repos.en.svg: font below 15px (13.5)",
@@ -214,8 +283,16 @@
     "docs/assets/sections/mini-team.ru.svg: font below 15px (13.5)",
     "docs/assets/sections/mini-tech.en.svg: font below 15px (13.5)",
     "docs/assets/sections/mini-tech.ru.svg: font below 15px (13.5)",
+    "docs/assets/sections/mini-video.en.svg: font below 15px (13.5)",
+    "docs/assets/sections/mini-video.ru.svg: font below 15px (13.5)",
+    "docs/assets/sections/mini-what-asrp-sells.en.svg: font below 15px (13.5)",
+    "docs/assets/sections/mini-what-asrp-sells.ru.svg: font below 15px (13.5)",
     "docs/assets/sections/mini-whitepaper-readme.en.svg: font below 15px (13.5)",
     "docs/assets/sections/mini-whitepaper-readme.ru.svg: font below 15px (13.5)",
+    "docs/assets/sections/open-goods-and-crowdfunding-mobile.en.svg: font below 15px (13.0)",
+    "docs/assets/sections/open-goods-and-crowdfunding-mobile.ru.svg: font below 15px (13.0)",
+    "docs/assets/sections/open-goods-and-crowdfunding.en.svg: font below 15px (13.0)",
+    "docs/assets/sections/open-goods-and-crowdfunding.ru.svg: font below 15px (13.0)",
     "docs/assets/sections/stage-0.en.svg: font below 15px (12.88)",
     "docs/assets/sections/stage-0.ru.svg: font below 15px (12.88)",
     "docs/assets/sections/stage-1.en.svg: font below 15px (12.88)",
@@ -269,6 +346,7 @@
     "docs/assets/sections/story-tech.en.svg: font below 15px (13.020000000000001)",
     "docs/assets/sections/story-tech.ru.svg: font below 15px (13.020000000000001)",
     "docs/assets/sections/strip-page-school.ru.svg: font below 15px (13.6)",
+    "docs/assets/sections/strip-product-art.ru.svg: font below 15px (14.1)",
     "docs/assets/sections/strip-product-biophotonic.ru.svg: font below 15px (14.7)",
     "docs/assets/sections/strip-product-dance-mobile.en.svg: font below 15px (13.020000000000001)",
     "docs/assets/sections/strip-product-dance-mobile.ru.svg: font below 15px (13.020000000000001)",
@@ -4571,6 +4649,42 @@
       "min_font": 13.020000000000001
     },
     {
+      "path": "docs/assets/sections/facts-goods-and-crowdfunding-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 306",
+      "min_font": 13.020000000000001
+    },
+    {
+      "path": "docs/assets/sections/facts-goods-and-crowdfunding-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 306",
+      "min_font": 13.020000000000001
+    },
+    {
+      "path": "docs/assets/sections/facts-goods-and-crowdfunding.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 192",
+      "min_font": 13.020000000000001
+    },
+    {
+      "path": "docs/assets/sections/facts-goods-and-crowdfunding.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 192",
+      "min_font": 13.020000000000001
+    },
+    {
       "path": "docs/assets/sections/facts-history-2026q2-mobile.en.svg",
       "xml_valid": true,
       "png": true,
@@ -4679,6 +4793,42 @@
       "min_font": 14.6
     },
     {
+      "path": "docs/assets/sections/facts-media-and-channels-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 306",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/sections/facts-media-and-channels-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 306",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/sections/facts-media-and-channels.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 164",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/sections/facts-media-and-channels.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 164",
+      "min_font": 14.6
+    },
+    {
       "path": "docs/assets/sections/facts-page-school-mobile.en.svg",
       "xml_valid": true,
       "png": true,
@@ -4707,6 +4857,42 @@
     },
     {
       "path": "docs/assets/sections/facts-page-school.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 192",
+      "min_font": 13.020000000000001
+    },
+    {
+      "path": "docs/assets/sections/facts-product-art-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 306",
+      "min_font": 13.020000000000001
+    },
+    {
+      "path": "docs/assets/sections/facts-product-art-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 306",
+      "min_font": 13.020000000000001
+    },
+    {
+      "path": "docs/assets/sections/facts-product-art.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 192",
+      "min_font": 13.020000000000001
+    },
+    {
+      "path": "docs/assets/sections/facts-product-art.ru.svg",
       "xml_valid": true,
       "png": true,
       "animations": 0,
@@ -4779,6 +4965,42 @@
     },
     {
       "path": "docs/assets/sections/facts-product-body-food.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 192",
+      "min_font": 13.020000000000001
+    },
+    {
+      "path": "docs/assets/sections/facts-product-daat-crystal-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 306",
+      "min_font": 13.020000000000001
+    },
+    {
+      "path": "docs/assets/sections/facts-product-daat-crystal-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 306",
+      "min_font": 13.020000000000001
+    },
+    {
+      "path": "docs/assets/sections/facts-product-daat-crystal.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 192",
+      "min_font": 13.020000000000001
+    },
+    {
+      "path": "docs/assets/sections/facts-product-daat-crystal.ru.svg",
       "xml_valid": true,
       "png": true,
       "animations": 0,
@@ -4931,6 +5153,42 @@
       "min_font": 13.020000000000001
     },
     {
+      "path": "docs/assets/sections/facts-product-fashion-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 306",
+      "min_font": 13.020000000000001
+    },
+    {
+      "path": "docs/assets/sections/facts-product-fashion-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 306",
+      "min_font": 13.020000000000001
+    },
+    {
+      "path": "docs/assets/sections/facts-product-fashion.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 192",
+      "min_font": 13.020000000000001
+    },
+    {
+      "path": "docs/assets/sections/facts-product-fashion.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 192",
+      "min_font": 13.020000000000001
+    },
+    {
       "path": "docs/assets/sections/facts-product-fbhfs-mobile.en.svg",
       "xml_valid": true,
       "png": true,
@@ -5039,6 +5297,78 @@
       "min_font": 13.020000000000001
     },
     {
+      "path": "docs/assets/sections/facts-product-inspira-x-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 306",
+      "min_font": 13.020000000000001
+    },
+    {
+      "path": "docs/assets/sections/facts-product-inspira-x-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 306",
+      "min_font": 13.020000000000001
+    },
+    {
+      "path": "docs/assets/sections/facts-product-inspira-x.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 192",
+      "min_font": 13.020000000000001
+    },
+    {
+      "path": "docs/assets/sections/facts-product-inspira-x.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 192",
+      "min_font": 13.020000000000001
+    },
+    {
+      "path": "docs/assets/sections/facts-product-journal-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 306",
+      "min_font": 13.020000000000001
+    },
+    {
+      "path": "docs/assets/sections/facts-product-journal-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 306",
+      "min_font": 13.020000000000001
+    },
+    {
+      "path": "docs/assets/sections/facts-product-journal.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 192",
+      "min_font": 13.020000000000001
+    },
+    {
+      "path": "docs/assets/sections/facts-product-journal.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 192",
+      "min_font": 13.020000000000001
+    },
+    {
       "path": "docs/assets/sections/facts-product-kapusta-mobile.en.svg",
       "xml_valid": true,
       "png": true,
@@ -5067,6 +5397,42 @@
     },
     {
       "path": "docs/assets/sections/facts-product-kapusta.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 192",
+      "min_font": 13.020000000000001
+    },
+    {
+      "path": "docs/assets/sections/facts-product-media-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 306",
+      "min_font": 13.020000000000001
+    },
+    {
+      "path": "docs/assets/sections/facts-product-media-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 306",
+      "min_font": 13.020000000000001
+    },
+    {
+      "path": "docs/assets/sections/facts-product-media.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 192",
+      "min_font": 13.020000000000001
+    },
+    {
+      "path": "docs/assets/sections/facts-product-media.ru.svg",
       "xml_valid": true,
       "png": true,
       "animations": 0,
@@ -5289,6 +5655,78 @@
       "human_review": "PENDING",
       "viewBox": "0 0 766 164",
       "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/sections/facts-video-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 240",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/sections/facts-video-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 240",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/sections/facts-video.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 164",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/sections/facts-video.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 164",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/sections/facts-what-asrp-sells-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 306",
+      "min_font": 13.020000000000001
+    },
+    {
+      "path": "docs/assets/sections/facts-what-asrp-sells-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 306",
+      "min_font": 13.020000000000001
+    },
+    {
+      "path": "docs/assets/sections/facts-what-asrp-sells.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 192",
+      "min_font": 13.020000000000001
+    },
+    {
+      "path": "docs/assets/sections/facts-what-asrp-sells.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 192",
+      "min_font": 13.020000000000001
     },
     {
       "path": "docs/assets/sections/facts-whitepaper-readme-mobile.en.svg",
@@ -5759,6 +6197,42 @@
       "min_font": 16.0
     },
     {
+      "path": "docs/assets/sections/go-goods-and-crowdfunding-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 104",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/sections/go-goods-and-crowdfunding-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 104",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/sections/go-goods-and-crowdfunding.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 112",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/sections/go-goods-and-crowdfunding.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 112",
+      "min_font": 16.0
+    },
+    {
       "path": "docs/assets/sections/go-history-2026q2-mobile.en.svg",
       "xml_valid": true,
       "png": true,
@@ -5867,6 +6341,78 @@
       "min_font": 16.0
     },
     {
+      "path": "docs/assets/sections/go-media-and-channels-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 104",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/sections/go-media-and-channels-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 104",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/sections/go-media-and-channels.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 112",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/sections/go-media-and-channels.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 112",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/sections/go-product-art-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 104",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/sections/go-product-art-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 104",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/sections/go-product-art.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 112",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/sections/go-product-art.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 112",
+      "min_font": 16.0
+    },
+    {
       "path": "docs/assets/sections/go-product-biophotonic-mobile.en.svg",
       "xml_valid": true,
       "png": true,
@@ -5931,6 +6477,42 @@
     },
     {
       "path": "docs/assets/sections/go-product-body-food.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 112",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/sections/go-product-daat-crystal-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 104",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/sections/go-product-daat-crystal-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 104",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/sections/go-product-daat-crystal.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 112",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/sections/go-product-daat-crystal.ru.svg",
       "xml_valid": true,
       "png": true,
       "animations": 0,
@@ -6083,6 +6665,42 @@
       "min_font": 16.0
     },
     {
+      "path": "docs/assets/sections/go-product-fashion-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 104",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/sections/go-product-fashion-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 104",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/sections/go-product-fashion.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 112",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/sections/go-product-fashion.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 112",
+      "min_font": 16.0
+    },
+    {
       "path": "docs/assets/sections/go-product-fbhfs-mobile.en.svg",
       "xml_valid": true,
       "png": true,
@@ -6147,6 +6765,78 @@
     },
     {
       "path": "docs/assets/sections/go-product-gfs.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 112",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/sections/go-product-inspira-x-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 104",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/sections/go-product-inspira-x-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 104",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/sections/go-product-inspira-x.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 112",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/sections/go-product-inspira-x.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 112",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/sections/go-product-journal-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 104",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/sections/go-product-journal-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 104",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/sections/go-product-journal.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 112",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/sections/go-product-journal.ru.svg",
       "xml_valid": true,
       "png": true,
       "animations": 0,
@@ -6371,6 +7061,42 @@
       "min_font": 16.0
     },
     {
+      "path": "docs/assets/sections/go-video-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 104",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/sections/go-video-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 104",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/sections/go-video.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 112",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/sections/go-video.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 112",
+      "min_font": 16.0
+    },
+    {
       "path": "docs/assets/sections/go-whitepaper-readme-mobile.en.svg",
       "xml_valid": true,
       "png": true,
@@ -6533,6 +7259,24 @@
       "min_font": 11.5
     },
     {
+      "path": "docs/assets/sections/here-goods-and-crowdfunding.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 148 96",
+      "min_font": 11.5
+    },
+    {
+      "path": "docs/assets/sections/here-goods-and-crowdfunding.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 148 96",
+      "min_font": 11.5
+    },
+    {
       "path": "docs/assets/sections/here-history-2026q2.en.svg",
       "xml_valid": true,
       "png": true,
@@ -6579,6 +7323,24 @@
     },
     {
       "path": "docs/assets/sections/here-legal-entities.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 148 96",
+      "min_font": 11.5
+    },
+    {
+      "path": "docs/assets/sections/here-media-and-channels.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 148 96",
+      "min_font": 11.5
+    },
+    {
+      "path": "docs/assets/sections/here-media-and-channels.ru.svg",
       "xml_valid": true,
       "png": true,
       "animations": 0,
@@ -6641,6 +7403,24 @@
       "min_font": 11.5
     },
     {
+      "path": "docs/assets/sections/here-product-art.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 148 96",
+      "min_font": 11.5
+    },
+    {
+      "path": "docs/assets/sections/here-product-art.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 148 96",
+      "min_font": 11.5
+    },
+    {
       "path": "docs/assets/sections/here-product-biophotonic.en.svg",
       "xml_valid": true,
       "png": true,
@@ -6669,6 +7449,24 @@
     },
     {
       "path": "docs/assets/sections/here-product-body-food.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 148 96",
+      "min_font": 11.5
+    },
+    {
+      "path": "docs/assets/sections/here-product-daat-crystal.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 148 96",
+      "min_font": 11.5
+    },
+    {
+      "path": "docs/assets/sections/here-product-daat-crystal.ru.svg",
       "xml_valid": true,
       "png": true,
       "animations": 0,
@@ -6749,6 +7547,24 @@
       "min_font": 11.5
     },
     {
+      "path": "docs/assets/sections/here-product-fashion.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 148 96",
+      "min_font": 11.5
+    },
+    {
+      "path": "docs/assets/sections/here-product-fashion.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 148 96",
+      "min_font": 11.5
+    },
+    {
       "path": "docs/assets/sections/here-product-fbhfs.en.svg",
       "xml_valid": true,
       "png": true,
@@ -6803,6 +7619,42 @@
       "min_font": 11.5
     },
     {
+      "path": "docs/assets/sections/here-product-inspira-x.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 148 96",
+      "min_font": 11.5
+    },
+    {
+      "path": "docs/assets/sections/here-product-inspira-x.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 148 96",
+      "min_font": 11.5
+    },
+    {
+      "path": "docs/assets/sections/here-product-journal.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 148 96",
+      "min_font": 11.5
+    },
+    {
+      "path": "docs/assets/sections/here-product-journal.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 148 96",
+      "min_font": 11.5
+    },
+    {
       "path": "docs/assets/sections/here-product-kapusta.en.svg",
       "xml_valid": true,
       "png": true,
@@ -6813,6 +7665,24 @@
     },
     {
       "path": "docs/assets/sections/here-product-kapusta.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 148 96",
+      "min_font": 11.5
+    },
+    {
+      "path": "docs/assets/sections/here-product-media.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 148 96",
+      "min_font": 11.5
+    },
+    {
+      "path": "docs/assets/sections/here-product-media.ru.svg",
       "xml_valid": true,
       "png": true,
       "animations": 0,
@@ -7001,6 +7871,42 @@
       "min_font": 11.5
     },
     {
+      "path": "docs/assets/sections/here-video.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 148 96",
+      "min_font": 11.5
+    },
+    {
+      "path": "docs/assets/sections/here-video.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 148 96",
+      "min_font": 11.5
+    },
+    {
+      "path": "docs/assets/sections/here-what-asrp-sells.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 148 96",
+      "min_font": 11.5
+    },
+    {
+      "path": "docs/assets/sections/here-what-asrp-sells.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 148 96",
+      "min_font": 11.5
+    },
+    {
       "path": "docs/assets/sections/here-whitepaper-readme.en.svg",
       "xml_valid": true,
       "png": true,
@@ -7017,6 +7923,15 @@
       "human_review": "PENDING",
       "viewBox": "0 0 148 96",
       "min_font": 11.5
+    },
+    {
+      "path": "docs/assets/sections/in-art-art.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
     },
     {
       "path": "docs/assets/sections/in-art-gms-92.svg",
@@ -7109,6 +8024,33 @@
       "min_font": null
     },
     {
+      "path": "docs/assets/sections/in-box-art-116.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 218",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-box-art-140.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 262",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-box-art.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
       "path": "docs/assets/sections/in-box-gms.svg",
       "xml_valid": true,
       "png": true,
@@ -7137,6 +8079,33 @@
     },
     {
       "path": "docs/assets/sections/in-box-school.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-brush-art-140.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 262",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-brush-art-92.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 172",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-brush-art.svg",
       "xml_valid": true,
       "png": true,
       "animations": 0,
@@ -7199,6 +8168,15 @@
       "min_font": null
     },
     {
+      "path": "docs/assets/sections/in-bulb-media.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
       "path": "docs/assets/sections/in-bulb-research-116.svg",
       "xml_valid": true,
       "png": true,
@@ -7209,6 +8187,24 @@
     },
     {
       "path": "docs/assets/sections/in-bulb-research.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-cap-art-92.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 172",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-cap-art.svg",
       "xml_valid": true,
       "png": true,
       "animations": 0,
@@ -7244,6 +8240,24 @@
       "min_font": null
     },
     {
+      "path": "docs/assets/sections/in-cart-art-116.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 218",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-cart-art.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
       "path": "docs/assets/sections/in-cart-company.svg",
       "xml_valid": true,
       "png": true,
@@ -7263,6 +8277,15 @@
     },
     {
       "path": "docs/assets/sections/in-cart-gms.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-cart-media.svg",
       "xml_valid": true,
       "png": true,
       "animations": 0,
@@ -7298,6 +8321,15 @@
       "min_font": null
     },
     {
+      "path": "docs/assets/sections/in-chart-art-92.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 172",
+      "min_font": null
+    },
+    {
       "path": "docs/assets/sections/in-chart-company-164.svg",
       "xml_valid": true,
       "png": true,
@@ -7308,6 +8340,15 @@
     },
     {
       "path": "docs/assets/sections/in-chart-gms.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-chart-media.svg",
       "xml_valid": true,
       "png": true,
       "animations": 0,
@@ -7334,7 +8375,34 @@
       "min_font": null
     },
     {
+      "path": "docs/assets/sections/in-chat-art-140.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 262",
+      "min_font": null
+    },
+    {
       "path": "docs/assets/sections/in-chat-gms.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-chat-media-116.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 218",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-chat-media.svg",
       "xml_valid": true,
       "png": true,
       "animations": 0,
@@ -7361,6 +8429,15 @@
       "min_font": null
     },
     {
+      "path": "docs/assets/sections/in-check-art.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
       "path": "docs/assets/sections/in-check-company.svg",
       "xml_valid": true,
       "png": true,
@@ -7371,6 +8448,15 @@
     },
     {
       "path": "docs/assets/sections/in-check-gms.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-check-media.svg",
       "xml_valid": true,
       "png": true,
       "animations": 0,
@@ -7442,12 +8528,48 @@
       "min_font": null
     },
     {
+      "path": "docs/assets/sections/in-clock-art.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
       "path": "docs/assets/sections/in-clock-company.svg",
       "xml_valid": true,
       "png": true,
       "animations": 0,
       "human_review": "PENDING",
       "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-clock-media-116.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 218",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-clock-media.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-code-art-140.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 262",
       "min_font": null
     },
     {
@@ -7461,6 +8583,15 @@
     },
     {
       "path": "docs/assets/sections/in-code-gms.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-code-media.svg",
       "xml_valid": true,
       "png": true,
       "animations": 0,
@@ -7484,6 +8615,24 @@
       "animations": 0,
       "human_review": "PENDING",
       "viewBox": "0 0 120 172",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-coin-art-92.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 172",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-coin-art.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
       "min_font": null
     },
     {
@@ -7523,6 +8672,24 @@
       "min_font": null
     },
     {
+      "path": "docs/assets/sections/in-coin-media-92.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 172",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-coin-media.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
       "path": "docs/assets/sections/in-coin-research-116.svg",
       "xml_valid": true,
       "png": true,
@@ -7551,6 +8718,42 @@
     },
     {
       "path": "docs/assets/sections/in-coin-school.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-daat-art-116.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 218",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-daat-art-140.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 262",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-daat-art-92.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 172",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-daat-art.svg",
       "xml_valid": true,
       "png": true,
       "animations": 0,
@@ -7613,6 +8816,15 @@
       "min_font": null
     },
     {
+      "path": "docs/assets/sections/in-dance-art.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
       "path": "docs/assets/sections/in-dance-gms.svg",
       "xml_valid": true,
       "png": true,
@@ -7628,6 +8840,15 @@
       "animations": 0,
       "human_review": "PENDING",
       "viewBox": "0 0 120 172",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-doc2-art.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
       "min_font": null
     },
     {
@@ -7703,6 +8924,15 @@
       "min_font": null
     },
     {
+      "path": "docs/assets/sections/in-drop-art-140.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 262",
+      "min_font": null
+    },
+    {
       "path": "docs/assets/sections/in-drop-gms.svg",
       "xml_valid": true,
       "png": true,
@@ -7775,6 +9005,24 @@
       "min_font": null
     },
     {
+      "path": "docs/assets/sections/in-exchange-art-92.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 172",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-exchange-art.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
       "path": "docs/assets/sections/in-exchange-gms-92.svg",
       "xml_valid": true,
       "png": true,
@@ -7793,6 +9041,15 @@
       "min_font": null
     },
     {
+      "path": "docs/assets/sections/in-exchange-media.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
       "path": "docs/assets/sections/in-exchange-research.svg",
       "xml_valid": true,
       "png": true,
@@ -7803,6 +9060,42 @@
     },
     {
       "path": "docs/assets/sections/in-exchange-school.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-eye-art.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-eye-media-140.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 262",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-eye-media-164.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 308",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-eye-media.svg",
       "xml_valid": true,
       "png": true,
       "animations": 0,
@@ -7830,6 +9123,24 @@
     },
     {
       "path": "docs/assets/sections/in-eye-school.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-fashion-art-140.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 262",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-fashion-art.svg",
       "xml_valid": true,
       "png": true,
       "animations": 0,
@@ -7874,6 +9185,15 @@
       "min_font": null
     },
     {
+      "path": "docs/assets/sections/in-flag-media.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
       "path": "docs/assets/sections/in-flag-research.svg",
       "xml_valid": true,
       "png": true,
@@ -7884,6 +9204,15 @@
     },
     {
       "path": "docs/assets/sections/in-flag-school.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-flask-art.svg",
       "xml_valid": true,
       "png": true,
       "animations": 0,
@@ -7920,6 +9249,15 @@
     },
     {
       "path": "docs/assets/sections/in-flask-company.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-flask-media.svg",
       "xml_valid": true,
       "png": true,
       "animations": 0,
@@ -7979,6 +9317,24 @@
       "animations": 0,
       "human_review": "PENDING",
       "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-gear-media-116.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 218",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-gear-media-92.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 172",
       "min_font": null
     },
     {
@@ -8081,6 +9437,15 @@
       "min_font": null
     },
     {
+      "path": "docs/assets/sections/in-globe-media.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
       "path": "docs/assets/sections/in-globe-research.svg",
       "xml_valid": true,
       "png": true,
@@ -8091,6 +9456,15 @@
     },
     {
       "path": "docs/assets/sections/in-globe-school.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-gms-art.svg",
       "xml_valid": true,
       "png": true,
       "animations": 0,
@@ -8198,6 +9572,15 @@
       "min_font": null
     },
     {
+      "path": "docs/assets/sections/in-heart-media.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
       "path": "docs/assets/sections/in-heart-research-92.svg",
       "xml_valid": true,
       "png": true,
@@ -8208,6 +9591,24 @@
     },
     {
       "path": "docs/assets/sections/in-heart-school.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-in-art-116.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 218",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-in-art.svg",
       "xml_valid": true,
       "png": true,
       "animations": 0,
@@ -8240,6 +9641,42 @@
       "animations": 0,
       "human_review": "PENDING",
       "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-inspira-art-140.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 262",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-inspira-art-92.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 172",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-inspira-art.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-inspira-media-92.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 172",
       "min_font": null
     },
     {
@@ -8297,12 +9734,39 @@
       "min_font": null
     },
     {
+      "path": "docs/assets/sections/in-kapusta-media.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
       "path": "docs/assets/sections/in-kapusta-research-92.svg",
       "xml_valid": true,
       "png": true,
       "animations": 0,
       "human_review": "PENDING",
       "viewBox": "0 0 120 172",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-key-art-92.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 172",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-key-art.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
       "min_font": null
     },
     {
@@ -8325,6 +9789,24 @@
     },
     {
       "path": "docs/assets/sections/in-key-gms.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-key-media-92.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 172",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-key-media.svg",
       "xml_valid": true,
       "png": true,
       "animations": 0,
@@ -8360,6 +9842,15 @@
       "min_font": null
     },
     {
+      "path": "docs/assets/sections/in-leaf-art-140.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 262",
+      "min_font": null
+    },
+    {
       "path": "docs/assets/sections/in-leaf-school-92.svg",
       "xml_valid": true,
       "png": true,
@@ -8379,6 +9870,15 @@
     },
     {
       "path": "docs/assets/sections/in-link-gms.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-link-media.svg",
       "xml_valid": true,
       "png": true,
       "animations": 0,
@@ -8459,6 +9959,15 @@
       "min_font": null
     },
     {
+      "path": "docs/assets/sections/in-map-art.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
       "path": "docs/assets/sections/in-map-company.svg",
       "xml_valid": true,
       "png": true,
@@ -8469,6 +9978,33 @@
     },
     {
       "path": "docs/assets/sections/in-map-gms.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-map-media-116.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 218",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-map-media-140.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 262",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-map-media.svg",
       "xml_valid": true,
       "png": true,
       "animations": 0,
@@ -8540,12 +10076,48 @@
       "min_font": null
     },
     {
+      "path": "docs/assets/sections/in-media-media.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
       "path": "docs/assets/sections/in-media-school-92.svg",
       "xml_valid": true,
       "png": true,
       "animations": 0,
       "human_review": "PENDING",
       "viewBox": "0 0 120 172",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-moon-art-140.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 262",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-moon-art-92.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 172",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-moon-art.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
       "min_font": null
     },
     {
@@ -8559,6 +10131,15 @@
     },
     {
       "path": "docs/assets/sections/in-moon-gms.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-moon-media.svg",
       "xml_valid": true,
       "png": true,
       "animations": 0,
@@ -8612,6 +10193,15 @@
       "min_font": null
     },
     {
+      "path": "docs/assets/sections/in-out-art.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
       "path": "docs/assets/sections/in-out-gms.svg",
       "xml_valid": true,
       "png": true,
@@ -8627,6 +10217,15 @@
       "animations": 0,
       "human_review": "PENDING",
       "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-page-art-92.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 172",
       "min_font": null
     },
     {
@@ -8657,6 +10256,24 @@
       "min_font": null
     },
     {
+      "path": "docs/assets/sections/in-page-media-116.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 218",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-page-media.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
       "path": "docs/assets/sections/in-page-research-92.svg",
       "xml_valid": true,
       "png": true,
@@ -8672,6 +10289,15 @@
       "animations": 0,
       "human_review": "PENDING",
       "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-pencil-art-92.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 172",
       "min_font": null
     },
     {
@@ -8694,6 +10320,15 @@
     },
     {
       "path": "docs/assets/sections/in-pencil-gms.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-pencil-media.svg",
       "xml_valid": true,
       "png": true,
       "animations": 0,
@@ -8738,6 +10373,15 @@
       "min_font": null
     },
     {
+      "path": "docs/assets/sections/in-person-art.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
       "path": "docs/assets/sections/in-person-company.svg",
       "xml_valid": true,
       "png": true,
@@ -8753,6 +10397,15 @@
       "animations": 0,
       "human_review": "PENDING",
       "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-person-media-140.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 262",
       "min_font": null
     },
     {
@@ -8792,6 +10445,24 @@
       "min_font": null
     },
     {
+      "path": "docs/assets/sections/in-plasma-media-92.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 172",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-plasma-media.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
       "path": "docs/assets/sections/in-plasma-research-140.svg",
       "xml_valid": true,
       "png": true,
@@ -8810,7 +10481,61 @@
       "min_font": null
     },
     {
+      "path": "docs/assets/sections/in-plate-art-140.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 262",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-plate-art-164.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 308",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-plate-art-92.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 172",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-plate-art.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
       "path": "docs/assets/sections/in-plate-company.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-play-media-140.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 262",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-play-media.svg",
       "xml_valid": true,
       "png": true,
       "animations": 0,
@@ -8834,6 +10559,24 @@
       "animations": 0,
       "human_review": "PENDING",
       "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-question-media-116.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 218",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-question-media-140.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 262",
       "min_font": null
     },
     {
@@ -8900,6 +10643,15 @@
       "min_font": null
     },
     {
+      "path": "docs/assets/sections/in-rings-art.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
       "path": "docs/assets/sections/in-rings-company.svg",
       "xml_valid": true,
       "png": true,
@@ -8910,6 +10662,24 @@
     },
     {
       "path": "docs/assets/sections/in-rings-gms.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-rings-media-116.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 218",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-rings-media.svg",
       "xml_valid": true,
       "png": true,
       "animations": 0,
@@ -8945,7 +10715,43 @@
       "min_font": null
     },
     {
+      "path": "docs/assets/sections/in-rocket-art.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
       "path": "docs/assets/sections/in-science-company.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-science-media-92.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 172",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-science-media.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-seal-art.svg",
       "xml_valid": true,
       "png": true,
       "animations": 0,
@@ -8981,6 +10787,15 @@
       "min_font": null
     },
     {
+      "path": "docs/assets/sections/in-seal-media.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
       "path": "docs/assets/sections/in-seal-research-116.svg",
       "xml_valid": true,
       "png": true,
@@ -9008,6 +10823,33 @@
       "min_font": null
     },
     {
+      "path": "docs/assets/sections/in-shelf-art-164.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 308",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-shelf-art-92.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 172",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-shelf-media.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
       "path": "docs/assets/sections/in-shelf-research-92.svg",
       "xml_valid": true,
       "png": true,
@@ -9026,12 +10868,57 @@
       "min_font": null
     },
     {
+      "path": "docs/assets/sections/in-star-art-116.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 218",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-star-art-140.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 262",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-star-art-92.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 172",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-star-art.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
       "path": "docs/assets/sections/in-star-gms.svg",
       "xml_valid": true,
       "png": true,
       "animations": 0,
       "human_review": "PENDING",
       "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-star-media-92.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 172",
       "min_font": null
     },
     {
@@ -9107,6 +10994,24 @@
       "min_font": null
     },
     {
+      "path": "docs/assets/sections/in-wave-art-140.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 262",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-wave-art.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
       "path": "docs/assets/sections/in-wave-company.svg",
       "xml_valid": true,
       "png": true,
@@ -9162,6 +11067,33 @@
     },
     {
       "path": "docs/assets/sections/in-wheel-gms.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-wheel-media.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-wrench-art-92.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 172",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-wrench-art.svg",
       "xml_valid": true,
       "png": true,
       "animations": 0,
@@ -9350,6 +11282,24 @@
       "min_font": 13.5
     },
     {
+      "path": "docs/assets/sections/mini-goods-and-crowdfunding.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 148 96",
+      "min_font": 13.5
+    },
+    {
+      "path": "docs/assets/sections/mini-goods-and-crowdfunding.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 148 96",
+      "min_font": 13.5
+    },
+    {
       "path": "docs/assets/sections/mini-history-2026q2.en.svg",
       "xml_valid": true,
       "png": true,
@@ -9396,6 +11346,24 @@
     },
     {
       "path": "docs/assets/sections/mini-legal-entities.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 148 96",
+      "min_font": 13.5
+    },
+    {
+      "path": "docs/assets/sections/mini-media-and-channels.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 148 96",
+      "min_font": 13.5
+    },
+    {
+      "path": "docs/assets/sections/mini-media-and-channels.ru.svg",
       "xml_valid": true,
       "png": true,
       "animations": 0,
@@ -9458,6 +11426,24 @@
       "min_font": 13.5
     },
     {
+      "path": "docs/assets/sections/mini-product-art.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 148 96",
+      "min_font": 13.5
+    },
+    {
+      "path": "docs/assets/sections/mini-product-art.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 148 96",
+      "min_font": 13.5
+    },
+    {
       "path": "docs/assets/sections/mini-product-biophotonic.en.svg",
       "xml_valid": true,
       "png": true,
@@ -9486,6 +11472,24 @@
     },
     {
       "path": "docs/assets/sections/mini-product-body-food.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 148 96",
+      "min_font": 13.5
+    },
+    {
+      "path": "docs/assets/sections/mini-product-daat-crystal.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 148 96",
+      "min_font": 13.5
+    },
+    {
+      "path": "docs/assets/sections/mini-product-daat-crystal.ru.svg",
       "xml_valid": true,
       "png": true,
       "animations": 0,
@@ -9566,6 +11570,24 @@
       "min_font": 13.5
     },
     {
+      "path": "docs/assets/sections/mini-product-fashion.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 148 96",
+      "min_font": 13.5
+    },
+    {
+      "path": "docs/assets/sections/mini-product-fashion.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 148 96",
+      "min_font": 13.5
+    },
+    {
       "path": "docs/assets/sections/mini-product-fbhfs.en.svg",
       "xml_valid": true,
       "png": true,
@@ -9620,6 +11642,42 @@
       "min_font": 13.5
     },
     {
+      "path": "docs/assets/sections/mini-product-inspira-x.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 148 96",
+      "min_font": 13.5
+    },
+    {
+      "path": "docs/assets/sections/mini-product-inspira-x.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 148 96",
+      "min_font": 13.5
+    },
+    {
+      "path": "docs/assets/sections/mini-product-journal.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 148 96",
+      "min_font": 13.5
+    },
+    {
+      "path": "docs/assets/sections/mini-product-journal.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 148 96",
+      "min_font": 13.5
+    },
+    {
       "path": "docs/assets/sections/mini-product-kapusta.en.svg",
       "xml_valid": true,
       "png": true,
@@ -9630,6 +11688,24 @@
     },
     {
       "path": "docs/assets/sections/mini-product-kapusta.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 148 96",
+      "min_font": 13.5
+    },
+    {
+      "path": "docs/assets/sections/mini-product-media.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 148 96",
+      "min_font": 13.5
+    },
+    {
+      "path": "docs/assets/sections/mini-product-media.ru.svg",
       "xml_valid": true,
       "png": true,
       "animations": 0,
@@ -9810,6 +11886,42 @@
     },
     {
       "path": "docs/assets/sections/mini-tech.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 148 96",
+      "min_font": 13.5
+    },
+    {
+      "path": "docs/assets/sections/mini-video.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 148 96",
+      "min_font": 13.5
+    },
+    {
+      "path": "docs/assets/sections/mini-video.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 148 96",
+      "min_font": 13.5
+    },
+    {
+      "path": "docs/assets/sections/mini-what-asrp-sells.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 148 96",
+      "min_font": 13.5
+    },
+    {
+      "path": "docs/assets/sections/mini-what-asrp-sells.ru.svg",
       "xml_valid": true,
       "png": true,
       "animations": 0,
@@ -10088,6 +12200,42 @@
       "min_font": 20.0
     },
     {
+      "path": "docs/assets/sections/open-goods-and-crowdfunding-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 318",
+      "min_font": 13.0
+    },
+    {
+      "path": "docs/assets/sections/open-goods-and-crowdfunding-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 318",
+      "min_font": 13.0
+    },
+    {
+      "path": "docs/assets/sections/open-goods-and-crowdfunding.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 262",
+      "min_font": 13.0
+    },
+    {
+      "path": "docs/assets/sections/open-goods-and-crowdfunding.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 262",
+      "min_font": 13.0
+    },
+    {
       "path": "docs/assets/sections/open-history-2026q2-mobile.en.svg",
       "xml_valid": true,
       "png": true,
@@ -10194,6 +12342,42 @@
       "human_review": "PENDING",
       "viewBox": "0 0 766 262",
       "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/sections/open-media-and-channels-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 318",
+      "min_font": 18.0
+    },
+    {
+      "path": "docs/assets/sections/open-media-and-channels-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 318",
+      "min_font": 18.0
+    },
+    {
+      "path": "docs/assets/sections/open-media-and-channels.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 262",
+      "min_font": 20.0
+    },
+    {
+      "path": "docs/assets/sections/open-media-and-channels.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 262",
+      "min_font": 20.0
     },
     {
       "path": "docs/assets/sections/open-media-mobile.en.svg",
@@ -10304,6 +12488,42 @@
       "min_font": 20.0
     },
     {
+      "path": "docs/assets/sections/open-product-art-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 318",
+      "min_font": 18.0
+    },
+    {
+      "path": "docs/assets/sections/open-product-art-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 318",
+      "min_font": 18.0
+    },
+    {
+      "path": "docs/assets/sections/open-product-art.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 262",
+      "min_font": 18.5
+    },
+    {
+      "path": "docs/assets/sections/open-product-art.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 262",
+      "min_font": 17.1
+    },
+    {
       "path": "docs/assets/sections/open-product-biophotonic-mobile.en.svg",
       "xml_valid": true,
       "png": true,
@@ -10374,6 +12594,42 @@
       "human_review": "PENDING",
       "viewBox": "0 0 766 262",
       "min_font": 20.0
+    },
+    {
+      "path": "docs/assets/sections/open-product-daat-crystal-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 318",
+      "min_font": 18.0
+    },
+    {
+      "path": "docs/assets/sections/open-product-daat-crystal-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 318",
+      "min_font": 18.0
+    },
+    {
+      "path": "docs/assets/sections/open-product-daat-crystal.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 262",
+      "min_font": 18.0
+    },
+    {
+      "path": "docs/assets/sections/open-product-daat-crystal.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 262",
+      "min_font": 18.0
     },
     {
       "path": "docs/assets/sections/open-product-dance-mobile.en.svg",
@@ -10520,6 +12776,42 @@
       "min_font": 17.0
     },
     {
+      "path": "docs/assets/sections/open-product-fashion-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 318",
+      "min_font": 18.0
+    },
+    {
+      "path": "docs/assets/sections/open-product-fashion-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 318",
+      "min_font": 18.0
+    },
+    {
+      "path": "docs/assets/sections/open-product-fashion.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 262",
+      "min_font": 20.0
+    },
+    {
+      "path": "docs/assets/sections/open-product-fashion.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 262",
+      "min_font": 19.4
+    },
+    {
       "path": "docs/assets/sections/open-product-fbhfs-mobile.en.svg",
       "xml_valid": true,
       "png": true,
@@ -10628,6 +12920,78 @@
       "min_font": 15.0
     },
     {
+      "path": "docs/assets/sections/open-product-inspira-x-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 318",
+      "min_font": 18.0
+    },
+    {
+      "path": "docs/assets/sections/open-product-inspira-x-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 318",
+      "min_font": 18.0
+    },
+    {
+      "path": "docs/assets/sections/open-product-inspira-x.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 262",
+      "min_font": 20.0
+    },
+    {
+      "path": "docs/assets/sections/open-product-inspira-x.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 262",
+      "min_font": 20.0
+    },
+    {
+      "path": "docs/assets/sections/open-product-journal-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 318",
+      "min_font": 17.0
+    },
+    {
+      "path": "docs/assets/sections/open-product-journal-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 318",
+      "min_font": 17.0
+    },
+    {
+      "path": "docs/assets/sections/open-product-journal.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 262",
+      "min_font": 17.0
+    },
+    {
+      "path": "docs/assets/sections/open-product-journal.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 262",
+      "min_font": 17.0
+    },
+    {
       "path": "docs/assets/sections/open-product-kapusta-mobile.en.svg",
       "xml_valid": true,
       "png": true,
@@ -10662,6 +13026,42 @@
       "human_review": "PENDING",
       "viewBox": "0 0 766 262",
       "min_font": 19.5
+    },
+    {
+      "path": "docs/assets/sections/open-product-media-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 318",
+      "min_font": 18.0
+    },
+    {
+      "path": "docs/assets/sections/open-product-media-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 318",
+      "min_font": 18.0
+    },
+    {
+      "path": "docs/assets/sections/open-product-media.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 262",
+      "min_font": 20.0
+    },
+    {
+      "path": "docs/assets/sections/open-product-media.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 262",
+      "min_font": 20.0
     },
     {
       "path": "docs/assets/sections/open-product-uap-study-mobile.en.svg",
@@ -11016,6 +13416,78 @@
     },
     {
       "path": "docs/assets/sections/open-tech.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 262",
+      "min_font": 20.0
+    },
+    {
+      "path": "docs/assets/sections/open-video-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 318",
+      "min_font": 18.0
+    },
+    {
+      "path": "docs/assets/sections/open-video-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 318",
+      "min_font": 18.0
+    },
+    {
+      "path": "docs/assets/sections/open-video.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 262",
+      "min_font": 20.0
+    },
+    {
+      "path": "docs/assets/sections/open-video.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 262",
+      "min_font": 20.0
+    },
+    {
+      "path": "docs/assets/sections/open-what-asrp-sells-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 318",
+      "min_font": 18.0
+    },
+    {
+      "path": "docs/assets/sections/open-what-asrp-sells-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 318",
+      "min_font": 18.0
+    },
+    {
+      "path": "docs/assets/sections/open-what-asrp-sells.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 262",
+      "min_font": 20.0
+    },
+    {
+      "path": "docs/assets/sections/open-what-asrp-sells.ru.svg",
       "xml_valid": true,
       "png": true,
       "animations": 0,
@@ -11742,6 +14214,42 @@
       "human_review": "PENDING",
       "viewBox": "0 0 766 138",
       "min_font": 13.6
+    },
+    {
+      "path": "docs/assets/sections/strip-product-art-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 412",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/sections/strip-product-art-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 412",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/sections/strip-product-art.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 138",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/sections/strip-product-art.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 138",
+      "min_font": 14.1
     },
     {
       "path": "docs/assets/sections/strip-product-biophotonic-mobile.en.svg",

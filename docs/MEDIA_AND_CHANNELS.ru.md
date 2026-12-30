@@ -1,21 +1,23 @@
 **[English](MEDIA_AND_CHANNELS.md) | Русский**
 
-[Экосистема ASRP](../README.ru.md) → [Медиа](sections/MEDIA_AND_JOURNAL.ru.md) → **Медиа и каналы**
-
-<!-- section-nav:start -->
-В этом разделе: [ASRP.media](PRODUCT_MEDIA.ru.md) · [ASRP.science: исследования, журнал](PRODUCT_JOURNAL.ru.md) · **Каналы и пресса** · [Фильм (готовится)](VIDEO.ru.md)
-
-<!-- section-nav:end -->
-
-<div align="center">
+[Экосистема ASRP](../README.ru.md) → [Медиа](sections/MEDIA_AND_JOURNAL.ru.md) → **Медиа-стратегия и каналы дистрибуции**
 
 # Экосистема ASRP — Медиа-стратегия и каналы дистрибуции
 
-</div>
+<!-- section-nav:start -->
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-media-and-channels-mobile.ru.svg"><img src="assets/sections/open-media-and-channels.ru.svg" width="100%" alt="Стеклянная призма. В неё входит научная статья, а выходят четыре цветных луча: статья, пост, картинка и видео."></picture>
+
+*Стеклянная призма. В неё входит научная статья, а выходят четыре цветных луча: статья, пост, картинка и видео.*
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/facts-media-and-channels-mobile.ru.svg"><img src="assets/sections/facts-media-and-channels.ru.svg" width="100%" alt="Главное. 16 каналов: ссылки проверены; 6 014 человек: TikTok, июнь 2026; 27 тыс.: просмотров на YouTube; 5 каналов YouTube: лекции, искусство, мода"></picture>
+
+**На этой странице:** [Частотная лестница контента](#частотная-лестница-контента) · [Медиа-стратегия — единый контент-завод](#медиа-стратегия--единый-контент-завод) · [Каналы дистрибуции](#каналы-дистрибуции) · [Упоминания в прессе](#упоминания-в-прессе) · [Статус подтверждений](#статус-подтверждений) · [Куда дальше](#куда-дальше)
+
+<!-- section-nav:end -->
 
 > Статусы и цифры на этой странице приведены на 2 квартал 2026, если не указана другая дата, и даны со слов проекта; независимо они не перепроверялись. Строки с датой 29 декабря 2026 обновлены в этот день; строки без даты по-прежнему описывают 2 квартал 2026.
-
----
 
 ## Частотная лестница контента
 
@@ -36,8 +38,6 @@
 - YouTube даёт глубину + монетизацию.
 - Короткие форматы дают масштаб.
 - Бот + школа конвертируют внимание в деньги.<!-- /claim:med-ladder-concept -->
-
----
 
 ## Медиа-стратегия — единый контент-завод
 
@@ -144,19 +144,27 @@ DOHOO (автоматический фан-аут)
 
 Конвейер намеренно tool-agnostic — нужны три класса инструментов; конкретный вендор в каждом слоте можно менять без перестройки архитектуры.
 
-- **AI-производство**<br>*Функция:* Текстовый промпт → полный сценарий + поиск футажа + моушн-графика + закадровый голос + SFX + таймлайн с монтажом через чат<br>*Референсный пример:* **Vidrush** — генерация документального видео по одному промпту
-- **Мультиплатформенный паблишер**<br>*Функция:* 1 исходный ассет → ≈11 точек дистрибуции под конкретные платформы (фан-аут видеокласса + текстового класса)<br>*Референсный пример:* **DOHOO** — кросс-платформенный автопостинг с веткой Video-to-Text → ChatGPT → адаптация текста под каждую платформу
-- **Автоматизация SEO-открытия**<br>*Функция:* Таблица ключевых слов → почасовая AI-генерация контента → изображение + заголовок + хэштеги → автопостинг на параллельные доски → накапливающийся трафик<br>*Референсный пример:* **Автоматизация Pinterest** (<!-- claim:med-pinterest -->почасовой cron, 3 доски параллельно, разгон ≈15 дней до первого измеримого трафика из США<!-- /claim:med-pinterest -->)
+<img align="left" width="64" src="assets/sections/in-gear-media-116.svg" alt=""> **AI-производство**<br>*Функция:* Текстовый промпт → полный сценарий + поиск футажа + моушн-графика + закадровый голос + SFX + таймлайн с монтажом через чат<br>*Референсный пример:* **Vidrush** — генерация документального видео по одному промпту<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-rings-media-116.svg" alt=""> **Мультиплатформенный паблишер**<br>*Функция:* 1 исходный ассет → ≈11 точек дистрибуции под конкретные платформы (фан-аут видеокласса + текстового класса)<br>*Референсный пример:* **DOHOO** — кросс-платформенный автопостинг с веткой Video-to-Text → ChatGPT → адаптация текста под каждую платформу<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-map-media-140.svg" alt=""> **Автоматизация SEO-открытия**<br>*Функция:* Таблица ключевых слов → почасовая AI-генерация контента → изображение + заголовок + хэштеги → автопостинг на параллельные доски → накапливающийся трафик<br>*Референсный пример:* **Автоматизация Pinterest** (<!-- claim:med-pinterest -->почасовой cron, 3 доски параллельно, разгон ≈15 дней до первого измеримого трафика из США<!-- /claim:med-pinterest -->)<br clear="left">
 
 ### Таксономия каналов
 
-- **Короткое видео**<br>*Платформы:* TikTok, YouTube Shorts, Instagram Reels, VK Clips<br>*Назначение:* Массовое открытие + алгоритмическая виральность<br>*По-проектное разделение:* `@asrp.tech`, `@asrp.media`, `@asrp.science`, `@asrp.art`, `@arcanum12th`, `@ovseannikova` + запланированные по-проектные запуски (`asrp.drift`, `asrp.fashion`, `kapusta.money`, `inspira-x`, `body_food_system`)
-- **Long-form видео**<br>*Платформы:* YouTube, VK Video<br>*Назначение:* Глубокий контент + интервью + лекции<br>*По-проектное разделение:* `@ASRPtech`, `@ASRPart`, `@ASRPmedia`, `@ASRPfashion`, `@Arcanum12th`
-- **Изображения / визуал**<br>*Платформы:* Instagram, Pinterest, Matador, Facebook<br>*Назначение:* Визуальная айдентика + якоря для visual-search · Pinterest дополнительно работает как отдельный SEO-движок — см. [«Классы инструментов автоматизации»](#классы-инструментов-автоматизации)<br>*По-проектное разделение:* по-проектные Instagram + доски Pinterest для `asrp.art`, `asrp.fashion`; Matador для превью проектов
-- **Long-form текст**<br>*Платформы:* Medium, ASRP.science, Facebook Notes<br>*Назначение:* Позиционирование + SEO + thought leadership<br>*По-проектное разделение:* публикации Medium по каждому проекту; ASRP.science для журнальных статей
-- **Анонсы / сообщество**<br>*Платформы:* Telegram, X (Twitter), VK<br>*Назначение:* Вещание + обратная связь<br>*По-проектное разделение:* `@ASRPtech` — главный Telegram + каналы отдельных проектов + технический `@electronics_MD`
-- **B2B / BD**<br>*Платформы:* LinkedIn<br>*Назначение:* Prime-подрядчики, академия, инвесторы<br>*По-проектное разделение:* **Две компании на LinkedIn** + группы по проектам (`ASRP.art`, `ASRP.science`, …) — статистически один из самых результативных источников продвижения ASRP
-- **AI-SEO (зарождающийся)**<br>*Платформы:* ChatGPT, Perplexity, Gemini, Claude<br>*Назначение:* LLM-ответы ссылаются на ASRP по профильным запросам<br>*По-проектное разделение:* По-проектный контент, проиндексированный по всему вебу; LLM-открытие идёт вслед за классическим SEO + академическими препринтами
+<img align="left" width="64" src="assets/sections/in-play-media-140.svg" alt=""> **Короткое видео**<br>*Платформы:* TikTok, YouTube Shorts, Instagram Reels, VK Clips<br>*Назначение:* Массовое открытие + алгоритмическая виральность<br>*По-проектное разделение:* `@asrp.tech`, `@asrp.media`, `@asrp.science`, `@asrp.art`, `@arcanum12th`, `@ovseannikova` + запланированные по-проектные запуски (`asrp.drift`, `asrp.fashion`, `kapusta.money`, `inspira-x`, `body_food_system`)<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-clock-media-116.svg" alt=""> **Long-form видео**<br>*Платформы:* YouTube, VK Video<br>*Назначение:* Глубокий контент + интервью + лекции<br>*По-проектное разделение:* `@ASRPtech`, `@ASRPart`, `@ASRPmedia`, `@ASRPfashion`, `@Arcanum12th`<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-eye-media-164.svg" alt=""> **Изображения / визуал**<br>*Платформы:* Instagram, Pinterest, Matador, Facebook<br>*Назначение:* Визуальная айдентика + якоря для visual-search · Pinterest дополнительно работает как отдельный SEO-движок — см. [«Классы инструментов автоматизации»](#классы-инструментов-автоматизации)<br>*По-проектное разделение:* по-проектные Instagram + доски Pinterest для `asrp.art`, `asrp.fashion`; Matador для превью проектов<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-page-media-116.svg" alt=""> **Long-form текст**<br>*Платформы:* Medium, ASRP.science, Facebook Notes<br>*Назначение:* Позиционирование + SEO + thought leadership<br>*По-проектное разделение:* публикации Medium по каждому проекту; ASRP.science для журнальных статей<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-chat-media-116.svg" alt=""> **Анонсы / сообщество**<br>*Платформы:* Telegram, X (Twitter), VK<br>*Назначение:* Вещание + обратная связь<br>*По-проектное разделение:* `@ASRPtech` — главный Telegram + каналы отдельных проектов + технический `@electronics_MD`<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-person-media-140.svg" alt=""> **B2B / BD**<br>*Платформы:* LinkedIn<br>*Назначение:* Prime-подрядчики, академия, инвесторы<br>*По-проектное разделение:* **Две компании на LinkedIn** + группы по проектам (`ASRP.art`, `ASRP.science`, …) — статистически один из самых результативных источников продвижения ASRP<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-question-media-140.svg" alt=""> **AI-SEO (зарождающийся)**<br>*Платформы:* ChatGPT, Perplexity, Gemini, Claude<br>*Назначение:* LLM-ответы ссылаются на ASRP по профильным запросам<br>*По-проектное разделение:* По-проектный контент, проиндексированный по всему вебу; LLM-открытие идёт вслед за классическим SEO + академическими препринтами<br clear="left">
 
 ### Конвенция именования доменов
 
@@ -165,8 +173,6 @@ DOHOO (автоматический фан-аут)
 ### Почему LinkedIn — отдельно
 
 LinkedIn — **самый результативный отдельный канал**<!-- /claim:med-linkedin-yield --> в стеке ASRP по трём причинам: (1) аудитория сама себя идентифицирует по роли и организации, что делает таргетинг prime-подрядчик/академия/инвестор прямолинейным; (2) каждый опубликованный кейс по умолчанию попадает к ЛПР — <!-- claim:med-linkedin-contacts -->именно так открылись контакты с Cortical Labs, NSWC IHD и Stanford (контакты, не партнёрства)<!-- /claim:med-linkedin-contacts --> (см. раздел [Динамика аутрича](OUTREACH.ru.md)); (3) платформа поощряет экспертный long-form контент, что совпадает с исследовательским профилем ASRP. ASRP держит **две компании на LinkedIn** плюс **группы по проектам** (`ASRP.art`, `ASRP.science`, и т.д.) — каждая работает как отдельная discovery-поверхность для своего сегмента.
-
----
 
 ## Каналы дистрибуции
 
@@ -197,51 +203,82 @@ LinkedIn — **самый результативный отдельный кан
 
 > **Пробелы.** Матрица выше — **публичная выборка**, не полный инвентарь. <!-- claim:med-gaps-not-launched -->По-проектные TikTok / YouTube-каналы для `asrp.drift`, `asrp.exchange`, `asrp.fashion` (только TikTok), `kapusta.money`, `body_food_system`, `inspira-x` ещё не запущены.<!-- /claim:med-gaps-not-launched --> Платформы, которых пока нет в публичной матрице, но которые входят в Медиа-стратегию: **Pinterest** (визуальное открытие для `asrp.art`, `asrp.fashion`), **Medium** (long-form по проектам), **Matador** (visual/story-driven), **VK** (русскоязычная аудитория по всем проектам), **LinkedIn-группы по проектам** (`ASRP.art`, `ASRP.science`, и т.д. под 2 компаниями). Запуск — вместе с контентной кампанией GMS.
 
----
-
 ## Упоминания в прессе
 
 **Темы, освещённые во внешней прессе.**<!-- /claim:s-med-press-external --> Полный список — на [/ru/about](https://asrp.tech/ru/about) в блоке «О нас говорят».
 
-| # | Тема |
-|---|---|
-| 1 | <!-- claim:s-med-press-dream-economy -->«Экономика сновидений — как сны влияют на мировые рынки»<!-- /claim:s-med-press-dream-economy --> |
-| 2 | «Синхронизация биоритмов мозга — попасть в общий сон?» |
-| 3 | «Товары и услуги на рынке осознанных снов» |
-| 4 | <!-- claim:s-med-press-pet-project -->«От пет-проекта к настоящему исследованию»<!-- /claim:s-med-press-pet-project --> |
-| 5 | «4 технологии будущего, которые изменят мир» |
-| 6 | «Сон и код — как яркие сны вдохновляют программистов» |
-| 7 | «Биржа — виды площадок и как на них зарабатывать» (экспертный коммент по ASRP.exchange) |
+<sub>Тема</sub>
+
+<img align="left" width="64" src="assets/sections/in-moon-media.svg" alt=""> 1. **<!-- claim:s-med-press-dream-economy -->«Экономика сновидений — как сны влияют на мировые рынки»<!-- /claim:s-med-press-dream-economy -->**<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-rings-media.svg" alt=""> 2. **«Синхронизация биоритмов мозга — попасть в общий сон?»**<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-cart-media.svg" alt=""> 3. **«Товары и услуги на рынке осознанных снов»**<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-flask-media.svg" alt=""> 4. **<!-- claim:s-med-press-pet-project -->«От пет-проекта к настоящему исследованию»<!-- /claim:s-med-press-pet-project -->**<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-bulb-media.svg" alt=""> 5. **«4 технологии будущего, которые изменят мир»**<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-code-media.svg" alt=""> 6. **«Сон и код — как яркие сны вдохновляют программистов»**<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-exchange-media.svg" alt=""> 7. **«Биржа — виды площадок и как на них зарабатывать» (экспертный коммент по ASRP.exchange)**<br clear="left">
 
 > ⚠️ Русская и английская версии этого места в исходнике расходятся.
-
----
 
 ## Статус подтверждений
 
 Проверено 17 ноября 2026. **ПРОВЕРЕНО** — подтверждено автоматическим запросом или файлом в этом репозитории; **ЗАЯВЛЕНО** — утверждение самого проекта с публичной ссылкой, по которой может пройти читатель, повторно не проверялось; **НЕ ПРОВЕРЕНО** — публичного подтверждения в этом репозитории нет.
 
-- **ПРОВЕРЕНО** · Перечисленные каналы TikTok, YouTube, Telegram, Facebook, X и Instagram существуют<br>*Подтверждение:* <!-- claim:med-channels-exist -->Все 16 URL каналов (6 TikTok, 5 YouTube, 2 Telegram, Facebook, X, Instagram) ответили 200 17.11.2026<!-- /claim:med-channels-exist --> (превью Instagram закрыто входом; ResearchGate ответил 403, блокировка ботов)
-- **ЗАЯВЛЕНО** · Охват TikTok: 6 014 / 325 / 20 / 12 подписчиков и 51,4 тыс. / 2 499 / 353 / 34 лайков<br>*Подтверждение:* Ссылки на каналы в списке; цифры на 2 квартал 2026, повторно не измерялись
-- **ЗАЯВЛЕНО** · YouTube @ASRPtech: 447 подписчиков, 22 видео, 27 тыс. просмотров, с января 2018<br>*Подтверждение:* youtube.com/@ASRPtech ответил 200; цифры на 2 квартал 2026, повторно не измерялись; дата начала не проверялась
-- **ЗАЯВЛЕНО** · YouTube @ASRPmedia: 18 подписчиков<br>*Подтверждение:* youtube.com/@ASRPmedia ответил 200; цифра на 2 квартал 2026, повторно не измерялась
-- **НЕ ПРОВЕРЕНО** · Страница компании в LinkedIn «ADVANCED SCIENTIFIC RESEARCH PROJECTS LLC» имеет 50+ подписчиков; ASRP ведёт две страницы компании и групп проектов<br>*Подтверждение:* на странице нет; ссылки на страницу компании в LinkedIn нет
-- **ЗАЯВЛЕНО** · Лаборатория ASRP на ResearchGate существует<br>*Подтверждение:* Ссылка на странице; автоматический запрос получил 403 (блокировка ботов), не проверено
-- **НЕ ПРОВЕРЕНО** · У каждого проекта есть присутствие на каждом доступном канале; контент-фабрика работает как единая система<br>*Подтверждение:* на странице нет; в примечании «Gaps» самой страницы сказано, что часть каналов проектов ещё не запущена
-- **НЕ ПРОВЕРЕНО** · Автоматизация Pinterest работает ежечасно на 3 досках, трафик из США, около 15 дней до первого заметного трафика<br>*Подтверждение:* на странице нет; данных о трафике нет
-- **НЕ ПРОВЕРЕНО** · LLM (ChatGPT, Perplexity, Gemini, Claude) цитируют исследования ASRP на вопросы по их темам<br>*Подтверждение:* на странице нет; снимков ответов нет
-- **НЕ ПРОВЕРЕНО** · LinkedIn — самый результативный канал; контакты с Cortical Labs, NSWC IHD и Stanford начались там<br>*Подтверждение:* на странице нет; данных о результативности нет; контакты описаны в OUTREACH.md, контрагенты не подтверждали
-- **ЗАЯВЛЕНО** · Семь тем освещены во внешних СМИ (раздел «О нас говорят»)<br>*Подтверждение:* Ссылка на asrp.tech/ru/about ответила 200; на странице не названы издание, автор или дата ни для одного пункта
-- **НЕ ПРОВЕРЕНО** · Пресса, пункт 7: «Биржа — виды площадок и как на них зарабатывать»<br>*Подтверждение:* В английской версии строка читается «how it works and how you earn on it» (расхождение EN/RU в исходнике); издание не названо
+<picture><source media="(max-width: 600px)" srcset="assets/sections/proof-key-mobile.ru.svg"><img src="assets/sections/proof-key.ru.svg" width="100%" alt="ПРОВЕРЕНО: есть подтверждение; ЗАЯВЛЕНО: есть публичная ссылка; НЕ ПРОВЕРЕНО: подтверждения здесь нет"></picture>
+
+<img align="left" width="44" src="assets/sections/in-check-proof-170.svg" alt=""> **ПРОВЕРЕНО** · Перечисленные каналы TikTok, YouTube, Telegram, Facebook, X и Instagram существуют<br>*Подтверждение:* <!-- claim:med-channels-exist -->Все 16 URL каналов (6 TikTok, 5 YouTube, 2 Telegram, Facebook, X, Instagram) ответили 200 17.11.2026<!-- /claim:med-channels-exist --> (превью Instagram закрыто входом; ResearchGate ответил 403, блокировка ботов)<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-link-proof-134.svg" alt=""> **ЗАЯВЛЕНО** · Охват TikTok: 6 014 / 325 / 20 / 12 подписчиков и 51,4 тыс. / 2 499 / 353 / 34 лайков<br>*Подтверждение:* Ссылки на каналы в списке; цифры на 2 квартал 2026, повторно не измерялись<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-link-proof-134.svg" alt=""> **ЗАЯВЛЕНО** · YouTube @ASRPtech: 447 подписчиков, 22 видео, 27 тыс. просмотров, с января 2018<br>*Подтверждение:* youtube.com/@ASRPtech ответил 200; цифры на 2 квартал 2026, повторно не измерялись; дата начала не проверялась<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-link-proof-100.svg" alt=""> **ЗАЯВЛЕНО** · YouTube @ASRPmedia: 18 подписчиков<br>*Подтверждение:* youtube.com/@ASRPmedia ответил 200; цифра на 2 квартал 2026, повторно не измерялась<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof-134.svg" alt=""> **НЕ ПРОВЕРЕНО** · Страница компании в LinkedIn «ADVANCED SCIENTIFIC RESEARCH PROJECTS LLC» имеет 50+ подписчиков; ASRP ведёт две страницы компании и групп проектов<br>*Подтверждение:* на странице нет; ссылки на страницу компании в LinkedIn нет<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-link-proof-100.svg" alt=""> **ЗАЯВЛЕНО** · Лаборатория ASRP на ResearchGate существует<br>*Подтверждение:* Ссылка на странице; автоматический запрос получил 403 (блокировка ботов), не проверено<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof-134.svg" alt=""> **НЕ ПРОВЕРЕНО** · У каждого проекта есть присутствие на каждом доступном канале; контент-фабрика работает как единая система<br>*Подтверждение:* на странице нет; в примечании «Gaps» самой страницы сказано, что часть каналов проектов ещё не запущена<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof-100.svg" alt=""> **НЕ ПРОВЕРЕНО** · Автоматизация Pinterest работает ежечасно на 3 досках, трафик из США, около 15 дней до первого заметного трафика<br>*Подтверждение:* на странице нет; данных о трафике нет<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof-100.svg" alt=""> **НЕ ПРОВЕРЕНО** · LLM (ChatGPT, Perplexity, Gemini, Claude) цитируют исследования ASRP на вопросы по их темам<br>*Подтверждение:* на странице нет; снимков ответов нет<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof-134.svg" alt=""> **НЕ ПРОВЕРЕНО** · LinkedIn — самый результативный канал; контакты с Cortical Labs, NSWC IHD и Stanford начались там<br>*Подтверждение:* на странице нет; данных о результативности нет; контакты описаны в OUTREACH.md, контрагенты не подтверждали<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-link-proof-100.svg" alt=""> **ЗАЯВЛЕНО** · Семь тем освещены во внешних СМИ (раздел «О нас говорят»)<br>*Подтверждение:* Ссылка на asrp.tech/ru/about ответила 200; на странице не названы издание, автор или дата ни для одного пункта<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof-134.svg" alt=""> **НЕ ПРОВЕРЕНО** · Пресса, пункт 7: «Биржа — виды площадок и как на них зарабатывать»<br>*Подтверждение:* В английской версии строка читается «how it works and how you earn on it» (расхождение EN/RU в исходнике); издание не названо<br clear="left">
 
 <!-- page-nav:start -->
-<!-- generated by tools/build_nav.py from docs/data/site_map.json; do not edit by hand -->
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+## Куда дальше
+
+Вы увидели, где ASRP ведёт каналы. Дальше: какой фильм сейчас готовится. **[Фильм (готовится) →](VIDEO.ru.md)**
+
+<a href="VIDEO.ru.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/go-video-mobile.ru.svg"><img src="assets/sections/go-video.ru.svg" width="100%" alt="Фильм (готовится)"></picture></a>
+
+**Ещё за этой дверью**
+
+<a href="PRODUCT_MEDIA.ru.md"><img src="assets/sections/mini-product-media.ru.svg" width="148" alt="ASRP.media"></a> <a href="PRODUCT_JOURNAL.ru.md"><img src="assets/sections/mini-product-journal.ru.svg" width="148" alt="ASRP.science: исследования, журнал"></a> <img src="assets/sections/here-media-and-channels.ru.svg" width="148" alt="Каналы и пресса (вы здесь)"> <a href="VIDEO.ru.md"><img src="assets/sections/mini-video.ru.svg" width="148" alt="Фильм (готовится)"></a>
+
+[ASRP.media](PRODUCT_MEDIA.ru.md) · [ASRP.science: исследования, журнал](PRODUCT_JOURNAL.ru.md) · **Каналы и пресса** · [Фильм (готовится)](VIDEO.ru.md)
+
+**Вернуться к двери:** [Медиа](sections/MEDIA_AND_JOURNAL.ru.md)
+
+<a href="sections/MEDIA_AND_JOURNAL.ru.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/gate-media-mobile.ru.svg"><img src="assets/sections/gate-media.ru.svg" width="100%" alt="Медиа"></picture></a>
+
+**Все десять дверей:** [Компания](sections/COMPANY.ru.md) · [Исследования и патенты](sections/RESEARCH.ru.md) · [Медиа](sections/MEDIA_AND_JOURNAL.ru.md) · [Школа](sections/SCHOOL.ru.md) · [Экономика сознания](sections/GMS_AND_GFS.ru.md) · [Искусство, приборы, вещи](sections/ART_AND_GOODS.ru.md) · [Как мы зарабатываем](sections/HOW_ASRP_EARNS.ru.md) · [Партнёрам и меценатам](sections/PARTNERS_AND_PATRONS.ru.md) · [Технологии и ИИ](sections/TECHNOLOGY_AND_AI.ru.md) · [Память и хабы](sections/REPOSITORIES.ru.md)
+
+[Главная страница](../README.ru.md) · [Все страницы](README.ru.md)
 
 ---
-
-[← ASRP.science: исследования и журнал](PRODUCT_JOURNAL.ru.md) · [Медиа](sections/MEDIA_AND_JOURNAL.ru.md) · [Как зарабатывает ASRP: фильм →](VIDEO.ru.md)
-
-[↑ Главная](../README.ru.md) · [ASRP за пять минут](ASRP_IN_FIVE_MINUTES.ru.md) · [Все страницы](README.ru.md)
 
 **Последнее обновление:** 2026-12-30 · [↑ Наверх](#экосистема-asrp--медиа-стратегия-и-каналы-дистрибуции) · [EN](MEDIA_AND_CHANNELS.md) · [RU](MEDIA_AND_CHANNELS.ru.md)
 

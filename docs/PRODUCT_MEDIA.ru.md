@@ -2,20 +2,24 @@
 
 [Экосистема ASRP](../README.ru.md) → [Медиа](sections/MEDIA_AND_JOURNAL.ru.md) → **ASRP.media**
 
+# Экосистема ASRP — ASRP.media
+
 <!-- section-nav:start -->
-В этом разделе: **ASRP.media** · [ASRP.science: исследования, журнал](PRODUCT_JOURNAL.ru.md) · [Каналы и пресса](MEDIA_AND_CHANNELS.ru.md) · [Фильм (готовится)](VIDEO.ru.md)
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+**Стадия:** <img src="assets/sections/stage-0.ru.svg" height="24" align="absmiddle" alt="работает">
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-media-mobile.ru.svg"><img src="assets/sections/open-product-media.ru.svg" width="100%" alt="Микрофон для интервью. Вокруг него четыре темы: сны, технологии, здоровье и наука."></picture>
+
+*Микрофон для интервью. Вокруг него четыре темы: сны, технологии, здоровье и наука.*
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/facts-product-media-mobile.ru.svg"><img src="assets/sections/facts-product-media.ru.svg" width="100%" alt="Главное. Лицензия СМИ: Казахстан, 2024 год (работает); 18 интервью: и 9 статей в каталоге (работает); 20 материалов: об осознанных снах (работает); 29 инструментов: для автора и его ИИ (работает)"></picture>
+
+**На этой странице:** [Место в колесе денег](#место-в-колесе-денег) · [Как СМИ зарабатывает](#как-сми-зарабатывает) · [Что построено сегодня](#что-построено-сегодня) · [Как работают авторы и сотрудники](#как-работают-авторы-и-сотрудники) · [Цифры](#цифры) · [Что осталось сделать](#что-осталось-сделать) · [Что говорить вне ASRP](#что-говорить-вне-asrp) · [Куда дальше](#куда-дальше)
 
 <!-- section-nav:end -->
 
-<div align="center">
-
-# Экосистема ASRP — ASRP.media
-
-</div>
-
 > Статусы и цифры на этой странице приведены на 29 декабря 2026 года. Страница показывает, как СМИ зарабатывает; суммы появятся, когда продажи будут записаны.
-
----
 
 [ASRP.media](https://asrp.media) — собственное СМИ ASRP: интервью и статьи о снах, технологиях, здоровье и науке для широкого читателя. С 2024 года у него есть казахстанская лицензия СМИ.
 
@@ -23,63 +27,85 @@
 
 СМИ знакомит с ASRP тех, кто о ней ещё не слышал. Здесь читатель заводит аккаунт, с которым потом может купить курс, товар или платный материал в любом продукте экосистемы. Путь продажи показан на странице [Как зарабатывает ASRP](MONEY_WHEEL.ru.md), а здесь собраны линии, которые проходят через СМИ.
 
-| Линия | Что происходит | Стадия |
-|---|---|---|
-| Соцсети и видео → СМИ | Посты и видео приводят читателей | работает |
-| Пресса → СМИ | Читателей приводят внешние публикации | работает |
-| СМИ → ASRP ID | Читатель регистрируется один раз для всех продуктов | работает |
-| СМИ → бот школы | Статьи зовут читателя в бот, а бот ведёт на курс | работает |
-| Агенты → СМИ | Редакция из агентов готовит черновики, публикуют люди | работает |
-| ASRP ID → платное чтение → общая оплата | Читатель открывает премиум-статью | построено |
-| СМИ → магазин | Баннер ведёт к товару, доля от продажи идёт СМИ | в разработке |
-| Журнал → СМИ | СМИ пересказывает статью журнала | план |
+<sub>Линия · Что происходит · Стадия</sub>
+
+<img align="left" width="64" src="assets/sections/in-play-media.svg" alt=""> **Соцсети и видео → СМИ**<br>Посты и видео приводят читателей<br>*Стадия:* <img src="assets/sections/stage-0.ru.svg" height="24" align="absmiddle" alt="работает"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-page-media.svg" alt=""> **Пресса → СМИ**<br>Читателей приводят внешние публикации<br>*Стадия:* <img src="assets/sections/stage-0.ru.svg" height="24" align="absmiddle" alt="работает"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-key-media.svg" alt=""> **СМИ → ASRP ID**<br>Читатель регистрируется один раз для всех продуктов<br>*Стадия:* <img src="assets/sections/stage-0.ru.svg" height="24" align="absmiddle" alt="работает"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-chat-media.svg" alt=""> **СМИ → бот школы**<br>Статьи зовут читателя в бот, а бот ведёт на курс<br>*Стадия:* <img src="assets/sections/stage-0.ru.svg" height="24" align="absmiddle" alt="работает"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-pencil-media.svg" alt=""> **Агенты → СМИ**<br>Редакция из агентов готовит черновики, публикуют люди<br>*Стадия:* <img src="assets/sections/stage-0.ru.svg" height="24" align="absmiddle" alt="работает"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-coin-media.svg" alt=""> **ASRP ID → платное чтение → общая оплата**<br>Читатель открывает премиум-статью<br>*Стадия:* <img src="assets/sections/stage-1.ru.svg" height="24" align="absmiddle" alt="построено"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-cart-media.svg" alt=""> **СМИ → магазин**<br>Баннер ведёт к товару, доля от продажи идёт СМИ<br>*Стадия:* <img src="assets/sections/stage-5.ru.svg" height="24" align="absmiddle" alt="в разработке"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-science-media.svg" alt=""> **Журнал → СМИ**<br>СМИ пересказывает статью журнала<br>*Стадия:* <img src="assets/sections/stage-6.ru.svg" height="24" align="absmiddle" alt="план"><br clear="left">
 
 ## Как СМИ зарабатывает
 
-| Механизм | Стадия | Что известно о суммах |
-|---|---|---|
-| Страницы поддержки: читатели поддерживают аккредитованного автора | работает | Пока не записано |
-| Премиум-статьи: платный доступ для читателя | построено | Пока не записано. Действует общее деление: 80 % автору, 20 % платформе |
-| Доля от продаж, пришедших по баннеру | в разработке | Размер доли пока не записан |
-| Оплата подписки на СМИ «Капустой», внутренним балансом пользователя | в разработке | Пока не записано; токен не выпускался |
+<sub>Механизм · Стадия · Что известно о суммах</sub>
+
+<img align="left" width="64" src="assets/sections/in-heart-media.svg" alt=""> **Страницы поддержки: читатели поддерживают аккредитованного автора**<br><img src="assets/sections/stage-0.ru.svg" height="24" align="absmiddle" alt="работает"><br>*Что известно о суммах:* Пока не записано<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-star-media-92.svg" alt=""> **Премиум-статьи: платный доступ для читателя**<br><img src="assets/sections/stage-1.ru.svg" height="24" align="absmiddle" alt="построено"><br>*Что известно о суммах:* Пока не записано. Действует общее деление: 80 % автору, 20 % платформе<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-chart-media.svg" alt=""> **Доля от продаж, пришедших по баннеру**<br><img src="assets/sections/stage-5.ru.svg" height="24" align="absmiddle" alt="в разработке"><br>*Что известно о суммах:* Размер доли пока не записан<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-kapusta-media.svg" alt=""> **Оплата подписки на СМИ «Капустой», внутренним балансом пользователя**<br><img src="assets/sections/stage-5.ru.svg" height="24" align="absmiddle" alt="в разработке"><br>*Что известно о суммах:* Пока не записано; токен не выпускался<br clear="left">
 
 Баннеры на статьях уже работают. Рекламодателей, рекламных ставок и дохода от баннеров в записях пока нет.
 
 ## Что построено сегодня
 
-- Сайт с новостями и интервью: пишут авторы, публикуют редакторы.
-- Платный доступ к премиум-статьям через [общую оплату экосистемы](TECH_BACKBONE.ru.md): построен, открывается по решению владельца.
-- Блок баннеров на статьях. Баннеры приходят с asrp.tech, где хранятся все акции.
-- Связанные материалы: из статьи можно сослаться на публикацию журнала, курс или художественную работу.
-- UTM-метки: сайт запоминает, по какой ссылке пришёл читатель, и сохраняет это при регистрации.
+<img align="left" width="64" src="assets/sections/in-page-media.svg" alt=""> Сайт с новостями и интервью: пишут авторы, публикуют редакторы.<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-coin-media.svg" alt=""> Платный доступ к премиум-статьям через [общую оплату экосистемы](TECH_BACKBONE.ru.md): построен, но ещё не открыт.<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-flag-media.svg" alt=""> Блок баннеров на статьях. Баннеры приходят с asrp.tech, где хранятся все акции.<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-link-media.svg" alt=""> Связанные материалы: из статьи можно сослаться на публикацию журнала, курс или художественную работу.<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-map-media.svg" alt=""> UTM-метки: сайт запоминает, по какой ссылке пришёл читатель, и сохраняет это при регистрации.<br clear="left">
 
 Один путь задокументирован от начала до конца: в 2023 году СМИ выпустило 20 материалов об осознанных сновидениях, часть статей зовёт читателя в бот школы, а курс сейчас продаётся. Сколько читателей прошло этот путь, не записано. Шаги и записи о них собраны на странице [Что уже работает вместе](CHAINS.ru.md).
 
 ## Как работают авторы и сотрудники
 
-- **Веб-панель.** Автор один раз проходит аккредитацию на asrp.tech, затем пишет и отправляет материал на проверку. Публикует редактор. Подробнее: [Хребет](TECH_BACKBONE.ru.md).
-- **Сервер с личным ключом.** Автор может подключить своего ИИ-ассистента по личному ключу. Доступно 29 инструментов: подготовить черновик, отправить его, прочитать замечания, посмотреть статистику. Опубликовать материал ни один из них не может.
-- **Редакция из агентов.** Тридцать агентов из [иерархии агентов](AION_AND_AGENTS.ru.md) готовят черновики. Каждая публикация проходит через двух разных людей.
+<img align="left" width="64" src="assets/sections/in-pencil-media.svg" alt=""> **Веб-панель.**<br>Автор один раз проходит аккредитацию на asrp.tech, затем пишет и отправляет материал на проверку. Публикует редактор. Подробнее: [Хребет](TECH_BACKBONE.ru.md).<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-key-media-92.svg" alt=""> **Сервер с личным ключом.**<br>Автор может подключить своего ИИ-ассистента по личному ключу. Доступно 29 инструментов: подготовить черновик, отправить его, прочитать замечания, посмотреть статистику. Опубликовать материал ни один из них не может.<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-rings-media.svg" alt=""> **Редакция из агентов.**<br>Тридцать агентов из [иерархии агентов](AION_AND_AGENTS.ru.md) готовят черновики. Каждая публикация проходит через двух разных людей.<br clear="left">
 
 ## Цифры
 
-| Показатель | Значение | Дата |
-|---|---|---|
-| Материалы в [открытом каталоге](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents) | 29: 18 интервью, 9 статей, 2 исследовательских материала | 21 декабря 2026 |
-| Крупнейшие темы | осознанные сновидения 10, технологии и ИИ 5, история и философия 4, здоровье и сон 3, UAP 2 | 21 декабря 2026 |
-| YouTube, основной канал ASRP | 447 подписчиков, со слов проекта | 30 июня 2026 |
-| TikTok, основной канал ASRP | 6 014 подписчиков, со слов проекта | 30 июня 2026 |
+<sub>Показатель · Значение · Дата</sub>
+
+<img align="left" width="32" src="assets/sections/in-shelf-media.svg" alt=""> **Материалы в [открытом каталоге](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents)**: 29: 18 интервью, 9 статей, 2 исследовательских материала; 21 декабря 2026<br clear="left">
+
+<img align="left" width="32" src="assets/sections/in-chart-media.svg" alt=""> **Крупнейшие темы**: осознанные сновидения 10, технологии и ИИ 5, история и философия 4, здоровье и сон 3, UAP 2; 21 декабря 2026<br clear="left">
+
+<img align="left" width="32" src="assets/sections/in-play-media.svg" alt=""> **YouTube, основной канал ASRP**: 447 подписчиков, со слов проекта; 30 июня 2026<br clear="left">
+
+<img align="left" width="32" src="assets/sections/in-play-media.svg" alt=""> **TikTok, основной канал ASRP**: 6 014 подписчиков, со слов проекта; 30 июня 2026<br clear="left">
 
 Каналы описаны на странице [Медиа-стратегия и каналы дистрибуции](MEDIA_AND_CHANNELS.ru.md).
 
 ## Что осталось сделать
 
-| Звено | Что есть | Чего не хватает |
-|---|---|---|
-| Журнал → СМИ | Три статьи журнала; ссылки «связанные материалы» построены | Ни одна статья пока не пересказана. Это первая задача для редакции из агентов |
-| Баннер → доля от продажи | Баннеры работают; при регистрации UTM-метка сохраняется за человеком | Автоматическая метка в ссылке баннера и запись метки в заказ |
-| Подписка за «Капусту» | Баланс пользователя есть | Возможность потратить его на подписку |
-| Реклама | Блок баннеров на статьях | Первый рекламодатель в записях и ставка |
+<sub>Звено · Что есть · Чего не хватает</sub>
+
+<img align="left" width="64" src="assets/sections/in-science-media-92.svg" alt=""> **Журнал → СМИ**<br>Три статьи журнала; ссылки «связанные материалы» построены<br>*Чего не хватает:* Ни одна статья пока не пересказана. Это первая задача для редакции из агентов<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-coin-media-92.svg" alt=""> **Баннер → доля от продажи**<br>Баннеры работают; при регистрации UTM-метка сохраняется за человеком<br>*Чего не хватает:* Автоматическая метка в ссылке баннера и запись метки в заказ<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-kapusta-media.svg" alt=""> **Подписка за «Капусту»**<br>Баланс пользователя есть<br>*Чего не хватает:* Возможность потратить его на подписку<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-chat-media.svg" alt=""> **Реклама**<br>Блок баннеров на статьях<br>*Чего не хватает:* Первый рекламодатель в записях и ставка<br clear="left">
 
 ## Что говорить вне ASRP
 
@@ -89,13 +115,29 @@
 - Агенты готовят черновики, публикуют люди.
 
 <!-- page-nav:start -->
-<!-- generated by tools/build_nav.py from docs/data/site_map.json; do not edit by hand -->
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+## Куда дальше
+
+Вы узнали, как ASRP рассказывает о науке широкому читателю. Дальше: где выходят сами научные статьи. **[ASRP.science: исследования, журнал →](PRODUCT_JOURNAL.ru.md)**
+
+<a href="PRODUCT_JOURNAL.ru.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/go-product-journal-mobile.ru.svg"><img src="assets/sections/go-product-journal.ru.svg" width="100%" alt="ASRP.science: исследования, журнал"></picture></a>
+
+**Ещё за этой дверью**
+
+<img src="assets/sections/here-product-media.ru.svg" width="148" alt="ASRP.media (вы здесь)"> <a href="PRODUCT_JOURNAL.ru.md"><img src="assets/sections/mini-product-journal.ru.svg" width="148" alt="ASRP.science: исследования, журнал"></a> <a href="MEDIA_AND_CHANNELS.ru.md"><img src="assets/sections/mini-media-and-channels.ru.svg" width="148" alt="Каналы и пресса"></a> <a href="VIDEO.ru.md"><img src="assets/sections/mini-video.ru.svg" width="148" alt="Фильм (готовится)"></a>
+
+**ASRP.media** · [ASRP.science: исследования, журнал](PRODUCT_JOURNAL.ru.md) · [Каналы и пресса](MEDIA_AND_CHANNELS.ru.md) · [Фильм (готовится)](VIDEO.ru.md)
+
+**Вернуться к двери:** [Медиа](sections/MEDIA_AND_JOURNAL.ru.md)
+
+<a href="sections/MEDIA_AND_JOURNAL.ru.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/gate-media-mobile.ru.svg"><img src="assets/sections/gate-media.ru.svg" width="100%" alt="Медиа"></picture></a>
+
+**Все десять дверей:** [Компания](sections/COMPANY.ru.md) · [Исследования и патенты](sections/RESEARCH.ru.md) · [Медиа](sections/MEDIA_AND_JOURNAL.ru.md) · [Школа](sections/SCHOOL.ru.md) · [Экономика сознания](sections/GMS_AND_GFS.ru.md) · [Искусство, приборы, вещи](sections/ART_AND_GOODS.ru.md) · [Как мы зарабатываем](sections/HOW_ASRP_EARNS.ru.md) · [Партнёрам и меценатам](sections/PARTNERS_AND_PATRONS.ru.md) · [Технологии и ИИ](sections/TECHNOLOGY_AND_AI.ru.md) · [Память и хабы](sections/REPOSITORIES.ru.md)
+
+[Главная страница](../README.ru.md) · [Все страницы](README.ru.md)
 
 ---
-
-[Медиа](sections/MEDIA_AND_JOURNAL.ru.md) · [ASRP.science: исследования и журнал →](PRODUCT_JOURNAL.ru.md)
-
-[↑ Главная](../README.ru.md) · [ASRP за пять минут](ASRP_IN_FIVE_MINUTES.ru.md) · [Все страницы](README.ru.md)
 
 **Последнее обновление:** 2026-12-30 · [↑ Наверх](#экосистема-asrp--asrpmedia) · [EN](PRODUCT_MEDIA.md) · [RU](PRODUCT_MEDIA.ru.md)
 

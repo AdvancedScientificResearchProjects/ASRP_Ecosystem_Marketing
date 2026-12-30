@@ -2,20 +2,24 @@
 
 [Экосистема ASRP](../README.ru.md) → [Искусство, приборы, вещи](sections/ART_AND_GOODS.ru.md) → **ASRP.art**
 
+# Экосистема ASRP — ASRP.art
+
 <!-- section-nav:start -->
-В этом разделе: [Всё, что в продаже и в планах](WHAT_ASRP_SELLS.ru.md) · **ASRP.art** · [Товары и даты запуска](GOODS_AND_CROWDFUNDING.ru.md) · [Кристалл DAAT](PRODUCT_DAAT_CRYSTAL.ru.md) · [Inspira-X](PRODUCT_INSPIRA_X.ru.md) · [ASRP.fashion](PRODUCT_FASHION.ru.md)
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+**Стадия:** <img src="assets/sections/stage-1.ru.svg" height="24" align="absmiddle" alt="построено">
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-art-mobile.ru.svg"><img src="assets/sections/open-product-art.ru.svg" width="100%" alt="Картина под тремя лампами. Рядом её паспорт, внизу три отметки: столько экспертов проверяют документы."></picture>
+
+*Картина под тремя лампами. Рядом её паспорт, внизу три отметки: столько экспертов проверяют документы.*
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/facts-product-art-mobile.ru.svg"><img src="assets/sections/facts-product-art.ru.svg" width="100%" alt="Главное. 80 %: цены получает автор (построено); Три эксперта: судят независимо (построено); Сертификат: с QR-кодом (построено); 49 инструментов: для автора и его ИИ (построено)"></picture>
+
+**На этой странице:** [Путь продажи](#путь-продажи) · [Как площадка будет зарабатывать](#как-площадка-будет-зарабатывать) · [Что построено сегодня](#что-построено-сегодня) · [Место в Global Mental System](#место-в-global-mental-system) · [Как работают авторы и сотрудники](#как-работают-авторы-и-сотрудники) · [Цифры](#цифры) · [Что осталось сделать](#что-осталось-сделать) · [Что говорить вне ASRP](#что-говорить-вне-asrp) · [Куда дальше](#куда-дальше)
 
 <!-- section-nav:end -->
 
-<div align="center">
-
-# Экосистема ASRP — ASRP.art
-
-</div>
-
 > Статусы и цифры на этой странице приведены на 29 декабря 2026 года. Данных о продажах в архиве нет, поэтому единственная денежная цифра здесь — постоянная доля платформы, 20 %.
-
----
 
 **Замысел.** То, что человек приносит из особого состояния сознания, например картина из осознанного сна, должно иметь ценность: автор решает: оставить себе, продать или дать лицензию. Таков план ASRP.
 
@@ -26,25 +30,33 @@
 
 ASRP.art — точка продажи: сюда человек с ASRP ID приходит купить работу. Путь продажи показан на странице [Как зарабатывает ASRP](MONEY_WHEEL.ru.md), а дорога эксперта по шагам — на странице [От курса до товара и роли](PRODUCT_LINES.ru.md#от-ученика-до-эксперта-asrpart).
 
-| Линия | Что происходит · стадия |
-|---|---|
-| ASRP ID → ASRP.art | Покупатель открывает страницу работы<br>*Стадия:* построено |
-| ASRP.art → общая оплата | Покупатель платит за работу<br>*Стадия:* построено |
-| Общая оплата → автор | 80 % получает автор<br>*Стадия:* построено |
-| Общая оплата → платформа | 20 % получает платформа<br>*Стадия:* построено |
+<sub>Линия · Что происходит · стадия</sub>
+
+<img align="left" width="64" src="assets/sections/in-eye-art.svg" alt=""> **ASRP ID → ASRP.art**<br>Покупатель открывает страницу работы<br>*Стадия:* <img src="assets/sections/stage-1.ru.svg" height="24" align="absmiddle" alt="построено"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-coin-art.svg" alt=""> **ASRP.art → общая оплата**<br>Покупатель платит за работу<br>*Стадия:* <img src="assets/sections/stage-1.ru.svg" height="24" align="absmiddle" alt="построено"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-person-art.svg" alt=""> **Общая оплата → автор**<br>80 % получает автор<br>*Стадия:* <img src="assets/sections/stage-1.ru.svg" height="24" align="absmiddle" alt="построено"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-art-art.svg" alt=""> **Общая оплата → платформа**<br>20 % получает платформа<br>*Стадия:* <img src="assets/sections/stage-1.ru.svg" height="24" align="absmiddle" alt="построено"><br clear="left">
 
 ## Как площадка будет зарабатывать
 
-| Механизм | Стадия · что известно о суммах |
-|---|---|
-| Комиссия с продажи работы | построено<br>*Что известно о суммах:* 20 % цены; удерживается из выплаты автору, к цене для покупателя не прибавляется |
-| Платный сертификат о реакции зрителей (SPR, о нём ниже) | план<br>*Что известно о суммах:* Не установлено |
-| Комиссия с работ, выставленных на [ASRP.exchange](PRODUCT_EXCHANGE.ru.md) | план<br>*Что известно о суммах:* Не установлено |
-| Номерные принты с паспортом, оригиналы и картины на заказ | в разработке<br>*Что известно о суммах:* Цены ещё не назначены; запуск намечен на 2 марта 2027, см. [Товары и краудфандинг](GOODS_AND_CROWDFUNDING.ru.md) |
+<sub>Механизм · Стадия · что известно о суммах</sub>
+
+<img align="left" width="64" src="assets/sections/in-coin-art-92.svg" alt=""> **Комиссия с продажи работы**<br><img src="assets/sections/stage-1.ru.svg" height="24" align="absmiddle" alt="построено"><br>*Что известно о суммах:* 20 % цены; удерживается из выплаты автору, к цене для покупателя не прибавляется<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-seal-art.svg" alt=""> **Платный сертификат о реакции зрителей (SPR, о нём ниже)**<br><img src="assets/sections/stage-6.ru.svg" height="24" align="absmiddle" alt="план"><br>*Что известно о суммах:* Не установлено<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-exchange-art.svg" alt=""> **Комиссия с работ, выставленных на [ASRP.exchange](PRODUCT_EXCHANGE.ru.md)**<br><img src="assets/sections/stage-6.ru.svg" height="24" align="absmiddle" alt="план"><br>*Что известно о суммах:* Не установлено<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-brush-art-92.svg" alt=""> **Номерные принты с паспортом, оригиналы и картины на заказ**<br><img src="assets/sections/stage-5.ru.svg" height="24" align="absmiddle" alt="в разработке"><br>*Что известно о суммах:* Цены ещё не назначены; запуск намечен на 2 марта 2027, см. [Товары и краудфандинг](GOODS_AND_CROWDFUNDING.ru.md)<br clear="left">
 
 ## Что построено сегодня
 
-Весь путь работы построен. Оплата открывается по решению владельца, поэтому о продажах говорим «построено», а не «работает»:
+<picture><source media="(max-width: 600px)" srcset="assets/sections/strip-product-art-mobile.ru.svg"><img src="assets/sections/strip-product-art.ru.svg" width="100%" alt="Шесть шагов работы от паспорта до выплаты: 1. Паспорт, от автора; 2. Оценка, три эксперта; 3. Сертификат, с QR-кодом; 4. Продажа, работа в каталоге; 5. Оплата, 20 % платформе; 6. Выплата, её проверяют"></picture>
+
+Весь путь работы построен. Оплата ещё не открыта, поэтому о продажах говорим «построено», а не «работает»:
 
 1. Автор подаёт работу вместе с паспортом.
 2. Три эксперта пишут заключения отдельно и не видят заключений друг друга. Решает большинство.
@@ -59,12 +71,15 @@ ASRP.art — точка продажи: сюда человек с ASRP ID пр�
 
 В планах экосистемы есть роль сертифицированного оператора: это выпускник [школы](SCHOOL.ru.md#кем-становится-выпускник), который сертифицирует кристаллы за долю от продажи. Из того, что уже построено, ближе всего к ней экспертная оценка на ASRP.art.
 
-| Часть | На ASRP.art · У сертифицированного оператора |
-|---|---|
-| Кто оценивает | Три эксперта, не видящие заключений друг друга: построено<br>*У сертифицированного оператора:* Выпускник школы: план |
-| Подтверждение для покупателя | Сертификат с QR-кодом: построено<br>*У сертифицированного оператора:* Программа сертификации кристаллов: план |
-| Связь со школой | В заявке эксперта указывают номер документа школы: построено<br>*У сертифицированного оператора:* Аккредитация и диплом после курса: работает; его серийный номер: план |
-| Оплата того, кто оценивает | Оплата экспертам: план<br>*У сертифицированного оператора:* Доля от продажи: план |
+<sub>Часть · На ASRP.art · У сертифицированного оператора</sub>
+
+<img align="left" width="64" src="assets/sections/in-eye-art.svg" alt=""> **Кто оценивает**<br>Три эксперта, не видящие заключений друг друга: построено<br>*У сертифицированного оператора:* Выпускник школы: план<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-seal-art.svg" alt=""> **Подтверждение для покупателя**<br>Сертификат с QR-кодом: построено<br>*У сертифицированного оператора:* Программа сертификации кристаллов: план<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-cap-art-92.svg" alt=""> **Связь со школой**<br>В заявке эксперта указывают номер документа школы: построено<br>*У сертифицированного оператора:* Аккредитация и диплом после курса: работает; его серийный номер: план<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-coin-art.svg" alt=""> **Оплата того, кто оценивает**<br>Оплата экспертам: план<br>*У сертифицированного оператора:* Доля от продажи: план<br clear="left">
 
 Серийный номер на дипломе школы продвинет сразу оба пути.
 
@@ -74,41 +89,55 @@ ASRP.art — точка продажи: сюда человек с ASRP ID пр�
 
 Внутри [GMS](PRODUCT_GMS.ru.md) идея идёт дальше, и у каждого шага своя стадия:
 
-| Шаг | Что происходит · стадия |
-|---|---|
-| **Художник учится удерживать состояние** | курс «Осознанные сновидения» может служить подготовкой для художников, которые работают со снами<br>*Стадия:* курс: работает |
-| **Работу создают и оценивают** | паспорт, три независимых заключения, сертификат<br>*Стадия:* построено |
-| **Измеряют реакцию** | SPR (Sensing Platform of Reactions) должна записывать, как зрители реагируют на работу, и добавлять это в её паспорт<br>*Стадия:* план |
-| **Работа входит в сеть** | GMS хранит запись о работе и о правах автора<br>*Стадия:* план |
-| **Работу предлагают на [ASRP.exchange](PRODUCT_EXCHANGE.ru.md)** | сертифицированное искусство стоит там рядом со снами, прогнозами и раскладами Таро<br>*Стадия:* план |
+<sub>Шаг · Что происходит · стадия</sub>
+
+<img align="left" width="64" src="assets/sections/in-cap-art-92.svg" alt=""> **Художник учится удерживать состояние**<br>курс «Осознанные сновидения» может служить подготовкой для художников, которые работают со снами<br>*Стадия:* курс: <img src="assets/sections/stage-0.ru.svg" height="24" align="absmiddle" alt="работает"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-brush-art.svg" alt=""> **Работу создают и оценивают**<br>паспорт, три независимых заключения, сертификат<br>*Стадия:* <img src="assets/sections/stage-1.ru.svg" height="24" align="absmiddle" alt="построено"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-chart-art-92.svg" alt=""> **Измеряют реакцию**<br>SPR (Sensing Platform of Reactions) должна записывать, как зрители реагируют на работу, и добавлять это в её паспорт<br>*Стадия:* <img src="assets/sections/stage-6.ru.svg" height="24" align="absmiddle" alt="план"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-gms-art.svg" alt=""> **Работа входит в сеть**<br>GMS хранит запись о работе и о правах автора<br>*Стадия:* <img src="assets/sections/stage-6.ru.svg" height="24" align="absmiddle" alt="план"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-exchange-art-92.svg" alt=""> **Работу предлагают на [ASRP.exchange](PRODUCT_EXCHANGE.ru.md)**<br>сертифицированное искусство стоит там рядом со снами, прогнозами и раскладами Таро<br>*Стадия:* <img src="assets/sections/stage-6.ru.svg" height="24" align="absmiddle" alt="план"><br clear="left">
 
 Сегодня эксперты проверяют соблюдение правил и документы. О состоянии, в котором создана работа, они не судят, а у SPR результатов пока нет.
 
 ## Как работают авторы и сотрудники
 
-- **Веб-панель.** Авторы подают работы, эксперты пишут заключения, сотрудники выставляют работы и записывают выплаты. Аккредитацию автор проходит один раз на asrp.tech. Серийные номера дипломов для экспертов в планах (см. [Хребет](TECH_BACKBONE.ru.md) и [школу](SCHOOL.ru.md)).
-- **Сервер с личным ключом.** Автор может подключить своего ИИ-ассистента по личному ключу. Доступно 49 инструментов, чтобы подготовить работу и отправить её на проверку. Опубликовать работу ни один из них не может.
-- **Решают люди.** Оценка, выставление на продажу и выплата остаются за людьми.
+<img align="left" width="64" src="assets/sections/in-pencil-art-92.svg" alt=""> **Веб-панель.**<br>Авторы подают работы, эксперты пишут заключения, сотрудники выставляют работы и записывают выплаты. Аккредитацию автор проходит один раз на asrp.tech. Серийные номера дипломов для экспертов в планах (см. [Хребет](TECH_BACKBONE.ru.md) и [школу](SCHOOL.ru.md)).<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-key-art-92.svg" alt=""> **Сервер с личным ключом.**<br>Автор может подключить своего ИИ-ассистента по личному ключу. Доступно 49 инструментов, чтобы подготовить работу и отправить её на проверку. Опубликовать работу ни один из них не может.<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-person-art.svg" alt=""> **Решают люди.**<br>Оценка, выставление на продажу и выплата остаются за людьми.<br clear="left">
 
 ## Цифры
 
-| Показатель | Значение | Дата |
-|---|---|---|
-| Работы на сайте | 3 | 24 декабря 2026 |
-| Экспертов на одну работу | 3 | 29 декабря 2026 |
-| Комиссия платформы | 20 % | 29 декабря 2026 |
-| Инструменты авторского сервера | 49 | 29 декабря 2026 |
+<sub>Показатель · Значение · Дата</sub>
+
+<img align="left" width="32" src="assets/sections/in-brush-art.svg" alt=""> **Работы на сайте**: 3; 24 декабря 2026<br clear="left">
+
+<img align="left" width="32" src="assets/sections/in-eye-art.svg" alt=""> **Экспертов на одну работу**: 3; 29 декабря 2026<br clear="left">
+
+<img align="left" width="32" src="assets/sections/in-coin-art.svg" alt=""> **Комиссия платформы**: 20 %; 29 декабря 2026<br clear="left">
+
+<img align="left" width="32" src="assets/sections/in-key-art.svg" alt=""> **Инструменты авторского сервера**: 49; 29 декабря 2026<br clear="left">
 
 ## Что осталось сделать
 
-| Звено | Что есть · чего не хватает |
-|---|---|
-| Каталог | Три работы на сайте<br>*Чего не хватает:* Новые работы, записи об их создании и настоящие профили вместо тестовых |
-| Программа для экспертов | Роль эксперта и порядок оценки<br>*Чего не хватает:* Список курсов, которые готовят эксперта; серийные номера дипломов школы |
-| Оплата экспертам | Выплаты авторам записывают сотрудники<br>*Чего не хватает:* Правило и ставка для экспертов |
-| Доставка | Общая оплата экосистемы; товары доставляются через DHL (со слов владельца, не проверено)<br>*Чего не хватает:* Адрес, доставка и возвраты внутри общей оплаты — в разработке |
-| Автоматические выплаты | Запись выплат с проверкой вторым человеком<br>*Чего не хватает:* Автоматический перевод |
-| Место в [GMS](PRODUCT_GMS.ru.md) | Площадка и порядок оценки<br>*Чего не хватает:* Измерения SPR, запись в GMS и биржа |
+<sub>Звено · Что есть · чего не хватает</sub>
+
+<img align="left" width="64" src="assets/sections/in-shelf-art-92.svg" alt=""> **Каталог**<br>Три работы на сайте<br>*Чего не хватает:* Новые работы, записи об их создании и настоящие профили вместо тестовых<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-cap-art-92.svg" alt=""> **Программа для экспертов**<br>Роль эксперта и порядок оценки<br>*Чего не хватает:* Список курсов, которые готовят эксперта; серийные номера дипломов школы<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-coin-art.svg" alt=""> **Оплата экспертам**<br>Выплаты авторам записывают сотрудники<br>*Чего не хватает:* Правило и ставка для экспертов<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-box-art-116.svg" alt=""> **Доставка**<br>Общая оплата экосистемы; товары доставляются через DHL (со слов владельца, не проверено)<br>*Чего не хватает:* Адрес, доставка и возвраты внутри общей оплаты — в разработке<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-out-art.svg" alt=""> **Автоматические выплаты**<br>Запись выплат с проверкой вторым человеком<br>*Чего не хватает:* Автоматический перевод<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-gms-art.svg" alt=""> **Место в [GMS](PRODUCT_GMS.ru.md)**<br>Площадка и порядок оценки<br>*Чего не хватает:* Измерения SPR, запись в GMS и биржа<br clear="left">
 
 ## Что говорить вне ASRP
 
@@ -117,13 +146,29 @@ ASRP.art — точка продажи: сюда человек с ASRP ID пр�
 - В планах по продуктам есть и [измерение реакции зрителей на искусство](PATHS_TO_MONEY_PRODUCTS.ru.md). Это отдельная исследовательская идея, в сегодняшнюю оценку она не входит.
 
 <!-- page-nav:start -->
-<!-- generated by tools/build_nav.py from docs/data/site_map.json; do not edit by hand -->
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+## Куда дальше
+
+Вы узнали, как продаётся картина. Дальше: какие ещё вещи делает ASRP и когда они выйдут. **[Товары и даты запуска →](GOODS_AND_CROWDFUNDING.ru.md)**
+
+<a href="GOODS_AND_CROWDFUNDING.ru.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/go-goods-and-crowdfunding-mobile.ru.svg"><img src="assets/sections/go-goods-and-crowdfunding.ru.svg" width="100%" alt="Товары и даты запуска"></picture></a>
+
+**Ещё за этой дверью**
+
+<a href="WHAT_ASRP_SELLS.ru.md"><img src="assets/sections/mini-what-asrp-sells.ru.svg" width="148" alt="Всё, что в продаже и в планах"></a> <img src="assets/sections/here-product-art.ru.svg" width="148" alt="ASRP.art (вы здесь)"> <a href="GOODS_AND_CROWDFUNDING.ru.md"><img src="assets/sections/mini-goods-and-crowdfunding.ru.svg" width="148" alt="Товары и даты запуска"></a> <a href="PRODUCT_DAAT_CRYSTAL.ru.md"><img src="assets/sections/mini-product-daat-crystal.ru.svg" width="148" alt="Кристалл DAAT"></a> <a href="PRODUCT_INSPIRA_X.ru.md"><img src="assets/sections/mini-product-inspira-x.ru.svg" width="148" alt="Inspira-X"></a> <a href="PRODUCT_FASHION.ru.md"><img src="assets/sections/mini-product-fashion.ru.svg" width="148" alt="ASRP.fashion"></a>
+
+[Всё, что в продаже и в планах](WHAT_ASRP_SELLS.ru.md) · **ASRP.art** · [Товары и даты запуска](GOODS_AND_CROWDFUNDING.ru.md) · [Кристалл DAAT](PRODUCT_DAAT_CRYSTAL.ru.md) · [Inspira-X](PRODUCT_INSPIRA_X.ru.md) · [ASRP.fashion](PRODUCT_FASHION.ru.md)
+
+**Вернуться к двери:** [Искусство, приборы, вещи](sections/ART_AND_GOODS.ru.md)
+
+<a href="sections/ART_AND_GOODS.ru.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/gate-art-mobile.ru.svg"><img src="assets/sections/gate-art.ru.svg" width="100%" alt="Искусство, приборы, вещи"></picture></a>
+
+**Все десять дверей:** [Компания](sections/COMPANY.ru.md) · [Исследования и патенты](sections/RESEARCH.ru.md) · [Медиа](sections/MEDIA_AND_JOURNAL.ru.md) · [Школа](sections/SCHOOL.ru.md) · [Экономика сознания](sections/GMS_AND_GFS.ru.md) · [Искусство, приборы, вещи](sections/ART_AND_GOODS.ru.md) · [Как мы зарабатываем](sections/HOW_ASRP_EARNS.ru.md) · [Партнёрам и меценатам](sections/PARTNERS_AND_PATRONS.ru.md) · [Технологии и ИИ](sections/TECHNOLOGY_AND_AI.ru.md) · [Память и хабы](sections/REPOSITORIES.ru.md)
+
+[Главная страница](../README.ru.md) · [Все страницы](README.ru.md)
 
 ---
-
-[← Всё, что продаёт ASRP](WHAT_ASRP_SELLS.ru.md) · [Искусство, приборы, вещи](sections/ART_AND_GOODS.ru.md) · [Товары и краудфандинг →](GOODS_AND_CROWDFUNDING.ru.md)
-
-[↑ Главная](../README.ru.md) · [ASRP за пять минут](ASRP_IN_FIVE_MINUTES.ru.md) · [Все страницы](README.ru.md)
 
 **Последнее обновление:** 2026-12-30 · [↑ Наверх](#экосистема-asrp--asrpart) · [EN](PRODUCT_ART.md) · [RU](PRODUCT_ART.ru.md)
 

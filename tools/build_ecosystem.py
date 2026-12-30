@@ -8,7 +8,8 @@ Writes:
   README.md / README.ru.md   the block between <!-- ecosystem:start --> and <!-- ecosystem:end -->: one line per group; and the
                              table <!-- hub-sells --> (one row per group of what ASRP sells) from docs/data/hub.json, whose
                              stages and prices are read from money_wheel.json and product_lines.json
-  docs/WHAT_ASRP_SELLS.md / .ru.md   the whole page: the same list, one row per item with price, stage and date
+  docs/WHAT_ASRP_SELLS.md / .ru.md   the text between the two blocks of tools/build_doors.py: the same list, one row per
+                             item with price, stage and date (title, opening, foot: docs/data/doors.json)
   docs/STATUS_TODAY.md / .ru.md      the table <!-- hub-parts -->: the parts of ASRP by stage
   docs/WHERE_THINGS_ARE.md / .ru.md   the same ecosystem block in full: a table per group and the list of study repositories
   llms.txt                   the whole file (a short map of the repository for language models), with the same products,
@@ -191,13 +192,11 @@ STAGE = {"on": ("running", "работает"), "built": ("built", "постро
 HUB_T = {
     "en": {"sells": "| By group, with the stage today |", "parts": "| Stage | Parts |", "contours": "| Contour | What goes round, and the stage today |",
            "full": "| What | Stage, date, price |", "first": "On sale or on request today",
-           "title": "Everything ASRP sells", "other": "**English | [Русский](WHAT_ASRP_SELLS.ru.md)**",
            "note": "> The complete list: what can be bought or ordered today, what is being made and what is planned. Stages are as of 30 December 2026. Launch dates are plans; a price is given only where it is published or set.",
            "lead": "**Running** works now, **built** is done in code and switched on by the owner's decision, **in development** is being made, **planned** is decided on but not started. When someone else's work is sold through the shared payment, 80% goes to the author and 20% to ASRP (built); ASRP's own courses are not split this way.",
            "none": "What is not a sale", "more": "More: [goods in detail and the launch calendar](GOODS_AND_CROWDFUNDING.md) · [every course with its price](SCHOOL.md) · [the ways ASRP earns](MONEY_WHEEL.md)."},
     "ru": {"sells": "| По группам, со стадией на сегодня |", "parts": "| Стадия | Части |", "contours": "| Контур | Что идёт по кругу и стадия сегодня |",
            "full": "| Что | Стадия, дата, цена |", "first": "В продаже или по заявке уже сегодня",
-           "title": "Всё, что продаёт ASRP", "other": "**[English](WHAT_ASRP_SELLS.md) | Русский**",
            "note": "> Полный список: что можно купить или заказать сегодня, что делается и что в планах. Стадии — на 30 декабря 2026. Даты запуска — планы; цена указана, только если она опубликована или назначена.",
            "lead": "**Работает** — действует сейчас, **построено** — сделано в коде и включается решением владельца, **в разработке** — делается, **план** — решение принято, сборка не начата. Когда через общую оплату продаётся чужая работа, 80 % получает автор, 20 % — ASRP (построено); собственные курсы ASRP так не делятся.",
            "none": "Что не является продажей", "more": "Подробнее: [товары и календарь запусков](GOODS_AND_CROWDFUNDING.ru.md) · [все курсы с ценами](SCHOOL.ru.md) · [как зарабатывает ASRP](MONEY_WHEEL.ru.md)."},
@@ -270,16 +269,18 @@ class Hub:
     def sells_page(self, lang: str) -> str:
         """docs/WHAT_ASRP_SELLS: what can be bought today first, then every item in its group."""
         t, order = HUB_T[lang], list(STAGE)
-        out = [t["other"], "", "[README](../README" + (".ru.md)" if lang == "ru" else ".md)"), "", '<div align="center">', "",
-               f"# {'Экосистема ASRP' if lang == 'ru' else 'ASRP Ecosystem'} — {t['title']}", "", "</div>", "", t["note"], "", HUB_NOTE, "", t["lead"], "",
+        out = [t["note"], "", HUB_NOTE, "", t["lead"], "",
                "## " + t["first"], ""]
         out += [f"- **{self.link(x, lang, 'docs/')}**: {self.fill(x['price_' + lang], lang)}" for _, x, _ in self.items() if x.get("sale")] + [""]
         for g in self.d["sells"]:
             rows = sorted(g["items"], key=lambda x: (bool(x.get("last")), order.index(self.stage(x["ref"]))))
             out += ["## " + g[lang], "", t["full"], "|---|---|"] + [self.full_row(x, lang) for x in rows] + [""]
         out += ["## " + t["none"], ""] + ["- " + x for x in self.d["not_sales"][lang]] + ["", t["more"], ""]
-        import build_nav  # noqa: E402  (build_nav reads this module)
-        return build_nav.apply(f"docs/WHAT_ASRP_SELLS{'.ru.md' if lang == 'ru' else '.md'}", "\n".join(out))
+        page = (ROOT / f"docs/WHAT_ASRP_SELLS{'.ru.md' if lang == 'ru' else '.md'}").read_text(encoding="utf-8")
+        top, foot = "<!-- section-nav:end -->", "<!-- page-nav:start -->"      # tools/build_doors.py writes what stands before and after
+        if page.count(top) != 1 or page.count(foot) != 1:
+            sys.exit("docs/WHAT_ASRP_SELLS: the frame of tools/build_doors.py is missing")
+        return page.split(top)[0] + "\n\n".join([top, "\n".join(out).strip(), foot]) + page.split(foot)[1]
 
     def parts(self, lang: str, base: str = ""):
         for key, words in STAGE.items():

@@ -1,21 +1,23 @@
 **English | [Русский](MEDIA_AND_CHANNELS.ru.md)**
 
-[ASRP ecosystem](../README.md) → [Media](sections/MEDIA_AND_JOURNAL.md) → **Media and channels**
-
-<!-- section-nav:start -->
-In this section: [ASRP.media](PRODUCT_MEDIA.md) · [ASRP.science: research, journal](PRODUCT_JOURNAL.md) · **Channels and press** · [Film (in the making)](VIDEO.md)
-
-<!-- section-nav:end -->
-
-<div align="center">
+[ASRP ecosystem](../README.md) → [Media](sections/MEDIA_AND_JOURNAL.md) → **Media Strategy and Distribution Channels**
 
 # ASRP Ecosystem — Media Strategy and Distribution Channels
 
-</div>
+<!-- section-nav:start -->
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-media-and-channels-mobile.en.svg"><img src="assets/sections/open-media-and-channels.en.svg" width="100%" alt="A glass prism. A scientific article goes in, and four coloured beams come out: an article, a post, an image and a video."></picture>
+
+*A glass prism. A scientific article goes in, and four coloured beams come out: an article, a post, an image and a video.*
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/facts-media-and-channels-mobile.en.svg"><img src="assets/sections/facts-media-and-channels.en.svg" width="100%" alt="In short. 16 channels: links checked; 6,014 followers: TikTok, June 2026; 27K views: on YouTube; 5 YouTube channels: lectures, art, fashion"></picture>
+
+**On this page:** [Frequency Ladder](#frequency-ladder) · [Media Strategy — Unified Content Factory](#media-strategy--unified-content-factory) · [Distribution Channels](#distribution-channels) · [Press Mentions](#press-mentions) · [Evidence status](#evidence-status) · [Where next](#where-next)
+
+<!-- section-nav:end -->
 
 > Statuses and figures on this page are as of 2026-Q2 unless a date is given, and are stated by the project; they have not been independently re-verified. Lines dated 29 December 2026 were updated on that day; undated lines still describe Q2 2026.
-
----
 
 ## Frequency Ladder
 
@@ -36,8 +38,6 @@ A ladder of four steps and the reader's way from the media to a course. As of 29
 - YouTube gives depth + monetization.
 - Short-form brings scale.
 - Bot + school convert attention into revenue.<!-- /claim:med-ladder-concept -->
-
----
 
 ## Media Strategy — Unified Content Factory
 
@@ -140,19 +140,27 @@ Funnel to monetisation
 
 The pipeline is intentionally tool-agnostic — three tooling classes are required; the specific vendor in each slot can change without breaking the architecture.
 
-- **AI production**<br>*Function:* Text prompt → full script + footage search + motion graphics + voice-over + SFX + edit-via-chat timeline<br>*Reference example:* **Vidrush** — single-prompt documentary-video generation
-- **Multi-platform publisher**<br>*Function:* 1 source asset → ≈11 platform-specific distribution points (Video-class + Text-class fan-out)<br>*Reference example:* **DOHOO** — cross-platform auto-posting with Video-to-Text branch → ChatGPT → per-platform text adaptation
-- **SEO discovery automation**<br>*Function:* Keyword table → hourly AI content generation → image + title + hashtags → auto-post to parallel boards → compounding traffic<br>*Reference example:* **Pinterest automation** (<!-- claim:med-pinterest -->hourly cron, 3 boards in parallel, ≈15-day ramp-up to first measurable US traffic<!-- /claim:med-pinterest -->)
+<img align="left" width="64" src="assets/sections/in-gear-media-92.svg" alt=""> **AI production**<br>*Function:* Text prompt → full script + footage search + motion graphics + voice-over + SFX + edit-via-chat timeline<br>*Reference example:* **Vidrush** — single-prompt documentary-video generation<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-rings-media-116.svg" alt=""> **Multi-platform publisher**<br>*Function:* 1 source asset → ≈11 platform-specific distribution points (Video-class + Text-class fan-out)<br>*Reference example:* **DOHOO** — cross-platform auto-posting with Video-to-Text branch → ChatGPT → per-platform text adaptation<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-map-media-116.svg" alt=""> **SEO discovery automation**<br>*Function:* Keyword table → hourly AI content generation → image + title + hashtags → auto-post to parallel boards → compounding traffic<br>*Reference example:* **Pinterest automation** (<!-- claim:med-pinterest -->hourly cron, 3 boards in parallel, ≈15-day ramp-up to first measurable US traffic<!-- /claim:med-pinterest -->)<br clear="left">
 
 ### Channel taxonomy
 
-- **Short-form video**<br>*Platforms:* TikTok, YouTube Shorts, Instagram Reels, VK Clips<br>*Purpose:* Mass discovery + algorithmic virality<br>*Per-project split:* `@asrp.tech`, `@asrp.media`, `@asrp.science`, `@asrp.art`, `@arcanum12th`, `@ovseannikova` + per-project planned rollouts (`asrp.drift`, `asrp.fashion`, `kapusta.money`, `inspira-x`, `body_food_system`)
-- **Long-form video**<br>*Platforms:* YouTube, VK Video<br>*Purpose:* Depth content + interviews + lectures<br>*Per-project split:* `@ASRPtech`, `@ASRPart`, `@ASRPmedia`, `@ASRPfashion`, `@Arcanum12th`
-- **Image / visual**<br>*Platforms:* Instagram, Pinterest, Matador, Facebook<br>*Purpose:* Brand identity + visual-search anchors · Pinterest also operates as a dedicated SEO discovery engine — see [Automation tooling classes](#automation-tooling-classes)<br>*Per-project split:* per-project Instagram + Pinterest boards for `asrp.art`, `asrp.fashion`; Matador for project previews
-- **Long-form text**<br>*Platforms:* Medium, ASRP.science, Facebook Notes<br>*Purpose:* Positioning + SEO + thought leadership<br>*Per-project split:* Medium publications per project; ASRP.science for journal articles
-- **Announcements / community**<br>*Platforms:* Telegram, X (Twitter), VK<br>*Purpose:* Broadcast + community feedback<br>*Per-project split:* `@ASRPtech` Telegram main + project-specific channels + `@electronics_MD` technical
-- **B2B / BD**<br>*Platforms:* LinkedIn<br>*Purpose:* Prime contractors, academia, investors<br>*Per-project split:* **Two LinkedIn companies** + per-project groups (`ASRP.art`, `ASRP.science`, …) — statistically one of the highest-yield promotion sources for ASRP
-- **AI-SEO (emerging)**<br>*Platforms:* ChatGPT, Perplexity, Gemini, Claude<br>*Purpose:* LLM answers cite ASRP when relevant<br>*Per-project split:* Per-project content indexed across the web; LLM discovery is downstream of classical SEO + academic preprints
+<img align="left" width="64" src="assets/sections/in-play-media-140.svg" alt=""> **Short-form video**<br>*Platforms:* TikTok, YouTube Shorts, Instagram Reels, VK Clips<br>*Purpose:* Mass discovery + algorithmic virality<br>*Per-project split:* `@asrp.tech`, `@asrp.media`, `@asrp.science`, `@asrp.art`, `@arcanum12th`, `@ovseannikova` + per-project planned rollouts (`asrp.drift`, `asrp.fashion`, `kapusta.money`, `inspira-x`, `body_food_system`)<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-clock-media-116.svg" alt=""> **Long-form video**<br>*Platforms:* YouTube, VK Video<br>*Purpose:* Depth content + interviews + lectures<br>*Per-project split:* `@ASRPtech`, `@ASRPart`, `@ASRPmedia`, `@ASRPfashion`, `@Arcanum12th`<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-eye-media-140.svg" alt=""> **Image / visual**<br>*Platforms:* Instagram, Pinterest, Matador, Facebook<br>*Purpose:* Brand identity + visual-search anchors · Pinterest also operates as a dedicated SEO discovery engine — see [Automation tooling classes](#automation-tooling-classes)<br>*Per-project split:* per-project Instagram + Pinterest boards for `asrp.art`, `asrp.fashion`; Matador for project previews<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-page-media-116.svg" alt=""> **Long-form text**<br>*Platforms:* Medium, ASRP.science, Facebook Notes<br>*Purpose:* Positioning + SEO + thought leadership<br>*Per-project split:* Medium publications per project; ASRP.science for journal articles<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-chat-media-116.svg" alt=""> **Announcements / community**<br>*Platforms:* Telegram, X (Twitter), VK<br>*Purpose:* Broadcast + community feedback<br>*Per-project split:* `@ASRPtech` Telegram main + project-specific channels + `@electronics_MD` technical<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-person-media-140.svg" alt=""> **B2B / BD**<br>*Platforms:* LinkedIn<br>*Purpose:* Prime contractors, academia, investors<br>*Per-project split:* **Two LinkedIn companies** + per-project groups (`ASRP.art`, `ASRP.science`, …) — statistically one of the highest-yield promotion sources for ASRP<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-question-media-116.svg" alt=""> **AI-SEO (emerging)**<br>*Platforms:* ChatGPT, Perplexity, Gemini, Claude<br>*Purpose:* LLM answers cite ASRP when relevant<br>*Per-project split:* Per-project content indexed across the web; LLM discovery is downstream of classical SEO + academic preprints<br clear="left">
 
 ### Domain-naming convention
 
@@ -161,8 +169,6 @@ Platform restrictions force different handle forms for the same project — TikT
 ### Why LinkedIn gets special emphasis
 
 LinkedIn is the **highest-yield single channel**<!-- /claim:med-linkedin-yield --> in the ASRP stack for three reasons: (1) the audience self-identifies by role and organisation, making prime-contractor/academic/investor targeting straightforward; (2) every published case lands in front of decision-makers by default — <!-- claim:med-linkedin-contacts -->this is how the Cortical Labs, NSWC IHD and Stanford contacts all opened (contacts, not partnerships)<!-- /claim:med-linkedin-contacts --> (see [Outreach Dynamics](OUTREACH.md)); (3) the platform rewards expert long-form content, which matches ASRP's research-heavy material. ASRP maintains **two LinkedIn company pages** plus **per-project groups** (`ASRP.art`, `ASRP.science`, etc.) — each acts as an independent discovery surface for a different segment.
-
----
 
 ## Distribution Channels
 
@@ -193,51 +199,82 @@ LinkedIn is the **highest-yield single channel**<!-- /claim:med-linkedin-yield -
 
 > **Gaps.** The inventory above is a **public-surface sample**, not a complete matrix. <!-- claim:med-gaps-not-launched -->Per-project TikTok / YouTube channels for `asrp.drift`, `asrp.exchange`, `asrp.fashion` (TikTok only), `kapusta.money`, `body_food_system`, `inspira-x` are not yet launched.<!-- /claim:med-gaps-not-launched --> Platforms not yet represented in the public matrix but in scope for Media Strategy: **Pinterest** (visual discovery for `asrp.art`, `asrp.fashion`), **Medium** (long-form per-project publications), **Matador** (visual/story-driven), **VK** (RU-speaking audience for all projects), **LinkedIn project-level groups** (`ASRP.art`, `ASRP.science`, etc. under the 2 company pages). Planned alongside the GMS content push.
 
----
-
 ## Press Mentions
 
 **Selected topics featured in external media.**<!-- /claim:s-med-press-external --> Full list on [asrp.tech/ru/about](https://asrp.tech/ru/about) under «О нас говорят».
 
-| # | Topic |
-|---|---|
-| 1 | <!-- claim:s-med-press-dream-economy -->«Dream economy — how dreams shape global markets»<!-- /claim:s-med-press-dream-economy --> |
-| 2 | «Brain biorhythm synchronisation — entering a shared dream?» |
-| 3 | «Goods and services in the lucid-dream market» |
-| 4 | <!-- claim:s-med-press-pet-project -->«From pet project to real research»<!-- /claim:s-med-press-pet-project --> |
-| 5 | «4 future technologies that will change the world» |
-| 6 | «Sleep and code — how vivid dreams inspire programmers» |
-| 7 | «The exchange — how it works and how you earn on it» (ASRP.exchange expert comment) |
+<sub>Topic</sub>
+
+<img align="left" width="64" src="assets/sections/in-moon-media.svg" alt=""> 1. **<!-- claim:s-med-press-dream-economy -->«Dream economy — how dreams shape global markets»<!-- /claim:s-med-press-dream-economy -->**<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-rings-media.svg" alt=""> 2. **«Brain biorhythm synchronisation — entering a shared dream?»**<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-cart-media.svg" alt=""> 3. **«Goods and services in the lucid-dream market»**<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-flask-media.svg" alt=""> 4. **<!-- claim:s-med-press-pet-project -->«From pet project to real research»<!-- /claim:s-med-press-pet-project -->**<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-bulb-media.svg" alt=""> 5. **«4 future technologies that will change the world»**<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-code-media.svg" alt=""> 6. **«Sleep and code — how vivid dreams inspire programmers»**<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-exchange-media.svg" alt=""> 7. **«The exchange — how it works and how you earn on it» (ASRP.exchange expert comment)**<br clear="left">
 
 > ⚠️ The English and Russian versions of this passage differ in the source.
-
----
 
 ## Evidence status
 
 Checked on 17 November 2026. **VERIFIED** = confirmed by an automated request or by a file in this repository; **STATED** = the project's own statement with a public link a reader can follow, not re-checked; **NOT VERIFIED** = no public evidence in this repository.
 
-- **VERIFIED** · The listed TikTok, YouTube, Telegram, Facebook, X and Instagram channels exist<br>*Evidence:* <!-- claim:med-channels-exist -->All 16 channel URLs (6 TikTok, 5 YouTube, 2 Telegram, Facebook, X, Instagram) returned 200 on 2026-11-17<!-- /claim:med-channels-exist --> (Instagram preview is login-gated; ResearchGate returned 403, bot blocking)
-- **STATED** · TikTok reach: 6 014 / 325 / 20 / 12 followers and 51.4 K / 2 499 / 353 / 34 likes<br>*Evidence:* Channel links in the list; figures are as of 2026-Q2 and were not re-measured
-- **STATED** · YouTube @ASRPtech: 447 subscribers, 22 videos, 27 K views, since Jan 2018<br>*Evidence:* youtube.com/@ASRPtech returned 200; figures as of 2026-Q2, not re-measured; start date not checked
-- **STATED** · YouTube @ASRPmedia: 18 subscribers<br>*Evidence:* youtube.com/@ASRPmedia returned 200; figure as of 2026-Q2, not re-measured
-- **NOT VERIFIED** · LinkedIn company page "ADVANCED SCIENTIFIC RESEARCH PROJECTS LLC" has 50+ followers; ASRP runs two LinkedIn company pages plus project groups<br>*Evidence:* none on this page; no LinkedIn company URL is given
-- **STATED** · ASRP's ResearchGate lab exists<br>*Evidence:* Link on the page; returned 403 to the automated request (bot blocking), not checked
-- **NOT VERIFIED** · Every project has its own presence on every available channel; the content factory runs as one system<br>*Evidence:* none on this page; the page's own Gaps note says several per-project channels are not yet launched
-- **NOT VERIFIED** · Pinterest automation runs hourly on 3 boards, US-heavy traffic, about 15 days to first measurable traffic<br>*Evidence:* none on this page; no traffic data
-- **NOT VERIFIED** · LLMs (ChatGPT, Perplexity, Gemini, Claude) cite ASRP research when asked about its fields<br>*Evidence:* none on this page; no captured answers
-- **NOT VERIFIED** · LinkedIn is the highest-yield channel; the Cortical Labs, NSWC IHD and Stanford contacts opened there<br>*Evidence:* none on this page; no yield data; the contacts are described on OUTREACH.md, not confirmed by the counterparties
-- **STATED** · Seven topics were featured in external media (listed under «О нас говорят»)<br>*Evidence:* Link to asrp.tech/ru/about returned 200; the page names no outlet, author or date for any item
-- **NOT VERIFIED** · Press item 7: "The exchange — how it works and how you earn on it"<br>*Evidence:* The Russian version of the same row reads "виды площадок и как на них зарабатывать" (EN/RU divergence in the source); no outlet named
+<picture><source media="(max-width: 600px)" srcset="assets/sections/proof-key-mobile.en.svg"><img src="assets/sections/proof-key.en.svg" width="100%" alt="VERIFIED: evidence was found; STATED: there is a public link; NOT VERIFIED: no evidence here"></picture>
+
+<img align="left" width="44" src="assets/sections/in-check-proof-170.svg" alt=""> **VERIFIED** · The listed TikTok, YouTube, Telegram, Facebook, X and Instagram channels exist<br>*Evidence:* <!-- claim:med-channels-exist -->All 16 channel URLs (6 TikTok, 5 YouTube, 2 Telegram, Facebook, X, Instagram) returned 200 on 2026-11-17<!-- /claim:med-channels-exist --> (Instagram preview is login-gated; ResearchGate returned 403, bot blocking)<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-link-proof-134.svg" alt=""> **STATED** · TikTok reach: 6 014 / 325 / 20 / 12 followers and 51.4 K / 2 499 / 353 / 34 likes<br>*Evidence:* Channel links in the list; figures are as of 2026-Q2 and were not re-measured<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-link-proof-134.svg" alt=""> **STATED** · YouTube @ASRPtech: 447 subscribers, 22 videos, 27 K views, since Jan 2018<br>*Evidence:* youtube.com/@ASRPtech returned 200; figures as of 2026-Q2, not re-measured; start date not checked<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-link-proof-100.svg" alt=""> **STATED** · YouTube @ASRPmedia: 18 subscribers<br>*Evidence:* youtube.com/@ASRPmedia returned 200; figure as of 2026-Q2, not re-measured<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof-134.svg" alt=""> **NOT VERIFIED** · LinkedIn company page "ADVANCED SCIENTIFIC RESEARCH PROJECTS LLC" has 50+ followers; ASRP runs two LinkedIn company pages plus project groups<br>*Evidence:* none on this page; no LinkedIn company URL is given<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-link-proof-100.svg" alt=""> **STATED** · ASRP's ResearchGate lab exists<br>*Evidence:* Link on the page; returned 403 to the automated request (bot blocking), not checked<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof-134.svg" alt=""> **NOT VERIFIED** · Every project has its own presence on every available channel; the content factory runs as one system<br>*Evidence:* none on this page; the page's own Gaps note says several per-project channels are not yet launched<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof-100.svg" alt=""> **NOT VERIFIED** · Pinterest automation runs hourly on 3 boards, US-heavy traffic, about 15 days to first measurable traffic<br>*Evidence:* none on this page; no traffic data<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof-100.svg" alt=""> **NOT VERIFIED** · LLMs (ChatGPT, Perplexity, Gemini, Claude) cite ASRP research when asked about its fields<br>*Evidence:* none on this page; no captured answers<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof-134.svg" alt=""> **NOT VERIFIED** · LinkedIn is the highest-yield channel; the Cortical Labs, NSWC IHD and Stanford contacts opened there<br>*Evidence:* none on this page; no yield data; the contacts are described on OUTREACH.md, not confirmed by the counterparties<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-link-proof-134.svg" alt=""> **STATED** · Seven topics were featured in external media (listed under «О нас говорят»)<br>*Evidence:* Link to asrp.tech/ru/about returned 200; the page names no outlet, author or date for any item<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof-134.svg" alt=""> **NOT VERIFIED** · Press item 7: "The exchange — how it works and how you earn on it"<br>*Evidence:* The Russian version of the same row reads "виды площадок и как на них зарабатывать" (EN/RU divergence in the source); no outlet named<br clear="left">
 
 <!-- page-nav:start -->
-<!-- generated by tools/build_nav.py from docs/data/site_map.json; do not edit by hand -->
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+## Where next
+
+You have seen where ASRP runs its channels. Next: the film that is being made. **[Film (in the making) →](VIDEO.md)**
+
+<a href="VIDEO.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/go-video-mobile.en.svg"><img src="assets/sections/go-video.en.svg" width="100%" alt="Film (in the making)"></picture></a>
+
+**More behind this door**
+
+<a href="PRODUCT_MEDIA.md"><img src="assets/sections/mini-product-media.en.svg" width="148" alt="ASRP.media"></a> <a href="PRODUCT_JOURNAL.md"><img src="assets/sections/mini-product-journal.en.svg" width="148" alt="ASRP.science: research, journal"></a> <img src="assets/sections/here-media-and-channels.en.svg" width="148" alt="Channels and press (you are here)"> <a href="VIDEO.md"><img src="assets/sections/mini-video.en.svg" width="148" alt="Film (in the making)"></a>
+
+[ASRP.media](PRODUCT_MEDIA.md) · [ASRP.science: research, journal](PRODUCT_JOURNAL.md) · **Channels and press** · [Film (in the making)](VIDEO.md)
+
+**Back to the door:** [Media](sections/MEDIA_AND_JOURNAL.md)
+
+<a href="sections/MEDIA_AND_JOURNAL.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/gate-media-mobile.en.svg"><img src="assets/sections/gate-media.en.svg" width="100%" alt="Media"></picture></a>
+
+**All ten doors:** [Company](sections/COMPANY.md) · [Research and patents](sections/RESEARCH.md) · [Media](sections/MEDIA_AND_JOURNAL.md) · [School](sections/SCHOOL.md) · [Consciousness economy](sections/GMS_AND_GFS.md) · [Art, devices, objects](sections/ART_AND_GOODS.md) · [How ASRP earns](sections/HOW_ASRP_EARNS.md) · [For partners and patrons](sections/PARTNERS_AND_PATRONS.md) · [Technology and AI](sections/TECHNOLOGY_AND_AI.md) · [Memory and hubs](sections/REPOSITORIES.md)
+
+[Main page](../README.md) · [All pages](README.md)
 
 ---
-
-[← ASRP.science: research and journal](PRODUCT_JOURNAL.md) · [Media](sections/MEDIA_AND_JOURNAL.md) · [How ASRP earns: the film →](VIDEO.md)
-
-[↑ Main page](../README.md) · [ASRP in five minutes](ASRP_IN_FIVE_MINUTES.md) · [All pages](README.md)
 
 **Last updated:** 2026-12-30 · [↑ Back to top](#asrp-ecosystem--media-strategy-and-distribution-channels) · [EN](MEDIA_AND_CHANNELS.md) · [RU](MEDIA_AND_CHANNELS.ru.md)
 

@@ -2,20 +2,24 @@
 
 [ASRP ecosystem](../README.md) → [Art, devices, objects](sections/ART_AND_GOODS.md) → **Inspira-X**
 
+# ASRP Ecosystem — Inspira-X
+
 <!-- section-nav:start -->
-In this section: [Everything on sale and in the plans](WHAT_ASRP_SELLS.md) · [ASRP.art](PRODUCT_ART.md) · [Goods and launch dates](GOODS_AND_CROWDFUNDING.md) · [DAAT crystal](PRODUCT_DAAT_CRYSTAL.md) · **Inspira-X** · [ASRP.fashion](PRODUCT_FASHION.md)
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+**Stage:** <img src="assets/sections/stage-2.en.svg" height="24" align="absmiddle" alt="in development">
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-inspira-x-mobile.en.svg"><img src="assets/sections/open-product-inspira-x.en.svg" width="100%" alt="A mannequin with two belts and a sensor. The screen beside it shows three lines: one from the heart and two from the breathing."></picture>
+
+*A mannequin with two belts and a sensor. The screen beside it shows three lines: one from the heart and two from the breathing.*
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/facts-product-inspira-x-mobile.en.svg"><img src="assets/sections/facts-product-inspira-x.en.svg" width="100%" alt="In short. 22 methods: guided by the device (in development); A working unit: already exists (in development); 77 people: in the study; 13 April 2027: campaign start (planned)"></picture>
+
+**On this page:** [Who it is for](#who-it-is-for) · [Where it stands](#where-it-stands) · [How it will earn](#how-it-will-earn) · [What it takes and gives](#what-it-takes-and-gives) · [What stands behind it](#what-stands-behind-it) · [What is left to do](#what-is-left-to-do) · [Where next](#where-next)
 
 <!-- section-nav:end -->
 
-<div align="center">
-
-# ASRP Ecosystem — Inspira-X
-
-</div>
-
 > Statuses on this page are as of 29 December 2026. Inspira-X is in development. The price is not set, and the launch date is a plan.
-
----
 
 [Inspira-X](https://asrp.tech/ru/projects/inspira-x) is a breathing trainer. Two belts follow the breathing, an ECG sensor follows the heart, and the device guides a person through 22 breathing methods. It is a wellness trainer, not a medical device.
 
@@ -25,12 +29,15 @@ People who practise breathing on their own and students of the school; later, cl
 
 ## Where it stands
 
-| Step | Stage |
-|---|---|
-| Device | in development; a working unit exists |
-| Crowdfunding campaign, 13 April 2027 | planned |
-| Sale in the ASRP shop after the campaign | shop in development |
-| Work with clubs and sport | planned |
+<sub>Step · Stage</sub>
+
+<img align="left" width="64" src="assets/sections/in-inspira-art.svg" alt=""> **Device**<br><img src="assets/sections/stage-2.en.svg" height="24" align="absmiddle" alt="in development">; a working unit exists<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-rocket-art.svg" alt=""> **Crowdfunding campaign, 13 April 2027**<br><img src="assets/sections/stage-3.en.svg" height="24" align="absmiddle" alt="planned"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-cart-art.svg" alt=""> **Sale in the ASRP shop after the campaign**<br>shop <img src="assets/sections/stage-2.en.svg" height="24" align="absmiddle" alt="in development"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-rings-art.svg" alt=""> **Work with clubs and sport**<br><img src="assets/sections/stage-3.en.svg" height="24" align="absmiddle" alt="planned"><br clear="left">
 
 ## How it will earn
 
@@ -38,13 +45,15 @@ The campaign is meant to pay for the first batch. After that the shop sells the 
 
 ## What it takes and gives
 
-- **Takes:** an audience from two courses on a related subject, Breathing Practices and [Lucid Dreams](PRODUCT_LINES.md#lucid-dreams-from-a-paper-to-a-course-and-a-device). The courses are running. Inspira-X is planned as the device of the Breathing Practices course, and graduates of the engineering courses are to work on it (planned).
-- **Gives:** a product to [contour 2](PRODUCT_LINES.md#contour-2-from-the-journal-to-a-product-and-back) and [contour 7](PRODUCT_LINES.md#contour-7-chocolate-and-goods-for-sleep) (in development), and breathing signals to [ASRP.drift](PRODUCT_DRIFT.md) (planned).
+<img align="left" width="64" src="assets/sections/in-in-art-116.svg" alt=""> **Takes:**<br>an audience from two courses on a related subject, Breathing Practices and [Lucid Dreams](PRODUCT_LINES.md#lucid-dreams-from-a-paper-to-a-course-and-a-device). The courses are running. Inspira-X is planned as the device of the Breathing Practices course, and graduates of the engineering courses are to work on it (planned).<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-out-art.svg" alt=""> **Gives:**<br>a product to [contour 2](PRODUCT_LINES.md#contour-2-from-the-journal-to-a-product-and-back) and [contour 7](PRODUCT_LINES.md#contour-7-chocolate-and-goods-for-sleep) (in development), and breathing signals to [ASRP.drift](PRODUCT_DRIFT.md) (planned).<br clear="left">
 
 ## What stands behind it
 
-- **Study and article 001** in ASRP's own journal, [DOI 10.66082/asrp-2026-001](https://doi.org/10.66082/asrp-2026-001): 77 people, 4 weeks, measured before and after. There was no comparison group, so the study does not prove an effect.
-- **Patent application** KZ 2025/0914.1: filed in September 2025, not granted.
+<img align="left" width="64" src="assets/sections/in-page-art-92.svg" alt=""> **Study and article 001**<br>in ASRP's own journal, [DOI 10.66082/asrp-2026-001](https://doi.org/10.66082/asrp-2026-001): 77 people, 4 weeks, measured before and after. There was no comparison group, so the study does not prove an effect.<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-seal-art.svg" alt=""> **Patent application**<br>KZ 2025/0914.1: filed in September 2025, not granted.<br clear="left">
 
 No health benefit and no advantage over other devices has been established. The steps with their records are in [chain E](CHAINS.md#e-inspira-x-from-a-pilot-to-a-device).
 
@@ -56,13 +65,29 @@ No health benefit and no advantage over other devices has been established. The 
 - repeat the study with a comparison group.
 
 <!-- page-nav:start -->
-<!-- generated by tools/build_nav.py from docs/data/site_map.json; do not edit by hand -->
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+## Where next
+
+You have seen a breathing device. Next: clothing that ASRP wants to grow. **[ASRP.fashion →](PRODUCT_FASHION.md)**
+
+<a href="PRODUCT_FASHION.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/go-product-fashion-mobile.en.svg"><img src="assets/sections/go-product-fashion.en.svg" width="100%" alt="ASRP.fashion"></picture></a>
+
+**More behind this door**
+
+<a href="WHAT_ASRP_SELLS.md"><img src="assets/sections/mini-what-asrp-sells.en.svg" width="148" alt="Everything on sale and in the plans"></a> <a href="PRODUCT_ART.md"><img src="assets/sections/mini-product-art.en.svg" width="148" alt="ASRP.art"></a> <a href="GOODS_AND_CROWDFUNDING.md"><img src="assets/sections/mini-goods-and-crowdfunding.en.svg" width="148" alt="Goods and launch dates"></a> <a href="PRODUCT_DAAT_CRYSTAL.md"><img src="assets/sections/mini-product-daat-crystal.en.svg" width="148" alt="DAAT crystal"></a> <img src="assets/sections/here-product-inspira-x.en.svg" width="148" alt="Inspira-X (you are here)"> <a href="PRODUCT_FASHION.md"><img src="assets/sections/mini-product-fashion.en.svg" width="148" alt="ASRP.fashion"></a>
+
+[Everything on sale and in the plans](WHAT_ASRP_SELLS.md) · [ASRP.art](PRODUCT_ART.md) · [Goods and launch dates](GOODS_AND_CROWDFUNDING.md) · [DAAT crystal](PRODUCT_DAAT_CRYSTAL.md) · **Inspira-X** · [ASRP.fashion](PRODUCT_FASHION.md)
+
+**Back to the door:** [Art, devices, objects](sections/ART_AND_GOODS.md)
+
+<a href="sections/ART_AND_GOODS.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/gate-art-mobile.en.svg"><img src="assets/sections/gate-art.en.svg" width="100%" alt="Art, devices, objects"></picture></a>
+
+**All ten doors:** [Company](sections/COMPANY.md) · [Research and patents](sections/RESEARCH.md) · [Media](sections/MEDIA_AND_JOURNAL.md) · [School](sections/SCHOOL.md) · [Consciousness economy](sections/GMS_AND_GFS.md) · [Art, devices, objects](sections/ART_AND_GOODS.md) · [How ASRP earns](sections/HOW_ASRP_EARNS.md) · [For partners and patrons](sections/PARTNERS_AND_PATRONS.md) · [Technology and AI](sections/TECHNOLOGY_AND_AI.md) · [Memory and hubs](sections/REPOSITORIES.md)
+
+[Main page](../README.md) · [All pages](README.md)
 
 ---
-
-[← DAAT crystal](PRODUCT_DAAT_CRYSTAL.md) · [Art, devices, objects](sections/ART_AND_GOODS.md) · [ASRP.fashion →](PRODUCT_FASHION.md)
-
-[↑ Main page](../README.md) · [ASRP in five minutes](ASRP_IN_FIVE_MINUTES.md) · [All pages](README.md)
 
 **Last updated:** 2026-12-30 · [↑ Back to top](#asrp-ecosystem--inspira-x) · [EN](PRODUCT_INSPIRA_X.md) · [RU](PRODUCT_INSPIRA_X.ru.md)
 

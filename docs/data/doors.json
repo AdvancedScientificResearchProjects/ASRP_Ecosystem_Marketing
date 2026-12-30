@@ -749,6 +749,178 @@
     ]
    }
   },
+  "media": {
+   "PRODUCT_MEDIA": {
+    "icon": "media",
+    "scene": "mic",
+    "stage": "works",
+    "next": "PRODUCT_JOURNAL",
+    "ru": {
+     "head": ["Интервью о снах,", "науке и технологиях."],
+     "sub": "Собственное СМИ ASRP",
+     "desc": "Микрофон для интервью. Вокруг него четыре темы: сны, технологии, здоровье и наука.",
+     "reason": "Вы узнали, как ASRP рассказывает о науке широкому читателю. Дальше: где выходят сами научные статьи."
+    },
+    "en": {
+     "head": ["Interviews on dreams,", "science and technology."],
+     "sub": "ASRP's own media outlet",
+     "desc": "An interview microphone. Around it are four subjects: dreams, technology, health and science.",
+     "reason": "You have seen how ASRP tells a general reader about science. Next: where the scientific articles themselves come out."
+    },
+    "facts": [
+     {
+      "icon": "seal",
+      "stage": "works",
+      "ru": ["Лицензия СМИ", "Казахстан, 2024 год", "С 2024 года у него есть казахстанская лицензия СМИ"],
+      "en": ["Media licence", "Kazakhstan, 2024", "It has held a Kazakhstan media licence since 2024"]
+     },
+     {
+      "icon": "chat",
+      "stage": "works",
+      "ru": ["18 интервью", "и 9 статей в каталоге", "18 интервью, 9 статей"],
+      "en": ["18 interviews", "9 articles in catalogue", "18 interviews, 9 articles"]
+     },
+     {
+      "icon": "moon",
+      "stage": "works",
+      "ru": ["20 материалов", "об осознанных снах", "СМИ выпустило 20 материалов об осознанных сновидениях"],
+      "en": ["20 pieces", "on lucid dreams", "the media published 20 pieces on lucid dreams"]
+     },
+     {
+      "icon": "pencil",
+      "stage": "works",
+      "ru": ["29 инструментов", "для автора и его ИИ", "Доступно 29 инструментов"],
+      "en": ["29 tools", "for authors and their AI", "It has 29 tools"]
+     }
+    ]
+   },
+   "PRODUCT_JOURNAL": {
+    "icon": "science",
+    "scene": "mailboxes",
+    "stage": "works",
+    "next": "MEDIA_AND_CHANNELS",
+    "ru": {
+     "head": ["У каждой статьи есть", "постоянный адрес."],
+     "sub": "Научный журнал ASRP",
+     "desc": "Три почтовых ящика с номерами 001, 002 и 003, в каждом лежит статья. Так работает DOI: по нему статью находят всегда.",
+     "reason": "Вы узнали, где статья получает свой адрес. Дальше: как она превращается в пост и видео."
+    },
+    "en": {
+     "head": ["Every article has", "a permanent address."],
+     "sub": "ASRP's scientific journal",
+     "desc": "Three mailboxes numbered 001, 002 and 003, each with an article inside. This is how a DOI works: it always leads to the article.",
+     "reason": "You have seen where an article gets its address. Next: how it becomes a post and a video."
+    },
+    "facts": [
+     {
+      "icon": "page",
+      "stage": "works",
+      "ru": ["3 статьи", "у каждой свой DOI", "Вышли три статьи"],
+      "en": ["3 articles", "each with its own DOI", "Three articles are out"]
+     },
+     {
+      "icon": "globe",
+      "stage": "works",
+      "ru": ["15 языков", "интерфейса сайта", "Сайт журнала с интерфейсом на 15 языках"],
+      "en": ["15 languages", "of the site interface", "A journal site with 15 interface languages"]
+     },
+     {
+      "icon": "seal",
+      "stage": "works",
+      "ru": ["10.66082", "свой префикс DOI", "под собственным префиксом ASRP — 10.66082"],
+      "en": ["10.66082", "ASRP's own DOI prefix", "under ASRP's own prefix, 10.66082"]
+     },
+     {
+      "icon": "key",
+      "stage": "works",
+      "ru": ["38 инструментов", "для автора и его ИИ", "Доступно 38 инструментов"],
+      "en": ["38 tools", "for authors and their AI", "It has 38 tools"]
+     }
+    ]
+   },
+   "MEDIA_AND_CHANNELS": {
+    "icon": "~chat",
+    "scene": "prism",
+    "stage": null,
+    "next": "VIDEO",
+    "ru": {
+     "head": ["Одно исследование,", "много каналов."],
+     "sub": "От статьи до короткого видео",
+     "desc": "Стеклянная призма. В неё входит научная статья, а выходят четыре цветных луча: статья, пост, картинка и видео.",
+     "reason": "Вы увидели, где ASRP ведёт каналы. Дальше: какой фильм сейчас готовится."
+    },
+    "en": {
+     "head": ["One piece of research,", "many channels."],
+     "sub": "From an article to a short video",
+     "desc": "A glass prism. A scientific article goes in, and four coloured beams come out: an article, a post, an image and a video.",
+     "reason": "You have seen where ASRP runs its channels. Next: the film that is being made."
+    },
+    "facts": [
+     {
+      "icon": "link",
+      "stage": null,
+      "ru": ["16 каналов", "ссылки проверены", "Все 16 URL каналов"],
+      "en": ["16 channels", "links checked", "All 16 channel URLs"]
+     },
+     {
+      "icon": "play",
+      "stage": null,
+      "ru": ["6 014 человек", "TikTok, июнь 2026", "6 014 подписчиков"],
+      "en": ["6,014 followers", "TikTok, June 2026", "6 014 followers"]
+     },
+     {
+      "icon": "eye",
+      "stage": null,
+      "ru": ["27 тыс.", "просмотров на YouTube", "27 тыс. просмотров"],
+      "en": ["27K views", "on YouTube", "27 K views"]
+     },
+     {
+      "icon": "shelf",
+      "stage": null,
+      "ru": ["5 каналов YouTube", "лекции, искусство, мода", "5 YouTube"],
+      "en": ["5 YouTube channels", "lectures, art, fashion", "5 YouTube"]
+     }
+    ]
+   },
+   "VIDEO": {
+    "icon": "~play",
+    "scene": "film",
+    "stage": "dev",
+    "next": "door:school",
+    "ru": {
+     "head": ["Готовится новый", "фильм об ASRP."],
+     "sub": "В центре исследования",
+     "desc": "Хлопушка и доска с планом фильма. В центре доски колба, вокруг неё школа, медиа, сны и искусство.",
+     "reason": "Вы узнали, о чём будет фильм. Дальше: где этому учат."
+    },
+    "en": {
+     "head": ["A new film about", "ASRP is being made."],
+     "sub": "Research at the centre",
+     "desc": "A clapperboard and a board with the plan of the film. A flask is in the middle, with the school, media, dreams and art around it.",
+     "reason": "You have seen what the film will be about. Next: where this is taught."
+    },
+    "facts": [
+     {
+      "icon": "flask",
+      "stage": null,
+      "ru": ["Исследования", "в центре фильма", "в центре исследования"],
+      "en": ["Research", "at the centre of the film", "research at the centre"]
+     },
+     {
+      "icon": "rings",
+      "stage": null,
+      "ru": ["Проекты", "вокруг исследований", "вокруг них проекты"],
+      "en": ["Projects", "around the research", "the projects around it"]
+     },
+     {
+      "icon": "clock",
+      "stage": null,
+      "ru": ["Пять минут", "на чтение о главном", "ASRP за пять минут"],
+      "en": ["Five minutes", "to read the main thing", "ASRP in five minutes"]
+     }
+    ]
+   }
+  },
   "school": {
    "SCHOOL": {
     "icon": "education",
@@ -1235,6 +1407,314 @@
       "stage": "plan",
       "ru": ["Личный план", "по генетическим данным", "выбирать еду помогали бы генетические данные человека"],
       "en": ["A personal plan", "from genetic data", "a person's genetic data would help to choose their food"]
+     }
+    ]
+   }
+  },
+  "art": {
+   "WHAT_ASRP_SELLS": {
+    "icon": "~cart",
+    "scene": "receipt",
+    "stage": null,
+    "next": "PRODUCT_ART",
+    "ru": {
+     "head": ["Весь каталог ASRP", "в одном списке."],
+     "sub": "У каждой строки своя стадия",
+     "desc": "Длинный чек. На нём курсы, разработка, искусство, вещи и книги, а цвет точки показывает стадию каждой строки.",
+     "reason": "Вы увидели весь список. Дальше: площадка, где у картины есть паспорт."
+    },
+    "en": {
+     "head": ["The whole ASRP", "catalogue in one list."],
+     "sub": "Every line shows its stage",
+     "desc": "A long receipt. It lists courses, engineering, art, goods and books, and the colour of the dot shows the stage of each line.",
+     "reason": "You have seen the whole list. Next: the marketplace where a painting has a passport."
+    },
+    "facts": [
+     {
+      "icon": "cap",
+      "stage": "works",
+      "ru": ["14 курсов", "от 1 480 долларов", "14 курсов, от 1 480 до 9 990 долларов"],
+      "en": ["14 courses", "from USD 1,480", "14 courses, USD 1,480 to 9,990"]
+     },
+     {
+      "icon": "rings",
+      "stage": "works",
+      "ru": ["Обучение команды", "от трёх человек", "Обучение команды от трёх человек"],
+      "en": ["Team courses", "for three or more", "Courses for a team of three or more"]
+     },
+     {
+      "icon": "wrench",
+      "stage": "works",
+      "ru": ["Разработка", "по договору", "Разработка по договору"],
+      "en": ["Engineering", "by contract", "Engineering by contract"]
+     },
+     {
+      "icon": "medal",
+      "stage": "dev",
+      "ru": ["3 500 долларов", "номерной кристалл", "3 500 долларов, номерной предмет искусства"],
+      "en": ["USD 3,500", "a numbered crystal", "USD 3,500"]
+     }
+    ]
+   },
+   "PRODUCT_ART": {
+    "icon": "art",
+    "scene": "gallery",
+    "stage": "built",
+    "next": "GOODS_AND_CROWDFUNDING",
+    "ru": {
+     "head": ["Картина, у которой", "есть паспорт."],
+     "sub": "Документы проверяют три эксперта",
+     "desc": "Картина под тремя лампами. Рядом её паспорт, внизу три отметки: столько экспертов проверяют документы.",
+     "reason": "Вы узнали, как продаётся картина. Дальше: какие ещё вещи делает ASRP и когда они выйдут."
+    },
+    "en": {
+     "head": ["A painting that has", "its own passport."],
+     "sub": "Three experts check the documents",
+     "desc": "A painting under three lamps. Its passport is beside it, and three marks below stand for the three experts who check the documents.",
+     "reason": "You have seen how a painting is sold. Next: which other things ASRP makes and when they come out."
+    },
+    "facts": [
+     {
+      "icon": "coin",
+      "stage": "built",
+      "ru": ["80 %", "цены получает автор", "80 % получает автор"],
+      "en": ["80%", "goes to the author", "80% goes to the author"]
+     },
+     {
+      "icon": "eye",
+      "stage": "built",
+      "ru": ["Три эксперта", "судят независимо", "Три эксперта пишут заключения отдельно"],
+      "en": ["Three experts", "judge separately", "Three experts report separately"]
+     },
+     {
+      "icon": "seal",
+      "stage": "built",
+      "ru": ["Сертификат", "с QR-кодом", "сертификат оценки с QR-кодом"],
+      "en": ["A certificate", "with a QR code", "an assessment certificate with a QR code"]
+     },
+     {
+      "icon": "key",
+      "stage": "built",
+      "ru": ["49 инструментов", "для автора и его ИИ", "Доступно 49 инструментов"],
+      "en": ["49 tools", "for authors and their AI", "It has 49 tools"]
+     }
+    ],
+    "strip": {
+     "ru": "Шесть шагов работы от паспорта до выплаты",
+     "en": "Six steps of a work, from passport to payout",
+     "items": [
+      [
+       "pencil",
+       null,
+       ["1. Паспорт", "от автора"],
+       ["1. Passport", "from the author"]
+      ],
+      [
+       "eye",
+       null,
+       ["2. Оценка", "три эксперта"],
+       ["2. Review", "three experts"]
+      ],
+      [
+       "seal",
+       null,
+       ["3. Сертификат", "с QR-кодом"],
+       ["3. Certificate", "with a QR code"]
+      ],
+      [
+       "cart",
+       null,
+       ["4. Продажа", "работа на сайте"],
+       ["4. Listing", "offered for sale"]
+      ],
+      [
+       "coin",
+       null,
+       ["5. Оплата", "20 % платформе"],
+       ["5. Payment", "20% to platform"]
+      ],
+      [
+       "person",
+       null,
+       ["6. Выплата", "её проверяют"],
+       ["6. Payout", "double-checked"]
+      ]
+     ]
+    }
+   },
+   "GOODS_AND_CROWDFUNDING": {
+    "icon": "~box",
+    "scene": "calendar",
+    "stage": "dev",
+    "next": "PRODUCT_DAAT_CRYSTAL",
+    "ru": {
+     "head": ["Пять запусков", "в 2027 году."],
+     "sub": "Первый намечен на 12 января",
+     "desc": "Календарь на год. Открыты пять окошек: в январе кристалл, в марте картина, в апреле дыхательный тренажёр, в июне карты Таро, в сентябре набор электроники.",
+     "reason": "Вы увидели календарь запусков. Дальше: вещь, которая открывает его в январе."
+    },
+    "en": {
+     "head": ["Five launches", "in 2027."],
+     "sub": "The first is set for 12 January",
+     "desc": "A calendar of the year. Five windows are open: a crystal in January, a painting in March, a breathing trainer in April, Tarot cards in June and an electronics kit in September.",
+     "reason": "You have seen the launch calendar. Next: the object that opens it in January."
+    },
+    "facts": [
+     {
+      "icon": "medal",
+      "stage": "dev",
+      "ru": ["Кристалл DAAT", "кампания подготовлена", "кампания подготовлена"],
+      "en": ["DAAT crystal", "campaign prepared", "campaign prepared"]
+     },
+     {
+      "icon": "wave",
+      "stage": "dev",
+      "ru": ["Inspira-X", "есть рабочий образец", "есть рабочий образец"],
+      "en": ["Inspira-X", "a working unit exists", "a working unit exists"]
+     },
+     {
+      "icon": "star",
+      "stage": "dev",
+      "ru": ["Карты Таро", "учебные карты готовы", "карты готовы"],
+      "en": ["Tarot cards", "study cards are ready", "cards ready"]
+     },
+     {
+      "icon": "play",
+      "stage": "dev",
+      "ru": ["138 файлов", "аудиопрограмм", "138 аудиофайлов"],
+      "en": ["138 files", "of audio programs", "138 audio files"]
+     }
+    ]
+   },
+   "PRODUCT_DAAT_CRYSTAL": {
+    "icon": "daat",
+    "scene": "crystal",
+    "stage": "dev",
+    "next": "PRODUCT_INSPIRA_X",
+    "ru": {
+     "head": ["Синий кристалл", "со своим номером."],
+     "sub": "В серии 32 штуки",
+     "desc": "Диск из синих кристаллов медного купороса на подставке. На бирке стоит его номер в серии: 1 из 32.",
+     "reason": "Вы увидели вещь для коллекции. Дальше: прибор для занятий дыханием."
+    },
+    "en": {
+     "head": ["A blue crystal", "with its own number."],
+     "sub": "A series of 32 pieces",
+     "desc": "A disc of blue copper sulphate crystals on a stand. The tag shows its number in the series: 1 of 32.",
+     "reason": "You have seen an object for a collection. Next: a device for breathing practice."
+    },
+    "facts": [
+     {
+      "icon": "medal",
+      "stage": "dev",
+      "ru": ["32 номера", "во всей серии", "В серии 32 штуки"],
+      "en": ["32 numbers", "in the whole series", "The series has 32 pieces"]
+     },
+     {
+      "icon": "coin",
+      "stage": null,
+      "ru": ["3 500 долларов", "цена по прайс-листу", "Цена по прайс-листу — 3 500 долларов"],
+      "en": ["USD 3,500", "list price", "The list price is USD 3,500"]
+     },
+     {
+      "icon": "clock",
+      "stage": null,
+      "ru": ["С 2020 года", "одна линия кристаллов", "Одна линия с 2020 года"],
+      "en": ["Since 2020", "one line of crystals", "One line since 2020"]
+     },
+     {
+      "icon": "rocket",
+      "stage": "plan",
+      "ru": ["12 января 2027", "старт кампании", "12 января 2027"],
+      "en": ["12 January 2027", "campaign start", "12 January 2027"]
+     }
+    ]
+   },
+   "PRODUCT_INSPIRA_X": {
+    "icon": "inspira",
+    "scene": "belts",
+    "stage": "dev",
+    "next": "PRODUCT_FASHION",
+    "ru": {
+     "head": ["Тренажёр, который", "следит за дыханием."],
+     "sub": "Два пояса и датчик ЭКГ",
+     "desc": "Манекен с двумя поясами и датчиком. На экране рядом три линии: одна от сердца, две от дыхания.",
+     "reason": "Вы увидели прибор для дыхания. Дальше: одежда, которую ASRP хочет вырастить."
+    },
+    "en": {
+     "head": ["A trainer that", "follows your breathing."],
+     "sub": "Two belts and an ECG sensor",
+     "desc": "A mannequin with two belts and a sensor. The screen beside it shows three lines: one from the heart and two from the breathing.",
+     "reason": "You have seen a breathing device. Next: clothing that ASRP wants to grow."
+    },
+    "facts": [
+     {
+      "icon": "wave",
+      "stage": "dev",
+      "ru": ["22 методики", "ведёт устройство", "по 22 дыхательным методикам"],
+      "en": ["22 methods", "guided by the device", "through 22 breathing methods"]
+     },
+     {
+      "icon": "wrench",
+      "stage": "dev",
+      "ru": ["Образец", "уже работает", "есть рабочий образец"],
+      "en": ["A working unit", "already exists", "a working unit exists"]
+     },
+     {
+      "icon": "page",
+      "stage": null,
+      "ru": ["77 человек", "в исследовании", "77 человек, 4 недели"],
+      "en": ["77 people", "in the study", "77 people, 4 weeks"]
+     },
+     {
+      "icon": "rocket",
+      "stage": "plan",
+      "ru": ["13 апреля 2027", "старт кампании", "13 апреля 2027"],
+      "en": ["13 April 2027", "campaign start", "13 April 2027"]
+     }
+    ]
+   },
+   "PRODUCT_FASHION": {
+    "icon": "fashion",
+    "scene": "sprout",
+    "stage": "plan",
+    "next": "door:earn",
+    "ru": {
+     "head": ["Одежда, которую", "хотят вырастить."],
+     "sub": "Из растений, бактерий и грибов",
+     "desc": "Футболка растёт из цветочного горшка. Рядом грибы и бактерии: из них и из растений ASRP хочет получать ткань.",
+     "reason": "Вы увидели все вещи за этой дверью. Дальше: как они и всё остальное приносят деньги."
+    },
+    "en": {
+     "head": ["Clothing that ASRP", "wants to grow."],
+     "sub": "From plants, bacteria and fungi",
+     "desc": "A T-shirt grows from a flowerpot. Mushrooms and bacteria are beside it: ASRP wants to make fabric from them and from plants.",
+     "reason": "You have seen everything behind this door. Next: how these things and the rest bring in money."
+    },
+    "facts": [
+     {
+      "icon": "person",
+      "stage": "plan",
+      "ru": ["Три линии", "танец, сон, каждый день", "Три линии"],
+      "en": ["Three lines", "dance, night, every day", "Three lines"]
+     },
+     {
+      "icon": "leaf",
+      "stage": "plan",
+      "ru": ["Живые ткани", "растения и грибы", "живые ткани, выращенные из растений, бактерий и грибов"],
+      "en": ["Living textiles", "plants and fungi", "fabrics grown from plants, bacteria and fungi"]
+     },
+     {
+      "icon": "page",
+      "stage": null,
+      "ru": ["Черновые страницы", "уже в каталоге", "уже есть черновые страницы трёх линий одежды"],
+      "en": ["Draft pages", "already in catalogue", "already has draft pages for three clothing lines"]
+     },
+     {
+      "icon": "pencil",
+      "stage": "plan",
+      "ru": ["Дизайнеры", "первые коллекции", "небольшие коллекции с дизайнерами"],
+      "en": ["Designers", "the first collections", "small collections with designers"]
      }
     ]
    }

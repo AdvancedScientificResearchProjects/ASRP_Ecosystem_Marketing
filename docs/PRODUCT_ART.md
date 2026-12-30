@@ -2,20 +2,24 @@
 
 [ASRP ecosystem](../README.md) → [Art, devices, objects](sections/ART_AND_GOODS.md) → **ASRP.art**
 
+# ASRP Ecosystem — ASRP.art
+
 <!-- section-nav:start -->
-In this section: [Everything on sale and in the plans](WHAT_ASRP_SELLS.md) · **ASRP.art** · [Goods and launch dates](GOODS_AND_CROWDFUNDING.md) · [DAAT crystal](PRODUCT_DAAT_CRYSTAL.md) · [Inspira-X](PRODUCT_INSPIRA_X.md) · [ASRP.fashion](PRODUCT_FASHION.md)
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+**Stage:** <img src="assets/sections/stage-1.en.svg" height="24" align="absmiddle" alt="built">
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-art-mobile.en.svg"><img src="assets/sections/open-product-art.en.svg" width="100%" alt="A painting under three lamps. Its passport is beside it, and three marks below stand for the three experts who check the documents."></picture>
+
+*A painting under three lamps. Its passport is beside it, and three marks below stand for the three experts who check the documents.*
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/facts-product-art-mobile.en.svg"><img src="assets/sections/facts-product-art.en.svg" width="100%" alt="In short. 80%: goes to the author (built); Three experts: judge separately (built); A certificate: with a QR code (built); 49 tools: for authors and their AI (built)"></picture>
+
+**On this page:** [The path of a sale](#the-path-of-a-sale) · [How it will earn](#how-it-will-earn) · [What is built today](#what-is-built-today) · [Its place in the Global Mental System](#its-place-in-the-global-mental-system) · [How authors and staff work](#how-authors-and-staff-work) · [Numbers](#numbers) · [What is left to do](#what-is-left-to-do) · [How to say it outside](#how-to-say-it-outside) · [Where next](#where-next)
 
 <!-- section-nav:end -->
 
-<div align="center">
-
-# ASRP Ecosystem — ASRP.art
-
-</div>
-
 > Statuses and figures on this page are as of 29 December 2026. No sales figure is on file, so the only money figure here is the platform's fixed 20% share.
-
----
 
 **The idea behind it.** What a person brings back from a special state of consciousness, for example a painting from a lucid dream, should have value: the author decides: keep it, sell it or license it. This is ASRP's plan.
 
@@ -26,25 +30,33 @@ In this section: [Everything on sale and in the plans](WHAT_ASRP_SELLS.md) · **
 
 ASRP.art is a point of sale: a person with an ASRP ID comes here to buy a work. The path of a sale is on [How ASRP earns](MONEY_WHEEL.md), and the expert's road, step by step, is in [From a course to a product and a role](PRODUCT_LINES.md#from-student-to-expert-on-asrpart).
 
-| Line | What happens · stage |
-|---|---|
-| ASRP ID → ASRP.art | A buyer opens the page of a work<br>*Stage:* built |
-| ASRP.art → ecosystem payment | The buyer pays for the work<br>*Stage:* built |
-| Ecosystem payment → author | 80% goes to the author<br>*Stage:* built |
-| Ecosystem payment → platform | 20% goes to the platform<br>*Stage:* built |
+<sub>Line · What happens · stage</sub>
+
+<img align="left" width="64" src="assets/sections/in-eye-art.svg" alt=""> **ASRP ID → ASRP.art**<br>A buyer opens the page of a work<br>*Stage:* <img src="assets/sections/stage-1.en.svg" height="24" align="absmiddle" alt="built"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-coin-art.svg" alt=""> **ASRP.art → ecosystem payment**<br>The buyer pays for the work<br>*Stage:* <img src="assets/sections/stage-1.en.svg" height="24" align="absmiddle" alt="built"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-person-art.svg" alt=""> **Ecosystem payment → author**<br>80% goes to the author<br>*Stage:* <img src="assets/sections/stage-1.en.svg" height="24" align="absmiddle" alt="built"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-art-art.svg" alt=""> **Ecosystem payment → platform**<br>20% goes to the platform<br>*Stage:* <img src="assets/sections/stage-1.en.svg" height="24" align="absmiddle" alt="built"><br clear="left">
 
 ## How it will earn
 
-| Mechanism | Stage · what is known about amounts |
-|---|---|
-| Commission on the sale of a work | built<br>*What is known about amounts:* 20% of the price, taken from the author's payout and not added to the buyer's price |
-| Paid certificate of viewers' reactions (SPR, see below) | planned<br>*What is known about amounts:* Not set |
-| Commission on works listed on [ASRP.exchange](PRODUCT_EXCHANGE.md) | planned<br>*What is known about amounts:* Not set |
-| Numbered prints with a passport, original and commissioned paintings | in development<br>*What is known about amounts:* Prices to be set; launch planned for 2 March 2027, see [Goods and crowdfunding](GOODS_AND_CROWDFUNDING.md) |
+<sub>Mechanism · Stage · what is known about amounts</sub>
+
+<img align="left" width="64" src="assets/sections/in-coin-art-92.svg" alt=""> **Commission on the sale of a work**<br><img src="assets/sections/stage-1.en.svg" height="24" align="absmiddle" alt="built"><br>*What is known about amounts:* 20% of the price, taken from the author's payout and not added to the buyer's price<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-seal-art.svg" alt=""> **Paid certificate of viewers' reactions (SPR, see below)**<br><img src="assets/sections/stage-3.en.svg" height="24" align="absmiddle" alt="planned"><br>*What is known about amounts:* Not set<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-exchange-art.svg" alt=""> **Commission on works listed on [ASRP.exchange](PRODUCT_EXCHANGE.md)**<br><img src="assets/sections/stage-3.en.svg" height="24" align="absmiddle" alt="planned"><br>*What is known about amounts:* Not set<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-brush-art-92.svg" alt=""> Numbered prints with a passport, original and commissioned paintings<br><img src="assets/sections/stage-2.en.svg" height="24" align="absmiddle" alt="in development"><br>*What is known about amounts:* Prices to be set; launch planned for 2 March 2027, see [Goods and crowdfunding](GOODS_AND_CROWDFUNDING.md)<br clear="left">
 
 ## What is built today
 
-The whole path of a work is built. The payment step opens by the owner's decision, so sales are "built", not "running":
+<picture><source media="(max-width: 600px)" srcset="assets/sections/strip-product-art-mobile.en.svg"><img src="assets/sections/strip-product-art.en.svg" width="100%" alt="Six steps of a work, from passport to payout: 1. Passport, from the author; 2. Review, three experts; 3. Certificate, with a QR code; 4. Listing, offered for sale; 5. Payment, 20% to platform; 6. Payout, double-checked"></picture>
+
+The whole path of a work is built. The payment step is not open yet, so sales are "built", not "running":
 
 1. The author files the work with its passport.
 2. Three experts report separately, without seeing each other's reports. The majority decides.
@@ -59,12 +71,15 @@ The experts check rules and documents. They do not set a value and do not confir
 
 The ecosystem plans a role called the certified operator: a [school](SCHOOL.md#what-a-graduate-becomes) graduate who certifies crystals for a share of the sale. ASRP.art already has the closest built mechanism.
 
-| Part | On ASRP.art · for the certified operator |
-|---|---|
-| Who assesses | Three experts, blind to each other: built<br>*For the certified operator:* A school graduate: planned |
-| Proof for the buyer | Certificate with a QR code: built<br>*For the certified operator:* Crystal certification programme: planned |
-| Link to the school | The expert application asks for the number of the school's document: built<br>*For the certified operator:* Accreditation and a diploma after the course: running; its serial number: planned |
-| Pay for the assessor | Payment to experts: planned<br>*For the certified operator:* A share of the sale: planned |
+<sub>Part · On ASRP.art · for the certified operator</sub>
+
+<img align="left" width="64" src="assets/sections/in-eye-art.svg" alt=""> **Who assesses**<br>Three experts, blind to each other: built<br>*For the certified operator:* A school graduate: planned<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-seal-art.svg" alt=""> **Proof for the buyer**<br>Certificate with a QR code: built<br>*For the certified operator:* Crystal certification programme: planned<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-cap-art-92.svg" alt=""> **Link to the school**<br>The expert application asks for the number of the school's document: built<br>*For the certified operator:* Accreditation and a diploma after the course: running; its serial number: planned<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-coin-art.svg" alt=""> **Pay for the assessor**<br>Payment to experts: planned<br>*For the certified operator:* A share of the sale: planned<br clear="left">
 
 One step, a serial number on the school's diploma, moves both paths forward.
 
@@ -74,41 +89,55 @@ ASRP.art and the crystal have one root. The school's 2020 lectures on artifacts 
 
 Inside [GMS](PRODUCT_GMS.md) the idea goes further, and each step has its own stage:
 
-| Step | What happens · stage |
-|---|---|
-| **An artist learns to hold a state** | the Lucid Dreams course can serve as training for artists who work from dreams<br>*Stage:* course: running |
-| **A work is made and assessed** | passport, three blind reports, certificate<br>*Stage:* built |
-| **Reactions are measured** | SPR, the Sensing Platform of Reactions, is to record how viewers respond to a work and add that to its passport<br>*Stage:* planned |
-| **The work enters the network** | GMS keeps a record of the work and of its author's rights<br>*Stage:* planned |
-| **The work is offered on [ASRP.exchange](PRODUCT_EXCHANGE.md)** | certified art stands there next to dreams, forecasts and Tarot readings<br>*Stage:* planned |
+<sub>Step · What happens · stage</sub>
+
+<img align="left" width="64" src="assets/sections/in-cap-art-92.svg" alt=""> **An artist learns to hold a state**<br>the Lucid Dreams course can serve as training for artists who work from dreams<br>*Stage:* course: <img src="assets/sections/stage-0.en.svg" height="24" align="absmiddle" alt="running"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-brush-art.svg" alt=""> **A work is made and assessed**<br>passport, three blind reports, certificate<br>*Stage:* <img src="assets/sections/stage-1.en.svg" height="24" align="absmiddle" alt="built"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-chart-art-92.svg" alt=""> **Reactions are measured**<br>SPR, the Sensing Platform of Reactions, is to record how viewers respond to a work and add that to its passport<br>*Stage:* <img src="assets/sections/stage-3.en.svg" height="24" align="absmiddle" alt="planned"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-gms-art.svg" alt=""> **The work enters the network**<br>GMS keeps a record of the work and of its author's rights<br>*Stage:* <img src="assets/sections/stage-3.en.svg" height="24" align="absmiddle" alt="planned"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-exchange-art.svg" alt=""> **The work is offered on [ASRP.exchange](PRODUCT_EXCHANGE.md)**<br>certified art stands there next to dreams, forecasts and Tarot readings<br>*Stage:* <img src="assets/sections/stage-3.en.svg" height="24" align="absmiddle" alt="planned"><br clear="left">
 
 Today's experts check rules and documents. They do not judge the state in which a work was made, and SPR has no results to show yet.
 
 ## How authors and staff work
 
-- **Web panel.** Authors file works, experts write reports, staff list works and record payouts. An author applies for accreditation once on asrp.tech. Serial numbers on diplomas, for experts, are planned (see [The backbone](TECH_BACKBONE.md) and [the school](SCHOOL.md)).
-- **Personal-key server.** An author can connect their own AI assistant with a personal key. It has 49 tools for preparing a work and submitting it for review. None of them can publish.
-- **People decide.** The assessment, the listing and the payout stay with people.
+<img align="left" width="64" src="assets/sections/in-pencil-art-92.svg" alt=""> **Web panel.**<br>Authors file works, experts write reports, staff list works and record payouts. An author applies for accreditation once on asrp.tech. Serial numbers on diplomas, for experts, are planned (see [The backbone](TECH_BACKBONE.md) and [the school](SCHOOL.md)).<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-key-art-92.svg" alt=""> **Personal-key server.**<br>An author can connect their own AI assistant with a personal key. It has 49 tools for preparing a work and submitting it for review. None of them can publish.<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-person-art.svg" alt=""> **People decide.**<br>The assessment, the listing and the payout stay with people.<br clear="left">
 
 ## Numbers
 
-| Figure | Value | Date |
-|---|---|---|
-| Works shown on the site | 3 | 24 December 2026 |
-| Experts per work | 3 | 29 December 2026 |
-| Platform commission | 20% | 29 December 2026 |
-| Tools on the author server | 49 | 29 December 2026 |
+<sub>Figure · Value · Date</sub>
+
+<img align="left" width="32" src="assets/sections/in-brush-art.svg" alt=""> **Works shown on the site**: 3; 24 December 2026<br clear="left">
+
+<img align="left" width="32" src="assets/sections/in-eye-art.svg" alt=""> **Experts per work**: 3; 29 December 2026<br clear="left">
+
+<img align="left" width="32" src="assets/sections/in-coin-art.svg" alt=""> **Platform commission**: 20%; 29 December 2026<br clear="left">
+
+<img align="left" width="32" src="assets/sections/in-key-art.svg" alt=""> **Tools on the author server**: 49; 29 December 2026<br clear="left">
 
 ## What is left to do
 
-| Link | What exists · what is missing |
-|---|---|
-| Catalogue | Three works on the site<br>*What is missing:* More works, creation records for them, and real profiles in place of test ones |
-| Expert programme | The expert role and the assessment process<br>*What is missing:* A list of the courses that prepare an expert; serial numbers on the school's diplomas |
-| Payment to experts | Payouts to authors are recorded by staff<br>*What is missing:* A rule and a rate for experts |
-| Physical delivery | Ecosystem payment; delivery of goods is handled with DHL (owner-stated, not verified)<br>*What is missing:* Address, delivery and returns inside ecosystem payment — in development |
-| Automatic payouts | Recorded payouts with a second person's check<br>*What is missing:* Automatic transfer |
-| Place in [GMS](PRODUCT_GMS.md) | The marketplace and the assessment<br>*What is missing:* SPR measurements, the GMS record and the exchange |
+<sub>Link · What exists · what is missing</sub>
+
+<img align="left" width="64" src="assets/sections/in-shelf-art-92.svg" alt=""> **Catalogue**<br>Three works on the site<br>*What is missing:* More works, creation records for them, and real profiles in place of test ones<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-cap-art-92.svg" alt=""> **Expert programme**<br>The expert role and the assessment process<br>*What is missing:* A list of the courses that prepare an expert; serial numbers on the school's diplomas<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-coin-art.svg" alt=""> **Payment to experts**<br>Payouts to authors are recorded by staff<br>*What is missing:* A rule and a rate for experts<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-box-art-116.svg" alt=""> **Physical delivery**<br>Ecosystem payment; delivery of goods is handled with DHL (owner-stated, not verified)<br>*What is missing:* Address, delivery and returns inside ecosystem payment — in development<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-out-art.svg" alt=""> **Automatic payouts**<br>Recorded payouts with a second person's check<br>*What is missing:* Automatic transfer<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-gms-art.svg" alt=""> **Place in [GMS](PRODUCT_GMS.md)**<br>The marketplace and the assessment<br>*What is missing:* SPR measurements, the GMS record and the exchange<br clear="left">
 
 ## How to say it outside
 
@@ -117,13 +146,29 @@ Today's experts check rules and documents. They do not judge the state in which 
 - The product plans also describe [measuring viewers' reactions to art](PATHS_TO_MONEY_PRODUCTS.md). That is a separate research idea and not part of today's assessment.
 
 <!-- page-nav:start -->
-<!-- generated by tools/build_nav.py from docs/data/site_map.json; do not edit by hand -->
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+## Where next
+
+You have seen how a painting is sold. Next: which other things ASRP makes and when they come out. **[Goods and launch dates →](GOODS_AND_CROWDFUNDING.md)**
+
+<a href="GOODS_AND_CROWDFUNDING.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/go-goods-and-crowdfunding-mobile.en.svg"><img src="assets/sections/go-goods-and-crowdfunding.en.svg" width="100%" alt="Goods and launch dates"></picture></a>
+
+**More behind this door**
+
+<a href="WHAT_ASRP_SELLS.md"><img src="assets/sections/mini-what-asrp-sells.en.svg" width="148" alt="Everything on sale and in the plans"></a> <img src="assets/sections/here-product-art.en.svg" width="148" alt="ASRP.art (you are here)"> <a href="GOODS_AND_CROWDFUNDING.md"><img src="assets/sections/mini-goods-and-crowdfunding.en.svg" width="148" alt="Goods and launch dates"></a> <a href="PRODUCT_DAAT_CRYSTAL.md"><img src="assets/sections/mini-product-daat-crystal.en.svg" width="148" alt="DAAT crystal"></a> <a href="PRODUCT_INSPIRA_X.md"><img src="assets/sections/mini-product-inspira-x.en.svg" width="148" alt="Inspira-X"></a> <a href="PRODUCT_FASHION.md"><img src="assets/sections/mini-product-fashion.en.svg" width="148" alt="ASRP.fashion"></a>
+
+[Everything on sale and in the plans](WHAT_ASRP_SELLS.md) · **ASRP.art** · [Goods and launch dates](GOODS_AND_CROWDFUNDING.md) · [DAAT crystal](PRODUCT_DAAT_CRYSTAL.md) · [Inspira-X](PRODUCT_INSPIRA_X.md) · [ASRP.fashion](PRODUCT_FASHION.md)
+
+**Back to the door:** [Art, devices, objects](sections/ART_AND_GOODS.md)
+
+<a href="sections/ART_AND_GOODS.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/gate-art-mobile.en.svg"><img src="assets/sections/gate-art.en.svg" width="100%" alt="Art, devices, objects"></picture></a>
+
+**All ten doors:** [Company](sections/COMPANY.md) · [Research and patents](sections/RESEARCH.md) · [Media](sections/MEDIA_AND_JOURNAL.md) · [School](sections/SCHOOL.md) · [Consciousness economy](sections/GMS_AND_GFS.md) · [Art, devices, objects](sections/ART_AND_GOODS.md) · [How ASRP earns](sections/HOW_ASRP_EARNS.md) · [For partners and patrons](sections/PARTNERS_AND_PATRONS.md) · [Technology and AI](sections/TECHNOLOGY_AND_AI.md) · [Memory and hubs](sections/REPOSITORIES.md)
+
+[Main page](../README.md) · [All pages](README.md)
 
 ---
-
-[← Everything ASRP sells](WHAT_ASRP_SELLS.md) · [Art, devices, objects](sections/ART_AND_GOODS.md) · [Goods and crowdfunding →](GOODS_AND_CROWDFUNDING.md)
-
-[↑ Main page](../README.md) · [ASRP in five minutes](ASRP_IN_FIVE_MINUTES.md) · [All pages](README.md)
 
 **Last updated:** 2026-12-30 · [↑ Back to top](#asrp-ecosystem--asrpart) · [EN](PRODUCT_ART.md) · [RU](PRODUCT_ART.ru.md)
 

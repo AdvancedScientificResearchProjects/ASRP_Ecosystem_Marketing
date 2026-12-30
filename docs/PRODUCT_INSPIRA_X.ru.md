@@ -2,20 +2,24 @@
 
 [Экосистема ASRP](../README.ru.md) → [Искусство, приборы, вещи](sections/ART_AND_GOODS.ru.md) → **Inspira-X**
 
+# Экосистема ASRP — Inspira-X
+
 <!-- section-nav:start -->
-В этом разделе: [Всё, что в продаже и в планах](WHAT_ASRP_SELLS.ru.md) · [ASRP.art](PRODUCT_ART.ru.md) · [Товары и даты запуска](GOODS_AND_CROWDFUNDING.ru.md) · [Кристалл DAAT](PRODUCT_DAAT_CRYSTAL.ru.md) · **Inspira-X** · [ASRP.fashion](PRODUCT_FASHION.ru.md)
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+**Стадия:** <img src="assets/sections/stage-5.ru.svg" height="24" align="absmiddle" alt="в разработке">
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-inspira-x-mobile.ru.svg"><img src="assets/sections/open-product-inspira-x.ru.svg" width="100%" alt="Манекен с двумя поясами и датчиком. На экране рядом три линии: одна от сердца, две от дыхания."></picture>
+
+*Манекен с двумя поясами и датчиком. На экране рядом три линии: одна от сердца, две от дыхания.*
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/facts-product-inspira-x-mobile.ru.svg"><img src="assets/sections/facts-product-inspira-x.ru.svg" width="100%" alt="Главное. 22 методики: ведёт устройство (в разработке); Образец: уже работает (в разработке); 77 человек: в исследовании; 13 апреля 2027: старт кампании (план)"></picture>
+
+**На этой странице:** [Для кого он](#для-кого-он) · [На какой он стадии](#на-какой-он-стадии) · [Как он будет зарабатывать](#как-он-будет-зарабатывать) · [Что берёт и что даёт](#что-берёт-и-что-даёт) · [Что за ним стоит](#что-за-ним-стоит) · [Что осталось сделать](#что-осталось-сделать) · [Куда дальше](#куда-дальше)
 
 <!-- section-nav:end -->
 
-<div align="center">
-
-# Экосистема ASRP — Inspira-X
-
-</div>
-
 > Статусы на этой странице приведены на 29 декабря 2026 года. Inspira-X в разработке. Цена не назначена, дата запуска — план.
-
----
 
 [Inspira-X](https://asrp.tech/ru/projects/inspira-x) — дыхательный тренажёр. Два пояса следят за дыханием, датчик ЭКГ — за сердцем, а устройство ведёт человека по 22 дыхательным методикам. Это тренажёр для хорошего самочувствия, а не медицинское изделие.
 
@@ -25,12 +29,15 @@
 
 ## На какой он стадии
 
-| Шаг | Стадия |
-|---|---|
-| Устройство | в разработке; есть рабочий образец |
-| Краудфандинговая кампания, 13 апреля 2027 | план |
-| Продажа в магазине ASRP после кампании | магазин в разработке |
-| Работа с клубами и спортом | план |
+<sub>Шаг · Стадия</sub>
+
+<img align="left" width="64" src="assets/sections/in-inspira-art.svg" alt=""> **Устройство**<br><img src="assets/sections/stage-5.ru.svg" height="24" align="absmiddle" alt="в разработке">; есть рабочий образец<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-rocket-art.svg" alt=""> **Краудфандинговая кампания, 13 апреля 2027**<br><img src="assets/sections/stage-6.ru.svg" height="24" align="absmiddle" alt="план"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-cart-art.svg" alt=""> **Продажа в магазине ASRP после кампании**<br>магазин <img src="assets/sections/stage-5.ru.svg" height="24" align="absmiddle" alt="в разработке"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-rings-art.svg" alt=""> **Работа с клубами и спортом**<br><img src="assets/sections/stage-6.ru.svg" height="24" align="absmiddle" alt="план"><br clear="left">
 
 ## Как он будет зарабатывать
 
@@ -38,13 +45,15 @@
 
 ## Что берёт и что даёт
 
-- **Берёт:** аудиторию двух курсов на близкую тему — «Дыхательные практики» и [«Осознанные сновидения»](PRODUCT_LINES.ru.md#осознанные-сновидения-от-статьи-к-курсу-и-прибору). Курсы работают. По плану Inspira-X станет прибором курса дыхательных практик, а работать над ней будут выпускники инженерных курсов (план).
-- **Даёт:** товар для [контура 2](PRODUCT_LINES.ru.md#контур-2-от-журнала-к-товару-и-обратно) и [контура 7](PRODUCT_LINES.ru.md#контур-7-шоколад-и-товары-для-сна) (в разработке) и сигналы дыхания для [ASRP.drift](PRODUCT_DRIFT.ru.md) (план).
+<img align="left" width="64" src="assets/sections/in-in-art-116.svg" alt=""> **Берёт:**<br>аудиторию двух курсов на близкую тему — «Дыхательные практики» и [«Осознанные сновидения»](PRODUCT_LINES.ru.md#осознанные-сновидения-от-статьи-к-курсу-и-прибору). Курсы работают. По плану Inspira-X станет прибором курса дыхательных практик, а работать над ней будут выпускники инженерных курсов (план).<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-out-art.svg" alt=""> **Даёт:**<br>товар для [контура 2](PRODUCT_LINES.ru.md#контур-2-от-журнала-к-товару-и-обратно) и [контура 7](PRODUCT_LINES.ru.md#контур-7-шоколад-и-товары-для-сна) (в разработке) и сигналы дыхания для [ASRP.drift](PRODUCT_DRIFT.ru.md) (план).<br clear="left">
 
 ## Что за ним стоит
 
-- **Исследование и статья 001** в собственном журнале ASRP, [DOI 10.66082/asrp-2026-001](https://doi.org/10.66082/asrp-2026-001): 77 человек, 4 недели, измерения до и после. Группы сравнения не было, поэтому действия исследование не доказывает.
-- **Патентная заявка** KZ 2025/0914.1: подана в сентябре 2025 года, патент не выдан.
+<img align="left" width="64" src="assets/sections/in-page-art-92.svg" alt=""> **Исследование и статья 001**<br>в собственном журнале ASRP, [DOI 10.66082/asrp-2026-001](https://doi.org/10.66082/asrp-2026-001): 77 человек, 4 недели, измерения до и после. Группы сравнения не было, поэтому действия исследование не доказывает.<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-seal-art.svg" alt=""> **Патентная заявка**<br>KZ 2025/0914.1: подана в сентябре 2025 года, патент не выдан.<br clear="left">
 
 Польза для здоровья и преимущество перед другими устройствами не установлены. Шаги с записями — в [цепочке E](CHAINS.ru.md#e-inspira-x-от-пилота-к-устройству).
 
@@ -56,13 +65,29 @@
 - повторить исследование с группой сравнения.
 
 <!-- page-nav:start -->
-<!-- generated by tools/build_nav.py from docs/data/site_map.json; do not edit by hand -->
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+## Куда дальше
+
+Вы увидели прибор для дыхания. Дальше: одежда, которую ASRP хочет вырастить. **[ASRP.fashion →](PRODUCT_FASHION.ru.md)**
+
+<a href="PRODUCT_FASHION.ru.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/go-product-fashion-mobile.ru.svg"><img src="assets/sections/go-product-fashion.ru.svg" width="100%" alt="ASRP.fashion"></picture></a>
+
+**Ещё за этой дверью**
+
+<a href="WHAT_ASRP_SELLS.ru.md"><img src="assets/sections/mini-what-asrp-sells.ru.svg" width="148" alt="Всё, что в продаже и в планах"></a> <a href="PRODUCT_ART.ru.md"><img src="assets/sections/mini-product-art.ru.svg" width="148" alt="ASRP.art"></a> <a href="GOODS_AND_CROWDFUNDING.ru.md"><img src="assets/sections/mini-goods-and-crowdfunding.ru.svg" width="148" alt="Товары и даты запуска"></a> <a href="PRODUCT_DAAT_CRYSTAL.ru.md"><img src="assets/sections/mini-product-daat-crystal.ru.svg" width="148" alt="Кристалл DAAT"></a> <img src="assets/sections/here-product-inspira-x.ru.svg" width="148" alt="Inspira-X (вы здесь)"> <a href="PRODUCT_FASHION.ru.md"><img src="assets/sections/mini-product-fashion.ru.svg" width="148" alt="ASRP.fashion"></a>
+
+[Всё, что в продаже и в планах](WHAT_ASRP_SELLS.ru.md) · [ASRP.art](PRODUCT_ART.ru.md) · [Товары и даты запуска](GOODS_AND_CROWDFUNDING.ru.md) · [Кристалл DAAT](PRODUCT_DAAT_CRYSTAL.ru.md) · **Inspira-X** · [ASRP.fashion](PRODUCT_FASHION.ru.md)
+
+**Вернуться к двери:** [Искусство, приборы, вещи](sections/ART_AND_GOODS.ru.md)
+
+<a href="sections/ART_AND_GOODS.ru.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/gate-art-mobile.ru.svg"><img src="assets/sections/gate-art.ru.svg" width="100%" alt="Искусство, приборы, вещи"></picture></a>
+
+**Все десять дверей:** [Компания](sections/COMPANY.ru.md) · [Исследования и патенты](sections/RESEARCH.ru.md) · [Медиа](sections/MEDIA_AND_JOURNAL.ru.md) · [Школа](sections/SCHOOL.ru.md) · [Экономика сознания](sections/GMS_AND_GFS.ru.md) · [Искусство, приборы, вещи](sections/ART_AND_GOODS.ru.md) · [Как мы зарабатываем](sections/HOW_ASRP_EARNS.ru.md) · [Партнёрам и меценатам](sections/PARTNERS_AND_PATRONS.ru.md) · [Технологии и ИИ](sections/TECHNOLOGY_AND_AI.ru.md) · [Память и хабы](sections/REPOSITORIES.ru.md)
+
+[Главная страница](../README.ru.md) · [Все страницы](README.ru.md)
 
 ---
-
-[← Кристалл DAAT](PRODUCT_DAAT_CRYSTAL.ru.md) · [Искусство, приборы, вещи](sections/ART_AND_GOODS.ru.md) · [ASRP.fashion →](PRODUCT_FASHION.ru.md)
-
-[↑ Главная](../README.ru.md) · [ASRP за пять минут](ASRP_IN_FIVE_MINUTES.ru.md) · [Все страницы](README.ru.md)
 
 **Последнее обновление:** 2026-12-30 · [↑ Наверх](#экосистема-asrp--inspira-x) · [EN](PRODUCT_INSPIRA_X.md) · [RU](PRODUCT_INSPIRA_X.ru.md)
 
