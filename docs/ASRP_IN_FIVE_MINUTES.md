@@ -13,7 +13,7 @@
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-asrp-in-five-minutes-mobile.en.svg"><img src="assets/sections/facts-asrp-in-five-minutes.en.svg" width="100%" alt="In short. Research: 11 papers and reports (running); School: 14 courses, a diploma (running); Art and things: paintings, devices (in development); Economy of mind: an author and a price (planned)"></picture>
 
-**On this page:** [Who we are](#who-we-are) · [Why now](#why-now) · [How it all connects](#how-it-all-connects) · [Two examples](#two-examples) · [What ASRP does](#what-asrp-does) · [What the research has shown so far](#what-the-research-has-shown-so-far) · [How ASRP earns](#how-asrp-earns) · [Who stands behind it](#who-stands-behind-it) · [Choose your path](#choose-your-path) · [Where next](#where-next)
+**On this page:** [Who we are](#who-we-are) · [What the research has shown so far](#what-the-research-has-shown-so-far) · [Why now](#why-now) · [How it all connects](#how-it-all-connects) · [Two examples](#two-examples) · [What ASRP does](#what-asrp-does) · [How ASRP earns](#how-asrp-earns) · [Who stands behind it](#who-stands-behind-it) · [Choose your path](#choose-your-path) · [Where next](#where-next)
 
 <!-- section-nav:end -->
 
@@ -24,6 +24,15 @@
 ASRP (Advanced Scientific Research Projects) is a private research group. Our mission is to integrate scattered disciplines into a unified picture of the evolution of consciousness, matter and the Universe. We start small: we study what people notice but cannot explain yet. Why does a person sometimes understand in a dream that they are asleep? What changes in a person when they control their breathing? Do fields of a special shape influence living cells? What do people see in the sky when they speak of unidentified phenomena?
 
 From the research we make things that others can use: courses, devices, paintings and programs.
+
+## What the research has shown so far
+
+- **Dreams.** Eight people kept dream diaries; the [paper](https://doi.org/10.33140/IIMJ.02.01.06) counts 366 records. Then the group began to watch and discuss one series together, and the participants began to appear in each other's dreams more often: in 55 dreams of 202 against 21 of 164. Lucid dreams did not become more frequent: 48 against the earlier 62. This is an observation. One of the explanations is simple: in the second month the group recorded more dreams altogether. A comparison group will help to check whether the change is linked to the exercise. A separate work on forecasts from dreams found no significant link.
+- **Breathing.** In the [pilot](https://doi.org/10.66082/asrp-2026-001) 77 people trained for four weeks with two belts that show chest and belly breathing. At the start they made 16.6 breaths a minute on average, at the end 12.5. There was no comparison group, so it is not known what made the difference: the belts, the exercises themselves or daily attention to oneself. These are baseline numbers for the next experiment. The [Inspira-X](PRODUCT_INSPIRA_X.md) trainer is in development today.
+- **The hyperbolic field.** This is our hypothesis: a device of a special shape can influence living things. In the yeast experiment, 972 microscope images were taken and read in three ways. With one setting, in two cycles out of three, there were more cells than in the control: 205 against 112 on average. But in the first cycle the order was different, and nothing had been assumed about this setting in advance. No effect has been established. And in the blood plasma experiment an error in the method was found: one AI model chose the same sample in 8 cases out of 15 when it did not see the labels, and not once when it did. The label was suggesting the answer, so only blind assessments can be trusted. We published the [report](https://doi.org/10.66082/asrp-2026-003) together with what was not confirmed.
+- **Unidentified phenomena (UAP).** The [study](PRODUCT_UAP_STUDY.md) has 11 tracks: one small experiment of its own and 10 archives of other people's material. The archive of declassified documents holds 222 files, and exact copies were found among them. The number of documents is easy to mistake for the number of independent pieces of evidence, so the sources are counted first. The study makes no claim about the nature of the objects.
+
+[All 14 studies](sections/RESEARCH.md#projects-and-their-stages) · [publications and reports](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/publications/README.md) · [papers and patent applications with numbers](RESEARCH_AND_IP.md)
 
 ## Why now
 
@@ -82,15 +91,6 @@ The Breathing Practices course runs alongside: Inspira-X is planned as its devic
 
 Three more projects are planned: [ASRP.dance](PRODUCT_DANCE.md) (how the signals of the brain and the muscles differ in a complex unfamiliar movement), [ASRP.fashion](PRODUCT_FASHION.md) (clothes made of living textiles) and [ASRP.drift](PRODUCT_DRIFT.md) (whether one can measure how well a team is tuned to one another).
 
-## What the research has shown so far
-
-- **Dreams.** Eight people kept dream diaries; the [paper](https://doi.org/10.33140/IIMJ.02.01.06) counts 366 records. Then the group began to watch and discuss one series together, and the participants began to appear in each other's dreams more often: in 55 dreams of 202 against 21 of 164. Lucid dreams did not become more frequent: 48 against the earlier 62. This is an observation. One of the explanations is simple: in the second month the group recorded more dreams altogether. A comparison group will help to check whether the change is linked to the exercise. A separate work on forecasts from dreams found no significant link.
-- **Breathing.** The pilot with 77 participants is published and became the basis of Inspira-X.
-- **The hyperbolic field.** This is our hypothesis: a device of a special shape can influence living things. In the yeast experiment, 972 microscope images were taken and read in three ways. With one setting, in two cycles out of three, there were more cells than in the control: 205 against 112 on average. But in the first cycle the order was different, and nothing had been assumed about this setting in advance. No effect has been established. And in the blood plasma experiment an error in the method was found: one AI model chose the same sample in 8 cases out of 15 when it did not see the labels, and not once when it did. The label was suggesting the answer, so only blind assessments can be trusted. We published the [report](https://doi.org/10.66082/asrp-2026-003) together with what was not confirmed.
-- **Unidentified phenomena (UAP).** The [study](PRODUCT_UAP_STUDY.md) has 11 tracks: one small experiment of its own and 10 archives of other people's material. The archive of declassified documents holds 222 files, and exact copies were found among them. The number of documents is easy to mistake for the number of independent pieces of evidence, so the sources are counted first. The study makes no claim about the nature of the objects.
-
-[All studies and papers](RESEARCH_AND_IP.md)
-
 <a name="one-mechanism-for-every-project"></a>
 ## How ASRP earns
 
@@ -133,7 +133,7 @@ ASRP LLC has been operating in Florida since 2017, the Kazakhstan company ТОО
 
 <img align="left" width="64" src="assets/sections/in-rings-company.svg" alt=""> **Investor or partner:**<br>[the money wheel](MONEY_WHEEL.md), then [the eight contours](PRODUCT_LINES.md).<br clear="left">
 
-<img align="left" width="64" src="assets/sections/in-page-company.svg" alt=""> **Researcher or journalist:**<br>[research and patent applications](RESEARCH_AND_IP.md) and [documented chains](CHAINS.md).<br clear="left">
+<img align="left" width="64" src="assets/sections/in-page-company.svg" alt=""> **Researcher or journalist:**<br>[all 14 studies and open data](sections/RESEARCH.md#projects-and-their-stages), [research and patent applications](RESEARCH_AND_IP.md) and [documented chains](CHAINS.md).<br clear="left">
 
 <!-- page-nav:start -->
 <!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->

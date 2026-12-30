@@ -6,6 +6,9 @@
 
 ## 2026-12-30 — two pictures on the main page, dream studies, pages for FBHFS and the biophotonic system
 
+- “ASRP in five minutes”: research results come right after “Who we are”; the breathing pilot is told with its numbers and what
+  they do not show; links lead to all 14 studies and to the register of publications. A new cover: a researcher compares a
+  sensor signal, a written observation and a model's result.
 - “Technology and AI” has an open example: how we pass rules to agents and what checks the result; the example is this very
   repository. On the FBHFS page every pilot links to its open repository with the data.
 - “Consciousness economy” opens with two questions: what we can record and how to check it. Checking is described as two ways
