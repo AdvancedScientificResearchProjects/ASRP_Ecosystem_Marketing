@@ -10,7 +10,7 @@ Arcanum12th is ASRP's online school. Fourteen courses are on sale: microelectron
 
 *On the left a researcher shows a record of a whale dream with a question. On the right the same whale is on a task sheet: a student works on it with a pencil, and a mentor gives it a green mark.*
 
-**On this page:** [A student's road](#a-students-road) · [Why ASRP has a school](#why-asrp-has-a-school) · [Six roads: where a course leads](#six-roads-where-a-course-leads) · [What is taught here](#what-is-taught-here) · [What you can become](#what-you-can-become) · [What the school takes and what it gives](#what-the-school-takes-and-what-it-gives) · [Try it for free](#try-it-for-free) · [Where next](#where-next)
+**On this page:** [A student's road](#a-students-road) · [Why we have a school](#why-we-have-a-school) · [Six roads: where a course leads](#six-roads-where-a-course-leads) · [What is taught here](#what-is-taught-here) · [What you can become](#what-you-can-become) · [What the school takes and what it gives](#what-the-school-takes-and-what-it-gives) · [Try it for free](#try-it-for-free) · [Where next](#where-next)
 
 ## A student's road
 
@@ -24,9 +24,9 @@ Arcanum12th is ASRP's online school. Fourteen courses are on sale: microelectron
 
 **Study goes at their own pace.** There are video lessons, practice and homework. A mentor checks the work and says what to correct, and it can be handed in again. Telegram works for study too.
 
-**At the end ASRP accredits the student and issues a diploma.** It is ASRP's own document. After that one can take the next course or find something to do in ASRP projects.
+**At the end we accredit the student and issue a diploma.** It is our own document. After that one can take the next course or find something to do in ASRP projects.
 
-## Why ASRP has a school
+## Why we have a school
 
 The school does five jobs at once:
 

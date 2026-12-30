@@ -12,15 +12,15 @@ We want to stay independent: we sell no shares and count on seven different sour
 
 *A river between two shores: ASRP's observatory on one, a city on the other. A bridge is being built from both sides; a gap remains in the middle with a star above it, and two people reach for it.*
 
-**On this page:** [What ASRP offers and whom it seeks](#what-asrp-offers-and-whom-it-seeks) · [How a conversation begins](#how-a-conversation-begins) · [A patron: support the research](#a-patron-support-the-research) · [Seven sources of money](#seven-sources-of-money) · [An investor: understand the picture](#an-investor-understand-the-picture) · [Where next](#where-next)
+**On this page:** [What we offer and whom we seek](#what-we-offer-and-whom-we-seek) · [How a conversation begins](#how-a-conversation-begins) · [A patron: support the research](#a-patron-support-the-research) · [Seven sources of money](#seven-sources-of-money) · [An investor: understand the picture](#an-investor-understand-the-picture) · [Where next](#where-next)
 
 <picture><source media="(max-width: 600px)" srcset="../assets/sections/story-partners-mobile.en.svg"><img src="../assets/sections/story-partners.en.svg" width="100%" alt="Three ways: a partner starts with a pilot, a patron with support, an investor with questions"></picture>
 
-## What ASRP offers and whom it seeks
+## What we offer and whom we seek
 
 - **To a course author.** The school's platform, readers and promotion; the author receives 80% of every sale. We look for experts with rare knowledge.
 - **To a scientist.** A journal with DOIs and open repositories with data and code that let our calculations be checked again. Another laboratory cannot yet repeat the field experiment itself: we have not disclosed the design of the emitter. We look for strong papers, reviewers and laboratories ready to test our results. "Not confirmed" is an answer we need too.
-- **To a company.** A pilot, that is one small joint test. For example, ASRP studies whether the hyperbolic field changes the growth of seeds, yeast and algae; those who grow them can test it on their own material. ASRP also [writes software to order](../CONTRACT_ENGINEERING.md).
+- **To a company.** A pilot, that is one small joint test. For example, we study whether the hyperbolic field changes the growth of seeds, yeast and algae; those who grow them can test it on their own material. We also [write software to order](../CONTRACT_ENGINEERING.md).
 - **To a newsroom or a blogger.** Topics, interviews and material no one else has. We look for readers and joint issues.
 - **To a public body or a foundation.** Research to order and [GFS](../PRODUCT_GFS.md) forecasts once the system runs. We look for grants, orders and access to laboratories.
 
@@ -32,7 +32,7 @@ The same offer-and-seek table with its caveats, contacts, six working rules and 
 
 <picture><source media="(max-width: 600px)" srcset="../assets/sections/story-partners-talk-mobile.en.svg"><img src="../assets/sections/story-partners-talk.en.svg" width="100%" alt="An open repository, a publication, a post, a reply, a conversation"></picture>
 
-ASRP does not wait to be found. It puts data and method into an open repository, publishes a paper and talks about it when the topic is in the air. Most often on LinkedIn, where one can see who works where. Then it answers whoever replied. Three conversations with laboratories and companies began this way. No agreements have come of them yet.
+We do not wait to be found. We put data and method into an open repository, publish a paper and talk about it when the topic is in the air. Most often on LinkedIn, where one can see who works where. Then we answer whoever replied. Three conversations with laboratories and companies began this way. No agreements have come of them yet.
 
 <a href="../OUTREACH.md"><img align="left" width="84" src="../assets/sections/tile-outreach.svg" alt="Outreach"></a>
 **[Outreach](../OUTREACH.md)**<br>
@@ -44,7 +44,7 @@ Nine cases from practice, both good and bad. One is a public grant application t
 
 ## A patron: support the research
 
-A patron gives money to science and buys nothing: no share, no product. The tradition is old: ASRP's site recalls the Medici, Carnegie and Rockefeller, whose money supported artists and opened libraries. Contributions go to laboratories, open tools, journal submissions and these pages.
+A patron gives money to science and buys nothing: no share, no product. The tradition is old: our site recalls the Medici, Carnegie and Rockefeller, whose money supported artists and opened libraries. Contributions go to laboratories, open tools, journal submissions and these pages.
 
 Patron tiers run from 100 dollars to 100 thousand. A patron is promised a name on the site and in publications, invitations to closed meetings with the team, personal reports on what the contribution paid for, and contact with other patrons. You can [choose a tier](https://asrp.tech/en/patrons) or [give once](https://asrp.tech/en/donate/asrp).
 
@@ -68,7 +68,7 @@ Each of the seven sources in detail, the names of those who have already helped,
 
 ## An investor: understand the picture
 
-These pages are not an offer to invest. They show which markets ASRP studies, whom it wants to talk to and how it estimates its own value.
+These pages are not an offer to invest. They show which markets we study, whom we want to talk to and how we estimate our own value.
 
 <a href="../MARKET_ANALYSIS.md"><img align="left" width="84" src="../assets/sections/tile-market.svg" alt="Market analysis"></a>
 **[Market analysis](../MARKET_ANALYSIS.md)**<br>
@@ -76,7 +76,7 @@ Thirty markets in figures, each with a source, a date and a quotation. The argum
 
 <a href="../TARGET_MARKETS.md"><img align="left" width="84" src="../assets/sections/tile-targets.svg" alt="Target markets"></a>
 **[Target markets](../TARGET_MARKETS.md)**<br>
-Eight industries, from cultured meat to seeds and sports nutrition. For each it says exactly what ASRP wants to offer and which companies it intends to approach. They are targets, not partners.<br clear="left">
+Eight industries, from cultured meat to seeds and sports nutrition. For each it says exactly what we want to offer and which companies we intend to approach. They are targets, not partners.<br clear="left">
 
 <a href="../VALUATION_SUMMARY.md"><img align="left" width="84" src="../assets/sections/tile-valuation.svg" alt="Valuation in short"></a>
 **[Valuation in short](../VALUATION_SUMMARY.md)**<br>

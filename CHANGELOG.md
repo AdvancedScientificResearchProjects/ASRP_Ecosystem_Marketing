@@ -6,6 +6,9 @@
 
 ## 2026-12-30 — two pictures on the main page, dream studies, pages for FBHFS and the biophotonic system
 
+- The sections “For partners”, “Memory and hubs”, “School”, “Art, devices, objects”, “Media”, “Technology and AI”, “How we earn”
+  and “About ASRP” speak in the first person: “we study”, “we sell”, “we have”. The block on how we teach agents is a third of
+  its length and starts with a real case.
 - “ASRP in five minutes”: research results come right after “Who we are”; the breathing pilot is told with its numbers and what
   they do not show; links lead to all 14 studies and to the register of publications. A new cover: a researcher compares a
   sensor signal, a written observation and a model's result.

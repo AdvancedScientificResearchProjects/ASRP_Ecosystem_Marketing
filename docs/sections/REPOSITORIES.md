@@ -19,7 +19,7 @@ ASRP's knowledge used to be scattered over about 165 repositories, sites and jou
 Take the sentence "ASRP's researchers have filed seven patent applications". The memory holds it once. Beside it stand the document it comes from, a date and a status. There are four statuses:
 
 - **Documented:** a document says so. There are 462 such records.
-- **Stated:** ASRP itself says so, with no document yet. 698 of them.
+- **Stated:** we say so ourselves, with no document yet. 698 of them.
 - **Open:** the question is not settled. 88 of them.
 - **Refuted:** a document says the opposite, and a correction stands beside it. 26 of them.
 
@@ -33,7 +33,7 @@ The figures, patent applications, roles and sums from these pages, each beside i
 
 People used to look a company up in a search engine and read its site themselves. Now they often ask an AI assistant, such as ChatGPT or Claude: "What does ASRP do?" The assistant answers from what it finds in the open. If it finds scraps and old figures, it answers with mistakes.
 
-So ASRP prepares its knowledge in a way that lets a machine find it, understand it and retell it correctly. Every fact is written as a separate line with its source. At the front lies a short guide for the assistant, the file [`llms.txt`](../../llms.txt): it says what the company is and where to look for what. This preparation is called GEO, optimisation for AI search. It is what has long been done for search engines, except that the reader is now an assistant.
+So we prepare our knowledge in a way that lets a machine find it, understand it and retell it correctly. Every fact is written as a separate line with its source. At the front lies a short guide for the assistant, the file [`llms.txt`](../../llms.txt): it says what the company is and where to look for what. This preparation is called GEO, optimisation for AI search. It is what has long been done for search engines, except that the reader is now an assistant.
 
 This is tested on AI as well. Before the latest release of the memory three models answered 24 questions about ASRP from it, and all 72 answers were judged correct; the judge was a model too. ASRP's own [AI agents](TECHNOLOGY_AND_AI.md) read the same records.
 

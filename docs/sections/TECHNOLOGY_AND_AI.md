@@ -4,7 +4,7 @@
 
 # Technology and AI
 
-ASRP builds its work around artificial intelligence. It has its own AI agents: 915 roles, from neuroscience to journalism. Its own program for working with them, AION. Its own shared memory, from which the agents take facts. The team is three people, and they always have the last word.
+We build our work around artificial intelligence. We have our own AI agents: 915 roles, from neuroscience to journalism. Our own program for working with them, AION. Our own shared memory, from which the agents take facts. The team is three people, and we always have the last word.
 
 <picture><source media="(max-width: 600px)" srcset="../assets/sections/open-tech-mobile.en.svg"><img src="../assets/sections/open-tech.en.svg" width="100%" alt="On the left a cloud of dozens of linked dots, the AI agents. A finished draft goes from them to a person, who puts a green mark on it."></picture>
 
@@ -28,19 +28,15 @@ The roles form a hierarchy, like departments in an institute: medicine, neurosci
 
 ## How we teach agents to work by our standards
 
-An agent writes fast, but it does not know by itself what matters to us. So every rule goes through three steps: we explain why it is needed, pass it to the agents and check the result. The example is open: it is the repository you are reading now. Its pages and pictures were put together by AI agents under our direction, and the rules and checks lie beside them, in the folders `tools` and `tests`.
+When we give an agent a new page, we explain how a reader should find it. In this repository we allow no more than two clicks from the main page to any page in the contents. We turned this rule into a [navigation test](../../tests/test_hub.py).
 
-- **A reader must be able to find a page.** Suppose an agent added a page in two languages. Both open, but if nothing links to them, a reader will not find them. A program catches this mistake: a [check](../../tests/test_hub.py) requires that every page is no more than two clicks from the main page and that a way back and a way on lead from it.
-- **Lose nothing.** The texts of the earlier pages must not be shortened silently. A [program](../../tools/founder_text.py) compares each of their sentences with the current pages. If a sentence has changed, this must be recorded in the list of [what was, what is and why](../qa/TEXT_CHANGES.ru.md) (in Russian).
-- **One number in two languages.** A number in the Russian picture must match the number in the English one. A [program](../../tests/test_figure_consistency.py) checks this too.
+The test confirmed that the research section can be reached from the main page. But at first reading we ourselves missed the link to the full list of studies. So we gathered [all 14 studies](RESEARCH.md#projects-and-their-stages) right in the section and added a link to the list at the very top. A program does not see this: whether the road is clear we check ourselves, reading the page as a new reader would.
 
-On 30 December 2026 the repository has 89 such tests, and anyone can run them. But a program does not catch everything. Here is a case from this very work. A test confirmed that the research section can be opened from the main page. But at first reading we ourselves missed the link to the full list of studies. So we gathered all 14 studies right in the section and moved the way to them to the very top. This was our own reading; we ran no separate test with readers. Whether a link's name makes clear where it leads, we look at together, walking the reader's route. And we check meaning against the primary sources: people do this, and a second, independent agent.
-
-We work the same way in the laboratory and in the editorial office: a rule, a check and a record of every deviation. We do not publish our internal standards and role descriptions; only what you can open and run yourself is shown here.
+Two more checks help us [compare the numbers in the pictures](../../tests/test_figure_consistency.py) in both language versions and [find sentences that went missing](../../tools/founder_text.py). When we change a source text, we [record what we changed and why](../qa/TEXT_CHANGES.ru.md) (in Russian). We check meaning against the primary sources together with an independent agent. We do not publish our internal standards and role descriptions; here is only what you can open and run yourself.
 
 ## Our own engineering environment: AION
 
-The team needs strong help from AI. But it does not want to hand its work to someone else's service unprotected, and it does not want to take a model at its word. So ASRP writes its own program, AION. It gives one window for different models and for all the agents, and a few rules:
+We need strong help from AI. But we do not want to hand our work to someone else's service unprotected, and we do not want to take a model at its word. So we write our own program, AION. It gives one window for different models and for all the agents, and a few rules:
 
 - **Your own computer first.** Some models run right on it, with no internet.
 - **To the cloud only through a filter.** Before sending, names, e-mail addresses and numbers are replaced with stand-in words and put back in the answer.
@@ -59,7 +55,7 @@ Everyone at ASRP works this way: a task goes to an agent, and a result is accept
 
 ## Shared memory
 
-An agent must not invent facts about the company. So ASRP keeps an open memory: more than a thousand statements, each with its source and status. Its own agents read it, and so do outside AI assistants when asked about ASRP. More: [Memory and hubs](REPOSITORIES.md).
+An agent must not invent facts about the company. So we keep an open memory: more than a thousand statements, each with its source and status. Its own agents read it, and so do outside AI assistants when asked about ASRP. More: [Memory and hubs](REPOSITORIES.md).
 
 ## One entrance for every project
 
@@ -92,7 +88,7 @@ Who has signed in, whether the author is accredited, what is paid for: asrp.tech
 
 <a href="../CONTRACT_ENGINEERING.md"><img align="left" width="84" src="../assets/sections/tile-contract.svg" alt="Contract engineering"></a>
 **[Contract engineering](../CONTRACT_ENGINEERING.md)** · running<br>
-ASRP's engineers also write software for outside clients: telephony, voice AI, platforms for office work. The main work there is not connecting programs but deciding in advance which system answers for which fact about a call. Two examples, clients not named, are in the [open portfolio](https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public).<br clear="left">
+Our engineers also write software for outside clients: telephony, voice AI, platforms for office work. The main work there is not connecting programs but deciding in advance which system answers for which fact about a call. Two examples, clients not named, are in the [open portfolio](https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public).<br clear="left">
 
 ## Where next
 
