@@ -10,9 +10,9 @@ C = [
  ("school", "#fbbf24", ["education"], "The school", "Школа", ["Courses: dreams, Tarot,", "breathing, engineering"], ["Курсы: сны, Таро,", "дыхание, инженерия"]),
  ("gms", "#818cf8", ["gms", "gfs"], "Consciousness economy", "Экономика сознания", ["GMS, GFS, the exchange,", "Kapusta, drift"], ["GMS, GFS, биржа,", "«Капуста», drift"]),
  ("art", "#f472b6", ["daat", "inspira", "art"], "Art, devices, objects", "Искусство, приборы, вещи", ["ASRP.art, Inspira-X, DAAT,", "dance, fashion, food"], ["ASRP.art, Inspira-X, DAAT,", "dance, fashion, питание"]),
- ("media", "#38bdf8", ["media"], "Media", "Медиа", ["ASRP.media, the journal,", "channels and press"], ["ASRP.media, журнал,", "каналы и пресса"]),
+ ("media", "#38bdf8", ["media", "science", "@play", "@short"], "Media", "Медиа", ["ASRP.media, the journal,", "channels and press"], ["ASRP.media, журнал,", "каналы и пресса"]),
  ("tech", "#22d3ee", ["asrp"], "Technology and AI", "Технологии и ИИ", ["One account and payment,", "AION, 915 AI agents"], ["Один аккаунт и оплата,", "AION, 915 ИИ-агентов"]),
- ("money", "#facc15", ["$"], "How ASRP earns", "Как мы зарабатываем", ["What is sold, for how much,", "where the money goes"], ["Что продаём, за сколько", "и куда идут деньги"]),
+ ("money", "#facc15", ["$", "@gold"], "How ASRP earns", "Как мы зарабатываем", ["What is sold, for how much,", "where the money goes"], ["Что продаём, за сколько", "и куда идут деньги"]),
  ("partners", "#fb923c", ["@handshake"], "For partners", "Партнёрам", ["Terms, funding, markets,", "case studies, valuation"], ["Условия, финансирование,", "рынки, кейсы, оценка"]),
  ("company", "#a5b4ce", ["researches"], "About ASRP", "Об ASRP", ["Five minutes, all projects,", "team, plan of work"], ["Пять минут, все проекты,", "команда, план работ"]),
  ("hubs", "#2dd4bf", ["@net"], "Memory and hubs", "Память и хабы", ["Open repositories and graph,", "for people and for AI"], ["Открытые репозитории и граф,", "для людей и для ИИ"]),
@@ -22,6 +22,19 @@ def glyph(n, x, y, h, col):
     if n == "$":
         r = h / 2
         return ("<g fill='none' stroke='%s' stroke-width='5' stroke-linecap='round'><circle cx='%g' cy='%g' r='%g'/><path d='M%g %gc-6-11-36-13-38 5s38 14 38 33-34 18-40 5M%g %gv78'/></g>" % (col, x, y, r, x + 19, y - 20, x, y - 39)), h
+    if n == "@gold":        # three ingots and a glint
+        k = h / 118
+        return ("<g transform='translate(%g %g) scale(%.4f)' fill='none' stroke='%s' stroke-width='5' stroke-linejoin='round' stroke-linecap='round'>"
+                "<path d='M-72 57L-62 17H-14L-4 57ZM4 57L14 17H62L72 57ZM-34 17L-24 -23H24L34 17Z'/><path d='M-64 26H-12M12 26H64M-26 -14H26' stroke-opacity='.6'/>"
+                "<path d='M50 -57v20M40 -47h20'/></g>" % (x, y, k, col)), 150 * k
+    if n == "@play":        # a video channel: a screen with a play mark
+        k = h / 118
+        return ("<g transform='translate(%g %g) scale(%.4f)' stroke='%s' stroke-width='5' stroke-linejoin='round'>"
+                "<rect x='-75' y='-50' width='150' height='100' rx='28' fill='none'/><path d='M-17 -25L29 0L-17 25Z' fill='%s' fill-opacity='.3'/></g>" % (x, y, k, col, col)), 150 * k
+    if n == "@short":       # short vertical video: a phone with a note
+        k = h / 118
+        return ("<g transform='translate(%g %g) scale(%.4f)' fill='none' stroke='%s' stroke-width='5' stroke-linejoin='round' stroke-linecap='round'>"
+                "<rect x='-36' y='-57' width='72' height='114' rx='16'/><path d='M7 -24V14M7 -24q4 15 17 15'/><circle cx='-3' cy='16' r='10' fill='%s' fill-opacity='.3'/></g>" % (x, y, k, col, col)), 72 * k
     if n == "@net":
         P = [(0, 0), (-52, -34), (50, -42), (-44, 42), (54, 34), (4, -58)]
         return "<g transform='translate(%g %g)' stroke='%s' stroke-width='4' fill='#0b1220'>%s%s</g>" % (x, y, col, "".join("<path d='M0 0L%g %g'/>" % q for q in P[1:]), "".join("<circle cx='%g' cy='%g' r='%g'/>" % (q[0], q[1], 15 if q == (0, 0) else 10) for q in P)), 128
