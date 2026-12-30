@@ -6,6 +6,9 @@
 
 ## 2026-12-30 — two pictures on the main page, dream studies, pages for FBHFS and the biophotonic system
 
+- “Research and patents”: the block “The questions we are testing now” is removed as a repeat of the list of studies; the 14
+  studies with their stages follow the six areas directly, and the four projects with a page of their own form “Related
+  projects”. The old anchor is kept.
 - “Consciousness economy”: two new blocks from the 2025 paper. “What the value of a mental object depends on”: the authors'
   three criteria (uniqueness, predictive value, emotional significance) and the hypothesis of passing a state on. “What the
   buyer acquires”: the author's decisions (keep or offer, full rights or a licence) and a hypothetical example outside dreams.

@@ -4,7 +4,7 @@
 
 # Research and patents
 
-Research stands at the centre of ASRP. We conduct interdisciplinary research and develop technologies, models and systems that expand the limits of human perception. Our mission is to integrate scattered disciplines into a unified paradigm of the evolution of consciousness, matter, and the Universe. On this page: the six areas of the programme, the questions we are testing now, the published results and their limits.
+Research stands at the centre of ASRP. We conduct interdisciplinary research and develop technologies, models and systems that expand the limits of human perception. Our mission is to integrate scattered disciplines into a unified paradigm of the evolution of consciousness, matter, and the Universe.
 
 **Straight to the point:** [all 14 studies](#projects-and-their-stages) · [open data](#where-to-read-about-it) · [publications](../../whitepaper/README.md) · [patent applications](#patent-applications)
 
@@ -12,7 +12,7 @@ Research stands at the centre of ASRP. We conduct interdisciplinary research and
 
 *An open scientific journal. On the left is a question, on the right a chart: the dotted line shows what was expected, the dots show what was measured. There is no growth, the page carries a red cross, and it is open to everyone all the same. The chart is only an illustration.*
 
-**On this page:** [Six areas of our scientific programme](#six-areas-of-our-scientific-programme) · [The questions we are testing now](#the-questions-we-are-testing-now) · [How we run a study](#how-we-run-a-study) · [Four methods of working with dreams](#four-methods-of-working-with-dreams) · [BCI (neural interface)](#bci-neural-interface) · [Who might use the results](#who-might-use-the-results) · [What we have published and what we are working on](#what-we-have-published-and-what-we-are-working-on) · [Projects and their stages](#projects-and-their-stages) · [Where to read about it](#where-to-read-about-it) · [How results change what we build](#how-results-change-what-we-build) · [What research gives other projects and what it takes](#what-research-gives-other-projects-and-what-it-takes) · [Patent applications](#patent-applications) · [Where next](#where-next)
+**On this page:** [Six areas of our scientific programme](#six-areas-of-our-scientific-programme) · [Projects and their stages](#projects-and-their-stages) · [Related projects](#related-projects) · [How we run a study](#how-we-run-a-study) · [Four methods of working with dreams](#four-methods-of-working-with-dreams) · [BCI (neural interface)](#bci-neural-interface) · [Who might use the results](#who-might-use-the-results) · [What we have published and what we are working on](#what-we-have-published-and-what-we-are-working-on) · [Where to read about it](#where-to-read-about-it) · [How results change what we build](#how-results-change-what-we-build) · [What research gives other projects and what it takes](#what-research-gives-other-projects-and-what-it-takes) · [Patent applications](#patent-applications) · [Where next](#where-next)
 
 ## Six areas of our scientific programme
 
@@ -27,18 +27,44 @@ The programme brings six areas together and is wider than today's experiments. O
 - **Cyber-Physical Systems and Engineering of the Future.** How can the workings of an unknown object be understood from observations and measurements? Topics: full-stack and embedded systems; reverse engineering of unknown objects (UAP); cybersecurity where many software agents work together; aerospace interfaces and controlled gravitational fields.
 - **Energy and Quantum Technologies.** How does a quantum system keep a coherent state, and why does it lose it? Topics: quantum computing, synchronization and decoherence; resonance structures and energy interfaces of consciousness; topological quantum systems.
 
-This is a programme: the range of questions we want to work on. It is not a list of results: for some areas we have no published work yet, and no topic in the list is called proven here. The areas and today's studies are two different lists: one study may touch several areas at once. What we are testing already is said below.
+This is a programme: the range of questions we want to work on. It is not a list of results: for some areas we have no published work yet, and no topic in the list is called proven here. The areas and today's studies are two different lists: one study may touch several areas at once. Today's studies and their stages are listed right below.
 
-## The questions we are testing now
+<a name="the-questions-we-are-testing-now"></a>
 
-The subjects differ, the approach is shared: to put a testable question to a phenomenon that has no accepted explanation yet.
+## Projects and their stages
 
-- **Mind and dreams.** Can lucid dreaming be taught? Does the content of dreams agree among people of one group? Can a person's state be recorded and passed to another? [This is where GMS began](../PRODUCT_GMS.md).
-- **Dreams and events.** Do the dream records of many people carry information about future events beyond chance coincidence? [GFS](../PRODUCT_GFS.md) is meant to test this.
-- **The hyperbolic field.** Does a field of a given geometry change the rate of processes in living tissue? This is the question of [FBHFS](../PRODUCT_FBHFS.md).
-- **Unexplained phenomena.** What does a joint analysis of testimony, images, archives and laboratory data about one observation give? That is how our [UAP study](../PRODUCT_UAP_STUDY.md) works.
+In the [Research Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/README.md) we have 14 studies in eight families and 11 publications. Five repositories are open, nine are still closed. Every study has a passport in the hub: what the work is, what stage it is at and what results it has. All 14 are below; each link leads to the passport.
 
-All of these are hypotheses, and a negative answer is as much a result for us.
+- **The hyperbolic field, six studies.** [Blood plasma](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-blood-plasma.md): open, data available. [Yeast](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-saccharomyces.md): open, data available. [Plants](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-agricultural.md): open, photographs and first observations are published, the full experiment is planned. [The DAAT crystal](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-daat-crystal.md): closed, unpublished. [Emitter programs](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-emitter-programs.md): closed, planned. [The theoretical basis](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-platform.md): closed, planned. On our pages: [FBHFS](../PRODUCT_FBHFS.md) and [the DAAT crystal](../PRODUCT_DAAT_CRYSTAL.md).
+- **Unidentified phenomena.** [UAP reverse engineering](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/uap-reverse-engineering.md): open, the results are descriptive. Our page: [the UAP study](../PRODUCT_UAP_STUDY.md).
+- **Quantum sensors.** [QTDSA](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/qtdsa.md): open; a description of the idea is published, there are no measurement series.
+- **Art and consciousness.** [ASRP.art](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/axionetic-art.md): closed, results unpublished; the platform for artists is already built. Our page: [ASRP.art](../PRODUCT_ART.md).
+- **GMS and GFS, two studies.** [The forecasting system GFS](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/global-forecasting-system.md) and [the mental system GMS](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/gms.md): closed, planned. Our pages: [GFS](../PRODUCT_GFS.md) and [GMS](../PRODUCT_GMS.md).
+- **Breathing.** [Inspira-X](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/inspira-x.md): closed, the study is planned; a first breathing pilot is already [published](https://doi.org/10.66082/asrp-2026-001). Our page: [Inspira-X](../PRODUCT_INSPIRA_X.md).
+- **Dreams.** [The dream study](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/banchenko-dream-research.md): closed, planned; the journal papers on dreams are linked to it.
+- **Neurointegration.** [ASRP.drift](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/asrp-drift.md): closed, the experiment is planned; the BCI review is already released. Our page: [ASRP.drift](../PRODUCT_DRIFT.md).
+
+"Closed" and "planned" are two different marks. Closed is the access to a repository: its materials are not published yet. Planned is a particular piece of work: the experiment has not been run yet. Neither says anything about a result.
+
+## Related projects
+
+Four projects have a page of their own in this repository. Two of them, the biophotonic system and EcoMonitor, are not among the 14 studies: the first is so far described only in a patent application, the second is a product in development.
+
+<a href="../PRODUCT_FBHFS.md"><img align="left" width="84" src="../assets/sections/tile-fbhfs.svg" alt="FBHFS, the hyperbolic field system"></a>
+**[FBHFS, the hyperbolic field system](../PRODUCT_FBHFS.md)** · planned<br>
+Can a device with an unusual geometry create a field that affects living matter? We ran the first pilots on yeast and blood plasma; no effect is established. The page describes the test that would give an answer.<br clear="left">
+
+<a href="../PRODUCT_BIOPHOTONIC.md"><img align="left" width="84" src="../assets/sections/tile-biophotonic.svg" alt="The biophotonic system"></a>
+**[The biophotonic system](../PRODUCT_BIOPHOTONIC.md)** · planned<br>
+Living tissue glows, very faintly. Does light from the eye carry a trace of brain rhythms? So far this is a design in a patent application: nothing has been measured, and a first experiment is proposed.<br clear="left">
+
+<a href="../PRODUCT_UAP_STUDY.md"><img align="left" width="84" src="../assets/sections/tile-uap.svg" alt="The open UAP study"></a>
+**[The open UAP study](../PRODUCT_UAP_STUDY.md)** · running<br>
+Eleven tracks on unidentified anomalous phenomena, open to everyone. Every claim here is treated as a hypothesis, and the object's origin is not established. An engineering course is growing out of the study.<br clear="left">
+
+<a href="../PRODUCT_ECOMONITOR.md"><img align="left" width="84" src="../assets/sections/tile-eco.svg" alt="ASRP EcoMonitor"></a>
+**[ASRP EcoMonitor](../PRODUCT_ECOMONITOR.md)** · in development<br>
+Smoke over a forest, an instrument reading, a satellite image and a resident's report will share one map, each with its source shown. A demo already runs in the browser.<br clear="left">
 
 ## How we run a study
 
@@ -97,39 +123,6 @@ In the [2024 paper on forecasting](https://doi.org/10.33425/2690-8077.1119) we s
 - **GFS.** Whether dreams can tell anything about future events is a separate question, and the field experiments do not answer it. For [GFS](../PRODUCT_GFS.md) we want to write down in advance a forecast, a time limit and the condition for a hit, then check the record against an independent source and count both hits and misses. We have no such series of forecasts yet; the system is in development.
 - **A course.** We teach the lucid-dream method from a [2023 paper](https://doi.org/10.15761/JBN.1000134) at the [school](../SCHOOL.md). A course is only one possible result of a study.
 - **What did not hold up.** When a hypothesis fails, [we write about that too](../RESEARCH_AND_IP.md#asrp-publishes-what-did-not-work), and the search goes on.
-
-## Projects and their stages
-
-In the [Research Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/README.md) we have 14 studies in eight families and 11 publications. Five repositories are open, nine are still closed. Every study has a passport in the hub: what the work is, what stage it is at and what results it has. All 14 are below; each link leads to the passport.
-
-- **The hyperbolic field, six studies.** [Blood plasma](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-blood-plasma.md): open, data available. [Yeast](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-saccharomyces.md): open, data available. [Plants](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-agricultural.md): open, photographs and first observations are published, the full experiment is planned. [The DAAT crystal](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-daat-crystal.md): closed, unpublished. [Emitter programs](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-emitter-programs.md): closed, planned. [The theoretical basis](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-platform.md): closed, planned. On our pages: [FBHFS](../PRODUCT_FBHFS.md) and [the DAAT crystal](../PRODUCT_DAAT_CRYSTAL.md).
-- **Unidentified phenomena.** [UAP reverse engineering](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/uap-reverse-engineering.md): open, the results are descriptive. Our page: [the UAP study](../PRODUCT_UAP_STUDY.md).
-- **Quantum sensors.** [QTDSA](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/qtdsa.md): open; a description of the idea is published, there are no measurement series.
-- **Art and consciousness.** [ASRP.art](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/axionetic-art.md): closed, results unpublished; the platform for artists is already built. Our page: [ASRP.art](../PRODUCT_ART.md).
-- **GMS and GFS, two studies.** [The forecasting system GFS](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/global-forecasting-system.md) and [the mental system GMS](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/gms.md): closed, planned. Our pages: [GFS](../PRODUCT_GFS.md) and [GMS](../PRODUCT_GMS.md).
-- **Breathing.** [Inspira-X](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/inspira-x.md): closed, the study is planned; a first breathing pilot is already [published](https://doi.org/10.66082/asrp-2026-001). Our page: [Inspira-X](../PRODUCT_INSPIRA_X.md).
-- **Dreams.** [The dream study](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/banchenko-dream-research.md): closed, planned; the journal papers on dreams are linked to it.
-- **Neurointegration.** [ASRP.drift](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/asrp-drift.md): closed, the experiment is planned; the BCI review is already released. Our page: [ASRP.drift](../PRODUCT_DRIFT.md).
-
-"Closed" and "planned" are two different marks. Closed is the access to a repository: its materials are not published yet. Planned is a particular piece of work: the experiment has not been run yet. Neither says anything about a result.
-
-The four projects below have a page of their own in this repository. Two of them, the biophotonic system and EcoMonitor, are not among the 14 studies: the first is so far described only in a patent application, the second is a product in development.
-
-<a href="../PRODUCT_FBHFS.md"><img align="left" width="84" src="../assets/sections/tile-fbhfs.svg" alt="FBHFS, the hyperbolic field system"></a>
-**[FBHFS, the hyperbolic field system](../PRODUCT_FBHFS.md)** · planned<br>
-Can a device with an unusual geometry create a field that affects living matter? We ran the first pilots on yeast and blood plasma; no effect is established. The page describes the test that would give an answer.<br clear="left">
-
-<a href="../PRODUCT_BIOPHOTONIC.md"><img align="left" width="84" src="../assets/sections/tile-biophotonic.svg" alt="The biophotonic system"></a>
-**[The biophotonic system](../PRODUCT_BIOPHOTONIC.md)** · planned<br>
-Living tissue glows, very faintly. Does light from the eye carry a trace of brain rhythms? So far this is a design in a patent application: nothing has been measured, and a first experiment is proposed.<br clear="left">
-
-<a href="../PRODUCT_UAP_STUDY.md"><img align="left" width="84" src="../assets/sections/tile-uap.svg" alt="The open UAP study"></a>
-**[The open UAP study](../PRODUCT_UAP_STUDY.md)** · running<br>
-Eleven tracks on unidentified anomalous phenomena, open to everyone. Every claim here is treated as a hypothesis, and the object's origin is not established. An engineering course is growing out of the study.<br clear="left">
-
-<a href="../PRODUCT_ECOMONITOR.md"><img align="left" width="84" src="../assets/sections/tile-eco.svg" alt="ASRP EcoMonitor"></a>
-**[ASRP EcoMonitor](../PRODUCT_ECOMONITOR.md)** · in development<br>
-Smoke over a forest, an instrument reading, a satellite image and a resident's report will share one map, each with its source shown. A demo already runs in the browser.<br clear="left">
 
 ## Where to read about it
 
