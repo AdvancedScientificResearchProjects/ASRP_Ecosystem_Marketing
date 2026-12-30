@@ -1,6 +1,11 @@
 **English | [Русский](MEDIA_AND_CHANNELS.ru.md)**
 
-[← ASRP Ecosystem](../README.md) · [Documentation index](README.md)
+[ASRP ecosystem](../README.md) → [Media](sections/MEDIA_AND_JOURNAL.md) → **Media and channels**
+
+<!-- section-nav:start -->
+In this section: [ASRP.media](PRODUCT_MEDIA.md) · [ASRP.science: research, journal](PRODUCT_JOURNAL.md) · **Channels and press** · [Film (in the making)](VIDEO.md)
+
+<!-- section-nav:end -->
 
 <div align="center">
 
@@ -8,7 +13,7 @@
 
 </div>
 
-> Statuses and figures on this page are as of 2026-Q2 unless a date is given, and are stated by the project; they have not been independently re-verified.
+> Statuses and figures on this page are as of 2026-Q2 unless a date is given, and are stated by the project; they have not been independently re-verified. Lines dated 29 December 2026 were updated on that day; undated lines still describe Q2 2026.
 
 ---
 
@@ -16,13 +21,15 @@
 
 **Same research, different complexity, different audience.**
 
-<picture><source media="(max-width: 600px)" srcset="assets/diagrams/07-frequency-ladder-mobile.en.svg"><img src="assets/diagrams/07-frequency-ladder.en.svg" alt="Frequency ladder of content"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/07-frequency-ladder-2026q4-mobile.en.svg"><img src="assets/diagrams/07-frequency-ladder-2026q4.en.svg" width="100%" alt="Frequency ladder: from a study to a course, 29 December 2026"></picture>
 
 <details><summary>Figure description</summary>
 
-Frequency ladder of content. ASRP.science: Self-published paper (peer review not documented), target: \~1K readers (live (stated)); ASRP.media: Science-popularising article, target: \~100K readers (live (stated)); YouTube @ASRPtech: Explainer video, target: \~1M viewers (in development); TikTok / Shorts / Reels: 30-sec hook, target: \~10M views (channels exist (stated)); Arcanum12th\_BOT: Funnel entry (live (stated)); Arcanum12th.education: Course (in development). Affiliate sale (Amazon affiliate banners; active (stated)).
+A ladder of four steps and the reader's way from the media to a course. As of 29 December 2026. Cards: 1. Study (for researchers; 14 studies, 5 public; running); 2. Journal article (ASRP.science, for specialists; 3 articles with DOI, own imprint; running); 3. Article or interview (ASRP.media, for any reader; 29 documents in the catalogue; running); 4. Post or video (for those who scroll a feed; followers on 30 June 2026, stated by the project:; YouTube 447, TikTok 6,014; running); School bot (free entry to the school; running); Arcanum12th school (14 courses on sale, USD 1,480 to 9,990; running). Links: 1. Study → 2. Journal article (study becomes a publication, running); 2. Journal article → 3. Article or interview (media retells the journal article, planned); 4. Post or video → 3. Article or interview (posts and video bring readers, running); 3. Article or interview → School bot (call to action in articles, running); School bot → Arcanum12th school (bot leads to a course, running). The numbers are what is on record, not targets of reach. The first task is the planned link: none of the three journal articles has been retold by the media yet. Line styles: solid is running, double is built, long dashes are in development, dots are planned.
 
 </details>
+
+*As of 29 December 2026. The Q2 2026 figure is in the [history](HISTORY_2026Q2.md#07-frequency-ladder).*
 
 - Journal builds credibility.
 - Media translates for general audience.
@@ -38,7 +45,7 @@ Frequency ladder of content. ASRP.science: Self-published paper (peer review not
 
 **Not one channel — one system.** ASRP's media surface is not a collection of independent accounts; it is a **cross-platform content factory** in which <!-- claim:med-one-system -->every project (ASRP.art, ASRP.science, ASRP.fashion, ASRP.drift, ASRP.media, Arcanum12th, GMS, Inspira-X, Kapusta.money, BFS) has its own presence on every available channel<!-- /claim:med-one-system -->, and the channels are orchestrated to feed a single discovery-and-monetisation funnel.
 
-<picture><source media="(max-width: 600px)" srcset="assets/diagrams/17-media-strategy-mobile.en.svg"><img src="assets/diagrams/17-media-strategy.en.svg" alt="ASRP media strategy: one asset, many channels"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/17-media-strategy-mobile.en.svg"><img src="assets/diagrams/17-media-strategy.en.svg" width="100%" alt="ASRP media strategy: one asset, many channels"></picture>
 
 <details><summary>Figure description</summary>
 
@@ -142,7 +149,7 @@ The pipeline is intentionally tool-agnostic — three tooling classes are requir
 - **Short-form video**<br>*Platforms:* TikTok, YouTube Shorts, Instagram Reels, VK Clips<br>*Purpose:* Mass discovery + algorithmic virality<br>*Per-project split:* `@asrp.tech`, `@asrp.media`, `@asrp.science`, `@asrp.art`, `@arcanum12th`, `@ovseannikova` + per-project planned rollouts (`asrp.drift`, `asrp.fashion`, `kapusta.money`, `inspira-x`, `body_food_system`)
 - **Long-form video**<br>*Platforms:* YouTube, VK Video<br>*Purpose:* Depth content + interviews + lectures<br>*Per-project split:* `@ASRPtech`, `@ASRPart`, `@ASRPmedia`, `@ASRPfashion`, `@Arcanum12th`
 - **Image / visual**<br>*Platforms:* Instagram, Pinterest, Matador, Facebook<br>*Purpose:* Brand identity + visual-search anchors · Pinterest also operates as a dedicated SEO discovery engine — see [Automation tooling classes](#automation-tooling-classes)<br>*Per-project split:* per-project Instagram + Pinterest boards for `asrp.art`, `asrp.fashion`; Matador for project previews
-- **Long-form text**<br>*Platforms:* Medium, ASRP.science, Facebook Notes<br>*Purpose:* Positioning + SEO + thought leadership<br>*Per-project split:* Medium publications per project; ASRP.science for peer-style articles
+- **Long-form text**<br>*Platforms:* Medium, ASRP.science, Facebook Notes<br>*Purpose:* Positioning + SEO + thought leadership<br>*Per-project split:* Medium publications per project; ASRP.science for journal articles
 - **Announcements / community**<br>*Platforms:* Telegram, X (Twitter), VK<br>*Purpose:* Broadcast + community feedback<br>*Per-project split:* `@ASRPtech` Telegram main + project-specific channels + `@electronics_MD` technical
 - **B2B / BD**<br>*Platforms:* LinkedIn<br>*Purpose:* Prime contractors, academia, investors<br>*Per-project split:* **Two LinkedIn companies** + per-project groups (`ASRP.art`, `ASRP.science`, …) — statistically one of the highest-yield promotion sources for ASRP
 - **AI-SEO (emerging)**<br>*Platforms:* ChatGPT, Perplexity, Gemini, Claude<br>*Purpose:* LLM answers cite ASRP when relevant<br>*Per-project split:* Per-project content indexed across the web; LLM discovery is downstream of classical SEO + academic preprints
@@ -167,7 +174,7 @@ LinkedIn is the **highest-yield single channel**<!-- /claim:med-linkedin-yield -
 
 - 🎥 TikTok `@asrp.tech` — [tiktok.com/@asrp.tech](https://www.tiktok.com/@asrp.tech)<br>*Reach:* <!-- claim:med-tiktok-reach -->6 014 followers · 51.4 K likes<!-- /claim:med-tiktok-reach --><br>*Purpose:* Main — ecosystem highlights
 - 🎥 TikTok `@asrp.media` — [tiktok.com/@asrp.media](https://www.tiktok.com/@asrp.media)<br>*Reach:* 325 followers · 2 499 likes<br>*Purpose:* Science pop content
-- 🎥 TikTok `@asrp.science` — [tiktok.com/@asrp.science](https://www.tiktok.com/@asrp.science)<br>*Reach:* 20 followers · 353 likes<br>*Purpose:* Peer-review teasers
+- 🎥 TikTok `@asrp.science` — [tiktok.com/@asrp.science](https://www.tiktok.com/@asrp.science)<br>*Reach:* 20 followers · 353 likes<br>*Purpose:* Journal teasers
 - 🎥 TikTok `@asrp.art` — [tiktok.com/@asrp.art](https://www.tiktok.com/@asrp.art)<br>*Reach:* 12 followers · 34 likes<br>*Purpose:* Art in altered states
 - 🎥 TikTok `@arcanum12th` — [tiktok.com/@arcanum12th](https://www.tiktok.com/@arcanum12th)<br>*Reach:* New<br>*Purpose:* School content
 - 🎥 TikTok `@ovseannikova` — [tiktok.com/@ovseannikova](https://www.tiktok.com/@ovseannikova)<br>*Reach:* Personal<br>*Purpose:* Valeria Ovseannicova (CBE, co-founder)
@@ -222,3 +229,18 @@ Checked on 17 November 2026. **VERIFIED** = confirmed by an automated request or
 - **NOT VERIFIED** · LinkedIn is the highest-yield channel; the Cortical Labs, NSWC IHD and Stanford contacts opened there<br>*Evidence:* none on this page; no yield data; the contacts are described on OUTREACH.md, not confirmed by the counterparties
 - **STATED** · Seven topics were featured in external media (listed under «О нас говорят»)<br>*Evidence:* Link to asrp.tech/ru/about returned 200; the page names no outlet, author or date for any item
 - **NOT VERIFIED** · Press item 7: "The exchange — how it works and how you earn on it"<br>*Evidence:* The Russian version of the same row reads "виды площадок и как на них зарабатывать" (EN/RU divergence in the source); no outlet named
+
+<!-- page-nav:start -->
+<!-- generated by tools/build_nav.py from docs/data/site_map.json; do not edit by hand -->
+
+---
+
+[← ASRP.science: research and journal](PRODUCT_JOURNAL.md) · [Media](sections/MEDIA_AND_JOURNAL.md) · [How ASRP earns: the film →](VIDEO.md)
+
+[↑ Main page](../README.md) · [ASRP in five minutes](ASRP_IN_FIVE_MINUTES.md) · [All pages](README.md)
+
+**Last updated:** 2026-12-30 · [↑ Back to top](#asrp-ecosystem--media-strategy-and-distribution-channels) · [EN](MEDIA_AND_CHANNELS.md) · [RU](MEDIA_AND_CHANNELS.ru.md)
+
+**Support:** if this work is valuable to you — [asrp.tech/en/patrons](https://asrp.tech/en/patrons)
+
+<!-- page-nav:end -->

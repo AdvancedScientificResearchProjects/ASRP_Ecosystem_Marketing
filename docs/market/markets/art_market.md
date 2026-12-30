@@ -1,6 +1,6 @@
 **English | [Русский](art_market.ru.md)** <!-- nav:start -->
 
-[← ASRP Ecosystem](../../../README.md) · [Documentation index](../../README.md) · [Market analysis hub](../../MARKET_ANALYSIS.md) · [Ecosystem directions](../ECOSYSTEM_DIRECTIONS.md) · **Art market**
+[ASRP ecosystem](../../../README.md) → [For partners and patrons](../../sections/PARTNERS_AND_PATRONS.md) → [Market analysis hub](../../MARKET_ANALYSIS.md) → [Ecosystem directions](../ECOSYSTEM_DIRECTIONS.md) → **Art market**
 
 <div align="center">
 
@@ -157,5 +157,9 @@ Positions on record come from industry reports and company filings. Arts Economi
 [← Previous: Artificial intelligence](ai.md) · [All ecosystem directions](../ECOSYSTEM_DIRECTIONS.md) · [Next: Sleep economy and lucid dreaming →](sleep_dream_economy.md)
 
 [↑ Back to top](#)
+
+**Last updated:** 2026-12-30 · [EN](art_market.md) · [RU](art_market.ru.md)
+
+**Support:** if this work is valuable to you — [asrp.tech/en/patrons](https://asrp.tech/en/patrons)
 
 <!-- nav-footer:end -->

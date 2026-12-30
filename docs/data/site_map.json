@@ -1,0 +1,1273 @@
+{
+ "schema": "asrp.site_map.v1",
+ "about": "One list of the reader-facing pages, by section and in reading order. tools/build_nav.py writes from it: the cards and the reader table on README, the site map docs/README, a landing page per section in docs/sections/, and on each page the breadcrumb, the line 'In this section' and the previous / next links. `short_*` is the name in cards and menus, `card` the direct links of a card, `ask` the questions a section answers, `near` the neighbouring sections, `legacy_*` old anchors kept alive on docs/README. A link is a page of the registry, a page with a fragment, or an address (one that starts with / is a file of this repository). Descriptions have links relative to docs/. The market pages below MARKET_ANALYSIS have their own registry (tools/market_nav.py).",
+ "frozen": [
+  "docs/VALUATION"
+ ],
+ "frozen_why": "another author's page: listed and linked, never written to",
+ "unlisted": [
+  {
+   "page": "docs/TUTTLE_LETTER_DRAFT",
+   "section": "for-partners-and-patrons",
+   "en": "Letter draft",
+   "ru": "Черновик письма",
+   "why": "a draft that was never sent; linked from VALUATION only",
+   "short_en": "Letter draft",
+   "short_ru": "Черновик письма"
+  }
+ ],
+ "sections": [
+  {
+   "id": "company",
+   "file": "docs/sections/COMPANY",
+   "icon": "team",
+   "en": "Company",
+   "ru": "Компания",
+   "line_en": "ASRP in five minutes, people, legal entities, what is built, the plan of work",
+   "line_ru": "ASRP за пять минут, люди, юридические лица, что построено, план работ",
+   "intro_en": "Who stands behind ASRP and what is planned next. ASRP is an early-stage private research group.",
+   "intro_ru": "Кто стоит за ASRP и что дальше по плану. ASRP — частная исследовательская группа на ранней стадии.",
+   "card": [
+    "docs/TEAM",
+    "docs/LEGAL_ENTITIES",
+    "docs/ROADMAP",
+    {
+     "en": "Contacts",
+     "ru": "Контакты",
+     "url_en": "/README.md#contact-information",
+     "url_ru": "/README.ru.md#контактная-информация"
+    }
+   ],
+   "ask": [
+    {
+     "en": "write to ASRP",
+     "ru": "написать в ASRP",
+     "links": [
+      {
+       "en": "Contacts",
+       "ru": "Контакты",
+       "url_en": "/README.md#contact-information",
+       "url_ru": "/README.ru.md#контактная-информация"
+      }
+     ]
+    }
+   ],
+   "legacy_en": [
+    "company",
+    "start-here"
+   ],
+   "legacy_ru": [
+    "компания",
+    "с-чего-начать"
+   ],
+   "pages": [
+    {
+     "page": "docs/ASRP_IN_FIVE_MINUTES",
+     "en": "ASRP in five minutes",
+     "ru": "ASRP за пять минут",
+     "desc_en": "start here: the idea, research as the centre, the school, the money wheel, its eight contours and what stands where today, in plain words",
+     "desc_ru": "начните отсюда: главная мысль, исследования как центр, школа, колесо денег, его восемь контуров и что где стоит сегодня, простыми словами",
+     "short_en": "ASRP in five minutes",
+     "short_ru": "ASRP за пять минут"
+    },
+    {
+     "page": "docs/AT_A_GLANCE",
+     "en": "At a glance and proof points",
+     "ru": "Коротко и с подтверждениями",
+     "desc_en": "what exists today, the evidence for each statement with its check status, what is not claimed",
+     "desc_ru": "что есть сегодня, подтверждение каждого утверждения и его статус проверки, чего ASRP не утверждает",
+     "short_en": "Facts and proof",
+     "short_ru": "Факты и подтверждения"
+    },
+    {
+     "page": "docs/HOW_PROJECTS_CONNECT",
+     "en": "How the projects connect",
+     "ru": "Как связаны проекты",
+     "desc_en": "one picture: what each project gives another, which links work today and which are planned",
+     "desc_ru": "один рисунок: что один проект даёт другому, какие связи есть сегодня, а какие в планах",
+     "short_en": "How projects connect",
+     "short_ru": "Как связаны проекты"
+    },
+    {
+     "page": "docs/TEAM",
+     "en": "Team",
+     "ru": "Команда",
+     "desc_en": "leadership team and roles",
+     "desc_ru": "команда руководства и роли",
+     "short_en": "Team",
+     "short_ru": "Команда"
+    },
+    {
+     "page": "docs/LEGAL_ENTITIES",
+     "en": "Legal entities",
+     "ru": "Юридические лица",
+     "desc_en": "Florida LLC registry data, ТОО ПНИР (patent-correspondence address), ownership and UBO note",
+     "desc_ru": "данные реестра по Florida LLC, ТОО ПНИР (адрес для патентной переписки), примечание о владении и UBO",
+     "short_en": "Legal entities",
+     "short_ru": "Юридические лица"
+    },
+    {
+     "page": "docs/STATUS_TODAY",
+     "en": "How far each part is built",
+     "ru": "Насколько построена каждая часть",
+     "desc_en": "all projects on one map, the four stages and what each stage word means",
+     "desc_ru": "все проекты на одной карте, четыре стадии и что значит каждое слово",
+     "short_en": "What is built today",
+     "short_ru": "Что построено сегодня"
+    },
+    {
+     "page": "docs/ROADMAP",
+     "en": "Roadmap",
+     "ru": "Дорожная карта",
+     "desc_en": "five-phase product and R&D rollout",
+     "desc_ru": "пять этапов вывода продуктов и R&D",
+     "short_en": "Roadmap",
+     "short_ru": "Дорожная карта"
+    },
+    {
+     "page": "docs/ECOSYSTEM",
+     "en": "Ecosystem",
+     "ru": "Экосистема",
+     "desc_en": "strategic thesis, six clusters, taxonomy / data-flow / money-flow diagrams, status of every component; Global Mental System, long-term vision",
+     "desc_ru": "стратегический тезис, шесть кластеров, схемы таксономии, потоков данных и денег, статус каждого компонента; Global Mental System, долгосрочное видение",
+     "short_en": "Ecosystem in detail",
+     "short_ru": "Экосистема подробно"
+    },
+    {
+     "page": "docs/HISTORY_2026Q2",
+     "en": "The ecosystem as of Q2 2026",
+     "ru": "Экосистема на 2 квартал 2026 года",
+     "desc_en": "history: the nine Q2 2026 figures, what changed since, links to the current ones",
+     "desc_ru": "история: девять рисунков 2 квартала 2026, что изменилось с тех пор, ссылки на текущие",
+     "short_en": "Q2 2026",
+     "short_ru": "2 квартал 2026"
+    }
+   ]
+  },
+  {
+   "id": "research",
+   "file": "docs/sections/RESEARCH",
+   "icon": "research",
+   "en": "Research and patents",
+   "ru": "Исследования и патенты",
+   "line_en": "dreams, the hyperbolic field, UAP, nature, biophotonics; papers and patent applications",
+   "line_ru": "сны, гиперболическое поле, UAP, природа, биофотоника; статьи и патентные заявки",
+   "intro_en": "Research is the centre of ASRP: everything starts here, and money is meant to return here (planned). The patent entries are applications, not patents. The registry of studies is the [ASRP Research Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub). ASRP also publishes [what did not work](../RESEARCH_AND_IP.md#results-that-did-not-confirm-the-idea): failed predictions and results at chance level.",
+   "intro_ru": "Исследования — центр ASRP: с них всё начинается, и к ним должны возвращаться деньги (план). Патентные записи — заявки, не патенты. Реестр исследований — [Научный хаб ASRP](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/README.ru.md). ASRP публикует и [то, что не подтвердилось](../RESEARCH_AND_IP.ru.md#результаты-которые-не-подтвердили-идею): несбывшиеся предсказания и результаты на уровне случайного.",
+   "card": [
+    "docs/RESEARCH_AND_IP",
+    {
+     "en": "Dream studies",
+     "ru": "Исследования снов",
+     "page": "docs/RESEARCH_AND_IP",
+     "frag_en": "dream-studies",
+     "frag_ru": "исследования-снов"
+    },
+    "docs/PRODUCT_FBHFS",
+    "docs/PRODUCT_BIOPHOTONIC",
+    "docs/PRODUCT_UAP_STUDY",
+    "docs/PRODUCT_ECOMONITOR",
+    "whitepaper/README"
+   ],
+   "ask": [
+    {
+     "en": "read the papers",
+     "ru": "прочитать статьи",
+     "links": [
+      "whitepaper/README"
+     ]
+    },
+    {
+     "en": "see what the dream studies showed, and what they did not",
+     "ru": "узнать, что показали исследования снов и чего не показали",
+     "links": [
+      {
+       "en": "Dream studies",
+       "ru": "Исследования снов",
+       "page": "docs/RESEARCH_AND_IP",
+       "frag_en": "dream-studies",
+       "frag_ru": "исследования-снов"
+      },
+      {
+       "en": "What did not work",
+       "ru": "Что не подтвердилось",
+       "page": "docs/RESEARCH_AND_IP",
+       "frag_en": "results-that-did-not-confirm-the-idea",
+       "frag_ru": "результаты-которые-не-подтвердили-идею"
+      }
+     ]
+    },
+    {
+     "en": "open the data of a study",
+     "ru": "открыть данные исследования",
+     "links": [
+      "docs/WHERE_THINGS_ARE",
+      {
+       "en": "Research Hub",
+       "ru": "Научный хаб",
+       "url_en": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub",
+       "url_ru": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/README.ru.md"
+      }
+     ]
+    },
+    {
+     "en": "see which study stands behind a course or a product",
+     "ru": "узнать, какое исследование стоит за курсом или товаром",
+     "links": [
+      {
+       "en": "From a study to a product and a course",
+       "ru": "От исследования до товара и курса",
+       "page": "docs/RESEARCH_AND_IP",
+       "frag_en": "from-a-study-to-a-product-and-a-course",
+       "frag_ru": "от-исследования-до-товара-и-курса"
+      }
+     ]
+    }
+   ],
+   "legacy_en": [
+    "research"
+   ],
+   "legacy_ru": [
+    "исследования"
+   ],
+   "pages": [
+    {
+     "page": "docs/RESEARCH_AND_IP",
+     "en": "Research and IP",
+     "ru": "Исследования и ИС",
+     "desc_en": "flagship papers, patent applications with numbers and exam status, accreditations, timeline; the road from each study to a product and a course",
+     "desc_ru": "флагманские статьи, патентные заявки с номерами и стадией экспертизы, аккредитации, хронология; путь от каждого исследования до товара и курса",
+     "short_en": "Studies and patent applications",
+     "short_ru": "Исследования и патентные заявки"
+    },
+    {
+     "page": "whitepaper/README",
+     "en": "Whitepapers",
+     "ru": "Научные статьи",
+     "desc_en": "complete publication list, abstracts, authors, external scientific references",
+     "desc_ru": "полный список публикаций, аннотации, авторы, внешние научные ссылки",
+     "short_en": "Papers",
+     "short_ru": "Научные статьи"
+    },
+    {
+     "page": "docs/PRODUCT_FBHFS",
+     "en": "FBHFS, the hyperbolic field system",
+     "ru": "FBHFS, система гиперболических полей",
+     "desc_en": "a patent application and first laboratory pilots with yeast, blood plasma and plants; no effect established, and what test would answer the question",
+     "desc_ru": "патентная заявка и первые пробы на дрожжах, плазме крови и растениях; эффект не установлен, и какой опыт дал бы ответ",
+     "short_en": "Hyperbolic field system",
+     "short_ru": "Система гиперболических полей"
+    },
+    {
+     "page": "docs/PRODUCT_BIOPHOTONIC",
+     "en": "Biophotonic Neurodiagnostic System",
+     "ru": "Биофотонная нейродиагностическая система",
+     "desc_en": "can faint light from the eye tell us about brain rhythms: the idea, what science knows, what nobody has measured yet",
+     "desc_ru": "может ли слабый свет глаза рассказать о ритмах мозга: идея, что известно науке и чего ещё никто не измерял",
+     "short_en": "Biophotonic system",
+     "short_ru": "Биофотонная система"
+    },
+    {
+     "page": "docs/PRODUCT_UAP_STUDY",
+     "en": "The open UAP study",
+     "ru": "Открытое исследование UAP",
+     "desc_en": "a public hub where every claim is a hypothesis: what was done, what is not established, the course that grows out of it",
+     "desc_ru": "публичный хаб, где любое утверждение — гипотеза: что сделано, что не установлено, какой курс из него растёт",
+     "short_en": "UAP study",
+     "short_ru": "Исследование UAP"
+    },
+    {
+     "page": "docs/PRODUCT_ECOMONITOR",
+     "en": "ASRP EcoMonitor",
+     "ru": "ASRP EcoMonitor",
+     "desc_en": "environmental monitoring in development: instruments, satellite layers and people's reports on one map; what the demo shows, what is not built",
+     "desc_ru": "экологический мониторинг в разработке: приборы, спутниковые слои и сообщения людей на одной карте; что показывает демоверсия и чего пока нет",
+     "short_en": "EcoMonitor",
+     "short_ru": "EcoMonitor"
+    }
+   ]
+  },
+  {
+   "id": "media-and-journal",
+   "file": "docs/sections/MEDIA_AND_JOURNAL",
+   "icon": "media",
+   "en": "Media",
+   "ru": "Медиа",
+   "line_en": "interviews and articles for everyone, papers with a DOI, video and press",
+   "line_ru": "интервью и статьи для всех, научные работы с DOI, видео и пресса",
+   "intro_en": "ASRP.media is ASRP's own media outlet. ASRP.science carries out research and publishes it in its own journal. Together they explain the research to a general reader and to specialists.",
+   "intro_ru": "ASRP.media — собственное СМИ ASRP. ASRP.science проводит исследования и публикует их в собственном журнале. Вместе они рассказывают об исследованиях широкому читателю и специалистам.",
+   "card": [
+    "docs/PRODUCT_MEDIA",
+    "docs/PRODUCT_JOURNAL",
+    "docs/MEDIA_AND_CHANNELS",
+    {
+     "en": "Press archive",
+     "ru": "Архив прессы",
+     "url_en": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents",
+     "url_ru": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents"
+    }
+   ],
+   "ask": [
+    {
+     "en": "publish an article or a course",
+     "ru": "опубликовать статью или курс",
+     "links": [
+      {
+       "en": "The role of an author",
+       "ru": "Роль автора",
+       "page": "docs/ROLES",
+       "frag_en": "author",
+       "frag_ru": "автор"
+      }
+     ]
+    },
+    {
+     "en": "write about ASRP",
+     "ru": "написать об ASRP",
+     "links": [
+      "docs/MEDIA_AND_CHANNELS",
+      {
+       "en": "Press archive",
+       "ru": "Архив прессы",
+       "url_en": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents",
+       "url_ru": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents"
+      }
+     ]
+    }
+   ],
+   "legacy_en": [],
+   "legacy_ru": [],
+   "pages": [
+    {
+     "page": "docs/PRODUCT_MEDIA",
+     "en": "ASRP.media",
+     "ru": "ASRP.media",
+     "desc_en": "the media outlet: where it sits in the wheel, how it earns, what is built",
+     "desc_ru": "СМИ: место в колесе, как зарабатывает, что построено",
+     "short_en": "ASRP.media",
+     "short_ru": "ASRP.media"
+    },
+    {
+     "page": "docs/PRODUCT_JOURNAL",
+     "en": "ASRP.science: research and journal",
+     "ru": "ASRP.science: исследования и журнал",
+     "desc_en": "carries out research and publishes it: own journal and imprint, DOI, paid reading, what is planned",
+     "desc_ru": "проводит исследования и публикует их: собственный журнал и издание, DOI, платное чтение, что в планах",
+     "short_en": "ASRP.science: research, journal",
+     "short_ru": "ASRP.science: исследования, журнал"
+    },
+    {
+     "page": "docs/MEDIA_AND_CHANNELS",
+     "en": "Media and channels",
+     "ru": "Медиа и каналы",
+     "desc_en": "frequency ladder, content-factory pipeline, channel inventory with reach, press topics",
+     "desc_ru": "частотная лестница, конвейер контент-завода, перечень каналов с охватом, темы в прессе",
+     "short_en": "Channels and press",
+     "short_ru": "Каналы и пресса"
+    },
+    {
+     "page": "docs/VIDEO",
+     "en": "How ASRP earns: the film",
+     "ru": "Как зарабатывает ASRP: фильм",
+     "desc_en": "a new film is being made; until it is ready, where to read the same story",
+     "desc_ru": "новый фильм готовится; пока его нет, где прочитать то же самое",
+     "short_en": "Film (in the making)",
+     "short_ru": "Фильм (готовится)"
+    }
+   ]
+  },
+  {
+   "id": "school",
+   "file": "docs/sections/SCHOOL",
+   "icon": "school",
+   "en": "School",
+   "ru": "Школа",
+   "line_en": "14 courses on sale, a diploma and the roles it opens",
+   "line_ru": "14 курсов в продаже, диплом и роли, которые он открывает",
+   "intro_en": "Arcanum12th is ASRP's online school, the place where a reader becomes a participant. You pass a course, ASRP accredits you and issues a diploma. Most of the roles it leads to are still planned.",
+   "intro_ru": "Arcanum12th — онлайн-школа ASRP: здесь читатель становится участником. Вы проходите курс, ASRP аккредитует вас и выдаёт диплом. Большинство ролей, к которым он ведёт, пока в планах.",
+   "card": [
+    "docs/SCHOOL",
+    "docs/ROLES",
+    {
+     "en": "Where a graduate can go",
+     "ru": "Куда может пойти выпускник",
+     "page": "docs/PRODUCT_LINES",
+     "frag_en": "where-a-graduate-can-go",
+     "frag_ru": "куда-может-пойти-выпускник"
+    },
+    {
+     "en": "School site",
+     "ru": "Сайт школы",
+     "url_en": "https://arcanum12th.education",
+     "url_ru": "https://arcanum12th.education"
+    }
+   ],
+   "ask": [
+    {
+     "en": "choose a course",
+     "ru": "выбрать курс",
+     "links": [
+      "docs/SCHOOL",
+      {
+       "en": "courses catalogue",
+       "ru": "каталог курсов",
+       "url_en": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog",
+       "url_ru": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog"
+      }
+     ]
+    },
+    {
+     "en": "see what a graduate can become",
+     "ru": "узнать, кем может стать выпускник",
+     "links": [
+      {
+       "en": "Where a graduate can go",
+       "ru": "Куда может пойти выпускник",
+       "page": "docs/PRODUCT_LINES",
+       "frag_en": "where-a-graduate-can-go",
+       "frag_ru": "куда-может-пойти-выпускник"
+      }
+     ]
+    },
+    {
+     "en": "train a team",
+     "ru": "обучить команду",
+     "links": [
+      {
+       "en": "Courses for a team",
+       "ru": "Курсы для команды",
+       "page": "docs/SCHOOL"
+      }
+     ]
+    },
+    {
+     "en": "read free texts of the school",
+     "ru": "почитать бесплатные тексты школы",
+     "links": [
+      {
+       "en": "Texts of the school",
+       "ru": "Тексты школы",
+       "url_en": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents",
+       "url_ru": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"
+      }
+     ]
+    }
+   ],
+   "legacy_en": [
+    "school-media-and-goods"
+   ],
+   "legacy_ru": [
+    "школа-медиа-и-товары"
+   ],
+   "pages": [
+    {
+     "page": "docs/SCHOOL",
+     "en": "Arcanum12th school",
+     "ru": "Школа Arcanum12th",
+     "desc_en": "three streams, 15 courses with prices and stage, how each course links to research and goods",
+     "desc_ru": "три направления, 15 курсов с ценами и стадией, связь каждого курса с исследованиями и товарами",
+     "short_en": "Courses and prices",
+     "short_ru": "Курсы и цены"
+    },
+    {
+     "page": "docs/ROLES",
+     "en": "Your role in the ecosystem",
+     "ru": "Ваша роль в экосистеме",
+     "desc_en": "investor, partner, author, employee, certified operator, student, buyer, patron, journalist: what is here for each",
+     "desc_ru": "инвестор, партнёр, автор, сотрудник, сертифицированный оператор, ученик, покупатель, меценат, журналист: что здесь для каждого",
+     "short_en": "Roles: who you can become",
+     "short_ru": "Роли: кем можно стать"
+    }
+   ]
+  },
+  {
+   "id": "gms-and-gfs",
+   "file": "docs/sections/GMS_AND_GFS",
+   "icon": "network",
+   "en": "Consciousness economy",
+   "ru": "Экономика сознания",
+   "line_en": "a network for people and their states of mind, being built",
+   "line_ru": "сеть, которую ASRP строит для людей и состояний их сознания",
+   "intro_en": "The Global Mental System (GMS) is the umbrella. Its entrance, the dream diary in the school's bot, is running; the network is planned. The Global Forecasting System (GFS) is one part of it, in development, with no accuracy claimed.",
+   "intro_ru": "Global Mental System (GMS) — общий зонтик. Вход в неё, дневник снов в боте школы, работает; сама сеть в планах. Global Forecasting System (GFS) — одна из её частей: она в разработке, точность не заявлена.",
+   "card": [
+    "docs/PRODUCT_GMS",
+    "docs/PRODUCT_GFS",
+    "docs/PRODUCT_EXCHANGE",
+    "docs/PRODUCT_DRIFT"
+   ],
+   "ask": [
+    {
+     "en": "understand the dream projects",
+     "ru": "понять проекты о снах",
+     "links": [
+      "docs/PRODUCT_GMS"
+     ]
+    },
+    {
+     "en": "see how the parts of GMS connect",
+     "ru": "увидеть, как связаны части GMS",
+     "links": [
+      {
+       "en": "Map of the Global Mental System",
+       "ru": "Карта Global Mental System",
+       "page": "docs/PRODUCT_LINES",
+       "frag_en": "the-map-of-the-global-mental-system",
+       "frag_ru": "карта-global-mental-system"
+      }
+     ]
+    }
+   ],
+   "legacy_en": [
+    "global-mental-system"
+   ],
+   "legacy_ru": [
+    "global-mental-system"
+   ],
+   "pages": [
+    {
+     "page": "docs/PRODUCT_GMS",
+     "en": "Global Mental System (GMS)",
+     "ru": "Global Mental System (GMS)",
+     "desc_en": "the umbrella ASRP is building: a network of people, their states of mind and the rights to them; GFS is one part of it",
+     "desc_ru": "зонтик, который строит ASRP: сеть людей, состояний их сознания и прав на них; GFS — одна из её частей",
+     "short_en": "GMS",
+     "short_ru": "GMS"
+    },
+    {
+     "page": "docs/PRODUCT_GFS",
+     "en": "Global Forecasting System (GFS)",
+     "ru": "Global Forecasting System (GFS)",
+     "desc_en": "a subproject of GMS: what is built, what is in development, no accuracy claims",
+     "desc_ru": "подпроект GMS: что построено и что в разработке, без заявлений о точности",
+     "short_en": "GFS",
+     "short_ru": "GFS"
+    },
+    {
+     "page": "docs/PRODUCT_EXCHANGE",
+     "en": "ASRP.exchange",
+     "ru": "ASRP.exchange",
+     "desc_en": "the planned marketplace of GMS for dreams, forecasts, art and other works born from states of mind",
+     "desc_ru": "будущая площадка GMS для снов, прогнозов, искусства и других работ, рождённых из состояний сознания",
+     "short_en": "ASRP.exchange",
+     "short_ru": "ASRP.exchange"
+    },
+    {
+     "page": "docs/PRODUCT_KAPUSTA",
+     "en": "Kapusta",
+     "ru": "«Капуста»",
+     "desc_en": "the internal balance people earn and spend in the school bot today; the reward and the rating of GMS are planned",
+     "desc_ru": "внутренний баланс, который сегодня получают и тратят в боте школы; награда и рейтинг GMS в планах",
+     "short_en": "Kapusta",
+     "short_ru": "«Капуста»"
+    },
+    {
+     "page": "docs/PRODUCT_DRIFT",
+     "en": "ASRP.drift (PlayOne)",
+     "ru": "ASRP.drift (PlayOne)",
+     "desc_en": "a planned platform that helps a team learn to work in step, and the signal hub of GMS",
+     "desc_ru": "будущая платформа, которая помогает команде научиться действовать слаженно, и узел сигналов GMS",
+     "short_en": "ASRP.drift",
+     "short_ru": "ASRP.drift"
+    },
+    {
+     "page": "docs/PRODUCT_DANCE",
+     "en": "ASRP.dance",
+     "ru": "ASRP.dance",
+     "desc_en": "a planned project about complex and ritual movement: how to record, check and teach it under its author's name",
+     "desc_ru": "будущий проект о сложных и ритуальных движениях: как их записать, проверить и преподавать под именем автора",
+     "short_en": "ASRP.dance",
+     "short_ru": "ASRP.dance"
+    },
+    {
+     "page": "docs/PRODUCT_BODY_FOOD",
+     "en": "Body Food System",
+     "ru": "Body Food System",
+     "desc_en": "an idea for personal nutrition: today a US copyright registration and a name in two courses, no product yet",
+     "desc_ru": "идея персонального питания: сегодня это авторское право, зарегистрированное в США, и имя в названиях двух курсов, продукта пока нет",
+     "short_en": "Body Food System",
+     "short_ru": "Body Food System"
+    }
+   ]
+  },
+  {
+   "id": "art-and-goods",
+   "file": "docs/sections/ART_AND_GOODS",
+   "icon": "products",
+   "en": "Art, devices, objects",
+   "ru": "Искусство, приборы, вещи",
+   "line_en": "what can be bought, at what price and when",
+   "line_ru": "что можно купить, по какой цене и когда",
+   "intro_en": "One list shows everything ASRP sells or plans to sell. The art marketplace is built, the shop is in development, and no health effect of any product is claimed.",
+   "intro_ru": "В одном списке собрано всё, что ASRP продаёт или собирается продавать. Площадка искусства построена, магазин в разработке. Ни для одного товара не заявлено влияние на здоровье.",
+   "card": [
+    "docs/WHAT_ASRP_SELLS",
+    "docs/PRODUCT_ART",
+    "docs/GOODS_AND_CROWDFUNDING",
+    "docs/PRODUCT_DAAT_CRYSTAL",
+    "docs/PRODUCT_INSPIRA_X"
+   ],
+   "ask": [
+    {
+     "en": "buy a crystal, a trainer, cards",
+     "ru": "купить кристалл, тренажёр, карты",
+     "links": [
+      "docs/GOODS_AND_CROWDFUNDING"
+     ]
+    },
+    {
+     "en": "see every price",
+     "ru": "увидеть все цены",
+     "links": [
+      "docs/WHAT_ASRP_SELLS"
+     ]
+    },
+    {
+     "en": "sell a work of art",
+     "ru": "продать произведение искусства",
+     "links": [
+      "docs/PRODUCT_ART"
+     ]
+    }
+   ],
+   "legacy_en": [],
+   "legacy_ru": [],
+   "pages": [
+    {
+     "page": "docs/WHAT_ASRP_SELLS",
+     "en": "Everything ASRP sells",
+     "ru": "Всё, что продаёт ASRP",
+     "desc_en": "the complete list, one row per item: price, stage today, date and the page about it; what is on sale now comes first",
+     "desc_ru": "полный список, по строке на позицию: цена, стадия сегодня, дата и страница о ней; сначала то, что в продаже уже сейчас",
+     "short_en": "Everything on sale and in the plans",
+     "short_ru": "Всё, что в продаже и в планах"
+    },
+    {
+     "page": "docs/PRODUCT_ART",
+     "en": "ASRP.art",
+     "ru": "ASRP.art",
+     "desc_en": "art with a passport and three expert reports; the 80/20 split",
+     "desc_ru": "искусство с паспортом и тремя экспертными заключениями; деление 80/20",
+     "short_en": "ASRP.art",
+     "short_ru": "ASRP.art"
+    },
+    {
+     "page": "docs/GOODS_AND_CROWDFUNDING",
+     "en": "Goods and crowdfunding",
+     "ru": "Товары и краудфандинг",
+     "desc_en": "the goods catalogue with stage and price, the 2027 launch calendar, crowdfunding as the launch route",
+     "desc_ru": "каталог товаров со стадией и ценой, календарь запусков 2027 года, краудфандинг как путь запуска",
+     "short_en": "Goods and launch dates",
+     "short_ru": "Товары и даты запуска"
+    },
+    {
+     "page": "docs/PRODUCT_DAAT_CRYSTAL",
+     "en": "DAAT crystal",
+     "ru": "Кристалл DAAT",
+     "desc_en": "a numbered disc of copper sulphate, a series of 32, sold as an object of art at USD 3,500; no effect is claimed",
+     "desc_ru": "номерной диск из медного купороса, серия из 32 штук, предмет искусства за 3 500 долларов; никакого эффекта не заявляется",
+     "short_en": "DAAT crystal",
+     "short_ru": "Кристалл DAAT"
+    },
+    {
+     "page": "docs/PRODUCT_INSPIRA_X",
+     "en": "Inspira-X",
+     "ru": "Inspira-X",
+     "desc_en": "a breathing trainer in development: two belts, an ECG sensor and 22 breathing methods; not a medical device",
+     "desc_ru": "дыхательный тренажёр в разработке: два пояса, датчик ЭКГ и 22 дыхательные методики; не медицинское изделие",
+     "short_en": "Inspira-X",
+     "short_ru": "Inspira-X"
+    },
+    {
+     "page": "docs/PRODUCT_FASHION",
+     "en": "ASRP.fashion",
+     "ru": "ASRP.fashion",
+     "desc_en": "a planned clothing project: living textiles grown from plants, bacteria and fungi",
+     "desc_ru": "будущий проект одежды: живые ткани, выращенные из растений, бактерий и грибов",
+     "short_en": "ASRP.fashion",
+     "short_ru": "ASRP.fashion"
+    }
+   ]
+  },
+  {
+   "id": "how-asrp-earns",
+   "file": "docs/sections/HOW_ASRP_EARNS",
+   "icon": "money",
+   "en": "How ASRP earns",
+   "ru": "Как мы зарабатываем",
+   "line_en": "four ways to earn, support for research, and the stage of each",
+   "line_ru": "четыре способа зарабатывать, поддержка исследований и стадия каждой части",
+   "intro_en": "ASRP earns in four ways: people buy from us, buy through us, order from us and, later, pay for access. **Can be bought today:** the school's courses, and engineering and team training on request. **When someone else's work is sold through us** (art, paid reading, an author's course), 80% goes to the author and 20% to ASRP; ASRP's own courses are not split this way. Gifts and grants are support, not income. ASRP's share is meant for research, which gives new publications, courses and goods; this is planned.",
+   "intro_ru": "ASRP зарабатывает четырьмя способами: у нас покупают, через нас покупают, нам заказывают, а позже будут платить за доступ. **Купить уже можно** курсы школы, а по заявке — разработку и обучение команды. **Когда через нас продаётся чужая работа** (искусство, платное чтение, авторский курс), 80 % получает автор, 20 % — ASRP; собственные курсы ASRP так не делятся. Меценатство и гранты — поддержка, а не доход. Доля ASRP предназначена для исследований, а они дают новые публикации, курсы и товары; это план.",
+   "card": [
+    "docs/MONEY_WHEEL",
+    "docs/PRODUCT_LINES",
+    "docs/CHAINS",
+    {
+     "en": "Everything ASRP sells",
+     "ru": "Всё, что продаёт ASRP",
+     "url_en": "/docs/WHAT_ASRP_SELLS.md",
+     "url_ru": "/docs/WHAT_ASRP_SELLS.ru.md"
+    }
+   ],
+   "ask": [
+    {
+     "en": "see which parts already work together",
+     "ru": "узнать, какие части уже работают вместе",
+     "links": [
+      "docs/CHAINS"
+     ]
+    },
+    {
+     "en": "play with the interactive money engine",
+     "ru": "открыть интерактивный генератор денег",
+     "links": [
+      {
+       "en": "Money engine in the browser",
+       "ru": "Генератор денег в браузере",
+       "url_en": "https://advancedscientificresearchprojects.github.io/ASRP_Ecosystem_Marketing/",
+       "url_ru": "https://advancedscientificresearchprojects.github.io/ASRP_Ecosystem_Marketing/"
+      }
+     ]
+    }
+   ],
+   "legacy_en": [
+    "how-asrp-earns"
+   ],
+   "legacy_ru": [
+    "как-зарабатывает-asrp"
+   ],
+   "pages": [
+    {
+     "page": "docs/MONEY_WHEEL",
+     "en": "How ASRP earns, in detail",
+     "ru": "Как зарабатывает ASRP: подробно",
+     "desc_en": "the ways to earn, the path of a sale in five steps (the money wheel), the eight contours, money from outside, what is still missing",
+     "desc_ru": "способы зарабатывать, путь продажи в пять шагов (колесо денег), восемь контуров, деньги извне и чего ещё не хватает",
+     "short_en": "Ways to earn",
+     "short_ru": "Способы зарабатывать"
+    },
+    {
+     "page": "docs/PRODUCT_LINES",
+     "en": "From a course to a product and a role",
+     "ru": "От курса до товара и роли",
+     "desc_en": "the eight contours step by step, six roads of one person, the map of the Global Mental System",
+     "desc_ru": "восемь контуров по шагам, шесть дорог одного человека, карта Global Mental System",
+     "short_en": "Eight contours",
+     "short_ru": "Восемь контуров"
+    },
+    {
+     "page": "docs/CHAINS",
+     "en": "What already works together: documented chains",
+     "ru": "Что уже работает вместе: задокументированные цепочки",
+     "desc_en": "seven chains step by step: what is documented and what each still needs; each step is tied to a fact in the shared memory",
+     "desc_ru": "семь цепочек по шагам: что задокументировано и чего не хватает каждой; у каждого шага — факт в общей памяти",
+     "short_en": "What already works together",
+     "short_ru": "Что уже работает вместе"
+    },
+    {
+     "page": "docs/PATHS_TO_MONEY_PRODUCTS",
+     "en": "Paths to money: products",
+     "ru": "Пути к деньгам: продукты",
+     "desc_en": "ASRP.art, ASRP.drift, ASRP.media, Arcanum12th, cross-promotion, ASRP.dance, ASRP.fashion, DAAT Crystals, GMS",
+     "desc_ru": "ASRP.art, ASRP.drift, ASRP.media, Arcanum12th, кросс-промо, ASRP.dance, ASRP.fashion, кристаллы DAAT, GMS",
+     "short_en": "Money from products",
+     "short_ru": "Деньги от продуктов"
+    },
+    {
+     "page": "docs/PATHS_TO_MONEY_RESEARCH",
+     "en": "Paths to money: research",
+     "ru": "Пути к деньгам: исследования",
+     "desc_en": "UAP reverse engineering, blood plasma / hyperbolic biomed, agricultural study, GFS forecasting",
+     "desc_ru": "реверс-инжиниринг UAP, плазма крови и гиперболический биомед, агроисследование, прогнозирование GFS",
+     "short_en": "Money from research",
+     "short_ru": "Деньги от исследований"
+    },
+    {
+     "page": "docs/MONEY_ENGINE_TZ",
+     "en": "The founder's specification of the money engine",
+     "ru": "Техническое задание основателя: генератор денег",
+     "desc_en": "the specification of 1 December 2026 with the eight contours; the [interactive money engine](https://advancedscientificresearchprojects.github.io/ASRP_Ecosystem_Marketing/) is an evidence-linked WebGL graph: school, consent, neurodata, publications, media, products, graduates, UAP, temporal engineering, grants, contracts and separate financial statuses",
+     "desc_ru": "техническое задание от 1 декабря 2026 года с восемью контурами; [интерактивный генератор денег](https://advancedscientificresearchprojects.github.io/ASRP_Ecosystem_Marketing/) — доказательный WebGL-граф: школа, согласия, нейроданные, публикации, медиа, продукты, выпускники, UAP, темпоральная инженерия, гранты, контракты и отдельные финансовые статусы",
+     "short_en": "Founder's specification",
+     "short_ru": "Техзадание основателя"
+    }
+   ],
+   "block": "contours"
+  },
+  {
+   "id": "for-partners-and-patrons",
+   "file": "docs/sections/PARTNERS_AND_PATRONS",
+   "icon": "funding",
+   "en": "For partners and patrons",
+   "ru": "Партнёрам и меценатам",
+   "line_en": "terms, ways to support, markets, valuation model, past work",
+   "line_ru": "условия, поддержка, рынки, модель оценки, примеры работ",
+   "intro_en": "ASRP offers co-operation without a transfer of shares; no equity round is described here. Write to `info@asrp.tech`.",
+   "intro_ru": "ASRP предлагает сотрудничество без передачи долей; раунд с продажей долей здесь не описан. Пишите на `info@asrp.tech`.",
+   "card": [
+    "docs/PARTNERSHIPS_AND_TERMS",
+    "docs/FUNDING",
+    "docs/TRACK_RECORD",
+    "docs/MARKET_ANALYSIS"
+   ],
+   "ask": [
+    {
+     "en": "support ASRP",
+     "ru": "поддержать ASRP",
+     "links": [
+      {
+       "en": "patron tiers",
+       "ru": "уровни меценатства",
+       "url_en": "https://asrp.tech/en/patrons",
+       "url_ru": "https://asrp.tech/ru/patrons"
+      },
+      {
+       "en": "one-off donation",
+       "ru": "разовое пожертвование",
+       "url_en": "https://asrp.tech/en/donate/asrp",
+       "url_ru": "https://asrp.tech/ru/donate/asrp"
+      }
+     ]
+    },
+    {
+     "en": "see sourced figures for 30 markets",
+     "ru": "увидеть цифры из источников по 30 рынкам",
+     "links": [
+      "docs/MARKET_ANALYSIS"
+     ]
+    }
+   ],
+   "legacy_en": [
+    "partners-money-and-markets"
+   ],
+   "legacy_ru": [
+    "партнёрам-деньги-и-рынки"
+   ],
+   "pages": [
+    {
+     "page": "docs/PARTNERSHIPS_AND_TERMS",
+     "en": "Partnerships and terms",
+     "ru": "Партнёрство и условия",
+     "desc_en": "what we offer and seek per partner type, contacts, important notes, license",
+     "desc_ru": "что предлагаем и что ищем по типам партнёров, контакты, важные примечания, лицензия",
+     "short_en": "Partnership terms",
+     "short_ru": "Условия партнёрства"
+    },
+    {
+     "page": "docs/FUNDING",
+     "en": "Funding and patrons",
+     "ru": "Финансирование и меценаты",
+     "desc_en": "seven funding streams with status, patron tiers and current patrons, how to support",
+     "desc_ru": "семь потоков финансирования со статусом, уровни меценатства и текущие меценаты, как поддержать",
+     "short_en": "Funding and patrons",
+     "short_ru": "Финансирование и меценаты"
+    },
+    {
+     "page": "docs/TRACK_RECORD",
+     "en": "Track record",
+     "ru": "Примеры работ",
+     "desc_en": "nine documented cases, including the ones that did not work out",
+     "desc_ru": "девять задокументированных случаев, включая те, что не получились",
+     "short_en": "Track record",
+     "short_ru": "Примеры работ"
+    },
+    {
+     "page": "docs/OUTREACH",
+     "en": "Outreach",
+     "ru": "Внешние контакты",
+     "desc_en": "engagement funnel and the log of external reactions",
+     "desc_ru": "воронка аутрича и журнал внешних реакций",
+     "short_en": "Outside contacts",
+     "short_ru": "Внешние контакты"
+    },
+    {
+     "page": "docs/TARGET_MARKETS",
+     "en": "Target markets",
+     "ru": "Целевые рынки",
+     "desc_en": "companies ASRP intends to approach, by vertical (targets, not partners)",
+     "desc_ru": "компании, к которым ASRP намерена выходить, по вертикалям (цели, а не партнёры)",
+     "short_en": "Target markets",
+     "short_ru": "Целевые рынки"
+    },
+    {
+     "page": "docs/MARKET_ANALYSIS",
+     "en": "Market analysis",
+     "ru": "Анализ рынков",
+     "desc_en": "sourced figures for 30 markets; every figure has a quote in a register; the pages behind them",
+     "desc_ru": "цифры из источников по 30 рынкам; у каждой цифры в реестре есть цитата; страницы за ними",
+     "sub_en": [
+      "[Findings](market/FINDINGS.md) · sixteen findings, each with the register ids behind it",
+      "[Beyond market size](market/BEYOND_MARKET_SIZE.md) · demand, platform rules and channels, audiences, capital, legal risk, scheduled events to 2030",
+      "[Target verticals (index)](market/VERTICALS.md) · 14 vertical markets, one row each, linked to its page",
+      "[Ecosystem directions (index)](market/ECOSYSTEM_DIRECTIONS.md) · 16 ecosystem-direction markets, one row each, linked to its page",
+      "[Direction debates](market/DIRECTION_DEBATES.md) · arguments for and against each direction, side by side, with register ids",
+      "[Product segments](market/PRODUCT_SEGMENTS.md) · each product beside adjacent buyers, channels, price points and missing data",
+      "[Valuation reconciliation](market/VALUATION_RECONCILIATION.md) · market-facing assumptions of the valuation beside the evidence registers",
+      "[Methodology](market/MARKET_METHODOLOGY.md) · evidence rule, status vocabulary, rebuild steps",
+      "[Data registers](market/data/README.md) · register files: what a row is, row counts, key columns",
+      "[Folder map](market/README.md) · the pages of the folder in groups"
+     ],
+     "sub_ru": [
+      "[Выводы](market/FINDINGS.ru.md) · шестнадцать выводов, у каждого — идентификаторы строк реестров",
+      "[За пределами размера рынка](market/BEYOND_MARKET_SIZE.ru.md) · спрос, правила платформ и каналы, аудитории, капитал, юридические риски, события до 2030 года",
+      "[Целевые вертикали (указатель)](market/VERTICALS.ru.md) · 14 рынков-вертикалей, по строке на рынок, со ссылкой на страницу",
+      "[Направления экосистемы (указатель)](market/ECOSYSTEM_DIRECTIONS.ru.md) · 16 рынков-направлений, по строке на рынок, со ссылкой на страницу",
+      "[Дебаты по направлениям](market/DIRECTION_DEBATES.ru.md) · доводы за и против каждого направления рядом, с идентификаторами реестров",
+      "[Сегменты продуктов](market/PRODUCT_SEGMENTS.ru.md) · каждый продукт рядом со смежными покупателями, каналами, ценами и недостающими данными",
+      "[Сверка оценки стоимости](market/VALUATION_RECONCILIATION.ru.md) · рыночные допущения оценки стоимости рядом с реестрами данных",
+      "[Методология](market/MARKET_METHODOLOGY.ru.md) · правило доказательности, словарь статусов, шаги пересборки",
+      "[Реестры данных](market/data/README.ru.md) · файлы реестров: что такое строка, число строк, ключевые столбцы",
+      "[Карта папки](market/README.ru.md) · страницы папки по группам"
+     ],
+     "short_en": "Analysis of 30 markets",
+     "short_ru": "Анализ по 30 рынкам"
+    },
+    {
+     "page": "docs/VALUATION_SUMMARY",
+     "en": "Valuation in short",
+     "ru": "Оценка коротко",
+     "desc_en": "the potential valuation in five lines, with its caveats; a model, not a price",
+     "desc_ru": "потенциальная оценка в пяти строках, с оговорками; модель, а не цена",
+     "short_en": "Valuation in short",
+     "short_ru": "Оценка коротко"
+    },
+    {
+     "page": "docs/VALUATION",
+     "en": "Potential valuation and funding forecast",
+     "ru": "Потенциальная капитализация и прогноз сбора средств",
+     "desc_en": "the full model, another author's page: potential valuation, not realized; cost basis (repositories $1.81M; computed asset core $1.28M) and modelled scenarios, not a market price; caveats",
+     "desc_ru": "вся модель, страница другого автора: потенциальная оценка, не реализована; затратная база (репозитории $1,81 млн; вычисленное ядро активов $1,28 млн) и модельные сценарии, а не рыночная цена; оговорки",
+     "short_en": "Valuation model",
+     "short_ru": "Модель оценки"
+    }
+   ]
+  },
+  {
+   "id": "technology-and-ai",
+   "file": "docs/sections/TECHNOLOGY_AND_AI",
+   "icon": "chip",
+   "en": "Technology and AI",
+   "ru": "Технологии и ИИ",
+   "line_en": "one account and payment, AION for engineering complex technology, AI agents, open data",
+   "line_ru": "единый вход и оплата, AION для проектирования сложной техники, ИИ-агенты, открытые данные",
+   "intro_en": "What the projects run on: one account and one payment for all of them, AI agents that prepare work for people to approve, and open archives that AI assistants can read.",
+   "intro_ru": "На чём работают проекты: один аккаунт и одна оплата на всех, ИИ-агенты, которые готовят работу, а решения принимают люди, и открытые архивы, доступные ИИ-ассистентам.",
+   "card": [
+    "docs/AION_AND_AGENTS",
+    "docs/TECH_BACKBONE",
+    "docs/KNOWLEDGE_LAYER",
+    "docs/CONTRACT_ENGINEERING"
+   ],
+   "ask": [
+    {
+     "en": "feed ASRP to an AI assistant",
+     "ru": "дать данные об ASRP ИИ-ассистенту",
+     "links": [
+      {
+       "en": "llms.txt",
+       "ru": "llms.txt",
+       "url_en": "/llms.txt",
+       "url_ru": "/llms.txt"
+      },
+      {
+       "en": "data of the money wheel",
+       "ru": "данные колеса денег",
+       "url_en": "/docs/data/money_wheel.json",
+       "url_ru": "/docs/data/money_wheel.json"
+      },
+      {
+       "en": "data of the contours",
+       "ru": "данные контуров",
+       "url_en": "/docs/data/product_lines.json",
+       "url_ru": "/docs/data/product_lines.json"
+      }
+     ]
+    },
+    {
+     "en": "order software",
+     "ru": "заказать разработку",
+     "links": [
+      "docs/CONTRACT_ENGINEERING"
+     ]
+    }
+   ],
+   "legacy_en": [],
+   "legacy_ru": [],
+   "pages": [
+    {
+     "page": "docs/TECH_BACKBONE",
+     "en": "The backbone: asrp.tech",
+     "ru": "Хребет: asrp.tech",
+     "desc_en": "one account, author accreditation, ecosystem payment with the 80/20 split, banners, UTM",
+     "desc_ru": "один аккаунт, аккредитация авторов, общая оплата экосистемы с делением 80/20, баннеры, UTM",
+     "short_en": "One account and payment",
+     "short_ru": "Один аккаунт и оплата"
+    },
+    {
+     "page": "docs/AION_AND_AGENTS",
+     "en": "AION and the agents hierarchy",
+     "ru": "AION и иерархия агентов",
+     "desc_en": "the control system and 915 agents: why they were built, what exists, model estimates; the complex technology AION is meant to design and the cycle it is to follow",
+     "desc_ru": "система управления и 915 агентов: зачем построены, что есть сейчас, модельные оценки; какую сложную технику AION должен проектировать и каким задуман этот цикл",
+     "short_en": "AION and 915 agents",
+     "short_ru": "AION и 915 агентов"
+    },
+    {
+     "page": "docs/CONTRACT_ENGINEERING",
+     "en": "Contract engineering",
+     "ru": "Контрактная разработка",
+     "desc_en": "software built for outside clients: a separate line of work with signed documents, clients not named",
+     "desc_ru": "разработка для внешних заказчиков: отдельная линия работ с подписанными документами, без имён клиентов",
+     "short_en": "Engineering by contract",
+     "short_ru": "Разработка на заказ"
+    }
+   ]
+  },
+  {
+   "id": "repositories-and-records",
+   "file": "docs/sections/REPOSITORIES",
+   "icon": "archive",
+   "en": "Memory and hubs",
+   "ru": "Память и хабы",
+   "line_en": "every public repository, the graph of links, sources of the figures, history",
+   "line_ru": "все открытые репозитории, граф связей, источники цифр, история",
+   "intro_en": "Each part of ASRP keeps its material in its own public repository. This section says what lives where and keeps the records of this one.",
+   "intro_ru": "Каждая часть ASRP хранит материалы в собственном открытом репозитории. Здесь сказано, что где лежит, и собраны записи этого репозитория.",
+   "card": [
+    "docs/WHERE_THINGS_ARE",
+    "graph/README",
+    "docs/MEMORY_FACTS",
+    {
+     "en": "Shared memory",
+     "ru": "Общая память",
+     "url_en": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory",
+     "url_ru": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/README.ru.md"
+    }
+   ],
+   "ask": [
+    {
+     "en": "follow an old link",
+     "ru": "найти раздел по старой ссылке",
+     "links": [
+      "docs/OLD_README_LINKS"
+     ]
+    },
+    {
+     "en": "rebuild this repository",
+     "ru": "пересобрать этот репозиторий",
+     "links": [
+      "docs/MAINTAINERS"
+     ]
+    }
+   ],
+   "legacy_en": [
+    "repositories-and-records"
+   ],
+   "legacy_ru": [
+    "репозитории-и-записи"
+   ],
+   "pages": [
+    {
+     "page": "docs/WHERE_THINGS_ARE",
+     "en": "Where things are",
+     "ru": "Где что лежит",
+     "desc_en": "every public ASRP repository: what lives there and why go there",
+     "desc_ru": "каждый открытый репозиторий ASRP: что в нём лежит и зачем туда идти",
+     "short_en": "Every public repository",
+     "short_ru": "Все открытые репозитории"
+    },
+    {
+     "page": "graph/README",
+     "en": "Interactive graph",
+     "ru": "Интерактивный граф",
+     "desc_en": "browser map of entities and connections, [money-flow notes](../graph/MONEY_FLOW.md), source data; its generator",
+     "desc_ru": "карта сущностей и связей в браузере, [заметки о потоках денег](../graph/MONEY_FLOW.ru.md), исходные данные; её генератор",
+     "short_en": "Interactive graph",
+     "short_ru": "Интерактивный граф"
+    },
+    {
+     "page": "docs/MEMORY_FACTS",
+     "en": "Memory facts",
+     "ru": "Факты в памяти",
+     "desc_en": "each figure, patent application, role and money claim beside its fact in ASRP_All_Memory: status, source, how we word it",
+     "desc_ru": "каждая цифра, патентная заявка, роль и денежное утверждение рядом со своим фактом в ASRP_All_Memory: статус, источник, как мы это формулируем",
+     "short_en": "Figures and their sources",
+     "short_ru": "Цифры и их источники"
+    },
+    {
+     "page": "docs/OLD_README_LINKS",
+     "en": "Where the old sections went",
+     "ru": "Куда переехали старые разделы",
+     "desc_en": "every section of the earlier main pages and the page that holds it now",
+     "desc_ru": "каждый раздел прежних главных страниц и страница, где он теперь",
+     "short_en": "Old links",
+     "short_ru": "Старые ссылки"
+    },
+    {
+     "page": "docs/RECOMMENDATIONS",
+     "en": "Agents sweep: repository recommendations",
+     "ru": "Проверка репозиториев агентами: рекомендации",
+     "desc_en": "per-repo findings, fixes and their valuation impact (17 repos, priorities)",
+     "desc_ru": "находки по каждому репо, правки и их влияние на оценку (17 репо, приоритеты)",
+     "short_en": "Repository review",
+     "short_ru": "Проверка репозиториев"
+    },
+    {
+     "page": "docs/MAINTAINERS",
+     "en": "For maintainers",
+     "ru": "Для сопровождающих",
+     "desc_en": "folder structure, how to rebuild the generated parts, the checks",
+     "desc_ru": "структура папок, как пересобрать генерируемые части, проверки",
+     "short_en": "For maintainers",
+     "short_ru": "Для сопровождающих"
+    },
+    {
+     "page": "docs/KNOWLEDGE_LAYER",
+     "en": "The knowledge layer and GEO",
+     "ru": "Слой знаний и GEO",
+     "desc_en": "the open hubs as a public archive and as the way AI assistants learn what ASRP does",
+     "desc_ru": "открытые хабы как публичный архив и как способ, которым ИИ-ассистенты узнают, чем занимается ASRP",
+     "short_en": "Open knowledge for AI",
+     "short_ru": "Открытые знания для ИИ"
+    }
+   ]
+  }
+ ],
+ "readers": [
+  {
+   "en": "Investor",
+   "ru": "Инвестор",
+   "links": [
+    "docs/AT_A_GLANCE",
+    "docs/MONEY_WHEEL",
+    "docs/FUNDING",
+    "docs/LEGAL_ENTITIES",
+    {
+     "en": "for investors on asrp.tech",
+     "ru": "инвесторам на asrp.tech",
+     "url_en": "https://asrp.tech/en/investors",
+     "url_ru": "https://asrp.tech/ru/investors"
+    }
+   ]
+  },
+  {
+   "en": "Business or state partner",
+   "ru": "Партнёр из бизнеса или государства",
+   "links": [
+    "docs/PARTNERSHIPS_AND_TERMS",
+    "docs/TRACK_RECORD",
+    "docs/TARGET_MARKETS",
+    "docs/ROADMAP"
+   ]
+  },
+  {
+   "en": "Patron",
+   "ru": "Меценат",
+   "links": [
+    "docs/FUNDING",
+    {
+     "en": "patron tiers",
+     "ru": "уровни меценатства",
+     "url_en": "https://asrp.tech/en/patrons",
+     "url_ru": "https://asrp.tech/ru/patrons"
+    }
+   ]
+  },
+  {
+   "en": "Researcher",
+   "ru": "Исследователь",
+   "links": [
+    "docs/RESEARCH_AND_IP",
+    "whitepaper/README",
+    "docs/WHERE_THINGS_ARE"
+   ]
+  },
+  {
+   "en": "Student",
+   "ru": "Ученик",
+   "links": [
+    "docs/SCHOOL",
+    {
+     "en": "Where a graduate can go",
+     "ru": "Куда может пойти выпускник",
+     "page": "docs/PRODUCT_LINES",
+     "frag_en": "where-a-graduate-can-go",
+     "frag_ru": "куда-может-пойти-выпускник"
+    },
+    {
+     "en": "courses catalogue",
+     "ru": "каталог курсов",
+     "url_en": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog",
+     "url_ru": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog"
+    }
+   ]
+  },
+  {
+   "en": "Buyer",
+   "ru": "Покупатель",
+   "links": [
+    "docs/WHAT_ASRP_SELLS",
+    "docs/GOODS_AND_CROWDFUNDING",
+    "docs/PRODUCT_ART"
+   ]
+  },
+  {
+   "en": "Author or artist",
+   "ru": "Автор или художник",
+   "links": [
+    {
+     "en": "The role of an author",
+     "ru": "Роль автора",
+     "page": "docs/ROLES",
+     "frag_en": "author",
+     "frag_ru": "автор"
+    },
+    "docs/PRODUCT_MEDIA",
+    "docs/PRODUCT_ART"
+   ]
+  },
+  {
+   "en": "Journalist",
+   "ru": "Журналист",
+   "links": [
+    "docs/ASRP_IN_FIVE_MINUTES",
+    "docs/MEDIA_AND_CHANNELS",
+    {
+     "en": "Press archive",
+     "ru": "Архив прессы",
+     "url_en": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents",
+     "url_ru": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents"
+    },
+    {
+     "en": "Proof points",
+     "ru": "Подтверждения",
+     "page": "docs/AT_A_GLANCE",
+     "frag_en": "proof-points",
+     "frag_ru": "подтверждения"
+    }
+   ]
+  },
+  {
+   "en": "AI assistant",
+   "ru": "ИИ-ассистент",
+   "links": [
+    {
+     "en": "llms.txt",
+     "ru": "llms.txt",
+     "url_en": "/llms.txt",
+     "url_ru": "/llms.txt"
+    },
+    "docs/MEMORY_FACTS",
+    {
+     "en": "data as JSON-LD",
+     "ru": "данные в JSON-LD",
+     "url_en": "/docs/data/ecosystem.jsonld",
+     "url_ru": "/docs/data/ecosystem.jsonld"
+    }
+   ]
+  }
+ ]
+}

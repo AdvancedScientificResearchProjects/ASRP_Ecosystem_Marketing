@@ -1,6 +1,6 @@
 **English | [Русский](sports_nutrition.ru.md)** <!-- nav:start -->
 
-[← ASRP Ecosystem](../../../README.md) · [Documentation index](../../README.md) · [Market analysis hub](../../MARKET_ANALYSIS.md) · [Target verticals](../VERTICALS.md) · **Sports nutrition**
+[ASRP ecosystem](../../../README.md) → [For partners and patrons](../../sections/PARTNERS_AND_PATRONS.md) → [Market analysis hub](../../MARKET_ANALYSIS.md) → [Target verticals](../VERTICALS.md) → **Sports nutrition**
 
 <div align="center">
 
@@ -245,5 +245,9 @@ The register holds optimistic and sceptical positions. A meta-analysis of random
 [← Previous: Wound care (military and civilian)](wound_care.md) · [All target verticals](../VERTICALS.md) · [Next: Personalised nutrition →](personalized_nutrition.md)
 
 [↑ Back to top](#)
+
+**Last updated:** 2026-12-30 · [EN](sports_nutrition.md) · [RU](sports_nutrition.ru.md)
+
+**Support:** if this work is valuable to you — [asrp.tech/en/patrons](https://asrp.tech/en/patrons)
 
 <!-- nav-footer:end -->

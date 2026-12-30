@@ -1,6 +1,6 @@
 **[English](fermentation_yeast.md) | Русский** <!-- nav:start -->
 
-[← Экосистема ASRP](../../../README.ru.md) · [Указатель документации](../../README.ru.md) · [Хаб анализа рынков](../../MARKET_ANALYSIS.ru.md) · [Направления экосистемы](../ECOSYSTEM_DIRECTIONS.ru.md) · **Дрожжи и промышленная ферментация**
+[Экосистема ASRP](../../../README.ru.md) → [Партнёрам и меценатам](../../sections/PARTNERS_AND_PATRONS.ru.md) → [Хаб анализа рынков](../../MARKET_ANALYSIS.ru.md) → [Направления экосистемы](../ECOSYSTEM_DIRECTIONS.ru.md) → **Дрожжи и промышленная ферментация**
 
 <div align="center">
 
@@ -163,5 +163,9 @@
 [← Назад: Препараты плазмы крови и гемостаз](blood_plasma_biomed.ru.md) · [Все направления экосистемы](../ECOSYSTEM_DIRECTIONS.ru.md) · [Дальше: Аквакультура и икра →](aquaculture_caviar.ru.md)
 
 [↑ Наверх](#)
+
+**Последнее обновление:** 2026-12-30 · [EN](fermentation_yeast.md) · [RU](fermentation_yeast.ru.md)
+
+**Поддержать:** если эта работа для вас ценна — [asrp.tech/ru/patrons](https://asrp.tech/ru/patrons)
 
 <!-- nav-footer:end -->

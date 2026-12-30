@@ -1,6 +1,6 @@
 **English | [Русский](gut_health_beverages.ru.md)** <!-- nav:start -->
 
-[← ASRP Ecosystem](../../../README.md) · [Documentation index](../../README.md) · [Market analysis hub](../../MARKET_ANALYSIS.md) · [Target verticals](../VERTICALS.md) · **Gut-health functional beverages**
+[ASRP ecosystem](../../../README.md) → [For partners and patrons](../../sections/PARTNERS_AND_PATRONS.md) → [Market analysis hub](../../MARKET_ANALYSIS.md) → [Target verticals](../VERTICALS.md) → **Gut-health functional beverages**
 
 <div align="center">
 
@@ -168,5 +168,9 @@ The register's opposing positions are about consumer demand versus claim credibi
 [← Previous: Neurotechnology, BCI and biohybrid compute](neurotech_bci.md) · [All target verticals](../VERTICALS.md) · [Next: Defense R&D funding →](defense_rd.md)
 
 [↑ Back to top](#)
+
+**Last updated:** 2026-12-30 · [EN](gut_health_beverages.md) · [RU](gut_health_beverages.ru.md)
+
+**Support:** if this work is valuable to you — [asrp.tech/en/patrons](https://asrp.tech/en/patrons)
 
 <!-- nav-footer:end -->

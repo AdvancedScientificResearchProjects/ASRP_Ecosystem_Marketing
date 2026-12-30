@@ -5,6 +5,10 @@
       free (fill-opacity, stroke-opacity, opacity) and so are none / url(#...) / currentColor
   T2  fonts: every font-family (attribute or CSS) is the theme's sans or mono stack
 
+The README header (docs/assets/banner) is not checked: it follows the headers of the other ASRP repositories, which have
+their own colours and font; tests/test_hub.py checks its stage colours and its font. The two pictures of the main page
+(25 and 26, tools/ecosystem_pictures.py) stand under that header, are drawn with its helpers and share its colours.
+
 docs/assets/interactive (the WebGL app) and the figures shown only on docs/VALUATION*.md (not ours: their generators
 are left as their owner wrote them) are not checked.
 """
@@ -19,6 +23,9 @@ ASSETS = os.path.join(ROOT, "docs", "assets")
 THEME = json.load(open(os.path.join(ROOT, "tools", "theme", "asrp-dark.json"), encoding="utf-8"))
 ALLOWED = {c.lower() for c in THEME["colors"].values()} | {"#1d6956", "#763d44"} | {"#ffffff", "#fff", "#000000", "#000"}
 NAMED_OK = {"none", "white", "black", "currentcolor", "transparent", "inherit"}
+# drawn pictures with their own palette: the header, the two scene pictures and the doors of the main page (tools/build_cards.py),
+# and the eight link pictures in the style of the header (docs/assets/links)
+HEADER = re.compile(r"^((hero-banner|25-projects-connected|26-how-asrp-earns)(-mobile)?|(research|school|gms|art|media|tech|money|partners|company|hubs)|region-[1-8]-[a-z]+(-mobile)?)\.(en|ru)\.svg$")
 FONTS = {THEME["fonts"]["sans"], THEME["fonts"]["mono"]}
 VALUATION_ONLY = re.compile(r"^(valuation-(banchenko|bridge|crowdfunding|funding|scenarios|store|subsystems|tenders)(-mobile)?"
                             r"|money-engine|money-engine-full)\.(en|ru)\.svg$")
@@ -29,10 +36,10 @@ FONT_ATTR = re.compile(r"font-family\s*=\s*\"([^\"]*)\"|font-family\s*=\s*'([^']
 
 def figures():
     for d, _, files in os.walk(ASSETS):
-        if "interactive" in os.path.relpath(d, ASSETS).split(os.sep):
+        if {"interactive", "sections"} & set(os.path.relpath(d, ASSETS).split(os.sep)):      # the pictures of the ten sections are drawn like the doors
             continue
         for f in sorted(files):
-            if f.endswith(".svg") and not VALUATION_ONLY.match(f):
+            if f.endswith(".svg") and not VALUATION_ONLY.match(f) and not HEADER.match(f):
                 yield os.path.join(d, f)
 
 

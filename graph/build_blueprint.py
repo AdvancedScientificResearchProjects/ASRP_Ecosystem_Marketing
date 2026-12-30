@@ -598,8 +598,7 @@ C("or-stanford", "th-channels", "communicated as plasma-fibrin T-notation")
 
 # Missing patents
 E("pat-biophoton", "KZ 2025/1097.1 — Biophotonic Neurodiagnostic System", "patent",
-  description="Kazpatent · Formal exam done → Substantive · public repo at "
-              "github.com/denisbanchenko/Kazpatent_Biophotonic_Neurodiagnostic_System_Patent")
+  description="Kazpatent application, not granted · in substantive examination as of 14 July 2026, later status not confirmed")
 E("pat-art", "KZ 2025/0592.1 — Axionetic Sensing Reactions Platform in Art (ASRP.art)", "patent",
   description="Kazpatent application · Substantive exam stage · PCT/KZ2026/000010 deemed withdrawn 12 May 2026 · scientific base for SPR (Sensing Platform of Reactions)")
 
@@ -1107,7 +1106,7 @@ RU_DESCRIPTIONS = {
     "pat-gms": "Казпатент · архитектура мета-кластера",
     "pat-banchenko-tech": "Казпатент · комбинированные методы (dream-sync, мнемоническая синхронизация, GFS, market)",
     "pat-bfs-us": "Бюро авторских прав США · методология персонализированного питания Body Food System · авторское право, не патент",
-    "pat-biophoton": "Казпатент · формальная экспертиза пройдена → substantive · публичный репо: github.com/denisbanchenko/Kazpatent_Biophotonic_Neurodiagnostic_System_Patent",
+    "pat-biophoton": "Заявка в Казпатент, не выдана · экспертиза по существу на 14 июля 2026 года, более поздний статус не подтверждён",
     "pat-art": "Заявка в Казпатент · стадия экспертизы по существу · PCT/KZ2026/000010 считается отозванной с 12.05.2026 · научная база для SPR (Sensing Platform of Reactions)",
     # Publications
     "pub-1": "ResearchGate: 404163473 · опубликована в журнале",

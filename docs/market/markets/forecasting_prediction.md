@@ -1,6 +1,6 @@
 **English | [Русский](forecasting_prediction.ru.md)** <!-- nav:start -->
 
-[← ASRP Ecosystem](../../../README.md) · [Documentation index](../../README.md) · [Market analysis hub](../../MARKET_ANALYSIS.md) · [Ecosystem directions](../ECOSYSTEM_DIRECTIONS.md) · **Forecasting and prediction markets**
+[ASRP ecosystem](../../../README.md) → [For partners and patrons](../../sections/PARTNERS_AND_PATRONS.md) → [Market analysis hub](../../MARKET_ANALYSIS.md) → [Ecosystem directions](../ECOSYSTEM_DIRECTIONS.md) → **Forecasting and prediction markets**
 
 <div align="center">
 
@@ -190,5 +190,9 @@ The positions in the register mostly favour the sector but flag its regulatory d
 [← Previous: Digital media and advertising](digital_media_ads.md) · [All ecosystem directions](../ECOSYSTEM_DIRECTIONS.md) · [Next: Blood plasma products and haemostasis →](blood_plasma_biomed.md)
 
 [↑ Back to top](#)
+
+**Last updated:** 2026-12-30 · [EN](forecasting_prediction.md) · [RU](forecasting_prediction.ru.md)
+
+**Support:** if this work is valuable to you — [asrp.tech/en/patrons](https://asrp.tech/en/patrons)
 
 <!-- nav-footer:end -->

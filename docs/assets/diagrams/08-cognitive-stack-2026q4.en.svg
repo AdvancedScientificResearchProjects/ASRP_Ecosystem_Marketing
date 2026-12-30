@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 665" width="1200" height="665" role="img" aria-labelledby="t d">
+<title id="t">DAAT crystal: what is sold and what is studied</title>
+<desc id="d">Two separate parts. The product promises nothing about the mind or health; the study plans measurements and has no published results. As of 29 December 2026. Cards: What a buyer gets (USD 3,500; a crystal disc of copper sulphate with its number in a series of 32; published price; in development); What is not promised (no cognitive, therapeutic or health effect); First sale to the public (crowdfunding campaign planned for 12 January 2027; planned); DAAT crystal study (one of the 14 studies of the Research Hub, not published yet); Brain signals (EEG; planned); Heart rhythm (heart-rate variability; planned); Skin response (electrodermal sensor; planned); Breathing (Inspira-X belts; planned); Does working memory change at all?; Does mental noise change?; Does the load a person can handle change?; Results (none published; nothing can be concluded yet). Links: Does working memory change at all? → Results (answer after publication, planned); Does mental noise change? → Results (planned); Does the load a person can handle change? → Results (planned). All four measurements serve all three questions. Line styles: solid is running, double is built, long dashes are in development, dots are planned.</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#0b1220'/><stop offset='1' stop-color='#0f1a2e'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='1200' height='665' rx='12' fill='url(#bg)'/>
+<style>.dv,.pl{animation:m 4s linear infinite}.dv{animation-duration:8s}.pl{animation-duration:12s}@keyframes m{to{stroke-dashoffset:-88}}@media (prefers-reduced-motion: reduce){.mv{display:none}.dv,.pl{animation:none}}</style>
+<rect x='621' y='253' width='6' height='310' rx='3' fill='#2a3b5e'/>
+<rect x='24' y='108' width='302' height='481' rx='14' fill='#18284a' fill-opacity='0.45' stroke='#2a3b5e'/>
+<rect x='364' y='108' width='812' height='481' rx='14' fill='#18284a' fill-opacity='0.45' stroke='#2a3b5e'/>
+<path d='M578,280.5 L615,280.5' fill='none' stroke='#94a3b8' stroke-width='3.2' stroke-dasharray='0.1 6.669' stroke-linecap='round' class='pl'/>
+<path d='M619.8,280.5 L608,287.6 L608,273.4 z' fill='#94a3b8'/>
+<path d='M578,365.5 L615,365.5' fill='none' stroke='#94a3b8' stroke-width='3.2' stroke-dasharray='0.1 6.669' stroke-linecap='round' class='pl'/>
+<path d='M619.8,365.5 L608,372.6 L608,358.4 z' fill='#94a3b8'/>
+<path d='M578,450.5 L615,450.5' fill='none' stroke='#94a3b8' stroke-width='3.2' stroke-dasharray='0.1 6.669' stroke-linecap='round' class='pl'/>
+<path d='M619.8,450.5 L608,457.6 L608,443.4 z' fill='#94a3b8'/>
+<path d='M578,535.5 L615,535.5' fill='none' stroke='#94a3b8' stroke-width='3.2' stroke-dasharray='0.1 6.669' stroke-linecap='round' class='pl'/>
+<path d='M619.8,535.5 L608,542.6 L608,528.4 z' fill='#94a3b8'/>
+<path d='M629,307 L663,307' fill='none' stroke='#94a3b8' stroke-width='3.2' stroke-dasharray='0.1 6.669' stroke-linecap='round' class='pl'/>
+<path d='M667.8,307 L656,314.1 L656,299.9 z' fill='#94a3b8'/>
+<path d='M882,307 C922.5,307 922.5,394 963,394' fill='none' stroke='#94a3b8' stroke-width='3.2' stroke-dasharray='0.1 6.669' stroke-linecap='round' class='pl'/>
+<path d='M967.8,394.5 L955.2,400.3 L956.8,386.2 z' fill='#94a3b8'/>
+<path d='M629,408 L663,408' fill='none' stroke='#94a3b8' stroke-width='3.2' stroke-dasharray='0.1 6.669' stroke-linecap='round' class='pl'/>
+<path d='M667.8,408 L656,415.1 L656,400.9 z' fill='#94a3b8'/>
+<path d='M882,408 L963,408' fill='none' stroke='#94a3b8' stroke-width='3.2' stroke-dasharray='0.1 6.669' stroke-linecap='round' class='pl'/>
+<path d='M967.8,408 L956,415.1 L956,400.9 z' fill='#94a3b8'/>
+<path d='M629,509 L663,509' fill='none' stroke='#94a3b8' stroke-width='3.2' stroke-dasharray='0.1 6.669' stroke-linecap='round' class='pl'/>
+<path d='M667.8,509 L656,516.1 L656,501.9 z' fill='#94a3b8'/>
+<path d='M882,509 C922.5,509 922.5,422 963,422' fill='none' stroke='#94a3b8' stroke-width='3.2' stroke-dasharray='0.1 6.669' stroke-linecap='round' class='pl'/>
+<path d='M967.8,421.5 L956.8,429.8 L955.2,415.7 z' fill='#94a3b8'/>
+<path d='M387.5,632 L431.5,632' fill='none' stroke='#34d399' stroke-width='2.6'/>
+<path d='M436.3,632 L424.5,639.1 L424.5,624.9 z' fill='#34d399'/>
+<path d='M586.6,632 L630.6,632' fill='none' stroke='#38bdf8' stroke-width='5.5'/><path d='M586.6,632 L630.6,632' fill='none' stroke='#0b1220' stroke-width='2.5'/>
+<path d='M635.4,632 L623.6,639.1 L623.6,624.9 z' fill='#38bdf8'/>
+<path d='M756.5,632 L800.5,632' fill='none' stroke='#818cf8' stroke-width='2.6' stroke-dasharray='14 8' class='dv'/>
+<path d='M805.3,632 L793.5,639.1 L793.5,624.9 z' fill='#818cf8'/>
+<path d='M1026.4,632 L1070.4,632' fill='none' stroke='#94a3b8' stroke-width='3.2' stroke-dasharray='0.1 6.669' stroke-linecap='round' class='pl'/>
+<path d='M1075.2,632 L1063.4,639.1 L1063.4,624.9 z' fill='#94a3b8'/>
+
+<text x='24' y='46' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='28' fill='#e8eef8' text-anchor='start' font-weight='700'>DAAT crystal: what is sold and what is studied</text>
+<text x='24' y='73' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#a5b4ce' text-anchor='start' font-weight='400'>The product and the study are kept apart: a question is not a promise. As of 29 December 2026.</text>
+<text x='40' y='136' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>The product</text>
+<text x='380' y='136' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>The study: planned measurements and questions</text>
+<rect x='40' y='154' width='270' height='155' rx='12' fill='#121e34' stroke='#818cf8' stroke-width='1.4' stroke-dasharray='10 6'/>
+<text x='52' y='177' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>What a buyer gets</text>
+<text x='52' y='197' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#fbbf24' text-anchor='start' font-weight='700'>USD 3,500</text>
+<text x='52' y='217' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>a crystal disc of copper</text>
+<text x='52' y='237' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>sulphate with its number in a</text>
+<text x='52' y='257' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>series of 32</text>
+<text x='52' y='277' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>published price</text>
+<circle cx='58' cy='292' r='5.5' fill='none' stroke='#818cf8' stroke-width='1.8'/><path d='M58,286.5 a5.5,5.5 0 0 0 0,11z' fill='#818cf8'/>
+<text x='70' y='297' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#818cf8' text-anchor='start' font-weight='700'>in development</text>
+<rect x='40' y='321' width='270' height='75' rx='12' fill='#121e34' stroke='#2a3b5e' stroke-width='1.4'/>
+<text x='52' y='344' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>What is not promised</text>
+<text x='52' y='364' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>no cognitive, therapeutic or</text>
+<text x='52' y='384' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>health effect</text>
+<rect x='40' y='408' width='270' height='95' rx='12' fill='#121e34' stroke='#94a3b8' stroke-width='1.4' stroke-dasharray='2 4'/>
+<text x='52' y='431' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>First sale to the public</text>
+<text x='52' y='451' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>crowdfunding campaign</text>
+<text x='52' y='471' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>planned for 12 January 2027</text>
+<circle cx='58' cy='486' r='5.5' fill='none' stroke='#94a3b8' stroke-width='1.8' stroke-dasharray='2 2.3'/>
+<text x='70' y='491' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#94a3b8' text-anchor='start' font-weight='700'>planned</text>
+<rect x='380' y='154' width='780' height='55' rx='12' fill='#121e34' stroke='#2a3b5e' stroke-width='1.4'/>
+<text x='392' y='177' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>DAAT crystal study</text>
+<text x='392' y='197' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>one of the 14 studies of the Research Hub, not published yet</text>
+<rect x='380' y='243' width='196' height='75' rx='12' fill='#121e34' stroke='#94a3b8' stroke-width='1.4' stroke-dasharray='2 4'/>
+<text x='392' y='266' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Brain signals</text>
+<text x='392' y='286' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>EEG</text>
+<circle cx='398' cy='301' r='5.5' fill='none' stroke='#94a3b8' stroke-width='1.8' stroke-dasharray='2 2.3'/>
+<text x='410' y='306' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#94a3b8' text-anchor='start' font-weight='700'>planned</text>
+<rect x='380' y='328' width='196' height='75' rx='12' fill='#121e34' stroke='#94a3b8' stroke-width='1.4' stroke-dasharray='2 4'/>
+<text x='392' y='351' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Heart rhythm</text>
+<text x='392' y='371' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>heart-rate variability</text>
+<circle cx='398' cy='386' r='5.5' fill='none' stroke='#94a3b8' stroke-width='1.8' stroke-dasharray='2 2.3'/>
+<text x='410' y='391' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#94a3b8' text-anchor='start' font-weight='700'>planned</text>
+<rect x='380' y='413' width='196' height='75' rx='12' fill='#121e34' stroke='#94a3b8' stroke-width='1.4' stroke-dasharray='2 4'/>
+<text x='392' y='436' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Skin response</text>
+<text x='392' y='456' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>electrodermal sensor</text>
+<circle cx='398' cy='471' r='5.5' fill='none' stroke='#94a3b8' stroke-width='1.8' stroke-dasharray='2 2.3'/>
+<text x='410' y='476' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#94a3b8' text-anchor='start' font-weight='700'>planned</text>
+<rect x='380' y='498' width='196' height='75' rx='12' fill='#121e34' stroke='#94a3b8' stroke-width='1.4' stroke-dasharray='2 4'/>
+<text x='392' y='521' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Breathing</text>
+<text x='392' y='541' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>Inspira-X belts</text>
+<circle cx='398' cy='556' r='5.5' fill='none' stroke='#94a3b8' stroke-width='1.8' stroke-dasharray='2 2.3'/>
+<text x='410' y='561' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#94a3b8' text-anchor='start' font-weight='700'>planned</text>
+<rect x='670' y='269.5' width='210' height='75' rx='12' fill='#121e34' stroke='#2a3b5e' stroke-width='1.4'/>
+<text x='682' y='292.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Does working</text>
+<text x='682' y='312.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>memory change at</text>
+<text x='682' y='332.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>all?</text>
+<rect x='670' y='370.5' width='210' height='75' rx='12' fill='#121e34' stroke='#2a3b5e' stroke-width='1.4'/>
+<text x='682' y='393.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Does mental noise</text>
+<text x='682' y='413.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>change?</text>
+<rect x='670' y='471.5' width='210' height='75' rx='12' fill='#121e34' stroke='#2a3b5e' stroke-width='1.4'/>
+<text x='682' y='494.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Does the load a</text>
+<text x='682' y='514.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>person can handle</text>
+<text x='682' y='534.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>change?</text>
+<rect x='970' y='360.5' width='190' height='95' rx='12' fill='#121e34' stroke='#2a3b5e' stroke-width='1.4'/>
+<text x='982' y='383.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Results</text>
+<text x='982' y='403.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>none published;</text>
+<text x='982' y='423.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>nothing can be</text>
+<text x='982' y='443.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>concluded yet</text>
+<path d='M24,611 H1176' stroke='#2a3b5e'/>
+<text x='24' y='637' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>The line shows how far a link is built</text>
+<circle cx='451.5' cy='632' r='6' fill='#34d399'/>
+<text x='463.5' y='637' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#34d399' text-anchor='start' font-weight='700'>running</text>
+<circle cx='650.6' cy='632' r='5.5' fill='none' stroke='#38bdf8' stroke-width='1.8'/><circle cx='650.6' cy='632' r='2.3' fill='#38bdf8'/>
+<text x='662.6' y='637' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#38bdf8' text-anchor='start' font-weight='700'>built</text>
+<circle cx='820.5' cy='632' r='5.5' fill='none' stroke='#818cf8' stroke-width='1.8'/><path d='M820.5,626.5 a5.5,5.5 0 0 0 0,11z' fill='#818cf8'/>
+<text x='832.5' y='637' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#818cf8' text-anchor='start' font-weight='700'>in development</text>
+<circle cx='1090.4' cy='632' r='5.5' fill='none' stroke='#94a3b8' stroke-width='1.8' stroke-dasharray='2 2.3'/>
+<text x='1102.4' y='637' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#94a3b8' text-anchor='start' font-weight='700'>planned</text>
+</svg>

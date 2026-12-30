@@ -1,6 +1,6 @@
 **English | [Русский](aquaculture_caviar.ru.md)** <!-- nav:start -->
 
-[← ASRP Ecosystem](../../../README.md) · [Documentation index](../../README.md) · [Market analysis hub](../../MARKET_ANALYSIS.md) · [Ecosystem directions](../ECOSYSTEM_DIRECTIONS.md) · **Aquaculture and caviar**
+[ASRP ecosystem](../../../README.md) → [For partners and patrons](../../sections/PARTNERS_AND_PATRONS.md) → [Market analysis hub](../../MARKET_ANALYSIS.md) → [Ecosystem directions](../ECOSYSTEM_DIRECTIONS.md) → **Aquaculture and caviar**
 
 <div align="center">
 
@@ -167,5 +167,9 @@ Both sides in the register come from the same prospectus. The issuer, using its 
 [← Previous: Yeast and industrial fermentation](fermentation_yeast.md) · [All ecosystem directions](../ECOSYSTEM_DIRECTIONS.md) · [Next: Artificial intelligence →](ai.md)
 
 [↑ Back to top](#)
+
+**Last updated:** 2026-12-30 · [EN](aquaculture_caviar.md) · [RU](aquaculture_caviar.ru.md)
+
+**Support:** if this work is valuable to you — [asrp.tech/en/patrons](https://asrp.tech/en/patrons)
 
 <!-- nav-footer:end -->

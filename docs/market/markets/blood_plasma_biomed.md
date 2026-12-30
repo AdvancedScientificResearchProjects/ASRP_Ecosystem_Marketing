@@ -1,6 +1,6 @@
 **English | [Русский](blood_plasma_biomed.ru.md)** <!-- nav:start -->
 
-[← ASRP Ecosystem](../../../README.md) · [Documentation index](../../README.md) · [Market analysis hub](../../MARKET_ANALYSIS.md) · [Ecosystem directions](../ECOSYSTEM_DIRECTIONS.md) · **Blood plasma products and haemostasis**
+[ASRP ecosystem](../../../README.md) → [For partners and patrons](../../sections/PARTNERS_AND_PATRONS.md) → [Market analysis hub](../../MARKET_ANALYSIS.md) → [Ecosystem directions](../ECOSYSTEM_DIRECTIONS.md) → **Blood plasma products and haemostasis**
 
 <div align="center">
 
@@ -182,5 +182,9 @@ Only company-side views were found, and they diverge. Octapharma reports that it
 [← Previous: Forecasting and prediction markets](forecasting_prediction.md) · [All ecosystem directions](../ECOSYSTEM_DIRECTIONS.md) · [Next: Yeast and industrial fermentation →](fermentation_yeast.md)
 
 [↑ Back to top](#)
+
+**Last updated:** 2026-12-30 · [EN](blood_plasma_biomed.md) · [RU](blood_plasma_biomed.ru.md)
+
+**Support:** if this work is valuable to you — [asrp.tech/en/patrons](https://asrp.tech/en/patrons)
 
 <!-- nav-footer:end -->

@@ -1,6 +1,6 @@
 **English | [Русский](pharma.ru.md)** <!-- nav:start -->
 
-[← ASRP Ecosystem](../../../README.md) · [Documentation index](../../README.md) · [Market analysis hub](../../MARKET_ANALYSIS.md) · [Target verticals](../VERTICALS.md) · **Pharma and bioprocess**
+[ASRP ecosystem](../../../README.md) → [For partners and patrons](../../sections/PARTNERS_AND_PATRONS.md) → [Market analysis hub](../../MARKET_ANALYSIS.md) → [Target verticals](../VERTICALS.md) → **Pharma and bioprocess**
 
 <div align="center">
 
@@ -141,5 +141,9 @@ Danaher's own filing assumes 2026 bioprocessing sales growth like 2025, with con
 [← Previous: Bioreactors: spirulina, chlorella, microalgae](microalgae.md) · [All target verticals](../VERTICALS.md) · [Next: Dietary supplements and nutrition ingredients →](dietary_supplements.md)
 
 [↑ Back to top](#)
+
+**Last updated:** 2026-12-30 · [EN](pharma.md) · [RU](pharma.ru.md)
+
+**Support:** if this work is valuable to you — [asrp.tech/en/patrons](https://asrp.tech/en/patrons)
 
 <!-- nav-footer:end -->

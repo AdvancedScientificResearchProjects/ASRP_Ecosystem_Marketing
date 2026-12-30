@@ -1,6 +1,6 @@
 **[English](microalgae.md) | Русский** <!-- nav:start -->
 
-[← Экосистема ASRP](../../../README.ru.md) · [Указатель документации](../../README.ru.md) · [Хаб анализа рынков](../../MARKET_ANALYSIS.ru.md) · [Целевые вертикали](../VERTICALS.ru.md) · **Биореакторы: спирулина, хлорелла, микроводоросли**
+[Экосистема ASRP](../../../README.ru.md) → [Партнёрам и меценатам](../../sections/PARTNERS_AND_PATRONS.ru.md) → [Хаб анализа рынков](../../MARKET_ANALYSIS.ru.md) → [Целевые вертикали](../VERTICALS.ru.md) → **Биореакторы: спирулина, хлорелла, микроводоросли**
 
 <div align="center">
 
@@ -199,5 +199,9 @@ Earthrise принадлежит DIC с 2005 года, и DIC называет �
 [← Назад: Грибы и микопротеин](mushrooms_mycoprotein.ru.md) · [Все целевые вертикали](../VERTICALS.ru.md) · [Дальше: Фарма и биопроизводство →](pharma.ru.md)
 
 [↑ Наверх](#)
+
+**Последнее обновление:** 2026-12-30 · [EN](microalgae.md) · [RU](microalgae.ru.md)
+
+**Поддержать:** если эта работа для вас ценна — [asrp.tech/ru/patrons](https://asrp.tech/ru/patrons)
 
 <!-- nav-footer:end -->

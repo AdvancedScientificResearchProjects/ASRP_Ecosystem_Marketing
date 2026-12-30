@@ -1,6 +1,6 @@
 **English | [Русский](probiotics.ru.md)** <!-- nav:start -->
 
-[← ASRP Ecosystem](../../../README.md) · [Documentation index](../../README.md) · [Market analysis hub](../../MARKET_ANALYSIS.md) · [Target verticals](../VERTICALS.md) · **Probiotics**
+[ASRP ecosystem](../../../README.md) → [For partners and patrons](../../sections/PARTNERS_AND_PATRONS.md) → [Market analysis hub](../../MARKET_ANALYSIS.md) → [Target verticals](../VERTICALS.md) → **Probiotics**
 
 <div align="center">
 
@@ -251,5 +251,9 @@ The register's opposing positions are mostly about evidence, not sales. The Amer
 [← Previous: Dietary supplements and nutrition ingredients](dietary_supplements.md) · [All target verticals](../VERTICALS.md) · [Next: Neurotechnology, BCI and biohybrid compute →](neurotech_bci.md)
 
 [↑ Back to top](#)
+
+**Last updated:** 2026-12-30 · [EN](probiotics.md) · [RU](probiotics.ru.md)
+
+**Support:** if this work is valuable to you — [asrp.tech/en/patrons](https://asrp.tech/en/patrons)
 
 <!-- nav-footer:end -->

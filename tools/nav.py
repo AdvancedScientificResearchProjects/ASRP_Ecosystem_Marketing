@@ -1,0 +1,84 @@
+"""Navigation shared by the section pages and the pages behind them: the tour, the block "Where next", its pictures. Used by build_sections.py and build_inner.py."""
+import json, re, html
+import sections_art as A
+from sections_art import *
+from sections_text import P
+SMAP = json.loads((REPO / "docs/data/site_map.json").read_text(encoding="utf-8"))
+ICONS = dict(research="science", school="education", gms="gms", art="daat", media="media", tech="asrp", earn="~wheel", partners="~rings", company="~person", repos="~shelf")
+SUBS = dict(research=("Вопросы, опыты, статьи", "Questions, tests, papers"), school=("Курсы и роли", "Courses and roles"), gms=("Сны, прогнозы, права", "Dreams, forecasts, rights"), art=("От картины до кристалла", "From paintings to a crystal"), media=("Где читать и смотреть", "Where to read and watch"), tech=("Один аккаунт, ИИ, AION", "One account, AI, AION"), earn=("Откуда приходят деньги", "Where the money comes from"), partners=("Проект, дар, вопросы", "A project, a gift, questions"), company=("Люди, документы, планы", "People, papers, plans"), repos=("Девять открытых хабов", "Nine open hubs"))
+# The tour: every door recommends the next one, the last returns to the first. The sentence stands on the page named by the key.
+TOUR = {"company": ("Вы познакомились с людьми. Дальше: какие вопросы они исследуют.", "You have met the people. Next: the questions they study."),
+ "research": ("Вы узнали, как рождается статья. Дальше: кто о ней рассказывает.", "You have seen how a paper is born. Next: who tells the world about it."),
+ "media": ("Вы узнали, где об этом читают и смотрят. Дальше: где этому учат.", "You have seen where people read and watch. Next: where they learn."),
+ "school": ("Вы узнали, чему здесь учат. Дальше: что можно сделать со сном, который вы запомнили.", "You have seen what is taught here. Next: what can be done with a dream you remember."),
+ "gms": ("Вы прошли путь одного сна. Дальше: какие вещи рождаются из таких идей.", "You have followed one dream. Next: the objects that grow out of such ideas."),
+ "art": ("Вы увидели вещи. Дальше: как они и всё остальное приносят деньги.", "You have seen the objects. Next: how they and everything else bring in money."),
+ "earn": ("Вы узнали, откуда приходят деньги. Дальше: как к этому присоединиться.", "You have seen where the money comes from. Next: how to join in."),
+ "partners": ("Вы узнали, с чего начать вместе. Дальше: на какой технике всё это держится.", "You have seen how to start together. Next: the technology underneath."),
+ "tech": ("Вы узнали, как люди работают вместе с ИИ. Дальше: где лежат знания, которые они читают.", "You have seen how people work with AI. Next: where the knowledge they read is kept."),
+ "repos": ("Вы узнали, где лежат записи. Дальше: люди, которые за ними стоят. Круг замкнулся.", "You have seen where the records are kept. Next: the people behind them. The circle closes.")}
+ORDER = list(TOUR)
+def after(k): return ORDER[(ORDER.index(k) + 1) % len(ORDER)]
+# Pages behind each door, in reading order: page -> icon. A page belongs to one door.
+KIDS = {"company": {"ASRP_IN_FIVE_MINUTES": "~clock", "AT_A_GLANCE": "~eye", "TEAM": "~person", "LEGAL_ENTITIES": "~seal", "STATUS_TODAY": "~check", "ROADMAP": "~map", "ECOSYSTEM": "~graph", "HISTORY_2026Q2": "~shelf"},
+ "gms": {"PRODUCT_GMS": "gms", "PRODUCT_GFS": "gfs", "PRODUCT_EXCHANGE": "exchange", "PRODUCT_KAPUSTA": "kapusta", "PRODUCT_DRIFT": "drift", "PRODUCT_DANCE": "dance", "PRODUCT_BODY_FOOD": "bfs"}}
+PICON = {"SCHOOL": "education", "ROLES": "education", **{f"PRODUCT_{a}": b for a, b in dict(GMS="gms", GFS="gfs", EXCHANGE="exchange", KAPUSTA="kapusta", DRIFT="drift", DANCE="dance", BODY_FOOD="bfs", ART="art", FASHION="fashion", INSPIRA_X="inspira", DAAT_CRYSTAL="daat", ECOMONITOR="eco", FBHFS="fbhfs", BIOPHOTONIC="biophotonic", UAP_STUDY="uap", JOURNAL="science", MEDIA="media").items()}}
+SHORT = {p["page"].split("/")[-1]: (p["short_ru"], p["short_en"]) for s in SMAP["sections"] for p in s["pages"] if p["page"].startswith("docs/")}
+
+def wid(t, fs): return HV.getlength(t) / 140 * fs * 1.09
+def wrap(t, fs, w):
+    o = [""]
+    for x in re.sub(r" (и|and|в|in|с|из) ", " \\1\u00a0", t).split(" "):
+        if o[-1] and wid(o[-1] + " " + x, fs) > w: o.append(x)
+        else: o[-1] = (o[-1] + " " + x).strip()
+    return o
+def icon(ic, x, y, h, col, maxw=999):
+    if ic[0] == "~": return li(ic[1:], x, y, h, col, 2.4 if h > 40 else 2)
+    x0, y0, x1, y1 = IC[ic]["box"]; return glyph(ic, x, y, min(h, maxw * (y1 - y0) / (x1 - x0)), col)[0]
+def scene(k):
+    if k == "gms": return moon(330, 40, 15) + city(-400, 600, 236, 26, 84, 5) + whale(40, 60, 1.35)
+    return re.sub(r"<text.*?</text>", "", getattr(A, "sc_" + k)(P[k]["col"]))   # lettering would be too small here
+def gate(k, lang):
+    """Large card of a door: name on the left, its own scene on the right."""
+    A.LANG[0] = lang; i = lang == "en"; t = P[k]["t"][i]; c = P[k]["col"]; s = scene(k)
+    g = f"<clipPath id='d'><path d='M{{a}} 0H{{w}}V{{h}}H{{b}}z'/></clipPath><g clip-path='url(#d)'><rect width='{{w}}' height='{{h}}' fill='#0b1130' opacity='.55'/><g transform='translate({{x}} {{y}}) scale({{k}})'>{s}</g></g><path d='M{{a}} 0L{{b}} {{h}}' stroke='{c}' stroke-opacity='.6' stroke-width='2'/>"
+    fs = min(30, 30 * 330 / wid(t, 30))
+    save(f"gate-{k}.{lang}", 766, 150, t, stars(490, 150, 24, k) + g.format(a=506, b=470, w=766, h=150, x=500, y=9, k=.62) + icon(ICONS[k], 66, 75, 58, c, 70) + T(118, 71, t, round(fs, 1), w=700) + T(118, 100, SUBS[k][i], 18, SUB), col=c, glow=(.1, .5))
+    ls = wrap(t, 20, 172); y = 62 - 12 * (len(ls) - 1)
+    save(f"gate-{k}-mobile.{lang}", 358, 116, t, stars(200, 116, 14, k) + g.format(a=218, b=198, w=358, h=116, x=200, y=16, k=.42) + "".join(T(18, y + 5 + 25 * j, x, 20, w=700) for j, x in enumerate(ls)), col=c, glow=(.1, .5))
+def mini(name, ic, t, col, here, lang):
+    """Small tile 148 x 96; the present one is filled and says so."""
+    ls = wrap(t, 13.5, 136); assert len(ls) < 3, (t, ls)
+    hh = (T(74, 15, "вы здесь" if lang == "ru" else "you are here", 11.5, "#fff", 700, "middle") + f"<rect x='3' y='3' width='142' height='90' rx='10' fill='{col}' fill-opacity='.2' stroke='{col}' stroke-width='2'/>") if here else ""
+    save(name, 148, 96, t, hh + icon(ic, 74, 38, 32, col, 60) + "".join(T(74, (76 if len(ls) == 1 else 68) + 16 * j, x, 13.5, "#fff", 700, "middle") for j, x in enumerate(ls)), rx=12, col=col, glow=(.5, .2))
+def doors(lang):
+    i = lang == "en"
+    for k in ORDER:
+        gate(k, lang)
+        for here in (0, 1): mini(f"{'here' if here else 'mini'}-{k}.{lang}", ICONS[k], P[k]["t"][i], P[k]["col"], here, lang)
+
+# ---------- markdown; `a` is the way to docs/ from the page: "../" on a section page, "" on a page behind a door
+def ext(lang): return "" if lang == "en" else ".ru"
+def picture(n, alt, lang, a, href=None):
+    x = f'<picture><source media="(max-width: 600px)" srcset="{a}assets/sections/{n}-mobile.{lang}.svg"><img src="{a}assets/sections/{n}.{lang}.svg" width="100%" alt="{html.escape(alt)}"></picture>'
+    return f'<a href="{href}">{x}</a>' if href else x
+def durl(k, lang, a): return f"{'' if a else 'sections/'}{P[k]['file']}{ext(lang)}.md"
+def tiles(items, lang, a):
+    """items: (picture, name, address or None for the present page)"""
+    im = lambda n, t: f'<img src="{a}assets/sections/{n}.{lang}.svg" width="148" alt="{html.escape(t)}">'
+    return " ".join(f'<a href="{u}">{im(n, t)}</a>' if u else im(n, t + (" (you are here)" if lang == "en" else " (вы здесь)")) for n, t, u in items)
+def names(items): return " · ".join(f"[{t}]({u})" if u else f"**{t}**" for _, t, u in items)
+def ways(lang, a):
+    x = ext(lang); return f"[Main page]({a}../README{x}.md) · [All pages]({a}README{x}.md)" if lang == "en" else f"[Главная страница]({a}../README{x}.md) · [Все страницы]({a}README{x}.md)"
+def where_next(k, lang):
+    i = lang == "en"; n = after(k); why, last = TOUR[k][i].split(": ", 1); u = durl(n, lang, "../")
+    d = [(("here-" if q == k else "mini-") + q, P[q]["t"][i], None if q == k else durl(q, lang, "../")) for q in ORDER]
+    return ["## " + ("Where next" if i else "Куда дальше"), f"{why}: {last} **[{P[n]['t'][i]} →]({u})**", picture("gate-" + n, P[n]["t"][i], lang, "../", u),
+            "**All ten doors**" if i else "**Все десять дверей**", tiles(d, lang, "../"), names(d), ways(lang, "../")]
+def slug(t): return re.sub(r"[^\w\- ]", "", t.lower()).replace(" ", "-")
+def plain(t): return re.sub(r"\[([^\]]*)\]\([^)]*\)|[*`]", r"\1", re.sub(r"<!--.*?-->|<[^>]+>", "", t)).strip()
+def contents(heads, lang):
+    if len(heads) <= 4: return []
+    return [("**On this page:** " if lang == "en" else "**На этой странице:** ") + " · ".join(f"[{plain(x)}](#{slug(plain(x))})" for x in heads)]
+def anchors(p):
+    t = re.sub(r"<!--.*?-->", "", p.read_text(encoding="utf-8")); return {slug(plain(x)) for x in re.findall(r"^#+ (.+)$", t, re.M)} | set(re.findall(r'<a (?:name|id)="([^"]+)"', t))

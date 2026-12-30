@@ -1,0 +1,459 @@
+# Что изменено в исходном тексте
+
+Каждая фраза прежних страниц, которой теперь нет слово в слово. Всё остальное стоит на страницах без изменений.
+
+Страницу создаёт `tools/founder_text.py` из `docs/data/text_changes.json`; вручную её не правят.
+
+## Вопросы к автору
+
+- Раздел «Зачем этот хаб нужен» на странице [Экосистема](../ECOSYSTEM.ru.md): русский и английский тексты следующего абзаца расходятся, так было и в исходнике. Оба оставлены как есть. Какой вариант верный?
+
+## Общая фраза о предварительных результатах
+
+**Почему.** Общую фразу, добавленную 19–21 декабря, убрали. Сказанное об одном конкретном опыте (дрожжи, плазма, растения, статья 003, пилот Inspira-X) осталось на месте. Утверждения об обратном нигде нет.
+
+**Русские страницы**
+
+| Было | Стало |
+|---|---|
+| Результаты предварительные, клинической валидации нет, патентные записи — заявки, а не патенты. | фраза убрана<br>*README + [AT A GLANCE](../AT_A_GLANCE.ru.md), [ECOSYSTEM](../ECOSYSTEM.ru.md)* |
+| Все результаты предварительные, клинической валидации нет. | фраза убрана<br>*README + [AT A GLANCE](../AT_A_GLANCE.ru.md), [ECOSYSTEM](../ECOSYSTEM.ru.md)* |
+| Результаты предварительные, клинической валидации нет. | фраза убрана<br>*README + [AT A GLANCE](../AT_A_GLANCE.ru.md), [ECOSYSTEM](../ECOSYSTEM.ru.md)* |
+
+**Английские страницы**
+
+| Было | Стало |
+|---|---|
+| Results are preliminary, there is no clinical validation, and the patent entries are applications, not patents. | the sentence is removed<br>*README + [AT A GLANCE](../AT_A_GLANCE.ru.md), [ECOSYSTEM](../ECOSYSTEM.ru.md)* |
+| All results are preliminary, and no clinical validation exists. | the sentence is removed<br>*README + [AT A GLANCE](../AT_A_GLANCE.ru.md), [ECOSYSTEM](../ECOSYSTEM.ru.md)* |
+| Results are preliminary and no clinical validation exists. | the sentence is removed<br>*README + [AT A GLANCE](../AT_A_GLANCE.ru.md), [ECOSYSTEM](../ECOSYSTEM.ru.md)* |
+
+## Устаревшие цифры, цены и даты
+
+**Почему.** Число, цена или дата больше не верны или не подтверждаются источником.
+
+**Русские страницы**
+
+| Было | Стало |
+|---|---|
+| **Контекст рынка.** Оборот мирового арт-рынка ≈ **$600 млрд / год**. | $59,6 млрд продаж в 2025 году, по отчёту Art Basel & UBS<br>*[PATHS TO MONEY PRODUCTS](../PATHS_TO_MONEY_PRODUCTS.ru.md)* |
+| **Потоки:** Платные курсы ($9–499), премиум-подписки ($5–50/​мес), сертификаты ($29–99), доля выручки авторам (30–70%). | Курсы стоят от 1 480 до 9 990 долларов; 80% автору, 20% платформе<br>*[PATHS TO MONEY PRODUCTS](../PATHS_TO_MONEY_PRODUCTS.ru.md)* |
+| **Доказательство:** ~10 курсов в пилоте, инфраструктура прямых продаж готова. | 14 курсов в продаже, 1 в разработке (29 декабря 2026)<br>*[PATHS TO MONEY PRODUCTS](../PATHS_TO_MONEY_PRODUCTS.ru.md)* |
+| **НЕ ПРОВЕРЕНО** · Оборот мирового арт-рынка составляет около $600 млрд в год | $59,6 млрд продаж в 2025 году, по отчёту Art Basel & UBS<br>*[PATHS TO MONEY PRODUCTS](../PATHS_TO_MONEY_PRODUCTS.ru.md)* |
+| **ЗАЯВЛЕНО** · В Arcanum12th около 10 курсов в пилоте, инфраструктура прямых продаж готова, указаны диапазоны цен | 14 курсов в продаже, 1 в разработке (29 декабря 2026)<br>*[PATHS TO MONEY PRODUCTS](../PATHS_TO_MONEY_PRODUCTS.ru.md)* |
+| arcanum12th.education вернул 200; курсы и цены не перепроверялись | 14 курсов в продаже, 1 в разработке (29 декабря 2026)<br>*[PATHS TO MONEY PRODUCTS](../PATHS_TO_MONEY_PRODUCTS.ru.md)* |
+
+**Английские страницы**
+
+| Было | Стало |
+|---|---|
+| **Market context.** Global art market turnover ≈ **$600 B / year**. | $59.6B of sales in 2025, by the Art Basel & UBS report<br>*[PATHS TO MONEY PRODUCTS](../PATHS_TO_MONEY_PRODUCTS.ru.md)* |
+| **Streams:** Paid courses ($9–499), premium subs ($5–50/​mo), certificates ($29–99), author revenue-share (30–70%). | Courses cost USD 1,480 to 9,990; 80% to the author, 20% to the platform<br>*[PATHS TO MONEY PRODUCTS](../PATHS_TO_MONEY_PRODUCTS.ru.md)* |
+| **Proof:** ~10 courses in pilot, direct-sales infrastructure ready. | 14 courses on sale, 1 in development (29 December 2026)<br>*[PATHS TO MONEY PRODUCTS](../PATHS_TO_MONEY_PRODUCTS.ru.md)* |
+| **NOT VERIFIED** · Global art market turnover is about $600 B / year | $59.6B of sales in 2025, by the Art Basel & UBS report<br>*[PATHS TO MONEY PRODUCTS](../PATHS_TO_MONEY_PRODUCTS.ru.md)* |
+| **STATED** · Arcanum12th has about 10 courses in pilot, direct-sales infrastructure ready, listed price ranges | 14 courses on sale, 1 in development (29 December 2026)<br>*[PATHS TO MONEY PRODUCTS](../PATHS_TO_MONEY_PRODUCTS.ru.md)* |
+| arcanum12th.education returned 200; courses and prices not re-checked | 14 courses on sale, 1 in development (29 December 2026)<br>*[PATHS TO MONEY PRODUCTS](../PATHS_TO_MONEY_PRODUCTS.ru.md)* |
+
+## Данные учеников
+
+**Почему.** Сегодня школа не собирает генетику, ЭЭГ и анализы. Это план, и для него нужно отдельное согласие.
+
+**Русские страницы**
+
+| Было | Стало |
+|---|---|
+| Источники: курсы Arcanum12th (экстрасенсорное и расширенное когнитивное восприятие, ТОРО, бодибилдинг; при записи студенты загружают генетику, ЭЭГ, КГР, данные ВНС и анализы; загрузка данных заявлена, не проверена) и Arcanum12th\_BOT (дневник снов, биосенсорный поток, пользователи по всему миру; работает, заявлено). | То же описание; о данных сказано: в планах, только с отдельного согласия, сегодня ничего из этого не собирают<br>*[ECOSYSTEM](../ECOSYSTEM.ru.md)* |
+| **НЕ ПРОВЕРЕНО** · Курсы Arcanum12th собирают сырые биологические данные учеников (генетика, ЭЭГ, кожно-гальваническая реакция, вегетативные метрики, медобследование), которые питают публикации, прогнозы GFS и токены GMS | ЗАЯВЛЕНО: сбор данных учеников — план, нужно отдельное согласие; сегодня ничего не собирают<br>*[ECOSYSTEM](../ECOSYSTEM.ru.md)* |
+| **Пользовательская воронка:** Arcanum12th_​BOT + курсы Arcanum12th собирают сны и биосенсорные данные (генетика, ЭЭГ, кожно-гальваника, вегетативная нервная система) → GFS принимает → **Kapusta как субстрат рейтингов** мотивирует, стимулирует и фильтрует: точные прогнозы поднимают статус контрибьютора и начисляют больше Kapusta, неточные понижают статус → проверенные прогнозы публикуются на **ASRP.exchange / ASRP Market** → пользователи делают ставки → при исполнении выплаты распределяются между налогами, премиями команды, акционерами и вознаграждениями контрибьюторов. | Бот собирает сны сегодня; биосенсорные данные курсов — план с отдельным согласием. Остальная строка цела<br>*[PATHS TO MONEY RESEARCH](../PATHS_TO_MONEY_RESEARCH.ru.md)* |
+
+**Английские страницы**
+
+| Было | Стало |
+|---|---|
+| Sources: Arcanum12th courses (extrasensory and expanded cognitive perception, TORO, bodybuilding; students upload on enrolment genetics, EEG, GSR, ANS data and a medical workup; data upload stated, not verified) and Arcanum12th\_BOT (dream journal, biosensor stream, users worldwide; live, stated). | The same description; the data are "planned, only with separate consent; none of it is collected today"<br>*[ECOSYSTEM](../ECOSYSTEM.ru.md)* |
+| **NOT VERIFIED** · Arcanum12th courses collect raw biological data from students (genetic analysis, EEG, skin-galvanic response, autonomic metrics, medical workup) that feeds publications, GFS forecasts and GMS tokens | STATED: collecting student data is planned and needs separate consent; nothing is collected today<br>*[ECOSYSTEM](../ECOSYSTEM.ru.md)* |
+| **User funnel:** Arcanum12th_​BOT + Arcanum12th courses collect dream and biosensor data (genetic, EEG, electrodermal, autonomic nervous-system) → GFS ingests → **Kapusta rating substrate** motivates, stimulates and filters: accurate forecasts raise contributor status + credit more Kapusta, inaccurate ones lower status → validated forecasts publish to **ASRP.exchange / ASRP Market** → users place stakes → on fulfilment, payouts split across taxes, team premiums, shareholders, and contributor rewards. | The bot collects dreams today; biosensor data from courses are planned, with separate consent. The rest of the line stands<br>*[PATHS TO MONEY RESEARCH](../PATHS_TO_MONEY_RESEARCH.ru.md)* |
+
+## Состав команды
+
+**Почему.** Состав команды на 30 декабря 2026 года. Соавторы статей по-прежнему названы у своих публикаций.
+
+**Русские страницы**
+
+| Было | Стало |
+|---|---|
+| **Состав авторов статьи отличается.** У статьи GMS/​GFS семь соавторов — четверо из Leadership Team выше плюс Влада Биловоденко (CRO по препринту), Алиреза Сепехри (CPO, Иран — по препринту) и Ирина Гривцова (центр «Стратегия», Томск). | В команде трое: Денис Банченко (основатель, CEO), Валерия Овсянникова (основатель, CBE), Михаил Капустин (сооснователь, CTO)<br>*[TEAM](../TEAM.ru.md)* |
+| **CSO** | В команде трое: Денис Банченко (основатель, CEO), Валерия Овсянникова (основатель, CBE), Михаил Капустин (сооснователь, CTO)<br>*[TEAM](../TEAM.ru.md)* |
+| **SAIE** | В команде трое: Денис Банченко (основатель, CEO), Валерия Овсянникова (основатель, CBE), Михаил Капустин (сооснователь, CTO)<br>*[TEAM](../TEAM.ru.md)* |
+| Кирилл Змиенко | В команде трое: Денис Банченко (основатель, CEO), Валерия Овсянникова (основатель, CBE), Михаил Капустин (сооснователь, CTO)<br>*[TEAM](../TEAM.ru.md)* |
+| Старший AI-инженер — анализ исследований, репозитории, AI-пайплайны | В команде трое: Денис Банченко (основатель, CEO), Валерия Овсянникова (основатель, CBE), Михаил Капустин (сооснователь, CTO)<br>*[TEAM](../TEAM.ru.md)* |
+| **LFED** | В команде трое: Денис Банченко (основатель, CEO), Валерия Овсянникова (основатель, CBE), Михаил Капустин (сооснователь, CTO)<br>*[TEAM](../TEAM.ru.md)* |
+| Андрей Крылюк | В команде трое: Денис Банченко (основатель, CEO), Валерия Овсянникова (основатель, CBE), Михаил Капустин (сооснователь, CTO)<br>*[TEAM](../TEAM.ru.md)* |
+| Ведущий Front-End разработчик | В команде трое: Денис Банченко (основатель, CEO), Валерия Овсянникова (основатель, CBE), Михаил Капустин (сооснователь, CTO)<br>*[TEAM](../TEAM.ru.md)* |
+| **LBED** | В команде трое: Денис Банченко (основатель, CEO), Валерия Овсянникова (основатель, CBE), Михаил Капустин (сооснователь, CTO)<br>*[TEAM](../TEAM.ru.md)* |
+| Александр Громыко | В команде трое: Денис Банченко (основатель, CEO), Валерия Овсянникова (основатель, CBE), Михаил Капустин (сооснователь, CTO)<br>*[TEAM](../TEAM.ru.md)* |
+| Ведущий Backend разработчик | В команде трое: Денис Банченко (основатель, CEO), Валерия Овсянникова (основатель, CBE), Михаил Капустин (сооснователь, CTO)<br>*[TEAM](../TEAM.ru.md)* |
+| Семь названных руководителей занимают указанные роли (CBE, CTO, CSO, SAIE, LFED, LBED, CEO) | В команде трое: Денис Банченко (основатель, CEO), Валерия Овсянникова (основатель, CBE), Михаил Капустин (сооснователь, CTO)<br>*[TEAM](../TEAM.ru.md)* |
+| Указанная страница команды существует (200); её содержание с таблицей не сверялось | В команде трое: Денис Банченко (основатель, CEO), Валерия Овсянникова (основатель, CBE), Михаил Капустин (сооснователь, CTO)<br>*[TEAM](../TEAM.ru.md)* |
+
+**Английские страницы**
+
+| Было | Стало |
+|---|---|
+| **Whitepaper authorship differs.** The GMS/​GFS whitepaper credits seven co-authors — the four Leadership Team members listed here, plus Vlada Bilovodenko (CRO, per preprint credit), Alireza Sepehri (CPO, Iran, per preprint credit) and Irina Grivtsova (Stress Relief Center "Strategy", Tomsk). | The team is three people: Denis Banchenko (Founder, CEO), Valeria Ovseannicova (Founder, CBE), Mykhailo Kapustin (co-founder, CTO)<br>*[TEAM](../TEAM.ru.md)* |
+| **SAIE** | The team is three people: Denis Banchenko (Founder, CEO), Valeria Ovseannicova (Founder, CBE), Mykhailo Kapustin (co-founder, CTO)<br>*[TEAM](../TEAM.ru.md)* |
+| Kyryl Zmiienko | The team is three people: Denis Banchenko (Founder, CEO), Valeria Ovseannicova (Founder, CBE), Mykhailo Kapustin (co-founder, CTO)<br>*[TEAM](../TEAM.ru.md)* |
+| Senior AI Engineer — research analysis, repositories, AI pipelines | The team is three people: Denis Banchenko (Founder, CEO), Valeria Ovseannicova (Founder, CBE), Mykhailo Kapustin (co-founder, CTO)<br>*[TEAM](../TEAM.ru.md)* |
+| **LFED** | The team is three people: Denis Banchenko (Founder, CEO), Valeria Ovseannicova (Founder, CBE), Mykhailo Kapustin (co-founder, CTO)<br>*[TEAM](../TEAM.ru.md)* |
+| Andrii Kryliuk | The team is three people: Denis Banchenko (Founder, CEO), Valeria Ovseannicova (Founder, CBE), Mykhailo Kapustin (co-founder, CTO)<br>*[TEAM](../TEAM.ru.md)* |
+| Lead Front-End Developer | The team is three people: Denis Banchenko (Founder, CEO), Valeria Ovseannicova (Founder, CBE), Mykhailo Kapustin (co-founder, CTO)<br>*[TEAM](../TEAM.ru.md)* |
+| **LBED** | The team is three people: Denis Banchenko (Founder, CEO), Valeria Ovseannicova (Founder, CBE), Mykhailo Kapustin (co-founder, CTO)<br>*[TEAM](../TEAM.ru.md)* |
+| Aleksandr Gromyko | The team is three people: Denis Banchenko (Founder, CEO), Valeria Ovseannicova (Founder, CBE), Mykhailo Kapustin (co-founder, CTO)<br>*[TEAM](../TEAM.ru.md)* |
+| Lead Backend Developer | The team is three people: Denis Banchenko (Founder, CEO), Valeria Ovseannicova (Founder, CBE), Mykhailo Kapustin (co-founder, CTO)<br>*[TEAM](../TEAM.ru.md)* |
+| Seven named leaders hold the listed roles (CBE, CTO, CSO, SAIE, LFED, LBED, CEO) | The team is three people: Denis Banchenko (Founder, CEO), Valeria Ovseannicova (Founder, CBE), Mykhailo Kapustin (co-founder, CTO)<br>*[TEAM](../TEAM.ru.md)* |
+| Cited team page exists (200); its content was not compared with this table | The team is three people: Denis Banchenko (Founder, CEO), Valeria Ovseannicova (Founder, CBE), Mykhailo Kapustin (co-founder, CTO)<br>*[TEAM](../TEAM.ru.md)* |
+
+## Статусы проверки
+
+**Почему.** Утверждение проверили заново или оно изменилось, поэтому изменилась и строка о его подтверждении.
+
+**Русские страницы**
+
+| Было | Стало |
+|---|---|
+| **НЕ ПРОВЕРЕНО** · Один аккаунт даёт доступ ко всем сервисам (медиа, журнал, школа, бот, маркетплейс) | ЗАЯВЛЕНО: один аккаунт, ASRP ID, работает в СМИ, журнале, школе, боте и на арт-площадке<br>*[ECOSYSTEM](../ECOSYSTEM.ru.md)* |
+| **НЕ ПРОВЕРЕНО** · Механизм рейтинга Kapusta (точность повышает статус, неточность снижает) описан в патентной заявке GFS | ЗАЯВЛЕНО: рейтинг — концепция проекта; текст заявки прочитан, в нём описана только награда за данные и подтверждённые совпадения<br>*[ECOSYSTEM](../ECOSYSTEM.ru.md)* |
+| Текст заявки GFS на этой странице отсутствует и не читался; репозиторий патентной заявки GFS приведён на странице «Исследования и IP» | ЗАЯВЛЕНО: рейтинг — концепция проекта; текст заявки прочитан, в нём описана только награда за данные и подтверждённые совпадения<br>*[ECOSYSTEM](../ECOSYSTEM.ru.md)* |
+| **НЕ ПРОВЕРЕНО** · Реклама ASRP.media (CPM / CPC) и партнёрка Amazon активны | Рекламодателей, ставок и дохода от баннеров в записях нет; статус потока теперь «в разработке»<br>*[FUNDING](../FUNDING.ru.md)* |
+| на странице нет; данных о выручке и размещениях в репозитории нет | Рекламодателей, ставок и дохода от баннеров в записях нет; статус потока теперь «в разработке»<br>*[FUNDING](../FUNDING.ru.md)* |
+
+**Английские страницы**
+
+| Было | Стало |
+|---|---|
+| ✅ Formal exam done → Substantive pending | Formal exam done (11 December 2025) → Substantive pending: its start is not documented<br>*[RESEARCH AND IP](../RESEARCH_AND_IP.ru.md)* |
+| **NOT VERIFIED** · One account gives access to every service (media, journal, school, bot, marketplace layer) | STATED: one account, ASRP ID, is used in the media, the journal, the school, the bot and the art marketplace<br>*[ECOSYSTEM](../ECOSYSTEM.ru.md)* |
+| **NOT VERIFIED** · The Kapusta rating mechanism (accuracy raises status, inaccuracy lowers it) is described in the GFS patent application | STATED: the rating is the project's concept; the application was read and describes only a reward for data and confirmed matches<br>*[ECOSYSTEM](../ECOSYSTEM.ru.md)* |
+| The GFS application text is not on this page and was not read; the GFS patent-application repository is linked on the Research and IP page | STATED: the rating is the project's concept; the application was read and describes only a reward for data and confirmed matches<br>*[ECOSYSTEM](../ECOSYSTEM.ru.md)* |
+| **NOT VERIFIED** · ASRP.media ads (CPM / CPC) and Amazon affiliate are active | No advertiser, ad rate or banner revenue is on record; the stream is now "in development"<br>*[FUNDING](../FUNDING.ru.md)* |
+| none on this page; no revenue or placement data in this repository | No advertiser, ad rate or banner revenue is on record; the stream is now "in development"<br>*[FUNDING](../FUNDING.ru.md)* |
+
+## Страница оценки: фактические поправки
+
+**Почему.** Методика, итоги и структура страницы не менялись. Поправлены только факты.
+
+**Русские страницы**
+
+| Было | Стало |
+|---|---|
+| **Все цифры — потенциал, не реализованная стоимость.** Выручки нет, патенты не выданы, подписанных клиентов нет, и это не публичная офферта. | Патенты не выданы, подписанных договоров на лицензии НИОКР, с покупателями продуктов или с государством в архиве нет; контрактная разработка описана отдельно<br>*[VALUATION](../VALUATION.ru.md)* |
+| Рыночная (AI-калиброванная) — сколько заплатил бы участник рынка сегодня; номинал человеческой команды — сколько те же активы стоили бы команде людей без AI (штатный эквивалент иерархии агентов, $114,7 млн/​год, — третья, ещё большая справочная база). | Штатный эквивалент — $122 731 000/​год по расчёту от 27 декабря 2026 года и $114,7 млн/​год по расчёту от 1 декабря<br>*[VALUATION](../VALUATION.ru.md)* |
+| Ни одна не является рыночной ценой: нет выручки, выданных патентов и подписанных клиентов.* | Выручка на этой странице не зафиксирована; контрактная разработка описана отдельно<br>*[VALUATION](../VALUATION.ru.md)* |
+| Контур **работает сегодня** (медиа живое, баннеры активны, магазин частично развёрнут). | В этом контуре баннеры работают; доля СМИ от продаж в разработке<br>*[VALUATION](../VALUATION.ru.md)* |
+| **подписанных нет** | Договоры на лицензии НИОКР, с покупателями продуктов и с государством пока не подписаны<br>*[VALUATION](../VALUATION.ru.md)* |
+| 10 шт. уже продано (заявлено); лист ожидания неизвестен — модель | 10 договоров или предоплат, со слов владельца, отгрузка впереди<br>*[VALUATION](../VALUATION.ru.md)* |
+
+**Английские страницы**
+
+| Было | Стало |
+|---|---|
+| **Most figures are potential, not realized.** No patent is granted yet, no signed customer exists, and this is not a public offer. | No patent is granted; no signed R&D licence, product customer contract or state contract is on file; contract engineering is described separately<br>*[VALUATION](../VALUATION.ru.md)* |
+| The market basis (AI-calibrated) is what a market participant would pay today; the human-team nominal basis is what the same assets would have cost a human team without AI (the staffing equivalent of the Agents Hierarchy, $114.7M/​year, is a third, even larger reference). | The staffing equivalent is $122,731,000 a year in the run of 27 December 2026 and $114.7M in the run of 1 December<br>*[VALUATION](../VALUATION.ru.md)* |
+| Neither is a market price: there is no revenue, no granted patent and no signed customer yet.* | No revenue is recorded on this page; contract engineering is described separately<br>*[VALUATION](../VALUATION.ru.md)* |
+| **running today** (media is live, banners active, store partially deployed). | Banners run; the media share of sales is in development<br>*[VALUATION](../VALUATION.ru.md)* |
+| 10 units already sold stated; waitlist unknown — model | 10 contracts or prepayments, owner-stated, shipment pending<br>*[VALUATION](../VALUATION.ru.md)* |
+
+## Ссылки на репозитории патентных заявок
+
+**Почему.** Вместо ссылок указаны номера заявок. Номера и стадии заявок остались.
+
+**Русские страницы**
+
+| Было | Стало |
+|---|---|
+| 🥗 **Body Food System** — репозиторий документации | номер заявки или регистрации вместо ссылки на репозиторий<br>*[ECOSYSTEM](../ECOSYSTEM.ru.md)* |
+| 💓 **Inspira-X** — репозиторий патента · asrp.tech | номер заявки или регистрации вместо ссылки на репозиторий<br>*[ECOSYSTEM](../ECOSYSTEM.ru.md)* |
+| репозиторий патента | номер заявки или регистрации вместо ссылки на репозиторий<br>*[ECOSYSTEM](../ECOSYSTEM.ru.md)* |
+| репозиторий документации | номер заявки или регистрации вместо ссылки на репозиторий<br>*[ECOSYSTEM](../ECOSYSTEM.ru.md)* |
+| Все семь адресов denisbanchenko/​Kazpatent_* вернули 200 17.11.2026 | Номера, стадии и даты заявок без адресов репозиториев<br>*[RESEARCH AND IP](../RESEARCH_AND_IP.ru.md)* |
+
+**Английские страницы**
+
+| Было | Стало |
+|---|---|
+| 🥗 **Body Food System** — documentation repo | the number of the application or registration instead of a repository link<br>*[ECOSYSTEM](../ECOSYSTEM.ru.md)* |
+| 💓 **Inspira-X** — patent repo · asrp.tech | the number of the application or registration instead of a repository link<br>*[ECOSYSTEM](../ECOSYSTEM.ru.md)* |
+| patent repo | the number of the application or registration instead of a repository link<br>*[ECOSYSTEM](../ECOSYSTEM.ru.md)* |
+| documentation repo | the number of the application or registration instead of a repository link<br>*[ECOSYSTEM](../ECOSYSTEM.ru.md)* |
+| All seven denisbanchenko/​Kazpatent_* URLs returned 200 on 2026-11-17 | Numbers, stages and dates of the applications without repository addresses<br>*[RESEARCH AND IP](../RESEARCH_AND_IP.ru.md)* |
+
+## Слова о рецензировании
+
+**Почему.** Внешнее рецензирование в журнале не задокументировано.
+
+**Русские страницы**
+
+| Было | Стало |
+|---|---|
+| ASRP.science для статей в рецензионном стиле | ASRP.science для научных статей<br>*[MEDIA AND CHANNELS](../MEDIA_AND_CHANNELS.ru.md)* |
+
+**Английские страницы**
+
+| Было | Стало |
+|---|---|
+| ASRP.science for peer-style articles | ASRP.science for research articles<br>*[MEDIA AND CHANNELS](../MEDIA_AND_CHANNELS.ru.md)* |
+| Peer-review teasers | ASRP.science for research articles<br>*[MEDIA AND CHANNELS](../MEDIA_AND_CHANNELS.ru.md)* |
+
+## Опечатки
+
+**Почему.** В слово попали буквы другого алфавита.
+
+**Русские страницы**
+
+| Было | Стало |
+|---|---|
+| мотивация继续 → больше данных → GFS | то же предложение с исправленным словом<br>*[MONEY ENGINE TZ](../MONEY_ENGINE_TZ.ru.md)* |
+| Токен Капуста: эmission, fees, staking | то же предложение с исправленным словом<br>*[MONEY ENGINE TZ](../MONEY_ENGINE_TZ.ru.md)* |
+| →launch: Kapusta эмитируется → | то же предложение с исправленным словом<br>*[MONEY ENGINE TZ](../MONEY_ENGINE_TZ.ru.md)* |
+
+## Описание прежней обложки
+
+**Почему.** Обложку заменили на новую, в стиле других репозиториев ASRP. Описание относилось к старой картинке.
+
+**Русские страницы**
+
+| Было | Стало |
+|---|---|
+| Шапка «Экосистема ASRP» нарисована как здание в разрезе. | описание новой обложки: обсерватория у озера и проекты-созвездия<br>*README* |
+| Над линией улицы то, что построено: 4 работающих компонента (горящие золотые окна), 12 в разработке (голубые контуры) и 3 в планах (пунктирный верхний этаж), по данным проекта в docs/​ECOSYSTEM.ru.md, «Статус компонентов», 2026-Q2. | описание новой обложки: обсерватория у озера и проекты-созвездия<br>*README* |
+| Сваи, уходящие в грунт, показывают, на чём это стоит: 5 открытых исследований и 11 публикаций и отчётов (реестр ASRP Research Hub, проверено 2026-12-21), 7 патентных заявок в 6 семействах, ни одна не выдана (6 национальных заявок в Казахстане и PCT/​KZ2026/​000010, считается отозванной), и 2 юрлица (ASRP LLC, Флорида, США; | описание новой обложки: обсерватория у озера и проекты-созвездия<br>*README* |
+| ТОО ПНИР, Казахстан; британское юрлицо, ликвидированное в 2019 году, не считается). | описание новой обложки: обсерватория у озера и проекты-созвездия<br>*README* |
+| Четыре двери на уровне улицы — 4 способа подключиться: партнёрство, поддержка, учёба, чтение. | описание новой обложки: обсерватория у озера и проекты-созвездия<br>*README* |
+
+**Английские страницы**
+
+| Было | Стало |
+|---|---|
+| ASRP Ecosystem header drawn as a building in section. | the description of the new cover: an observatory by a lake and the projects as constellations<br>*README* |
+| Above the street line is what is built: 4 live components (lit gold windows), 12 in development (sky outlines) and 3 planned (dashed top floor), as stated by the project in docs/​ECOSYSTEM.md, Component Status, 2026-Q2. | the description of the new cover: an observatory by a lake and the projects as constellations<br>*README* |
+| Piles going into the ground show what it rests on: 5 public studies and 11 publications and reports (ASRP Research Hub registry, checked 2026-12-21), 7 patent applications in 6 families, none granted (6 Kazakhstan national applications and PCT/​KZ2026/​000010, deemed withdrawn), and 2 legal entities (ASRP LLC, Florida, USA; | the description of the new cover: an observatory by a lake and the projects as constellations<br>*README* |
+| TOO PNIR, Kazakhstan; the UK entity, dissolved in 2019, is not counted). | the description of the new cover: an observatory by a lake and the projects as constellations<br>*README* |
+| Four doors at street level are the 4 ways to join: Partner, Support, Study, Read. | the description of the new cover: an observatory by a lake and the projects as constellations<br>*README* |
+
+## Тексты, которые собирает программа
+
+**Почему.** Строки приходят из общей памяти ASRP_All_Memory и обновляются вместе с ней.
+
+<details><summary>Показать 40 строк</summary>
+
+**Русские страницы**
+
+| Было | Стало |
+|---|---|
+| **Факты в памяти.** Каждая цифра здесь ведёт к своему факту в общей памяти ASRP_​All_​Memory, со статусом и источником: Меценаты: около $165 тыс. от 22 названных меценатов · Меценаты: публичный список даёт $164,1 тыс. · Исследования: 14 в реестре Научного хаба · Семейства исследований: 8 · Публичные исследования: 5 из 14 · Публикации: 11 работ, 10 с DOI · Патентные заявки: 7 в 6 семействах (6 KZ + 1 PCT) · PCT/​KZ2026/​000010 считается отозванной с 12.05.2026 · Ни один патент не выдан: это заявки, а не патенты · Поданы исследователями как физическими лицами; уступка прав компании не задокументирована · Авторское право США: 3 регистрации (произведения, не патенты) · Денис Банченко: основатель и генеральный директор (CEO) · Михаил Капустин: сооснователь, CTO · Валерия Овсянникова: основатель, CBE · Работают: 4 компонента (собственный список проекта) · В активной разработке: 12 компонентов (собственная метка, не готовые продукты) · В планах: 3 компонента · DAAT: 10 кристаллов по контрактам/​предоплатам, не отгружены (со слов владельца, не проверено) · Шоколад: 60 плиток × €50 (со слов владельца, не проверено) · Модель: затратная база репозиториев $1,81 млн (затраты, не рыночная стоимость) · Модель: вычисленное ядро активов $1,28 млн (P50) · Модельный сценарий: базовый $4–6 млн · Модельный сценарий: верхний $10–22 млн, условный. | Та же цифра в новой редакции общей памяти<br>*[MEMORY FACTS](../MEMORY_FACTS.ru.md)* |
+| Создано `python3 tools/​check_​memory_​sync.py --write` из `docs/​data/​memory_​claims.json` и `docs/​data/​memory.json` (ASRP_​All_​Memory, коммит `a21cd43`, на 2026-12-24). | Та же цифра в новой редакции общей памяти<br>*[MEMORY FACTS](../MEMORY_FACTS.ru.md)* |
+| Около $165k от 22 патронов (пожертвования) - раскрыто основателем, независимо не подтверждено. | Та же цифра в новой редакции общей памяти<br>*[MEMORY FACTS](../MEMORY_FACTS.ru.md)* |
+| на страницах: README.ru.md, FUNDING.ru.md | Та же цифра в новой редакции общей памяти<br>*[MEMORY FACTS](../MEMORY_FACTS.ru.md)* |
+| на страницах: README.ru.md, ECOSYSTEM.ru.md | Та же цифра в новой редакции общей памяти<br>*[MEMORY FACTS](../MEMORY_FACTS.ru.md)* |
+| Исследования сгруппированы в 8 семейств. | Та же цифра в новой редакции общей памяти<br>*[MEMORY FACTS](../MEMORY_FACTS.ru.md)* |
+| На странице экосистемы названо 5 публичных исследований из 14 в ASRP Research Hub; остальные 9 закрыты. | Та же цифра в новой редакции общей памяти<br>*[MEMORY FACTS](../MEMORY_FACTS.ru.md)* |
+| на страницах: README.ru.md, RESEARCH_​AND_​IP.ru.md | Та же цифра в новой редакции общей памяти<br>*[MEMORY FACTS](../MEMORY_FACTS.ru.md)* |
+| Заявка PCT/​KZ2026/​000010 считается отозванной с 12 мая 2026 года. | Та же цифра в новой редакции общей памяти<br>*[MEMORY FACTS](../MEMORY_FACTS.ru.md)* |
+| Ни по одной заявке выдача патента не задокументирована; все они - заявки, а не патенты. | Та же цифра в новой редакции общей памяти<br>*[MEMORY FACTS](../MEMORY_FACTS.ru.md)* |
+| 3 связанные регистрации авторского права в США - это записи о произведениях, а не патенты. | Та же цифра в новой редакции общей памяти<br>*[MEMORY FACTS](../MEMORY_FACTS.ru.md)* |
+| на страницах: README.ru.md, TEAM.ru.md | Та же цифра в новой редакции общей памяти<br>*[MEMORY FACTS](../MEMORY_FACTS.ru.md)* |
+| 4 сервиса ASRP работают онлайн (по собственному списку проекта). | Та же цифра в новой редакции общей памяти<br>*[MEMORY FACTS](../MEMORY_FACTS.ru.md)* |
+| на страницах: README.ru.md | Та же цифра в новой редакции общей памяти<br>*[MEMORY FACTS](../MEMORY_FACTS.ru.md)* |
+| 12 компонентов в разработке по метке самого проекта (это не готовые продукты). | Та же цифра в новой редакции общей памяти<br>*[MEMORY FACTS](../MEMORY_FACTS.ru.md)* |
+| 3 компонента запланированы. | Та же цифра в новой редакции общей памяти<br>*[MEMORY FACTS](../MEMORY_FACTS.ru.md)* |
+| По словам владельца, 10 кристаллов DAAT оформлены по договорам или предоплате по цене $3500 (3 из них ниже полной цены или на условиях предоплаты), ещё не отгружены; независимо не проверено. | Та же цифра в новой редакции общей памяти<br>*[MEMORY FACTS](../MEMORY_FACTS.ru.md)* |
+| Оценка четырёх сайтов - около $141 тыс. (замер контента и аналогии). | Та же цифра в новой редакции общей памяти<br>*[MEMORY FACTS](../MEMORY_FACTS.ru.md)* |
+| Модель оценивает основные программные активы примерно в $1,28 млн (медиана; диапазон $0,49-2,22 млн). | Та же цифра в новой редакции общей памяти<br>*[MEMORY FACTS](../MEMORY_FACTS.ru.md)* |
+| Повышающий сценарий модели $10-22 млн возможен только при выдаче патентов и заключении контрактов; это не прогноз, не цена сделки и не независимая оценка. | Та же цифра в новой редакции общей памяти<br>*[MEMORY FACTS](../MEMORY_FACTS.ru.md)* |
+
+**Английские страницы**
+
+| Было | Стало |
+|---|---|
+| **Memory facts.** Each figure here links to its fact in the shared memory ASRP_​All_​Memory, with its status and source: Patrons: about $165k from 22 named patrons · Patrons: the public list adds up to $164.1k · Studies: 14 in the Research Hub registry · Study families: 8 · Public studies: 5 of 14 · Publications: 11 works, 10 with a DOI · Patent applications: 7 in 6 families (6 KZ + 1 PCT) · PCT/​KZ2026/​000010 deemed withdrawn on 12 May 2026 · No patent granted: applications, not patents · Filed by researchers as individuals; no assignment to the company documented · US copyrights: 3 registrations (works, not patents) · Denis Banchenko: Founder & CEO · Mykhailo Kapustin: co-founder, CTO · Valeria Ovseannicova: Founder, CBE · Components live: 4 (project's own list) · Components in active development: 12 (own label, not shipped products) · Components planned: 3 · DAAT: 10 crystals on contracts/​prepayments, shipment pending (owner-stated, not verified) · Chocolate: 60 bars × €50 (owner-stated, not verified) · Model: repositories' cost basis $1.81M (cost, not market value) · Model: computed asset core $1.28M (P50) · Model scenario: base $4–6M · Model scenario: upside $10–22M, conditional. | The same figure in the newer edition of the shared memory<br>*[MEMORY FACTS](../MEMORY_FACTS.ru.md)* |
+| Generated by `python3 tools/​check_​memory_​sync.py --write` from `docs/​data/​memory_​claims.json` and `docs/​data/​memory.json` (ASRP_​All_​Memory, commit `a21cd43`, as of 2026-12-24). | The same figure in the newer edition of the shared memory<br>*[MEMORY FACTS](../MEMORY_FACTS.ru.md)* |
+| ASRP's site lists about $165k from 22 patrons as gifts; the figure is self-reported by the company. | The same figure in the newer edition of the shared memory<br>*[MEMORY FACTS](../MEMORY_FACTS.ru.md)* |
+| on: README.md, FUNDING.md | The same figure in the newer edition of the shared memory<br>*[MEMORY FACTS](../MEMORY_FACTS.ru.md)* |
+| on: README.md, ECOSYSTEM.md | The same figure in the newer edition of the shared memory<br>*[MEMORY FACTS](../MEMORY_FACTS.ru.md)* |
+| The studies fall into 8 study families. | The same figure in the newer edition of the shared memory<br>*[MEMORY FACTS](../MEMORY_FACTS.ru.md)* |
+| The ecosystem page names 5 public studies out of the 14 in the ASRP Research Hub; the other 9 are private. | The same figure in the newer edition of the shared memory<br>*[MEMORY FACTS](../MEMORY_FACTS.ru.md)* |
+| on: README.md, RESEARCH_​AND_​IP.md | The same figure in the newer edition of the shared memory<br>*[MEMORY FACTS](../MEMORY_FACTS.ru.md)* |
+| The PCT application PCT/​KZ2026/​000010 is deemed withdrawn since 12 May 2026. | The same figure in the newer edition of the shared memory<br>*[MEMORY FACTS](../MEMORY_FACTS.ru.md)* |
+| No grant is documented for any of them; all are applications, not patents. | The same figure in the newer edition of the shared memory<br>*[MEMORY FACTS](../MEMORY_FACTS.ru.md)* |
+| 3 related US copyright registrations - records of works, not patents. | The same figure in the newer edition of the shared memory<br>*[MEMORY FACTS](../MEMORY_FACTS.ru.md)* |
+| on: README.md, TEAM.md | The same figure in the newer edition of the shared memory<br>*[MEMORY FACTS](../MEMORY_FACTS.ru.md)* |
+| 4 ASRP services are live online (the project's own list). | The same figure in the newer edition of the shared memory<br>*[MEMORY FACTS](../MEMORY_FACTS.ru.md)* |
+| on: README.md | The same figure in the newer edition of the shared memory<br>*[MEMORY FACTS](../MEMORY_FACTS.ru.md)* |
+| 12 components are in development by the project's own label (not shipped products). | The same figure in the newer edition of the shared memory<br>*[MEMORY FACTS](../MEMORY_FACTS.ru.md)* |
+| 3 components are planned. | The same figure in the newer edition of the shared memory<br>*[MEMORY FACTS](../MEMORY_FACTS.ru.md)* |
+| The owner reports 10 DAAT crystals booked on contracts or prepayment at a list price of $3,500 (3 of them below full price or on prepayment terms), not yet shipped; not independently verified. | The same figure in the newer edition of the shared memory<br>*[MEMORY FACTS](../MEMORY_FACTS.ru.md)* |
+| An estimate puts the four websites at about $141k (content measurement and analogies). | The same figure in the newer edition of the shared memory<br>*[MEMORY FACTS](../MEMORY_FACTS.ru.md)* |
+| A model estimates the core software assets at about $1.28M (median; range $0.49M-$2.22M). | The same figure in the newer edition of the shared memory<br>*[MEMORY FACTS](../MEMORY_FACTS.ru.md)* |
+| An upside model scenario of $10-22M applies only if patents are granted and contracts are won; it is not a forecast, not a transaction price and not an independent valuation. | The same figure in the newer edition of the shared memory<br>*[MEMORY FACTS](../MEMORY_FACTS.ru.md)* |
+
+</details>
+
+## Подписи, оглавления и указатели
+
+**Почему.** Главная страница стала короткой, а разделы переехали на свои страницы. Сами тексты разделов целы; изменились подписи вроде «раздел ниже» и описания страниц в списке.
+
+<details><summary>Показать 142 строк</summary>
+
+**Русские страницы**
+
+| Было | Стало |
+|---|---|
+| Для кого это: инвестор, партнёр, меценат, исследователь, медиа | Подпись не нужна: раздел стоит на своей странице, путь к нему — через «Что внутри» и «Все страницы»<br>*README* |
+| Все подробные страницы (17) | Подпись не нужна: раздел стоит на своей странице, путь к нему — через «Что внутри» и «Все страницы»<br>*README* |
+| цифры из источников по 30 рынкам и страницы за ними; точки входа — в разделе Анализ рынков ниже | Подпись не нужна: раздел стоит на своей странице, путь к нему — через «Что внутри» и «Все страницы»<br>*README* |
+| Полный список: указатель документации. | Подпись не нужна: раздел стоит на своей странице, путь к нему — через «Что внутри» и «Все страницы»<br>*README* |
+| **На этой странице:** Коротко · Где что лежит · Подтверждения · Статус компонентов · Исследования и патенты · Партнёрство · Пути к деньгам · Финансирование · Подробнее · Контакты | Подпись не нужна: раздел стоит на своей странице, путь к нему — через «Что внутри» и «Все страницы»<br>*README* |
+| **Исследования и доказательная база:** Научный хаб · Патентный хаб · 5 открытых исследований (список ниже) | Подпись не нужна: раздел стоит на своей странице, путь к нему — через «Что внутри» и «Все страницы»<br>*README* |
+| **Школа:** Тексты школы · Каталог курсов | Подпись не нужна: раздел стоит на своей странице, путь к нему — через «Что внутри» и «Все страницы»<br>*README* |
+| **Пресса и медиа:** Архив прессы · Медиакаталог | Подпись не нужна: раздел стоит на своей странице, путь к нему — через «Что внутри» и «Все страницы»<br>*README* |
+| **Общие знания:** Общая память | Подпись не нужна: раздел стоит на своей странице, путь к нему — через «Что внутри» и «Все страницы»<br>*README* |
+| точка входа · Интерактивный граф | Подпись не нужна: раздел стоит на своей странице, путь к нему — через «Что внутри» и «Все страницы»<br>*README* |
+| Подробно: что где лежит | Подпись не нужна: раздел стоит на своей странице, путь к нему — через «Что внутри» и «Все страницы»<br>*README* |
+| Репозитории проверены на GitHub 2026-12-21. | Подпись не нужна: раздел стоит на своей странице, путь к нему — через «Что внутри» и «Все страницы»<br>*README* |
+| О проекте: один аккаунт, мета-кластер GMS, стратегический тезис | Подпись не нужна: раздел стоит на своей странице, путь к нему — через «Что внутри» и «Все страницы»<br>*README* |
+| Списки компонентов (собственные списки проекта, 2026-Q2): работает, в разработке, в планах, GMS, исследовательские репозитории | Подпись не нужна: раздел стоит на своей странице, путь к нему — через «Что внутри» и «Все страницы»<br>*README* |
+| Схемы таксономии и потоков денег | Подпись не нужна: раздел стоит на своей странице, путь к нему — через «Что внутри» и «Все страницы»<br>*README* |
+| Полная страница: Карта экосистемы и статус компонентов. | Подпись не нужна: раздел стоит на своей странице, путь к нему — через «Что внутри» и «Все страницы»<br>*README* |
+| № заявки · Статус · Публичный репо | Подпись не нужна: раздел стоит на своей странице, путь к нему — через «Что внутри» и «Все страницы»<br>*README* |
+| Аккредитации, регистрации и хронология подач | Подпись не нужна: раздел стоит на своей странице, путь к нему — через «Что внутри» и «Все страницы»<br>*README* |
+| Контакты — ниже; важные примечания и лицензия — на странице Партнёрство, контакты и условия. | Подпись не нужна: раздел стоит на своей странице, путь к нему — через «Что внутри» и «Все страницы»<br>*README* |
+| Схемы ниже — собственные схемы проекта; по клику открывается раздел с клиентом, оффером, доказательством и каналом. | Подпись не нужна: раздел стоит на своей странице, путь к нему — через «Что внутри» и «Все страницы»<br>*README* |
+| Воронки исследований (4 схемы) | Подпись не нужна: раздел стоит на своей странице, путь к нему — через «Что внутри» и «Все страницы»<br>*README* |
+| Воронки продуктов (4 схемы) | Подпись не нужна: раздел стоит на своей странице, путь к нему — через «Что внутри» и «Все страницы»<br>*README* |
+| Потоки финансирования, как считаются деньги, стек финансирования | Подпись не нужна: раздел стоит на своей странице, путь к нему — через «Что внутри» и «Все страницы»<br>*README* |
+| Уровни меценатства, текущие меценаты и способы поддержать: Источники финансирования и меценаты. | Подпись не нужна: раздел стоит на своей странице, путь к нему — через «Что внутри» и «Все страницы»<br>*README* |
+| Каждый блок ниже раскрывается на месте и ведёт на свою полную страницу. | Подпись не нужна: раздел стоит на своей странице, путь к нему — через «Что внутри» и «Все страницы»<br>*README* |
+| Стратегия аутрича и журнал случаев | Подпись не нужна: раздел стоит на своей странице, путь к нему — через «Что внутри» и «Все страницы»<br>*README* |
+| Записанные случаи: | Подпись не нужна: раздел стоит на своей странице, путь к нему — через «Что внутри» и «Все страницы»<br>*README* |
+| Конвейер контент-завода, перечень каналов с охватами и темы в прессе: Медиа-стратегия и каналы дистрибуции. | Подпись не нужна: раздел стоит на своей странице, путь к нему — через «Что внутри» и «Все страницы»<br>*README* |
+| Частотная лестница и контент-завод | Подпись не нужна: раздел стоит на своей странице, путь к нему — через «Что внутри» и «Все страницы»<br>*README* |
+| Пять этапов вывода продуктов и R&D: Дорожная карта. | Подпись не нужна: раздел стоит на своей странице, путь к нему — через «Что внутри» и «Все страницы»<br>*README* |
+| Этапы дорожной карты | Подпись не нужна: раздел стоит на своей странице, путь к нему — через «Что внутри» и «Все страницы»<br>*README* |
+| Цифры из источников по 30 рынкам: начните с хаба анализа рынков. | Подпись не нужна: раздел стоит на своей странице, путь к нему — через «Что внутри» и «Все страницы»<br>*README* |
+| Точки входа в анализ рынков | Подпись не нужна: раздел стоит на своей странице, путь к нему — через «Что внутри» и «Все страницы»<br>*README* |
+| Блок только указывает на страницы и ничего не говорит об их выводах. | Подпись не нужна: раздел стоит на своей странице, путь к нему — через «Что внутри» и «Все страницы»<br>*README* |
+| **Хаб анализа рынков (начать здесь)** | Подпись не нужна: раздел стоит на своей странице, путь к нему — через «Что внутри» и «Все страницы»<br>*README* |
+| Карта папки: docs/​market/. | Подпись не нужна: раздел стоит на своей странице, путь к нему — через «Что внутри» и «Все страницы»<br>*README* |
+| Денис Банченко (основатель и генеральный директор (CEO)), Валерия Овсянникова (основатель), Михаил Капустин (CTO): Команда. | Подпись не нужна: раздел стоит на своей странице, путь к нему — через «Что внутри» и «Все страницы»<br>*README* |
+| Номера в реестрах — в разделе Подтверждения. | Подпись не нужна: раздел стоит на своей странице, путь к нему — через «Что внутри» и «Все страницы»<br>*README* |
+| Оговорка о структуре владения, бенефициарном контроле и корпоративной принадлежности — на полной странице: Юридические лица и публичная верификация. | Подпись не нужна: раздел стоит на своей странице, путь к нему — через «Что внутри» и «Все страницы»<br>*README* |
+| Данные реестров по обоим юрлицам | Подпись не нужна: раздел стоит на своей странице, путь к нему — через «Что внутри» и «Все страницы»<br>*README* |
+| Потенциал, не реализовано; продажи со слов владельца; оговорки внутри → | Подпись не нужна: раздел стоит на своей странице, путь к нему — через «Что внутри» и «Все страницы»<br>*README* |
+| Оценка экосистемы: методы, диапазоны и оговорки | Подпись не нужна: раздел стоит на своей странице, путь к нему — через «Что внутри» и «Все страницы»<br>*README* |
+| Методы, диапазоны, источники и оговорки: docs/​VALUATION.ru.md · Оговорки. | Подпись не нужна: раздел стоит на своей странице, путь к нему — через «Что внутри» и «Все страницы»<br>*README* |
+| Для сопровождающих: структура репозитория и пересборка | Подпись не нужна: раздел стоит на своей странице, путь к нему — через «Что внутри» и «Все страницы»<br>*README* |
+| │ # эта витрина на двух языках | Подпись не нужна: раздел стоит на своей странице, путь к нему — через «Что внутри» и «Все страницы»<br>*README* |
+| Пересобрать блок экосистемы, llms.txt и JSON-LD: `python3 tools/​build_​ecosystem.py`; выдержки: `python3 tools/​build_​readme_​excerpts.py`. | Подпись не нужна: раздел стоит на своей странице, путь к нему — через «Что внутри» и «Все страницы»<br>*README* |
+| **Последнее обновление:** 2026-12-21 · ↑ Наверх · EN · RU | Подпись не нужна: раздел стоит на своей странице, путь к нему — через «Что внутри» и «Все страницы»<br>*README* |
+| ← Экосистема ASRP · Указатель документации · **Хаб анализа рынков** | Подпись не нужна: раздел стоит на своей странице, путь к нему — через «Что внутри» и «Все страницы»<br>*[MARKET ANALYSIS](../MARKET_ANALYSIS.ru.md)* |
+| # Карта экосистемы ASRP — Карта сайта (указатель документации) | Новое описание той же страницы в списке «Все страницы»<br>*[README](../README.ru.md)* |
+| Подробные страницы, на которые ведёт главный README. | Новое описание той же страницы в списке «Все страницы»<br>*[README](../README.ru.md)* |
+| Статусы и цифры приведены на 2 квартал 2026, если не указана другая дата, и даны со слов проекта. | Новое описание той же страницы в списке «Все страницы»<br>*[README](../README.ru.md)* |
+| О проекте, стратегический тезис, ключевые кластеры, карта экосистемы, статус компонентов, мета-кластер GMS, исследовательские репозитории | Новое описание той же страницы в списке «Все страницы»<br>*[README](../README.ru.md)* |
+| Научные статьи, исследования и патентные заявки (7 в 6 семействах, не выданы), аккредитации и регистрации, хронология эпох | Новое описание той же страницы в списке «Все страницы»<br>*[README](../README.ru.md)* |
+| Florida LLC, ТОО ПНИР (адрес для патентной переписки), оговорка о владении и UBO | Новое описание той же страницы в списке «Все страницы»<br>*[README](../README.ru.md)* |
+| Реверс UAP, плазма крови и гиперболический биомед, агроисследование, GFS | Новое описание той же страницы в списке «Все страницы»<br>*[README](../README.ru.md)* |
+| ASRP.art, ASRP.drift, ASRP.media, Arcanum12th, паттерн кросс-промо, ASRP.dance, ASRP.fashion, DAAT-кристаллы, GMS → Banchenko-Market | Новое описание той же страницы в списке «Все страницы»<br>*[README](../README.ru.md)* |
+| главное: вычисленное ядро активов $1,28 млн (P50) · затратная база репозиториев $1,81 млн · общая затратная база ≈$1,95 млн (оценка затрат на воссоздание, не рыночная стоимость; репо + веб $141 тыс.; середина ИС не включена) · номинал команды $2,62 млн · модельные сценарии оценки $4–6 млн база / $10–22 млн верх (внутренние модели, не независимая оценка и не рыночная цена), карта подсистем с учётом смежных репозиториев, методики, модель потенциальной годовой выручки, тендерный конвейер, прогноз краудфандинга, лестница роста, пограничные опционы, оговорки, источники | Новое описание той же страницы в списке «Все страницы»<br>*[README](../README.ru.md)* |
+| Кейсы и доказательства (девять кейсов) | Новое описание той же страницы в списке «Все страницы»<br>*[README](../README.ru.md)* |
+| Стратегия аутрича, контакты (не партнёрства): NSWC IHD, Cortical Labs, лаборатория Стэнфорда; журнал аутрича к инвесторам | Новое описание той же страницы в списке «Все страницы»<br>*[README](../README.ru.md)* |
+| Источники финансирования, стек финансирования, текущие меценаты, поддержать | Новое описание той же страницы в списке «Все страницы»<br>*[README](../README.ru.md)* |
+| Частотная лестница, медиа-стратегия, каналы дистрибуции, упоминания в прессе | Новое описание той же страницы в списке «Все страницы»<br>*[README](../README.ru.md)* |
+| хаб с точками входа ниже, 30 страниц рынков; все цифры из внешних источников | Новое описание той же страницы в списке «Все страницы»<br>*[README](../README.ru.md)* |
+| Интерактивный генератор денег · техническое задание (ТЗ) | Новое описание той же страницы в списке «Все страницы»<br>*[README](../README.ru.md)* |
+| Партнёрство и контакты, важные примечания, лицензия | Новое описание той же страницы в списке «Все страницы»<br>*[README](../README.ru.md)* |
+| Указатель публикаций | Новое описание той же страницы в списке «Все страницы»<br>*[README](../README.ru.md)* |
+| Интерактивный граф · Заметки о потоках денег | Новое описание той же страницы в списке «Все страницы»<br>*[README](../README.ru.md)* |
+| интерактивный граф, его данные и генератор; заметки о потоках денег | Новое описание той же страницы в списке «Все страницы»<br>*[README](../README.ru.md)* |
+| Архивный README, 2026-11-17 | Новое описание той же страницы в списке «Все страницы»<br>*[README](../README.ru.md)* |
+| прежняя версия README, сохранена для истории | Новое описание той же страницы в списке «Все страницы»<br>*[README](../README.ru.md)* |
+| `assets/​banner/`, `assets/​infographics/` и `assets/​icons/` создаются скриптом `tools/​build_​visuals.py` и вручную не правятся. | Новое описание той же страницы в списке «Все страницы»<br>*[README](../README.ru.md)* |
+| Страница `VALUATION.ru.md` оставлена как была: её широкие таблицы и картинки — исходные (в README показаны телефонные варианты этих картинок). | Новое описание той же страницы в списке «Все страницы»<br>*[README](../README.ru.md)* |
+
+**Английские страницы**
+
+| Было | Стало |
+|---|---|
+| Who this is for: investor, partner, patron, researcher, media | The caption is not needed: the section has its own page, reached through "What is inside" and "All pages"<br>*README* |
+| All detail pages (17) | The caption is not needed: the section has its own page, reached through "What is inside" and "All pages"<br>*README* |
+| sourced figures for 30 markets and the pages behind them; entry points in Market analysis below | The caption is not needed: the section has its own page, reached through "What is inside" and "All pages"<br>*README* |
+| Full list: documentation index. | The caption is not needed: the section has its own page, reached through "What is inside" and "All pages"<br>*README* |
+| **On this page:** At a glance · Where things are · Proof points · Component status · Research and patents · Partnerships · Paths to money · Funding · More detail · Contact | The caption is not needed: the section has its own page, reached through "What is inside" and "All pages"<br>*README* |
+| **Research and evidence:** Research Hub · Patents Hub · 5 public studies (list below) | The caption is not needed: the section has its own page, reached through "What is inside" and "All pages"<br>*README* |
+| **School:** School texts · Courses catalogue | The caption is not needed: the section has its own page, reached through "What is inside" and "All pages"<br>*README* |
+| **Press and media:** Press archive · Media catalogue | The caption is not needed: the section has its own page, reached through "What is inside" and "All pages"<br>*README* |
+| **Shared knowledge:** Shared memory | The caption is not needed: the section has its own page, reached through "What is inside" and "All pages"<br>*README* |
+| entry point · Interactive graph | The caption is not needed: the section has its own page, reached through "What is inside" and "All pages"<br>*README* |
+| Details: what lives where | The caption is not needed: the section has its own page, reached through "What is inside" and "All pages"<br>*README* |
+| Repositories checked on GitHub on 2026-12-21. | The caption is not needed: the section has its own page, reached through "What is inside" and "All pages"<br>*README* |
+| About ASRP: one account, GMS meta-cluster, strategic thesis | The caption is not needed: the section has its own page, reached through "What is inside" and "All pages"<br>*README* |
+| Component lists (project's own, 2026-Q2): live, in development, planned, GMS, research repositories | The caption is not needed: the section has its own page, reached through "What is inside" and "All pages"<br>*README* |
+| Taxonomy and money-flow diagrams | The caption is not needed: the section has its own page, reached through "What is inside" and "All pages"<br>*README* |
+| Full page: Ecosystem map and component status. | The caption is not needed: the section has its own page, reached through "What is inside" and "All pages"<br>*README* |
+| App № · Status · Public Repo | The caption is not needed: the section has its own page, reached through "What is inside" and "All pages"<br>*README* |
+| Accreditations, registrations and the chronology of filings | The caption is not needed: the section has its own page, reached through "What is inside" and "All pages"<br>*README* |
+| Contacts are below; the important notes and the license are in Partnerships, contacts and terms. | The caption is not needed: the section has its own page, reached through "What is inside" and "All pages"<br>*README* |
+| The diagrams below are the project's own; click one to open the section with client, offer, proof and channel. | The caption is not needed: the section has its own page, reached through "What is inside" and "All pages"<br>*README* |
+| Research funnels (4 diagrams) | The caption is not needed: the section has its own page, reached through "What is inside" and "All pages"<br>*README* |
+| Product funnels (4 diagrams) | The caption is not needed: the section has its own page, reached through "What is inside" and "All pages"<br>*README* |
+| Funding streams, how money is counted, funding stack | The caption is not needed: the section has its own page, reached through "What is inside" and "All pages"<br>*README* |
+| Patron tiers, current patrons and ways to support: Funding sources and patrons. | The caption is not needed: the section has its own page, reached through "What is inside" and "All pages"<br>*README* |
+| Each block below opens in place and links to its full page. | The caption is not needed: the section has its own page, reached through "What is inside" and "All pages"<br>*README* |
+| Engagement strategy and logged cases | The caption is not needed: the section has its own page, reached through "What is inside" and "All pages"<br>*README* |
+| Content-factory pipeline, channel inventory with reach figures and press topics: Media strategy and distribution channels. | The caption is not needed: the section has its own page, reached through "What is inside" and "All pages"<br>*README* |
+| Frequency ladder and content factory | The caption is not needed: the section has its own page, reached through "What is inside" and "All pages"<br>*README* |
+| Five-phase product and R&D rollout: Roadmap. | The caption is not needed: the section has its own page, reached through "What is inside" and "All pages"<br>*README* |
+| Roadmap phases | The caption is not needed: the section has its own page, reached through "What is inside" and "All pages"<br>*README* |
+| Sourced figures for 30 markets: start at the Market analysis hub. | The caption is not needed: the section has its own page, reached through "What is inside" and "All pages"<br>*README* |
+| Entry points of the market analysis | The caption is not needed: the section has its own page, reached through "What is inside" and "All pages"<br>*README* |
+| This block only points to the pages and says nothing about their conclusions. | The caption is not needed: the section has its own page, reached through "What is inside" and "All pages"<br>*README* |
+| **Market analysis hub (start here)** | The caption is not needed: the section has its own page, reached through "What is inside" and "All pages"<br>*README* |
+| Folder map: docs/​market/. | The caption is not needed: the section has its own page, reached through "What is inside" and "All pages"<br>*README* |
+| Denis Banchenko (Founder & CEO), Valeria Ovseannicova (Founder), Mykhailo Kapustin (CTO): Team. | The caption is not needed: the section has its own page, reached through "What is inside" and "All pages"<br>*README* |
+| Registry numbers are in Proof points. | The caption is not needed: the section has its own page, reached through "What is inside" and "All pages"<br>*README* |
+| The ownership, UBO and corporate-affiliation disclaimer is on the full page: Legal entities and registry verification. | The caption is not needed: the section has its own page, reached through "What is inside" and "All pages"<br>*README* |
+| Registry data of both entities | The caption is not needed: the section has its own page, reached through "What is inside" and "All pages"<br>*README* |
+| Potential, not realized; owner-stated sales; caveats inside → | The caption is not needed: the section has its own page, reached through "What is inside" and "All pages"<br>*README* |
+| Ecosystem valuation: methods, ranges and caveats | The caption is not needed: the section has its own page, reached through "What is inside" and "All pages"<br>*README* |
+| Methods, ranges, sources and caveats: docs/​VALUATION.md · Caveats. | The caption is not needed: the section has its own page, reached through "What is inside" and "All pages"<br>*README* |
+| For maintainers: repository structure and rebuild | The caption is not needed: the section has its own page, reached through "What is inside" and "All pages"<br>*README* |
+| │ # this showcase, two languages | The caption is not needed: the section has its own page, reached through "What is inside" and "All pages"<br>*README* |
+| Rebuild the ecosystem block, llms.txt and the JSON-LD: `python3 tools/​build_​ecosystem.py`; the excerpts: `python3 tools/​build_​readme_​excerpts.py`. | The caption is not needed: the section has its own page, reached through "What is inside" and "All pages"<br>*README* |
+| **Last updated:** 2026-12-21 · ↑ Back to top · EN · RU | The caption is not needed: the section has its own page, reached through "What is inside" and "All pages"<br>*README* |
+| ← ASRP Ecosystem · Documentation index · **Market analysis hub** | The caption is not needed: the section has its own page, reached through "What is inside" and "All pages"<br>*[MARKET ANALYSIS](../MARKET_ANALYSIS.ru.md)* |
+| # ASRP Ecosystem Map — Site map (documentation index) | A new description of the same page in the list "All pages"<br>*[README](../README.ru.md)* |
+| Detail pages behind the front-page README. | A new description of the same page in the list "All pages"<br>*[README](../README.ru.md)* |
+| Statuses and figures are as of 2026-Q2 unless a date is given, and are stated by the project. | A new description of the same page in the list "All pages"<br>*[README](../README.ru.md)* |
+| About, strategic thesis, core clusters, ecosystem map, component status, GMS meta-cluster, research repositories | A new description of the same page in the list "All pages"<br>*[README](../README.ru.md)* |
+| Scientific whitepapers, research and patent applications (7 in 6 families, not granted), accreditations and credentials, epochs timeline | A new description of the same page in the list "All pages"<br>*[README](../README.ru.md)* |
+| each figure, patent, role and money claim beside its fact in ASRP_​All_​Memory: status, source, how we word it | A new description of the same page in the list "All pages"<br>*[README](../README.ru.md)* |
+| Florida LLC, ТОО ПНИР (patent-correspondence address), ownership / UBO disclaimer | A new description of the same page in the list "All pages"<br>*[README](../README.ru.md)* |
+| ASRP.art, ASRP.drift, ASRP.media, Arcanum12th, cross-promotion pattern, ASRP.dance, ASRP.fashion, DAAT Crystals, GMS → Banchenko-Market | A new description of the same page in the list "All pages"<br>*[README](../README.ru.md)* |
+| headline: computed asset core $1.28M (P50) · repositories' cost basis $1.81M · grand cost basis ≈$1.95M (estimated reconstruction cost, not a market value; repos + web $141K; | A new description of the same page in the list "All pages"<br>*[README](../README.ru.md)* |
+| IP mid not included) · human-team nominal $2.62M · modelled valuation scenarios $4–6M base / $10–22M upside (internal models, not an independent valuation or a market price), subsystem map incl. sibling repositories, methodologies, modelled annual revenue, tender pipeline, crowdfunding forecast, uplift ladder, frontier options, caveats, sources | A new description of the same page in the list "All pages"<br>*[README](../README.ru.md)* |
+| Track record and case studies (nine cases) | A new description of the same page in the list "All pages"<br>*[README](../README.ru.md)* |
+| Engagement strategy, contacts (not partnerships): NSWC IHD, Cortical Labs, a Stanford laboratory; investor outreach log | A new description of the same page in the list "All pages"<br>*[README](../README.ru.md)* |
+| Funding sources, funding stack, current patrons, support | A new description of the same page in the list "All pages"<br>*[README](../README.ru.md)* |
+| Frequency ladder, media strategy, distribution channels, press mentions | A new description of the same page in the list "All pages"<br>*[README](../README.ru.md)* |
+| hub with the entry points below, 30 per-market pages; all figures from external sources | A new description of the same page in the list "All pages"<br>*[README](../README.ru.md)* |
+| Interactive money engine · specification (TZ) | A new description of the same page in the list "All pages"<br>*[README](../README.ru.md)* |
+| Partnerships and contacts, important notes, license | A new description of the same page in the list "All pages"<br>*[README](../README.ru.md)* |
+| Whitepaper index | A new description of the same page in the list "All pages"<br>*[README](../README.ru.md)* |
+| Interactive graph · Money-flow notes | A new description of the same page in the list "All pages"<br>*[README](../README.ru.md)* |
+| interactive graph, its data and generator; money-flow notes | A new description of the same page in the list "All pages"<br>*[README](../README.ru.md)* |
+| Archived README, 2026-11-17 | A new description of the same page in the list "All pages"<br>*[README](../README.ru.md)* |
+| earlier README version, kept for the record | A new description of the same page in the list "All pages"<br>*[README](../README.ru.md)* |
+| `assets/​banner/`, `assets/​infographics/` and `assets/​icons/` are generated by `tools/​build_​visuals.py` and are not edited by hand. | A new description of the same page in the list "All pages"<br>*[README](../README.ru.md)* |
+| **Check.** `tools/​mobile_​audit.py` lays every page out at 390 px in a local approximation of GitHub's rendering and reports tables and code blocks that scroll sideways and pictures whose text is too small; the result is in `qa/​mobile_​audit.md`. `VALUATION.md` is kept as it was: its wide tables and its figures are the originals (the README shows the phone twins of those figures). | A new description of the same page in the list "All pages"<br>*[README](../README.ru.md)* |
+
+</details>

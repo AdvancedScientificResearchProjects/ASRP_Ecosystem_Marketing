@@ -1,6 +1,6 @@
 **English | [Русский](wellness_corporate.ru.md)** <!-- nav:start -->
 
-[← ASRP Ecosystem](../../../README.md) · [Documentation index](../../README.md) · [Market analysis hub](../../MARKET_ANALYSIS.md) · [Ecosystem directions](../ECOSYSTEM_DIRECTIONS.md) · **Wellness economy, workplace wellness, neurofeedback**
+[ASRP ecosystem](../../../README.md) → [For partners and patrons](../../sections/PARTNERS_AND_PATRONS.md) → [Market analysis hub](../../MARKET_ANALYSIS.md) → [Ecosystem directions](../ECOSYSTEM_DIRECTIONS.md) → **Wellness economy, workplace wellness, neurofeedback**
 
 <div align="center">
 
@@ -278,5 +278,9 @@ The Global Wellness Institute argues the optimistic case, reporting that the wel
 [← Previous: Sleep economy and lucid dreaming](sleep_dream_economy.md) · [All ecosystem directions](../ECOSYSTEM_DIRECTIONS.md) · [Next: Wellness wearables and crystals →](cognitive_wearables_crystals.md)
 
 [↑ Back to top](#)
+
+**Last updated:** 2026-12-30 · [EN](wellness_corporate.md) · [RU](wellness_corporate.ru.md)
+
+**Support:** if this work is valuable to you — [asrp.tech/en/patrons](https://asrp.tech/en/patrons)
 
 <!-- nav-footer:end -->

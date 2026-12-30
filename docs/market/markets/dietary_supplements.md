@@ -1,6 +1,6 @@
 **English | [Русский](dietary_supplements.ru.md)** <!-- nav:start -->
 
-[← ASRP Ecosystem](../../../README.md) · [Documentation index](../../README.md) · [Market analysis hub](../../MARKET_ANALYSIS.md) · [Target verticals](../VERTICALS.md) · **Dietary supplements and nutrition ingredients**
+[ASRP ecosystem](../../../README.md) → [For partners and patrons](../../sections/PARTNERS_AND_PATRONS.md) → [Market analysis hub](../../MARKET_ANALYSIS.md) → [Target verticals](../VERTICALS.md) → **Dietary supplements and nutrition ingredients**
 
 <div align="center">
 
@@ -314,5 +314,9 @@ The registers hold sceptical positions from regulators and courts and one optimi
 [← Previous: Pharma and bioprocess](pharma.md) · [All target verticals](../VERTICALS.md) · [Next: Probiotics →](probiotics.md)
 
 [↑ Back to top](#)
+
+**Last updated:** 2026-12-30 · [EN](dietary_supplements.md) · [RU](dietary_supplements.ru.md)
+
+**Support:** if this work is valuable to you — [asrp.tech/en/patrons](https://asrp.tech/en/patrons)
 
 <!-- nav-footer:end -->

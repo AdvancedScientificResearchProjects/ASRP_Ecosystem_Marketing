@@ -1,0 +1,312 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 5021" width="480" height="5021" role="img" aria-labelledby="t d">
+<title id="t">The Global Mental System map: the school, GFS and UAP</title>
+<desc id="d">Global Mental System (GMS): a network of people and their states of mind. A map with the GMS database in the middle: GFS: Global Forecasting System (a subproject of GMS: compares dreams with events and news; subscriptions are built, the forecast flow is in development, no accuracy is claimed; in development); Arcanum12th school (trains people: courses on lucid dreams and extrasensory perception, a bot with a dream diary; accredits graduates and issues a diploma; running); UAP study (11 tracks, one experiment of its own: a single group session of perception with descriptive matches only, and an AI control test; the origin of the object is not established; running); Person (a dreamer, an artist, a forecaster; running); Entry: dream diary in the school bot (collection for forecasts is stated by the project, not verified; an event diary and a neurointerface are planned; running); GMS database (a dream or an image is sorted and gets its own identifier; planned); Rights of the author (keep it, sell it in full or give a licence; planned); ASRP.exchange (dreams, forecasts, art, Tarot readings; not built; planned); Reward in Kapusta (more for a dream confirmed by an event; today Kapusta is an internal balance, no token is issued; planned); ASRP.art (accredited experts assess art; the site is built, its place in GMS is planned; built); ASRP.dance (a study of complex movement; the school would certify its protocols; planned). Links: Person → Entry: dream diary in the school bot: writes down a dream (running); Entry: dream diary in the school bot → GMS database: the dream gets its own number (planned); GMS database → GFS: Global Forecasting System: dreams (planned); GFS: Global Forecasting System → GMS database: forecast cases (planned); GMS database → Rights of the author: the author decides (planned); Rights of the author → ASRP.exchange: a right or a licence (planned); ASRP.exchange → Reward in Kapusta: the buyer pays (planned); Reward in Kapusta → Person: the author is rewarded (planned); Arcanum12th school → Entry: dream diary in the school bot: teaches and runs the bot (running); Arcanum12th school → GFS: Global Forecasting System: trained dreamers (planned); Arcanum12th school → UAP study: a shared subject: perception (running); UAP study → Arcanum12th school: the study becomes a course (in development). Long-term vision. Not a product, not a forecast, not an offer. GFS ↔ UAP, GFS carries the long-range forecast; UAP and GFS meet in ASRP’s long-term vision: GFS carries the long-range forecast, and the hyperbolic field is the hypothesised carrier. It is what ASRP is building, not a result. Today the UAP study and GFS meet only in the school. The common thread: a trained person as the sensor. This is ASRP's design idea, not a proven fact: Dreams → a forecast (GFS: in development, no accuracy is claimed); Perception → an object (UAP study: one session held, no conclusion); Assessment → a crystal or an artwork (artwork: built; crystal: planned). Also on the frontier: ASRP.drift (synchronising a team; planned as a hub that passes signals to four systems: GFS, ASRP.art, Inspira-X and the field system; planned); ASRP.fashion (living textiles from the same field idea; lines for dance and, with the school, for lucid dreaming; no prototype is documented; planned); Body Food System (personal nutrition; named in the titles of two school courses, no product yet; planned). How the GFS idea grew: dated publications. They show the order, not that forecasts work: 2023: inducing lucid dreams (paper) → 2023: Banchenko-Market (paper on funding research) → 2024: dream synchronisation (paper) → 2024: forecasting (paper; cites the three before it) → January 2025: GMS and GFS (article, DOI 10.33140/JIBF.03.01.03) → November 2025: patent application (filed; no patent is granted) → GFS site (subscriptions are built, forecasts are not delivered yet; in development). As of 2026-12-29.</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#0b1220'/><stop offset='1' stop-color='#0f1a2e'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='480' height='5021' rx='12' fill='url(#bg)'/>
+<style>.dv,.pl{animation:m 4s linear infinite}.dv{animation-duration:8s}.pl{animation-duration:12s}@keyframes m{to{stroke-dashoffset:-88}}@media (prefers-reduced-motion: reduce){.mv{display:none}.dv,.pl{animation:none}}</style>
+<rect x='10' y='141' width='460' height='2624' rx='14' fill='#18284a' fill-opacity='.3' stroke='#e8eef8' stroke-width='2'/>
+<rect x='10' y='3224' width='460' height='354' rx='14' fill='#0b1220' fill-opacity='.6' stroke='#e8eef8' stroke-width='2.2' stroke-dasharray='0.1 7' stroke-linecap='round'/>
+<path d='M50,339 L50,396' fill='none' stroke='#34d399' stroke-width='2.6'/>
+<path d='M50,400.8 L42.9,389 L57.1,389 z' fill='#34d399'/>
+<path d='M50,534 L50,591' fill='none' stroke='#94a3b8' stroke-width='3.2' stroke-dasharray='0.1 6.669' stroke-linecap='round' class='pl'/>
+<path d='M50,595.8 L42.9,584 L57.1,584 z' fill='#94a3b8'/>
+<path d='M50,708 L50,765' fill='none' stroke='#94a3b8' stroke-width='3.2' stroke-dasharray='0.1 6.669' stroke-linecap='round' class='pl'/>
+<path d='M50,769.8 L42.9,758 L57.1,758 z' fill='#94a3b8'/>
+<path d='M50,924 L50,981' fill='none' stroke='#94a3b8' stroke-width='3.2' stroke-dasharray='0.1 6.669' stroke-linecap='round' class='pl'/>
+<path d='M50,985.8 L42.9,974 L57.1,974 z' fill='#94a3b8'/>
+<path d='M50,1035 L50,1092' fill='none' stroke='#94a3b8' stroke-width='3.2' stroke-dasharray='0.1 6.669' stroke-linecap='round' class='pl'/>
+<path d='M50,1096.8 L42.9,1085 L57.1,1085 z' fill='#94a3b8'/>
+<path d='M50,1188 L50,1245' fill='none' stroke='#94a3b8' stroke-width='3.2' stroke-dasharray='0.1 6.669' stroke-linecap='round' class='pl'/>
+<path d='M50,1249.8 L42.9,1238 L57.1,1238 z' fill='#94a3b8'/>
+<path d='M50,1341 L50,1398' fill='none' stroke='#94a3b8' stroke-width='3.2' stroke-dasharray='0.1 6.669' stroke-linecap='round' class='pl'/>
+<path d='M50,1402.8 L42.9,1391 L57.1,1391 z' fill='#94a3b8'/>
+<path d='M50,1515 L50,1572' fill='none' stroke='#94a3b8' stroke-width='3.2' stroke-dasharray='0.1 6.669' stroke-linecap='round' class='pl'/>
+<path d='M50,1576.8 L42.9,1565 L57.1,1565 z' fill='#94a3b8'/>
+<path d='M50,1782 L50,1839' fill='none' stroke='#34d399' stroke-width='2.6'/>
+<path d='M50,1843.8 L42.9,1832 L57.1,1832 z' fill='#34d399'/>
+<path d='M50,1965 L50,2022' fill='none' stroke='#94a3b8' stroke-width='3.2' stroke-dasharray='0.1 6.669' stroke-linecap='round' class='pl'/>
+<path d='M50,2026.8 L42.9,2015 L57.1,2015 z' fill='#94a3b8'/>
+<path d='M44,2869 L44,2926' fill='none' stroke='#34d399' stroke-width='2.6'/>
+<path d='M44,2930.8 L36.9,2919 L51.1,2919 z' fill='#34d399'/>
+<path d='M44,3085 L44,3142' fill='none' stroke='#818cf8' stroke-width='2.6' stroke-dasharray='14 8' class='dv'/>
+<path d='M44,3146.8 L36.9,3135 L51.1,3135 z' fill='#818cf8'/>
+<path d='M52,3358 L52,3397' fill='none' stroke='#e8eef8' stroke-width='2.2' stroke-dasharray='0.1 7' stroke-linecap='round'/>
+<path d='M44,4080 L44,4110' fill='none' stroke='#a5b4ce' stroke-width='1.6'/>
+<path d='M44,4115 L49,4104 L39,4104 z' fill='#a5b4ce'/>
+<path d='M44,4185 L44,4215' fill='none' stroke='#a5b4ce' stroke-width='1.6'/>
+<path d='M44,4220 L49,4209 L39,4209 z' fill='#a5b4ce'/>
+<path d='M44,4290 L44,4320' fill='none' stroke='#a5b4ce' stroke-width='1.6'/>
+<path d='M44,4325 L49,4314 L39,4314 z' fill='#a5b4ce'/>
+<path d='M44,4395 L44,4425' fill='none' stroke='#a5b4ce' stroke-width='1.6'/>
+<path d='M44,4430 L49,4419 L39,4419 z' fill='#a5b4ce'/>
+<path d='M44,4500 L44,4530' fill='none' stroke='#a5b4ce' stroke-width='1.6'/>
+<path d='M44,4535 L49,4524 L39,4524 z' fill='#a5b4ce'/>
+<path d='M44,4605 L44,4635' fill='none' stroke='#a5b4ce' stroke-width='1.6'/>
+<path d='M44,4640 L49,4629 L39,4629 z' fill='#a5b4ce'/>
+<path d='M18,4829 L62,4829' fill='none' stroke='#34d399' stroke-width='2.6'/>
+<path d='M66.8,4829 L55,4836.1 L55,4821.9 z' fill='#34d399'/>
+<path d='M240,4829 L284,4829' fill='none' stroke='#38bdf8' stroke-width='5.5'/><path d='M240,4829 L284,4829' fill='none' stroke='#0b1220' stroke-width='2.5'/>
+<path d='M288.8,4829 L277,4836.1 L277,4821.9 z' fill='#38bdf8'/>
+<path d='M18,4857 L62,4857' fill='none' stroke='#818cf8' stroke-width='2.6' stroke-dasharray='14 8' class='dv'/>
+<path d='M66.8,4857 L55,4864.1 L55,4849.9 z' fill='#818cf8'/>
+<path d='M240,4857 L284,4857' fill='none' stroke='#94a3b8' stroke-width='3.2' stroke-dasharray='0.1 6.669' stroke-linecap='round' class='pl'/>
+<path d='M288.8,4857 L277,4864.1 L277,4849.9 z' fill='#94a3b8'/>
+<path d='M18,4971 L40,4971' fill='none' stroke='#e8eef8' stroke-width='2.2' stroke-dasharray='0.1 7' stroke-linecap='round'/>
+<g class='mv' opacity='0'><set attributeName='opacity' to='1' begin='0s'/>
+<g><path d='M-5.1,-5.1 h10.1 v10.1 h-10.1 z' fill='#e8eef8' stroke='#0b1220' stroke-width='1.4'/><animateMotion dur='2.0s' begin='-0.00s' repeatCount='indefinite' path='M50,339 L50,396'/></g>
+<g><circle r='5.2' fill='#e8eef8' stroke='#0b1220' stroke-width='1.4'/><animateMotion dur='2.0s' begin='-0.00s' repeatCount='indefinite' path='M50,1782 L50,1839'/></g>
+<g><path d='M-5.1,-5.1 h10.1 v10.1 h-10.1 z' fill='#e8eef8' stroke='#0b1220' stroke-width='1.4'/><animateMotion dur='2.0s' begin='-0.00s' repeatCount='indefinite' path='M44,2869 L44,2926'/></g>
+</g>
+<text x='18' y='40' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='24' fill='#e8eef8' text-anchor='start' font-weight='700'>The Global Mental System map</text>
+<text x='18' y='66' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>What ASRP is building: GMS is the network, GFS is one</text>
+<text x='18' y='87' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>part of it, the school brings the people, and the UAP</text>
+<text x='18' y='108' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>study joins through the school. As of 2026-12-29.</text>
+<text x='24' y='175' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='20' fill='#e8eef8' text-anchor='start' font-weight='700'>Global Mental System (GMS)</text>
+<text x='24' y='199' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>a network of people and their states of mind;</text>
+<text x='24' y='220' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>everything inside the frame is a part of it</text>
+<rect x='24' y='251' width='432' height='86' rx='12' fill='#121e34' stroke='#34d399' stroke-width='1.6'/>
+<text x='37' y='276' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Person</text>
+<text x='37' y='297' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>a dreamer, an artist, a forecaster</text>
+<circle cx='43' cy='317.5' r='6' fill='#34d399'/>
+<text x='56' y='323' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#34d399' text-anchor='start' font-weight='700'>running</text>
+<circle cx='28' cy='245' r='15' fill='#0b1220' stroke='#e8eef8' stroke-width='2'/>
+<text x='28' y='250.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='middle' font-weight='700'>1</text>
+<g transform='translate(75.2,356.5)'><path d='M-4.6,-4.6 h9.2 v9.2 h-9.2 z' fill='#e8eef8' stroke='#0b1220' stroke-width='1.4'/></g>
+<text x='86' y='362' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='400'>writes down a dream</text>
+<circle cx='92' cy='377.5' r='6' fill='#34d399'/>
+<text x='105' y='383' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#34d399' text-anchor='start' font-weight='700'>running</text>
+<rect x='24' y='404' width='432' height='128' rx='12' fill='#121e34' stroke='#34d399' stroke-width='1.6'/>
+<text x='37' y='429' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Entry: dream diary in the school bot</text>
+<text x='37' y='450' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>collection for forecasts is stated by the project,</text>
+<text x='37' y='471' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>not verified; an event diary and a neurointerface</text>
+<text x='37' y='492' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>are planned</text>
+<circle cx='43' cy='512.5' r='6' fill='#34d399'/>
+<text x='56' y='518' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#34d399' text-anchor='start' font-weight='700'>running</text>
+<circle cx='28' cy='398' r='15' fill='#0b1220' stroke='#e8eef8' stroke-width='2'/>
+<text x='28' y='403.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='middle' font-weight='700'>2</text>
+<g transform='translate(75.2,551.5)'><path d='M-4.6,-4.6 h9.2 v9.2 h-9.2 z' fill='#e8eef8' stroke='#0b1220' stroke-width='1.4'/></g>
+<text x='86' y='557' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='400'>the dream gets its own number</text>
+<circle cx='92' cy='572.5' r='5.5' fill='none' stroke='#94a3b8' stroke-width='1.8' stroke-dasharray='2 2.3'/>
+<text x='105' y='578' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#94a3b8' text-anchor='start' font-weight='700'>planned</text>
+<rect x='24' y='599' width='432' height='107' rx='12' fill='#18284a' stroke='#e8eef8' stroke-width='2.6' stroke-dasharray='2 4'/>
+<text x='37' y='624' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>GMS database</text>
+<text x='37' y='645' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>a dream or an image is sorted and gets its own</text>
+<text x='37' y='666' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>identifier</text>
+<circle cx='43' cy='686.5' r='5.5' fill='none' stroke='#94a3b8' stroke-width='1.8' stroke-dasharray='2 2.3'/>
+<text x='56' y='692' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#94a3b8' text-anchor='start' font-weight='700'>planned</text>
+<circle cx='28' cy='593' r='15' fill='#0b1220' stroke='#e8eef8' stroke-width='2'/>
+<text x='28' y='598.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='middle' font-weight='700'>3</text>
+<g transform='translate(75.2,725.5)'><path d='M-4.6,-4.6 h9.2 v9.2 h-9.2 z' fill='#e8eef8' stroke='#0b1220' stroke-width='1.4'/></g>
+<text x='86' y='731' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='400'>dreams</text>
+<circle cx='92' cy='746.5' r='5.5' fill='none' stroke='#94a3b8' stroke-width='1.8' stroke-dasharray='2 2.3'/>
+<text x='105' y='752' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#94a3b8' text-anchor='start' font-weight='700'>planned</text>
+<rect x='24' y='773' width='432' height='149' rx='12' fill='#121e34' stroke='#818cf8' stroke-width='1.6' stroke-dasharray='10 6'/>
+<text x='37' y='798' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>GFS: Global Forecasting System</text>
+<text x='37' y='819' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>a subproject of GMS: compares dreams with</text>
+<text x='37' y='840' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>events and news; subscriptions are built, the</text>
+<text x='37' y='861' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>forecast flow is in development, no accuracy is</text>
+<text x='37' y='882' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>claimed</text>
+<circle cx='43' cy='902.5' r='5.5' fill='none' stroke='#818cf8' stroke-width='1.8'/><path d='M43,897 a5.5,5.5 0 0 0 0,11z' fill='#818cf8'/>
+<text x='56' y='908' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#818cf8' text-anchor='start' font-weight='700'>in development</text>
+<g transform='translate(75.2,941.5)'><path d='M-4.6,-4.6 h9.2 v9.2 h-9.2 z' fill='#e8eef8' stroke='#0b1220' stroke-width='1.4'/></g>
+<text x='86' y='947' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='400'>forecast cases</text>
+<circle cx='92' cy='962.5' r='5.5' fill='none' stroke='#94a3b8' stroke-width='1.8' stroke-dasharray='2 2.3'/>
+<text x='105' y='968' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#94a3b8' text-anchor='start' font-weight='700'>planned</text>
+<rect x='24' y='989' width='432' height='44' rx='12' fill='#18284a' stroke='#e8eef8' stroke-width='2.6' stroke-dasharray='2 4'/>
+<text x='37' y='1016.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>GMS database</text>
+<circle cx='28' cy='983' r='15' fill='#0b1220' stroke='#e8eef8' stroke-width='2'/>
+<text x='28' y='988.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='middle' font-weight='700'>3</text>
+<g transform='translate(75.2,1052.5)'><path d='M0,-6.8 L6.8,0 L0,6.8 L-6.8,0 z' fill='#e8eef8' stroke='#0b1220' stroke-width='1.4'/></g>
+<text x='86' y='1058' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='400'>the author decides</text>
+<circle cx='92' cy='1073.5' r='5.5' fill='none' stroke='#94a3b8' stroke-width='1.8' stroke-dasharray='2 2.3'/>
+<text x='105' y='1079' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#94a3b8' text-anchor='start' font-weight='700'>planned</text>
+<rect x='24' y='1100' width='432' height='86' rx='12' fill='#121e34' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='2 4'/>
+<text x='37' y='1125' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Rights of the author</text>
+<text x='37' y='1146' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>keep it, sell it in full or give a licence</text>
+<circle cx='43' cy='1166.5' r='5.5' fill='none' stroke='#94a3b8' stroke-width='1.8' stroke-dasharray='2 2.3'/>
+<text x='56' y='1172' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#94a3b8' text-anchor='start' font-weight='700'>planned</text>
+<circle cx='28' cy='1094' r='15' fill='#0b1220' stroke='#e8eef8' stroke-width='2'/>
+<text x='28' y='1099.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='middle' font-weight='700'>4</text>
+<g transform='translate(75.2,1205.5)'><path d='M0,-6.8 L6.8,0 L0,6.8 L-6.8,0 z' fill='#e8eef8' stroke='#0b1220' stroke-width='1.4'/></g>
+<text x='86' y='1211' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='400'>a right or a licence</text>
+<circle cx='92' cy='1226.5' r='5.5' fill='none' stroke='#94a3b8' stroke-width='1.8' stroke-dasharray='2 2.3'/>
+<text x='105' y='1232' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#94a3b8' text-anchor='start' font-weight='700'>planned</text>
+<rect x='24' y='1253' width='432' height='86' rx='12' fill='#121e34' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='2 4'/>
+<text x='37' y='1278' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>ASRP.exchange</text>
+<text x='37' y='1299' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>dreams, forecasts, art, Tarot readings; not built</text>
+<circle cx='43' cy='1319.5' r='5.5' fill='none' stroke='#94a3b8' stroke-width='1.8' stroke-dasharray='2 2.3'/>
+<text x='56' y='1325' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#94a3b8' text-anchor='start' font-weight='700'>planned</text>
+<circle cx='28' cy='1247' r='15' fill='#0b1220' stroke='#e8eef8' stroke-width='2'/>
+<text x='28' y='1252.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='middle' font-weight='700'>5</text>
+<g transform='translate(75.2,1358.5)'><circle r='5.8' fill='#fbbf24' stroke='#0b1220' stroke-width='1.4'/></g>
+<text x='86' y='1364' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='400'>the buyer pays</text>
+<circle cx='92' cy='1379.5' r='5.5' fill='none' stroke='#94a3b8' stroke-width='1.8' stroke-dasharray='2 2.3'/>
+<text x='105' y='1385' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#94a3b8' text-anchor='start' font-weight='700'>planned</text>
+<rect x='24' y='1406' width='432' height='107' rx='12' fill='#121e34' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='2 4'/>
+<text x='37' y='1431' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Reward in Kapusta</text>
+<text x='37' y='1452' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>more for a dream confirmed by an event; today</text>
+<text x='37' y='1473' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>Kapusta is an internal balance, no token is issued</text>
+<circle cx='43' cy='1493.5' r='5.5' fill='none' stroke='#94a3b8' stroke-width='1.8' stroke-dasharray='2 2.3'/>
+<text x='56' y='1499' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#94a3b8' text-anchor='start' font-weight='700'>planned</text>
+<circle cx='28' cy='1400' r='15' fill='#0b1220' stroke='#e8eef8' stroke-width='2'/>
+<text x='28' y='1405.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='middle' font-weight='700'>6</text>
+<g transform='translate(75.2,1532.5)'><circle r='5.8' fill='#fbbf24' stroke='#0b1220' stroke-width='1.4'/></g>
+<text x='86' y='1538' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='400'>the author is rewarded</text>
+<circle cx='92' cy='1553.5' r='5.5' fill='none' stroke='#94a3b8' stroke-width='1.8' stroke-dasharray='2 2.3'/>
+<text x='105' y='1559' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#94a3b8' text-anchor='start' font-weight='700'>planned</text>
+<rect x='24' y='1580' width='432' height='44' rx='12' fill='#121e34' stroke='#34d399' stroke-width='1.6'/>
+<text x='37' y='1607.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Person</text>
+<circle cx='28' cy='1574' r='15' fill='#0b1220' stroke='#e8eef8' stroke-width='2'/>
+<text x='28' y='1579.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='middle' font-weight='700'>1</text>
+<rect x='24' y='1652' width='432' height='128' rx='12' fill='#121e34' stroke='#34d399' stroke-width='1.6'/>
+<text x='37' y='1677' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Arcanum12th school</text>
+<text x='37' y='1698' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>trains people: courses on lucid dreams and</text>
+<text x='37' y='1719' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>extrasensory perception, a bot with a dream</text>
+<text x='37' y='1740' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>diary; accredits graduates and issues a diploma</text>
+<circle cx='43' cy='1760.5' r='6' fill='#34d399'/>
+<text x='56' y='1766' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#34d399' text-anchor='start' font-weight='700'>running</text>
+<g transform='translate(75.2,1799.5)'><circle r='4.8' fill='#e8eef8' stroke='#0b1220' stroke-width='1.4'/></g>
+<text x='86' y='1805' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='400'>teaches and runs the bot</text>
+<circle cx='92' cy='1820.5' r='6' fill='#34d399'/>
+<text x='105' y='1826' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#34d399' text-anchor='start' font-weight='700'>running</text>
+<rect x='24' y='1847' width='432' height='44' rx='12' fill='#121e34' stroke='#34d399' stroke-width='1.6'/>
+<text x='37' y='1874.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Entry: dream diary in the school bot</text>
+<circle cx='28' cy='1841' r='15' fill='#0b1220' stroke='#e8eef8' stroke-width='2'/>
+<text x='28' y='1846.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='middle' font-weight='700'>2</text>
+<rect x='24' y='1919' width='432' height='44' rx='12' fill='#121e34' stroke='#34d399' stroke-width='1.6'/>
+<text x='37' y='1946.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Arcanum12th school</text>
+<g transform='translate(75.2,1982.5)'><circle r='4.8' fill='#e8eef8' stroke='#0b1220' stroke-width='1.4'/></g>
+<text x='86' y='1988' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='400'>trained dreamers</text>
+<circle cx='92' cy='2003.5' r='5.5' fill='none' stroke='#94a3b8' stroke-width='1.8' stroke-dasharray='2 2.3'/>
+<text x='105' y='2009' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#94a3b8' text-anchor='start' font-weight='700'>planned</text>
+<rect x='24' y='2030' width='432' height='44' rx='12' fill='#121e34' stroke='#818cf8' stroke-width='1.6' stroke-dasharray='10 6'/>
+<text x='37' y='2057.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>GFS: Global Forecasting System</text>
+<text x='24' y='2118' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='18' fill='#38bdf8' text-anchor='start' font-weight='700'>Other parts of the network</text>
+<rect x='24' y='2134' width='432' height='107' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
+<text x='37' y='2159' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>ASRP.art</text>
+<text x='37' y='2180' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>accredited experts assess art; the site is built, its</text>
+<text x='37' y='2201' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>place in GMS is planned</text>
+<circle cx='43' cy='2221.5' r='5.5' fill='none' stroke='#38bdf8' stroke-width='1.8'/><circle cx='43' cy='2221.5' r='2.3' fill='#38bdf8'/>
+<text x='56' y='2227' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#38bdf8' text-anchor='start' font-weight='700'>built</text>
+<rect x='24' y='2251' width='432' height='107' rx='12' fill='#121e34' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='2 4'/>
+<text x='37' y='2276' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>ASRP.dance</text>
+<text x='37' y='2297' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>a study of complex movement; the school would</text>
+<text x='37' y='2318' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>certify its protocols</text>
+<circle cx='43' cy='2338.5' r='5.5' fill='none' stroke='#94a3b8' stroke-width='1.8' stroke-dasharray='2 2.3'/>
+<text x='56' y='2344' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#94a3b8' text-anchor='start' font-weight='700'>planned</text>
+<rect x='24' y='2368' width='432' height='128' rx='12' fill='#121e34' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='2 4'/>
+<text x='37' y='2393' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>ASRP.drift</text>
+<text x='37' y='2414' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>synchronising a team; planned as a hub that</text>
+<text x='37' y='2435' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>passes signals to four systems: GFS, ASRP.art,</text>
+<text x='37' y='2456' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>Inspira-X and the field system</text>
+<circle cx='43' cy='2476.5' r='5.5' fill='none' stroke='#94a3b8' stroke-width='1.8' stroke-dasharray='2 2.3'/>
+<text x='56' y='2482' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#94a3b8' text-anchor='start' font-weight='700'>planned</text>
+<rect x='24' y='2506' width='432' height='128' rx='12' fill='#121e34' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='2 4'/>
+<text x='37' y='2531' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>ASRP.fashion</text>
+<text x='37' y='2552' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>living textiles from the same field idea; lines for</text>
+<text x='37' y='2573' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>dance and, with the school, for lucid dreaming;</text>
+<text x='37' y='2594' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>no prototype is documented</text>
+<circle cx='43' cy='2614.5' r='5.5' fill='none' stroke='#94a3b8' stroke-width='1.8' stroke-dasharray='2 2.3'/>
+<text x='56' y='2620' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#94a3b8' text-anchor='start' font-weight='700'>planned</text>
+<rect x='24' y='2644' width='432' height='107' rx='12' fill='#121e34' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='2 4'/>
+<text x='37' y='2669' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Body Food System</text>
+<text x='37' y='2690' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>personal nutrition; named in the titles of two</text>
+<text x='37' y='2711' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>school courses, no product yet</text>
+<circle cx='43' cy='2731.5' r='5.5' fill='none' stroke='#94a3b8' stroke-width='1.8' stroke-dasharray='2 2.3'/>
+<text x='56' y='2737' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#94a3b8' text-anchor='start' font-weight='700'>planned</text>
+<text x='18' y='2805' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='18' fill='#38bdf8' text-anchor='start' font-weight='700'>Outside GMS</text>
+<rect x='18' y='2823' width='444' height='44' rx='12' fill='#121e34' stroke='#34d399' stroke-width='1.6'/>
+<text x='31' y='2850.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Arcanum12th school</text>
+<g transform='translate(69.2,2886.5)'><path d='M-4.6,-4.6 h9.2 v9.2 h-9.2 z' fill='#e8eef8' stroke='#0b1220' stroke-width='1.4'/></g>
+<text x='80' y='2892' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='400'>a shared subject: perception</text>
+<circle cx='86' cy='2907.5' r='6' fill='#34d399'/>
+<text x='99' y='2913' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#34d399' text-anchor='start' font-weight='700'>running</text>
+<rect x='18' y='2934' width='444' height='149' rx='12' fill='#121e34' stroke='#34d399' stroke-width='1.6'/>
+<text x='31' y='2959' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>UAP study</text>
+<text x='31' y='2980' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>11 tracks, one experiment of its own: a single</text>
+<text x='31' y='3001' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>group session of perception with descriptive</text>
+<text x='31' y='3022' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>matches only, and an AI control test; the origin of</text>
+<text x='31' y='3043' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>the object is not established</text>
+<circle cx='37' cy='3063.5' r='6' fill='#34d399'/>
+<text x='50' y='3069' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#34d399' text-anchor='start' font-weight='700'>running</text>
+<g transform='translate(69.2,3102.5)'><path d='M-4.6,-4.6 h9.2 v9.2 h-9.2 z' fill='#e8eef8' stroke='#0b1220' stroke-width='1.4'/></g>
+<text x='80' y='3108' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='400'>the study becomes a course</text>
+<circle cx='86' cy='3123.5' r='5.5' fill='none' stroke='#818cf8' stroke-width='1.8'/><path d='M86,3118 a5.5,5.5 0 0 0 0,11z' fill='#818cf8'/>
+<text x='99' y='3129' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#818cf8' text-anchor='start' font-weight='700'>in development</text>
+<rect x='18' y='3150' width='444' height='44' rx='12' fill='#121e34' stroke='#34d399' stroke-width='1.6'/>
+<text x='31' y='3177.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Arcanum12th school</text>
+<path d='M34,3247 l2,5 l5,2 l-5,2 l-2,5 l-2,-5 l-5,-2 l5,-2 z' fill='#e8eef8'/>
+<text x='52' y='3260' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='18' fill='#e8eef8' text-anchor='start' font-weight='700'>Long-term vision. Not a product, not a</text>
+<text x='52' y='3284' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='18' fill='#e8eef8' text-anchor='start' font-weight='700'>forecast, not an offer.</text>
+<rect x='26' y='3310' width='428' height='44' rx='12' fill='#121e34' stroke='#e8eef8' stroke-width='2.2' stroke-dasharray='0.1 7' stroke-linecap='round'/>
+<text x='39' y='3337.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>GFS: Global Forecasting System</text>
+<text x='70' y='3381' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='400'>GFS carries the long-range forecast</text>
+<rect x='26' y='3401' width='428' height='44' rx='12' fill='#121e34' stroke='#e8eef8' stroke-width='2.2' stroke-dasharray='0.1 7' stroke-linecap='round'/>
+<text x='39' y='3428.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>UAP study</text>
+<text x='30' y='3473' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='400'>UAP and GFS meet in ASRP’s long-term vision: GFS</text>
+<text x='30' y='3494' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='400'>carries the long-range forecast, and the hyperbolic</text>
+<text x='30' y='3515' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='400'>field is the hypothesised carrier. It is what ASRP is</text>
+<text x='30' y='3536' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='400'>building, not a result. Today the UAP study and GFS</text>
+<text x='30' y='3557' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='400'>meet only in the school.</text>
+<text x='18' y='3622' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='18' fill='#38bdf8' text-anchor='start' font-weight='700'>The common thread: a trained person as</text>
+<text x='18' y='3646' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='18' fill='#38bdf8' text-anchor='start' font-weight='700'>the sensor. This is ASRP's design idea, not</text>
+<text x='18' y='3670' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='18' fill='#38bdf8' text-anchor='start' font-weight='700'>a proven fact.</text>
+<rect x='18' y='3686' width='444' height='65' rx='12' fill='#121e34' stroke='#2a3b5e' stroke-width='1.6'/>
+<text x='31' y='3713.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Dreams → a forecast</text>
+<text x='31' y='3734.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>GFS: in development, no accuracy is claimed</text>
+<rect x='18' y='3761' width='444' height='65' rx='12' fill='#121e34' stroke='#2a3b5e' stroke-width='1.6'/>
+<text x='31' y='3788.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Perception → an object</text>
+<text x='31' y='3809.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>UAP study: one session held, no conclusion</text>
+<rect x='18' y='3836' width='444' height='65' rx='12' fill='#121e34' stroke='#2a3b5e' stroke-width='1.6'/>
+<text x='31' y='3863.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Assessment → a crystal or an artwork</text>
+<text x='31' y='3884.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>artwork: built; crystal: planned</text>
+<text x='18' y='3949' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='18' fill='#38bdf8' text-anchor='start' font-weight='700'>How the GFS idea grew: dated</text>
+<text x='18' y='3973' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='18' fill='#38bdf8' text-anchor='start' font-weight='700'>publications. They show the order, not</text>
+<text x='18' y='3997' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='18' fill='#38bdf8' text-anchor='start' font-weight='700'>that forecasts work.</text>
+<rect x='18' y='4013' width='444' height='65' rx='12' fill='#121e34' stroke='#2a3b5e' stroke-width='1.6'/>
+<text x='31' y='4040.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>2023: inducing lucid dreams</text>
+<text x='31' y='4061.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>paper</text>
+<rect x='18' y='4118' width='444' height='65' rx='12' fill='#121e34' stroke='#2a3b5e' stroke-width='1.6'/>
+<text x='31' y='4145.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>2023: Banchenko-Market</text>
+<text x='31' y='4166.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>paper on funding research</text>
+<rect x='18' y='4223' width='444' height='65' rx='12' fill='#121e34' stroke='#2a3b5e' stroke-width='1.6'/>
+<text x='31' y='4250.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>2024: dream synchronisation</text>
+<text x='31' y='4271.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>paper</text>
+<rect x='18' y='4328' width='444' height='65' rx='12' fill='#121e34' stroke='#2a3b5e' stroke-width='1.6'/>
+<text x='31' y='4355.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>2024: forecasting</text>
+<text x='31' y='4376.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>paper; cites the three before it</text>
+<rect x='18' y='4433' width='444' height='65' rx='12' fill='#121e34' stroke='#2a3b5e' stroke-width='1.6'/>
+<text x='31' y='4460.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>January 2025: GMS and GFS</text>
+<text x='31' y='4481.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>article, DOI 10.33140/JIBF.03.01.03</text>
+<rect x='18' y='4538' width='444' height='65' rx='12' fill='#121e34' stroke='#2a3b5e' stroke-width='1.6'/>
+<text x='31' y='4565.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>November 2025: patent application</text>
+<text x='31' y='4586.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>filed; no patent is granted</text>
+<rect x='18' y='4643' width='444' height='107' rx='12' fill='#121e34' stroke='#818cf8' stroke-width='1.6' stroke-dasharray='10 6'/>
+<text x='31' y='4668' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>GFS site</text>
+<text x='31' y='4689' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>subscriptions are built, forecasts are not delivered</text>
+<text x='31' y='4710' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>yet</text>
+<circle cx='37' cy='4730.5' r='5.5' fill='none' stroke='#818cf8' stroke-width='1.8'/><path d='M37,4725 a5.5,5.5 0 0 0 0,11z' fill='#818cf8'/>
+<text x='50' y='4736' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#818cf8' text-anchor='start' font-weight='700'>in development</text>
+<path d='M18,4782 h444' stroke='#2a3b5e' stroke-width='1'/>
+<text x='18' y='4806' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>The line shows how far a link is built</text>
+<circle cx='82' cy='4828.5' r='6' fill='#34d399'/>
+<text x='95' y='4834' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#34d399' text-anchor='start' font-weight='700'>running</text>
+<circle cx='304' cy='4828.5' r='5.5' fill='none' stroke='#38bdf8' stroke-width='1.8'/><circle cx='304' cy='4828.5' r='2.3' fill='#38bdf8'/>
+<text x='317' y='4834' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#38bdf8' text-anchor='start' font-weight='700'>built</text>
+<circle cx='82' cy='4856.5' r='5.5' fill='none' stroke='#818cf8' stroke-width='1.8'/><path d='M82,4851 a5.5,5.5 0 0 0 0,11z' fill='#818cf8'/>
+<text x='95' y='4862' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#818cf8' text-anchor='start' font-weight='700'>in development</text>
+<circle cx='304' cy='4856.5' r='5.5' fill='none' stroke='#94a3b8' stroke-width='1.8' stroke-dasharray='2 2.3'/>
+<text x='317' y='4862' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#94a3b8' text-anchor='start' font-weight='700'>planned</text>
+<text x='18' y='4896' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>What travels</text>
+<g transform='translate(26,4916.5)'><circle r='4.8' fill='#e8eef8' stroke='#0b1220' stroke-width='1.4'/></g>
+<text x='39' y='4922' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>person</text>
+<g transform='translate(248,4916.5)'><circle r='5.8' fill='#fbbf24' stroke='#0b1220' stroke-width='1.4'/></g>
+<text x='261' y='4922' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>money</text>
+<g transform='translate(26,4942.5)'><path d='M-4.6,-4.6 h9.2 v9.2 h-9.2 z' fill='#e8eef8' stroke='#0b1220' stroke-width='1.4'/></g>
+<text x='39' y='4948' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>item or material</text>
+<g transform='translate(248,4942.5)'><path d='M0,-6.8 L6.8,0 L0,6.8 L-6.8,0 z' fill='#e8eef8' stroke='#0b1220' stroke-width='1.4'/></g>
+<text x='261' y='4948' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>right or role</text>
+<path d='M48,4963.5 l2,5 l5,2 l-5,2 l-2,5 l-2,-5 l-5,-2 l5,-2 z' fill='#e8eef8'/>
+<text x='64' y='4976' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>long-term vision: no plan and no date</text>
+<text x='18' y='5002' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>Shapes move only along running and built lines.</text>
+</svg>

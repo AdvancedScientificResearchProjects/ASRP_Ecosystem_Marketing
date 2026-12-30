@@ -9,16 +9,16 @@ marks:
   at: README.md
   sha: {en: 'h1:77513ddd4659bb95b10ecdcce10e9eb76a38ab51cd5ed8627544e5fe613f41d1', ru: 'h1:a81ffc50464b13e1a4851b4fb1ec7da11297399f6e6eb13ce17629524c768f32'}
 - id: rd-not-claimed
-  at: README.md
-  sha: {en: 'h1:2d86375ff5416fb8182aa1f688a9c9c3cec6b38cd503f12f2804a24f79b934ff', ru: 'h1:6e8de5ab028b7bd3a040c91afd75545078526a93abb6f90f4268c4cfce51686a'}
+  at: docs/AT_A_GLANCE.md
+  sha: {en: 'h1:caa4668bfc8148cacc46167e68fbe7e1fa5d0220c090887da10733c132cbbea5', ru: 'h1:35bcb8e9b859e19e2d9b328264b6c0362abf11f92d4e7a092981b2feb441a364'}
 - id: rd-darpa-portal
-  at: README.md
+  at: docs/AT_A_GLANCE.md
   sha: {en: 'h1:38050b7dc57da6e00441c3617f23c1f40381b8eead8f2e9130c868c329fe7804', ru: 'h1:e4096da3a80f44faa91fefe467fd5e9cc9bdcec8a4487bfb16d1677fa8080eb5'}
 - id: rd-model-flow
-  at: README.md
-  sha: {en: 'h1:29bfd670cebdb38fc7a94d69c424a269be38a37129abc552f863314cda492714', ru: 'h1:1a99c1d1e889f80018b72d1870a0e3efe0b7853577feb64aa5f1cb9a61d920e2'}
+  at: docs/AT_A_GLANCE.md
+  sha: {en: 'h1:dbcf5991777c088460218259d278cb33004d5ee551ae7f8865c60cf5a9730318', ru: 'h1:daea46eb296097c3f9233ed61f9646e9aad09545318cb64c2ea5024439d80123'}
 - id: tr-cortical-labs-negotiations
-  at: README.md
+  at: docs/AT_A_GLANCE.md
   sha: {en: 'h1:7cd9698476d90b528b82757501520d184009c53a10821b8b9ea3b44f4eab1ed5', ru: 'h1:70fae998eca847825b4442d8622b9e0723b3f5bea53cf21ed0ec869a48421ba0'}
 - id: eco-strategic-thesis
   at: docs/ECOSYSTEM.md
@@ -40,7 +40,7 @@ marks:
   sha: {en: 'h1:d8700f4c3945d0f87e156b062f3ecf015d1690f36d470e5b942d73dfa4b559b7', ru: 'h1:9722238fcee1b12bb1b621bb1040d5fb34acb91204f5e637ca8473fc000e5e91'}
 - id: eco-subproducts-reinforce
   at: docs/ECOSYSTEM.md
-  sha: {en: 'h1:00e6f435c0795db76900a52e21e5427a581a646f71d921abdd33dd6271f89115', ru: 'h1:993d494a5897dfcc222ac814f0e8746ce3221716cb87c832be75fa054c21f4aa'}
+  sha: {en: 'h1:bc554f46ae3a082c181640b5e7576129293390eaaf727d811eac317c759ea6dd', ru: 'h1:7a4bc9a8f1fd5fb29a7df2a0a33598d6822f1ac18a958d37bb3b3937b8dea858'}
 - id: eco-gms-binds
   at: docs/ECOSYSTEM.md
   sha: {en: 'h1:ec22bac3a5213e83d2c94e42f4403fc6109323e17abcc07144bd1ffafaea0450', ru: 'h1:8b881acb6f573f23b3567b1e6eb1b91f1f2568336461c193852e2646cbdf91b0'}
@@ -52,7 +52,7 @@ marks:
   sha: {en: 'h1:94b9f9be21cce25b1fe16f64e22c20f4c44a8e520fba38fd8a5c7c80a4f1b5f1', ru: 'h1:a6dc190eb32a2394a237f41c19e5d6e3cd8856c7a16bc728ee8da7d86cd12c97'}
 - id: eco-kapusta-rating
   at: docs/ECOSYSTEM.md
-  sha: {en: 'h1:5bd768fd9b09e230dce4ad03b2c5986dfde74838e1dd33129cebdddc82e53694', ru: 'h1:78987644c43815f15d4cc641abb259de9e8ebbd4433ca301c741f4749600bb04'}
+  sha: {en: 'h1:61c3d9fa2ebe476b939e58f495339721829720dbf4dc91a511837ef334a2a586', ru: 'h1:26604f63b6dda2ff14852a8447aa493b90e5d6f2c607e8ed64a4494d2ca22c84'}
 - id: eco-bot-lead-biosensor
   at: docs/ECOSYSTEM.md
   sha: {en: 'h1:cf6b84e465fac6a3c097e16e8a37a543d655ccb95aab5086f811d64aa9e5c569', ru: 'h1:5595bc8abe16b383cf553f05d0dbaee0df25b34bf757558181eca27aee7c8bf1'}
@@ -61,7 +61,7 @@ marks:
   sha: {en: 'h1:44bf609cd968e2154f794a6068dd837733a9e490ed874fdd84c36a8a79888795', ru: 'h1:e7a487c4a7b54c10150a892f8a11e2c007b2a54237f4f5361fb2f6094d3f52d4'}
 - id: eco-art-valuation
   at: docs/ECOSYSTEM.md
-  sha: {en: 'h1:3e6523aa516da730a4b389ef679a5cf492ddf4b4948729b6f492c26763c41d8a', ru: 'h1:eeef909fbb94586c0aca515ee0f975f507a64878771619ffd119aab25783b80a'}
+  sha: {en: 'h1:6e7c4f2e7a87993cd7c4d80991b0449063433bbabaf3d30be4c6a8dd592809b7', ru: 'h1:f3c51e42456a7fc1b807c6aee2da4dd6c821591da1641ee543334869e9fcb16f'}
 - id: eco-drift-neurointegration
   at: docs/ECOSYSTEM.md
   sha: {en: 'h1:d656b912b3b13325bd41fdc42436f3d915ef96b380d234bab5735983960a69c3', ru: 'h1:b4eb017238a5ade85c311dbd9c06756be0ef658ec5cf1cfd1bd40d866d784a58'}
@@ -245,7 +245,7 @@ statements:
     checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
     note_en: 'Covers only: patent entries are applications, not patents.'
 - id: s-rd-registry-14-studies
-  at: README.md
+  at: docs/AT_A_GLANCE.md
   kind: claim
   basis: missing
   grounds:
@@ -265,7 +265,7 @@ statements:
     checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
     note_en: 'Covers only: 5 with a public repository.'
 - id: s-rd-publications-11
-  at: README.md
+  at: docs/AT_A_GLANCE.md
   kind: claim
   basis: missing
   grounds:
@@ -274,7 +274,7 @@ statements:
     pin: {commit: 2712f32369a2e9871f354df208ceba87665ee4b3, sha: {en: 'h1:4fd4a1e316f46e738e668dcd2b400ed21a631e2c56b78a7f4ea156bde143ea96', ru: null}}
     checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
 - id: s-rd-patents-7
-  at: README.md
+  at: docs/AT_A_GLANCE.md
   kind: claim
   basis: missing
   grounds:
@@ -284,7 +284,7 @@ statements:
     checked: {by: 'agent:evidence_reviewer', at: 2026-12-24, verdict: holds}
     note_en: 'Covers only: 7 patent applications in 6 families, not the reports or imprint count.'
 - id: s-rd-copyrights-3
-  at: README.md
+  at: docs/AT_A_GLANCE.md
   kind: claim
   basis: missing
   grounds:
@@ -294,7 +294,7 @@ statements:
     checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
     note_en: 'Covers only: 3 US copyright registrations, works not patents.'
 - id: s-mc-c13-readme
-  at: README.md
+  at: docs/AT_A_GLANCE.md
   kind: claim
   basis: own
   grounds:
@@ -303,7 +303,7 @@ statements:
     pin: {commit: 2712f32369a2e9871f354df208ceba87665ee4b3, sha: {en: 'h1:35ced5a50e041f9f6beb76f109538f0c565161d54b9c9b4058abe13927072bb3', ru: null}}
     checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
 - id: s-rd-pct-withdrawn
-  at: README.md
+  at: docs/AT_A_GLANCE.md
   kind: announcement
   basis: missing
   grounds:
@@ -312,7 +312,7 @@ statements:
     pin: {commit: 2712f32369a2e9871f354df208ceba87665ee4b3, sha: {en: 'h1:f01d25ce27c2fbef86d1e49754a237e6f761d369e9ffa0b68d0282c8658f393e', ru: null}}
     checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
 - id: s-mc-c12-readme
-  at: README.md
+  at: docs/AT_A_GLANCE.md
   kind: claim
   basis: missing
   grounds:
@@ -321,7 +321,7 @@ statements:
     pin: {commit: 2712f32369a2e9871f354df208ceba87665ee4b3, sha: {en: 'h1:aeb789f2faf1278f5af317516237b315c4553bf456bc81f83de896d861dedd0a', ru: null}}
     checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
 - id: s-mc-c07-readme
-  at: README.md
+  at: docs/AT_A_GLANCE.md
   kind: claim
   basis: missing
   grounds:
@@ -330,7 +330,7 @@ statements:
     pin: {commit: 2712f32369a2e9871f354df208ceba87665ee4b3, sha: {en: 'h1:4fd4a1e316f46e738e668dcd2b400ed21a631e2c56b78a7f4ea156bde143ea96', ru: null}}
     checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
 - id: s-rd-accreditation-dates
-  at: README.md
+  at: docs/AT_A_GLANCE.md
   kind: claim
   basis: missing
   grounds:
@@ -340,7 +340,7 @@ statements:
     checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
     note_en: 'Covers only: Tesla Business Program date 22 Aug 2025.'
 - id: s-rd-doe-inferred-read
-  at: README.md
+  at: docs/AT_A_GLANCE.md
   kind: claim
   basis: missing
   grounds:
@@ -358,7 +358,7 @@ statements:
     pin: {commit: 2712f32369a2e9871f354df208ceba87665ee4b3, sha: {en: 'h1:73a295eb4f77bb4ad6b76e47dafc61e036b324cf17aaaafd17919331a1dfe548', ru: null}}
     checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
 - id: s-rd-two-planned-preregs
-  at: README.md
+  at: docs/STATUS_TODAY.md
   kind: announcement
   basis: own
   grounds:
@@ -511,7 +511,7 @@ statements:
     checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
     note_en: 'Covers only: number KZ 2025/0914.1, not 399693.'
 - id: s-rd-valuation-no-customer
-  at: README.md
+  at: docs/VALUATION_SUMMARY.md
   kind: claim
   basis: missing
   grounds:
@@ -1885,7 +1885,7 @@ statements:
     checked: {by: 'agent:missing', at: 2026-12-24, verdict: proposed}
     note_en: 'Abstract of the article read 2026-12-24 (Crossref deposit): "a theoretical framework based on three-dimensional time", "a metric structure with three temporal and three spatial dimensions", "extending standard quantum mechanics and field theory". The words "from one dimension" are ours: standard theory has one time dimension.'
 - id: s-rd-kz-since-2017
-  at: README.md
+  at: docs/AT_A_GLANCE.md
   kind: claim
   basis: missing
   grounds:

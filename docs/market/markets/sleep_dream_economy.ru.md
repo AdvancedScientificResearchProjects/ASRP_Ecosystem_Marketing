@@ -1,6 +1,6 @@
 **[English](sleep_dream_economy.md) | Русский** <!-- nav:start -->
 
-[← Экосистема ASRP](../../../README.ru.md) · [Указатель документации](../../README.ru.md) · [Хаб анализа рынков](../../MARKET_ANALYSIS.ru.md) · [Направления экосистемы](../ECOSYSTEM_DIRECTIONS.ru.md) · **Экономика сна и осознанные сновидения**
+[Экосистема ASRP](../../../README.ru.md) → [Партнёрам и меценатам](../../sections/PARTNERS_AND_PATRONS.ru.md) → [Хаб анализа рынков](../../MARKET_ANALYSIS.ru.md) → [Направления экосистемы](../ECOSYSTEM_DIRECTIONS.ru.md) → **Экономика сна и осознанные сновидения**
 
 <div align="center">
 
@@ -314,5 +314,9 @@
 [← Назад: Арт-рынок](art_market.ru.md) · [Все направления экосистемы](../ECOSYSTEM_DIRECTIONS.ru.md) · [Дальше: Экономика велнеса, корпоративный велнес, нейрообратная связь →](wellness_corporate.ru.md)
 
 [↑ Наверх](#)
+
+**Последнее обновление:** 2026-12-30 · [EN](sleep_dream_economy.md) · [RU](sleep_dream_economy.ru.md)
+
+**Поддержать:** если эта работа для вас ценна — [asrp.tech/ru/patrons](https://asrp.tech/ru/patrons)
 
 <!-- nav-footer:end -->

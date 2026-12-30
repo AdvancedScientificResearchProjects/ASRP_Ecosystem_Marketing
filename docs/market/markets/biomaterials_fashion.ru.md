@@ -1,6 +1,6 @@
 **[English](biomaterials_fashion.md) | Русский** <!-- nav:start -->
 
-[← Экосистема ASRP](../../../README.ru.md) · [Указатель документации](../../README.ru.md) · [Хаб анализа рынков](../../MARKET_ANALYSIS.ru.md) · [Направления экосистемы](../ECOSYSTEM_DIRECTIONS.ru.md) · **Биоматериалы и мода**
+[Экосистема ASRP](../../../README.ru.md) → [Партнёрам и меценатам](../../sections/PARTNERS_AND_PATRONS.ru.md) → [Хаб анализа рынков](../../MARKET_ANALYSIS.ru.md) → [Направления экосистемы](../ECOSYSTEM_DIRECTIONS.ru.md) → **Биоматериалы и мода**
 
 <div align="center">
 
@@ -141,5 +141,9 @@
 [← Назад: NFT, токенизированные активы и выпуск токенов](tokens_nft_crypto.ru.md) · [Все направления экосистемы](../ECOSYSTEM_DIRECTIONS.ru.md) · [Дальше: Электронная коммерция и краудфандинг →](ecommerce_crowdfunding.ru.md)
 
 [↑ Наверх](#)
+
+**Последнее обновление:** 2026-12-30 · [EN](biomaterials_fashion.md) · [RU](biomaterials_fashion.ru.md)
+
+**Поддержать:** если эта работа для вас ценна — [asrp.tech/ru/patrons](https://asrp.tech/ru/patrons)
 
 <!-- nav-footer:end -->

@@ -1,6 +1,6 @@
 **[English](premium_chocolate.md) | Русский** <!-- nav:start -->
 
-[← Экосистема ASRP](../../../README.ru.md) · [Указатель документации](../../README.ru.md) · [Хаб анализа рынков](../../MARKET_ANALYSIS.ru.md) · [Направления экосистемы](../ECOSYSTEM_DIRECTIONS.ru.md) · **Премиальный шоколад и какао**
+[Экосистема ASRP](../../../README.ru.md) → [Партнёрам и меценатам](../../sections/PARTNERS_AND_PATRONS.ru.md) → [Хаб анализа рынков](../../MARKET_ANALYSIS.ru.md) → [Направления экосистемы](../ECOSYSTEM_DIRECTIONS.ru.md) → **Премиальный шоколад и какао**
 
 <div align="center">
 
@@ -203,5 +203,9 @@
 [← Назад: Электронная коммерция и краудфандинг](ecommerce_crowdfunding.ru.md) · [Все направления экосистемы](../ECOSYSTEM_DIRECTIONS.ru.md) · Дальше: нет →
 
 [↑ Наверх](#)
+
+**Последнее обновление:** 2026-12-30 · [EN](premium_chocolate.md) · [RU](premium_chocolate.ru.md)
+
+**Поддержать:** если эта работа для вас ценна — [asrp.tech/ru/patrons](https://asrp.tech/ru/patrons)
 
 <!-- nav-footer:end -->

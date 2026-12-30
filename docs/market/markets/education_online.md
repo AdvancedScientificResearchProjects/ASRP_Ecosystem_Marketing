@@ -1,6 +1,6 @@
 **English | [Русский](education_online.ru.md)** <!-- nav:start -->
 
-[← ASRP Ecosystem](../../../README.md) · [Documentation index](../../README.md) · [Market analysis hub](../../MARKET_ANALYSIS.md) · [Ecosystem directions](../ECOSYSTEM_DIRECTIONS.md) · **Online education**
+[ASRP ecosystem](../../../README.md) → [For partners and patrons](../../sections/PARTNERS_AND_PATRONS.md) → [Market analysis hub](../../MARKET_ANALYSIS.md) → [Ecosystem directions](../ECOSYSTEM_DIRECTIONS.md) → **Online education**
 
 <div align="center">
 
@@ -416,5 +416,9 @@ The sources that bear on the outlook mostly lean cautious. Smart Ranking reads t
 [← Previous: Personalised nutrition](personalized_nutrition.md) · [All ecosystem directions](../ECOSYSTEM_DIRECTIONS.md) · [Next: Scholarly publishing →](scholarly_publishing.md)
 
 [↑ Back to top](#)
+
+**Last updated:** 2026-12-30 · [EN](education_online.md) · [RU](education_online.ru.md)
+
+**Support:** if this work is valuable to you — [asrp.tech/en/patrons](https://asrp.tech/en/patrons)
 
 <!-- nav-footer:end -->

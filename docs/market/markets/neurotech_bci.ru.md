@@ -1,6 +1,6 @@
 **[English](neurotech_bci.md) | Русский** <!-- nav:start -->
 
-[← Экосистема ASRP](../../../README.ru.md) · [Указатель документации](../../README.ru.md) · [Хаб анализа рынков](../../MARKET_ANALYSIS.ru.md) · [Целевые вертикали](../VERTICALS.ru.md) · **Нейротехнологии, нейроинтерфейсы и биогибридные вычисления**
+[Экосистема ASRP](../../../README.ru.md) → [Партнёрам и меценатам](../../sections/PARTNERS_AND_PATRONS.ru.md) → [Хаб анализа рынков](../../MARKET_ANALYSIS.ru.md) → [Целевые вертикали](../VERTICALS.ru.md) → **Нейротехнологии, нейроинтерфейсы и биогибридные вычисления**
 
 <div align="center">
 
@@ -278,5 +278,9 @@
 [← Назад: Пробиотики](probiotics.ru.md) · [Все целевые вертикали](../VERTICALS.ru.md) · [Дальше: Функциональные напитки для ЖКТ →](gut_health_beverages.ru.md)
 
 [↑ Наверх](#)
+
+**Последнее обновление:** 2026-12-30 · [EN](neurotech_bci.md) · [RU](neurotech_bci.ru.md)
+
+**Поддержать:** если эта работа для вас ценна — [asrp.tech/ru/patrons](https://asrp.tech/ru/patrons)
 
 <!-- nav-footer:end -->

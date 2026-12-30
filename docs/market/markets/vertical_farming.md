@@ -1,6 +1,6 @@
 **English | [Русский](vertical_farming.ru.md)** <!-- nav:start -->
 
-[← ASRP Ecosystem](../../../README.md) · [Documentation index](../../README.md) · [Market analysis hub](../../MARKET_ANALYSIS.md) · [Target verticals](../VERTICALS.md) · **Vertical farming**
+[ASRP ecosystem](../../../README.md) → [For partners and patrons](../../sections/PARTNERS_AND_PATRONS.md) → [Market analysis hub](../../MARKET_ANALYSIS.md) → [Target verticals](../VERTICALS.md) → **Vertical farming**
 
 <div align="center">
 
@@ -128,5 +128,9 @@ The views divide on scale. A peer-reviewed back-of-envelope analysis argues that
 [← Previous: Agri-holdings: seeds, crop protection, biostimulants](agri_inputs.md) · [All target verticals](../VERTICALS.md) · [Next: Mushrooms and mycoprotein →](mushrooms_mycoprotein.md)
 
 [↑ Back to top](#)
+
+**Last updated:** 2026-12-30 · [EN](vertical_farming.md) · [RU](vertical_farming.ru.md)
+
+**Support:** if this work is valuable to you — [asrp.tech/en/patrons](https://asrp.tech/en/patrons)
 
 <!-- nav-footer:end -->

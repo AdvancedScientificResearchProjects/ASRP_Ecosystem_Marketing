@@ -8,7 +8,7 @@
 
 </div>
 
-> Statuses and figures on this page are as of 2026-Q2 unless a date is given, and are stated by the project; they have not been independently re-verified.
+> Statuses and figures on this page are as of 2026-Q2 unless a date is given, and are stated by the project; they have not been independently re-verified. Lines dated 29 December 2026 were updated on that day; undated lines still describe Q2 2026. The current map is the [Money wheel](../docs/MONEY_WHEEL.md).
 
 > One-page money map. How ASRP earns, where the channels are, where Kazakhstan ТОО sits.
 > Source of truth: [Paths to Money — research](../docs/PATHS_TO_MONEY_RESEARCH.md) + [Paths to Money — products](../docs/PATHS_TO_MONEY_PRODUCTS.md) + [Funding Sources](../docs/FUNDING.md) + [Legal Entities](../docs/LEGAL_ENTITIES.md).
@@ -28,29 +28,33 @@ ASRP operates as a multi-jurisdiction group.
 | # | Stream | Status | Mechanism / scale |
 |---|---|---|---|
 | 1 | 💝 Patrons | ✅ active | 7 tiers · lead $100k (Alexander Ovsyannikov) · cumulative ≈$165k as listed on asrp.tech (self-reported by the project; the public list re-adds to $164.1k) |
-| 2 | 📰 Ads & affiliate | ✅ active (stated) | ASRP.media CPM/CPC + Amazon affiliate via banner placements; <!-- claim:tr-affiliate-sale -->**one neurointerface affiliate sale** through an ASRP.media banner<!-- /claim:tr-affiliate-sale --> (owner-reported, amount not published) |
+| 2 | 📰 Ads & affiliate | 🔄 in development | Q2 2026 plan: ASRP.media CPM/CPC + Amazon affiliate via banner placements; no advertiser, ad rate or banner revenue is on record (29 December 2026); <!-- claim:tr-affiliate-sale -->**one neurointerface affiliate sale** through an ASRP.media banner<!-- /claim:tr-affiliate-sale --> (owner-reported, amount not published) |
 | 3 | 💎 Direct sales | 🟡 orders, shipment pending | 10 DAAT crystals at $3,500 list under contracts/prepayments (≤$35k of the $38,240 stated product sales), not yet shipped — owner-reported, not verified; <!-- claim:tr-daat-bank-pilot -->DAAT crystals (premium tier) to bank top-management cohort + Forbes-list individual wearers<!-- /claim:tr-daat-bank-pilot --> (founder-disclosed; institution and names not disclosed) |
 | 4 | 💼 Investors (non-equity) | ℹ️ information only | Co-operation models without share transfer — `asrp.tech/ru/investors` |
-| 5 | 🚀 Crowdfunding | 🟡 planned | Kickstarter-class campaign on Inspira-X; donate link live at `asrp.tech/ru/donate/asrp` |
-| 6 | 🏛️ Government contracts | 🎯 target | DoD primes (Boeing-class), VA (Gulf War Syndrome), DARPA-class R&D (BAA proposal-portal account; no award), <!-- claim:tr-nci-relevance -->NCI SBIR FY26 ready for re-submission<!-- /claim:tr-nci-relevance --> |
+| 5 | 🚀 Crowdfunding | 🟡 planned | DAAT crystal on 12 January 2027, Inspira-X on 13 April 2027 ([Goods and crowdfunding](../docs/GOODS_AND_CROWDFUNDING.md)); Kickstarter-class campaigns; donate link live at `asrp.tech/ru/donate/asrp` |
+| 6 | 🏛️ Government contracts | 🎯 target | DoD primes (Boeing-class), VA (Gulf War Syndrome), DARPA-class R&D (BAA proposal-portal account; no award), <!-- claim:tr-nci-relevance -->NCI SBIR FY26 ready for re-submission<!-- /claim:tr-nci-relevance --> (as of Q2 2026; not updated since) |
 | 7 | 📜 Research grants | 🔄 pipeline (none awarded) | UA/MD post-conflict soil-restoration grants (targets); foundation outbound (MJFF for neurodegenerative, cultured-meat foundations) |
-| 8 | 💼 B2B licensing *(emerging)* | 🔄 pipeline | Talks, no agreement: Cortical Labs (blood plasma) Q2 2026, owner-reported; long-tail to neurointerface vendors, premium fashion brands, agri-holdings |
+| 8 | 💼 B2B licensing *(emerging)* | 🔄 pipeline | Talks, no agreement: Cortical Labs (blood plasma) as of Q2 2026, not updated since, owner-reported; long-tail to neurointerface vendors, premium fashion brands, agri-holdings |
+
+Outside these 8 streams (29 December 2026): contract engineering for outside clients, USD 41,666.67 (client A) and EUR 21,000 (client B) by signed documents, not bank-confirmed; see [Contract engineering](../docs/CONTRACT_ENGINEERING.md).
 
 ## 3. Per-project revenue route
+
+The marks at the end of the lines are the Q2 2026 ones. On 29 December 2026 ASRP.drift, ASRP.dance, ASRP.fashion, the Global Mental System and ASRP.exchange are planned, ASRP.art is built, and GFS and ASRPshop are in development.
 
 - 🛸 **UAP Reverse Engineering** — DoD primes + DARPA + DoE + VA pay for reverse-engineering subcontracts via LinkedIn + open-repo timing · target ~$2M/yr entry R&D · 🎯 target
 - 🩸 **Blood Plasma / Hyperbolic Biomed** — biocomputing (Cortical Labs Q2 2026) + medcentres + pharma license hyperbolic-field plasma protocols via the LinkedIn engagement playbook · 🔄 talks with one company, no agreement
 - 🌱 **Agricultural Study** — UA/MD post-conflict soil-restoration grants + agri-holdings pay for hyperbolic-field germination/yield protocols via grant proposals → pilots → royalty · 🔄 pipeline
 - 🌐 **GFS — Global Forecasting System**<!-- /claim:s-flow-gfs-name --> — governments + private desks + B2C bettors pay for forecasts via B2G direct + B2B API + ASRP.exchange UI · 🟡 active-dev
-- 🎨 **ASRP.art** — artists → galleries → collectors → auction houses pay for SPR scoring; bottom-up to top-tier auction houses (Phase-4 targets, names withheld pre-contact) · 🟡 active-dev
+- 🎨 **ASRP.art** — artists → galleries → collectors → auction houses buy works with a passport and an assessment certificate, 20% to the platform ([ASRP.art](../docs/PRODUCT_ART.md)); Q2 2026 plan: paid SPR scoring, bottom-up to top-tier auction houses (Phase-4 targets, names withheld pre-contact) · 🟡 active-dev
 - 🧠 **ASRP.drift (PlayOne)** — clinical research + sports science + defense augmentation pay for resonant neurointegration via institutional partnerships post-validation · 🟡 active-dev
-- 📰 **ASRP.media** — advertisers + Amazon affiliates pay via CPM/CPC banners + deep-links; one neurointerface affiliate sale (owner-reported) · ✅ active (stated)
-- 🎓 **Arcanum12th** — B2C learners pay $9–499 courses + $5–50/mo subs + $29–99 certs; 30–70% rev-share with authors · 🟡 active-dev
+- 📰 **ASRP.media** — advertisers + Amazon affiliates pay via CPM/CPC banners + deep-links; one neurointerface affiliate sale (owner-reported) · 🔄 in development, no advertiser on record ([ASRP.media](../docs/PRODUCT_MEDIA.md))
+- 🎓 **Arcanum12th** — B2C learners pay USD 1,480–9,990 per course, 14 on sale, 80% to the author (29 December 2026, [School](../docs/SCHOOL.md)); the Q2 2026 plan listed $9–499 courses + $5–50/mo subs + $29–99 certs and a 30–70% author share · ✅ on sale
 - 💃 **ASRP.dance** — neuro/rehab clinics + high-perf sports + wellness studios + cog-neuro labs pay for movement-cortex protocols via institutional pilots → whitelabel + Arcanum12th cert · 🟡 active-dev
 - 👗 **ASRP.fashion** — premium fashion + wellness retail + medical textiles + space/defense R&D pay for living biocompatible textiles via designer pilots → bio-fabric licensing · 🟡 active-dev
-- 💎 **DAAT Crystals** — premium B2C + B2B corporate-wellness pay for crystal+Inspira-X+neurointerface+ASRP.drift stack via asrp.tech / ASRPshop / Arcanum12th community · 🟡 orders/prepayments, shipment pending (owner-reported, not verified)
-- 🧘 **Global Mental System / Banchenko-Market** — end-users + content platforms + GMS-program enterprises pay tx fees on Kapusta.money + exchange commissions + Arcanum12th cert fees + premium subs · 🟡 active-dev
-- 🔁 **ASRP.exchange / ASRP Market** — bettors + Mental-Object holders + governments pay forecast/stake fees + listing/cert + B2G subscriptions; settled in Kapusta.money · 🟡 active-dev
+- 💎 **DAAT Crystals** — buyers pay USD 3,500 for a numbered crystal, no cognitive or health effect claimed; the crystal+Inspira-X+neurointerface+ASRP.drift stack is a research plan · crowdfunding, then asrp.tech / ASRPshop / Arcanum12th community · 🟡 orders/prepayments, shipment pending (owner-reported, not verified)
+- 🧘 **Global Mental System / Banchenko-Market** — end-users + content platforms + GMS-program enterprises are to pay exchange commissions + Arcanum12th cert fees + premium subs; tx fees on Kapusta.money are long-term vision, Kapusta today is an internal user balance and no token has been issued · 🟡 active-dev
+- 🔁 **ASRP.exchange / ASRP Market** — bettors + Mental-Object holders + governments pay forecast/stake fees + listing/cert + B2G subscriptions; settlement in Kapusta.money is long-term vision · 🟡 active-dev
 - 🛒 **ASRPshop** — premium B2C buyers pay direct for DAAT crystals + ASRP.fashion items via own storefront · 🟠 planned
 - 🚀 **Inspira-X crowdfunding** — backers pre-pay for the dual-channel pneumograph+ECG via Kickstarter-class campaign · 🟡 in preparation
 - 🫁 **Inspira-X (product)** — backers + B2C wellness + B2B clinics pay for the biofeedback device + DAAT-stack component via crowdfunding launch + direct sales · 🟡 active-dev
@@ -65,7 +69,7 @@ ASRP operates as a multi-jurisdiction group.
 | <!-- claim:s-flow-pat-inspira -->**pat-inspira** — KZ 2025/0914.1 Inspira-X<!-- /claim:s-flow-pat-inspira --> | Inspira-X biofeedback device · DAAT-stack component | Crowdfunding · Direct sales · B2B licensing |
 | <!-- claim:s-flow-pat-drift -->**pat-drift** — KZ 2026/0347.1 (incoming no. 413554) ASRP.drift Neurointegration<!-- /claim:s-flow-pat-drift --> | ASRP.drift PlayOne · DAAT-stack AI layer | Defense / clinical / sports R&D contracts · DAAT bundle |
 | **pat-gfs** — Global Forecasting System | GFS product + Kapusta rating substrate | B2G forecasts · B2B terminal API · B2C ASRP.exchange |
-| **pat-gms** — Global Mental System | ASRP.exchange / Banchenko-Market umbrella | Tx fees on Kapusta + exchange commissions + cert fees |
+| **pat-gms** — Global Mental System | ASRP.exchange / Banchenko-Market umbrella | Exchange commissions + cert fees; tx fees on Kapusta are a concept |
 | **pat-banchenko-tech** — combined methods | Arcanum12th_BOT (dream sync, mnemonic sync, GFS, market) | Arcanum12th courses + GFS + ASRP.exchange |
 | <!-- claim:s-flow-pat-biophoton -->**pat-biophoton** — KZ 2025/1097.1 Biophotonic Neurodiagnostic<!-- /claim:s-flow-pat-biophoton --> | Inspira-X neurodiagnostic complement | Future B2B licensing (clinical) |
 | <!-- claim:s-flow-pat-art -->**pat-art** — KZ 2025/0592.1 ASRP.art (PCT withdrawn)<!-- /claim:s-flow-pat-art --> | SPR — auction-house / gallery integration | Paid SPR certification + gallery / auction-house partnerships |
@@ -77,14 +81,14 @@ The cross-promotion model has **one owner-reported example** (not verified; amou
 
 ## 6. Cumulative funding + 12-month targets
 
-| Line | Today | Next 12 months |
+| Line | As of Q2 2026 | Next 12 months (Q2 2026 plan) |
 |---|---|---|
 | Patrons | ≈$165k cumulative (7 tiers · 22+ named contributors) | Maintain inflow; new lead-tier conversion |
 | Direct sales | 🟡 DAAT orders/prepayments, shipment pending (owner-reported, not verified) | ASRPshop launch · scale crystal production |
-| Affiliate | ✅ One sale (owner-reported) | Scale via Pinterest US-traffic engine + AI-SEO citations |
+| Affiliate | One sale (owner-reported, not verified) | Scale via Pinterest US-traffic engine + AI-SEO citations |
 | B2B licensing | Cortical Labs Q2 2026 talks, no agreement | First licensing revenue |
 | Government | DARPA BAA proposal-portal account (no award) · NCI SBIR re-submission ready | First BAA / VA submission cycle |
-| Crowdfunding | Donate link live | Inspira-X Kickstarter campaign launch |
+| Crowdfunding | Donate link live | DAAT crystal campaign on 12 January 2027, Inspira-X on 13 April 2027 (dates as of 29 December 2026) |
 | Grants | UA/MD agri pipeline · foundation outbound | First confirmed agri-grant or foundation contract |
 
 > Numbers without explicit anchors are deliberately omitted — Denis updates the right column when hard targets are signed.

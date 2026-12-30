@@ -1,0 +1,153 @@
+**English | [Русский](CHAINS.ru.md)**
+
+[ASRP ecosystem](../README.md) → [How ASRP earns](sections/HOW_ASRP_EARNS.md) → **What already works together: documented chains**
+
+<!-- section-nav:start -->
+In this section: [Ways to earn](MONEY_WHEEL.md) · [Eight contours](PRODUCT_LINES.md) · **What already works together** · [Money from products](PATHS_TO_MONEY_PRODUCTS.md) · [Money from research](PATHS_TO_MONEY_RESEARCH.md) · [Founder's specification](MONEY_ENGINE_TZ.md)
+
+<!-- section-nav:end -->
+
+<div align="center">
+
+# ASRP Ecosystem — What already works together: documented chains
+
+</div>
+
+> Statuses and figures on this page are as of 29 December 2026. The only amounts here are published prices; that courses have been sold is owner-stated, not verified.
+
+---
+
+Some links between the projects already work, and there are records of it: a paper came out, the media wrote about the subject, articles pointed readers to the bot, and a course went on sale. This page follows seven such chains step by step and says what each one still needs. Where the chains are meant to lead, once every link is in place, is drawn as eight contours in [From a course to a product and a role](PRODUCT_LINES.md).
+
+## How to read the chains
+
+Most steps end with a fact id, such as `gfs.idea-first-text-2024-10-06`. Each id can be looked up in ASRP's open memory, [ASRP_All_Memory](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory), where the fact is stored with its source, date and status. The card is at `docs/facts/<neuron>.md#<id>`, where the neuron is the part of the id before the first dot.
+
+A chain shows the order of events and a shared subject. It does not prove that one step caused the next, or that a study's idea is correct.
+
+## A. Dreams: from a paper to a course
+
+This is the strongest chain: it runs from research all the way to a point of sale.
+
+1. **March 2023, paper.** An article on inducing lucid dreams is published in the outside journal Brain and Nerves. The publisher's page gives 24 March 2023; the Crossref record gives the year 2022. (fact: `pub-lucid-dreaming-induction.published-2023`)
+2. **2023, media.** ASRP.media publishes twenty pieces on lucid dreams: ten interviews, seven of them with outside researchers, and ten short explainers. (fact: `asrp-media-2023-lucid-wave.composition`)
+3. **2023, bot.** Articles on the dream research lead readers to the school's Arcanum12th bot. (fact: `arcanum12th-bot.media-chain`)
+4. **December 2026, course.** The Lucid Dreams course is on sale on the school site: 10 modules, USD 3,740 (published price). The catalogue describes it as practice, tradition and the author's approach, not a scientifically confirmed method, and not as medical advice. (fact: `lucid-dreams.public-catalog-entry-2026-12-21`)
+
+Courses have already been sold through the ecosystem payment (owner-stated, not verified).
+
+**Left to do:** record which sales came along this path, and return the platform's share to research.
+
+## B. The dream economy: from an idea to a forecasting system
+
+Here five papers in two years take one idea from a dream diary to the design of a whole network. The first of them, the 2023 paper on lucid dreams, opens chain A.
+
+1. **January 2022, press.** The earliest texts found in the press archive on funding lucid-dream research, and on a related NFT token. (fact: `banchenko-market.first-appearance`)
+2. **August 2023, paper.** The "Banchenko Market" article in the Moscow Economic Journal proposes an NFT-based way to fund research. (fact: `pub-banchenko-market.published-2023-08`)
+3. **January 2024, paper.** A study of dream synchronisation is published: eight people, 366 dreams, a shared viewing and a diary. Some shared images became more frequent, lucid dreams did not. There was no comparison group. (facts: `pub-dream-synchronisation.submit-accept-publish-2024`, `pub-dream-synchronisation.lucid-dreams-did-not-rise`)
+4. **June 2024, press.** AiF Samara publishes an interview with Denis Banchenko on the "economy of dreams". (fact: `press-2024-06-10-economy-of-dreams.what`)
+5. **July 2024, paper.** The forecasting paper on the "Banchenko-Technology" describes how dream diaries are compared with news and stock prices. It cites the three earlier works. It found no statistically significant result, so it describes a method, not a proven forecast. (facts: `pub-forecasting-banchenko-technology.submit-accept-publish-2024`, `pub-forecasting-banchenko-technology.regression-tables-values`)
+6. **October 2024, media.** The idea of forecasting from dreams is voiced in an ASRP.media interview, about a year before the patent application for the Global Forecasting System (GFS). It is a statement of the idea, not a validated result. (fact: `gfs.idea-first-text-2024-10-06`)
+
+7. **January 2025, paper.** The GMS/GFS paper joins it all in one design: the [Global Mental System](PRODUCT_GMS.md) is the network of people and their states of mind, and GFS is one part of it. The design is not deployed. (fact: `pub-gms-gfs-whitepaper.published-2025-01`)
+8. **November 2025, patent application.** The researchers file an application for GFS. No patent is granted. (fact: `gfs.idea-first-text-2024-10-06`)
+
+**Left to do:** connect the bot to the GMS database, finish the forecast flow and put a product on sale. What is already built is described on the [GFS page](PRODUCT_GFS.md).
+
+## C. The hyperbolic field: from an interview to a journal article
+
+1. **12 March 2025, media.** In an ASRP.media interview, Dmitry Pavlov speaks about hyperbolic fields and says that the theory he and his colleagues are developing is not yet fully created. (fact: `asrp-media.hyperbolic-fields-2025-03-12`)
+2. **January–February 2026, blood plasma pilot.** Data are collected from 7 participants: 101 photographs. (fact: `hyperbolic-blood-plasma.data-collection-2026-01-24`)
+3. **April–June 2026, yeast pilot.** The experiment is carried out in April in ASRP's own laboratory in Moldova by founder Valeria Ovseannicova (owner-stated, not verified). In June cell density is analysed. The study calls its results preliminary and the effect not yet reproducible. (fact: `hyperbolic-saccharomyces.current-status`)
+4. **Plants.** The separate plants study is documented only as a plan. (fact: `hyperbolic-plants.current-status`)
+5. **19 July 2026, article.** ASRP.science, ASRP's own imprint, publishes a combined report, DOI 10.66082/asrp-2026-003. (fact: `pub-chrono-regulatory.published-2026-07-19`) Its authors write: "This is not proof but a signal requiring an expanded sample". (fact: `pub-chrono-regulatory.self-verdict-not-proof`)
+6. **The product.** The [DAAT crystal](PRODUCT_DAAT_CRYSTAL.md) is in development. The website announces it as a concept, and it is not a verified product. A price is published and a first campaign is being prepared (see [Goods and crowdfunding](GOODS_AND_CROWDFUNDING.md)). (fact: `daat-crystal.definition`)
+
+The results are preliminary and have not been independently replicated.
+
+**Left to do:** retell the article in the media in plain language, and deliver the first crystals.
+
+## D. UAP: from texts to a study and a course
+
+UAP stands for unidentified anomalous phenomena. The subject is older in ASRP than the study itself.
+
+1. **June 2021, school texts.** The founder's series "How I found my way home" comes out in 11 parts: messages to the stars, official UFO records, the author's own observations. (facts: `way-home-series.publication`, `way-home-series.parts-overview`)
+2. **10 August 2025, media.** ASRP.media publishes a long interview with ASRP's founder on attention, UAP and art. (fact: `asrp-media-banchenko-uap-interview-2025.what`)
+3. **9 December 2025, media.** An interview on superheavy elements with an unnamed representative of the nuclear research institute in Dubna. The editors say it was recorded in 2021. (fact: `asrp-media-dubna-interview-2025.what`)
+4. **2026, study.** An open study in 11 tracks, as counted in November 2026: one is ASRP's own small experiment, ten collect and analyse public material. (fact: `uap-reverse-engineering.tracks-eleven`)
+5. **December 2026, course.** The UAP Reverse Engineering course is in development and not on sale. The catalogue treats claims about UAP technology as hypotheses, not established facts. (fact: `uap-reverse-engineering.course-in-development-2026-12-21`)
+
+**Left to do:** publish a journal article and launch the course. After that the plan leads from accredited engineers to tenders ([contour 5](PRODUCT_LINES.md#contour-5-from-the-uap-study-to-engineers)).
+
+## E. Inspira-X: from a pilot to a device
+
+[Inspira-X](PRODUCT_INSPIRA_X.md) is a two-belt breathing trainer. It is a wellness trainer, not a medical device.
+
+1. **Pilot.** Four weeks, 77 participants, measurements before and after. The article describes neither a comparison group nor a statistical test. (fact: `pub-inspira-x-validation.c18-design`)
+2. **Article 001 in ASRP.science**, DOI 10.66082/asrp-2026-001. Its header is dated 13 September 2025; the journal's own record is dated 11 April 2026. (fact: `asrp-science.header-date-2025-09-13`)
+3. **September 2025, patent application.** An application is filed in Kazakhstan and passes formal examination in December 2025. It is an application, not a granted patent. (fact: `inspira-x.kz-2025-0914-1-filing-open`)
+4. **Product.** The device is in development. (fact: `inspira-x.current-status`) A working unit exists, and a crowdfunding campaign is planned for 13 April 2027.
+
+**Left to do:** a media story, links from the breathing and lucid dreams courses, and the first sale.
+
+## F. Crystals: one line since 2020
+
+The crystal in the 2020 lecture and the [DAAT crystal](PRODUCT_DAAT_CRYSTAL.md) of 2026 are the same project, developed over six years (owner-stated, 29 December 2026).
+
+1. **October 2020, school.** A school lecture describes a grown crystal called DAAT Ver. 2.0. (fact: `artifacts.daat-ver-2-origin-story`)
+2. **2020, first buyers.** The same [lecture](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents) refers to two auctions, "DAAT or Artificial Sephira" and "Crystal DAAT Ver. 2.0", held among students and graduates of the courses. No amounts are recorded. From the start the student and the buyer were the same person.
+3. **September 2025 and January 2026, texts.** An article on crystals and chakras and a two-part hypothesis text appear; the DAAT crystal study lists both. The catalogue describes them as hypothesis essays without data. (fact: `hyperbolic-daat-crystal.first-appearance-crystal-chakras`)
+4. **December 2026, study.** The Research Hub lists the DAAT crystal study as not yet published, with no results claimed. (fact: `hyperbolic-daat-crystal.current-status`)
+
+5. **December 2026, crystal.** The owner reports contracts or prepayments for 10 numbered crystals; shipment is pending (owner-stated, not verified). (fact: `direct-sales-daat.stated-10-units-prepaid`)
+
+**Left to do:** publish the study's protocol and first results, launch the campaign on 12 January 2027, and open the way back: a course discount for the buyer and the role of [certified operator](ROLES.md#certified-operator).
+
+## G. Tarot: from a book to a course and a name on a chocolate bar
+
+The oldest subject of the school. It starts with a book and today reaches a course, goods and the future exchange.
+
+1. **2018, book and copyright.** Denis Banchenko's short course on Tarot for beginners comes out as a book, and its text is registered with the US Copyright Office on 23 October 2018. (facts: `banchenko-tarot-book-2018.kartaslov-usage-examples`, `banchenko-tarot-copyright.registration`) ASRP holds the copyright in both the book and the course (owner-stated, not verified).
+2. **2020, school.** A free text describes the spread of the 6th Major Arcanum. The [school's texts](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents) of that time point to the book. (fact: `sixth-channel-tarot-spread-article-2020.what-it-is`)
+3. **May 2026, article.** Article 002 in ASRP.science, DOI 10.66082/asrp-2026-002, has a section on the Arcana, marked as speculative. It is a theoretical article and reports no experiment. (facts: `pub-reincarnation.published-2026-05-17`, `pub-reincarnation.tarot-section-no-predictive-claim`)
+4. **December 2026, course.** "Tarot: Semiotics and Hermeneutics" is on sale: 6 modules, USD 1,480 (published price). (fact: `tarot.public-catalog-entry-2026-12-21`) Those who pass are accredited and receive a diploma, and can go on to Extrasensory Perception, where modules 6 and 8 build on Tarot.
+5. **2027 and later, goods and readings.** Study cards are ready and planned for June 2027. A full deck of the school's own and a category for Tarot readings on [ASRP.exchange](PRODUCT_EXCHANGE.md) are planned.
+
+**A side thread: how the channels got their numbers.** Article 002 describes the channels of the Tree of Life. ASRP took the numbers 17, 19 and 21 from there for the channels of its field emitter, and channel 19 gave its name to the "Channel 19" chocolate (owner-stated). The channel numbers (17, 19, 21 and the others) are taken from the Tarot arcana: a number is a name, not a frequency and not a measured value. It is not a physical claim.
+
+**Left to do:** launch the cards, number the diplomas, and define what a reading is as an item on the exchange. The full road is in [From a course to a product and a role](PRODUCT_LINES.md#tarot-book-course-diploma-cards-exchange).
+
+## The next link: from the journal to the media
+
+One link is next in line for all the chains that pass through the journal: from the journal to the media. The technical side is ready, because "related materials" links between the two are built. None of the three ASRP.science articles has been retold by ASRP.media yet, so what is needed is the stories themselves.
+
+This is the first task for the newsroom of agents: agents draft a plain-language story with all the article's caveats, and people check and publish it. Such stories would move chains C and E forward right away.
+
+## Summary
+
+| Chain | Steps documented | Next step |
+|---|---|---|
+| **A. Dreams** | paper → media → bot → course on sale | Sales recorded by path and a share back to research |
+| **B. Dream economy** | press → four papers, 2023–2025 → design of [GMS](PRODUCT_GMS.md) and GFS → patent application | The GMS database, the forecast flow, a product on sale |
+| **C. Hyperbolic field** | interview → pilots → article 003 → DAAT crystal in development | A media story; delivery of crystals |
+| **D. UAP** | texts of 2021 → interviews → study → course in development | A journal article; course launch |
+| **E. [Inspira-X](PRODUCT_INSPIRA_X.md)** | pilot → article 001 → patent application → product in development | A media story; course links; first sale |
+| **F. Crystals** | school lecture and auctions of 2020 → hypothesis texts → study → reported orders | Protocol and first results; the campaign |
+| **G. Tarot** | book of 2018 → school texts → article 002 → course on sale | Cards in June 2027; numbered diplomas |
+
+More on the points of sale: [Arcanum12th school](SCHOOL.md) and [Goods and crowdfunding](GOODS_AND_CROWDFUNDING.md). How the facts are kept: [The knowledge layer and GEO](KNOWLEDGE_LAYER.md).
+
+<!-- page-nav:start -->
+<!-- generated by tools/build_nav.py from docs/data/site_map.json; do not edit by hand -->
+
+---
+
+[← From a course to a product and a role](PRODUCT_LINES.md) · [How ASRP earns](sections/HOW_ASRP_EARNS.md) · [Paths to money: products →](PATHS_TO_MONEY_PRODUCTS.md)
+
+[↑ Main page](../README.md) · [ASRP in five minutes](ASRP_IN_FIVE_MINUTES.md) · [All pages](README.md)
+
+**Last updated:** 2026-12-30 · [↑ Back to top](#asrp-ecosystem--what-already-works-together-documented-chains) · [EN](CHAINS.md) · [RU](CHAINS.ru.md)
+
+**Support:** if this work is valuable to you — [asrp.tech/en/patrons](https://asrp.tech/en/patrons)
+
+<!-- page-nav:end -->

@@ -19,11 +19,11 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: README.md:40
+    locator: docs/AT_A_GLANCE.md:17
     quote: ASRP is an early-stage private research group
     relation: supports
   - source: self
-    locator: README.md:42
+    locator: docs/AT_A_GLANCE.md:18
     quote: Its research lines are unconventional
     relation: supports
   independence:
@@ -66,13 +66,13 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: README.md:45
+    locator: docs/AT_A_GLANCE.md:22
     quote: 4 public services online, 12 components listed as in active development, 3
     relation: supports
   - source: self
-    locator: README.md:46
-    quote: 'planned, and 7 research studies: 4 with open repositories on GitHub, 1 in a private repository, 2 at the'
-    relation: supports
+    locator: docs/AT_A_GLANCE.md:24
+    quote: 14 studies in 8 families, 5 of them with a public repository
+    relation: undermines
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -132,11 +132,11 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: README.md:48
-    quote: 'Checked on 17 November 2026: 4 public study repositories and 7 public'
-    relation: supports
+    locator: docs/AT_A_GLANCE.md:26
+    quote: 'Checked on 21 December 2026: 5 public study repositories and 7 public'
+    relation: qualifies
   - source: self
-    locator: README.md:210
+    locator: docs/AT_A_GLANCE.md:80
     quote: Open study repositories
     relation: supports
   independence:
@@ -196,13 +196,13 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: README.md:212
+    locator: docs/AT_A_GLANCE.md:82
     quote: 8 canonical publications
     relation: supports
   - source: self
-    locator: README.md:50
-    quote: listed on ResearchGate (7 journal articles, 1 technical report)
-    relation: supports
+    locator: docs/AT_A_GLANCE.md:82
+    quote: '8 rows in the list: 6 journal articles, 1 article self-published by ASRP Science, 1 technical report'
+    relation: qualifies
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -254,13 +254,13 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: README.md:211
-    quote: 6 Kazpatent applications + 1 PCT, 1 US copyright (TXu002116250)
+    locator: docs/AT_A_GLANCE.md:81
+    quote: 7 patent applications in 6 families (6 national with Kazpatent, none granted
     relation: supports
   - source: self
-    locator: README.md:50
-    quote: 6 Kazpatent applications + 1 PCT + 1 US
-    relation: supports
+    locator: docs/AT_A_GLANCE.md:81
+    quote: 3 US copyright registrations, works, not patents
+    relation: undermines
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -320,9 +320,9 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: README.md:53
-    quote: No audited revenue, no signed customers, no clinical or regulatory
-    relation: supports
+    locator: docs/AT_A_GLANCE.md:32
+    quote: no R&D licence and no state contract is signed
+    relation: qualifies
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -362,8 +362,8 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: README.md:54
-    quote: First product sales are owner-stated, not independently verified
+    locator: docs/AT_A_GLANCE.md:35
+    quote: validation is owner-reported, not verified
     relation: supports
   independence:
     independent_sources: 0
@@ -404,11 +404,11 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: README.md:216
+    locator: docs/AT_A_GLANCE.md:86
     quote: DARPA BAA proposal-portal access (16 Sep 2025), Tesla Business Program registration (22 Aug 2025)
     relation: supports
   - source: self
-    locator: README.md:57
+    locator: docs/AT_A_GLANCE.md:41
     quote: item is portal access, not an award
     relation: supports
   independence:
@@ -457,11 +457,11 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: README.md:217
+    locator: docs/AT_A_GLANCE.md:87
     quote: 'External contacts: talks with Cortical Labs'
     relation: supports
   - source: self
-    locator: README.md:57
+    locator: docs/AT_A_GLANCE.md:40
     quote: Outreach targets are targets, contacts are contacts
     relation: supports
   independence:
@@ -508,7 +508,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: README.md:214
+    locator: docs/AT_A_GLANCE.md:84
     quote: Interactive graph, 147 entities
     relation: supports
   independence:
@@ -564,7 +564,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: README.md:218
+    locator: docs/AT_A_GLANCE.md:88
     quote: Channel reach, e.g. TikTok `@asrp.tech` 6 014 followers
     relation: supports
   independence:
@@ -619,12 +619,12 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: README.md:77
-    quote: Solid
-    relation: supports
+    locator: docs/AT_A_GLANCE.md:67
+    quote: 'Solid arrows already run: a study becomes a publication'
+    relation: qualifies
   - source: self
-    locator: README.md:78
-    quote: 'arrows are flows that already run: the bot and pilot courses feed research'
+    locator: docs/AT_A_GLANCE.md:70
+    quote: 'Dotted arrows are the plan: the platform''s share returning to research closes the commercial loop'
     relation: supports
   independence:
     independent_sources: 0
@@ -665,7 +665,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: README.md:206
+    locator: docs/AT_A_GLANCE.md:76
     quote: VERIFIED** = checked by an automated request on 17 November 2026
     relation: supports
   independence:
@@ -707,15 +707,15 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: README.md:214
+    locator: docs/AT_A_GLANCE.md:84
     quote: VERIFIED** by counting the data file
     relation: supports
   - source: self
-    locator: README.md:206
+    locator: docs/AT_A_GLANCE.md:76
     quote: VERIFIED** = checked by an automated request on 17 November 2026
     relation: undermines
   - source: self
-    locator: docs/ECOSYSTEM.md:154
+    locator: docs/ECOSYSTEM.md:194
     quote: VERIFIED** = confirmed by an automated request or by a file in this repository
     relation: undermines
   independence:
@@ -758,12 +758,12 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: README.md:1001
+    locator: docs/AT_A_GLANCE.md:92
     quote: which in places is stronger than the evidence shown
     relation: supports
   - source: self
-    locator: README.md:999
-    quote: are working hypotheses, and this page makes no regulatory or clinical-efficacy claim
+    locator: docs/AT_A_GLANCE.md:34
+    quote: no clinical or regulatory claims
     relation: supports
   independence:
     independent_sources: 0

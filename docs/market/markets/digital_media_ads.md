@@ -1,6 +1,6 @@
 **English | [Русский](digital_media_ads.ru.md)** <!-- nav:start -->
 
-[← ASRP Ecosystem](../../../README.md) · [Documentation index](../../README.md) · [Market analysis hub](../../MARKET_ANALYSIS.md) · [Ecosystem directions](../ECOSYSTEM_DIRECTIONS.md) · **Digital media and advertising**
+[ASRP ecosystem](../../../README.md) → [For partners and patrons](../../sections/PARTNERS_AND_PATRONS.md) → [Market analysis hub](../../MARKET_ANALYSIS.md) → [Ecosystem directions](../ECOSYSTEM_DIRECTIONS.md) → **Digital media and advertising**
 
 <div align="center">
 
@@ -218,5 +218,9 @@ Views are mostly favourable on platforms and mixed on Russia. YouTube's statemen
 [← Previous: Scholarly publishing](scholarly_publishing.md) · [All ecosystem directions](../ECOSYSTEM_DIRECTIONS.md) · [Next: Forecasting and prediction markets →](forecasting_prediction.md)
 
 [↑ Back to top](#)
+
+**Last updated:** 2026-12-30 · [EN](digital_media_ads.md) · [RU](digital_media_ads.ru.md)
+
+**Support:** if this work is valuable to you — [asrp.tech/en/patrons](https://asrp.tech/en/patrons)
 
 <!-- nav-footer:end -->

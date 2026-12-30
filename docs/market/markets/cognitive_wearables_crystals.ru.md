@@ -1,6 +1,6 @@
 **[English](cognitive_wearables_crystals.md) | Русский** <!-- nav:start -->
 
-[← Экосистема ASRP](../../../README.ru.md) · [Указатель документации](../../README.ru.md) · [Хаб анализа рынков](../../MARKET_ANALYSIS.ru.md) · [Направления экосистемы](../ECOSYSTEM_DIRECTIONS.ru.md) · **Велнес-носимые устройства и кристаллы**
+[Экосистема ASRP](../../../README.ru.md) → [Партнёрам и меценатам](../../sections/PARTNERS_AND_PATRONS.ru.md) → [Хаб анализа рынков](../../MARKET_ANALYSIS.ru.md) → [Направления экосистемы](../ECOSYSTEM_DIRECTIONS.ru.md) → **Велнес-носимые устройства и кристаллы**
 
 <div align="center">
 
@@ -44,7 +44,7 @@
 
 Мнения делятся по типу доказательств. Регистрационное заявление Oura — это бычий сценарий: оно сообщает о более чем двукратном росте выручки [R12-V07] и доказывает, что экономика аппаратной части окупает затраты на привлечение клиента в момент продажи [R20-V01]; в том же документе предупреждается, что регуляторы могут отвергнуть позицию компании о продукте для велнеса [R12-V08] и что цены могут счесть слишком высокими [R20-V02]. По кристаллам эксперимент Goldsmiths, о котором писал TIME (по сообщению прессы), объяснил схожие ощущения от настоящих и поддельных кристаллов внушением [R12-V05]. NIH NCCIH не находит убедительных доказательств в пользу статических магнитов [R12-V06], а Neurorights Foundation установил, что 29 из 30 проверенных им компаний потребительской нейротехнологии, по-видимому, получают доступ к нейронным данным потребителя без существенных ограничений [R12-V09]. Источников, доказывающих эффективность кристаллов, не найдено.
 
-<picture><source media="(max-width: 600px)" srcset="../../assets/market/market-wearable-prices-mobile.ru.svg"><img src="../../assets/market/market-wearable-prices.ru.svg" alt="Велнес-носимые устройства и кристаллы"></picture>
+<picture><source media="(max-width: 600px)" srcset="../../assets/market/market-wearable-prices-mobile.ru.svg"><img src="../../assets/market/market-wearable-prices.ru.svg" width="100%" alt="Велнес-носимые устройства и кристаллы"></picture>
 
 <details><summary>Описание рисунка</summary>
 
@@ -371,5 +371,9 @@
 [← Назад: Экономика велнеса, корпоративный велнес, нейрообратная связь](wellness_corporate.ru.md) · [Все направления экосистемы](../ECOSYSTEM_DIRECTIONS.ru.md) · [Дальше: NFT, токенизированные активы и выпуск токенов →](tokens_nft_crypto.ru.md)
 
 [↑ Наверх](#)
+
+**Последнее обновление:** 2026-12-30 · [EN](cognitive_wearables_crystals.md) · [RU](cognitive_wearables_crystals.ru.md)
+
+**Поддержать:** если эта работа для вас ценна — [asrp.tech/ru/patrons](https://asrp.tech/ru/patrons)
 
 <!-- nav-footer:end -->

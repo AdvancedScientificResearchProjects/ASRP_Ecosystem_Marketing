@@ -91,10 +91,10 @@ class FolderPagesTest(unittest.TestCase):
                 page = open(os.path.join(ROOT, nav.ext("docs/market/markets/" + m["market_id"], lang)), encoding="utf-8").read()
                 self.assertIn("DIRECTION_DEBATES" + (".ru.md#" if lang == "ru" else ".md#"), page)
 
-    def test_root_readmes_state_the_number_of_markets(self):
+    def test_list_of_pages_states_the_number_of_markets(self):
         import market_data as md
         n = len(md.load("MARKET_REGISTRY.csv"))
-        for f, word in (("README.md", "%d markets"), ("README.ru.md", "%d рынкам")):
+        for f, word in (("docs/README.md", "%d markets"), ("docs/README.ru.md", "%d рынкам")):
             self.assertIn(word % n, open(os.path.join(ROOT, f), encoding="utf-8").read())
 
 
@@ -108,7 +108,7 @@ class HeaderFooterTest(unittest.TestCase):
         first = head.split("\n")[0]
         self.assertIn("probiotics.ru.md", first)
         self.assertTrue(first.endswith(nav.START) and head.endswith(nav.END))
-        self.assertIn("[Target verticals](../VERTICALS.md) · **Probiotics**", head)
+        self.assertIn("[Target verticals](../VERTICALS.md) → **Probiotics**", head)
         self.assertIn("[← Previous: Pharma](pharma.md) · [All target verticals](../VERTICALS.md) · [Next: Neurotech →](neurotech_bci.md)", head)
         self.assertIn("- [Figures](#figures)", head)
         self.assertTrue(foot.startswith(nav.FSTART) and foot.endswith(nav.FEND))

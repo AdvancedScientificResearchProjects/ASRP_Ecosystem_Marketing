@@ -1,6 +1,6 @@
 **[English](wellness_corporate.md) | Русский** <!-- nav:start -->
 
-[← Экосистема ASRP](../../../README.ru.md) · [Указатель документации](../../README.ru.md) · [Хаб анализа рынков](../../MARKET_ANALYSIS.ru.md) · [Направления экосистемы](../ECOSYSTEM_DIRECTIONS.ru.md) · **Экономика велнеса, корпоративный велнес, нейрообратная связь**
+[Экосистема ASRP](../../../README.ru.md) → [Партнёрам и меценатам](../../sections/PARTNERS_AND_PATRONS.ru.md) → [Хаб анализа рынков](../../MARKET_ANALYSIS.ru.md) → [Направления экосистемы](../ECOSYSTEM_DIRECTIONS.ru.md) → **Экономика велнеса, корпоративный велнес, нейрообратная связь**
 
 <div align="center">
 
@@ -278,5 +278,9 @@ Global Wellness Institute излагает оптимистичный случа
 [← Назад: Экономика сна и осознанные сновидения](sleep_dream_economy.ru.md) · [Все направления экосистемы](../ECOSYSTEM_DIRECTIONS.ru.md) · [Дальше: Велнес-носимые устройства и кристаллы →](cognitive_wearables_crystals.ru.md)
 
 [↑ Наверх](#)
+
+**Последнее обновление:** 2026-12-30 · [EN](wellness_corporate.md) · [RU](wellness_corporate.ru.md)
+
+**Поддержать:** если эта работа для вас ценна — [asrp.tech/ru/patrons](https://asrp.tech/ru/patrons)
 
 <!-- nav-footer:end -->

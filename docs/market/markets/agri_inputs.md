@@ -1,6 +1,6 @@
 **English | [Русский](agri_inputs.ru.md)** <!-- nav:start -->
 
-[← ASRP Ecosystem](../../../README.md) · [Documentation index](../../README.md) · [Market analysis hub](../../MARKET_ANALYSIS.md) · [Target verticals](../VERTICALS.md) · **Agri-holdings: seeds, crop protection, biostimulants**
+[ASRP ecosystem](../../../README.md) → [For partners and patrons](../../sections/PARTNERS_AND_PATRONS.md) → [Market analysis hub](../../MARKET_ANALYSIS.md) → [Target verticals](../VERTICALS.md) → **Agri-holdings: seeds, crop protection, biostimulants**
 
 <div align="center">
 
@@ -208,5 +208,9 @@ The views differ on whether the category works. Mordor Intelligence argues that 
 [← Previous: Cultured meat and cell-based nutrition](cultured_meat.md) · [All target verticals](../VERTICALS.md) · [Next: Vertical farming →](vertical_farming.md)
 
 [↑ Back to top](#)
+
+**Last updated:** 2026-12-30 · [EN](agri_inputs.md) · [RU](agri_inputs.ru.md)
+
+**Support:** if this work is valuable to you — [asrp.tech/en/patrons](https://asrp.tech/en/patrons)
 
 <!-- nav-footer:end -->

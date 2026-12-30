@@ -1,6 +1,6 @@
 **[English](gut_health_beverages.md) | Русский** <!-- nav:start -->
 
-[← Экосистема ASRP](../../../README.ru.md) · [Указатель документации](../../README.ru.md) · [Хаб анализа рынков](../../MARKET_ANALYSIS.ru.md) · [Целевые вертикали](../VERTICALS.ru.md) · **Функциональные напитки для ЖКТ**
+[Экосистема ASRP](../../../README.ru.md) → [Партнёрам и меценатам](../../sections/PARTNERS_AND_PATRONS.ru.md) → [Хаб анализа рынков](../../MARKET_ANALYSIS.ru.md) → [Целевые вертикали](../VERTICALS.ru.md) → **Функциональные напитки для ЖКТ**
 
 <div align="center">
 
@@ -168,5 +168,9 @@
 [← Назад: Нейротехнологии, нейроинтерфейсы и биогибридные вычисления](neurotech_bci.ru.md) · [Все целевые вертикали](../VERTICALS.ru.md) · [Дальше: Оборонные НИОКР →](defense_rd.ru.md)
 
 [↑ Наверх](#)
+
+**Последнее обновление:** 2026-12-30 · [EN](gut_health_beverages.md) · [RU](gut_health_beverages.ru.md)
+
+**Поддержать:** если эта работа для вас ценна — [asrp.tech/ru/patrons](https://asrp.tech/ru/patrons)
 
 <!-- nav-footer:end -->

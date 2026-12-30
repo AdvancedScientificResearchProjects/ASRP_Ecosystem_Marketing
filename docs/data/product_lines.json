@@ -1,0 +1,3788 @@
+{
+ "schema": "asrp.product_lines.v1",
+ "as_of": "2026-12-29",
+ "about_en": "One source for docs/PRODUCT_LINES.md: the founder’s eight money contours and the roads one person walks through the ecosystem. Stage and evidence words are those of docs/data/money_wheel.json. tools/product_lines.py draws docs/assets/diagrams/20-line-*.svg from this file and checks that docs/PRODUCT_LINES.md and .ru.md list the same steps. A step's stage says how far the thing itself is built; a link's stage says whether a person, money, an item or a right can already pass along it.",
+ "about_ru": "Один источник для docs/PRODUCT_LINES.ru.md: восемь денежных контуров основателя и дороги одного человека через экосистему. Слова стадий и оснований — те же, что в docs/data/money_wheel.json. tools/product_lines.py рисует из этого файла docs/assets/diagrams/20-line-*.svg и проверяет, что на страницах docs/PRODUCT_LINES.md и .ru.md те же шаги. Стадия шага говорит, насколько готова сама вещь; стадия связи — может ли по ней уже пройти человек, деньги, вещь или право.",
+ "kinds": {
+  "person": {
+   "en": "person",
+   "ru": "человек"
+  },
+  "money": {
+   "en": "money",
+   "ru": "деньги"
+  },
+  "product": {
+   "en": "item or material",
+   "ru": "вещь или материал"
+  },
+  "right": {
+   "en": "right or role",
+   "ru": "право или роль"
+  }
+ },
+ "schema_notes": {
+  "steps": "nodes of the road in walking order; amount.evidence is a key of money_wheel.json evidence; amount.unset means that no price is set",
+  "links": "one per pair of neighbouring steps, in order: links[i] joins steps[i] and steps[i+1]",
+  "sides": "what joins the road (dir in) or leaves it (dir out) at the step with that number",
+  "sales": "a payment made at a step: who pays and who receives; a share without a figure is 'not set'",
+  "thread": "optional: one mark followed through the whole line, or a row of dated publications; a cell without a stage is a finished document",
+  "sources": "keys of the sources object: pages of this repository and sections of the facts pack of 2026-12-29",
+  "contours": "the founder’s eight money contours (docs/MONEY_ENGINE_TZ.md) as closed loops: links[i] joins steps[i] and the next step, the last link returns to step 1; money lists where money is taken; returns says why the next round is stronger",
+  "gate": "a step with gate is the accreditation between a student and a role; it is drawn with a gold frame",
+  "vision": "frontier.vision and nodes with vision belong to ASRP’s long-term vision: a thin gold dotted frame, no moving shapes"
+ },
+ "sources": {
+  "wheel": {
+   "page": "docs/MONEY_WHEEL.md",
+   "pack": "1"
+  },
+  "tech": {
+   "page": "docs/TECH_BACKBONE.md",
+   "pack": "2"
+  },
+  "school": {
+   "page": "docs/SCHOOL.md",
+   "pack": "3"
+  },
+  "goods": {
+   "page": "docs/GOODS_AND_CROWDFUNDING.md",
+   "pack": "4"
+  },
+  "media": {
+   "page": "docs/PRODUCT_MEDIA.md",
+   "pack": "5"
+  },
+  "journal": {
+   "page": "docs/PRODUCT_JOURNAL.md",
+   "pack": "5"
+  },
+  "art": {
+   "page": "docs/PRODUCT_ART.md",
+   "pack": "5"
+  },
+  "aion": {
+   "page": "docs/AION_AND_AGENTS.md",
+   "pack": "7"
+  },
+  "chains": {
+   "page": "docs/CHAINS.md",
+   "pack": "9"
+  },
+  "gfs": {
+   "page": "docs/PRODUCT_GFS.md",
+   "pack": "5"
+  },
+  "ecosystem": {
+   "page": "docs/ECOSYSTEM.md",
+   "pack": null
+  },
+  "m-gfs": {
+   "page": null,
+   "memory_facts": [
+    "gfs.definition",
+    "gfs.current-status",
+    "gfs.publication-chain-cites"
+   ]
+  },
+  "m-gms": {
+   "page": null,
+   "memory_facts": [
+    "gms.definition",
+    "gms.current-status",
+    "gms.concept-flow-only-entry-runs"
+   ]
+  },
+  "m-mental": {
+   "page": null,
+   "memory_facts": [
+    "mental-object.definition"
+   ]
+  },
+  "m-uap": {
+   "page": null,
+   "memory_facts": [
+    "uap-reverse-engineering.tracks-eleven",
+    "uap-reverse-engineering.s-uap-1",
+    "uap-reverse-engineering.current-status",
+    "uap-reverse-engineering.course-in-development-2026-12-21"
+   ]
+  },
+  "owner": {
+   "page": null,
+   "note": "owner's statements of 2026-12-29"
+  },
+  "tz": {
+   "page": "docs/MONEY_ENGINE_TZ.md",
+   "note": "the founder’s model of eight contours, 1 December 2026"
+  },
+  "funding": {
+   "page": "docs/FUNDING.md"
+  },
+  "research-money": {
+   "page": "docs/PATHS_TO_MONEY_RESEARCH.md"
+  },
+  "research-ip": {
+   "page": "docs/RESEARCH_AND_IP.md"
+  },
+  "papers": {
+   "page": "whitepaper/README.md"
+  },
+  "m-field": {
+   "page": null,
+   "memory_facts": [
+    "asrp-ecosystem-map.stated-chocolate-60-bars",
+    "hyperbolic-field.no-independent-replication"
+   ],
+   "note": "channel numbers 17, 19, 21 follow the Tree of Life channels of journal article 002, DOI 10.66082/asrp-2026-002: owner, 2026-12-29"
+  },
+  "texts": {
+   "page": null,
+   "repository": "ASRP_Arcanum12th_Documents"
+  },
+  "gms-paper": {
+   "page": "whitepaper/README.md",
+   "doi": "10.33140/JIBF.03.01.03"
+  }
+ },
+ "contours": [
+  {
+   "id": "contour-1-crystal",
+   "number": 1,
+   "en": "Contour 1. The DAAT crystal",
+   "ru": "Контур 1. Кристалл DAAT",
+   "name_en": "The DAAT crystal",
+   "name_ru": "Кристалл DAAT",
+   "sub_en": "A buyer of a crystal can become the person who checks the next ones.",
+   "sub_ru": "Покупатель кристалла может стать тем, кто проверяет следующие.",
+   "steps": [
+    {
+     "id": "crystal",
+     "stage": "dev",
+     "en": "DAAT crystal",
+     "ru": "Кристалл DAAT",
+     "fact_en": "numbered, a series of 32; one line with the school’s crystal of 2020 (owner-stated, not verified)",
+     "fact_ru": "номерной, серия из 32 штук; одна линия с кристаллом школы 2020 года (со слов владельца, не проверено)",
+     "detail_en": "A numbered copper-sulphate crystal, a series of 32. By the owner’s account it continues the school’s crystal of 2020, which was sold at auctions among students and graduates (not verified). The study has published no results, and no effect on health or thinking is claimed.",
+     "detail_ru": "Номерной кристалл медного купороса, серия из 32 штук. По словам владельца, он продолжает кристалл школы 2020 года, который продавали на аукционах среди учеников и выпускников (не проверено). Результатов исследование пока не публиковало, влияния на здоровье или мышление никто не обещает.",
+     "sources": [
+      "tz",
+      "goods",
+      "owner",
+      "texts"
+     ]
+    },
+    {
+     "id": "check",
+     "stage": "plan",
+     "en": "Check by a certified operator",
+     "ru": "Проверка сертифицированным оператором",
+     "fact_en": "the founder first called this person a “censor”",
+     "fact_ru": "сначала основатель называл его «цензором»",
+     "detail_en": "People trained by ASRP check each crystal and are paid for every check. The founder’s first word for them was “censor”; the role is now called certified operator. What exactly is checked is still to be written down.",
+     "detail_ru": "Каждый кристалл проверяют люди, которых обучила ASRP; за каждую проверку им платят. Сначала основатель называл их «цензорами», теперь роль называется «сертифицированный оператор». Что именно проверяют, ещё предстоит описать.",
+     "sources": [
+      "tz",
+      "school"
+     ]
+    },
+    {
+     "id": "sale",
+     "stage": "dev",
+     "en": "The crystal is sold",
+     "ru": "Кристалл продаётся",
+     "fact_en": "10 on contracts or prepayments, shipment pending; owner-stated, not verified",
+     "fact_ru": "10 по договорам или предоплатам, отгрузка впереди; со слов владельца, не проверено",
+     "amount": {
+      "value": 3500,
+      "currency": "USD",
+      "evidence": "price"
+     },
+     "detail_en": "The list price is USD 3,500. Contracts or prepayments for 10 crystals are reported, 3 of them below full price or on prepayment terms; shipment is pending (owner-stated, not verified). The campaign is planned for 12 January 2027, then the shop. Goods are delivered with DHL (owner-stated, not verified).",
+     "detail_ru": "Цена по прайсу — 3 500 долларов. Заявлены договоры или предоплаты на 10 кристаллов, 3 из них — ниже полной цены или на условиях предоплаты; отгрузка впереди (со слов владельца, не проверено). Кампания намечена на 12 января 2027 года, затем магазин. Товары доставляются через DHL (со слов владельца, не проверено).",
+     "sources": [
+      "goods",
+      "owner"
+     ]
+    },
+    {
+     "id": "discount",
+     "stage": "plan",
+     "en": "Discount on a school course",
+     "ru": "Скидка на курс школы",
+     "fact_en": "for the buyer; the size is not set",
+     "fact_ru": "для покупателя; размер не установлен",
+     "detail_en": "The buyer receives a discount on a course at the school. The size of the discount is not set.",
+     "detail_ru": "Покупатель получает скидку на курс школы. Размер скидки не установлен.",
+     "sources": [
+      "tz"
+     ]
+    },
+    {
+     "id": "course",
+     "stage": "on",
+     "en": "Course “Extrasensory Perception” or “Artifacts”",
+     "ru": "Курс «Экстрасенсорика» или «Артефакты»",
+     "fact_en": "Extrasensory Perception: USD 3,420, module 8 prepares an operator; Artifacts: USD 3,374; published prices; which of the two is the operator’s course is being decided",
+     "fact_ru": "«Экстрасенсорика»: 3 420 долларов, модуль 8 готовит оператора; «Артефакты»: 3 374 доллара; опубликованные цены; какой из двух станет курсом оператора, решается",
+     "detail_en": "Both courses are on sale. Extrasensory Perception costs USD 3,420 and has 37 of 40 lessons ready; its module 8, “higher school of the operator”, prepares an operator. Artifacts costs USD 3,374, and its programme is being written. Which of the two is the operator’s course is being decided. Both teach practice and tradition, not a scientifically confirmed method.",
+     "detail_ru": "Оба курса продаются. «Экстрасенсорика» стоит 3 420 долларов, готовы 37 из 40 уроков; её модуль 8, «Высшая школа оператора», готовит оператора. «Артефакты» стоят 3 374 доллара, программа пишется. Какой из двух станет курсом оператора, решается. Оба учат практике и традиции, а не научно подтверждённому методу.",
+     "sources": [
+      "school"
+     ]
+    },
+    {
+     "id": "diploma",
+     "stage": "on",
+     "en": "Accreditation and diploma",
+     "ru": "Аккредитация и диплом",
+     "fact_en": "the school’s rule for every course",
+     "fact_ru": "правило школы для каждого курса",
+     "gate": true,
+     "detail_en": "The student completes the course, the school accredits them and issues a diploma. The diploma’s serial number is planned. In the founder’s design there is also a paid certification exam; it is planned, and its price is not set.",
+     "detail_ru": "Ученик проходит курс, школа его аккредитует и выдаёт диплом. Серийный номер диплома в планах. По замыслу основателя есть и платный экзамен на сертификат; он в планах, цена не назначена.",
+     "sources": [
+      "owner",
+      "tz",
+      "school"
+     ]
+    },
+    {
+     "id": "operator",
+     "stage": "plan",
+     "en": "Certified operator",
+     "ru": "Сертифицированный оператор",
+     "fact_en": "paid for each check, plus a share of later sales; the sizes are not set",
+     "fact_ru": "плата за каждую проверку и доля с будущих продаж; размеры не установлены",
+     "detail_en": "The new operator is paid for each check and receives a share of later sales. Neither size is set, and nobody can take the role today.",
+     "detail_ru": "Новый оператор получает плату за каждую проверку и долю с будущих продаж. Размеры не установлены, и сегодня эту роль получить нельзя.",
+     "sources": [
+      "tz",
+      "school"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "stage": "plan",
+     "kind": "product",
+     "en": "goes for a check",
+     "ru": "идёт на проверку"
+    },
+    {
+     "stage": "plan",
+     "kind": "product",
+     "en": "goes on sale after the check",
+     "ru": "после проверки — в продажу"
+    },
+    {
+     "stage": "plan",
+     "kind": "right",
+     "en": "the buyer’s discount",
+     "ru": "скидка покупателю"
+    },
+    {
+     "stage": "plan",
+     "kind": "person",
+     "en": "enrols",
+     "ru": "идёт учиться"
+    },
+    {
+     "stage": "on",
+     "kind": "right",
+     "en": "completes the course",
+     "ru": "окончил курс"
+    },
+    {
+     "stage": "plan",
+     "kind": "right",
+     "en": "a paid exam opens the role",
+     "ru": "платный экзамен открывает роль"
+    },
+    {
+     "stage": "plan",
+     "kind": "person",
+     "en": "checks the next crystals",
+     "ru": "проверяет следующие кристаллы"
+    }
+   ],
+   "money": [
+    {
+     "stage": "dev",
+     "en": "Sale of the crystal",
+     "ru": "Продажа кристалла",
+     "to_en": "80% to the author or seller, 20% to the platform",
+     "to_ru": "80 % автору или продавцу, 20 % платформе",
+     "amount": {
+      "value": 3500,
+      "currency": "USD",
+      "evidence": "price"
+     }
+    },
+    {
+     "stage": "on",
+     "en": "Course at the school",
+     "ru": "Курс в школе",
+     "to_en": "an author's course: 80% to the author, 20% to the platform; ASRP's own courses are not split",
+     "to_ru": "авторский курс: 80 % автору, 20 % платформе; собственные курсы ASRP не делятся",
+     "amount": {
+      "low": 3374,
+      "high": 3420,
+      "currency": "USD",
+      "evidence": "price"
+     }
+    },
+    {
+     "stage": "plan",
+     "en": "Certification exam",
+     "ru": "Экзамен на сертификат",
+     "to_en": "not set",
+     "to_ru": "не установлено",
+     "amount": {
+      "unset": true
+     }
+    },
+    {
+     "stage": "plan",
+     "en": "Paid out: checks and the operator’s share",
+     "ru": "Выплата: проверки и доля оператора",
+     "to_en": "the certified operator; the size is not set",
+     "to_ru": "сертифицированный оператор; размер не установлен"
+    }
+   ],
+   "returns_en": "Each round adds a person who can check crystals, so more crystals can be sold.",
+   "returns_ru": "С каждым кругом появляется ещё один человек, который может проверять кристаллы, и продавать их можно больше.",
+   "source_en": "a crystal and the research behind it",
+   "source_ru": "кристалл и исследование, из которого он вырос",
+   "missing_en": [
+    "ship the crystals already ordered and launch the campaign;",
+    "write down what an operator checks, and hold the first exam;",
+    "set the buyer’s discount, the exam price and the operator’s pay."
+   ],
+   "missing_ru": [
+    "отгрузить заказанные кристаллы и запустить кампанию;",
+    "описать, что проверяет оператор, и провести первый экзамен;",
+    "установить скидку покупателю, цену экзамена и оплату оператору."
+   ],
+   "sides": [
+    {
+     "step": 6,
+     "dir": "out",
+     "stage": "built",
+     "en": "Expert on ASRP.art",
+     "ru": "Эксперт ASRP.art",
+     "fact_en": "three experts assess a work: the closest model already built",
+     "fact_ru": "три эксперта оценивают работу: ближайший уже построенный образец",
+     "link": {
+      "stage": "dev",
+      "kind": "right",
+      "en": "another role for a graduate",
+      "ru": "ещё одна роль для выпускника"
+     },
+     "sources": [
+      "art",
+      "school"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "contour-2-journal",
+   "number": 2,
+   "en": "Contour 2. From the journal to a product and back",
+   "ru": "Контур 2. От журнала к товару и обратно",
+   "name_en": "From the journal to a product and back",
+   "name_ru": "От журнала к товару и обратно",
+   "sub_en": "One study becomes an article, news, a course and a product, and the product leads back to the journal.",
+   "sub_ru": "Одно исследование становится статьёй, новостью, курсом и товаром, а товар приводит обратно в журнал.",
+   "steps": [
+    {
+     "id": "study",
+     "stage": "on",
+     "en": "Research",
+     "ru": "Исследование",
+     "fact_en": "plasma, plants, yeast, DAAT: pilots and plans, no effect confirmed",
+     "fact_ru": "плазма, растения, дрожжи, DAAT: пилоты и планы, эффект не подтверждён",
+     "detail_en": "The founder names four subjects: blood plasma, plants, yeast and DAAT. These are pilots and plans; no effect is confirmed. The yeast experiment of April 2026 was done in ASRP’s own laboratory in Moldova by founder Valeria Ovseannicova (owner-stated, not verified).",
+     "detail_ru": "Основатель называет четыре темы: плазма крови, растения, дрожжи и DAAT. Это пилоты и планы; эффект не подтверждён. Опыт с дрожжами в апреле 2026 года провела в собственной лаборатории ASRP в Молдове основатель Валерия Овсянникова (со слов владельца, не проверено).",
+     "sources": [
+      "tz",
+      "chains"
+     ]
+    },
+    {
+     "id": "article",
+     "stage": "on",
+     "en": "Article in ASRP.science",
+     "ru": "Статья в ASRP.science",
+     "fact_en": "3 articles with a DOI; ASRP’s own imprint",
+     "fact_ru": "3 статьи с DOI; собственное издание ASRP",
+     "detail_en": "The journal has published 3 articles with a DOI. It is ASRP’s own imprint with internal editorial review. The founder’s design has a fee paid by the author; no fee is charged today.",
+     "detail_ru": "Журнал выпустил 3 статьи с DOI. Это собственное издание ASRP с внутренней редакционной проверкой. По замыслу основателя автор платит за публикацию; сегодня такой платы нет.",
+     "sources": [
+      "journal",
+      "tz"
+     ]
+    },
+    {
+     "id": "news",
+     "stage": "plan",
+     "en": "News in ASRP.media",
+     "ru": "Новость в ASRP.media",
+     "fact_en": "the media runs; journal articles are not retold yet",
+     "fact_ru": "СМИ работает; статьи журнала пока не пересказывали",
+     "detail_en": "The media retells the article in plain words. The media itself runs, but it has not retold a journal article yet.",
+     "detail_ru": "СМИ пересказывает статью простыми словами. Само СМИ работает, но статей журнала пока не пересказывало.",
+     "sources": [
+      "media",
+      "wheel"
+     ]
+    },
+    {
+     "id": "course",
+     "stage": "on",
+     "en": "Course at the school",
+     "ru": "Курс в школе",
+     "fact_en": "14 courses on sale",
+     "fact_ru": "14 курсов в продаже",
+     "amount": {
+      "low": 1480,
+      "high": 9990,
+      "currency": "USD",
+      "evidence": "price"
+     },
+     "detail_en": "A course is built on the article and the news. The school sells 14 courses; a course grown from a journal article is still ahead.",
+     "detail_ru": "На основе статьи и новости делают курс. В школе продаются 14 курсов; курс, выросший из статьи журнала, ещё впереди.",
+     "sources": [
+      "school",
+      "tz"
+     ]
+    },
+    {
+     "id": "product",
+     "stage": "dev",
+     "en": "Product",
+     "ru": "Товар",
+     "fact_en": "crystal, chocolate, Inspira-X; Body Food System is planned",
+     "fact_ru": "кристалл, шоколад, Inspira-X; Body Food System в планах",
+     "detail_en": "The course leads to a product: the crystal, the chocolate or Inspira-X. The Body Food System, a planned nutrition project, has no product yet.",
+     "detail_ru": "Курс ведёт к товару: кристаллу, шоколаду или Inspira-X. Body Food System — проект питания, он в планах, товара пока нет.",
+     "sources": [
+      "goods",
+      "tz"
+     ]
+    },
+    {
+     "id": "papers",
+     "stage": "plan",
+     "en": "Articles packed with the product",
+     "ru": "Статьи в упаковке с товаром",
+     "fact_en": "a link takes the buyer to the journal",
+     "fact_ru": "ссылка ведёт покупателя в журнал",
+     "detail_en": "The articles are packed with the product, and a link takes the buyer to the journal.",
+     "detail_ru": "К товару прилагаются статьи, и ссылка ведёт покупателя в журнал.",
+     "sources": [
+      "tz"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "stage": "on",
+     "kind": "product",
+     "en": "becomes an article",
+     "ru": "становится статьёй"
+    },
+    {
+     "stage": "plan",
+     "kind": "product",
+     "en": "is retold in plain words",
+     "ru": "пересказ простыми словами"
+    },
+    {
+     "stage": "plan",
+     "kind": "person",
+     "en": "the reader wants to learn more",
+     "ru": "читатель хочет знать больше"
+    },
+    {
+     "stage": "dev",
+     "kind": "product",
+     "en": "an item for the course",
+     "ru": "товар к курсу"
+    },
+    {
+     "stage": "plan",
+     "kind": "product",
+     "en": "articles go into the box",
+     "ru": "статьи кладут в коробку"
+    },
+    {
+     "stage": "plan",
+     "kind": "person",
+     "en": "new readers and authors for new studies",
+     "ru": "новые читатели и авторы для новых исследований"
+    }
+   ],
+   "money": [
+    {
+     "stage": "plan",
+     "en": "Author’s fee for publication",
+     "ru": "Плата автора за публикацию",
+     "to_en": "the journal; the size is not set",
+     "to_ru": "журнал; размер не установлен"
+    },
+    {
+     "stage": "built",
+     "en": "Paid reading",
+     "ru": "Платное чтение",
+     "to_en": "80% to the author or seller, 20% to the platform",
+     "to_ru": "80 % автору или продавцу, 20 % платформе"
+    },
+    {
+     "stage": "dev",
+     "en": "Advertising and banners in the media",
+     "ru": "Реклама и баннеры в СМИ",
+     "to_en": "the media; no advertiser is on record",
+     "to_ru": "СМИ; рекламодателей в записях нет"
+    },
+    {
+     "stage": "on",
+     "en": "Course",
+     "ru": "Курс",
+     "to_en": "an author's course: 80% to the author, 20% to the platform; ASRP's own courses are not split",
+     "to_ru": "авторский курс: 80 % автору, 20 % платформе; собственные курсы ASRP не делятся",
+     "amount": {
+      "low": 1480,
+      "high": 9990,
+      "currency": "USD",
+      "evidence": "price"
+     }
+    },
+    {
+     "stage": "dev",
+     "en": "Product",
+     "ru": "Товар",
+     "to_en": "80% to the author or seller, 20% to the platform",
+     "to_ru": "80 % автору или продавцу, 20 % платформе"
+    }
+   ],
+   "returns_en": "Every product brings new readers to the journal, and with them new authors and studies.",
+   "returns_ru": "Каждый товар приводит в журнал новых читателей, а с ними новых авторов и исследования.",
+   "source_en": "a study and its article",
+   "source_ru": "исследование и статья о нём",
+   "missing_en": [
+    "retell the first journal article in the media;",
+    "decide on the author’s fee;",
+    "open the shop and pack the articles with the product."
+   ],
+   "missing_ru": [
+    "пересказать в СМИ первую статью журнала;",
+    "решить, какой будет плата автора;",
+    "открыть магазин и прикладывать статьи к товару."
+   ]
+  },
+  {
+   "id": "contour-3-media-partners",
+   "number": 3,
+   "en": "Contour 3. Banners and partners",
+   "ru": "Контур 3. Баннеры и партнёры",
+   "name_en": "Banners and partners",
+   "name_ru": "Баннеры и партнёры",
+   "sub_en": "Content brings a reader to a product, and a share of the sale is meant to pay for new content.",
+   "sub_ru": "Материал приводит читателя к товару, а доля с продажи, по замыслу, оплатит новые материалы.",
+   "steps": [
+    {
+     "id": "content",
+     "stage": "on",
+     "en": "ASRP.media and YouTube",
+     "ru": "ASRP.media и YouTube",
+     "fact_en": "interviews, articles, video",
+     "fact_ru": "интервью, статьи, видео",
+     "detail_en": "The media and the YouTube channels publish interviews, articles and video.",
+     "detail_ru": "СМИ и каналы на YouTube выпускают интервью, статьи и видео.",
+     "sources": [
+      "media",
+      "wheel"
+     ]
+    },
+    {
+     "id": "banner",
+     "stage": "on",
+     "en": "Banner",
+     "ru": "Баннер",
+     "fact_en": "all promotions are kept on asrp.tech",
+     "fact_ru": "все акции ведутся на asrp.tech",
+     "detail_en": "A banner stands on the article. Banners already run, and all promotions are kept in one place, on asrp.tech.",
+     "detail_ru": "В статье стоит баннер. Баннеры уже работают, все акции ведутся в одном месте — на asrp.tech.",
+     "sources": [
+      "tech",
+      "media"
+     ]
+    },
+    {
+     "id": "shop",
+     "stage": "dev",
+     "en": "Item in the ASRP shop",
+     "ru": "Товар в магазине ASRP",
+     "fact_en": "the shop is in development",
+     "fact_ru": "магазин в разработке",
+     "detail_en": "The banner opens the page of an item: the crystal or the chocolate. The shop is in development.",
+     "detail_ru": "Баннер открывает страницу товара: кристалла или шоколада. Магазин в разработке.",
+     "sources": [
+      "goods",
+      "tz"
+     ]
+    },
+    {
+     "id": "order",
+     "stage": "dev",
+     "en": "Order and payment",
+     "ru": "Заказ и оплата",
+     "fact_en": "the order does not store the source yet",
+     "fact_ru": "заказ пока не хранит источник",
+     "detail_en": "The buyer pays through the ecosystem payment. The payment is built, but the order does not store yet where the buyer came from.",
+     "detail_ru": "Покупатель платит через общую оплату экосистемы. Оплата построена, но заказ пока не хранит, откуда пришёл покупатель.",
+     "sources": [
+      "tech"
+     ]
+    },
+    {
+     "id": "share",
+     "stage": "dev",
+     "en": "The media’s share",
+     "ru": "Доля СМИ",
+     "fact_en": "the size is not set",
+     "fact_ru": "размер не установлен",
+     "detail_en": "The media receives a share of the sale that its banner brought. The size is not set.",
+     "detail_ru": "СМИ получает долю с продажи, которую привёл его баннер. Размер не установлен.",
+     "sources": [
+      "media",
+      "tech"
+     ]
+    },
+    {
+     "id": "research",
+     "stage": "plan",
+     "en": "New research and content",
+     "ru": "Новые исследования и материалы",
+     "fact_en": "the money is meant for them",
+     "fact_ru": "деньги предназначены для них",
+     "detail_en": "The money is meant for new research, and new research gives the media new material.",
+     "detail_ru": "Деньги предназначены для новых исследований, а те дают СМИ новые материалы.",
+     "sources": [
+      "tz",
+      "wheel"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "stage": "on",
+     "kind": "person",
+     "en": "the reader sees a banner",
+     "ru": "читатель видит баннер"
+    },
+    {
+     "stage": "dev",
+     "kind": "person",
+     "en": "clicks through",
+     "ru": "переходит по ссылке"
+    },
+    {
+     "stage": "dev",
+     "kind": "money",
+     "en": "pays for the item",
+     "ru": "оплачивает товар"
+    },
+    {
+     "stage": "dev",
+     "kind": "money",
+     "en": "a share of the sale",
+     "ru": "доля с продажи"
+    },
+    {
+     "stage": "plan",
+     "kind": "money",
+     "en": "pays for research",
+     "ru": "оплачивает исследования"
+    },
+    {
+     "stage": "plan",
+     "kind": "product",
+     "en": "new material to publish",
+     "ru": "новый материал для публикации"
+    }
+   ],
+   "money": [
+    {
+     "stage": "dev",
+     "en": "Goods in the shop",
+     "ru": "Товары в магазине",
+     "to_en": "80% to the author or seller, 20% to the platform",
+     "to_ru": "80 % автору или продавцу, 20 % платформе"
+    },
+    {
+     "stage": "dev",
+     "en": "The media’s share of a sale",
+     "ru": "Доля СМИ с продажи",
+     "to_en": "the media; the size is not set",
+     "to_ru": "СМИ; размер не установлен"
+    },
+    {
+     "stage": "plan",
+     "en": "Partner’s commission and advertising",
+     "ru": "Комиссия партнёра и реклама",
+     "to_en": "the media; no such income is on record",
+     "to_ru": "СМИ; таких доходов в записях нет"
+    }
+   ],
+   "returns_en": "More sales pay for more content, and more content brings more readers.",
+   "returns_ru": "Больше продаж — больше материалов, больше материалов — больше читателей.",
+   "source_en": "media and video content",
+   "source_ru": "материалы СМИ и видео",
+   "missing_en": [
+    "put the UTM tag into banner links and into the order;",
+    "set the size of the media’s share;",
+    "sign the first partner;",
+    "open the shop."
+   ],
+   "missing_ru": [
+    "добавить UTM-метку в ссылки баннеров и в заказ;",
+    "установить размер доли СМИ;",
+    "договориться с первым партнёром;",
+    "открыть магазин."
+   ],
+   "sides": [
+    {
+     "step": 2,
+     "dir": "out",
+     "stage": "plan",
+     "en": "Partner’s goods",
+     "ru": "Товары партнёра",
+     "fact_en": "Amazon and others in the founder’s design; the partner would pay a percentage, no such income is on record",
+     "fact_ru": "по замыслу основателя — Amazon и другие; партнёр платил бы процент, таких доходов в записях нет",
+     "link": {
+      "stage": "plan",
+      "kind": "person",
+      "en": "goes to the partner",
+      "ru": "идёт к партнёру"
+     },
+     "sources": [
+      "tz",
+      "media"
+     ]
+    },
+    {
+     "step": 2,
+     "dir": "out",
+     "stage": "on",
+     "en": "Course at the school",
+     "ru": "Курс в школе",
+     "fact_en": "a banner can lead to a course as well",
+     "fact_ru": "баннер может вести и на курс",
+     "link": {
+      "stage": "on",
+      "kind": "person",
+      "en": "opens the course",
+      "ru": "открывает курс"
+     },
+     "sources": [
+      "wheel",
+      "tech"
+     ]
+    }
+   ],
+   "thread": {
+    "en": "The UTM tag is the thread that joins the banner and the sale",
+    "ru": "UTM-метка — нить, которая связывает баннер и продажу",
+    "cells": [
+     {
+      "stage": "dev",
+      "en": "In the banner link",
+      "ru": "В ссылке баннера",
+      "fact_en": "added automatically",
+      "fact_ru": "ставится автоматически"
+     },
+     {
+      "stage": "on",
+      "en": "In the visitor's browser",
+      "ru": "В браузере посетителя",
+      "fact_en": "kept while they look around",
+      "fact_ru": "хранится, пока он выбирает"
+     },
+     {
+      "stage": "on",
+      "en": "With the person",
+      "ru": "За человеком",
+      "fact_en": "stored at sign-up",
+      "fact_ru": "сохраняется при регистрации"
+     },
+     {
+      "stage": "dev",
+      "en": "In the order",
+      "ru": "В заказе",
+      "fact_en": "shows where the buyer came from",
+      "fact_ru": "видно, откуда пришёл покупатель"
+     },
+     {
+      "stage": "dev",
+      "en": "In the count of the share",
+      "ru": "В расчёте доли",
+      "fact_en": "how much is due to the media",
+      "fact_ru": "сколько причитается СМИ"
+     }
+    ]
+   }
+  },
+  {
+   "id": "contour-4-dreams",
+   "number": 4,
+   "en": "Contour 4. From dreams to forecasts",
+   "ru": "Контур 4. От снов к прогнозам",
+   "name_en": "From dreams to forecasts",
+   "name_ru": "От снов к прогнозам",
+   "sub_en": "The founder’s design: dreams become data, data becomes a forecast, and an accurate dreamer is rewarded.",
+   "sub_ru": "Замысел основателя: сны становятся данными, данные — прогнозом, а за точный сон человека награждают.",
+   "steps": [
+    {
+     "id": "bot",
+     "stage": "on",
+     "en": "Dream diary in the school bot",
+     "ru": "Дневник снов в боте школы",
+     "fact_en": "the project says dreams are collected; not verified",
+     "fact_ru": "проект заявляет, что сны собираются; не проверено",
+     "detail_en": "A person writes dreams into the school bot. The bot works; that the dreams are collected for forecasting is stated by the project and has not been verified.",
+     "detail_ru": "Человек записывает сны в бот школы. Бот работает; о том, что сны собирают для прогнозов, заявляет проект, это не проверено.",
+     "sources": [
+      "tz",
+      "m-gms"
+     ]
+    },
+    {
+     "id": "gms",
+     "stage": "plan",
+     "en": "GMS database",
+     "ru": "База GMS",
+     "fact_en": "each dream gets its own identifier; not deployed",
+     "fact_ru": "каждый сон получает свой идентификатор; не развёрнута",
+     "detail_en": "The Global Mental System is the whole network; this is its database. A dream is stored, sorted and given an identifier. It is planned and not deployed.",
+     "detail_ru": "Global Mental System — это вся сеть, а здесь её база. Сон сохраняют, относят к категории и дают ему идентификатор. База в планах, она не развёрнута.",
+     "sources": [
+      "tz",
+      "m-gms"
+     ]
+    },
+    {
+     "id": "gfs",
+     "stage": "dev",
+     "en": "GFS: Global Forecasting System",
+     "ru": "GFS: глобальная система прогнозирования",
+     "fact_en": "subscriptions are built, the forecast flow is not ready",
+     "fact_ru": "подписки построены, выдача прогнозов не готова",
+     "detail_en": "GFS is a subproject of the Global Mental System. It takes dreams, events and news and compares them. Plans, subscriptions and API keys are built; billing and the forecast flow are in development.",
+     "detail_ru": "GFS — подпроект Global Mental System. Она берёт сны, события и новости и сравнивает их. Тарифы, подписки и API-ключи построены; приём оплаты и выдача прогнозов в разработке.",
+     "sources": [
+      "gfs",
+      "m-gfs"
+     ]
+    },
+    {
+     "id": "forecast",
+     "stage": "plan",
+     "en": "Forecasts",
+     "ru": "Прогнозы",
+     "fact_en": "politics, markets, geophysical events; no accuracy is claimed",
+     "fact_ru": "политика, рынки, геофизические события; точность не заявлена",
+     "detail_en": "A match between a dream and a real event is a forecast case. In the founder’s design GFS covers politics, markets and geophysical events. No accuracy is claimed, and there is no open log of dated forecasts yet.",
+     "detail_ru": "Совпадение сна с реальным событием — это прогностический случай. По замыслу основателя GFS охватывает политику, рынки и геофизические события. Точность не заявлена, открытого журнала прогнозов с датами пока нет.",
+     "sources": [
+      "tz",
+      "gfs"
+     ]
+    },
+    {
+     "id": "exchange",
+     "stage": "plan",
+     "en": "Sale through ASRP.exchange",
+     "ru": "Продажа через ASRP.exchange",
+     "fact_en": "to states, companies and people; not built",
+     "fact_ru": "государствам, компаниям и людям; не построена",
+     "detail_en": "Forecasts are to be sold to states, companies and people through ASRP.exchange. The exchange is not built, and nothing is traded.",
+     "detail_ru": "Прогнозы должны продаваться государствам, компаниям и людям через ASRP.exchange. Биржа не построена, на ней ничего не продаётся.",
+     "sources": [
+      "tz",
+      "ecosystem"
+     ]
+    },
+    {
+     "id": "reward",
+     "stage": "plan",
+     "en": "Reward in Kapusta",
+     "ru": "Награда в «Капусте»",
+     "fact_en": "for a dream that came true; today Kapusta is an internal balance",
+     "fact_ru": "за сбывшийся сон; сегодня «Капуста» — внутренний баланс",
+     "detail_en": "A person whose dream matched the event is rewarded in Kapusta. Today Kapusta is an internal balance, and no token has been issued.",
+     "detail_ru": "Человека, чей сон совпал с событием, награждают «Капустой». Сегодня это внутренний баланс, токен не выпускался.",
+     "sources": [
+      "tz",
+      "goods"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "stage": "plan",
+     "kind": "product",
+     "en": "dreams accumulate",
+     "ru": "сны накапливаются"
+    },
+    {
+     "stage": "plan",
+     "kind": "product",
+     "en": "data go to GFS",
+     "ru": "данные идут в GFS"
+    },
+    {
+     "stage": "plan",
+     "kind": "product",
+     "en": "GFS makes a forecast",
+     "ru": "GFS делает прогноз"
+    },
+    {
+     "stage": "plan",
+     "kind": "product",
+     "en": "goes on sale",
+     "ru": "идёт в продажу"
+    },
+    {
+     "stage": "plan",
+     "kind": "money",
+     "en": "part of it is a reward",
+     "ru": "часть идёт на награду"
+    },
+    {
+     "stage": "plan",
+     "kind": "person",
+     "en": "the person goes on writing dreams",
+     "ru": "человек записывает сны дальше"
+    }
+   ],
+   "money": [
+    {
+     "stage": "plan",
+     "en": "Forecasts for states, companies and people",
+     "ru": "Прогнозы для государств, компаний и людей",
+     "to_en": "not set",
+     "to_ru": "не установлено"
+    },
+    {
+     "stage": "dev",
+     "en": "GFS subscription",
+     "ru": "Подписка GFS",
+     "to_en": "not set: GFS is not connected to the ecosystem payment yet",
+     "to_ru": "не установлено: GFS ещё не подключена к общей оплате"
+    },
+    {
+     "stage": "plan",
+     "en": "Exchange fee",
+     "ru": "Комиссия биржи",
+     "to_en": "not set",
+     "to_ru": "не установлено"
+    }
+   ],
+   "returns_en": "The founder’s idea: the more dreams there are, the better the forecasts. This still has to be tested.",
+   "returns_ru": "Мысль основателя: чем больше снов, тем лучше прогнозы. Это ещё предстоит проверить.",
+   "source_en": "dreams that people write down",
+   "source_ru": "сны, которые записывают люди",
+   "missing_en": [
+    "start an open log of forecasts with dates;",
+    "describe how dreams are collected and how consent is given;",
+    "connect GFS to ASRP ID and the ecosystem payment."
+   ],
+   "missing_ru": [
+    "завести открытый журнал прогнозов с датами;",
+    "описать, как собирают сны и как люди дают согласие;",
+    "подключить GFS к ASRP ID и общей оплате."
+   ],
+   "sides": [
+    {
+     "step": 1,
+     "dir": "in",
+     "stage": "dev",
+     "en": "Research tariff of the school",
+     "ru": "Исследовательский тариф школы",
+     "fact_en": "a cheaper course for consent to the use of anonymised data; from the age of 18",
+     "fact_ru": "курс дешевле за согласие на использование обезличенных данных; с 18 лет",
+     "link": {
+      "stage": "plan",
+      "kind": "product",
+      "en": "data for research, with consent",
+      "ru": "данные для науки, с согласия"
+     },
+     "sources": [
+      "school"
+     ]
+    },
+    {
+     "step": 3,
+     "dir": "in",
+     "stage": "plan",
+     "en": "ASRP.drift",
+     "ru": "ASRP.drift",
+     "fact_en": "a hub for body and dream signals",
+     "fact_ru": "узел для сигналов тела и сна",
+     "link": {
+      "stage": "plan",
+      "kind": "product",
+      "en": "signals for GFS",
+      "ru": "сигналы для GFS"
+     },
+     "sources": [
+      "ecosystem"
+     ]
+    }
+   ],
+   "container_en": "Everything here runs inside the Global Mental System (GMS), the network of people and their states of mind",
+   "container_ru": "Всё это происходит внутри Global Mental System (GMS) — сети людей и их состояний сознания"
+  },
+  {
+   "id": "contour-5-uap",
+   "number": 5,
+   "en": "Contour 5. From the UAP study to engineers",
+   "ru": "Контур 5. От исследования UAP к инженерам",
+   "name_en": "From the UAP study to engineers",
+   "name_ru": "От исследования UAP к инженерам",
+   "sub_en": "An open study is meant to train engineers, and engineers to bring contracts that pay for research.",
+   "sub_ru": "По замыслу, открытое исследование готовит инженеров, а инженеры приносят контракты, которые оплатят исследования.",
+   "steps": [
+    {
+     "id": "study",
+     "stage": "on",
+     "en": "Open UAP study",
+     "ru": "Открытое исследование UAP",
+     "fact_en": "11 tracks; descriptive results, no conclusion on origin",
+     "fact_ru": "11 направлений; результаты описательные, происхождение не установлено",
+     "detail_en": "The public study of unidentified anomalous phenomena has 11 tracks. Its results are descriptive; the origin of the object is not established.",
+     "detail_ru": "В открытом исследовании неопознанных аномальных явлений 11 направлений. Результаты описательные, происхождение объекта не установлено.",
+     "sources": [
+      "chains",
+      "m-uap"
+     ]
+    },
+    {
+     "id": "course",
+     "stage": "dev",
+     "en": "Course for engineers",
+     "ru": "Курс для инженеров",
+     "fact_en": "UAP Reverse Engineering; not on sale",
+     "fact_ru": "«Реверс-инжиниринг UAP»; не продаётся",
+     "detail_en": "The course on UAP reverse engineering is in development and is not on sale. It treats the claims it studies as hypotheses.",
+     "detail_ru": "Курс «Реверс-инжиниринг UAP» в разработке и не продаётся. Утверждения, которые он разбирает, курс считает гипотезами.",
+     "sources": [
+      "school",
+      "tz"
+     ]
+    },
+    {
+     "id": "diploma",
+     "stage": "plan",
+     "en": "Accreditation and diploma",
+     "ru": "Аккредитация и диплом",
+     "fact_en": "as for every course of the school; the founder adds a paid exam",
+     "fact_ru": "как у каждого курса школы; основатель добавляет платный экзамен",
+     "gate": true,
+     "detail_en": "The school’s rule is the same for every course: the student completes it, is accredited and receives a diploma. The founder’s design adds a paid exam; its price is not set. This step starts when the course opens.",
+     "detail_ru": "Правило школы одно для всех курсов: ученик прошёл курс, его аккредитуют и выдают диплом. По замыслу основателя есть ещё платный экзамен; цена не назначена. Этот шаг начнётся, когда откроется курс.",
+     "sources": [
+      "owner",
+      "tz"
+     ]
+    },
+    {
+     "id": "engineer",
+     "stage": "plan",
+     "en": "Engineer in ASRP projects",
+     "ru": "Инженер в проектах ASRP",
+     "fact_en": "reverse-engineering work",
+     "fact_ru": "работа по реверс-инжинирингу",
+     "detail_en": "An accredited engineer works on ASRP reverse-engineering projects.",
+     "detail_ru": "Аккредитованный инженер работает в проектах ASRP по реверс-инжинирингу.",
+     "sources": [
+      "tz"
+     ]
+    },
+    {
+     "id": "contracts",
+     "stage": "plan",
+     "en": "Tenders and contracts",
+     "ru": "Тендеры и контракты",
+     "fact_en": "the founder’s target; no contract is signed",
+     "fact_ru": "цель основателя; контрактов нет",
+     "detail_en": "ASRP bids for reverse-engineering tenders, including defence ones. This is the founder’s target: no contract is signed and no partner is claimed.",
+     "detail_ru": "ASRP участвует в тендерах на реверс-инжиниринг, в том числе оборонных. Это цель основателя: контрактов нет, партнёров ASRP не заявляет.",
+     "sources": [
+      "tz",
+      "research-money"
+     ]
+    },
+    {
+     "id": "research",
+     "stage": "plan",
+     "en": "New research and publications",
+     "ru": "Новые исследования и публикации",
+     "fact_en": "paid for by the contracts",
+     "fact_ru": "оплачены контрактами",
+     "detail_en": "Contract money pays for new research, publications and reputation.",
+     "detail_ru": "Деньги контрактов оплачивают новые исследования, публикации и репутацию.",
+     "sources": [
+      "tz"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "stage": "dev",
+     "kind": "product",
+     "en": "the study becomes a course",
+     "ru": "исследование становится курсом"
+    },
+    {
+     "stage": "plan",
+     "kind": "right",
+     "en": "completes the course",
+     "ru": "окончил курс"
+    },
+    {
+     "stage": "plan",
+     "kind": "right",
+     "en": "the diploma opens the role",
+     "ru": "диплом открывает роль"
+    },
+    {
+     "stage": "plan",
+     "kind": "person",
+     "en": "the team can take on more",
+     "ru": "команда может взять больше"
+    },
+    {
+     "stage": "plan",
+     "kind": "money",
+     "en": "contract money",
+     "ru": "деньги контрактов"
+    },
+    {
+     "stage": "plan",
+     "kind": "product",
+     "en": "new results and new students",
+     "ru": "новые результаты и новые студенты"
+    }
+   ],
+   "money": [
+    {
+     "stage": "dev",
+     "en": "Course for engineers",
+     "ru": "Курс для инженеров",
+     "to_en": "an author's course: 80% to the author, 20% to the platform; ASRP's own courses are not split",
+     "to_ru": "авторский курс: 80 % автору, 20 % платформе; собственные курсы ASRP не делятся",
+     "amount": {
+      "unset": true
+     }
+    },
+    {
+     "stage": "plan",
+     "en": "Certification exam",
+     "ru": "Экзамен на сертификат",
+     "to_en": "not set",
+     "to_ru": "не установлено",
+     "amount": {
+      "unset": true
+     }
+    },
+    {
+     "stage": "plan",
+     "en": "Contracts and research grants",
+     "ru": "Контракты и исследовательские гранты",
+     "to_en": "ASRP; none is signed or received",
+     "to_ru": "ASRP; ничего не подписано и не получено"
+    }
+   ],
+   "returns_en": "More trained engineers make more projects possible, and projects pay for the next study.",
+   "returns_ru": "Чем больше обученных инженеров, тем больше проектов, а проекты оплачивают следующее исследование.",
+   "source_en": "an open study",
+   "source_ru": "открытое исследование",
+   "missing_en": [
+    "finish the course and put it on sale;",
+    "write the exam and set its price;",
+    "publish an article on the study in the journal;",
+    "submit the first tender bid."
+   ],
+   "missing_ru": [
+    "закончить курс и открыть продажу;",
+    "составить экзамен и назначить цену;",
+    "опубликовать в журнале статью об исследовании;",
+    "подать заявку на первый тендер."
+   ],
+   "sides": [
+    {
+     "step": 1,
+     "dir": "in",
+     "stage": "on",
+     "en": "Course “Extrasensory Perception”",
+     "ru": "Курс «Экстрасенсорика»",
+     "fact_en": "teaches the skill of a perceiver; no record that graduates took part in the study’s session",
+     "fact_ru": "учит навыку перципиента; о том, что в сессии исследования участвовали выпускники, записей нет",
+     "link": {
+      "stage": "on",
+      "kind": "product",
+      "en": "a shared subject: the perception protocol",
+      "ru": "общая тема: протокол восприятия"
+     },
+     "sources": [
+      "school",
+      "m-uap"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "contour-6-economy",
+   "number": 6,
+   "en": "Contour 6. The economy of states of mind",
+   "ru": "Контур 6. Экономика сознания",
+   "name_en": "The economy of states of mind",
+   "name_ru": "Экономика сознания",
+   "sub_en": "ASRP’s long-term vision from a 2023 paper: a market of dreams, forecasts and art that pays for science.",
+   "sub_ru": "Долгосрочное видение ASRP из статьи 2023 года: рынок снов, прогнозов и искусства, который оплачивает науку.",
+   "steps": [
+    {
+     "id": "paper",
+     "stage": "on",
+     "en": "“Banchenko-Market” paper",
+     "ru": "Статья «Рынок-Банченко»",
+     "fact_en": "2023, an outside journal",
+     "fact_ru": "2023 год, сторонний журнал",
+     "detail_en": "The paper of 2023 in the Moscow Economic Journal describes a market of lucid dreams as a way to pay for fundamental science.",
+     "detail_ru": "Статья 2023 года в «Московском экономическом журнале» описывает рынок осознанных сновидений как способ оплачивать фундаментальную науку.",
+     "sources": [
+      "papers",
+      "tz"
+     ]
+    },
+    {
+     "id": "models",
+     "stage": "vision",
+     "en": "Four token models",
+     "ru": "Четыре модели токенов",
+     "fact_en": "author’s token, token market, fan tokens, a game",
+     "fact_ru": "авторский токен, рынок токенов, фан-токены, игра",
+     "detail_en": "The paper offers four models: an author’s token, a token market, fan tokens and a game. None of them is implemented.",
+     "detail_ru": "В статье четыре модели: авторский токен, рынок токенов, фан-токены и игра. Ни одна не реализована.",
+     "sources": [
+      "tz",
+      "papers"
+     ]
+    },
+    {
+     "id": "rating",
+     "stage": "plan",
+     "en": "Kapusta as a rating",
+     "ru": "«Капуста» как рейтинг",
+     "fact_en": "accuracy raises status; today it is an internal balance",
+     "fact_ru": "точность повышает статус; сегодня это внутренний баланс",
+     "detail_en": "Accurate forecasts raise a person’s status. Today Kapusta is an internal balance that pays for dream interpretation and comics.",
+     "detail_ru": "Точные прогнозы повышают статус человека. Сегодня «Капуста» — внутренний баланс, которым оплачивают толкование снов и комиксы.",
+     "sources": [
+      "tz",
+      "goods"
+     ]
+    },
+    {
+     "id": "exchange",
+     "stage": "plan",
+     "en": "ASRP.exchange",
+     "ru": "ASRP.exchange",
+     "fact_en": "a marketplace of “mental objects”; not built",
+     "fact_ru": "площадка для «ментальных объектов»; не построена",
+     "detail_en": "A marketplace of “mental objects”: dreams, forecasts, art and Tarot readings recorded as states of mind. The author keeps the work, sells it in full or gives a licence; the exchange finds a match for the buyer in the GMS database. It is not built.",
+     "detail_ru": "Площадка для «ментальных объектов»: снов, прогнозов, искусства и раскладов Таро, записанных как состояния сознания. Автор оставляет работу себе, продаёт её целиком или даёт лицензию; биржа находит для покупателя подходящее в базе GMS. Она не построена.",
+     "sources": [
+      "tz",
+      "ecosystem",
+      "owner"
+     ]
+    },
+    {
+     "id": "fee",
+     "stage": "plan",
+     "en": "Fee on each transaction",
+     "ru": "Комиссия с каждой сделки",
+     "fact_en": "the size is not set",
+     "fact_ru": "размер не установлен",
+     "detail_en": "ASRP receives a fee on each transaction. Its size is not set.",
+     "detail_ru": "ASRP получает комиссию с каждой сделки. Размер не установлен.",
+     "sources": [
+      "tz"
+     ]
+    },
+    {
+     "id": "issue",
+     "stage": "vision",
+     "en": "Issue of the Kapusta token",
+     "ru": "Выпуск токена «Капуста»",
+     "fact_en": "no token has been issued; this is not an offer",
+     "fact_ru": "токен не выпускался; это не предложение",
+     "detail_en": "In the founder’s design Kapusta later becomes a token that people buy, and the market grows. No token has been issued, and this page offers none.",
+     "detail_ru": "По замыслу основателя «Капуста» позже становится токеном, который покупают, и рынок растёт. Токен не выпускался, и эта страница ничего не предлагает купить.",
+     "sources": [
+      "tz",
+      "goods"
+     ]
+    },
+    {
+     "id": "science",
+     "stage": "vision",
+     "en": "Money for science",
+     "ru": "Деньги на науку",
+     "fact_en": "the purpose named in the paper",
+     "fact_ru": "цель, названная в статье",
+     "detail_en": "The income pays for fundamental research, as the paper proposes.",
+     "detail_ru": "Доход оплачивает фундаментальные исследования, как и предлагает статья.",
+     "sources": [
+      "papers"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "stage": "vision",
+     "kind": "product",
+     "en": "an idea becomes models",
+     "ru": "идея становится моделями"
+    },
+    {
+     "stage": "vision",
+     "kind": "right",
+     "en": "people earn a status",
+     "ru": "люди получают статус"
+    },
+    {
+     "stage": "plan",
+     "kind": "product",
+     "en": "work goes to the market",
+     "ru": "работы идут на рынок"
+    },
+    {
+     "stage": "plan",
+     "kind": "money",
+     "en": "a buyer pays",
+     "ru": "покупатель платит"
+    },
+    {
+     "stage": "vision",
+     "kind": "money",
+     "en": "the market grows",
+     "ru": "рынок растёт"
+    },
+    {
+     "stage": "vision",
+     "kind": "money",
+     "en": "pays for research",
+     "ru": "оплачивает исследования"
+    },
+    {
+     "stage": "vision",
+     "kind": "product",
+     "en": "new papers",
+     "ru": "новые статьи"
+    }
+   ],
+   "money": [
+    {
+     "stage": "plan",
+     "en": "Fee on each transaction",
+     "ru": "Комиссия с каждой сделки",
+     "to_en": "not set",
+     "to_ru": "не установлено"
+    },
+    {
+     "stage": "vision",
+     "en": "Token sales",
+     "ru": "Продажа токенов",
+     "to_en": "not set; no token has been issued",
+     "to_ru": "не установлено; токен не выпускался"
+    },
+    {
+     "stage": "vision",
+     "en": "Tokens of publications and fan tokens",
+     "ru": "Токены публикаций и фан-токены",
+     "to_en": "not set",
+     "to_ru": "не установлено"
+    }
+   ],
+   "returns_en": "The market is meant to pay for the science that gives it new material.",
+   "returns_ru": "Рынок должен оплачивать науку, которая даёт ему новый материал.",
+   "source_en": "an idea described in a paper",
+   "source_ru": "идея, описанная в статье",
+   "missing_en": [
+    "decide whether Kapusta stays a balance or becomes a token, and check the law first;",
+    "describe one “mental object” and how it is recorded;",
+    "build the first version of the exchange."
+   ],
+   "missing_ru": [
+    "решить, останется ли «Капуста» балансом или станет токеном, и сначала проверить требования закона;",
+    "описать один «ментальный объект» и способ его записи;",
+    "построить первую версию биржи."
+   ],
+   "vision_layer": true
+  },
+  {
+   "id": "contour-7-chocolate",
+   "number": 7,
+   "en": "Contour 7. Chocolate and goods for sleep",
+   "ru": "Контур 7. Шоколад и товары для сна",
+   "name_en": "Chocolate and goods for sleep",
+   "name_ru": "Шоколад и товары для сна",
+   "sub_en": "Science content about sleep is meant to lead to partners’ goods and to the shop.",
+   "sub_ru": "Материалы о науке сна, по замыслу, приведут к товарам партнёров и в магазин.",
+   "steps": [
+    {
+     "id": "content",
+     "stage": "on",
+     "en": "Content about sleep and dreams",
+     "ru": "Материалы о сне и сновидениях",
+     "fact_en": "lucid dreaming is the largest topic in the media catalogue",
+     "fact_ru": "осознанные сновидения — самая большая тема в каталоге СМИ",
+     "detail_en": "ASRP.media, YouTube and TikTok tell about sleep and dreams. Lucid dreaming is the largest topic in the media catalogue.",
+     "detail_ru": "ASRP.media, YouTube и TikTok рассказывают о сне и сновидениях. Осознанные сновидения — самая большая тема в каталоге СМИ.",
+     "sources": [
+      "media",
+      "tz"
+     ]
+    },
+    {
+     "id": "banner",
+     "stage": "plan",
+     "en": "Banners for sleep goods",
+     "ru": "Баннеры товаров для сна",
+     "fact_en": "banners run; none for sleep goods is on record",
+     "fact_ru": "баннеры работают; о баннерах товаров для сна записей нет",
+     "detail_en": "Banners recommend goods for sleep. The banner system runs; no banner for sleep goods is on record.",
+     "detail_ru": "Баннеры рекомендуют товары для сна. Сама система баннеров работает; о баннерах таких товаров записей нет.",
+     "sources": [
+      "tz",
+      "tech"
+     ]
+    },
+    {
+     "id": "partner",
+     "stage": "plan",
+     "en": "Partners’ goods",
+     "ru": "Товары партнёров",
+     "fact_en": "pillows, blankets, tea, oils, gadgets",
+     "fact_ru": "подушки, одеяла, чай, масла, гаджеты",
+     "detail_en": "The founder’s list has pillows, blankets, tea, essential oils and gadgets. The partner pays a percentage of the sale; no partner is signed.",
+     "detail_ru": "В списке основателя — подушки, одеяла, чай, эфирные масла и гаджеты. Партнёр платит процент с продажи; договоров с партнёрами нет.",
+     "sources": [
+      "tz"
+     ]
+    },
+    {
+     "id": "shop",
+     "stage": "dev",
+     "en": "ASRP shop",
+     "ru": "Магазин ASRP",
+     "fact_en": "chocolate, Inspira-X; later the Body Food System",
+     "fact_ru": "шоколад, Inspira-X; позже Body Food System",
+     "detail_en": "The reader also comes to ASRP’s own shop: chocolate, Inspira-X and, later, the Body Food System. The shop is in development.",
+     "detail_ru": "Читатель приходит и в собственный магазин ASRP: шоколад, Inspira-X, а позже Body Food System. Магазин в разработке.",
+     "sources": [
+      "tz",
+      "goods"
+     ]
+    },
+    {
+     "id": "chocolate",
+     "stage": "dev",
+     "en": "“Channel 19” chocolate",
+     "ru": "Шоколад «Канал 19»",
+     "fact_en": "60 bars reported at this price; the new price is not set",
+     "fact_ru": "заявлены 60 плиток по этой цене; новая не назначена",
+     "amount": {
+      "value": 50,
+      "currency": "EUR",
+      "evidence": "owner"
+     },
+     "detail_en": "The owner reports 60 bars sold at EUR 50 each (owner-stated, not verified). The chocolate is now at the packaging stage, and the new price is not set. No effect or health benefit is claimed.",
+     "detail_ru": "По словам владельца, продано 60 плиток по 50 евро (не проверено). Сейчас шоколад на этапе упаковки, новая цена не назначена. Никакого действия или пользы для здоровья ему не приписывают.",
+     "sources": [
+      "goods"
+     ]
+    },
+    {
+     "id": "research",
+     "stage": "plan",
+     "en": "New research and content",
+     "ru": "Новые исследования и материалы",
+     "fact_en": "the money is meant for them",
+     "fact_ru": "деньги предназначены для них",
+     "detail_en": "The income goes back into research and content.",
+     "detail_ru": "Доход возвращается в исследования и материалы.",
+     "sources": [
+      "tz",
+      "wheel"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "stage": "plan",
+     "kind": "person",
+     "en": "the reader sees a banner",
+     "ru": "читатель видит баннер"
+    },
+    {
+     "stage": "plan",
+     "kind": "person",
+     "en": "goes to a partner",
+     "ru": "идёт к партнёру"
+    },
+    {
+     "stage": "plan",
+     "kind": "person",
+     "en": "comes to our own shop",
+     "ru": "приходит в наш магазин"
+    },
+    {
+     "stage": "dev",
+     "kind": "product",
+     "en": "picks the chocolate",
+     "ru": "выбирает шоколад"
+    },
+    {
+     "stage": "plan",
+     "kind": "money",
+     "en": "income is reinvested",
+     "ru": "доход вкладывают снова"
+    },
+    {
+     "stage": "plan",
+     "kind": "product",
+     "en": "new material to publish",
+     "ru": "новый материал для публикации"
+    }
+   ],
+   "money": [
+    {
+     "stage": "dev",
+     "en": "Chocolate",
+     "ru": "Шоколад",
+     "to_en": "80% to the author or seller, 20% to the platform",
+     "to_ru": "80 % автору или продавцу, 20 % платформе",
+     "amount": {
+      "value": 50,
+      "currency": "EUR",
+      "evidence": "owner"
+     }
+    },
+    {
+     "stage": "dev",
+     "en": "Inspira-X and other goods",
+     "ru": "Inspira-X и другие товары",
+     "to_en": "80% to the author or seller, 20% to the platform",
+     "to_ru": "80 % автору или продавцу, 20 % платформе",
+     "amount": {
+      "unset": true
+     }
+    },
+    {
+     "stage": "plan",
+     "en": "Partner’s commission",
+     "ru": "Комиссия партнёра",
+     "to_en": "the media; the size is not set",
+     "to_ru": "СМИ; размер не установлен"
+    }
+   ],
+   "returns_en": "Each sale pays for new material about sleep, and new material brings new buyers.",
+   "returns_ru": "Каждая продажа оплачивает новые материалы о сне, а они приводят новых покупателей.",
+   "source_en": "content about sleep, chocolate",
+   "source_ru": "материалы о сне, шоколад",
+   "missing_en": [
+    "finish the packaging and set the price of the chocolate;",
+    "open the shop;",
+    "choose the first partner’s goods for sleep."
+   ],
+   "missing_ru": [
+    "закончить упаковку и назначить цену шоколада;",
+    "открыть магазин;",
+    "выбрать первые товары партнёров для сна."
+   ],
+   "sides": [
+    {
+     "step": 5,
+     "dir": "in",
+     "stage": "dev",
+     "en": "Hyperbolic-field emitter",
+     "ru": "Излучатель гиперболического поля",
+     "fact_en": "the channel numbers are taken from the Tarot arcana (journal article 002): names, not frequencies or measured values; no effect is confirmed",
+     "fact_ru": "номера каналов взяты из арканов Таро (статья 002 журнала): это имена, а не частоты и не измеренные величины; эффект не подтверждён",
+     "link": {
+      "stage": "dev",
+      "kind": "product",
+      "en": "gives the name “Channel 19”",
+      "ru": "даёт название «Канал 19»"
+     },
+     "sources": [
+      "m-field",
+      "research-money"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "contour-8-grants",
+   "number": 8,
+   "en": "Contour 8. Grants and funds",
+   "ru": "Контур 8. Гранты и фонды",
+   "name_en": "Grants and funds",
+   "name_ru": "Гранты и фонды",
+   "sub_en": "Open results earn trust, trust brings a grant, and a grant pays for new results.",
+   "sub_ru": "Открытые результаты дают доверие, доверие — грант, а грант оплачивает новые результаты.",
+   "steps": [
+    {
+     "id": "publications",
+     "stage": "on",
+     "en": "Publications and open studies",
+     "ru": "Публикации и открытые исследования",
+     "fact_en": "the ground for trust",
+     "fact_ru": "основа доверия",
+     "detail_en": "Papers and open study repositories show how ASRP works. In the founder’s design this is what earns trust.",
+     "detail_ru": "Статьи и открытые репозитории исследований показывают, как работает ASRP. По замыслу основателя именно это даёт доверие.",
+     "sources": [
+      "tz",
+      "research-ip"
+     ]
+    },
+    {
+     "id": "applications",
+     "stage": "dev",
+     "en": "Applications to funds",
+     "ru": "Заявки в фонды",
+     "fact_en": "applications filed; none is granted yet",
+     "fact_ru": "заявки поданы; ни одна пока не одобрена",
+     "detail_en": "Applications have been filed, and none is granted yet. The founder’s list of targets: DARPA, Templeton, FQxI, NSF and agricultural funds of Ukraine and Moldova.",
+     "detail_ru": "Заявки поданы, ни одна пока не одобрена. Цели из списка основателя: DARPA, Templeton, FQxI, NSF и аграрные фонды Украины и Молдовы.",
+     "sources": [
+      "funding",
+      "tz"
+     ]
+    },
+    {
+     "id": "grant",
+     "stage": "plan",
+     "en": "Grant",
+     "ru": "Грант",
+     "fact_en": "none received yet",
+     "fact_ru": "пока ни одного",
+     "detail_en": "The fund pays for the work. No grant has been received.",
+     "detail_ru": "Фонд оплачивает работу. Ни одного гранта пока нет.",
+     "sources": [
+      "funding"
+     ]
+    },
+    {
+     "id": "lab",
+     "stage": "plan",
+     "en": "Laboratory, precise clocks, staff",
+     "ru": "Лаборатория, хронометрия, сотрудники",
+     "fact_en": "what the grant is meant for",
+     "fact_ru": "на что предназначен грант",
+     "detail_en": "The grant pays for a laboratory, precise time measurement and staff.",
+     "detail_ru": "Грант оплачивает лабораторию, точное измерение времени и сотрудников.",
+     "sources": [
+      "tz"
+     ]
+    },
+    {
+     "id": "results",
+     "stage": "plan",
+     "en": "New results",
+     "ru": "Новые результаты",
+     "fact_en": "positive or negative",
+     "fact_ru": "положительные или отрицательные",
+     "detail_en": "The laboratory produces new results. Negative ones are worth publishing too: they also earn trust.",
+     "detail_ru": "Лаборатория получает новые результаты. Отрицательные тоже стоит публиковать: они также дают доверие.",
+     "sources": [
+      "tz"
+     ]
+    },
+    {
+     "id": "new",
+     "stage": "plan",
+     "en": "New publications",
+     "ru": "Новые публикации",
+     "fact_en": "in the journal and in outside journals",
+     "fact_ru": "в своём журнале и в сторонних",
+     "detail_en": "The results are published in ASRP’s own journal and in outside ones.",
+     "detail_ru": "Результаты выходят в собственном журнале ASRP и в сторонних.",
+     "sources": [
+      "tz",
+      "journal"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "stage": "dev",
+     "kind": "product",
+     "en": "support the application",
+     "ru": "подкрепляют заявку"
+    },
+    {
+     "stage": "plan",
+     "kind": "right",
+     "en": "the fund says yes",
+     "ru": "фонд соглашается"
+    },
+    {
+     "stage": "plan",
+     "kind": "money",
+     "en": "pays for the work",
+     "ru": "оплачивает работу"
+    },
+    {
+     "stage": "plan",
+     "kind": "product",
+     "en": "the work gives results",
+     "ru": "работа даёт результаты"
+    },
+    {
+     "stage": "plan",
+     "kind": "product",
+     "en": "become an article",
+     "ru": "становятся статьёй"
+    },
+    {
+     "stage": "plan",
+     "kind": "right",
+     "en": "more trust",
+     "ru": "больше доверия"
+    }
+   ],
+   "money": [
+    {
+     "stage": "plan",
+     "en": "Research grant",
+     "ru": "Исследовательский грант",
+     "to_en": "research; none received yet",
+     "to_ru": "исследования; пока ни одного"
+    }
+   ],
+   "returns_en": "Every finished study makes the next application stronger.",
+   "returns_ru": "Каждое законченное исследование делает следующую заявку сильнее.",
+   "source_en": "publications and trust",
+   "source_ru": "публикации и доверие",
+   "missing_en": [
+    "keep one open list of applications with their results;",
+    "finish one study to a publishable result;",
+    "ask an outside group to repeat it."
+   ],
+   "missing_ru": [
+    "вести один открытый список заявок и их итогов;",
+    "довести одно исследование до публикации;",
+    "попросить стороннюю группу его повторить."
+   ],
+   "sides": [
+    {
+     "step": 4,
+     "dir": "in",
+     "stage": "on",
+     "en": "Patrons",
+     "ru": "Меценаты",
+     "fact_en": "gifts, not revenue; owner-stated, not verified",
+     "fact_ru": "меценатство, а не выручка; со слов владельца, не проверено",
+     "link": {
+      "stage": "on",
+      "kind": "money",
+      "en": "support research today",
+      "ru": "помогают исследованиям"
+     },
+     "sources": [
+      "funding",
+      "wheel"
+     ]
+    },
+    {
+     "step": 2,
+     "dir": "in",
+     "stage": "plan",
+     "en": "Agricultural study",
+     "ru": "Аграрное исследование",
+     "fact_en": "the trial is designed, there are no results",
+     "fact_ru": "опыт спроектирован, результатов нет",
+     "link": {
+      "stage": "plan",
+      "kind": "product",
+      "en": "the subject for agricultural funds",
+      "ru": "тема для аграрных фондов"
+     },
+     "sources": [
+      "research-money"
+     ]
+    }
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "id": "tarot",
+   "en": "Tarot: book, course, diploma, cards, exchange",
+   "ru": "Таро: книга, курс, диплом, карты, биржа",
+   "sub_en": "How a reader of the book becomes a student with a diploma and a buyer of the cards, and where the subject goes next.",
+   "sub_ru": "Как читатель книги становится учеником с дипломом и покупателем карт и куда эта тема ведёт дальше.",
+   "steps": [
+    {
+     "id": "book",
+     "stage": "on",
+     "en": "2018 Tarot book",
+     "ru": "Книга о Таро 2018 года",
+     "fact_en": "by Denis Banchenko; copyright on the book and the course, held by ASRP (owner-stated, not verified)",
+     "fact_ru": "автор — Денис Банченко; авторское право на книгу и на курс у ASRP (со слов владельца, не проверено)",
+     "detail_en": "The road begins with Denis Banchenko’s book on Tarot. Copyright covers both the book and the course, and ASRP holds both (owner-stated, not verified).",
+     "detail_ru": "Дорога начинается с книги Дениса Банченко о Таро. Авторское право есть и на книгу, и на курс, оба права у ASRP (со слов владельца, не проверено).",
+     "sources": [
+      "school",
+      "goods"
+     ]
+    },
+    {
+     "id": "text",
+     "stage": "on",
+     "en": "Free school text",
+     "ru": "Бесплатный текст школы",
+     "fact_en": "open archive, reading is free",
+     "fact_ru": "открытый архив, читать можно бесплатно",
+     "detail_en": "A text on Tarot is in the school's open archive, so a person can get to know the subject before paying.",
+     "detail_ru": "Текст о Таро лежит в открытом архиве школы: с темой можно познакомиться до покупки.",
+     "sources": [
+      "school"
+     ]
+    },
+    {
+     "id": "course",
+     "stage": "on",
+     "en": "Course “Tarot: Semiotics and Hermeneutics”",
+     "ru": "Курс «Таро: семиотика и герменевтика»",
+     "fact_en": "ready: 6 modules, 25 lessons",
+     "fact_ru": "готов: 6 модулей, 25 уроков",
+     "amount": {
+      "value": 1480,
+      "currency": "USD",
+      "evidence": "price"
+     },
+     "detail_en": "The course is ready and on sale on the school’s own platform. It teaches Tarot as practice and tradition; a spread is not a way to predict the future.",
+     "detail_ru": "Курс готов и продаётся на собственной платформе школы. Таро здесь — практика и традиция; расклад не способ предсказать будущее.",
+     "sources": [
+      "school"
+     ]
+    },
+    {
+     "id": "diploma",
+     "stage": "on",
+     "en": "Accreditation and diploma",
+     "ru": "Аккредитация и диплом",
+     "fact_en": "the school’s rule for every course",
+     "fact_ru": "правило школы для каждого курса",
+     "gate": true,
+     "detail_en": "The student completes the course, the school accredits them and issues a diploma. The diploma’s serial number is planned.",
+     "detail_ru": "Ученик проходит курс, школа его аккредитует и выдаёт диплом. Серийный номер диплома в планах.",
+     "sources": [
+      "owner",
+      "school"
+     ]
+    },
+    {
+     "id": "cards",
+     "stage": "dev",
+     "en": "Study cards with a guide-journal",
+     "ru": "Учебные карты и дневник-путеводитель",
+     "fact_en": "22 major and 8 method cards, for use with any deck; the cards are ready, launch planned for June 2027",
+     "fact_ru": "22 карты старших арканов и 8 карт метода, подходят к любой колоде; карты готовы, запуск намечен на июнь 2027",
+     "amount": {
+      "unset": true
+     },
+     "detail_en": "The cards are ready and work with any deck. The launch is planned for June 2027; the price is not set.",
+     "detail_ru": "Карты готовы и подходят к любой колоде. Запуск намечен на июнь 2027 года, цена не назначена.",
+     "sources": [
+      "goods"
+     ]
+    },
+    {
+     "id": "deck",
+     "stage": "plan",
+     "en": "Full own Tarot deck",
+     "ru": "Полная собственная колода Таро",
+     "fact_en": "the next item after the study cards",
+     "fact_ru": "следующий товар после учебных карт",
+     "amount": {
+      "unset": true
+     },
+     "detail_en": "A full deck of the school's own is planned. No date or price is set.",
+     "detail_ru": "Полная собственная колода — в планах. Даты и цены пока нет.",
+     "sources": [
+      "owner"
+     ]
+    },
+    {
+     "id": "exchange",
+     "stage": "plan",
+     "en": "Tarot readings on ASRP.exchange",
+     "ru": "Расклады Таро на ASRP.exchange",
+     "fact_en": "a listed category of the exchange; the exchange is not built",
+     "fact_ru": "категория биржи; сама биржа не построена",
+     "detail_en": "Tarot readings are a category of ASRP.exchange, as its project page says and the owner confirms. The exchange is planned: it is not built, and nothing is traded. A reading is a practice, not a way to predict the future.",
+     "detail_ru": "Расклады Таро — одна из категорий ASRP.exchange: так написано на странице проекта, и это подтверждает владелец. Биржа в планах: она не построена, на ней ничего не продаётся. Расклад — это практика, а не способ предсказать будущее.",
+     "sources": [
+      "owner",
+      "ecosystem"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "stage": "on",
+     "kind": "person",
+     "en": "looks for more on the subject",
+     "ru": "ищет, что ещё почитать"
+    },
+    {
+     "stage": "on",
+     "kind": "person",
+     "en": "enrols in the course",
+     "ru": "идёт учиться на курс"
+    },
+    {
+     "stage": "on",
+     "kind": "right",
+     "en": "completes the course",
+     "ru": "окончил курс"
+    },
+    {
+     "stage": "dev",
+     "kind": "product",
+     "en": "the graduate buys cards for practice",
+     "ru": "выпускник покупает карты для практики"
+    },
+    {
+     "stage": "plan",
+     "kind": "product",
+     "en": "moves on to the full deck",
+     "ru": "переходит к полной колоде"
+    },
+    {
+     "stage": "plan",
+     "kind": "product",
+     "en": "readings become a category",
+     "ru": "расклады становятся категорией"
+    }
+   ],
+   "sides": [
+    {
+     "step": 4,
+     "dir": "out",
+     "stage": "dev",
+     "en": "Author’s right on asrp.tech",
+     "ru": "Право автора на asrp.tech",
+     "fact_en": "for a course or consultations of one's own; e-mail confirmation in development",
+     "fact_ru": "для своего курса или консультаций; подтверждение почты в разработке",
+     "link": {
+      "stage": "dev",
+      "kind": "right",
+      "en": "wants to teach",
+      "ru": "хочет преподавать"
+     },
+     "sources": [
+      "tech"
+     ]
+    },
+    {
+     "step": 3,
+     "dir": "out",
+     "stage": "on",
+     "en": "Course “Extrasensory Perception”",
+     "ru": "Курс «Экстрасенсорика»",
+     "fact_en": "continues Tarot in module 6 and in module 8, “Minor Arcana practicum: higher school of the operator”; one of two courses considered for the certified operator, a planned role",
+     "fact_ru": "продолжает Таро в модуле 6 и в модуле 8 «Практикум Малых Арканов: Высшая школа оператора»; один из двух курсов, из которых выбирают курс оператора; сама роль в планах",
+     "link": {
+      "stage": "on",
+      "kind": "person",
+      "en": "can go on studying",
+      "ru": "может учиться дальше"
+     },
+     "sources": [
+      "school"
+     ]
+    }
+   ],
+   "sales": [
+    {
+     "step": 3,
+     "stage": "on",
+     "en": "The student pays for the course",
+     "ru": "Ученик платит за курс",
+     "amount": {
+      "value": 1480,
+      "currency": "USD",
+      "evidence": "price"
+     },
+     "to": [
+      {
+       "en": "80% to the course author",
+       "ru": "80 % автору курса"
+      },
+      {
+       "en": "20% to the platform",
+       "ru": "20 % платформе"
+      }
+     ]
+    },
+    {
+     "step": 5,
+     "stage": "dev",
+     "en": "The buyer pays for the cards",
+     "ru": "Покупатель платит за карты",
+     "amount": {
+      "unset": true
+     },
+     "to": [
+      {
+       "en": "80% to the seller",
+       "ru": "80 % продавцу"
+      },
+      {
+       "en": "20% to the platform",
+       "ru": "20 % платформе"
+      }
+     ]
+    }
+   ],
+   "thread": {
+    "en": "One naming scheme from Tarot to the chocolate: ASRP’s own names, confirmed by the owner, not a physical claim",
+    "ru": "Одна схема названий от Таро до шоколада: собственные названия ASRP, подтверждены владельцем; это не физическое утверждение",
+    "cells": [
+     {
+      "stage": "on",
+      "en": "22 Major Arcana and the channels of the Tree of Life",
+      "ru": "22 старших аркана и каналы Древа жизни",
+      "fact_en": "journal article 002",
+      "fact_ru": "статья 002 журнала"
+     },
+     {
+      "stage": "dev",
+      "en": "Emitter channels 17, 19, 21",
+      "ru": "Каналы излучателя 17, 19, 21",
+      "fact_en": "used in the field studies; no effect is confirmed",
+      "fact_ru": "используются в исследованиях поля; эффект не подтверждён"
+     },
+     {
+      "stage": "dev",
+      "en": "“Channel 19” chocolate",
+      "ru": "Шоколад «Канал 19»",
+      "fact_en": "packaging stage",
+      "fact_ru": "этап упаковки"
+     }
+    ]
+   }
+  },
+  {
+   "id": "expert",
+   "en": "From student to expert on ASRP.art",
+   "ru": "От ученика до эксперта ASRP.art",
+   "sub_en": "How a school graduate gets the right to assess artworks, and where the money goes when a work is sold.",
+   "sub_ru": "Как выпускник школы получает право оценивать работы и куда идут деньги, когда работу покупают.",
+   "steps": [
+    {
+     "id": "account",
+     "stage": "on",
+     "en": "One account: ASRP ID",
+     "ru": "Один аккаунт: ASRP ID",
+     "fact_en": "the same sign-in for the school, asrp.tech and ASRP.art",
+     "fact_ru": "один вход в школу, на asrp.tech и на ASRP.art",
+     "detail_en": "A person signs up once. The same account opens the school, asrp.tech and ASRP.art.",
+     "detail_ru": "Человек регистрируется один раз. Этот же аккаунт открывает школу, asrp.tech и ASRP.art.",
+     "sources": [
+      "tech"
+     ]
+    },
+    {
+     "id": "course",
+     "stage": "on",
+     "en": "A course at the school",
+     "ru": "Курс в школе",
+     "fact_en": "14 courses on sale",
+     "fact_ru": "14 курсов в продаже",
+     "amount": {
+      "low": 1480,
+      "high": 9990,
+      "currency": "USD",
+      "evidence": "price"
+     },
+     "detail_en": "The student pays for a course and completes it. Our records do not say which courses count towards the expert role.",
+     "detail_ru": "Ученик оплачивает курс и проходит его. Какие именно курсы нужны эксперту, в записях не указано.",
+     "sources": [
+      "school"
+     ]
+    },
+    {
+     "id": "diploma",
+     "stage": "on",
+     "en": "Accreditation and diploma",
+     "ru": "Аккредитация и диплом",
+     "fact_en": "the school’s rule for every course",
+     "fact_ru": "правило школы для каждого курса",
+     "gate": true,
+     "detail_en": "The student completes the course, the school accredits them and issues a diploma. The diploma’s serial number is planned.",
+     "detail_ru": "Ученик проходит курс, школа его аккредитует и выдаёт диплом. Серийный номер диплома в планах.",
+     "sources": [
+      "owner",
+      "school"
+     ]
+    },
+    {
+     "id": "accreditation",
+     "stage": "dev",
+     "en": "Expert application on asrp.tech",
+     "ru": "Заявка эксперта на asrp.tech",
+     "fact_en": "asks for the diploma’s number; the e-mail confirmation step is in development",
+     "fact_ru": "спрашивает номер диплома; шаг подтверждения почты в разработке",
+     "detail_en": "The graduate files an application of the kind “ASRP.art expert”. The form asks for the number of the school’s document, and diplomas have no serial number yet.",
+     "detail_ru": "Выпускник подаёт заявку, вид — «эксперт ASRP.art». Форма спрашивает номер документа школы, а серийных номеров у дипломов пока нет.",
+     "sources": [
+      "tech"
+     ]
+    },
+    {
+     "id": "expert",
+     "stage": "built",
+     "en": "Expert on ASRP.art",
+     "ru": "Эксперт ASRP.art",
+     "fact_en": "checks rules and documents, not value or authenticity",
+     "fact_ru": "проверяет правила и документы, а не стоимость и подлинность",
+     "detail_en": "The role is built on the site. An expert checks that the rules are followed and the documents are in order; they do not set a value or confirm authenticity.",
+     "detail_ru": "Роль на площадке построена. Эксперт проверяет соблюдение правил и документы; стоимость он не определяет и подлинность не подтверждает.",
+     "sources": [
+      "art"
+     ]
+    },
+    {
+     "id": "reports",
+     "stage": "built",
+     "en": "Three blind reports",
+     "ru": "Три независимых заключения",
+     "fact_en": "the experts do not see each other's reports; the majority decides",
+     "fact_ru": "эксперты не видят заключений друг друга; решает большинство",
+     "detail_en": "Three experts assess each work separately, and the majority decides.",
+     "detail_ru": "Каждую работу три эксперта оценивают отдельно, решает большинство.",
+     "sources": [
+      "art"
+     ]
+    },
+    {
+     "id": "qr",
+     "stage": "built",
+     "en": "Assessment certificate with a QR code",
+     "ru": "Сертификат оценки с QR-кодом",
+     "fact_en": "the buyer sees that the work was assessed",
+     "fact_ru": "покупатель видит, что работу оценили",
+     "detail_en": "The work receives a certificate with a QR code and is listed for sale.",
+     "detail_ru": "Работа получает сертификат с QR-кодом, и её выставляют на продажу.",
+     "sources": [
+      "art"
+     ]
+    },
+    {
+     "id": "sale",
+     "stage": "built",
+     "en": "The work is sold",
+     "ru": "Работу покупают",
+     "fact_en": "through the ecosystem payment",
+     "fact_ru": "через общую оплату экосистемы",
+     "detail_en": "The buyer pays through the ecosystem payment. The site shows three works; no sale is on record.",
+     "detail_ru": "Покупатель платит через общую оплату экосистемы. На сайте три работы; записей о продажах нет.",
+     "sources": [
+      "art"
+     ]
+    },
+    {
+     "id": "payout",
+     "stage": "plan",
+     "en": "Payment to the expert",
+     "ru": "Оплата эксперту",
+     "fact_en": "the rule and the rate are not set",
+     "fact_ru": "правило и ставка не установлены",
+     "detail_en": "Payment to experts is planned. Neither the rule nor the rate is set.",
+     "detail_ru": "Оплата экспертам в планах. Ни правила, ни ставки пока нет.",
+     "sources": [
+      "art"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "stage": "on",
+     "kind": "person",
+     "en": "picks and pays for a course",
+     "ru": "выбирает курс и платит"
+    },
+    {
+     "stage": "on",
+     "kind": "right",
+     "en": "completes the course",
+     "ru": "окончил курс"
+    },
+    {
+     "stage": "dev",
+     "kind": "right",
+     "en": "applies with the diploma",
+     "ru": "подаёт заявку с дипломом"
+    },
+    {
+     "stage": "dev",
+     "kind": "right",
+     "en": "is approved as an expert",
+     "ru": "получает роль эксперта"
+    },
+    {
+     "stage": "built",
+     "kind": "person",
+     "en": "assesses the work",
+     "ru": "оценивает работу"
+    },
+    {
+     "stage": "built",
+     "kind": "product",
+     "en": "the work passes the assessment",
+     "ru": "работа прошла оценку"
+    },
+    {
+     "stage": "built",
+     "kind": "product",
+     "en": "the work goes on sale",
+     "ru": "работа идёт в продажу"
+    },
+    {
+     "stage": "plan",
+     "kind": "money",
+     "en": "pay for assessing",
+     "ru": "плата за оценку"
+    }
+   ],
+   "sides": [
+    {
+     "step": 6,
+     "dir": "in",
+     "stage": "built",
+     "en": "The author files a work with a passport",
+     "ru": "Автор подаёт работу с паспортом",
+     "fact_en": "",
+     "fact_ru": "",
+     "link": {
+      "stage": "built",
+      "kind": "product",
+      "en": "the work is sent for assessment",
+      "ru": "работа идёт на оценку"
+     },
+     "sources": [
+      "art"
+     ]
+    },
+    {
+     "step": 8,
+     "dir": "out",
+     "stage": "built",
+     "en": "Payout to the author of the work",
+     "ru": "Выплата автору работы",
+     "fact_en": "recorded by staff, checked by a second person",
+     "fact_ru": "записывает сотрудник, проверяет второй человек",
+     "link": {
+      "stage": "built",
+      "kind": "money",
+      "en": "the author's share of the sale",
+      "ru": "доля автора с продажи"
+     },
+     "sources": [
+      "art"
+     ]
+    }
+   ],
+   "sales": [
+    {
+     "step": 2,
+     "stage": "on",
+     "en": "The student pays for a course",
+     "ru": "Ученик платит за курс",
+     "amount": {
+      "low": 1480,
+      "high": 9990,
+      "currency": "USD",
+      "evidence": "price"
+     },
+     "to": [
+      {
+       "en": "80% to the course author",
+       "ru": "80 % автору курса"
+      },
+      {
+       "en": "20% to the platform",
+       "ru": "20 % платформе"
+      }
+     ]
+    },
+    {
+     "step": 8,
+     "stage": "built",
+     "en": "The buyer pays for the work",
+     "ru": "Покупатель платит за работу",
+     "to": [
+      {
+       "en": "80% to the author of the work",
+       "ru": "80 % автору работы"
+      },
+      {
+       "en": "20% to the platform",
+       "ru": "20 % платформе"
+      },
+      {
+       "en": "The expert's pay: not set",
+       "ru": "Оплата эксперту: не установлена",
+       "stage": "plan"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "operator",
+   "en": "From student to certified operator",
+   "ru": "От ученика до сертифицированного оператора",
+   "sub_en": "How a graduate will be able to certify crystals. The training is on sale; the role itself is planned.",
+   "sub_ru": "Как выпускник сможет сертифицировать кристаллы. Обучение уже продаётся, сама роль в планах.",
+   "steps": [
+    {
+     "id": "course",
+     "stage": "on",
+     "en": "Course “Extrasensory Perception” or “Artifacts”",
+     "ru": "Курс «Экстрасенсорика» или «Артефакты»",
+     "fact_en": "Extrasensory Perception: USD 3,420, module 8 prepares an operator; Artifacts: USD 3,374; published prices; which of the two is the operator’s course is being decided",
+     "fact_ru": "«Экстрасенсорика»: 3 420 долларов, модуль 8 готовит оператора; «Артефакты»: 3 374 доллара; опубликованные цены; какой из двух станет курсом оператора, решается",
+     "detail_en": "Both courses are on sale. Extrasensory Perception costs USD 3,420 and has 37 of 40 lessons ready; its module 8, “higher school of the operator”, prepares an operator. Artifacts costs USD 3,374, and its programme is being written. Which of the two is the operator’s course is being decided. Both teach practice and tradition, not a scientifically confirmed method.",
+     "detail_ru": "Оба курса продаются. «Экстрасенсорика» стоит 3 420 долларов, готовы 37 из 40 уроков; её модуль 8, «Высшая школа оператора», готовит оператора. «Артефакты» стоят 3 374 доллара, программа пишется. Какой из двух станет курсом оператора, решается. Оба учат практике и традиции, а не научно подтверждённому методу.",
+     "sources": [
+      "school"
+     ]
+    },
+    {
+     "id": "module",
+     "stage": "on",
+     "en": "Module 8: “higher school of the operator”",
+     "ru": "Модуль 8: «Высшая школа оператора»",
+     "fact_en": "in Extrasensory Perception: attention, a journal, body sensitivity, telling signal from noise",
+     "fact_ru": "в «Экстрасенсорике»: внимание, дневник, чуткость к телу, умение отличать сигнал от шума",
+     "detail_en": "This module of Extrasensory Perception trains an operator: stable attention, keeping a journal, body sensitivity and telling signal from noise. This is how the school describes its practice.",
+     "detail_ru": "Этот модуль «Экстрасенсорики» готовит оператора: держать внимание, вести дневник, слышать своё тело и отличать сигнал от шума. Так школа описывает свою практику.",
+     "sources": [
+      "school"
+     ]
+    },
+    {
+     "id": "diploma",
+     "stage": "on",
+     "en": "Accreditation and diploma",
+     "ru": "Аккредитация и диплом",
+     "fact_en": "the school’s rule for every course",
+     "fact_ru": "правило школы для каждого курса",
+     "gate": true,
+     "detail_en": "The student completes the course, the school accredits them and issues a diploma. The diploma’s serial number is planned.",
+     "detail_ru": "Ученик проходит курс, школа его аккредитует и выдаёт диплом. Серийный номер диплома в планах.",
+     "sources": [
+      "owner",
+      "school"
+     ]
+    },
+    {
+     "id": "programme",
+     "stage": "plan",
+     "en": "Crystal certification programme",
+     "ru": "Программа сертификации кристаллов",
+     "fact_en": "the closest built model is the three-expert assessment on ASRP.art",
+     "fact_ru": "ближайший построенный образец — оценка трёх экспертов на ASRP.art",
+     "detail_en": "A separate programme will say how a crystal is checked. The closest model that is already built is the assessment by three experts on ASRP.art.",
+     "detail_ru": "Отдельная программа определит, как проверяют кристалл. Ближайший построенный образец — оценка трёх экспертов на ASRP.art.",
+     "sources": [
+      "school",
+      "art"
+     ]
+    },
+    {
+     "id": "operator",
+     "stage": "plan",
+     "en": "Certified operator",
+     "ru": "Сертифицированный оператор",
+     "fact_en": "buying a course does not give this role",
+     "fact_ru": "покупка курса этой роли не даёт",
+     "detail_en": "The graduate receives the role after the programme. It cannot be obtained today, and buying a course does not give it.",
+     "detail_ru": "Роль выпускник получает после программы. Сегодня её получить нельзя, и покупка курса её не даёт.",
+     "sources": [
+      "school"
+     ]
+    },
+    {
+     "id": "check",
+     "stage": "plan",
+     "en": "Certifies a DAAT crystal",
+     "ru": "Сертифицирует кристалл DAAT",
+     "fact_en": "numbered crystals, a series of 32",
+     "fact_ru": "номерные кристаллы, серия из 32 штук",
+     "detail_en": "The operator certifies a numbered crystal. What exactly is checked, the programme still has to say; no effect on health or thinking is claimed.",
+     "detail_ru": "Оператор сертифицирует номерной кристалл. Что именно он проверяет, ещё предстоит записать в программе; влияния на здоровье или мышление никто не обещает.",
+     "sources": [
+      "school",
+      "goods"
+     ]
+    },
+    {
+     "id": "shop",
+     "stage": "dev",
+     "en": "The crystal is sold in the shop",
+     "ru": "Кристалл продаётся в магазине",
+     "fact_en": "first the campaign, then the shop",
+     "fact_ru": "сначала кампания, затем магазин",
+     "amount": {
+      "value": 3500,
+      "currency": "USD",
+      "evidence": "price"
+     },
+     "detail_en": "The crystal goes on sale: first in the crowdfunding campaign, then in the shop, which is in development.",
+     "detail_ru": "Кристалл поступает в продажу: сначала в краудфандинговой кампании, затем в магазине, который сейчас в разработке.",
+     "sources": [
+      "goods"
+     ]
+    },
+    {
+     "id": "share",
+     "stage": "plan",
+     "en": "The operator's share",
+     "ru": "Доля оператора",
+     "fact_en": "for each certified crystal; the size is not set",
+     "fact_ru": "за каждый сертифицированный кристалл; размер не установлен",
+     "detail_en": "The operator receives a share for each certified crystal. Its size is not set, and it is not recorded whose part it comes from, the seller's or the platform's.",
+     "detail_ru": "Оператор получает долю за каждый сертифицированный кристалл. Размер не установлен; не записано и то, из чьей части она платится — продавца или платформы.",
+     "sources": [
+      "school",
+      "owner"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "stage": "on",
+     "kind": "person",
+     "en": "reaches the operator module",
+     "ru": "доходит до модуля об операторе"
+    },
+    {
+     "stage": "on",
+     "kind": "right",
+     "en": "completes the course",
+     "ru": "окончил курс"
+    },
+    {
+     "stage": "plan",
+     "kind": "right",
+     "en": "is admitted to the programme with the diploma",
+     "ru": "с дипломом поступает на программу"
+    },
+    {
+     "stage": "plan",
+     "kind": "right",
+     "en": "passes the programme",
+     "ru": "прошёл программу"
+    },
+    {
+     "stage": "plan",
+     "kind": "person",
+     "en": "gets a crystal to check",
+     "ru": "получает кристалл на проверку"
+    },
+    {
+     "stage": "plan",
+     "kind": "product",
+     "en": "the crystal goes on sale with a certificate",
+     "ru": "кристалл поступает в продажу с сертификатом"
+    },
+    {
+     "stage": "plan",
+     "kind": "money",
+     "en": "a share of the sale",
+     "ru": "доля с продажи"
+    }
+   ],
+   "sides": [
+    {
+     "step": 1,
+     "dir": "in",
+     "stage": "on",
+     "en": "Free school texts",
+     "ru": "Бесплатные тексты школы",
+     "fact_en": "a way to get to know the subject before paying",
+     "fact_ru": "можно познакомиться с темой до покупки",
+     "link": {
+      "stage": "on",
+      "kind": "person",
+      "en": "reads, then enrols",
+      "ru": "читает, потом идёт учиться"
+     },
+     "sources": [
+      "school"
+     ]
+    },
+    {
+     "step": 1,
+     "dir": "in",
+     "stage": "on",
+     "en": "UAP study",
+     "ru": "Исследование UAP",
+     "fact_en": "its perception protocol is linked to Extrasensory Perception; no record that graduates took part, and it does not confirm the course",
+     "fact_ru": "протокол восприятия связан с «Экстрасенсорикой»; записей об участии выпускников нет, и курса он не подтверждает",
+     "link": {
+      "stage": "on",
+      "kind": "product",
+      "en": "a shared subject",
+      "ru": "общая тема"
+     },
+     "sources": [
+      "school"
+     ]
+    },
+    {
+     "step": 1,
+     "dir": "in",
+     "stage": "on",
+     "en": "Course “Tarot: Semiotics and Hermeneutics”",
+     "ru": "Курс «Таро: семиотика и герменевтика»",
+     "fact_en": "a good first course: modules 6 and 8 of Extrasensory Perception build on Tarot",
+     "fact_ru": "с него удобно начать: модули 6 и 8 «Экстрасенсорики» опираются на Таро",
+     "link": {
+      "stage": "on",
+      "kind": "person",
+      "en": "goes on studying",
+      "ru": "идёт учиться дальше"
+     },
+     "sources": [
+      "school"
+     ]
+    }
+   ],
+   "sales": [
+    {
+     "step": 1,
+     "stage": "on",
+     "en": "The student pays for the course",
+     "ru": "Ученик платит за курс",
+     "amount": {
+      "low": 3374,
+      "high": 3420,
+      "currency": "USD",
+      "evidence": "price"
+     },
+     "to": [
+      {
+       "en": "80% to the course author",
+       "ru": "80 % автору курса"
+      },
+      {
+       "en": "20% to the platform",
+       "ru": "20 % платформе"
+      }
+     ]
+    },
+    {
+     "step": 7,
+     "stage": "dev",
+     "en": "The buyer pays for the crystal",
+     "ru": "Покупатель платит за кристалл",
+     "amount": {
+      "value": 3500,
+      "currency": "USD",
+      "evidence": "price"
+     },
+     "to": [
+      {
+       "en": "80% to the seller",
+       "ru": "80 % продавцу"
+      },
+      {
+       "en": "20% to the platform",
+       "ru": "20 % платформе"
+      },
+      {
+       "en": "The operator's share: not set",
+       "ru": "Доля оператора: не установлена",
+       "stage": "plan"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dreams",
+   "en": "Lucid dreams: from a paper to a course and a device",
+   "ru": "Осознанные сновидения: от статьи к курсу и прибору",
+   "sub_en": "The most complete road: a paper, media pieces, the bot and the course already work.",
+   "sub_ru": "Самая полная дорога: статья, материалы СМИ, бот и курс уже работают.",
+   "steps": [
+    {
+     "id": "paper",
+     "stage": "on",
+     "en": "2023 research paper",
+     "ru": "Научная статья 2023 года",
+     "fact_en": "on inducing lucid dreaming; an outside journal",
+     "fact_ru": "о том, как вызывать осознанные сновидения; сторонний журнал",
+     "detail_en": "The paper on inducing lucid dreaming came out in an outside journal, Brain and Nerves.",
+     "detail_ru": "Статья о том, как вызывать осознанные сновидения, вышла в стороннем журнале Brain and Nerves.",
+     "sources": [
+      "chains"
+     ]
+    },
+    {
+     "id": "media",
+     "stage": "on",
+     "en": "20 pieces in ASRP.media",
+     "ru": "20 материалов в ASRP.media",
+     "fact_en": "interviews and explainers, 2023",
+     "fact_ru": "интервью и объясняющие статьи, 2023 год",
+     "detail_en": "In 2023 the media published ten interviews and ten short explainers on the subject.",
+     "detail_ru": "В 2023 году СМИ выпустило на эту тему десять интервью и десять коротких объясняющих статей.",
+     "sources": [
+      "chains"
+     ]
+    },
+    {
+     "id": "bot",
+     "stage": "on",
+     "en": "School bot in Telegram",
+     "ru": "Бот школы в Telegram",
+     "fact_en": "articles invite the reader into the bot",
+     "fact_ru": "статьи зовут читателя в бот",
+     "detail_en": "The articles invite the reader into the school bot, and the bot leads to the course.",
+     "detail_ru": "Статьи зовут читателя в бот школы, а бот ведёт на курс.",
+     "sources": [
+      "chains"
+     ]
+    },
+    {
+     "id": "course",
+     "stage": "on",
+     "en": "Course “Lucid Dreams”",
+     "ru": "Курс «Осознанные сновидения»",
+     "fact_en": "ready: 10 modules, 33 lessons filled",
+     "fact_ru": "готов: 10 модулей, наполнены 33 урока",
+     "amount": {
+      "value": 3740,
+      "currency": "USD",
+      "evidence": "price"
+     },
+     "detail_en": "The course is ready and on sale. It is practice and tradition; the 2023 paper does not confirm what the course says.",
+     "detail_ru": "Курс готов и продаётся. Это практика и традиция; статья 2023 года утверждений курса не подтверждает.",
+     "sources": [
+      "school"
+     ]
+    },
+    {
+     "id": "diary",
+     "stage": "dev",
+     "en": "“Thirty Mornings” dream diary",
+     "ru": "Дневник сновидений «Тридцать утр»",
+     "fact_en": "the page exists; no launch date",
+     "fact_ru": "есть страница; даты запуска нет",
+     "amount": {
+      "unset": true
+     },
+     "detail_en": "A book-diary that goes with the course. Its page exists; the price and the date are not set.",
+     "detail_ru": "Книга-дневник, которая дополняет курс. Страница есть, цена и дата не назначены.",
+     "sources": [
+      "goods"
+     ]
+    },
+    {
+     "id": "device",
+     "stage": "dev",
+     "en": "Inspira-X breathing trainer",
+     "ru": "Дыхательный тренажёр Inspira-X",
+     "fact_en": "a working unit exists; a wellness trainer, not a medical device",
+     "fact_ru": "есть рабочий образец; тренажёр для хорошего самочувствия, не медицинское изделие",
+     "amount": {
+      "unset": true
+     },
+     "detail_en": "A trainer with two belts and ECG. A working unit exists, the campaign is planned for 13 April 2027, the price is not set. It is a wellness trainer, not a medical device.",
+     "detail_ru": "Тренажёр с двумя поясами и ЭКГ. Рабочий образец есть, кампания намечена на 13 апреля 2027 года, цена не назначена. Это тренажёр для хорошего самочувствия, а не медицинское изделие.",
+     "sources": [
+      "goods"
+     ]
+    },
+    {
+     "id": "research",
+     "stage": "plan",
+     "en": "New research",
+     "ru": "Новое исследование",
+     "fact_en": "the platform's share is meant for it",
+     "fact_ru": "на него предназначена доля платформы",
+     "detail_en": "The platform's share of the sales is meant for new research. When it starts to return, the road becomes a circle.",
+     "detail_ru": "Доля платформы с продаж предназначена для новых исследований. Когда она начнёт возвращаться, дорога замкнётся в круг.",
+     "sources": [
+      "wheel"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "stage": "on",
+     "kind": "product",
+     "en": "the media explains the subject",
+     "ru": "СМИ объясняет тему"
+    },
+    {
+     "stage": "on",
+     "kind": "person",
+     "en": "the reader opens the bot",
+     "ru": "читатель идёт в бот"
+    },
+    {
+     "stage": "on",
+     "kind": "person",
+     "en": "the bot leads to the course",
+     "ru": "бот ведёт на курс"
+    },
+    {
+     "stage": "dev",
+     "kind": "product",
+     "en": "a diary for the practice",
+     "ru": "дневник для практики"
+    },
+    {
+     "stage": "dev",
+     "kind": "product",
+     "en": "a trainer for breathing",
+     "ru": "тренажёр для дыхания"
+    },
+    {
+     "stage": "plan",
+     "kind": "money",
+     "en": "the platform's share returns to research",
+     "ru": "доля платформы возвращается в исследования"
+    }
+   ],
+   "sides": [
+    {
+     "step": 4,
+     "dir": "in",
+     "stage": "on",
+     "en": "Free lecture fragments",
+     "ru": "Бесплатные фрагменты лекций",
+     "fact_en": "in the school's open archive",
+     "fact_ru": "в открытом архиве школы",
+     "link": {
+      "stage": "on",
+      "kind": "person",
+      "en": "reads, then enrols",
+      "ru": "читает, потом идёт учиться"
+     },
+     "sources": [
+      "school"
+     ]
+    },
+    {
+     "step": 4,
+     "dir": "out",
+     "stage": "dev",
+     "en": "Research tariff",
+     "ru": "Исследовательский тариф",
+     "fact_en": "a discount for consent to the use of anonymised data; from the age of 18",
+     "fact_ru": "скидка за согласие на использование обезличенных данных; с 18 лет",
+     "link": {
+      "stage": "dev",
+      "kind": "product",
+      "en": "data for research",
+      "ru": "данные для науки"
+     },
+     "sources": [
+      "school"
+     ]
+    },
+    {
+     "step": 6,
+     "dir": "in",
+     "stage": "on",
+     "en": "Inspira-X study",
+     "ru": "Исследование Inspira-X",
+     "fact_en": "and an article in ASRP's own journal, DOI 10.66082/asrp-2026-001",
+     "fact_ru": "и статья в собственном журнале ASRP, DOI 10.66082/asrp-2026-001",
+     "link": {
+      "stage": "on",
+      "kind": "product",
+      "en": "the study of this device",
+      "ru": "изучает этот прибор"
+     },
+     "sources": [
+      "chains",
+      "journal"
+     ]
+    },
+    {
+     "step": 6,
+     "dir": "in",
+     "stage": "on",
+     "en": "Course “Breathing Practices”",
+     "ru": "Курс «Дыхательные практики»",
+     "fact_en": "on sale, the programme is being written",
+     "fact_ru": "продаётся, программа пишется",
+     "amount": {
+      "value": 9990,
+      "currency": "USD",
+      "evidence": "price"
+     },
+     "link": {
+      "stage": "dev",
+      "kind": "person",
+      "en": "a second road to the device",
+      "ru": "вторая дорога к прибору"
+     },
+     "sources": [
+      "school"
+     ]
+    },
+    {
+     "step": 4,
+     "dir": "out",
+     "stage": "on",
+     "en": "Accreditation and diploma",
+     "ru": "Аккредитация и диплом",
+     "fact_en": "the school’s rule for every course",
+     "fact_ru": "правило школы для каждого курса",
+     "link": {
+      "stage": "on",
+      "kind": "right",
+      "en": "completes the course",
+      "ru": "окончил курс"
+     },
+     "sources": [
+      "owner"
+     ]
+    }
+   ],
+   "sales": [
+    {
+     "step": 4,
+     "stage": "on",
+     "en": "The student pays for the course",
+     "ru": "Ученик платит за курс",
+     "amount": {
+      "value": 3740,
+      "currency": "USD",
+      "evidence": "price"
+     },
+     "to": [
+      {
+       "en": "80% to the author: USD 2,992",
+       "ru": "80 % автору: 2 992 доллара"
+      },
+      {
+       "en": "20% to the platform: USD 748",
+       "ru": "20 % платформе: 748 долларов"
+      }
+     ]
+    },
+    {
+     "step": 6,
+     "stage": "dev",
+     "en": "The buyer pays for the diary or the device",
+     "ru": "Покупатель платит за дневник или прибор",
+     "amount": {
+      "unset": true
+     },
+     "to": [
+      {
+       "en": "80% to the seller",
+       "ru": "80 % продавцу"
+      },
+      {
+       "en": "20% to the platform",
+       "ru": "20 % платформе"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "author",
+   "en": "The author's road",
+   "ru": "Дорога автора",
+   "sub_en": "How a researcher or a journalist gets the right to publish, sells their work and receives 80%.",
+   "sub_ru": "Как исследователь или журналист получает право публиковаться, продаёт свою работу и получает 80 %.",
+   "steps": [
+    {
+     "id": "account",
+     "stage": "on",
+     "en": "One account: ASRP ID",
+     "ru": "Один аккаунт: ASRP ID",
+     "fact_en": "a researcher or a journalist signs up once",
+     "fact_ru": "исследователь или журналист регистрируется один раз",
+     "detail_en": "A researcher or a journalist signs up once; the account works in every connected product.",
+     "detail_ru": "Исследователь или журналист регистрируется один раз; аккаунт действует во всех подключённых продуктах.",
+     "sources": [
+      "tech"
+     ]
+    },
+    {
+     "id": "accreditation",
+     "stage": "dev",
+     "en": "Accreditation, once for all products",
+     "ru": "Аккредитация, одна на все продукты",
+     "fact_en": "the e-mail confirmation step is in development",
+     "fact_ru": "шаг подтверждения почты в разработке",
+     "detail_en": "The author applies once on asrp.tech, and an approved author is accepted by every product.",
+     "detail_ru": "Автор подаёт одну заявку на asrp.tech, и подтверждённого автора принимают все продукты.",
+     "sources": [
+      "tech"
+     ],
+     "gate": true
+    },
+    {
+     "id": "writes",
+     "stage": "on",
+     "en": "Writes in the way that suits them",
+     "ru": "Пишет так, как удобно",
+     "fact_en": "in the web panel or with an AI assistant through a personal-key server",
+     "fact_ru": "в веб-панели или с ИИ-ассистентом через сервер с личным ключом",
+     "detail_en": "An accredited author works in the web panel or connects their own AI assistant through a personal-key server: 38 tools for the journal, 29 for the media, 88 for the school. None of them can publish.",
+     "detail_ru": "Аккредитованный автор работает в веб-панели или подключает своего ИИ-ассистента через сервер с личным ключом: 38 инструментов для журнала, 29 для СМИ, 88 для школы. Ни один не может публиковать.",
+     "sources": [
+      "journal",
+      "media",
+      "school"
+     ]
+    },
+    {
+     "id": "publication",
+     "stage": "on",
+     "en": "People review and publish",
+     "ru": "Люди проверяют и публикуют",
+     "fact_en": "in the journal, the media or the school",
+     "fact_ru": "в журнале, СМИ или школе",
+     "detail_en": "The draft goes for review, and a person makes the decision to publish. The journal is ASRP's own imprint with internal editorial review.",
+     "detail_ru": "Черновик уходит на проверку, решение о публикации принимает человек. Журнал — собственное издание ASRP с внутренней редакционной проверкой.",
+     "sources": [
+      "journal",
+      "media"
+     ]
+    },
+    {
+     "id": "sale",
+     "stage": "built",
+     "en": "Paid reading or a course",
+     "ru": "Платное чтение или курс",
+     "fact_en": "paid reading is built; courses are on sale",
+     "fact_ru": "платное чтение построено; курсы продаются",
+     "detail_en": "The reader pays for a premium article, a journal document or a course.",
+     "detail_ru": "Читатель платит за премиум-статью, документ журнала или курс.",
+     "sources": [
+      "wheel",
+      "school"
+     ]
+    },
+    {
+     "id": "payout",
+     "stage": "built",
+     "en": "80% to the author",
+     "ru": "80 % автору",
+     "fact_en": "payouts are recorded by staff; automatic ones are planned",
+     "fact_ru": "выплаты записывают сотрудники; автоматические — в планах",
+     "detail_en": "80% of the price is the author's, 20% the platform's. The income journal is built, staff record the payouts, and automatic payouts are planned.",
+     "detail_ru": "80 % цены — автору, 20 % — платформе. Журнал доходов построен, выплаты записывают сотрудники, автоматические выплаты в планах.",
+     "sources": [
+      "tech"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "stage": "on",
+     "kind": "person",
+     "en": "fills in the application",
+     "ru": "заполняет заявку"
+    },
+    {
+     "stage": "dev",
+     "kind": "right",
+     "en": "may submit work",
+     "ru": "может подавать работы"
+    },
+    {
+     "stage": "on",
+     "kind": "product",
+     "en": "the draft goes for review",
+     "ru": "черновик уходит на проверку"
+    },
+    {
+     "stage": "built",
+     "kind": "product",
+     "en": "the work goes on sale",
+     "ru": "работа идёт в продажу"
+    },
+    {
+     "stage": "built",
+     "kind": "money",
+     "en": "the author's share",
+     "ru": "доля автора"
+    }
+   ],
+   "sides": [
+    {
+     "step": 2,
+     "dir": "out",
+     "stage": "on",
+     "en": "Author's support page",
+     "ru": "Страница поддержки автора",
+     "fact_en": "with statistics on where supporters come from",
+     "fact_ru": "со статистикой, откуда приходят те, кто поддерживает",
+     "link": {
+      "stage": "on",
+      "kind": "right",
+      "en": "an accredited author can turn it on",
+      "ru": "автор может её включить"
+     },
+     "sources": [
+      "tech"
+     ]
+    },
+    {
+     "step": 2,
+     "dir": "in",
+     "stage": "on",
+     "en": "Graduate with a school diploma",
+     "ru": "Выпускник с дипломом школы",
+     "fact_en": "accredited by the school",
+     "fact_ru": "аккредитован школой",
+     "link": {
+      "stage": "dev",
+      "kind": "right",
+      "en": "applies to publish and teach",
+      "ru": "подаёт заявку, чтобы публиковать и преподавать"
+     },
+     "sources": [
+      "owner"
+     ]
+    },
+    {
+     "step": 3,
+     "dir": "in",
+     "stage": "dev",
+     "en": "AION package",
+     "ru": "Пакет AION",
+     "fact_en": "Course package is built for internal work; media and journal packages are planned",
+     "fact_ru": "пакет «Курс» построен для внутренней работы; пакеты для СМИ и журнала — в планах",
+     "link": {
+      "stage": "dev",
+      "kind": "product",
+      "en": "a third way to prepare a draft",
+      "ru": "третий способ готовить черновик"
+     },
+     "sources": [
+      "aion"
+     ]
+    },
+    {
+     "step": 4,
+     "dir": "out",
+     "stage": "built",
+     "en": "Related materials",
+     "ru": "Связанные материалы",
+     "fact_en": "links between an article, a paper, a course and an artwork",
+     "fact_ru": "ссылки между статьёй СМИ, научной статьёй, курсом и художественной работой",
+     "link": {
+      "stage": "built",
+      "kind": "person",
+      "en": "the reader goes on to another product",
+      "ru": "читатель идёт в другой продукт"
+     },
+     "sources": [
+      "tech"
+     ]
+    },
+    {
+     "step": 4,
+     "dir": "in",
+     "stage": "plan",
+     "en": "Author's fee for publication",
+     "ru": "Плата автора за публикацию",
+     "fact_en": "in the journal only; the amount is not set",
+     "fact_ru": "только в журнале; размер не установлен",
+     "link": {
+      "stage": "plan",
+      "kind": "money",
+      "en": "the author pays the journal",
+      "ru": "автор платит журналу"
+     },
+     "sources": [
+      "journal"
+     ]
+    }
+   ],
+   "sales": [
+    {
+     "step": 5,
+     "stage": "built",
+     "en": "The reader pays for access or a course",
+     "ru": "Читатель платит за доступ или курс",
+     "to": [
+      {
+       "en": "80% to the author",
+       "ru": "80 % автору"
+      },
+      {
+       "en": "20% to the platform",
+       "ru": "20 % платформе"
+      }
+     ]
+    },
+    {
+     "step": 2,
+     "stage": "on",
+     "en": "The reader supports the author",
+     "ru": "Читатель поддерживает автора",
+     "to": [
+      {
+       "en": "To the author; the split is not recorded",
+       "ru": "Автору; деление не записано"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "engineering",
+   "en": "The engineering ladder and the embedded kit",
+   "ru": "Инженерная лестница и набор электроники",
+   "sub_en": "Five steps from microelectronics to a robot. The second step is ready, and a kit is planned for it.",
+   "sub_ru": "Пять ступеней от микроэлектроники до робота. Вторая ступень готова, для неё запланирован набор.",
+   "steps": [
+    {
+     "id": "micro",
+     "stage": "on",
+     "en": "Microelectronics",
+     "ru": "Микроэлектроника",
+     "fact_en": "on sale, the programme is being written",
+     "fact_ru": "продаётся, программа пишется",
+     "amount": {
+      "value": 3000,
+      "currency": "USD",
+      "evidence": "price"
+     },
+     "detail_en": "The first step of the ladder. The course is on sale, its programme is being written.",
+     "detail_ru": "Первая ступень лестницы. Курс продаётся, программа пишется.",
+     "sources": [
+      "school"
+     ]
+    },
+    {
+     "id": "embedded",
+     "stage": "on",
+     "en": "Embedded Systems",
+     "ru": "Встроенные системы",
+     "fact_en": "ready: 15 modules, 52 lessons",
+     "fact_ru": "готов: 15 модулей, 52 урока",
+     "amount": {
+      "value": 3000,
+      "currency": "USD",
+      "evidence": "price"
+     },
+     "detail_en": "The ready step: 15 modules and 52 lessons.",
+     "detail_ru": "Готовая ступень: 15 модулей и 52 урока.",
+     "sources": [
+      "school"
+     ]
+    },
+    {
+     "id": "rtos",
+     "stage": "on",
+     "en": "RTOS and Embedded OS",
+     "ru": "RTOS и встраиваемые ОС",
+     "fact_en": "on sale, the programme is being written",
+     "fact_ru": "продаётся, программа пишется",
+     "amount": {
+      "value": 3000,
+      "currency": "USD",
+      "evidence": "price"
+     },
+     "detail_en": "Real-time operating systems. On sale, the programme is being written.",
+     "detail_ru": "Операционные системы реального времени. Курс продаётся, программа пишется.",
+     "sources": [
+      "school"
+     ]
+    },
+    {
+     "id": "protocols",
+     "stage": "on",
+     "en": "Communication Protocols and Telemetry",
+     "ru": "Протоколы связи и телеметрия",
+     "fact_en": "on sale, the programme is being written",
+     "fact_ru": "продаётся, программа пишется",
+     "amount": {
+      "value": 3000,
+      "currency": "USD",
+      "evidence": "price"
+     },
+     "detail_en": "How devices exchange data. On sale, the programme is being written.",
+     "detail_ru": "Как устройства обмениваются данными. Курс продаётся, программа пишется.",
+     "sources": [
+      "school"
+     ]
+    },
+    {
+     "id": "robotics",
+     "stage": "on",
+     "en": "Robotics, or Security, SSH and Debugging",
+     "ru": "Робототехника либо безопасность, SSH и отладка",
+     "fact_en": "one of two courses; both programmes are being written",
+     "fact_ru": "один из двух курсов; обе программы пишутся",
+     "amount": {
+      "value": 3000,
+      "currency": "USD",
+      "evidence": "price"
+     },
+     "detail_en": "The last step is a choice of two courses at the same price. Both are on sale, both programmes are being written.",
+     "detail_ru": "Последняя ступень — один из двух курсов на выбор, цена одинаковая. Оба продаются, обе программы пишутся.",
+     "sources": [
+      "school"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "stage": "dev",
+     "kind": "person",
+     "en": "the next step",
+     "ru": "следующая ступень"
+    },
+    {
+     "stage": "dev",
+     "kind": "person",
+     "en": "the next step",
+     "ru": "следующая ступень"
+    },
+    {
+     "stage": "dev",
+     "kind": "person",
+     "en": "the next step",
+     "ru": "следующая ступень"
+    },
+    {
+     "stage": "dev",
+     "kind": "person",
+     "en": "chooses one of two",
+     "ru": "выбирает один из двух"
+    }
+   ],
+   "sides": [
+    {
+     "step": 2,
+     "dir": "in",
+     "stage": "on",
+     "en": "Free engineering texts",
+     "ru": "Бесплатные инженерные тексты",
+     "fact_en": "in the school's open archive",
+     "fact_ru": "в открытом архиве школы",
+     "link": {
+      "stage": "on",
+      "kind": "person",
+      "en": "reads, then enrols",
+      "ru": "читает, потом идёт учиться"
+     },
+     "sources": [
+      "school"
+     ]
+    },
+    {
+     "step": 2,
+     "dir": "out",
+     "stage": "plan",
+     "en": "Embedded kit with a book and a course",
+     "ru": "Набор по встроенным системам с книгой и курсом",
+     "fact_en": "launch planned for September 2027",
+     "fact_ru": "запуск намечен на сентябрь 2027",
+     "amount": {
+      "unset": true
+     },
+     "link": {
+      "stage": "plan",
+      "kind": "product",
+      "en": "a kit for the course",
+      "ru": "набор к курсу"
+     },
+     "sources": [
+      "goods"
+     ]
+    },
+    {
+     "step": 2,
+     "dir": "out",
+     "stage": "dev",
+     "en": "“Bench cards”",
+     "ru": "«Карты для стенда»",
+     "fact_en": "one lab card per chip or protocol; the page exists",
+     "fact_ru": "по одной лабораторной карточке на микросхему или протокол; есть страница",
+     "amount": {
+      "unset": true
+     },
+     "link": {
+      "stage": "dev",
+      "kind": "product",
+      "en": "cards for the course",
+      "ru": "карточки к курсу"
+     },
+     "sources": [
+      "goods"
+     ]
+    }
+   ],
+   "sales": [
+    {
+     "step": 2,
+     "stage": "on",
+     "en": "The student pays for a course",
+     "ru": "Ученик платит за курс",
+     "amount": {
+      "value": 3000,
+      "currency": "USD",
+      "evidence": "price"
+     },
+     "to": [
+      {
+       "en": "80% to the author: USD 2,400",
+       "ru": "80 % автору: 2 400 долларов"
+      },
+      {
+       "en": "20% to the platform: USD 600",
+       "ru": "20 % платформе: 600 долларов"
+      }
+     ]
+    },
+    {
+     "step": 2,
+     "stage": "plan",
+     "en": "The buyer pays for the kit",
+     "ru": "Покупатель платит за набор",
+     "amount": {
+      "unset": true
+     },
+     "to": [
+      {
+       "en": "80% to the seller",
+       "ru": "80 % продавцу"
+      },
+      {
+       "en": "20% to the platform",
+       "ru": "20 % платформе"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "frontier": {
+  "id": "frontier",
+  "en": "The Global Mental System map: the school, GFS and UAP",
+  "ru": "Карта Global Mental System: школа, GFS и UAP",
+  "title_en": "The Global Mental System map",
+  "title_ru": "Карта Global Mental System",
+  "sub_en": "What ASRP is building: GMS is the network, GFS is one part of it, the school brings the people, and the UAP study joins through the school.",
+  "sub_ru": "Что строит ASRP: GMS — вся сеть, GFS — одна из её частей, школа приводит людей, а исследование UAP связано с ней через школу.",
+  "nodes": [
+   {
+    "id": "gfs",
+    "stage": "dev",
+    "en": "GFS: Global Forecasting System",
+    "ru": "GFS: глобальная система прогнозирования",
+    "fact_en": "a subproject of GMS: compares dreams with events and news; subscriptions are built, the forecast flow is in development, no accuracy is claimed",
+    "fact_ru": "подпроект GMS: сравнивает сны с событиями и новостями; подписки построены, выдача прогнозов в разработке, точность не заявлена",
+    "sources": [
+     "gfs",
+     "m-gfs",
+     "gms-paper"
+    ]
+   },
+   {
+    "id": "school",
+    "stage": "on",
+    "en": "Arcanum12th school",
+    "ru": "Школа Arcanum12th",
+    "fact_en": "trains people: courses on lucid dreams and extrasensory perception, a bot with a dream diary; accredits graduates and issues a diploma",
+    "fact_ru": "готовит людей: курсы осознанных сновидений и экстрасенсорики, бот с дневником снов; аккредитует выпускников и выдаёт диплом",
+    "sources": [
+     "school",
+     "m-gms"
+    ]
+   },
+   {
+    "id": "uap",
+    "stage": "on",
+    "en": "UAP study",
+    "ru": "Исследование UAP",
+    "fact_en": "11 tracks, one experiment of its own: a single group session of perception with descriptive matches only, and an AI control test; the origin of the object is not established",
+    "fact_ru": "11 направлений, один собственный эксперимент: одна групповая сессия восприятия, совпадения только описательные, и контрольный тест ИИ; происхождение объекта не установлено",
+    "sources": [
+     "chains",
+     "m-uap"
+    ]
+   },
+   {
+    "id": "person",
+    "stage": "on",
+    "en": "Person",
+    "ru": "Человек",
+    "fact_en": "a dreamer, an artist, a forecaster",
+    "fact_ru": "сновидец, художник, прогнозист",
+    "sources": [
+     "gms-paper"
+    ]
+   },
+   {
+    "id": "entry",
+    "stage": "on",
+    "en": "Entry: dream diary in the school bot",
+    "ru": "Вход: дневник снов в боте школы",
+    "fact_en": "collection for forecasts is stated by the project, not verified; an event diary and a neurointerface are planned",
+    "fact_ru": "о сборе для прогнозов заявляет проект, не проверено; дневник событий и нейроинтерфейс в планах",
+    "sources": [
+     "gms-paper",
+     "m-gms"
+    ]
+   },
+   {
+    "id": "database",
+    "stage": "plan",
+    "hub": true,
+    "en": "GMS database",
+    "ru": "База GMS",
+    "fact_en": "a dream or an image is sorted and gets its own identifier",
+    "fact_ru": "сон или образ относят к категории, он получает свой идентификатор",
+    "sources": [
+     "gms-paper",
+     "m-gms"
+    ]
+   },
+   {
+    "id": "rights",
+    "stage": "plan",
+    "en": "Rights of the author",
+    "ru": "Права автора",
+    "fact_en": "keep it, sell it in full or give a licence",
+    "fact_ru": "оставить себе, продать целиком или дать лицензию",
+    "sources": [
+     "gms-paper"
+    ]
+   },
+   {
+    "id": "exchange",
+    "stage": "plan",
+    "en": "ASRP.exchange",
+    "ru": "ASRP.exchange",
+    "fact_en": "dreams, forecasts, art, Tarot readings; not built",
+    "fact_ru": "сны, прогнозы, искусство, расклады Таро; не построена",
+    "sources": [
+     "ecosystem",
+     "owner",
+     "gms-paper"
+    ]
+   },
+   {
+    "id": "reward",
+    "stage": "plan",
+    "en": "Reward in Kapusta",
+    "ru": "Награда в «Капусте»",
+    "fact_en": "more for a dream confirmed by an event; today Kapusta is an internal balance, no token is issued",
+    "fact_ru": "больше — за сон, который подтвердило событие; сегодня это внутренний баланс, токен не выпускался",
+    "sources": [
+     "goods",
+     "gms-paper"
+    ]
+   },
+   {
+    "id": "art",
+    "stage": "built",
+    "en": "ASRP.art",
+    "ru": "ASRP.art",
+    "fact_en": "accredited experts assess art; the site is built, its place in GMS is planned",
+    "fact_ru": "аккредитованные эксперты оценивают искусство; площадка построена, её место в GMS в планах",
+    "sources": [
+     "art",
+     "ecosystem"
+    ],
+    "part": true
+   },
+   {
+    "id": "dance",
+    "stage": "plan",
+    "en": "ASRP.dance",
+    "ru": "ASRP.dance",
+    "fact_en": "a study of complex movement; the school would certify its protocols",
+    "fact_ru": "исследование сложных движений; протоколы сертифицировала бы школа",
+    "sources": [
+     "ecosystem"
+    ],
+    "part": true
+   }
+  ],
+  "links": [
+   {
+    "from": "person",
+    "to": "entry",
+    "stage": "on",
+    "kind": "product",
+    "en": "writes down a dream",
+    "ru": "записывает сон",
+    "detail_en": "A person writes a dream into the school bot. The bot works; that the dreams are collected for forecasts is stated by the project and has not been verified.",
+    "detail_ru": "Человек записывает сон в бот школы. Бот работает; о том, что сны собирают для прогнозов, заявляет проект, это не проверено."
+   },
+   {
+    "from": "entry",
+    "to": "database",
+    "stage": "plan",
+    "kind": "product",
+    "en": "the dream gets its own number",
+    "ru": "сон получает свой номер",
+    "detail_en": "The dream is stored, sorted and given its own identifier. This is described in the paper of January 2025 and is not deployed.",
+    "detail_ru": "Сон сохраняют, относят к категории и дают ему идентификатор. Так написано в статье января 2025 года; это не развёрнуто."
+   },
+   {
+    "from": "database",
+    "to": "gfs",
+    "stage": "plan",
+    "kind": "product",
+    "en": "dreams",
+    "ru": "сны",
+    "detail_en": "GFS takes dreams, adds event diaries, news and market data, and compares them.",
+    "detail_ru": "GFS берёт сны, добавляет дневники событий, новости и данные рынков и сравнивает их."
+   },
+   {
+    "from": "gfs",
+    "to": "database",
+    "stage": "plan",
+    "kind": "product",
+    "en": "forecast cases",
+    "ru": "прогнозы",
+    "detail_en": "A match between a dream and a real event is a forecast case. It returns to the network and raises the value of the dream. No accuracy is claimed.",
+    "detail_ru": "Совпадение сна с реальным событием — это прогностический случай. Он возвращается в сеть и повышает ценность сна. Точность не заявлена."
+   },
+   {
+    "from": "database",
+    "to": "rights",
+    "stage": "plan",
+    "kind": "right",
+    "en": "the author decides",
+    "ru": "решает автор",
+    "detail_en": "The author keeps the work, sells it in full or gives a licence. A record in the author’s account keeps the right.",
+    "detail_ru": "Автор оставляет работу себе, продаёт целиком или даёт лицензию. Право записано в его аккаунте."
+   },
+   {
+    "from": "rights",
+    "to": "exchange",
+    "stage": "plan",
+    "kind": "right",
+    "en": "a right or a licence",
+    "ru": "право или лицензия",
+    "detail_en": "A buyer sends a request to the exchange, and the exchange finds matching works in the database. It is not built.",
+    "detail_ru": "Покупатель отправляет запрос на биржу, и биржа находит подходящие работы в базе. Она не построена."
+   },
+   {
+    "from": "exchange",
+    "to": "reward",
+    "stage": "plan",
+    "kind": "money",
+    "en": "the buyer pays",
+    "ru": "покупатель платит",
+    "detail_en": "The buyer pays, and the author is paid. The split and the fee are not set.",
+    "detail_ru": "Покупатель платит, автор получает деньги. Деление и комиссия не установлены."
+   },
+   {
+    "from": "reward",
+    "to": "person",
+    "stage": "plan",
+    "kind": "money",
+    "en": "the author is rewarded",
+    "ru": "автор получает награду",
+    "detail_en": "The author receives Kapusta, and more for a dream confirmed by an event. Today Kapusta is an internal balance, and no token has been issued.",
+    "detail_ru": "Автор получает «Капусту», и больше — за сон, который подтвердило событие. Сегодня это внутренний баланс, токен не выпускался."
+   },
+   {
+    "from": "school",
+    "to": "entry",
+    "stage": "on",
+    "kind": "person",
+    "en": "teaches and runs the bot",
+    "ru": "учит и ведёт бот",
+    "detail_en": "The school teaches lucid dreaming and runs the bot. It brings the people to the network, accredits them and issues a diploma.",
+    "detail_ru": "Школа учит осознанным сновидениям и ведёт бот. Она приводит людей в сеть, аккредитует их и выдаёт диплом."
+   },
+   {
+    "from": "school",
+    "to": "gfs",
+    "stage": "plan",
+    "kind": "person",
+    "en": "trained dreamers",
+    "ru": "обученные сновидцы",
+    "detail_en": "People who have learned to dream lucidly are to supply the dreams for GFS. That student data already goes there has not been verified.",
+    "detail_ru": "Люди, которые научились осознанным сновидениям, должны давать сны для GFS. О том, что данные учеников туда уже идут, проверенных сведений нет."
+   },
+   {
+    "from": "school",
+    "to": "uap",
+    "stage": "on",
+    "kind": "product",
+    "en": "a shared subject: perception",
+    "ru": "общая тема: восприятие",
+    "detail_en": "The Extrasensory Perception course teaches attention and body sensitivity, and the study has a perception protocol on the same subject. The course is on sale; the study does not confirm what it teaches.",
+    "detail_ru": "Курс «Экстрасенсорика» учит вниманию и чуткости к телу, а в исследовании есть протокол восприятия на ту же тему. Курс продаётся; того, чему он учит, исследование не подтверждает."
+   },
+   {
+    "from": "uap",
+    "to": "school",
+    "stage": "dev",
+    "kind": "product",
+    "en": "the study becomes a course",
+    "ru": "исследование становится курсом",
+    "detail_en": "A course on UAP reverse engineering is in development and is not on sale. It treats claims about UAP technology as hypotheses.",
+    "detail_ru": "Курс «Реверс-инжиниринг UAP» в разработке и не продаётся. Утверждения о технологиях UAP он рассматривает как гипотезы."
+   }
+  ],
+  "idea": {
+   "en": "The common thread: a trained person as the sensor. This is ASRP's design idea, not a proven fact.",
+   "ru": "Общая нить: подготовленный человек как датчик. Это замысел ASRP, а не доказанный факт.",
+   "cells": [
+    {
+     "en": "Dreams → a forecast",
+     "ru": "Сны → прогноз",
+     "fact_en": "GFS: in development, no accuracy is claimed",
+     "fact_ru": "GFS: в разработке, точность не заявлена"
+    },
+    {
+     "en": "Perception → an object",
+     "ru": "Восприятие → объект",
+     "fact_en": "UAP study: one session held, no conclusion",
+     "fact_ru": "исследование UAP: проведена одна сессия, выводов нет"
+    },
+    {
+     "en": "Assessment → a crystal or an artwork",
+     "ru": "Оценка → кристалл или работа",
+     "fact_en": "artwork: built; crystal: planned",
+     "fact_ru": "художественная работа: построено; кристалл: план"
+    }
+   ]
+  },
+  "thread": {
+   "en": "How the GFS idea grew: dated publications. They show the order, not that forecasts work.",
+   "ru": "Как росла идея GFS: публикации с датами. Они показывают порядок, а не то, что прогнозы работают.",
+   "cells": [
+    {
+     "en": "2023: inducing lucid dreams",
+     "ru": "2023: как вызвать осознанный сон",
+     "fact_en": "paper",
+     "fact_ru": "научная статья"
+    },
+    {
+     "en": "2023: Banchenko-Market",
+     "ru": "2023: «Рынок-Банченко»",
+     "fact_en": "paper on funding research",
+     "fact_ru": "статья о финансировании исследований"
+    },
+    {
+     "en": "2024: dream synchronisation",
+     "ru": "2024: синхронизация сновидений",
+     "fact_en": "paper",
+     "fact_ru": "научная статья"
+    },
+    {
+     "en": "2024: forecasting",
+     "ru": "2024: прогнозирование",
+     "fact_en": "paper; cites the three before it",
+     "fact_ru": "статья; ссылается на три предыдущие"
+    },
+    {
+     "en": "January 2025: GMS and GFS",
+     "ru": "Январь 2025: GMS и GFS",
+     "fact_en": "article, DOI 10.33140/JIBF.03.01.03",
+     "fact_ru": "статья, DOI 10.33140/JIBF.03.01.03"
+    },
+    {
+     "en": "November 2025: patent application",
+     "ru": "Ноябрь 2025: патентная заявка",
+     "fact_en": "filed; no patent is granted",
+     "fact_ru": "подана; патент не выдан"
+    },
+    {
+     "stage": "dev",
+     "en": "GFS site",
+     "ru": "Сайт GFS",
+     "fact_en": "subscriptions are built, forecasts are not delivered yet",
+     "fact_ru": "подписки построены, прогнозы пока не выдаются"
+    }
+   ]
+  },
+  "vision": {
+   "en": "Long-term vision",
+   "ru": "Долгосрочное видение",
+   "link_en": "long-term vision: GFS carries the long-range forecast",
+   "link_ru": "долгосрочное видение: GFS даёт прогноз на далёкое будущее",
+   "text_en": "UAP and GFS meet in ASRP’s long-term vision: GFS carries the long-range forecast, and the hyperbolic field is the hypothesised carrier. It is what ASRP is building, not a result. Today the UAP study and GFS meet only in the school.",
+   "text_ru": "UAP и GFS встречаются в долгосрочном видении ASRP: GFS даёт прогноз на далёкое будущее, а гиперболическое поле — предполагаемый носитель. Это то, что ASRP строит, а не результат. Сегодня исследование UAP и GFS встречаются только в школе.",
+   "sources": [
+    "papers"
+   ]
+  },
+  "more": {
+   "en": "Also on the frontier",
+   "ru": "Что ещё есть на переднем крае",
+   "cells": [
+    {
+     "stage": "plan",
+     "en": "ASRP.drift",
+     "ru": "ASRP.drift",
+     "fact_en": "synchronising a team; planned as a hub that passes signals to four systems: GFS, ASRP.art, Inspira-X and the field system",
+     "fact_ru": "синхронизация команды; задуман как узел, который передаёт сигналы четырём системам: GFS, ASRP.art, Inspira-X и полевой"
+    },
+    {
+     "stage": "plan",
+     "en": "ASRP.fashion",
+     "ru": "ASRP.fashion",
+     "fact_en": "living textiles from the same field idea; lines for dance and, with the school, for lucid dreaming; no prototype is documented",
+     "fact_ru": "живые ткани, та же идея поля; линии для танца и, вместе со школой, для осознанных сновидений; прототип не описан"
+    },
+    {
+     "stage": "plan",
+     "en": "Body Food System",
+     "ru": "Body Food System",
+     "fact_en": "personal nutrition; named in the titles of two school courses, no product yet",
+     "fact_ru": "персональное питание; есть в названиях двух курсов школы, товара пока нет"
+    }
+   ]
+  },
+  "container": {
+   "en": "Global Mental System (GMS): a network of people and their states of mind",
+   "ru": "Global Mental System (GMS): сеть людей и их состояний сознания"
+  },
+  "parts": {
+   "en": "Other parts of the network",
+   "ru": "Другие части сети"
+  }
+ }
+}

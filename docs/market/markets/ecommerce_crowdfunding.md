@@ -1,6 +1,6 @@
 **English | [Русский](ecommerce_crowdfunding.ru.md)** <!-- nav:start -->
 
-[← ASRP Ecosystem](../../../README.md) · [Documentation index](../../README.md) · [Market analysis hub](../../MARKET_ANALYSIS.md) · [Ecosystem directions](../ECOSYSTEM_DIRECTIONS.md) · **E-commerce and crowdfunding**
+[ASRP ecosystem](../../../README.md) → [For partners and patrons](../../sections/PARTNERS_AND_PATRONS.md) → [Market analysis hub](../../MARKET_ANALYSIS.md) → [Ecosystem directions](../ECOSYSTEM_DIRECTIONS.md) → **E-commerce and crowdfunding**
 
 <div align="center">
 
@@ -282,5 +282,9 @@ Views on crowdfunding for devices are mixed. Kickstarter says its Design & Techn
 [← Previous: Bio-based materials and fashion](biomaterials_fashion.md) · [All ecosystem directions](../ECOSYSTEM_DIRECTIONS.md) · [Next: Premium chocolate and cocoa →](premium_chocolate.md)
 
 [↑ Back to top](#)
+
+**Last updated:** 2026-12-30 · [EN](ecommerce_crowdfunding.md) · [RU](ecommerce_crowdfunding.ru.md)
+
+**Support:** if this work is valuable to you — [asrp.tech/en/patrons](https://asrp.tech/en/patrons)
 
 <!-- nav-footer:end -->

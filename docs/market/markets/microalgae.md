@@ -1,6 +1,6 @@
 **English | [Русский](microalgae.ru.md)** <!-- nav:start -->
 
-[← ASRP Ecosystem](../../../README.md) · [Documentation index](../../README.md) · [Market analysis hub](../../MARKET_ANALYSIS.md) · [Target verticals](../VERTICALS.md) · **Bioreactors: spirulina, chlorella, microalgae**
+[ASRP ecosystem](../../../README.md) → [For partners and patrons](../../sections/PARTNERS_AND_PATRONS.md) → [Market analysis hub](../../MARKET_ANALYSIS.md) → [Target verticals](../VERTICALS.md) → **Bioreactors: spirulina, chlorella, microalgae**
 
 <div align="center">
 
@@ -199,5 +199,9 @@ Views are thin. The European Commission argues that adding algae species to the 
 [← Previous: Mushrooms and mycoprotein](mushrooms_mycoprotein.md) · [All target verticals](../VERTICALS.md) · [Next: Pharma and bioprocess →](pharma.md)
 
 [↑ Back to top](#)
+
+**Last updated:** 2026-12-30 · [EN](microalgae.md) · [RU](microalgae.ru.md)
+
+**Support:** if this work is valuable to you — [asrp.tech/en/patrons](https://asrp.tech/en/patrons)
 
 <!-- nav-footer:end -->

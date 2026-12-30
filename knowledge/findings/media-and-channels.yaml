@@ -537,7 +537,7 @@ findings:
     quote: Funnel to monetisation
     relation: supports
   - source: self
-    locator: docs/MEDIA_AND_CHANNELS.md:124
+    locator: docs/MEDIA_AND_CHANNELS.md:128
     quote: consciousness-state trading
     relation: supports
   independence:

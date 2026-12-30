@@ -1,6 +1,6 @@
 **English | [Русский](biomaterials_fashion.ru.md)** <!-- nav:start -->
 
-[← ASRP Ecosystem](../../../README.md) · [Documentation index](../../README.md) · [Market analysis hub](../../MARKET_ANALYSIS.md) · [Ecosystem directions](../ECOSYSTEM_DIRECTIONS.md) · **Bio-based materials and fashion**
+[ASRP ecosystem](../../../README.md) → [For partners and patrons](../../sections/PARTNERS_AND_PATRONS.md) → [Market analysis hub](../../MARKET_ANALYSIS.md) → [Ecosystem directions](../ECOSYSTEM_DIRECTIONS.md) → **Bio-based materials and fashion**
 
 <div align="center">
 
@@ -141,5 +141,9 @@ Positions in the registers lean sceptical. The only optimistic statement is Myco
 [← Previous: NFTs, tokenised assets and token issuance](tokens_nft_crypto.md) · [All ecosystem directions](../ECOSYSTEM_DIRECTIONS.md) · [Next: E-commerce and crowdfunding →](ecommerce_crowdfunding.md)
 
 [↑ Back to top](#)
+
+**Last updated:** 2026-12-30 · [EN](biomaterials_fashion.md) · [RU](biomaterials_fashion.ru.md)
+
+**Support:** if this work is valuable to you — [asrp.tech/en/patrons](https://asrp.tech/en/patrons)
 
 <!-- nav-footer:end -->

@@ -1,6 +1,6 @@
 **English | [Русский](premium_chocolate.ru.md)** <!-- nav:start -->
 
-[← ASRP Ecosystem](../../../README.md) · [Documentation index](../../README.md) · [Market analysis hub](../../MARKET_ANALYSIS.md) · [Ecosystem directions](../ECOSYSTEM_DIRECTIONS.md) · **Premium chocolate and cocoa**
+[ASRP ecosystem](../../../README.md) → [For partners and patrons](../../sections/PARTNERS_AND_PATRONS.md) → [Market analysis hub](../../MARKET_ANALYSIS.md) → [Ecosystem directions](../ECOSYSTEM_DIRECTIONS.md) → **Premium chocolate and cocoa**
 
 <div align="center">
 
@@ -203,5 +203,9 @@ Series kept in the register and shown on a figure, not listed here: 47 rows (R4-
 [← Previous: E-commerce and crowdfunding](ecommerce_crowdfunding.md) · [All ecosystem directions](../ECOSYSTEM_DIRECTIONS.md) · Next: none →
 
 [↑ Back to top](#)
+
+**Last updated:** 2026-12-30 · [EN](premium_chocolate.md) · [RU](premium_chocolate.ru.md)
+
+**Support:** if this work is valuable to you — [asrp.tech/en/patrons](https://asrp.tech/en/patrons)
 
 <!-- nav-footer:end -->

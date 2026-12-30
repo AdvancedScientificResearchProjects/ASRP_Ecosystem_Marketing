@@ -1,6 +1,6 @@
 **English | [Русский](ai.ru.md)** <!-- nav:start -->
 
-[← ASRP Ecosystem](../../../README.md) · [Documentation index](../../README.md) · [Market analysis hub](../../MARKET_ANALYSIS.md) · [Ecosystem directions](../ECOSYSTEM_DIRECTIONS.md) · **Artificial intelligence**
+[ASRP ecosystem](../../../README.md) → [For partners and patrons](../../sections/PARTNERS_AND_PATRONS.md) → [Market analysis hub](../../MARKET_ANALYSIS.md) → [Ecosystem directions](../ECOSYSTEM_DIRECTIONS.md) → **Artificial intelligence**
 
 <div align="center">
 
@@ -175,5 +175,9 @@ Stanford HAI argues that adoption is spreading faster than for earlier technolog
 [← Previous: Aquaculture and caviar](aquaculture_caviar.md) · [All ecosystem directions](../ECOSYSTEM_DIRECTIONS.md) · [Next: Art market →](art_market.md)
 
 [↑ Back to top](#)
+
+**Last updated:** 2026-12-30 · [EN](ai.md) · [RU](ai.ru.md)
+
+**Support:** if this work is valuable to you — [asrp.tech/en/patrons](https://asrp.tech/en/patrons)
 
 <!-- nav-footer:end -->

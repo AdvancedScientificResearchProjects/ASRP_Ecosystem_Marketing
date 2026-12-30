@@ -1,6 +1,6 @@
 **English | [Русский](CLAIM_CHECKS_AND_SCENARIOS.ru.md)** <!-- nav:start -->
 
-[← ASRP Ecosystem](../../README.md) · [Documentation index](../README.md) · [Market analysis hub](../MARKET_ANALYSIS.md) · **Claim checks and scenarios**
+[ASRP ecosystem](../../README.md) → [For partners and patrons](../sections/PARTNERS_AND_PATRONS.md) → [Market analysis hub](../MARKET_ANALYSIS.md) → **Claim checks and scenarios**
 
 <div align="center">
 
@@ -55,7 +55,7 @@ These are the project's statements, not market data. Each gets an id `C…` so t
 
 </details>
 
-<picture><source media="(max-width: 600px)" srcset="../assets/market/market-claim-check-results-mobile.en.svg"><img src="../assets/market/market-claim-check-results.en.svg" alt="The 19 repository claims by the status the repository gives them and by check result"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/market/market-claim-check-results-mobile.en.svg"><img src="../assets/market/market-claim-check-results.en.svg" width="100%" alt="The 19 repository claims by the status the repository gives them and by check result"></picture>
 
 <details><summary>Figure description</summary>
 
@@ -350,5 +350,9 @@ Every entry uses at least one assumption (`A…`) or repository model input (`C�
 **Related:** [Market analysis hub](../MARKET_ANALYSIS.md) · [Folder map](README.md) · [Sixteen findings](FINDINGS.md) · [Beyond market size](BEYOND_MARKET_SIZE.md) · [Methodology](MARKET_METHODOLOGY.md) · [Direction debates](DIRECTION_DEBATES.md) · [Product segments](PRODUCT_SEGMENTS.md) · [Valuation reconciliation](VALUATION_RECONCILIATION.md) · [Data registers](data/README.md)
 
 [↑ Back to top](#)
+
+**Last updated:** 2026-12-30 · [EN](CLAIM_CHECKS_AND_SCENARIOS.md) · [RU](CLAIM_CHECKS_AND_SCENARIOS.ru.md)
+
+**Support:** if this work is valuable to you — [asrp.tech/en/patrons](https://asrp.tech/en/patrons)
 
 <!-- nav-footer:end -->

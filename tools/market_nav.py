@@ -38,6 +38,7 @@ MAP = "docs/market/README"
 MKTS = "docs/market/markets/README"
 ROOT_README = "README"
 DOCS_README = "docs/README"
+SECTION = "docs/sections/PARTNERS_AND_PATRONS"      # the section of docs/data/site_map.json that holds the market pages
 
 SHORT = {
     HUB: ("Market analysis hub", "Хаб анализа рынков"), METH: ("Methodology", "Методология"),
@@ -49,11 +50,11 @@ SHORT = {
     FIND: ("Sixteen findings", "Шестнадцать выводов"), BEYOND: ("Beyond market size", "За пределами размера рынка"),
 }
 S = {
-    "en": dict(sw="**English | [Русский](%s)**", root="ASRP Ecosystem", docs="Documentation index", on="On this page",
+    "en": dict(sw="**English | [Русский](%s)**", root="ASRP ecosystem", docs="For partners and patrons", on="On this page",
                related="Related", prev="Previous", nxt="Next", allm="All markets", allv="All target verticals",
                alle="All ecosystem directions", hub="Market analysis hub", missing="none",
                see="See also", top="Back to top", deb="Direction debates"),
-    "ru": dict(sw="**[English](%s) | Русский**", root="Экосистема ASRP", docs="Указатель документации", on="На этой странице",
+    "ru": dict(sw="**[English](%s) | Русский**", root="Экосистема ASRP", docs="Партнёрам и меценатам", on="На этой странице",
                related="Связанные страницы", prev="Назад", nxt="Дальше", allm="Все рынки", allv="Все целевые вертикали",
                alle="Все направления экосистемы", hub="Хаб анализа рынков", missing="нет",
                see="См. также", top="Наверх", deb="Дебаты по направлениям"),
@@ -140,13 +141,13 @@ def nav_header(path, title, purpose, h2s, parent=None, prev=None, nxt=None, note
     lang = lang_of(path)
     s = S[lang]
     stem = path[:-6] if lang == "ru" else path[:-3]
-    crumbs = [lnk(path, ext(ROOT_README, lang), "← " + s["root"]), lnk(path, ext(DOCS_README, lang), s["docs"])]
+    crumbs = [lnk(path, ext(ROOT_README, lang), s["root"]), lnk(path, ext(SECTION, lang), s["docs"])]
     if stem != HUB:
         crumbs.append(lnk(path, ext(HUB, lang), SHORT[HUB][lang == "ru"]))
     if parent:
         crumbs.append(lnk(path, ext(parent, lang), SHORT[parent][lang == "ru"]))
     crumbs.append(crumb_name or SHORT.get(stem, (title, title))[lang == "ru"])
-    o = [s["sw"] % os.path.basename(twin(path)) + " " + START, "", " · ".join(crumbs[:-1]) + " · **" + crumbs[-1] + "**", "",
+    o = [s["sw"] % os.path.basename(twin(path)) + " " + START, "", " → ".join(crumbs[:-1]) + " → **" + crumbs[-1] + "**", "",
          '<div align="center">', "", "# " + title, "", "</div>", "", purpose, ""]
     if note:
         o += [note, ""]
@@ -160,6 +161,20 @@ def nav_header(path, title, purpose, h2s, parent=None, prev=None, nxt=None, note
     return "\n".join(o)
 
 
+UPDATED = "2026-12-30"
+ENDING = {"en": ("Last updated", "Back to top", "Support", "if this work is valuable to you"),
+          "ru": ("Последнее обновление", "Наверх", "Поддержать", "если эта работа для вас ценна")}
+
+
+def ending(path, top="#", with_top=True):
+    """The two last lines of a page, the same as on README and in the other ASRP hubs."""
+    lang = lang_of(path)
+    upd, back, sup, why = ENDING[lang]
+    name = os.path.basename(path)[:-6 if lang == "ru" else -3]
+    line = ["**%s:** %s" % (upd, UPDATED)] + (["[↑ %s](%s)" % (back, top)] if with_top else []) + ["[EN](%s.md)" % name, "[RU](%s.ru.md)" % name]
+    return [" · ".join(line), "", "**%s:** %s — [asrp.tech/%s/patrons](https://asrp.tech/%s/patrons)" % (sup, why, lang, lang)]
+
+
 def nav_footer(path, parent=None, prev=None, nxt=None):
     lang = lang_of(path)
     s = S[lang]
@@ -167,7 +182,10 @@ def nav_footer(path, parent=None, prev=None, nxt=None):
     o = [FSTART, "", "---", "", "**%s:** %s" % (s["related"], " · ".join(rel_)), ""]
     if prev is not None or nxt is not None:
         o += [prev_next_line(path, lang, parent, prev, nxt), ""]
-    o += ["[↑ %s](#)" % s["top"], "", FEND]
+    o += ["[↑ %s](#)" % s["top"], ""]
+    if not path.startswith(HUB):          # the hub gets its ending from tools/build_nav.py
+        o += ending(path, with_top=False) + [""]
+    o += [FEND]
     return "\n".join(o)
 
 

@@ -1,6 +1,6 @@
 **[English](wound_care.md) | Русский** <!-- nav:start -->
 
-[← Экосистема ASRP](../../../README.ru.md) · [Указатель документации](../../README.ru.md) · [Хаб анализа рынков](../../MARKET_ANALYSIS.ru.md) · [Целевые вертикали](../VERTICALS.ru.md) · **Заживление ран (военное и гражданское)**
+[Экосистема ASRP](../../../README.ru.md) → [Партнёрам и меценатам](../../sections/PARTNERS_AND_PATRONS.ru.md) → [Хаб анализа рынков](../../MARKET_ANALYSIS.ru.md) → [Целевые вертикали](../VERTICALS.ru.md) → **Заживление ран (военное и гражданское)**
 
 <div align="center">
 
@@ -44,7 +44,7 @@
 
 По мнениям: CMS ожидает, что изменение оплаты в CY2026 сократит расходы Medicare на заменители кожи почти на 90% [R11-V04]. Coloplast ожидает, что её объединённое подразделение будет расти органическими темпами около двузначных, опираясь на клинические данные и биологические продукты из рыбьей кожи [R11-V05]. Organogenesis прогнозирует выручку 2026 года на 25-38% ниже 2025 года [R17-V03], а MiMedx прогнозирует ниже 2025 года, ожидая при этом в более долгосрочной перспективе роста на низком двузначном уровне [R17-V04]. Оценки двух агентств на 2025 год различаются, а рост у них 4.86% против 9.4% [R11-V06]; методика ни одного из них не опубликована. Скептические позиции — у регуляторов и плательщиков; оптимистичные — у прогнозов компаний и агентств.
 
-<picture><source media="(max-width: 600px)" srcset="../../assets/market/market-wound-care-mobile.ru.svg"><img src="../../assets/market/market-wound-care.ru.svg" alt="Заживление ран (военное и гражданское)"></picture>
+<picture><source media="(max-width: 600px)" srcset="../../assets/market/market-wound-care-mobile.ru.svg"><img src="../../assets/market/market-wound-care.ru.svg" width="100%" alt="Заживление ран (военное и гражданское)"></picture>
 
 <details><summary>Описание рисунка</summary>
 
@@ -289,5 +289,9 @@
 [← Назад: Оборонные НИОКР](defense_rd.ru.md) · [Все целевые вертикали](../VERTICALS.ru.md) · [Дальше: Спортивное питание →](sports_nutrition.ru.md)
 
 [↑ Наверх](#)
+
+**Последнее обновление:** 2026-12-30 · [EN](wound_care.md) · [RU](wound_care.ru.md)
+
+**Поддержать:** если эта работа для вас ценна — [asrp.tech/ru/patrons](https://asrp.tech/ru/patrons)
 
 <!-- nav-footer:end -->

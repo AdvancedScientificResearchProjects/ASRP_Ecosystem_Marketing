@@ -1,6 +1,6 @@
 **English | [Русский](tokens_nft_crypto.ru.md)** <!-- nav:start -->
 
-[← ASRP Ecosystem](../../../README.md) · [Documentation index](../../README.md) · [Market analysis hub](../../MARKET_ANALYSIS.md) · [Ecosystem directions](../ECOSYSTEM_DIRECTIONS.md) · **NFTs, tokenised assets and token issuance**
+[ASRP ecosystem](../../../README.md) → [For partners and patrons](../../sections/PARTNERS_AND_PATRONS.md) → [Market analysis hub](../../MARKET_ANALYSIS.md) → [Ecosystem directions](../ECOSYSTEM_DIRECTIONS.md) → **NFTs, tokenised assets and token issuance**
 
 <div align="center">
 
@@ -339,5 +339,9 @@ Positions differ by segment. The BIS calls tokenisation of money, securities and
 [← Previous: Wellness wearables and crystals](cognitive_wearables_crystals.md) · [All ecosystem directions](../ECOSYSTEM_DIRECTIONS.md) · [Next: Bio-based materials and fashion →](biomaterials_fashion.md)
 
 [↑ Back to top](#)
+
+**Last updated:** 2026-12-30 · [EN](tokens_nft_crypto.md) · [RU](tokens_nft_crypto.ru.md)
+
+**Support:** if this work is valuable to you — [asrp.tech/en/patrons](https://asrp.tech/en/patrons)
 
 <!-- nav-footer:end -->

@@ -1,6 +1,6 @@
 **[English](MARKET_ANALYSIS.md) | Русский** <!-- nav:start -->
 
-[← Экосистема ASRP](../README.ru.md) · [Указатель документации](README.ru.md) · **Хаб анализа рынков**
+[Экосистема ASRP](../README.ru.md) → [Партнёрам и меценатам](sections/PARTNERS_AND_PATRONS.ru.md) → **Хаб анализа рынков**
 
 <div align="center">
 
@@ -117,7 +117,7 @@ ASRP — центр экосистемы, поэтому у него много 
 
 Каждая строка, помеченная VERIFIED, в обоих раундах была заново открыта независимым верификатором, который пытался её опровергнуть, как и каждая противоположная точка зрения; вердикты находятся в [`MARKET_VERIFICATION_LOG.csv`](market/data/MARKET_VERIFICATION_LOG.csv). Ни одного неверного числа или порядка величины не обнаружено ни в одном из раундов. Строки, прочитанные из зеркала, агрегатора или пересказанной цифры агентства, были понижены в статусе, одна строка с цифрой с неясным периодом и одна точка зрения, цитаты которой не оказалось в источнике, были удалены, а примерно в сотне строк было исправлено поле (охват, период, URL источника, локатор, база). Строки, всё ещё помеченные SECONDARY, с указанием того, что пробовали для подтверждения каждой, перечислены в [`MARKET_SECONDARY_RECHECK.csv`](market/data/MARKET_SECONDARY_RECHECK.csv). Таблица статусов считает строки: если одна цифра из одного документа записана в нескольких строках или под несколькими идентификаторами рынков (подсчёты инвестиций GFI, результаты Abbott и Herbalife и другие), считается каждая строка, поэтому таблица завышает число отдельных источников.
 
-<picture><source media="(max-width: 600px)" srcset="assets/market/market-evidence-coverage-mobile.ru.svg"><img src="assets/market/market-evidence-coverage.ru.svg" alt="Сколько данных собрано по каждому рынку"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/market/market-evidence-coverage-mobile.ru.svg"><img src="assets/market/market-evidence-coverage.ru.svg" width="100%" alt="Сколько данных собрано по каждому рынку"></picture>
 
 <details><summary>Описание рисунка</summary>
 
@@ -300,7 +300,7 @@ ASRP — центр экосистемы, поэтому у него много 
 
 Все иллюстрации генерируются скриптом [`tools/gen_market_figures.py`](../tools/gen_market_figures.py) из реестров; идентификаторы, стоящие за каждой из них, указаны в [`assets/market/figures_manifest.json`](assets/market/figures_manifest.json).
 
-<picture><source media="(max-width: 600px)" srcset="assets/market/market-claim-checks-mobile.ru.svg"><img src="assets/market/market-claim-checks.ru.svg" alt="Заявления репозитория против источников"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/market/market-claim-checks-mobile.ru.svg"><img src="assets/market/market-claim-checks.ru.svg" width="100%" alt="Заявления репозитория против источников"></picture>
 
 <details><summary>Описание рисунка</summary>
 
@@ -308,7 +308,7 @@ ASRP — центр экосистемы, поэтому у него много 
 
 </details>
 
-<picture><source media="(max-width: 600px)" srcset="assets/market/market-cocoa-price-mobile.ru.svg"><img src="assets/market/market-cocoa-price.ru.svg" alt="Цена какао, месячное среднее"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/market/market-cocoa-price-mobile.ru.svg"><img src="assets/market/market-cocoa-price.ru.svg" width="100%" alt="Цена какао, месячное среднее"></picture>
 
 <details><summary>Описание рисунка</summary>
 
@@ -316,7 +316,7 @@ ASRP — центр экосистемы, поэтому у него много 
 
 </details>
 
-<picture><source media="(max-width: 600px)" srcset="assets/market/market-nft-volume-mobile.ru.svg"><img src="assets/market/market-nft-volume.ru.svg" alt="Рынок NFT по годам"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/market/market-nft-volume-mobile.ru.svg"><img src="assets/market/market-nft-volume.ru.svg" width="100%" alt="Рынок NFT по годам"></picture>
 
 <details><summary>Описание рисунка</summary>
 
@@ -324,7 +324,7 @@ ASRP — центр экосистемы, поэтому у него много 
 
 </details>
 
-<picture><source media="(max-width: 600px)" srcset="assets/market/market-estimate-spread-mobile.ru.svg"><img src="assets/market/market-estimate-spread.ru.svg" alt="Где агентства расходятся в оценках"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/market/market-estimate-spread-mobile.ru.svg"><img src="assets/market/market-estimate-spread.ru.svg" width="100%" alt="Где агентства расходятся в оценках"></picture>
 
 <details><summary>Описание рисунка</summary>
 
@@ -332,7 +332,7 @@ ASRP — центр экосистемы, поэтому у него много 
 
 </details>
 
-<picture><source media="(max-width: 600px)" srcset="assets/market/market-lucid-dream-research-mobile.ru.svg"><img src="assets/market/market-lucid-dream-research.ru.svg" alt="Научные публикации об осознанных сновидениях"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/market/market-lucid-dream-research-mobile.ru.svg"><img src="assets/market/market-lucid-dream-research.ru.svg" width="100%" alt="Научные публикации об осознанных сновидениях"></picture>
 
 <details><summary>Описание рисунка</summary>
 
@@ -340,7 +340,7 @@ ASRP — центр экосистемы, поэтому у него много 
 
 </details>
 
-<picture><source media="(max-width: 600px)" srcset="assets/market/market-scenarios-mobile.ru.svg"><img src="assets/market/market-scenarios.ru.svg" alt="Сценарий — не факт: линии выручки ASRP"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/market/market-scenarios-mobile.ru.svg"><img src="assets/market/market-scenarios.ru.svg" width="100%" alt="Сценарий — не факт: линии выручки ASRP"></picture>
 
 <details><summary>Описание рисунка</summary>
 
@@ -348,7 +348,7 @@ ASRP — центр экосистемы, поэтому у него много 
 
 </details>
 
-<picture><source media="(max-width: 600px)" srcset="assets/market/market-anchor-figures-mobile.ru.svg"><img src="assets/market/market-anchor-figures.ru.svg" alt="Одна заголовочная цифра на рынок"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/market/market-anchor-figures-mobile.ru.svg"><img src="assets/market/market-anchor-figures.ru.svg" width="100%" alt="Одна заголовочная цифра на рынок"></picture>
 
 <details><summary>Описание рисунка</summary>
 
@@ -356,7 +356,7 @@ ASRP — центр экосистемы, поэтому у него много 
 
 </details>
 
-<picture><source media="(max-width: 600px)" srcset="assets/market/market-opposing-views-mobile.ru.svg"><img src="assets/market/market-opposing-views.ru.svg" alt="Противоположные взгляды: счёт по рынкам"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/market/market-opposing-views-mobile.ru.svg"><img src="assets/market/market-opposing-views.ru.svg" width="100%" alt="Противоположные взгляды: счёт по рынкам"></picture>
 
 <details><summary>Описание рисунка</summary>
 
@@ -364,7 +364,7 @@ ASRP — центр экосистемы, поэтому у него много 
 
 </details>
 
-<picture><source media="(max-width: 600px)" srcset="assets/market/market-opposing-views-positions-mobile.ru.svg"><img src="assets/market/market-opposing-views-positions.ru.svg" alt="Бычья и медвежья позиции по рынкам"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/market/market-opposing-views-positions-mobile.ru.svg"><img src="assets/market/market-opposing-views-positions.ru.svg" width="100%" alt="Бычья и медвежья позиции по рынкам"></picture>
 
 <details><summary>Описание рисунка</summary>
 
@@ -372,7 +372,7 @@ ASRP — центр экосистемы, поэтому у него много 
 
 </details>
 
-<picture><source media="(max-width: 600px)" srcset="assets/market/market-regulatory-gates-mobile.ru.svg"><img src="assets/market/market-regulatory-gates.ru.svg" alt="Регуляторные условия, от которых зависит вход"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/market/market-regulatory-gates-mobile.ru.svg"><img src="assets/market/market-regulatory-gates.ru.svg" width="100%" alt="Регуляторные условия, от которых зависит вход"></picture>
 
 <details><summary>Описание рисунка</summary>
 
@@ -380,7 +380,7 @@ ASRP — центр экосистемы, поэтому у него много 
 
 </details>
 
-<picture><source media="(max-width: 600px)" srcset="assets/market/market-company-outcomes-mobile.ru.svg"><img src="assets/market/market-company-outcomes.ru.svg" alt="Ближайшие аналоги: кто зарабатывает"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/market/market-company-outcomes-mobile.ru.svg"><img src="assets/market/market-company-outcomes.ru.svg" width="100%" alt="Ближайшие аналоги: кто зарабатывает"></picture>
 
 <details><summary>Описание рисунка</summary>
 
@@ -388,7 +388,7 @@ ASRP — центр экосистемы, поэтому у него много 
 
 </details>
 
-<picture><source media="(max-width: 600px)" srcset="assets/market/market-outcome-coverage-mobile.ru.svg"><img src="assets/market/market-outcome-coverage.ru.svg" alt="Записанные исходы: 178 из 420 строк игроков"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/market/market-outcome-coverage-mobile.ru.svg"><img src="assets/market/market-outcome-coverage.ru.svg" width="100%" alt="Записанные исходы: 178 из 420 строк игроков"></picture>
 
 <details><summary>Описание рисунка</summary>
 
@@ -398,7 +398,7 @@ ASRP — центр экосистемы, поэтому у него много 
 
 *Строки, а не компании; компании, публикующие отчётность, классифицировать легче, поэтому известные исходы не выборка рынка.*
 
-<picture><source media="(max-width: 600px)" srcset="assets/market/market-russian-market-mobile.ru.svg"><img src="assets/market/market-russian-market.ru.svg" alt="Российский рынок: реклама и онлайн-образование"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/market/market-russian-market-mobile.ru.svg"><img src="assets/market/market-russian-market.ru.svg" width="100%" alt="Российский рынок: реклама и онлайн-образование"></picture>
 
 <details><summary>Описание рисунка</summary>
 
@@ -406,7 +406,7 @@ ASRP — центр экосистемы, поэтому у него много 
 
 </details>
 
-<picture><source media="(max-width: 600px)" srcset="assets/market/market-target-companies-1-mobile.ru.svg"><img src="assets/market/market-target-companies-1.ru.svg" alt="Целевые компании: текущее состояние (1 из 3)"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/market/market-target-companies-1-mobile.ru.svg"><img src="assets/market/market-target-companies-1.ru.svg" width="100%" alt="Целевые компании: текущее состояние (1 из 3)"></picture>
 
 <details><summary>Описание рисунка</summary>
 
@@ -414,7 +414,7 @@ ASRP — центр экосистемы, поэтому у него много 
 
 </details>
 
-<picture><source media="(max-width: 600px)" srcset="assets/market/market-target-companies-2-mobile.ru.svg"><img src="assets/market/market-target-companies-2.ru.svg" alt="Целевые компании: текущее состояние (2 из 3)"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/market/market-target-companies-2-mobile.ru.svg"><img src="assets/market/market-target-companies-2.ru.svg" width="100%" alt="Целевые компании: текущее состояние (2 из 3)"></picture>
 
 <details><summary>Описание рисунка</summary>
 
@@ -422,7 +422,7 @@ ASRP — центр экосистемы, поэтому у него много 
 
 </details>
 
-<picture><source media="(max-width: 600px)" srcset="assets/market/market-target-companies-3-mobile.ru.svg"><img src="assets/market/market-target-companies-3.ru.svg" alt="Целевые компании: текущее состояние (3 из 3)"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/market/market-target-companies-3-mobile.ru.svg"><img src="assets/market/market-target-companies-3.ru.svg" width="100%" alt="Целевые компании: текущее состояние (3 из 3)"></picture>
 
 <details><summary>Описание рисунка</summary>
 
@@ -430,7 +430,7 @@ ASRP — центр экосистемы, поэтому у него много 
 
 </details>
 
-<picture><source media="(max-width: 600px)" srcset="assets/market/market-gaps-and-verification-mobile.ru.svg"><img src="assets/market/market-gaps-and-verification.ru.svg" alt="Что неизвестно и как проверялись цифры"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/market/market-gaps-and-verification-mobile.ru.svg"><img src="assets/market/market-gaps-and-verification.ru.svg" width="100%" alt="Что неизвестно и как проверялись цифры"></picture>
 
 <details><summary>Описание рисунка</summary>
 
@@ -551,3 +551,18 @@ ASRP — центр экосистемы, поэтому у него много 
 [↑ Наверх](#)
 
 <!-- nav-footer:end -->
+
+<!-- page-nav:start -->
+<!-- generated by tools/build_nav.py from docs/data/site_map.json; do not edit by hand -->
+
+---
+
+[← Целевые рынки](TARGET_MARKETS.ru.md) · [Партнёрам и меценатам](sections/PARTNERS_AND_PATRONS.ru.md) · [Оценка коротко →](VALUATION_SUMMARY.ru.md)
+
+[↑ Главная](../README.ru.md) · [ASRP за пять минут](ASRP_IN_FIVE_MINUTES.ru.md) · [Все страницы](README.ru.md)
+
+**Последнее обновление:** 2026-12-30 · [↑ Наверх](#экосистема-asrp--анализ-рынка) · [EN](MARKET_ANALYSIS.md) · [RU](MARKET_ANALYSIS.ru.md)
+
+**Поддержать:** если эта работа для вас ценна — [asrp.tech/ru/patrons](https://asrp.tech/ru/patrons)
+
+<!-- page-nav:end -->

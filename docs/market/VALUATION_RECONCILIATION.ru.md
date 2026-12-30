@@ -1,6 +1,6 @@
 **[English](VALUATION_RECONCILIATION.md) | Русский** <!-- nav:start -->
 
-[← Экосистема ASRP](../../README.ru.md) · [Указатель документации](../README.ru.md) · [Хаб анализа рынков](../MARKET_ANALYSIS.ru.md) · **Оценка стоимости и реестры**
+[Экосистема ASRP](../../README.ru.md) → [Партнёрам и меценатам](../sections/PARTNERS_AND_PATRONS.ru.md) → [Хаб анализа рынков](../MARKET_ANALYSIS.ru.md) → **Оценка стоимости и реестры**
 
 <div align="center">
 
@@ -351,7 +351,7 @@
 
 В этом разделе для каждого рыночного допущения записано, что есть в реестрах, и результат проверки из [`MARKET_REPO_CLAIMS.csv`](data/MARKET_REPO_CLAIMS.csv), если он есть. Разрыв показан числом только тогда, когда обе стороны — числа одного рода. Допущения, к которым не относится ни одна строка, сгруппированы в конце.
 
-<picture><source media="(max-width: 600px)" srcset="../assets/market/market-valuation-assumptions-mobile.ru.svg"><img src="../assets/market/market-valuation-assumptions.ru.svg" alt="Абзацы о допущениях раздела 6 по группам, по результату проверки цитируемых заявлений и по слову вердикта в начале абзаца"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/market/market-valuation-assumptions-mobile.ru.svg"><img src="../assets/market/market-valuation-assumptions.ru.svg" width="100%" alt="Абзацы о допущениях раздела 6 по группам, по результату проверки цитируемых заявлений и по слову вердикта в начале абзаца"></picture>
 
 <details><summary>Описание рисунка</summary>
 
@@ -459,5 +459,9 @@
 **Связанные страницы:** [Хаб анализа рынков](../MARKET_ANALYSIS.ru.md) · [Карта папки](README.ru.md) · [Шестнадцать выводов](FINDINGS.ru.md) · [За пределами размера рынка](BEYOND_MARKET_SIZE.ru.md) · [Методология](MARKET_METHODOLOGY.ru.md) · [Дебаты по направлениям](DIRECTION_DEBATES.ru.md) · [Сегменты продуктов](PRODUCT_SEGMENTS.ru.md) · [Оценка стоимости и реестры](VALUATION_RECONCILIATION.ru.md) · [Реестры данных](data/README.ru.md)
 
 [↑ Наверх](#)
+
+**Последнее обновление:** 2026-12-30 · [EN](VALUATION_RECONCILIATION.md) · [RU](VALUATION_RECONCILIATION.ru.md)
+
+**Поддержать:** если эта работа для вас ценна — [asrp.tech/ru/patrons](https://asrp.tech/ru/patrons)
 
 <!-- nav-footer:end -->

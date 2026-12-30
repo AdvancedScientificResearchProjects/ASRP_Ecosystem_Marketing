@@ -1,6 +1,6 @@
 **English | [Русский](fermentation_yeast.ru.md)** <!-- nav:start -->
 
-[← ASRP Ecosystem](../../../README.md) · [Documentation index](../../README.md) · [Market analysis hub](../../MARKET_ANALYSIS.md) · [Ecosystem directions](../ECOSYSTEM_DIRECTIONS.md) · **Yeast and industrial fermentation**
+[ASRP ecosystem](../../../README.md) → [For partners and patrons](../../sections/PARTNERS_AND_PATRONS.md) → [Market analysis hub](../../MARKET_ANALYSIS.md) → [Ecosystem directions](../ECOSYSTEM_DIRECTIONS.md) → **Yeast and industrial fermentation**
 
 <div align="center">
 
@@ -163,5 +163,9 @@ The views are mixed. GFI says fermentation-derived food production is scaling, b
 [← Previous: Blood plasma products and haemostasis](blood_plasma_biomed.md) · [All ecosystem directions](../ECOSYSTEM_DIRECTIONS.md) · [Next: Aquaculture and caviar →](aquaculture_caviar.md)
 
 [↑ Back to top](#)
+
+**Last updated:** 2026-12-30 · [EN](fermentation_yeast.md) · [RU](fermentation_yeast.ru.md)
+
+**Support:** if this work is valuable to you — [asrp.tech/en/patrons](https://asrp.tech/en/patrons)
 
 <!-- nav-footer:end -->

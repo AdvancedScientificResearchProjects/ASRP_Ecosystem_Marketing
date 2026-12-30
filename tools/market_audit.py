@@ -165,6 +165,7 @@ def main():
         # the SVG; the SVG's numbers are checked where the figure is built (A6, tests/test_mobile.py), so they are left out here
         s = re.sub(r"\n\n<details><summary>(?:Figure description|Описание рисунка)</summary>\n\n.*?\n\n</details>", "", s, flags=re.S)
         s = nav.strip_nav(re.sub(r"<!-- gen:\w+ -->.*?<!-- /gen -->", "", s, flags=re.S))
+        s = re.sub(r"<!-- page-nav:start -->.*?<!-- page-nav:end -->", "", s, flags=re.S)      # links and the date at the foot of the hub
         for n, line in enumerate(s.split("\n"), 1):
             if line.strip() and not line.startswith(("#", "![", "<picture", "<details", "</details", "<summary", "[←", "**English", "**[English")):
                 check_text("%s:%d" % (name, n), re.sub(r"^(\*\*)?\d+\. ", r"\1", line), toks, errs)

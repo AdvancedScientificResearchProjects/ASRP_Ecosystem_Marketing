@@ -1,0 +1,1320 @@
+{
+ "schema": "asrp.hub.v1",
+ "about": "Tables of the main page, of docs/WHAT_ASRP_SELLS, docs/STATUS_TODAY, docs/sections/HOW_ASRP_EARNS and llms.txt: what ASRP sells, how far each part is built, the eight contours. tools/build_ecosystem.py renders them (the contours: tools/build_nav.py). A stage is never typed here: `ref` names an entry of money_wheel.json or product_lines.json and the stage is read from it, so the pages cannot disagree with the figures. Prices come from money_wheel.json through {placeholders}.",
+ "refs": "node:ID and line:ID are entries of money_wheel.json; step:CONTOUR/STEP (or step:ROAD/STEP) and map:NODE are entries of product_lines.json; fixed:STAGE is for the few parts that stand in neither file, and `source` then names the page that states it",
+ "sells_about": "Everything ASRP sells or plans to sell, by what a person pays for. README shows every item in one row per group, docs/WHAT_ASRP_SELLS one row per item. `sale` marks what can be bought or ordered today; `main_*` is what the main page adds to the name; `last` puts an item at the end of its group; `main_page: false` keeps an item that is not scheduled on the full page only. An item whose page is the page of its group is not linked again on the main page.",
+ "sells": [
+  {
+   "id": "learn",
+   "en": "Learn",
+   "ru": "Учиться",
+   "page": "docs/SCHOOL",
+   "items": [
+    {
+     "en": "School courses",
+     "ru": "Курсы школы",
+     "page": "docs/SCHOOL",
+     "ref": "line:L14",
+     "price_en": "14 courses, USD {L14.low} to {L14.high} (published price); 4 have a finished programme, 10 are still being written",
+     "price_ru": "14 курсов, от {L14.low} до {L14.high} долларов (опубликованная цена); у 4 программа готова, у 10 ещё пишется",
+     "date_en": "on sale now",
+     "date_ru": "в продаже",
+     "main_en": "14 courses, USD {L14.low} to {L14.high}; 4 programmes ready, 10 being written",
+     "main_ru": "14 курсов, от {L14.low} до {L14.high} долларов; 4 программы готовы, 10 пишутся",
+     "sale": true
+    },
+    {
+     "en": "Courses for a team of three or more",
+     "ru": "Обучение команды от трёх человек",
+     "page": "docs/SCHOOL",
+     "ref": "fixed:on",
+     "source": "docs/SCHOOL.md",
+     "price_en": "the request form is on each course page",
+     "price_ru": "форма заявки есть на странице каждого курса",
+     "date_en": "on request now",
+     "date_ru": "по заявке",
+     "main_en": "on request",
+     "main_ru": "по заявке",
+     "sale": true
+    },
+    {
+     "en": "Course on UAP reverse engineering",
+     "ru": "Курс по реверс-инжинирингу UAP",
+     "page": "docs/PRODUCT_UAP_STUDY",
+     "ref": "step:contour-5-uap/course",
+     "price_en": "not on sale; no price",
+     "price_ru": "не продаётся; цены нет",
+     "date_en": "no date",
+     "date_ru": "даты нет"
+    }
+   ],
+   "mark_en": "on sale today",
+   "mark_ru": "в продаже сегодня"
+  },
+  {
+   "id": "goods",
+   "en": "Goods",
+   "ru": "Товары",
+   "page": "docs/GOODS_AND_CROWDFUNDING",
+   "items": [
+    {
+     "en": "DAAT crystal",
+     "ru": "Кристалл DAAT",
+     "page": "docs/PRODUCT_DAAT_CRYSTAL",
+     "ref": "step:contour-1-crystal/crystal",
+     "price_en": "USD {L15.value}, a numbered object of art, a series of 32 (published price); no effect is claimed",
+     "price_ru": "{L15.value} долларов, номерной предмет искусства, серия из 32 (опубликованная цена); никакого эффекта не заявляется",
+     "date_en": "campaign planned for 12 January 2027",
+     "date_ru": "кампания намечена на 12 января 2027",
+     "main_en": "USD {L15.value}, 12 January 2027",
+     "main_ru": "{L15.value} долларов, 12 января 2027"
+    },
+    {
+     "en": "Inspira-X breathing trainer",
+     "ru": "Дыхательный тренажёр Inspira-X",
+     "page": "docs/PRODUCT_INSPIRA_X",
+     "ref": "fixed:dev",
+     "source": "docs/PRODUCT_INSPIRA_X.md",
+     "price_en": "price to be set; not a medical device",
+     "price_ru": "цена не назначена; не медицинское изделие",
+     "date_en": "launch planned for 13 April 2027",
+     "date_ru": "запуск намечен на 13 апреля 2027",
+     "main_en": "13 April 2027",
+     "main_ru": "13 апреля 2027"
+    },
+    {
+     "en": "Tarot study cards",
+     "ru": "Учебные карты Таро",
+     "page": "docs/GOODS_AND_CROWDFUNDING",
+     "ref": "step:tarot/cards",
+     "price_en": "price to be set",
+     "price_ru": "цена не назначена",
+     "date_en": "launch planned for June 2027",
+     "date_ru": "запуск намечен на июнь 2027",
+     "main_en": "June 2027",
+     "main_ru": "июнь 2027"
+    },
+    {
+     "en": "“Channel 19” chocolate",
+     "ru": "Шоколад «Канал 19»",
+     "page": "docs/GOODS_AND_CROWDFUNDING",
+     "ref": "step:contour-7-chocolate/chocolate",
+     "price_en": "price to be set; the first 60 bars at EUR 50, owner-stated, not verified; no effect is claimed",
+     "price_ru": "цена не назначена; первые 60 плиток по 50 евро, со слов владельца, не проверено; никакого эффекта не заявляется",
+     "date_en": "no launch date",
+     "date_ru": "даты запуска нет"
+    },
+    {
+     "en": "“Thirty Mornings” dream diary",
+     "ru": "Дневник снов «Тридцать утр»",
+     "page": "docs/GOODS_AND_CROWDFUNDING",
+     "ref": "step:dreams/diary",
+     "price_en": "price to be set",
+     "price_ru": "цена не назначена",
+     "date_en": "no date",
+     "date_ru": "даты нет"
+    },
+    {
+     "en": "Emitter audio programmes",
+     "ru": "Аудиопрограммы излучателя",
+     "page": "docs/GOODS_AND_CROWDFUNDING",
+     "ref": "fixed:dev",
+     "source": "docs/GOODS_AND_CROWDFUNDING.md",
+     "price_en": "price to be set; 138 files exist; no effect is claimed",
+     "price_ru": "цена не назначена; есть 138 файлов; никакого эффекта не заявляется",
+     "date_en": "no date",
+     "date_ru": "даты нет"
+    },
+    {
+     "en": "Embedded systems kit",
+     "ru": "Набор по встроенным системам",
+     "page": "docs/GOODS_AND_CROWDFUNDING",
+     "ref": "fixed:plan",
+     "source": "docs/GOODS_AND_CROWDFUNDING.md",
+     "price_en": "price to be set",
+     "price_ru": "цена не назначена",
+     "date_en": "launch planned for September 2027",
+     "date_ru": "запуск намечен на сентябрь 2027",
+     "main_en": "September 2027",
+     "main_ru": "сентябрь 2027"
+    },
+    {
+     "en": "Full Tarot deck",
+     "ru": "Полная колода Таро",
+     "page": "docs/GOODS_AND_CROWDFUNDING",
+     "ref": "step:tarot/deck",
+     "price_en": "price to be set",
+     "price_ru": "цена не назначена",
+     "date_en": "no date",
+     "date_ru": "даты нет"
+    },
+    {
+     "en": "“Bench cards” for a laboratory",
+     "ru": "«Карты для стенда» для лаборатории",
+     "page": "docs/GOODS_AND_CROWDFUNDING",
+     "ref": "fixed:plan",
+     "source": "docs/GOODS_AND_CROWDFUNDING.md",
+     "price_en": "price to be set; a draft page exists",
+     "price_ru": "цена не назначена; есть черновая страница",
+     "date_en": "no date",
+     "date_ru": "даты нет"
+    },
+    {
+     "en": "Four books",
+     "ru": "Четыре книги",
+     "page": "docs/GOODS_AND_CROWDFUNDING",
+     "ref": "fixed:plan",
+     "source": "docs/GOODS_AND_CROWDFUNDING.md",
+     "price_en": "price to be set; UAP documents, technology anthology, media season, science reviews",
+     "price_ru": "цена не назначена; документы по UAP, технологическая антология, сезон СМИ, научные обзоры",
+     "date_en": "no date",
+     "date_ru": "даты нет"
+    },
+    {
+     "en": "Honey",
+     "ru": "Мёд",
+     "page": "docs/GOODS_AND_CROWDFUNDING",
+     "ref": "fixed:plan",
+     "source": "docs/GOODS_AND_CROWDFUNDING.md",
+     "price_en": "price to be set; 250 g and 500 g, and a gift set with chocolate",
+     "price_ru": "цена не назначена; 250 г и 500 г, подарочный набор с шоколадом",
+     "date_en": "no date",
+     "date_ru": "даты нет"
+    },
+    {
+     "en": "Clothing of ASRP.fashion",
+     "ru": "Одежда ASRP.fashion",
+     "page": "docs/PRODUCT_FASHION",
+     "ref": "fixed:plan",
+     "source": "docs/PRODUCT_FASHION.md",
+     "price_en": "price to be set; three lines, draft pages exist, no garment yet",
+     "price_ru": "цена не назначена; три линии, есть черновые страницы, готовых вещей пока нет",
+     "date_en": "no date",
+     "date_ru": "даты нет"
+    },
+    {
+     "en": "“Same Night” app",
+     "ru": "Приложение «Та же ночь»",
+     "page": "docs/GOODS_AND_CROWDFUNDING",
+     "ref": "fixed:plan",
+     "source": "docs/GOODS_AND_CROWDFUNDING.md",
+     "price_en": "price to be set; an early-access page exists",
+     "price_ru": "цена не назначена; есть страница раннего доступа",
+     "date_en": "no date",
+     "date_ru": "даты нет"
+    },
+    {
+     "en": "“Living water” drink",
+     "ru": "Напиток «Живая вода»",
+     "page": "docs/GOODS_AND_CROWDFUNDING",
+     "ref": "fixed:plan",
+     "source": "docs/GOODS_AND_CROWDFUNDING.md",
+     "price_en": "price to be set; no effect is claimed",
+     "price_ru": "цена не назначена; никакого эффекта не заявляется",
+     "date_en": "not scheduled",
+     "date_ru": "не запланирован",
+     "main_page": false
+    }
+   ]
+  },
+  {
+   "id": "art",
+   "en": "Art",
+   "ru": "Искусство",
+   "page": "docs/PRODUCT_ART",
+   "items": [
+    {
+     "en": "Works on ASRP.art",
+     "ru": "Работы на ASRP.art",
+     "page": "docs/PRODUCT_ART",
+     "ref": "node:art",
+     "price_en": "set for each work; 80% to the author or seller, 20% to the platform",
+     "price_ru": "своя у каждой работы; 80 % автору или продавцу, 20 % платформе",
+     "date_en": "sales open by the owner’s decision",
+     "date_ru": "продажи откроются по решению владельца",
+     "main_en": "price set for each work",
+     "main_ru": "цена своя у каждой работы"
+    },
+    {
+     "en": "Numbered prints with a passport",
+     "ru": "Номерные принты с паспортом",
+     "page": "docs/PRODUCT_ART",
+     "ref": "fixed:dev",
+     "source": "docs/PRODUCT_ART.md",
+     "price_en": "price to be set",
+     "price_ru": "цена не назначена",
+     "date_en": "launch planned for 2 March 2027",
+     "date_ru": "запуск намечен на 2 марта 2027",
+     "main_en": "2 March 2027",
+     "main_ru": "2 марта 2027"
+    },
+    {
+     "en": "Originals and paintings to order",
+     "ru": "Оригиналы и картины на заказ",
+     "page": "docs/PRODUCT_ART",
+     "ref": "fixed:dev",
+     "source": "docs/PRODUCT_ART.md",
+     "price_en": "price to be set",
+     "price_ru": "цена не назначена",
+     "date_en": "launch planned for 2 March 2027",
+     "date_ru": "запуск намечен на 2 марта 2027",
+     "main_en": "2 March 2027",
+     "main_ru": "2 марта 2027"
+    },
+    {
+     "en": "Record of viewers’ reactions to a work",
+     "ru": "Описание работы по реакциям зрителей",
+     "page": "docs/PRODUCT_ART",
+     "ref": "fixed:plan",
+     "source": "docs/PRODUCT_ART.md",
+     "price_en": "price to be set; nothing is measured today, and it is not an appraisal of value",
+     "price_ru": "цена не назначена; сегодня ничего не измеряется, и это не оценка стоимости",
+     "date_en": "no date",
+     "date_ru": "даты нет"
+    }
+   ]
+  },
+  {
+   "id": "reading",
+   "en": "Reading and authors",
+   "ru": "Чтение и авторы",
+   "page": "docs/PRODUCT_MEDIA",
+   "items": [
+    {
+     "en": "Support for an author",
+     "ru": "Поддержка автора",
+     "page": "docs/PRODUCT_MEDIA",
+     "ref": "node:donate",
+     "price_en": "the reader chooses the amount",
+     "price_ru": "сумму выбирает читатель",
+     "date_en": "open now",
+     "date_ru": "открыта"
+    },
+    {
+     "en": "Premium articles of ASRP.media",
+     "ru": "Премиум-статьи ASRP.media",
+     "page": "docs/PRODUCT_MEDIA",
+     "ref": "node:reading",
+     "price_en": "price not listed here",
+     "price_ru": "цена здесь не указана",
+     "date_en": "access opens by the owner’s decision",
+     "date_ru": "доступ откроется по решению владельца"
+    },
+    {
+     "en": "Documents of the journal ASRP.science",
+     "ru": "Документы журнала ASRP.science",
+     "page": "docs/PRODUCT_JOURNAL",
+     "ref": "node:reading",
+     "price_en": "price not listed here",
+     "price_ru": "цена здесь не указана",
+     "date_en": "access opens by the owner’s decision",
+     "date_ru": "доступ откроется по решению владельца"
+    },
+    {
+     "en": "Publication fee for authors of the journal",
+     "ru": "Плата автора за публикацию в журнале",
+     "page": "docs/PRODUCT_JOURNAL",
+     "ref": "fixed:plan",
+     "source": "docs/PRODUCT_JOURNAL.md",
+     "price_en": "price to be set",
+     "price_ru": "цена не назначена",
+     "date_en": "no date",
+     "date_ru": "даты нет"
+    }
+   ]
+  },
+  {
+   "id": "organisations",
+   "en": "For organisations",
+   "ru": "Организациям",
+   "items": [
+    {
+     "en": "Advertising and referral links",
+     "ru": "Реклама и партнёрские ссылки",
+     "page": "docs/PRODUCT_MEDIA",
+     "ref": "fixed:plan",
+     "price_en": "banners run today, but no advertiser income is on record and no rate is set",
+     "price_ru": "баннеры работают, но дохода от рекламодателей в записях нет, ставка не назначена",
+     "date_en": "no date for paid advertising",
+     "date_ru": "даты платной рекламы нет",
+     "main_en": "banners run, no advertiser income on record",
+     "main_ru": "баннеры работают, дохода от рекламодателей в записях нет",
+     "source": "docs/PRODUCT_MEDIA.md"
+    },
+    {
+     "en": "EcoMonitor, environmental monitoring",
+     "ru": "EcoMonitor, экологический мониторинг",
+     "page": "docs/PRODUCT_ECOMONITOR",
+     "ref": "fixed:dev",
+     "source": "docs/PRODUCT_ECOMONITOR.md",
+     "price_en": "no price; a demo works in the browser, paid services are planned",
+     "price_ru": "цены нет; в браузере работает демоверсия, платные услуги в планах",
+     "date_en": "no date",
+     "date_ru": "даты нет"
+    },
+    {
+     "en": "Sponsored posts",
+     "ru": "Спонсорские публикации",
+     "page": "docs/PATHS_TO_MONEY_PRODUCTS",
+     "ref": "fixed:plan",
+     "source": "docs/PATHS_TO_MONEY_PRODUCTS.md",
+     "price_en": "price to be set",
+     "price_ru": "цена не назначена",
+     "date_en": "no date",
+     "date_ru": "даты нет"
+    },
+    {
+     "en": "Team programmes of ASRP.drift",
+     "ru": "Командные программы ASRP.drift",
+     "page": "docs/PRODUCT_DRIFT",
+     "ref": "fixed:plan",
+     "source": "docs/PRODUCT_DRIFT.md",
+     "price_en": "price to be set",
+     "price_ru": "цена не назначена",
+     "date_en": "no date",
+     "date_ru": "даты нет"
+    },
+    {
+     "en": "GFS for companies and state bodies",
+     "ru": "GFS для компаний и госорганов",
+     "page": "docs/PRODUCT_GFS",
+     "ref": "node:b2b",
+     "price_en": "no price, no signed contract; no accuracy is claimed",
+     "price_ru": "цены и подписанных договоров нет; точность не заявлена",
+     "date_en": "no date",
+     "date_ru": "даты нет"
+    },
+    {
+     "en": "Engineering by contract",
+     "ru": "Разработка по договору",
+     "page": "docs/CONTRACT_ENGINEERING",
+     "ref": "node:contracts",
+     "price_en": "agreed for each contract",
+     "price_ru": "договорная",
+     "date_en": "on request now",
+     "date_ru": "по заявке",
+     "main_en": "on request",
+     "main_ru": "по заявке",
+     "sale": true,
+     "last": true
+    }
+   ]
+  },
+  {
+   "id": "licences",
+   "en": "Subscriptions and licences",
+   "ru": "Подписки и лицензии",
+   "items": [
+    {
+     "en": "GFS subscription and API keys",
+     "ru": "Подписка GFS и ключи API",
+     "page": "docs/PRODUCT_GFS",
+     "ref": "step:contour-4-dreams/gfs",
+     "price_en": "not on sale; no accuracy is claimed; plans and keys are built, billing and forecasts are not finished",
+     "price_ru": "не продаются; точность не заявлена; тарифы и ключи построены, списание оплаты и выдача прогнозов не закончены",
+     "date_en": "no date",
+     "date_ru": "даты нет"
+    },
+    {
+     "en": "Body Food System plans",
+     "ru": "Планы питания Body Food System",
+     "page": "docs/PRODUCT_BODY_FOOD",
+     "ref": "fixed:plan",
+     "source": "docs/PRODUCT_BODY_FOOD.md",
+     "price_en": "price to be set; no product yet",
+     "price_ru": "цена не назначена; продукта пока нет",
+     "date_en": "no date",
+     "date_ru": "даты нет"
+    },
+    {
+     "en": "Licences for ASRP.dance protocols",
+     "ru": "Лицензии на протоколы ASRP.dance",
+     "page": "docs/PRODUCT_DANCE",
+     "ref": "fixed:plan",
+     "source": "docs/PRODUCT_DANCE.md",
+     "price_en": "price to be set",
+     "price_ru": "цена не назначена",
+     "date_en": "no date",
+     "date_ru": "даты нет"
+    },
+    {
+     "en": "Research protocols and field technology for laboratories and farms",
+     "ru": "Протоколы исследований и полевая технология для лабораторий и хозяйств",
+     "page": "docs/RESEARCH_AND_IP",
+     "ref": "fixed:plan",
+     "source": "docs/RESEARCH_AND_IP.md",
+     "price_en": "price to be set; no effect is established, the patent applications are not granted",
+     "price_ru": "цена не назначена; эффект не установлен, патенты по заявкам не выданы",
+     "date_en": "no date",
+     "date_ru": "даты нет"
+    }
+   ]
+  },
+  {
+   "id": "later",
+   "en": "Later",
+   "ru": "Позже",
+   "items": [
+    {
+     "en": "Fee on deals of ASRP.exchange",
+     "ru": "Комиссия со сделок ASRP.exchange",
+     "page": "docs/PRODUCT_EXCHANGE",
+     "ref": "step:contour-6-economy/fee",
+     "price_en": "size not set",
+     "price_ru": "размер не назначен",
+     "date_en": "no date",
+     "date_ru": "даты нет"
+    },
+    {
+     "en": "Paid certification of crystals and operators",
+     "ru": "Платная сертификация кристаллов и операторов",
+     "page": "docs/ROLES",
+     "ref": "step:operator/programme",
+     "price_en": "price to be set",
+     "price_ru": "цена не назначена",
+     "date_en": "no date",
+     "date_ru": "даты нет"
+    },
+    {
+     "en": "Recording of a state of mind with ASRP’s own neurointerface",
+     "ru": "Запись состояния сознания собственным нейроинтерфейсом ASRP",
+     "page": "docs/PRODUCT_GMS",
+     "ref": "fixed:plan",
+     "price_en": "no price; a plan stated by the owner",
+     "price_ru": "цены нет; план со слов владельца",
+     "date_en": "no date",
+     "date_ru": "даты нет",
+     "source": "owner, 30 December 2026"
+    }
+   ]
+  }
+ ],
+ "not_sales": {
+  "en": [
+   "**Gifts of patrons** and **grants** are not sales; grants have been applied for, none received ([Funding](FUNDING.md)).",
+   "**Global Mental System, Kapusta, AION with the agents and ASRP ID** earn nothing themselves: they carry the other projects.",
+   "Offers to investors are not goods and are not listed here."
+  ],
+  "ru": [
+   "**Меценатство** и **гранты** — не продажи; заявки на гранты поданы, ни одного не получено ([Финансирование](FUNDING.ru.md)).",
+   "**Global Mental System, «Капуста», AION с агентами и ASRP ID** сами ничего не зарабатывают: на них держатся остальные проекты.",
+   "Предложения инвесторам — не товары, здесь их нет."
+  ]
+ },
+ "parts": [
+  {
+   "en": "one account (ASRP ID)",
+   "ru": "один аккаунт (ASRP ID)",
+   "page": "docs/TECH_BACKBONE",
+   "ref": "node:asrp_id"
+  },
+  {
+   "en": "Arcanum12th school (4 of 14 programmes finished)",
+   "ru": "школа Arcanum12th (готовы 4 программы из 14)",
+   "page": "docs/SCHOOL",
+   "ref": "node:school"
+  },
+  {
+   "en": "school bot with a dream diary",
+   "ru": "бот школы с дневником снов",
+   "page": "docs/PRODUCT_GMS",
+   "ref": "node:bot"
+  },
+  {
+   "en": "ASRP.media",
+   "ru": "ASRP.media",
+   "page": "docs/PRODUCT_MEDIA",
+   "ref": "node:media"
+  },
+  {
+   "en": "ASRP.science: research and journal",
+   "ru": "ASRP.science: исследования и журнал",
+   "page": "docs/PRODUCT_JOURNAL",
+   "ref": "node:journal"
+  },
+  {
+   "en": "support for authors",
+   "ru": "поддержка авторов",
+   "ref": "node:donate"
+  },
+  {
+   "en": "open UAP study",
+   "ru": "открытое исследование UAP",
+   "page": "docs/PRODUCT_UAP_STUDY",
+   "ref": "map:uap"
+  },
+  {
+   "en": "agents hierarchy",
+   "ru": "иерархия агентов",
+   "page": "docs/AION_AND_AGENTS",
+   "ref": "node:agents"
+  },
+  {
+   "en": "knowledge layer",
+   "ru": "слой знаний",
+   "page": "docs/KNOWLEDGE_LAYER",
+   "ref": "node:knowledge"
+  },
+  {
+   "en": "shared payment with the 80/20 split",
+   "ru": "общая оплата с делением 80/20",
+   "page": "docs/TECH_BACKBONE",
+   "ref": "node:payment"
+  },
+  {
+   "en": "ASRP.art",
+   "ru": "ASRP.art",
+   "page": "docs/PRODUCT_ART",
+   "ref": "node:art"
+  },
+  {
+   "en": "paid reading",
+   "ru": "платное чтение",
+   "ref": "node:reading"
+  },
+  {
+   "en": "Kapusta as an internal balance (no token)",
+   "ru": "«Капуста» как внутренний баланс (без токена)",
+   "page": "docs/PRODUCT_KAPUSTA",
+   "ref": "fixed:built",
+   "source": "docs/PRODUCT_KAPUSTA.md"
+  },
+  {
+   "en": "shop and goods",
+   "ru": "магазин и товары",
+   "page": "docs/GOODS_AND_CROWDFUNDING",
+   "ref": "node:shop"
+  },
+  {
+   "en": "DAAT crystal",
+   "ru": "кристалл DAAT",
+   "page": "docs/PRODUCT_DAAT_CRYSTAL",
+   "ref": "step:contour-1-crystal/crystal"
+  },
+  {
+   "en": "Inspira-X breathing trainer",
+   "ru": "дыхательный тренажёр Inspira-X",
+   "page": "docs/PRODUCT_INSPIRA_X",
+   "ref": "fixed:dev",
+   "source": "docs/PRODUCT_INSPIRA_X.md"
+  },
+  {
+   "en": "Global Forecasting System (GFS)",
+   "ru": "Global Forecasting System (GFS)",
+   "page": "docs/PRODUCT_GFS",
+   "ref": "map:gfs"
+  },
+  {
+   "en": "course on UAP reverse engineering",
+   "ru": "курс по реверс-инжинирингу UAP",
+   "ref": "step:contour-5-uap/course"
+  },
+  {
+   "en": "ASRP EcoMonitor, environmental monitoring (a demo in the browser)",
+   "ru": "ASRP EcoMonitor, экологический мониторинг (демоверсия в браузере)",
+   "page": "docs/PRODUCT_ECOMONITOR",
+   "ref": "fixed:dev",
+   "source": "docs/PRODUCT_ECOMONITOR.md"
+  },
+  {
+   "en": "AION, a system for engineering complex technology",
+   "ru": "AION, система для проектирования сложной техники",
+   "page": "docs/AION_AND_AGENTS",
+   "ref": "node:aion"
+  },
+  {
+   "en": "Global Mental System (GMS) as a network",
+   "ru": "Global Mental System (GMS) как сеть",
+   "page": "docs/PRODUCT_GMS",
+   "ref": "map:database"
+  },
+  {
+   "en": "ASRP.exchange",
+   "ru": "ASRP.exchange",
+   "page": "docs/PRODUCT_EXCHANGE",
+   "ref": "map:exchange"
+  },
+  {
+   "en": "certified operator",
+   "ru": "сертифицированный оператор",
+   "page": "docs/ROLES",
+   "ref": "node:operator"
+  },
+  {
+   "en": "ASRP.drift",
+   "ru": "ASRP.drift",
+   "page": "docs/PRODUCT_DRIFT",
+   "ref": "fixed:plan",
+   "source": "docs/PRODUCT_DRIFT.md"
+  },
+  {
+   "en": "hyperbolic field system FBHFS (a hypothesis under test)",
+   "ru": "система гиперболических полей FBHFS (гипотеза, которую проверяют)",
+   "page": "docs/PRODUCT_FBHFS",
+   "ref": "fixed:plan",
+   "source": "docs/PRODUCT_FBHFS.md"
+  },
+  {
+   "en": "biophotonic neurodiagnostic system (a design)",
+   "ru": "биофотонная нейродиагностическая система (проект)",
+   "page": "docs/PRODUCT_BIOPHOTONIC",
+   "ref": "fixed:plan",
+   "source": "docs/PRODUCT_BIOPHOTONIC.md"
+  },
+  {
+   "en": "ASRP.dance",
+   "ru": "ASRP.dance",
+   "page": "docs/PRODUCT_DANCE",
+   "ref": "map:dance"
+  },
+  {
+   "en": "ASRP.fashion",
+   "ru": "ASRP.fashion",
+   "page": "docs/PRODUCT_FASHION",
+   "ref": "fixed:plan",
+   "source": "docs/PRODUCT_FASHION.md"
+  },
+  {
+   "en": "Body Food System",
+   "ru": "Body Food System",
+   "page": "docs/PRODUCT_BODY_FOOD",
+   "ref": "fixed:plan",
+   "source": "docs/PRODUCT_BODY_FOOD.md"
+  },
+  {
+   "en": "crowdfunding",
+   "ru": "краудфандинг",
+   "page": "docs/GOODS_AND_CROWDFUNDING",
+   "ref": "node:crowdfunding"
+  },
+  {
+   "en": "grants (applications filed, none received)",
+   "ru": "гранты (заявки поданы, ни одного не получено)",
+   "page": "docs/FUNDING",
+   "ref": "node:grants"
+  },
+  {
+   "en": "the platform's share returning to research",
+   "ru": "возврат доли платформы в исследования",
+   "page": "docs/MONEY_WHEEL",
+   "ref": "line:L21"
+  },
+  {
+   "en": "open economy of states of consciousness",
+   "ru": "открытая экономика состояний сознания",
+   "page": "docs/ECOSYSTEM",
+   "ref": "step:contour-6-economy/science"
+  }
+ ],
+ "contours": [
+  {
+   "id": "contour-1-crystal",
+   "en": "the buyer of a crystal is meant to study and then check the next ones",
+   "ru": "по замыслу, покупатель кристалла учится и потом проверяет следующие",
+   "stages": [
+    {
+     "en": "crystal",
+     "ru": "кристалл",
+     "ref": "crystal"
+    },
+    {
+     "en": "operator's role",
+     "ru": "роль оператора",
+     "ref": "operator"
+    }
+   ]
+  },
+  {
+   "id": "contour-2-journal",
+   "en": "a study becomes an article and a course; a news story and a product are meant to follow",
+   "ru": "исследование становится статьёй и курсом; по замыслу, следом — новостью и товаром",
+   "stages": [
+    {
+     "en": "journal",
+     "ru": "журнал",
+     "ref": "article"
+    },
+    {
+     "en": "courses on sale",
+     "ru": "курсы в продаже",
+     "ref": "course"
+    },
+    {
+     "en": "retelling in the media",
+     "ru": "пересказ в СМИ",
+     "ref": "news"
+    }
+   ]
+  },
+  {
+   "id": "contour-3-media-partners",
+   "en": "a banner in an article leads to a product; the media is meant to earn a share of the sale",
+   "ru": "баннер в статье ведёт к товару; по замыслу, СМИ получит долю с продажи",
+   "stages": [
+    {
+     "en": "banners",
+     "ru": "баннеры",
+     "ref": "banner"
+    },
+    {
+     "en": "the media's share",
+     "ru": "доля СМИ",
+     "ref": "share"
+    }
+   ]
+  },
+  {
+   "id": "contour-4-dreams",
+   "en": "dreams are meant to go through GMS to GFS and help make forecasts; today only the dream diary runs",
+   "ru": "по замыслу, сны через GMS попадут в GFS и помогут строить прогнозы; сегодня работает только дневник снов",
+   "stages": [
+    {
+     "en": "dream diary",
+     "ru": "дневник снов",
+     "ref": "bot"
+    },
+    {
+     "en": "GMS",
+     "ru": "GMS",
+     "ref": "gms"
+    },
+    {
+     "en": "GFS",
+     "ru": "GFS",
+     "ref": "gfs"
+    },
+    {
+     "en": "sale of forecasts",
+     "ru": "продажа прогнозов",
+     "ref": "exchange"
+    }
+   ]
+  },
+  {
+   "id": "contour-5-uap",
+   "en": "an open study is meant to train engineers who could take contracts; today only the study runs",
+   "ru": "по замыслу, открытое исследование подготовит инженеров, которые смогут брать контракты; сегодня идёт только исследование",
+   "stages": [
+    {
+     "en": "study",
+     "ru": "исследование",
+     "ref": "study"
+    },
+    {
+     "en": "course",
+     "ru": "курс",
+     "ref": "course"
+    },
+    {
+     "en": "contracts",
+     "ru": "контракты",
+     "ref": "contracts"
+    }
+   ]
+  },
+  {
+   "id": "contour-6-economy",
+   "en": "a market for dreams, insights and art is meant to pay for science; it does not exist yet",
+   "ru": "по замыслу, рынок снов, озарений и искусства будет оплачивать науку; сегодня его нет",
+   "stages": [
+    {
+     "en": "ASRP.exchange",
+     "ru": "ASRP.exchange",
+     "ref": "exchange"
+    },
+    {
+     "en": "the contour as a whole",
+     "ru": "контур целиком",
+     "ref": "science"
+    }
+   ]
+  },
+  {
+   "id": "contour-7-chocolate",
+   "en": "readers of dream stories are meant to buy goods for the night; today only the stories run",
+   "ru": "по замыслу, читатели материалов о снах купят товары для ночи; сегодня выходят только материалы",
+   "stages": [
+    {
+     "en": "stories",
+     "ru": "материалы",
+     "ref": "content"
+    },
+    {
+     "en": "chocolate and shop",
+     "ru": "шоколад и магазин",
+     "ref": "chocolate"
+    }
+   ]
+  },
+  {
+   "id": "contour-8-grants",
+   "en": "open research earns trust, and trust can bring a grant",
+   "ru": "открытые исследования создают доверие, а доверие может привести грант",
+   "stages": [
+    {
+     "en": "work with funds (applications filed, none granted)",
+     "ru": "работа с фондами (заявки поданы, ни одна не одобрена)",
+     "ref": "applications"
+    },
+    {
+     "en": "a grant",
+     "ru": "грант",
+     "ref": "grant"
+    }
+   ]
+  }
+ ],
+ "pictures": {
+  "about": "The two pictures of the main page, drawn by tools/ecosystem_pictures.py: names, labels, alt text and the words under them. `part` names an entry of `parts` (its ref or page) or of `sells` (its English name), and the stage is read from there; a link has its own `ref` (`fixed:` with the page that states it).",
+  "key": {
+   "project_en": "Project:",
+   "project_ru": "Проект:",
+   "link_en": "Link:",
+   "link_ru": "Связь:",
+   "link_on_en": "works today",
+   "link_on_ru": "есть сегодня",
+   "link_plan_en": "planned",
+   "link_plan_ru": "в планах"
+  },
+  "projects": {
+   "title_en": "How ASRP's projects are connected",
+   "title_ru": "Как связаны проекты ASRP",
+   "alt_en": "How ASRP's projects are connected: research stands in the centre, the projects around it, and each line says what one gives another. Three links work today: studies become courses, studies are published, and the school's bot keeps a dream diary. The dotted lines are planned links. The open UAP study is one of the studies.",
+   "alt_ru": "Как связаны проекты ASRP: в центре исследования, вокруг них проекты, а на каждой линии написано, что один даёт другому. Три связи есть сегодня: исследования становятся курсами, их публикуют, а бот школы ведёт дневник снов. Пунктирные линии — планируемые связи. Открытое исследование UAP — одно из исследований.",
+   "text_en": "Three links work today: studies become courses, studies are published, and the school's bot keeps a dream diary. The dotted lines are planned links. The round mark beside a name is the stage of the project itself.",
+   "text_ru": "Три связи есть сегодня: исследования становятся курсами, их публикуют, а бот школы ведёт дневник снов. Пунктирные линии — планируемые связи. Круглый значок у имени — стадия самого проекта.",
+   "about_en": "Research stands in the centre: consciousness and dreams, the hyperbolic field, UAP, nature, biophotonics, technology. Around it:",
+   "about_ru": "В центре исследования: сознание и сны, гиперболическое поле, UAP, природа, биофотоника, технологии. Вокруг них:",
+   "links_en": "Links:",
+   "links_ru": "Связи:",
+   "centre": {
+    "id": "research",
+    "en": "Research",
+    "ru": "Исследования",
+    "fields_en": "consciousness and dreams · field · UAP · nature · biophotonics · technology",
+    "fields_ru": "сознание и сны · поле · UAP · природа · биофотоника · технологии"
+   },
+   "groups": [
+    {
+     "id": "food",
+     "en": "Nutrition",
+     "ru": "Питание",
+     "items": [
+      {
+       "en": "Body Food System",
+       "ru": "Body Food System",
+       "part": "docs/PRODUCT_BODY_FOOD"
+      }
+     ]
+    },
+    {
+     "id": "school",
+     "en": "School",
+     "ru": "Школа",
+     "items": [
+      {
+       "en": "Arcanum12th",
+       "ru": "Arcanum12th",
+       "part": "node:school"
+      }
+     ]
+    },
+    {
+     "id": "dreams",
+     "en": "Dreams and rights",
+     "ru": "Сны и права",
+     "items": [
+      {
+       "en": "dream diary",
+       "ru": "дневник снов",
+       "part": "node:bot"
+      },
+      {
+       "en": "GMS",
+       "ru": "GMS",
+       "part": "map:database"
+      }
+     ]
+    },
+    {
+     "id": "art",
+     "en": "Art and goods",
+     "ru": "Искусство и товары",
+     "items": [
+      {
+       "en": "ASRP.art",
+       "ru": "ASRP.art",
+       "part": "node:art"
+      },
+      {
+       "en": "shop",
+       "ru": "магазин",
+       "part": "node:shop"
+      },
+      {
+       "en": "ASRP.exchange",
+       "ru": "ASRP.exchange",
+       "part": "map:exchange"
+      },
+      {
+       "en": "ASRP.dance",
+       "ru": "ASRP.dance",
+       "part": "map:dance"
+      },
+      {
+       "en": "ASRP.fashion",
+       "ru": "ASRP.fashion",
+       "part": "docs/PRODUCT_FASHION"
+      }
+     ]
+    },
+    {
+     "id": "devices",
+     "en": "Devices",
+     "ru": "Приборы",
+     "items": [
+      {
+       "en": "Inspira-X",
+       "ru": "Inspira-X",
+       "part": "docs/PRODUCT_INSPIRA_X"
+      },
+      {
+       "en": "neurointerface",
+       "ru": "нейроинтерфейс",
+       "part": "Recording of a state of mind with ASRP’s own neurointerface"
+      },
+      {
+       "en": "biophotonic system",
+       "ru": "биофотонная система",
+       "part": "docs/PRODUCT_BIOPHOTONIC"
+      }
+     ]
+    },
+    {
+     "id": "forecasts",
+     "en": "Forecasts",
+     "ru": "Прогнозы",
+     "items": [
+      {
+       "en": "GFS",
+       "ru": "GFS",
+       "part": "map:gfs"
+      }
+     ]
+    },
+    {
+     "id": "teams",
+     "en": "Teams",
+     "ru": "Команды",
+     "items": [
+      {
+       "en": "ASRP.drift",
+       "ru": "ASRP.drift",
+       "part": "docs/PRODUCT_DRIFT"
+      }
+     ]
+    },
+    {
+     "id": "media",
+     "en": "Media and journal",
+     "ru": "Медиа и журнал",
+     "items": [
+      {
+       "en": "ASRP.media",
+       "ru": "ASRP.media",
+       "part": "node:media"
+      },
+      {
+       "en": "ASRP.science",
+       "ru": "ASRP.science",
+       "part": "node:journal"
+      }
+     ]
+    },
+    {
+     "id": "uap",
+     "en": "UAP",
+     "ru": "UAP",
+     "items": [
+      {
+       "en": "one of the studies",
+       "ru": "одно из исследований",
+       "part": "map:uap"
+      }
+     ]
+    },
+    {
+     "id": "nature",
+     "en": "Nature",
+     "ru": "Природа",
+     "items": [
+      {
+       "en": "EcoMonitor",
+       "ru": "EcoMonitor",
+       "part": "docs/PRODUCT_ECOMONITOR"
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "research",
+     "to": "school",
+     "en": "a study becomes a course",
+     "ru": "исследование становится курсом",
+     "ref": "line:L23"
+    },
+    {
+     "from": "research",
+     "to": "media",
+     "en": "studies are published",
+     "ru": "исследования публикуют",
+     "ref": "line:L01"
+    },
+    {
+     "from": "research",
+     "to": "teams",
+     "en": "grows from a dream study",
+     "ru": "вырастает из опыта со снами",
+     "ref": "fixed:plan",
+     "source": "docs/PRODUCT_DRIFT.md"
+    },
+    {
+     "from": "school",
+     "to": "dreams",
+     "en": "the school's bot keeps a dream diary",
+     "ru": "бот школы ведёт дневник снов",
+     "ref": "node:bot"
+    },
+    {
+     "from": "food",
+     "to": "school",
+     "en": "nutrition for courses",
+     "ru": "питание для курсов",
+     "ref": "fixed:plan",
+     "source": "docs/PRODUCT_BODY_FOOD.md"
+    },
+    {
+     "from": "devices",
+     "to": "school",
+     "en": "Inspira-X for the breathing course",
+     "ru": "Inspira-X для курса дыхания",
+     "ref": "fixed:plan",
+     "source": "docs/PRODUCT_INSPIRA_X.md"
+    },
+    {
+     "from": "dreams",
+     "to": "art",
+     "en": "the author decides: keep, sell or license",
+     "ru": "автор решает: оставить, продать, лицензия",
+     "ref": "step:contour-4-dreams/exchange"
+    },
+    {
+     "from": "dreams",
+     "to": "forecasts",
+     "en": "dreams compared with events",
+     "ru": "сны сверят с событиями",
+     "ref": "line:L41"
+    },
+    {
+     "from": "nature",
+     "to": "forecasts",
+     "en": "records to check forecasts",
+     "ru": "записи для проверки прогнозов",
+     "ref": "fixed:plan",
+     "source": "docs/PRODUCT_ECOMONITOR.md"
+    },
+    {
+     "from": "uap",
+     "to": "nature",
+     "en": "reports compared",
+     "ru": "сообщения сверят",
+     "ref": "fixed:plan",
+     "source": "docs/PRODUCT_ECOMONITOR.md"
+    }
+   ],
+   "ideas_en": "Links written in ASRP's papers and course plans, not built and not drawn:",
+   "ideas_ru": "Связи, о которых говорится в статьях и планах курсов ASRP; они не построены и на рисунке не показаны:",
+   "ideas": [
+    {
+     "en": "the stress method (2024) as a preparation for lucid dreaming",
+     "ru": "метод работы со стрессом (2024) как подготовка к осознанным снам",
+     "source": "DOI 10.58372/2835-6276.1206, title and p. 12"
+    },
+    {
+     "en": "the same method as a preparation for taking part in GFS",
+     "ru": "тот же метод как подготовка к участию в GFS",
+     "source": "DOI 10.58372/2835-6276.1206, p. 12"
+    },
+    {
+     "en": "the GMS paper cites the stress method",
+     "ru": "статья о GMS ссылается на метод работы со стрессом",
+     "source": "DOI 10.33140/JIBF.03.01.03, p. 9, ref. 12"
+    },
+    {
+     "en": "dream studies as the ground for GFS forecasts",
+     "ru": "исследования снов как основа прогнозов GFS",
+     "source": "DOI 10.33425/2690-8077.1119"
+    },
+    {
+     "en": "the Extrasensory Perception course and the UAP study share a perception protocol",
+     "ru": "у курса «Экстрасенсорика» и исследования UAP общий протокол восприятия",
+     "source": "docs/SCHOOL.md"
+    }
+   ]
+  },
+  "money": {
+   "title_en": "How ASRP earns",
+   "title_ru": "Как зарабатывает ASRP",
+   "alt_en": "How ASRP earns, four ways: people buy from us and order from us today; buying through us is built for art and paid reading and planned for the rest; paid access is in development or planned. Courses, team training and engineering can be bought or ordered now. Gifts are shown apart: they support research and are not income. The share of income for research is a dotted line, because it is planned.",
+   "alt_ru": "Как зарабатывает ASRP, четыре способа: сегодня у нас покупают и нам заказывают; покупка через нас построена для искусства и платного чтения, остальное в планах; платный доступ в разработке или в планах. Курсы, обучение команд и инженерные работы можно купить или заказать сейчас. Меценатство показано отдельно: оно поддерживает исследования и не являются доходом. Доля дохода для исследований нарисована пунктиром, потому что она в планах.",
+   "text_en": "Today you can buy a course (4 of the 14 programmes are ready, 10 are being written) and order team training or engineering work; the rest is built, in development or planned. The 80/20 split, 80% to the author and 20% to ASRP, is provided for works of outside authors; it does not apply to the school's own courses. Gifts support research and are not income; no grant has been received. A share of income is meant for research (planned).",
+   "text_ru": "Сегодня можно купить курс (из 14 программ готовы 4, ещё 10 пишутся) и заказать обучение команды или инженерную работу; остальное построено, в разработке или в планах. Деление 80/20, то есть 80 % автору и 20 % ASRP, предусмотрено для работ внешних авторов и не относится к собственным курсам школы. Меценатство поддерживает исследования и не является доходом; грантов пока нет. Доля дохода предназначена исследованиям (план).",
+   "about_en": "Four ways to earn:",
+   "about_ru": "Четыре способа заработка:",
+   "ways": [
+    {
+     "id": "own",
+     "en": "Bought from us",
+     "ru": "Покупка у нас",
+     "sub_en": "a course or a thing",
+     "sub_ru": "курс или вещь",
+     "items": [
+      {
+       "en": "school courses",
+       "ru": "курсы школы",
+       "part": "School courses"
+      },
+      {
+       "en": "DAAT crystal",
+       "ru": "кристалл DAAT",
+       "part": "DAAT crystal"
+      },
+      {
+       "en": "Inspira-X",
+       "ru": "Inspira-X",
+       "part": "docs/PRODUCT_INSPIRA_X"
+      },
+      {
+       "en": "shop",
+       "ru": "магазин",
+       "part": "node:shop"
+      }
+     ]
+    },
+    {
+     "id": "order",
+     "en": "Ordered from us",
+     "ru": "Заказ",
+     "sub_en": "work or a system",
+     "sub_ru": "работа или система",
+     "items": [
+      {
+       "en": "team training",
+       "ru": "обучение команд",
+       "part": "Courses for a team of three or more"
+      },
+      {
+       "en": "engineering",
+       "ru": "инженерные работы",
+       "part": "Engineering by contract"
+      },
+      {
+       "en": "EcoMonitor",
+       "ru": "EcoMonitor",
+       "part": "docs/PRODUCT_ECOMONITOR"
+      },
+      {
+       "en": "ASRP.drift",
+       "ru": "ASRP.drift",
+       "part": "docs/PRODUCT_DRIFT"
+      },
+      {
+       "en": "certification",
+       "ru": "сертификация",
+       "part": "Paid certification of crystals and operators"
+      }
+     ]
+    },
+    {
+     "id": "through",
+     "en": "Bought through us",
+     "ru": "Покупка через нас",
+     "sub_en": "others' work, our share",
+     "sub_ru": "чужое, нам доля",
+     "items": [
+      {
+       "en": "ASRP.art",
+       "ru": "ASRP.art",
+       "part": "node:art"
+      },
+      {
+       "en": "paid reading",
+       "ru": "платное чтение",
+       "part": "node:reading"
+      },
+      {
+       "en": "advertising, referrals",
+       "ru": "реклама, рефералы",
+       "part": "Advertising and referral links"
+      },
+      {
+       "en": "ASRP.exchange",
+       "ru": "ASRP.exchange",
+       "part": "map:exchange"
+      }
+     ]
+    },
+    {
+     "id": "access",
+     "en": "Access",
+     "ru": "Доступ",
+     "sub_en": "subscription, licence",
+     "sub_ru": "подписка, лицензия",
+     "items": [
+      {
+       "en": "GFS",
+       "ru": "GFS",
+       "part": "map:gfs"
+      },
+      {
+       "en": "Body Food System",
+       "ru": "Body Food System",
+       "part": "docs/PRODUCT_BODY_FOOD"
+      },
+      {
+       "en": "ASRP.dance",
+       "ru": "ASRP.dance",
+       "part": "map:dance"
+      }
+     ]
+    }
+   ],
+   "support": {
+    "en": "Support",
+    "ru": "Поддержка",
+    "note_en": "gifts, not income",
+    "note_ru": "меценатство, а не доход",
+    "items": [
+     {
+      "en": "gifts of patrons",
+      "ru": "меценатство",
+      "ref": "node:patrons"
+     },
+     {
+      "en": "grants",
+      "ru": "гранты",
+      "part": "node:grants"
+     }
+    ]
+   },
+   "share": {
+    "en": "a share of income for research",
+    "ru": "доля дохода исследованиям",
+    "long_en": "A share of the income is meant for research; no such payment is made today",
+    "long_ru": "Доля дохода предназначена исследованиям; сегодня таких выплат нет",
+    "ref": "line:L21"
+   }
+  }
+ }
+}

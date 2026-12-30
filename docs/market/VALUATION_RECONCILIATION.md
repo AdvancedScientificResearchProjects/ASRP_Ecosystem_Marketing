@@ -1,6 +1,6 @@
 **English | [Русский](VALUATION_RECONCILIATION.ru.md)** <!-- nav:start -->
 
-[← ASRP Ecosystem](../../README.md) · [Documentation index](../README.md) · [Market analysis hub](../MARKET_ANALYSIS.md) · **Valuation reconciliation**
+[ASRP ecosystem](../../README.md) → [For partners and patrons](../sections/PARTNERS_AND_PATRONS.md) → [Market analysis hub](../MARKET_ANALYSIS.md) → **Valuation reconciliation**
 
 <div align="center">
 
@@ -351,7 +351,7 @@ Pairs that **cannot** be formed from the registers: Coloplast / Kerecis, enterpr
 
 This section records, for each market-facing assumption, what the registers hold, with the check result of [`MARKET_REPO_CLAIMS.csv`](data/MARKET_REPO_CLAIMS.csv) where there is one. Gaps are shown as a number only when both sides are numbers of the same kind. Assumptions with no row bearing on them are grouped at the end.
 
-<picture><source media="(max-width: 600px)" srcset="../assets/market/market-valuation-assumptions-mobile.en.svg"><img src="../assets/market/market-valuation-assumptions.en.svg" alt="Assumption paragraphs of section 6 by group, by check result of the claim rows they cite and by opening verdict word"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/market/market-valuation-assumptions-mobile.en.svg"><img src="../assets/market/market-valuation-assumptions.en.svg" width="100%" alt="Assumption paragraphs of section 6 by group, by check result of the claim rows they cite and by opening verdict word"></picture>
 
 <details><summary>Figure description</summary>
 
@@ -459,5 +459,9 @@ In the terms of an investment analyst, every line in `VAL:295-307` is a non-dilu
 **Related:** [Market analysis hub](../MARKET_ANALYSIS.md) · [Folder map](README.md) · [Sixteen findings](FINDINGS.md) · [Beyond market size](BEYOND_MARKET_SIZE.md) · [Methodology](MARKET_METHODOLOGY.md) · [Direction debates](DIRECTION_DEBATES.md) · [Product segments](PRODUCT_SEGMENTS.md) · [Valuation reconciliation](VALUATION_RECONCILIATION.md) · [Data registers](data/README.md)
 
 [↑ Back to top](#)
+
+**Last updated:** 2026-12-30 · [EN](VALUATION_RECONCILIATION.md) · [RU](VALUATION_RECONCILIATION.ru.md)
+
+**Support:** if this work is valuable to you — [asrp.tech/en/patrons](https://asrp.tech/en/patrons)
 
 <!-- nav-footer:end -->

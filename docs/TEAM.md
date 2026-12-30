@@ -1,6 +1,11 @@
 **English | [Русский](TEAM.ru.md)**
 
-[← ASRP Ecosystem](../README.md) · [Documentation index](README.md)
+[ASRP ecosystem](../README.md) → [Company](sections/COMPANY.md) → **Team**
+
+<!-- section-nav:start -->
+In this section: [ASRP in five minutes](ASRP_IN_FIVE_MINUTES.md) · [Facts and proof](AT_A_GLANCE.md) · [How projects connect](HOW_PROJECTS_CONNECT.md) · **Team** · [Legal entities](LEGAL_ENTITIES.md) · [What is built today](STATUS_TODAY.md) · [Roadmap](ROADMAP.md) · [Ecosystem in detail](ECOSYSTEM.md) · [Q2 2026](HISTORY_2026Q2.md)
+
+<!-- section-nav:end -->
 
 <div align="center">
 
@@ -14,20 +19,20 @@
 
 ## Leadership Team
 
+Denis Banchenko (Founder & CEO), Valeria Ovseannicova (Founder), Mykhailo Kapustin (CTO).
+
+*30 December 2026:* the team today is these three people.
+
 > Source: [asrp.tech/ru/team](https://asrp.tech/ru/team) · the live site is the source of truth.
 >
-> **Relocation-ready.** Core team members are open to relocation contingent on partnership/funding outcomes — possible routes include Australia (if the Cortical Labs contact develops), United States (DARPA BAA solicitations / Tesla / DoE; none is a contract), United Kingdom, and Canada.
+> **Relocation-ready.** Core team members are open to relocation contingent on partnership/funding outcomes — possible routes include Australia (if the Cortical Labs contact develops), United States (DARPA BAA solicitations / Tesla / DoE; none is a contract), United Kingdom, and Canada. *(As of Q2 2026; not updated since.)*
 >
-> **Whitepaper authorship differs.** The GMS/GFS whitepaper credits seven co-authors — the four Leadership Team members listed here, plus Vlada Bilovodenko (CRO, per preprint credit), Alireza Sepehri (CPO, Iran, per preprint credit) and Irina Grivtsova (Stress Relief Center "Strategy", Tomsk). The economic whitepaper has six authors and a different list. See [`whitepaper/README.md → Complete publication list`](../whitepaper/README.md#-complete-publication-list--полный-список-публикаций) for every ASRP paper with authors and publication status.
+> **Whitepaper authorship differs.** The GMS/GFS whitepaper credits seven co-authors — the three team members listed here, Ivan Savelev, and also Vlada Bilovodenko (CRO, per preprint credit), Alireza Sepehri (CPO, Iran, per preprint credit) and Irina Grivtsova (Stress Relief Center "Strategy", Tomsk). The economic whitepaper has six authors and a different list. See [`whitepaper/README.md → Complete publication list`](../whitepaper/README.md#-complete-publication-list--полный-список-публикаций) for every ASRP paper with authors and publication status.
 
 | Role · Name | Notes |
 |---|---|
 | <!-- claim:s-team-founder-cbe -->**Founder, CBE**<br>Valeria Ovseannicova<!-- /claim:s-team-founder-cbe --> | Chief Biomedical Engineer — plasma/agri/yeast protocol authorship, reproduction |
 | **CTO, Co-Founder**<br>Mykhailo Kapustin | Chief Technology Officer |
-| **CSO**<br>Ivan Savelev | Chief Scientific Officer |
-| **SAIE**<br>Kyryl Zmiienko | Senior AI Engineer — research analysis, repositories, AI pipelines |
-| **LFED**<br>Andrii Kryliuk | Lead Front-End Developer |
-| **LBED**<br>Aleksandr Gromyko | Lead Backend Developer |
 | <!-- claim:s-team-founder-ceo -->**Founder & CEO**<br>Denis Banchenko<!-- /claim:s-team-founder-ceo --> | Founder, strategic direction |
 
 ---
@@ -39,14 +44,29 @@ Checked on 17 November 2026. **VERIFIED** = confirmed by an automated request or
 | Statement on this page / Status | Evidence |
 |---|---|
 | The source cited for the team, asrp.tech/ru/team, exists<br>**VERIFIED** | The URL returned 200 on 2026-11-17 |
-| Seven named leaders hold the listed roles (CBE, CTO, CSO, SAIE, LFED, LBED, CEO)<br>**STATED** | Cited team page exists (200); its content was not compared with this table |
+| The team today is three people: CEO, CBE and CTO<br>**STATED** | As of 30 December 2026; the team page on the site was not compared with this table |
 | Valeria Ovseannicova is the Founder of ASRP; Kapustin is listed as co-founder<br>**STATED** | Owner ruling of 2026-12-19 (Founder); the team page and the Florida registry were not re-read |
 | Core team members are open to relocation; active tracks: Australia via Cortical Labs, United States via DARPA BAA / Tesla / DoE, United Kingdom, Canada<br>**NOT VERIFIED** | none on this page |
-| The GMS/GFS whitepaper credits seven co-authors, including Bilovodenko, Sepehri and Grivtsova<br>**VERIFIED** | whitepaper/README.md lists the same seven authors for the GMS / GFS paper (row 3) and six for the economic paper (row 7, a different list) |
-| Roles of Bilovodenko (CRO), Sepehri (CPO) and Grivtsova (Stress Relief Center Strategy, Tomsk)<br>**NOT VERIFIED** | Given per preprint credit; whitepaper/README.md repeats them; no external record |
+| The GMS/GFS whitepaper credits seven co-authors, including Bilovodenko, Sepehri and Grivtsova<br>**VERIFIED** | whitepaper/​README.md lists the same seven authors for the GMS / GFS paper (row 3) and six for the economic paper (row 7, a different list) |
+| Roles of Bilovodenko (CRO), Sepehri (CPO) and Grivtsova (Stress Relief Center Strategy, Tomsk)<br>**NOT VERIFIED** | Given per preprint credit; whitepaper/​README.md repeats them; no external record |
 | Ovseannicova authored and reproduced the plasma, agri and yeast protocols<br>**NOT VERIFIED** | none on this page |
 
 <!-- memory-facts:start -->
 <!-- generated by tools/check_memory_sync.py --write; do not edit by hand -->
 **Memory facts.** Each figure here links to its fact in the shared memory [ASRP_All_Memory](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory), with its status and source: [Denis Banchenko: Founder & CEO](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/denis-banchenko.md#denis-banchenko.role-founder-ceo) · [Mykhailo Kapustin: co-founder, CTO](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/mykhailo-kapustin.md#mykhailo-kapustin.role-cto) · [Valeria Ovseannicova: Founder, CBE](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp.md#asrp.team-cbe-cofounder). All claims and how we word them: [Memory facts](MEMORY_FACTS.md).
 <!-- memory-facts:end -->
+
+<!-- page-nav:start -->
+<!-- generated by tools/build_nav.py from docs/data/site_map.json; do not edit by hand -->
+
+---
+
+[← How the projects connect](HOW_PROJECTS_CONNECT.md) · [Company](sections/COMPANY.md) · [Legal entities →](LEGAL_ENTITIES.md)
+
+[↑ Main page](../README.md) · [ASRP in five minutes](ASRP_IN_FIVE_MINUTES.md) · [All pages](README.md)
+
+**Last updated:** 2026-12-30 · [↑ Back to top](#asrp-ecosystem--leadership-team) · [EN](TEAM.md) · [RU](TEAM.ru.md)
+
+**Support:** if this work is valuable to you — [asrp.tech/en/patrons](https://asrp.tech/en/patrons)
+
+<!-- page-nav:end -->

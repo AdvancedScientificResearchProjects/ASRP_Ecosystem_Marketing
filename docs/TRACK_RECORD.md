@@ -1,6 +1,11 @@
 **English | [Русский](TRACK_RECORD.ru.md)**
 
-[← ASRP Ecosystem](../README.md) · [Documentation index](README.md)
+[ASRP ecosystem](../README.md) → [For partners and patrons](sections/PARTNERS_AND_PATRONS.md) → **Track record**
+
+<!-- section-nav:start -->
+In this section: [Partnership terms](PARTNERSHIPS_AND_TERMS.md) · [Funding and patrons](FUNDING.md) · **Track record** · [Outside contacts](OUTREACH.md) · [Target markets](TARGET_MARKETS.md) · [Analysis of 30 markets](MARKET_ANALYSIS.md) · [Valuation in short](VALUATION_SUMMARY.md) · [Valuation model](VALUATION.md)
+
+<!-- section-nav:end -->
 
 <div align="center">
 
@@ -8,13 +13,27 @@
 
 </div>
 
-> Statuses and figures on this page are as of 2026-Q2 unless a date is given, and are stated by the project; they have not been independently re-verified.
+> Statuses and figures on this page are as of 2026-Q2 unless a date is given, and are stated by the project; they have not been independently re-verified. Lines dated 29 December 2026 were updated on that day; undated lines still describe Q2 2026.
 
 ---
+
+<a name="short-history"></a>
+## A short history
+
+| Years | What ASRP worked on |
+|---|---|
+| **2017** | On 10 October the company was registered in Florida |
+| **2020–2021** | Lectures and the [school](SCHOOL.md); first press about dreams |
+| **2023–2024** | Papers on [dreams](RESEARCH_AND_IP.md#dream-studies) and forecasting |
+| **2025–2026** | Hyperbolic field pilots, the open [UAP study](PRODUCT_UAP_STUDY.md), patent applications and ASRP's own [journal](PRODUCT_JOURNAL.md) |
+
+The table names what was built and studied in each period. It does not mean unbroken work.
 
 ## Track Record & Case Studies
 
 > Events reported by the project. Most are owner-reported and not independently verified; see the evidence status below.
+
+Nine documented cases, including the ones that did not work out. None of the external parties has confirmed them publicly; see [Proof points](AT_A_GLANCE.md#proof-points).
 
 ### 1. UAP repo → U.S. Department of Energy first-reader
 - The project states that within hours of publishing `UAP_Reverse_Engineering_Study` it observed access from a U.S. federal IP range<!-- /claim:s-tr-doe-first-reader -->, which it attributes to the **Department of Energy (DoE) / Los Alamos National Laboratory** segment (the same institutional track that historically commissioned IBM-supercomputer simulations on UAP-adjacent research). On that reading, DoE was **the first federal reader**. This is an inference, not a confirmed visit: GitHub does not show repository owners who reads a repository, and DoE has not confirmed it.
@@ -22,11 +41,12 @@
 ### 2. Blood-plasma study → Cortical Labs contact
 - V. Ovseannicova reproduced the hyperbolic-field protocol on blood plasma; raw data passed to analysis → unified public repo.<!-- /claim:s-tr-plasma-protocol-reproduced --> By the project's own account this is a repeat of the protocol by an ASRP team member; the study repository does not document a separate repeat run. It is not a confirmed effect: the study did not measure clotting directly, and there is no independent replication.
 - Repo initially sent to Cortical Labs (Australian biocomputing company) — no response at first.
-- When Cortical Labs announced their neuron-computing game and hype spiked, ASRP posted the plasma study as content on LinkedIn. Cortical Labs engaged; talks, no agreement (owner-reported; last update: Cortical Labs is reviewing the study). Contact, not a partnership.
+- When Cortical Labs announced their neuron-computing game and hype spiked, ASRP posted the plasma study as content on LinkedIn. Cortical Labs engaged; talks, no agreement (owner-reported; last update: Cortical Labs is reviewing the study). Contact, not a partnership.<br>*29 December 2026:* the state of the talks has not been updated since Q2 2026.
 
 ### 3. GFS — early flags on major events
-- Tactical nuclear weapon use — the project states an early flag matched subsequent public events (no dated forecast published).
-- Additional disclosure-class signals under observation.
+- Tactical nuclear weapon use — the project states an early flag matched subsequent public events (no dated forecast published).<br>*29 December 2026:* the project's own unverified statement; without a dated forecast it says nothing about accuracy.
+- Additional disclosure-class signals under observation.<br>*29 December 2026:* the project's own unverified statement.
+- The flow of GFS forecasts is in development, their sale is planned, and no accuracy is claimed (29 December 2026); see [GFS](PRODUCT_GFS.md).
 
 ### 4. Agricultural study: no results yet
 - No quantitative results yet: the trial is designed, and the pilot photo reports are preliminary and do not prove a treatment effect.<!-- /claim:s-tr-agri-no-results-yet -->
@@ -41,17 +61,18 @@
 - **Industry 4.0 Pitch Battle** at AstanaHub (Digital Bridge 2025) — GFS submitted for industrial pitching; did not pass the selection stage. Application documented on project page.
 
 ### 7. DAAT Crystal pilots — bank executives + Forbes-list wearers
-- **Bank top-management pilot — testing phase.** Crystals acquired by the executive cohort of a financial institution (owner-reported, not verified) (institution name undisclosed; under high-load concentration-support rationale).
+- **Bank top-management pilot — testing phase.** Crystals acquired by the executive cohort of a financial institution (owner-reported, not verified) (institution name undisclosed; under high-load concentration-support rationale).<br>*29 December 2026:* no effect on concentration or cognition is shown or claimed.
 - **Forbes-list wearers.** Individual wearers include persons from the Forbes list — publicly announced by the founder in a broadcast Telegram channel post on 2026-04-20 (views: 288, forwards: 2). Names not disclosed.
 - Both are early pilot-tier signals, not revenue-stage pipelines.
 
+<a name="8-a-referral-sale-of-a-neurointerface"></a>
 ### 8. Neurointerface affiliate sale — proof-of-mechanism for cross-promotion
-- ASRP.media ran a banner ad for a neurointerface device embedded in related editorial content; a reader converted through the banner and completed a purchase; ASRP received the affiliate commission (owner-reported; amount and record not published). **This is the worked example** underpinning the [Cross-Promotion Pattern](PATHS_TO_MONEY_PRODUCTS.md): one owner-reported sale, not verified, so the mechanism is illustrated, not proven.
+- ASRP.media ran a banner ad for a neurointerface device embedded in related editorial content; a reader converted through the banner and completed a purchase; ASRP received the affiliate commission (owner-reported; amount and record not published). **This is the worked example** underpinning the [Cross-Promotion Pattern](PATHS_TO_MONEY_PRODUCTS.md): one owner-reported sale, not verified, so the mechanism is illustrated, not proven. *Note of 29 December 2026:* the sale was reported in 2024.
 
 ### 9. NCI SBIR FY26 — Pediatric & Rare Cancers application (Aug 2025 → Oct 2025 systemic cancellation)
 - **Application.** On 22 Aug 2025, ASRP CEO Denis Banchenko formally contacted the NIH/NCI Contracting Specialist (via the official NIH SBIR portal) for the NCI SBIR Innovative Concept Award Program under **Notice ID `75N91025R00005`**, proposing a research concept for a novel therapeutic approach for pediatric and rare cancers (no clinical testing; no efficacy claim) based on controlled interactions of hyperbolic fields and space-time curvature. The letter confirmed an existing experimental device prototype, preliminary tests, and opened IP/NDA discussion.
 - **Progress.** Registration in the eCPS submission system was completed (screenshot on file, 2 Oct 2025); proposal preparation tracked against the official solicitation checklist (46-page solicitation + Attachment_1 Technical Proposal Form).
-- **Outcome.** In October 2025, NCI cancelled solicitation `75N91025R00005` system-wide following **expiration of the federal SBIR/STTR statutory authorization, effective 1 October 2025**. The cancellation was **systemic** — it affected every interested party and was **not based on merit, peer review or technical evaluation** of any submitted proposal. ASRP retains the fully prepared materials for re-submission once SBIR/STTR authorization is restored.
+- **Outcome.** In October 2025, NCI cancelled solicitation `75N91025R00005` system-wide following **expiration of the federal SBIR/STTR statutory authorization, effective 1 October 2025**. The cancellation was **systemic** — it affected every interested party and was **not based on merit, peer review or technical evaluation** of any submitted proposal. ASRP retains the fully prepared materials for re-submission once SBIR/STTR authorization is restored (as of Q2 2026; not updated since).
 - **Relevance.** An owner-reported example of ASRP working inside formal U.S. federal research-procurement processes; no award was made and no proposal was evaluated. The same scientific position (temporal-desynchronization framing — see [Blood Plasma path](PATHS_TO_MONEY_RESEARCH.md)) was later sent in a letter to a Stanford University laboratory (see [Outreach Dynamics](OUTREACH.md) below); no response is recorded.
 
 ---
@@ -78,3 +99,18 @@ Checked on 17 November 2026. **VERIFIED** = confirmed by an automated request or
 - **NOT VERIFIED** · A reader bought a neurointerface device through an ASRP.media banner and ASRP received the affiliate commission<br>*Evidence:* none on this page; no commission record
 - **NOT VERIFIED** · On 22 Aug 2025 the CEO contacted NIH/NCI about NCI SBIR notice 75N91025R00005; eCPS registration completed 2 Oct 2025 ("screenshot on file")<br>*Evidence:* the notice ID appears only in project files, not in a public source; no screenshot or letter in this repository
 - **NOT VERIFIED** · NCI cancelled solicitation 75N91025R00005 system-wide in Oct 2025 after SBIR/STTR authorization expired on 1 Oct 2025, not on merit<br>*Evidence:* none on this page; no link to the NCI notice or a public report
+
+<!-- page-nav:start -->
+<!-- generated by tools/build_nav.py from docs/data/site_map.json; do not edit by hand -->
+
+---
+
+[← Funding and patrons](FUNDING.md) · [For partners and patrons](sections/PARTNERS_AND_PATRONS.md) · [Outreach →](OUTREACH.md)
+
+[↑ Main page](../README.md) · [ASRP in five minutes](ASRP_IN_FIVE_MINUTES.md) · [All pages](README.md)
+
+**Last updated:** 2026-12-30 · [↑ Back to top](#asrp-ecosystem--track-record-and-case-studies) · [EN](TRACK_RECORD.md) · [RU](TRACK_RECORD.ru.md)
+
+**Support:** if this work is valuable to you — [asrp.tech/en/patrons](https://asrp.tech/en/patrons)
+
+<!-- page-nav:end -->

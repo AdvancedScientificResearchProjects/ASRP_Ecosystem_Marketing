@@ -12,7 +12,8 @@
 
 **What this page is.** A transparent, methodology-based estimate of what the whole ASRP ecosystem could be
 worth — every subsystem, computed where a live valuation model exists and ranged where only methods apply —
-plus the tender pipeline and the crowdfunding forecast. **Most figures are potential, not realized.** <!-- claim:s-val-no-patent-no-customer -->No patent is granted yet, no signed customer exists<!-- /claim:s-val-no-patent-no-customer -->, and this is
+plus the tender pipeline and the crowdfunding forecast. **Most figures are potential, not realized.** <!-- claim:s-val-no-patent-no-customer -->No patent is granted yet, and no signed R&D licence, product customer contract or state contract is on file<!-- /claim:s-val-no-patent-no-customer -->
+(contract engineering for outside clients is documented separately: [Contract engineering](CONTRACT_ENGINEERING.md)). This is
 not a public offer. The one stated money event is owner-stated, not yet audited: **$38,240 of product
 sales** (10 DAAT crystals at $3,500 as contracts/prepayments — three below full price, shipment pending —
 plus 60 bars of 19-channel irradiated chocolate at €50). See [Stated product sales](#stated-product-sales-owner-disclosure).
@@ -21,8 +22,10 @@ plus 60 bars of 19-channel irradiated chocolate at €50). See [Stated product s
 
 *Two disclosed cost bases. The market basis (AI-calibrated) is what a market participant would pay
 today; the human-team nominal basis is what the same assets would have cost a human team without AI
-(the staffing equivalent of the Agents Hierarchy, $114.7M/year, is a third, even larger reference).
-Neither is a market price: <!-- claim:s-val-no-revenue -->there is no revenue, no granted patent and no signed customer yet<!-- /claim:s-val-no-revenue -->.*
+(the staffing equivalent of the Agents Hierarchy, $122,731,000/year in its run of 27 December 2026 and
+$114.7M/year in the run of 1 December 2026, is a third, even larger reference).
+Neither is a market price: <!-- claim:s-val-no-revenue -->no revenue is booked on this page, no patent is granted, and no signed R&D licence, product customer contract or state contract is on file<!-- /claim:s-val-no-revenue -->;
+contract engineering is documented [separately](CONTRACT_ENGINEERING.md).*
 
 | Measure | Figure | Basis |
 |---|---|---|
@@ -35,7 +38,7 @@ Neither is a market price: <!-- claim:s-val-no-revenue -->there is no revenue, n
 | **Ecosystem aggregate, upside** | **$10–22M** | only IF patents are granted AND B2G/B2B contracts land — conditional, not a forecast |
 | Tender envelope, if a program is won | $5–25M per program | AAWSAP-class program-cost comparable — revenue over program years, **not** an asset value |
 | Crowdfunding goal (Inspira-X, planned) | $50–250K base | comparable-campaign benchmark — [Crowdfunding](#crowdfunding-forecast-inspira-x) |
-| Staffing equivalent of the Agents Hierarchy | $114.7M/year | reference metric (what the same human team would cost) — **never added** to any value |
+| Staffing equivalent of the Agents Hierarchy | $122,731,000/year | reference metric (what the same human team would cost) — **never added** to any value; run of 27 December 2026 (915 agents), was $114.7M/year in the run of 1 December 2026 |
 
 > The scenario figures are the project's own model judgement ranges. They are not a transaction price and not an independent valuation.
 
@@ -81,7 +84,7 @@ The ecosystem generates revenue through **eight closed loops**, each one a self-
 |---|---|---|---:|
 | 1 | DAAT Crystal (product → censor → referral) | ● 10 sold | $35K stated |
 | 2 | Journal → news → course → product | ● live | $10–100K |
-| 3 | Banner affiliate → ASRP.shop | ● live | $10–50K |
+| 3 | Banner affiliate → ASRP.shop | ● banners live; share of sales to the media ◐ dev | $10–50K |
 | 4 | Dreams → GMS → GFS → forecast sales | ◐ dev | $50–250K |
 | 5 | UAP → training → defence contract | 🎯 target | $5–25M/programme |
 | 6 | Banchenko Market → NFT/Kapusta | ○ concept | $0–250K |
@@ -136,7 +139,7 @@ recompute on every run, and every ranged figure names its method and source belo
 | # | Subsystem | Value | Method | Status |
 |---|---|---|---|---|
 | 1 | **AION Command Center** | **$739,287 P50** as-is (P10 $122,547 · P90 $1,392,310); $0.85M P50 if the chain of title is cured | 11 methods, 20k Monte Carlo (`tools/aion_valuation.py --check`) | computed, live model, 2026-12-01 |
-| 2 | **ASRP Agents Hierarchy** | **$425,308 P50** (P10 $244,937 · P90 $713,906); 837 agents, 810 tool-verified (96.8%) | COCOMO II AI-calibrated + 837 agent contracts; staffing equivalent $114.7M/yr kept **outside** | computed, live model, 2026-12-01 |
+| 2 | **ASRP Agents Hierarchy** | **$425,308 P50** (P10 $244,937 · P90 $713,906); 837 agents, 810 tool-verified (96.8%) | COCOMO II AI-calibrated + 837 agent contracts; staffing equivalent $114.7M/yr kept **outside** | computed, live model, 2026-12-01. Note of 29 December 2026: the newer run (27 December 2026 branch) gives 915 agents, 866 verified, P50 $439,448, staffing equivalent $122,731,000; the totals on this page still use the earlier run |
 | 3 | UAP course content | $64,000 | cost + income, halves | computed point value (AION v2 §A2) |
 | 4 | Open AI Models Vault | $32,000 (curation only; the models are open source and valued at $0) | replacement-cost proxy per catalog file | computed point value |
 | 5 | UAP Study knowledge base | $20,000 | ~250 analysis pages × hours | computed point value |
@@ -168,7 +171,7 @@ per-repository maturity discount. Generated table (reproduce with
 | Repository | Value | Basis |
 |---|---:|---|
 | AION Command Center | **$739,287** | published P50, live model |
-| ASRP Agents Hierarchy | **$425,308** | published P50, live model |
+| ASRP Agents Hierarchy | **$425,308** | published P50, live model, run of 1 December 2026; note of 29 December 2026: the newer run (27 December 2026 branch) gives $439,448, the totals here still use the earlier run |
 | Arcanum12th course platform (school) | **$109,455** | cost approach (301 MB of downloaded third-party research archives excluded) |
 | ASRP.media newsroom drafts (media) | **$2,314** | cost approach |
 | ASRP.art platform (Axionetic Sensing Reactions in Art) | **$27,885** | cost approach |
@@ -346,8 +349,8 @@ The AiF interview (Jun 2024) publicly announced the market's formation.<!-- /cla
 market's own product slices (sleep comfort, tea, food, devices, pharma) to the audience; each click
 generates affiliate revenue (% of partner sale via Amazon, etc.) and drives traffic to ASRP.shop
 (DAAT Crystal, chocolate, future products). This is the self-reinforcing loop: media content →
-banner → affiliate/store revenue → funds research → publications → more media content. The loop is
-**running today** (media is live, banners active, store partially deployed).
+banner → affiliate/store revenue → funds research → publications → more media content. In this loop
+**banners are running**; the share of sales to the media is in development (media is live, store partially deployed).
 
 **Kapusta.money + ASRP.exchange: the token layer.** Kapusta.money is a rating substrate (centralised
 + decentralised layers; forecast accuracy ↑ → contributor status ↑). ASRP.exchange /stock is the
@@ -394,7 +397,7 @@ Model, not statements; beyond the stated $38,240 nothing is stated as realized.
 | 2 · Access | Agri grants UA / MD | in pipeline — NOT VERIFIED | grant class |
 | 2 · Access | Cortical Labs — sponsored research talks | ongoing — STATED | sponsored-research class |
 | 3 · Proposal | NCI SBIR FY26 pediatric & rare cancers | <!-- claim:tr-nci-cancelled-systemic -->applied Aug 2025 → **systemically cancelled Oct 2025**<!-- /claim:tr-nci-cancelled-systemic --> (documented loss) | none — lost |
-| 4 · Contract | — | **none signed yet** | — |
+| 4 · Contract | — | **no R&D licence, product customer contract or state contract signed yet**; contract engineering is documented [separately](CONTRACT_ENGINEERING.md) | — |
 
 ## Crowdfunding forecast (Inspira-X)
 
@@ -440,7 +443,7 @@ replicated. Until replication, they stay **outside every base range**; each is a
 | <!-- claim:s-val-replication-talks -->Independent replication of the plasma/DAAT protocols by a Stanford-class centre (talks exist, unconfirmed)<!-- /claim:s-val-replication-talks --> | **$5–50M** licensing/sponsored-research envelope | pharma and wellness licensing of protocols + device stack (Inspira-X, DAAT) |
 | Time-perception/temporal effect confirmed with instrumentation | **$10–100M** program-class envelope; foundation money (FQxI/Templeton class) becomes reachable | temporal-engineering program budget analogies; scarce-asset premium |
 | Agri yield effect confirmed at scale | **$1–10M** grants + licensing (UA/MD programs, agri holdings) | food-security program comparables |
-| DAAT Crystal demand at validated efficacy | **$0.5–5M/yr** B2C/B2B at the $3,500 price point | 10 units already sold stated; waitlist unknown — model |
+| DAAT Crystal demand at validated efficacy | **$0.5–5M/yr** B2C/B2B at the $3,500 price point | 10 contracts or prepayments, owner-stated, shipment pending; waitlist unknown — model |
 
 Probability framing (honest): none of these envelopes is discounted into the headline; at a 5%
 replication chance the $5–50M envelope contributes **$0.25–2.5M** of option value — worth naming, still
@@ -488,7 +491,7 @@ every range above (the same discipline as AION v2):
 | Statement on this page | Evidence | Check status |
 |---|---|---|
 | AION P50 $739,287 as-is; $0.85M cured | ASRP_AION_Command_Center `docs/00-overview/AION_VALUATION.md` v2, reproducible via `tools/aion_valuation.py --check` | **COMPUTED** — live model, 2026-12-01 |
-| Hierarchy P50 $425,308; 837/810 agents; $114.7M staffing equivalent | ASRP_Agents_Hierarchy `AGENT_VALUATION.md`, generated by `scripts/agent_valuation.py` | **COMPUTED** — live model, 2026-12-01 |
+| Hierarchy P50 $425,308; 837/810 agents; $114.7M staffing equivalent | ASRP_Agents_Hierarchy `AGENT_VALUATION.md`, generated by `scripts/agent_valuation.py` | **COMPUTED** — live model, 2026-12-01. Note of 29 December 2026: the newer run (27 December 2026 branch) gives P50 $439,448, 915/866 agents, $122,731,000; the totals here still use the earlier run |
 | UAP course $64K · Vault $32K · KB $20K · brand $2K | AION v2 §A2 (separate-assets table) | **COMPUTED** point values |
 | Core totals P10/P50/P90 $485,484 / $1,282,595 / $2,224,216 | sum of the rows above | **COMPUTED** sums, indicative (no cross-repo Monte Carlo) |
 | Measured repository portfolio $1,810,908 ($1,032,193 measured) + web $140,713 | `tools/ecosystem_valuation.py` over local clones + live crawl of 4 sites; committed `docs/valuation/ecosystem_valuation.json`, `--check` reproduces | **MEASURED + COMPUTED** — cost basis, maturity-discounted, third-party bytes excluded and disclosed, 2026-12-01 |
@@ -532,7 +535,7 @@ An agent recommendations sweep (per-repository findings) lives in
 
 | Source | Used for | Date |
 |---|---|---|
-| `ASRP_Agents_Hierarchy/AGENT_VALUATION.md` (+ `scripts/agent_valuation.py`) | Hierarchy P50/P10/P90, 837/810 agents, staffing equivalent, COCOMO II AI-calibration | 2026-12-01 |
+| `ASRP_Agents_Hierarchy/AGENT_VALUATION.md` (+ `scripts/agent_valuation.py`) | Hierarchy P50/P10/P90, 837/810 agents, staffing equivalent, COCOMO II AI-calibration (newer run: P50 $439,448, 915/866 agents, $122,731,000; the totals here still use the earlier run) | 2026-12-01; newer run 2026-12-27 |
 | `ASRP_AION_Command_Center/docs/00-overview/AION_VALUATION.md` v2 (+ `tools/aion_valuation.py --check`, `aion_valuation.json`, 169 sources) | AION P50/P10/P90 as-is and cured, uplift steps 2–4, UAP course/Vault/KB/brand values, frontier-option arithmetic | 2026-12-01 |
 | `docs/VALUATION.md` v1 and `docs/FUNDING.md` | scorecard ranges, traction multiplier, crowdfunding benchmark | 2026-11 / 2026-Q2 |
 | `tools/ecosystem_valuation.py` + `docs/valuation/ecosystem_valuation.json` | measured repository portfolio (17 sibling repos + this one), per-repo judgements, third-party exclusions | measured 2026-12-01 |

@@ -1,6 +1,6 @@
 **[English](dietary_supplements.md) | Русский** <!-- nav:start -->
 
-[← Экосистема ASRP](../../../README.ru.md) · [Указатель документации](../../README.ru.md) · [Хаб анализа рынков](../../MARKET_ANALYSIS.ru.md) · [Целевые вертикали](../VERTICALS.ru.md) · **БАД и нутриентные ингредиенты**
+[Экосистема ASRP](../../../README.ru.md) → [Партнёрам и меценатам](../../sections/PARTNERS_AND_PATRONS.ru.md) → [Хаб анализа рынков](../../MARKET_ANALYSIS.ru.md) → [Целевые вертикали](../VERTICALS.ru.md) → **БАД и нутриентные ингредиенты**
 
 <div align="center">
 
@@ -314,5 +314,9 @@
 [← Назад: Фарма и биопроизводство](pharma.ru.md) · [Все целевые вертикали](../VERTICALS.ru.md) · [Дальше: Пробиотики →](probiotics.ru.md)
 
 [↑ Наверх](#)
+
+**Последнее обновление:** 2026-12-30 · [EN](dietary_supplements.md) · [RU](dietary_supplements.ru.md)
+
+**Поддержать:** если эта работа для вас ценна — [asrp.tech/ru/patrons](https://asrp.tech/ru/patrons)
 
 <!-- nav-footer:end -->

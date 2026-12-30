@@ -1,6 +1,6 @@
 **[English](PRODUCT_SEGMENTS.md) | Русский** <!-- nav:start -->
 
-[← Экосистема ASRP](../../README.ru.md) · [Указатель документации](../README.ru.md) · [Хаб анализа рынков](../MARKET_ANALYSIS.ru.md) · **Сегменты продуктов**
+[Экосистема ASRP](../../README.ru.md) → [Партнёрам и меценатам](../sections/PARTNERS_AND_PATRONS.ru.md) → [Хаб анализа рынков](../MARKET_ANALYSIS.ru.md) → **Сегменты продуктов**
 
 <div align="center">
 
@@ -36,7 +36,7 @@
 - Строки географии — США, Великобритания, Казахстан и русскоязычные рынки. Строки ЕС названы ЕС там, где это всё, что реестры содержат по Европе. Строка «нет строки» означает, что реестры по этой географии ничего не содержат.
 - Правила платформ описывают платную рекламу и условия платежей или маркетплейсов. Правил обычной публикации контента в реестрах почти нет, и они отмечены как не найденные. Ничто здесь не является юридической консультацией.
 
-<picture><source media="(max-width: 600px)" srcset="../assets/market/market-segment-outcomes-mobile.ru.svg"><img src="../assets/market/market-segment-outcomes.ru.svg" alt="Строки игроков по записанному исходу и строки пробелов по результату в каждом из десяти сегментов продуктов"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/market/market-segment-outcomes-mobile.ru.svg"><img src="../assets/market/market-segment-outcomes.ru.svg" width="100%" alt="Строки игроков по записанному исходу и строки пробелов по результату в каждом из десяти сегментов продуктов"></picture>
 
 <details><summary>Описание рисунка</summary>
 
@@ -517,5 +517,9 @@
 **Связанные страницы:** [Хаб анализа рынков](../MARKET_ANALYSIS.ru.md) · [Карта папки](README.ru.md) · [Шестнадцать выводов](FINDINGS.ru.md) · [За пределами размера рынка](BEYOND_MARKET_SIZE.ru.md) · [Методология](MARKET_METHODOLOGY.ru.md) · [Дебаты по направлениям](DIRECTION_DEBATES.ru.md) · [Сегменты продуктов](PRODUCT_SEGMENTS.ru.md) · [Оценка стоимости и реестры](VALUATION_RECONCILIATION.ru.md) · [Реестры данных](data/README.ru.md)
 
 [↑ Наверх](#)
+
+**Последнее обновление:** 2026-12-30 · [EN](PRODUCT_SEGMENTS.md) · [RU](PRODUCT_SEGMENTS.ru.md)
+
+**Поддержать:** если эта работа для вас ценна — [asrp.tech/ru/patrons](https://asrp.tech/ru/patrons)
 
 <!-- nav-footer:end -->

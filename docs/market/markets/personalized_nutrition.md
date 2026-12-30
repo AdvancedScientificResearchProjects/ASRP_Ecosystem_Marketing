@@ -1,6 +1,6 @@
 **English | [Русский](personalized_nutrition.ru.md)** <!-- nav:start -->
 
-[← ASRP Ecosystem](../../../README.md) · [Documentation index](../../README.md) · [Market analysis hub](../../MARKET_ANALYSIS.md) · [Target verticals](../VERTICALS.md) · **Personalised nutrition**
+[ASRP ecosystem](../../../README.md) → [For partners and patrons](../../sections/PARTNERS_AND_PATRONS.md) → [Market analysis hub](../../MARKET_ANALYSIS.md) → [Target verticals](../VERTICALS.md) → **Personalised nutrition**
 
 <div align="center">
 
@@ -201,5 +201,9 @@ The register's opposing positions are evidence- or accounts-based. The ZOE METHO
 [← Previous: Sports nutrition](sports_nutrition.md) · [All target verticals](../VERTICALS.md) · [Next: Online education →](education_online.md)
 
 [↑ Back to top](#)
+
+**Last updated:** 2026-12-30 · [EN](personalized_nutrition.md) · [RU](personalized_nutrition.ru.md)
+
+**Support:** if this work is valuable to you — [asrp.tech/en/patrons](https://asrp.tech/en/patrons)
 
 <!-- nav-footer:end -->

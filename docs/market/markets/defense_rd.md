@@ -1,6 +1,6 @@
 **English | [Русский](defense_rd.ru.md)** <!-- nav:start -->
 
-[← ASRP Ecosystem](../../../README.md) · [Documentation index](../../README.md) · [Market analysis hub](../../MARKET_ANALYSIS.md) · [Target verticals](../VERTICALS.md) · **Defense R&D funding**
+[ASRP ecosystem](../../../README.md) → [For partners and patrons](../../sections/PARTNERS_AND_PATRONS.md) → [Market analysis hub](../../MARKET_ANALYSIS.md) → [Target verticals](../VERTICALS.md) → **Defense R&D funding**
 
 <div align="center">
 
@@ -42,7 +42,7 @@ The only documented funding for a UAP-related study is the DIA's AAWSAP study. A
 
 The positions in the register are mixed. AARO states that it found no evidence that any US government investigation, research or review panel has confirmed an extraterrestrial UAP sighting [R17-V01], and the DoD Inspector General found that DoD has no overarching UAP policy [R17-V02]. On the programme side, a National Academies committee concluded that the DoD SBIR/STTR programme has been successful in its goals [R23-V01], while GAO says commercialization outcomes cannot be reliably judged because awardees submit incomplete data [R22-V02] and that most agencies identified security risks among applicants [R22-V03]. DARPA says non-U.S. sources may propose [R29-V01]; the SBA ownership rule and the EDF work programme mean outside entities cannot be direct awardees there [R11-V02]. DARPA's rising request is a bullish signal in a search summary [R11-V03]. No source arguing that a funded reverse-engineering line exists was found.
 
-<picture><source media="(max-width: 600px)" srcset="../../assets/market/market-defense-rd-mobile.en.svg"><img src="../../assets/market/market-defense-rd.en.svg" alt="Defense R&amp;D funding"></picture>
+<picture><source media="(max-width: 600px)" srcset="../../assets/market/market-defense-rd-mobile.en.svg"><img src="../../assets/market/market-defense-rd.en.svg" width="100%" alt="Defense R&amp;D funding"></picture>
 
 <details><summary>Figure description</summary>
 
@@ -287,5 +287,9 @@ Defense and related budget lines on a logarithmic axis: US DoD (all components) 
 [← Previous: Gut-health functional beverages](gut_health_beverages.md) · [All target verticals](../VERTICALS.md) · [Next: Wound care (military and civilian) →](wound_care.md)
 
 [↑ Back to top](#)
+
+**Last updated:** 2026-12-30 · [EN](defense_rd.md) · [RU](defense_rd.ru.md)
+
+**Support:** if this work is valuable to you — [asrp.tech/en/patrons](https://asrp.tech/en/patrons)
 
 <!-- nav-footer:end -->

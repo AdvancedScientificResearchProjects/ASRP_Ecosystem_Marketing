@@ -4,6 +4,116 @@
 
 # Changelog
 
+## 2026-12-30 — two pictures on the main page, dream studies, pages for FBHFS and the biophotonic system
+
+- Denis's texts that the rework had taken off or retold are back on their pages word for word; a newer statement stands beside them
+  with its date. `tools/founder_text.py` checks it; every changed sentence and its reason is in [the list for the author](docs/qa/TEXT_CHANGES.ru.md).
+- The general sentence "Results are preliminary, no clinical validation exists" is removed; what is said about particular experiments stays.
+- ASRP.science carries out research and publishes it. The film page says a new film is being made. The engineering history of
+  2015–2018 is out. Every page for readers ends the same way, and the wide tables on the changed pages are narrower for a phone.
+- Two new pictures on the main page: “How the projects are connected” and “How ASRP earns” (`tools/ecosystem_pictures.py`). Names and
+  stages come from `docs/data/hub.json`; the stage of a project and the stage of a link have different marks.
+- Corrected: “all projects earn through one circle”. The money wheel is only the path of a sale through the shared payment; orders,
+  gifts and grants come from outside it. ASRP's own courses are not split 80/20.
+- The main page says that ASRP works in several directions side by side and names the idea: what a person brings back from a special
+  state of consciousness can be sold, and the author keeps the rights (planned).
+- The research page has “What the dream studies showed” and “ASRP publishes what did not work”. It also says that the channel numbers
+  are taken from the Tarot arcana: names, not measured values.
+- New pages: FBHFS and the biophotonic system. Links to the Kazpatent repositories of a personal account are gone, the application
+  numbers stay.
+- The main page now shows the links between the projects and the ways to earn first, then what is on sale, then the eleven doors.
+  It follows one chain already travelled, from a paper on lucid dreams to a course. The cover says that the share for research is planned.
+- The AION page tells what it is built for and what exists. “Track record” has a short history.
+- Art market: USD 59.6 billion in 2025 with a source instead of 600 billion. Figure 18: no student data is collected today.
+
+## 2026-12-30 — the main page became a front door
+
+- The main page opens with eleven doors, each with an icon, one line and direct links, and a table "who you are, where to start".
+  It is about half as tall as before. The money wheel and the eight contours stay on their own pages.
+- Each door leads to a new section page (`docs/sections/`). Every detail page now shows its path, the other pages of its section,
+  and links to the next page. The site map uses the same sections.
+- New page "Everything ASRP sells" (`docs/WHAT_ASRP_SELLS.md`): one row per item with stage, date and price. The main page names
+  the same items by group.
+- Nothing was removed. The three ideas and the table of stages moved to "At a glance" and "How far each part is built", the routes
+  by reader to "First time here", the table of contours to "How ASRP earns".
+
+## 2026-12-30 — ASRP EcoMonitor, and stages checked against the code
+
+- New page "ASRP EcoMonitor" (`docs/PRODUCT_ECOMONITOR.md`): environmental monitoring, in development; a demo works in the browser.
+  It is on the project map, the taxonomy, the stage tables, `llms.txt` and the pages that list projects. Its links to GFS and to
+  the UAP study are plans (30 December 2026); it belongs to none of the eight contours.
+- Security Core is named on the AION page as the protection layer being developed for AION.
+- Stages corrected: the research tariff is in development, not built, and readers are no longer sent to it. Paid reading in the
+  media and sales on ASRP.art are "built", opened by the owner's decision. Coupons are no longer said to cover the whole
+  ecosystem. The shop is planned to connect to the shared payment; the school bot takes no payments itself.
+
+## 2026-12-30 — a new header: an observatory of research
+
+- The header is a research observatory at night; its light reaches nine ASRP projects, drawn with their own icons, and the line under
+  each name takes its stage from the data of the stage table. The former header is kept in `archive/docs/assets/banner/`.
+
+## 2026-12-30 — research is the centre
+
+- The centre of the ecosystem is ASRP's research. Everything starts there, and money is
+  meant to return there (planned). Pages and figures that called the school the centre are corrected; that was our own inference.
+- The school is described as a node where a reader becomes a participant: it has a step in contours 1, 2, 4 and 5, not in 3, 6, 7
+  and 8. "Every contour passes through the school or the shared payment" is removed: contours 6 and 8 do neither.
+- Figures redrawn: the eight contours, the research roots, the project map and the map of GMS. The film page says that the
+  present film is being replaced; its transcript is unchanged.
+
+## 2026-12-30 — a short main page and one navigation
+
+- The main page is now a short hub: about 20,000 characters instead of about 157,000, four figures instead of long folded copies. What
+  ASRP is, what it sells, how far each part is built, the eight contours, what is not claimed and the contacts stand within the
+  first 15,000 characters.
+- Nothing was removed: the long main page is archived in `archive/README_2026-12-30_pre-hub.md`, and its own content moved to
+  "At a glance and proof points", "How far each part is built", "Where things are", "Valuation in short" and "For maintainers".
+  "Where the old sections went" (`docs/OLD_README_LINKS.md`) names the new place of every old section. The no-loss check now
+  also compares the December page, language by language.
+- Navigation: a path to the subject on top of the detail pages and links to the neighbouring pages at the bottom, built from
+  one list (`docs/data/site_map.json`, `tools/build_nav.py`). The two valuation pages are left as they were.
+- Figures fill the width of the column on every page except the two valuation pages.
+- `llms.txt` now also gives the products with prices and stages, the eight contours and the raw data files.
+- Evidence records: quotes that had moved point at their present lines; the Kapusta, ASRP.art and README records quote the
+  current wording.
+
+## 2026-12-29 — second phase: eight contours, one person's roads, the GMS map
+
+- New page "From a course to a product and a role" (`docs/PRODUCT_LINES.md`): Denis Banchenko's eight contours step by step,
+  the roads one person can take, from a course and a diploma to a role, and the map of the Global Mental System (GMS).
+- Money wheel: a section on the eight contours that turn it, and three new loops: course → diploma → role, the crystal
+  buyer's discount, bot → GMS → GFS. The README shows the contours in one table.
+- Ecosystem page: the main idea in plain words; GMS described as the umbrella network with GFS as one of its subprojects, its
+  members with their stages, and the long-term vision in its own labelled paragraph. The Kapusta rating is now called the
+  project's concept: the GFS patent application documents only a reward.
+- Research page: a figure and tables from each study to its paper, application, product, course and contour.
+- Eleven new pages: "ASRP in five minutes" (`docs/ASRP_IN_FIVE_MINUTES.md`) for a first reader, and one page each for the
+  Global Mental System, ASRP.exchange, Kapusta, ASRP.drift, ASRP.dance, ASRP.fashion, Body Food System, Inspira-X, the DAAT
+  crystal and the open UAP study (`docs/PRODUCT_*.md`). They are in both indexes and linked from the pages that name them.
+- One stage word per project on every page. The token steps of contour 6 are now marked as long-term vision; Kapusta is built as
+  a balance; the flow of GFS forecasts is in development; the DAAT crystal is in development.
+- Figures now show the current quarter (`*-2026q4*`); the Q2 2026 ones moved to `docs/HISTORY_2026Q2.md`.
+- 29 December 2026: Denis Banchenko's title Founder & CEO confirmed; a passed course gives
+  accreditation and a diploma, its serial number is planned; the role is called "certified operator" (earlier "censor"); Tarot
+  readings are a category of ASRP.exchange; the crystals of 2020 and 2026 are one line; ASRP holds the copyright in the Tarot
+  book and course; emitter channels 17, 19 and 21 are named after the Tree of Life channels of journal article 002; the April
+  2026 yeast work was done in ASRP's own laboratory in Moldova.
+- The founder's specification (`docs/MONEY_ENGINE_TZ.md`): a dated note under the title; three damaged words repaired in the
+  Russian text.
+
+## 2026-12-29 — the money wheel: how the ecosystem earns as one circle
+
+- New page "The money wheel" with an animated figure (desktop and phone, EN and RU) drawn from one data file,
+  `docs/data/money_wheel.json`: five steps, outside inflows, the stage of every link and where each amount comes from.
+- Twelve more new pages: roles, documented chains, the asrp.tech backbone, the school, goods and crowdfunding, ASRP.media,
+  the ASRP.science journal, ASRP.art, GFS, contract engineering, AION and the agents hierarchy, the knowledge layer and GEO.
+- README: a section "How the ecosystem earns" at the top; nothing removed.
+- Older pages brought up to date: course prices and the 80/20 split, the school's 14 courses on sale, the DAAT crystal
+  without cognitive wording, ads and affiliate income no longer called active, GFS forecasts no longer offered as proof,
+  Q2 2026 statements dated as such.
+- Shared memory copy refreshed to commit 5aa8b3b (1,274 facts). Ecosystem map: journal hub and engineering portfolio added.
+- `tools/money_wheel.py --check` tells whether the figure is in step with its data.
+
 ## 2026-12-26 — wording aligned with the sources
 
 - Licences: the published articles in rows 3, 4, 5, 6 and 8 of the whitepaper list are under CC BY (five, not three).

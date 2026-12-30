@@ -6,26 +6,54 @@ Generated: `deterministic build (tools/gate0_inventory.py); see git log for the 
 
 ## Summary
 
-- **svg:** 285
-- **png:** 285
+- **svg:** 690
+- **png:** 690
 - **xml_invalid:** 0
 - **png_twin_missing:** 0
 - **language_twin_missing:** 0
-- **animation_missing:** 223
-- **review_required:** 285
+- **animation_missing:** 532
+- **review_required:** 690
 
 ## Files
 
 | File | XML | viewBox | Text | Animations | Min font | PNG twin | Warnings |
 |---|---:|---|---:|---:|---:|---|---|
-| `docs/assets/banner/hero-banner-mobile.en.svg` | PASS | `0 0 480 1086` | 40 | 0 | 15.0 | yes | no_svg_animation_tag |
-| `docs/assets/banner/hero-banner-mobile.ru.svg` | PASS | `0 0 480 1086` | 41 | 0 | 15.0 | yes | no_svg_animation_tag |
-| `docs/assets/banner/hero-banner.en.svg` | PASS | `0 0 1200 580` | 40 | 0 | 15.0 | yes | no_svg_animation_tag |
-| `docs/assets/banner/hero-banner.ru.svg` | PASS | `0 0 1200 580` | 42 | 0 | 15.0 | yes | no_svg_animation_tag |
+| `docs/assets/banner/hero-banner-mobile.en.svg` | PASS | `0 0 480 967` | 20 | 0 | 16.6 | yes | no_svg_animation_tag |
+| `docs/assets/banner/hero-banner-mobile.ru.svg` | PASS | `0 0 480 994` | 21 | 0 | 16.6 | yes | no_svg_animation_tag |
+| `docs/assets/banner/hero-banner.en.svg` | PASS | `0 0 1200 560` | 20 | 0 | 16.7 | yes | no_svg_animation_tag |
+| `docs/assets/banner/hero-banner.ru.svg` | PASS | `0 0 1200 560` | 20 | 0 | 16.7 | yes | no_svg_animation_tag |
+| `docs/assets/cards/art.en.svg` | PASS | `0 0 800 400` | 3 | 0 | 34.0 | yes | no_svg_animation_tag |
+| `docs/assets/cards/art.ru.svg` | PASS | `0 0 800 400` | 3 | 0 | 34.0 | yes | no_svg_animation_tag |
+| `docs/assets/cards/company.en.svg` | PASS | `0 0 800 400` | 3 | 0 | 34.0 | yes | no_svg_animation_tag |
+| `docs/assets/cards/company.ru.svg` | PASS | `0 0 800 400` | 3 | 0 | 34.0 | yes | no_svg_animation_tag |
+| `docs/assets/cards/gms.en.svg` | PASS | `0 0 800 400` | 3 | 0 | 34.0 | yes | no_svg_animation_tag |
+| `docs/assets/cards/gms.ru.svg` | PASS | `0 0 800 400` | 3 | 0 | 34.0 | yes | no_svg_animation_tag |
+| `docs/assets/cards/hubs.en.svg` | PASS | `0 0 800 400` | 3 | 0 | 34.0 | yes | no_svg_animation_tag |
+| `docs/assets/cards/hubs.ru.svg` | PASS | `0 0 800 400` | 3 | 0 | 34.0 | yes | no_svg_animation_tag |
+| `docs/assets/cards/media.en.svg` | PASS | `0 0 800 400` | 3 | 0 | 34.0 | yes | no_svg_animation_tag |
+| `docs/assets/cards/media.ru.svg` | PASS | `0 0 800 400` | 3 | 0 | 34.0 | yes | no_svg_animation_tag |
+| `docs/assets/cards/money.en.svg` | PASS | `0 0 800 400` | 3 | 0 | 34.0 | yes | no_svg_animation_tag |
+| `docs/assets/cards/money.ru.svg` | PASS | `0 0 800 400` | 3 | 0 | 34.0 | yes | no_svg_animation_tag |
+| `docs/assets/cards/partners.en.svg` | PASS | `0 0 800 400` | 3 | 0 | 34.0 | yes | no_svg_animation_tag |
+| `docs/assets/cards/partners.ru.svg` | PASS | `0 0 800 400` | 3 | 0 | 34.0 | yes | no_svg_animation_tag |
+| `docs/assets/cards/research.en.svg` | PASS | `0 0 800 400` | 3 | 0 | 34.0 | yes | no_svg_animation_tag |
+| `docs/assets/cards/research.ru.svg` | PASS | `0 0 800 400` | 3 | 0 | 34.0 | yes | no_svg_animation_tag |
+| `docs/assets/cards/school.en.svg` | PASS | `0 0 800 400` | 3 | 0 | 34.0 | yes | no_svg_animation_tag |
+| `docs/assets/cards/school.ru.svg` | PASS | `0 0 800 400` | 3 | 0 | 34.0 | yes | no_svg_animation_tag |
+| `docs/assets/cards/tech.en.svg` | PASS | `0 0 800 400` | 3 | 0 | 34.0 | yes | no_svg_animation_tag |
+| `docs/assets/cards/tech.ru.svg` | PASS | `0 0 800 400` | 3 | 0 | 34.0 | yes | no_svg_animation_tag |
+| `docs/assets/diagrams/01-taxonomy-2026q4-mobile.en.svg` | PASS | `0 0 480 2483` | 99 | 13 | 16.0 | yes | — |
+| `docs/assets/diagrams/01-taxonomy-2026q4-mobile.ru.svg` | PASS | `0 0 480 2623` | 106 | 13 | 16.0 | yes | — |
+| `docs/assets/diagrams/01-taxonomy-2026q4.en.svg` | PASS | `0 0 1200 1412` | 121 | 8 | 16.0 | yes | — |
+| `docs/assets/diagrams/01-taxonomy-2026q4.ru.svg` | PASS | `0 0 1200 1472` | 128 | 9 | 16.0 | yes | — |
 | `docs/assets/diagrams/01-taxonomy-mobile.en.svg` | PASS | `0 0 480 1382` | 47 | 0 | 15.0 | yes | no_svg_animation_tag |
 | `docs/assets/diagrams/01-taxonomy-mobile.ru.svg` | PASS | `0 0 480 1432` | 48 | 0 | 15.0 | yes | no_svg_animation_tag |
 | `docs/assets/diagrams/01-taxonomy.en.svg` | PASS | `0 0 1200 737` | 43 | 0 | 15.0 | yes | no_svg_animation_tag |
 | `docs/assets/diagrams/01-taxonomy.ru.svg` | PASS | `0 0 1200 787` | 45 | 0 | 15.0 | yes | no_svg_animation_tag |
+| `docs/assets/diagrams/02-money-flow-2026q4-mobile.en.svg` | PASS | `0 0 480 2465` | 122 | 10 | 16.0 | yes | — |
+| `docs/assets/diagrams/02-money-flow-2026q4-mobile.ru.svg` | PASS | `0 0 480 2724` | 139 | 10 | 16.0 | yes | — |
+| `docs/assets/diagrams/02-money-flow-2026q4.en.svg` | PASS | `0 0 1200 1420` | 114 | 23 | 16.0 | yes | — |
+| `docs/assets/diagrams/02-money-flow-2026q4.ru.svg` | PASS | `0 0 1200 1480` | 126 | 23 | 16.0 | yes | — |
 | `docs/assets/diagrams/02-money-flow-mobile.en.svg` | PASS | `0 0 480 1050` | 41 | 1 | 15.0 | yes | — |
 | `docs/assets/diagrams/02-money-flow-mobile.ru.svg` | PASS | `0 0 480 1146` | 44 | 1 | 15.0 | yes | — |
 | `docs/assets/diagrams/02-money-flow.en.svg` | PASS | `0 0 1200 720` | 34 | 1 | 15.0 | yes | — |
@@ -38,18 +66,34 @@ Generated: `deterministic build (tools/gate0_inventory.py); see git log for the 
 | `docs/assets/diagrams/04-uap-funnel-mobile.ru.svg` | PASS | `0 0 480 859` | 29 | 0 | 15.0 | yes | no_svg_animation_tag |
 | `docs/assets/diagrams/04-uap-funnel.en.svg` | PASS | `0 0 1200 354` | 33 | 0 | 15.0 | yes | no_svg_animation_tag |
 | `docs/assets/diagrams/04-uap-funnel.ru.svg` | PASS | `0 0 1200 354` | 35 | 0 | 15.0 | yes | no_svg_animation_tag |
+| `docs/assets/diagrams/06-funding-stack-2026q4-mobile.en.svg` | PASS | `0 0 480 1693` | 63 | 1 | 16.0 | yes | — |
+| `docs/assets/diagrams/06-funding-stack-2026q4-mobile.ru.svg` | PASS | `0 0 480 1733` | 65 | 1 | 16.0 | yes | — |
+| `docs/assets/diagrams/06-funding-stack-2026q4.en.svg` | PASS | `0 0 1200 1105` | 54 | 11 | 16.0 | yes | — |
+| `docs/assets/diagrams/06-funding-stack-2026q4.ru.svg` | PASS | `0 0 1200 1125` | 56 | 11 | 16.0 | yes | — |
 | `docs/assets/diagrams/06-funding-stack-mobile.en.svg` | PASS | `0 0 480 1379` | 41 | 1 | 15.0 | yes | — |
 | `docs/assets/diagrams/06-funding-stack-mobile.ru.svg` | PASS | `0 0 480 1573` | 44 | 1 | 15.0 | yes | — |
 | `docs/assets/diagrams/06-funding-stack.en.svg` | PASS | `0 0 1200 894` | 37 | 1 | 15.0 | yes | — |
 | `docs/assets/diagrams/06-funding-stack.ru.svg` | PASS | `0 0 1200 1048` | 40 | 1 | 15.0 | yes | — |
+| `docs/assets/diagrams/07-frequency-ladder-2026q4-mobile.en.svg` | PASS | `0 0 480 1269` | 50 | 9 | 16.0 | yes | — |
+| `docs/assets/diagrams/07-frequency-ladder-2026q4-mobile.ru.svg` | PASS | `0 0 480 1330` | 53 | 9 | 16.0 | yes | — |
+| `docs/assets/diagrams/07-frequency-ladder-2026q4.en.svg` | PASS | `0 0 1200 682` | 51 | 7 | 16.0 | yes | — |
+| `docs/assets/diagrams/07-frequency-ladder-2026q4.ru.svg` | PASS | `0 0 1200 702` | 55 | 7 | 16.0 | yes | — |
 | `docs/assets/diagrams/07-frequency-ladder-mobile.en.svg` | PASS | `0 0 480 1222` | 36 | 1 | 15.0 | yes | — |
 | `docs/assets/diagrams/07-frequency-ladder-mobile.ru.svg` | PASS | `0 0 480 1244` | 37 | 1 | 15.0 | yes | — |
 | `docs/assets/diagrams/07-frequency-ladder.en.svg` | PASS | `0 0 1200 984` | 35 | 1 | 15.0 | yes | — |
 | `docs/assets/diagrams/07-frequency-ladder.ru.svg` | PASS | `0 0 1200 1142` | 36 | 1 | 15.0 | yes | — |
+| `docs/assets/diagrams/08-cognitive-stack-2026q4-mobile.en.svg` | PASS | `0 0 480 1246` | 46 | 0 | 16.0 | yes | no_svg_animation_tag |
+| `docs/assets/diagrams/08-cognitive-stack-2026q4-mobile.ru.svg` | PASS | `0 0 480 1346` | 51 | 0 | 16.0 | yes | no_svg_animation_tag |
+| `docs/assets/diagrams/08-cognitive-stack-2026q4.en.svg` | PASS | `0 0 1200 665` | 49 | 0 | 16.0 | yes | no_svg_animation_tag |
+| `docs/assets/diagrams/08-cognitive-stack-2026q4.ru.svg` | PASS | `0 0 1200 745` | 55 | 0 | 16.0 | yes | no_svg_animation_tag |
 | `docs/assets/diagrams/08-cognitive-stack-mobile.en.svg` | PASS | `0 0 480 1122` | 32 | 0 | 15.0 | yes | no_svg_animation_tag |
 | `docs/assets/diagrams/08-cognitive-stack-mobile.ru.svg` | PASS | `0 0 480 1122` | 32 | 0 | 15.0 | yes | no_svg_animation_tag |
 | `docs/assets/diagrams/08-cognitive-stack.en.svg` | PASS | `0 0 1200 580` | 31 | 0 | 15.0 | yes | no_svg_animation_tag |
 | `docs/assets/diagrams/08-cognitive-stack.ru.svg` | PASS | `0 0 1200 668` | 34 | 0 | 15.0 | yes | no_svg_animation_tag |
+| `docs/assets/diagrams/09-daat-loop-2026q4-mobile.en.svg` | PASS | `0 0 480 1869` | 70 | 1 | 16.0 | yes | — |
+| `docs/assets/diagrams/09-daat-loop-2026q4-mobile.ru.svg` | PASS | `0 0 480 1969` | 75 | 1 | 16.0 | yes | — |
+| `docs/assets/diagrams/09-daat-loop-2026q4.en.svg` | PASS | `0 0 1200 917` | 69 | 1 | 16.0 | yes | — |
+| `docs/assets/diagrams/09-daat-loop-2026q4.ru.svg` | PASS | `0 0 1200 978` | 77 | 1 | 16.0 | yes | — |
 | `docs/assets/diagrams/09-daat-loop-mobile.en.svg` | PASS | `0 0 480 1202` | 34 | 0 | 15.0 | yes | no_svg_animation_tag |
 | `docs/assets/diagrams/09-daat-loop-mobile.ru.svg` | PASS | `0 0 480 1221` | 35 | 0 | 15.0 | yes | no_svg_animation_tag |
 | `docs/assets/diagrams/09-daat-loop.en.svg` | PASS | `0 0 1200 590` | 36 | 0 | 15.0 | yes | no_svg_animation_tag |
@@ -58,6 +102,10 @@ Generated: `deterministic build (tools/gate0_inventory.py); see git log for the 
 | `docs/assets/diagrams/10-banchenko-market-mobile.ru.svg` | PASS | `0 0 480 1294` | 37 | 0 | 15.0 | yes | no_svg_animation_tag |
 | `docs/assets/diagrams/10-banchenko-market.en.svg` | PASS | `0 0 1200 514` | 36 | 0 | 15.0 | yes | no_svg_animation_tag |
 | `docs/assets/diagrams/10-banchenko-market.ru.svg` | PASS | `0 0 1200 540` | 42 | 0 | 15.0 | yes | no_svg_animation_tag |
+| `docs/assets/diagrams/11-cross-promo-2026q4-mobile.en.svg` | PASS | `0 0 480 1686` | 70 | 4 | 16.0 | yes | — |
+| `docs/assets/diagrams/11-cross-promo-2026q4-mobile.ru.svg` | PASS | `0 0 480 1706` | 73 | 4 | 16.0 | yes | — |
+| `docs/assets/diagrams/11-cross-promo-2026q4.en.svg` | PASS | `0 0 1200 792` | 74 | 6 | 16.0 | yes | — |
+| `docs/assets/diagrams/11-cross-promo-2026q4.ru.svg` | PASS | `0 0 1200 852` | 80 | 6 | 16.0 | yes | — |
 | `docs/assets/diagrams/11-cross-promo-mobile.en.svg` | PASS | `0 0 480 1058` | 33 | 0 | 15.0 | yes | no_svg_animation_tag |
 | `docs/assets/diagrams/11-cross-promo-mobile.ru.svg` | PASS | `0 0 480 1146` | 37 | 0 | 15.0 | yes | no_svg_animation_tag |
 | `docs/assets/diagrams/11-cross-promo.en.svg` | PASS | `0 0 1200 646` | 31 | 0 | 15.0 | yes | no_svg_animation_tag |
@@ -86,11 +134,101 @@ Generated: `deterministic build (tools/gate0_inventory.py); see git log for the 
 | `docs/assets/diagrams/17-media-strategy-mobile.ru.svg` | PASS | `0 0 480 1516` | 49 | 2 | 15.0 | yes | — |
 | `docs/assets/diagrams/17-media-strategy.en.svg` | PASS | `0 0 1200 585` | 46 | 2 | 15.0 | yes | — |
 | `docs/assets/diagrams/17-media-strategy.ru.svg` | PASS | `0 0 1200 608` | 54 | 2 | 15.0 | yes | — |
-| `docs/assets/diagrams/18-data-flow-mobile.en.svg` | PASS | `0 0 480 1457` | 50 | 2 | 15.0 | yes | — |
-| `docs/assets/diagrams/18-data-flow-mobile.ru.svg` | PASS | `0 0 480 1505` | 51 | 2 | 15.0 | yes | — |
+| `docs/assets/diagrams/18-data-flow-mobile.en.svg` | PASS | `0 0 480 1435` | 49 | 2 | 15.0 | yes | — |
+| `docs/assets/diagrams/18-data-flow-mobile.ru.svg` | PASS | `0 0 480 1483` | 50 | 2 | 15.0 | yes | — |
 | `docs/assets/diagrams/18-data-flow.en.svg` | PASS | `0 0 1200 756` | 57 | 2 | 15.0 | yes | — |
-| `docs/assets/diagrams/18-data-flow.ru.svg` | PASS | `0 0 1200 800` | 64 | 2 | 15.0 | yes | — |
+| `docs/assets/diagrams/18-data-flow.ru.svg` | PASS | `0 0 1200 800` | 63 | 2 | 15.0 | yes | — |
+| `docs/assets/diagrams/19-money-wheel-mobile.en.svg` | PASS | `0 0 470 3910` | 190 | 37 | 16.0 | yes | — |
+| `docs/assets/diagrams/19-money-wheel-mobile.ru.svg` | PASS | `0 0 470 4113` | 205 | 36 | 16.0 | yes | — |
+| `docs/assets/diagrams/19-money-wheel.en.svg` | PASS | `0 0 1200 1762` | 197 | 51 | 16.0 | yes | — |
+| `docs/assets/diagrams/19-money-wheel.ru.svg` | PASS | `0 0 1200 1942` | 218 | 58 | 16.0 | yes | — |
+| `docs/assets/diagrams/20-line-author-mobile.en.svg` | PASS | `0 0 480 3224` | 109 | 11 | 16.0 | yes | — |
+| `docs/assets/diagrams/20-line-author-mobile.ru.svg` | PASS | `0 0 480 3308` | 113 | 11 | 16.0 | yes | — |
+| `docs/assets/diagrams/20-line-author.en.svg` | PASS | `0 0 1200 1365` | 122 | 15 | 16.0 | yes | — |
+| `docs/assets/diagrams/20-line-author.ru.svg` | PASS | `0 0 1200 1450` | 129 | 15 | 16.0 | yes | — |
+| `docs/assets/diagrams/20-line-contour-1-crystal-mobile.en.svg` | PASS | `0 0 480 2363` | 92 | 1 | 16.0 | yes | — |
+| `docs/assets/diagrams/20-line-contour-1-crystal-mobile.ru.svg` | PASS | `0 0 480 2531` | 100 | 1 | 16.0 | yes | — |
+| `docs/assets/diagrams/20-line-contour-1-crystal.en.svg` | PASS | `0 0 1200 1216` | 105 | 2 | 16.0 | yes | — |
+| `docs/assets/diagrams/20-line-contour-1-crystal.ru.svg` | PASS | `0 0 1200 1283` | 111 | 2 | 16.0 | yes | — |
+| `docs/assets/diagrams/20-line-contour-2-journal-mobile.en.svg` | PASS | `0 0 480 1880` | 73 | 1 | 16.0 | yes | — |
+| `docs/assets/diagrams/20-line-contour-2-journal-mobile.ru.svg` | PASS | `0 0 480 1922` | 75 | 1 | 16.0 | yes | — |
+| `docs/assets/diagrams/20-line-contour-2-journal.en.svg` | PASS | `0 0 1200 875` | 78 | 2 | 16.0 | yes | — |
+| `docs/assets/diagrams/20-line-contour-2-journal.ru.svg` | PASS | `0 0 1200 956` | 82 | 2 | 16.0 | yes | — |
+| `docs/assets/diagrams/20-line-contour-3-media-partners-mobile.en.svg` | PASS | `0 0 480 2877` | 98 | 3 | 16.0 | yes | — |
+| `docs/assets/diagrams/20-line-contour-3-media-partners-mobile.ru.svg` | PASS | `0 0 480 2889` | 99 | 3 | 16.0 | yes | — |
+| `docs/assets/diagrams/20-line-contour-3-media-partners.en.svg` | PASS | `0 0 1200 1195` | 102 | 6 | 16.0 | yes | — |
+| `docs/assets/diagrams/20-line-contour-3-media-partners.ru.svg` | PASS | `0 0 1200 1233` | 106 | 6 | 16.0 | yes | — |
+| `docs/assets/diagrams/20-line-contour-4-dreams-mobile.en.svg` | PASS | `0 0 480 2375` | 87 | 0 | 16.0 | yes | no_svg_animation_tag |
+| `docs/assets/diagrams/20-line-contour-4-dreams-mobile.ru.svg` | PASS | `0 0 480 2450` | 91 | 0 | 16.0 | yes | no_svg_animation_tag |
+| `docs/assets/diagrams/20-line-contour-4-dreams.en.svg` | PASS | `0 0 1200 1065` | 90 | 0 | 16.0 | yes | no_svg_animation_tag |
+| `docs/assets/diagrams/20-line-contour-4-dreams.ru.svg` | PASS | `0 0 1200 1114` | 93 | 0 | 16.0 | yes | no_svg_animation_tag |
+| `docs/assets/diagrams/20-line-contour-5-uap-mobile.en.svg` | PASS | `0 0 480 2023` | 78 | 1 | 16.0 | yes | — |
+| `docs/assets/diagrams/20-line-contour-5-uap-mobile.ru.svg` | PASS | `0 0 480 2107` | 82 | 1 | 16.0 | yes | — |
+| `docs/assets/diagrams/20-line-contour-5-uap.en.svg` | PASS | `0 0 1200 1039` | 85 | 3 | 16.0 | yes | — |
+| `docs/assets/diagrams/20-line-contour-5-uap.ru.svg` | PASS | `0 0 1200 1119` | 91 | 3 | 16.0 | yes | — |
+| `docs/assets/diagrams/20-line-contour-6-economy-mobile.en.svg` | PASS | `0 0 480 1953` | 73 | 0 | 16.0 | yes | no_svg_animation_tag |
+| `docs/assets/diagrams/20-line-contour-6-economy-mobile.ru.svg` | PASS | `0 0 480 1944` | 73 | 0 | 16.0 | yes | no_svg_animation_tag |
+| `docs/assets/diagrams/20-line-contour-6-economy.en.svg` | PASS | `0 0 1200 886` | 81 | 0 | 16.0 | yes | no_svg_animation_tag |
+| `docs/assets/diagrams/20-line-contour-6-economy.ru.svg` | PASS | `0 0 1200 977` | 83 | 0 | 16.0 | yes | no_svg_animation_tag |
+| `docs/assets/diagrams/20-line-contour-7-chocolate-mobile.en.svg` | PASS | `0 0 480 2058` | 78 | 0 | 16.0 | yes | no_svg_animation_tag |
+| `docs/assets/diagrams/20-line-contour-7-chocolate-mobile.ru.svg` | PASS | `0 0 480 2121` | 81 | 0 | 16.0 | yes | no_svg_animation_tag |
+| `docs/assets/diagrams/20-line-contour-7-chocolate.en.svg` | PASS | `0 0 1200 1080` | 84 | 0 | 16.0 | yes | no_svg_animation_tag |
+| `docs/assets/diagrams/20-line-contour-7-chocolate.ru.svg` | PASS | `0 0 1200 1213` | 95 | 0 | 16.0 | yes | no_svg_animation_tag |
+| `docs/assets/diagrams/20-line-contour-8-grants-mobile.en.svg` | PASS | `0 0 480 2010` | 73 | 1 | 16.0 | yes | — |
+| `docs/assets/diagrams/20-line-contour-8-grants-mobile.ru.svg` | PASS | `0 0 480 2073` | 76 | 1 | 16.0 | yes | — |
+| `docs/assets/diagrams/20-line-contour-8-grants.en.svg` | PASS | `0 0 1200 881` | 78 | 3 | 16.0 | yes | — |
+| `docs/assets/diagrams/20-line-contour-8-grants.ru.svg` | PASS | `0 0 1200 930` | 81 | 3 | 16.0 | yes | — |
+| `docs/assets/diagrams/20-line-dreams-mobile.en.svg` | PASS | `0 0 480 3605` | 123 | 9 | 16.0 | yes | — |
+| `docs/assets/diagrams/20-line-dreams-mobile.ru.svg` | PASS | `0 0 480 3668` | 126 | 9 | 16.0 | yes | — |
+| `docs/assets/diagrams/20-line-dreams.en.svg` | PASS | `0 0 1200 1678` | 133 | 17 | 16.0 | yes | — |
+| `docs/assets/diagrams/20-line-dreams.ru.svg` | PASS | `0 0 1200 1695` | 140 | 17 | 16.0 | yes | — |
+| `docs/assets/diagrams/20-line-engineering-mobile.en.svg` | PASS | `0 0 480 2950` | 101 | 4 | 16.0 | yes | — |
+| `docs/assets/diagrams/20-line-engineering-mobile.ru.svg` | PASS | `0 0 480 3013` | 104 | 4 | 16.0 | yes | — |
+| `docs/assets/diagrams/20-line-engineering.en.svg` | PASS | `0 0 1200 1349` | 102 | 6 | 16.0 | yes | — |
+| `docs/assets/diagrams/20-line-engineering.ru.svg` | PASS | `0 0 1200 1419` | 110 | 6 | 16.0 | yes | — |
+| `docs/assets/diagrams/20-line-expert-mobile.en.svg` | PASS | `0 0 480 3253` | 114 | 13 | 16.0 | yes | — |
+| `docs/assets/diagrams/20-line-expert-mobile.ru.svg` | PASS | `0 0 480 3274` | 115 | 13 | 16.0 | yes | — |
+| `docs/assets/diagrams/20-line-expert.en.svg` | PASS | `0 0 1200 1417` | 128 | 17 | 16.0 | yes | — |
+| `docs/assets/diagrams/20-line-expert.ru.svg` | PASS | `0 0 1200 1427` | 129 | 17 | 16.0 | yes | — |
+| `docs/assets/diagrams/20-line-frontier-mobile.en.svg` | PASS | `0 0 480 5021` | 160 | 3 | 16.0 | yes | — |
+| `docs/assets/diagrams/20-line-frontier-mobile.ru.svg` | PASS | `0 0 480 5210` | 169 | 3 | 16.0 | yes | — |
+| `docs/assets/diagrams/20-line-frontier.en.svg` | PASS | `0 0 1200 2262` | 181 | 17 | 16.0 | yes | — |
+| `docs/assets/diagrams/20-line-frontier.ru.svg` | PASS | `0 0 1200 2353` | 194 | 17 | 16.0 | yes | — |
+| `docs/assets/diagrams/20-line-operator-mobile.en.svg` | PASS | `0 0 480 3516` | 124 | 8 | 16.0 | yes | — |
+| `docs/assets/diagrams/20-line-operator-mobile.ru.svg` | PASS | `0 0 480 3588` | 127 | 8 | 16.0 | yes | — |
+| `docs/assets/diagrams/20-line-operator.en.svg` | PASS | `0 0 1200 1773` | 140 | 16 | 16.0 | yes | — |
+| `docs/assets/diagrams/20-line-operator.ru.svg` | PASS | `0 0 1200 1791` | 147 | 16 | 16.0 | yes | — |
+| `docs/assets/diagrams/20-line-tarot-mobile.en.svg` | PASS | `0 0 480 3526` | 122 | 7 | 16.0 | yes | — |
+| `docs/assets/diagrams/20-line-tarot-mobile.ru.svg` | PASS | `0 0 480 3550` | 123 | 7 | 16.0 | yes | — |
+| `docs/assets/diagrams/20-line-tarot.en.svg` | PASS | `0 0 1200 1753` | 134 | 11 | 16.0 | yes | — |
+| `docs/assets/diagrams/20-line-tarot.ru.svg` | PASS | `0 0 1200 1739` | 137 | 11 | 16.0 | yes | — |
+| `docs/assets/diagrams/21-eight-contours-mobile.en.svg` | PASS | `0 0 470 3642` | 180 | 8 | 16.0 | yes | — |
+| `docs/assets/diagrams/21-eight-contours-mobile.ru.svg` | PASS | `0 0 470 3726` | 183 | 8 | 16.0 | yes | — |
+| `docs/assets/diagrams/21-eight-contours.en.svg` | PASS | `0 0 1200 1860` | 195 | 40 | 16.0 | yes | — |
+| `docs/assets/diagrams/21-eight-contours.ru.svg` | PASS | `0 0 1200 1951` | 198 | 40 | 16.0 | yes | — |
+| `docs/assets/diagrams/22-person-roads-mobile.en.svg` | PASS | `0 0 470 3507` | 131 | 18 | 16.0 | yes | — |
+| `docs/assets/diagrams/22-person-roads-mobile.ru.svg` | PASS | `0 0 470 3675` | 140 | 19 | 16.0 | yes | — |
+| `docs/assets/diagrams/22-person-roads.en.svg` | PASS | `0 0 1200 1726` | 156 | 5 | 16.0 | yes | — |
+| `docs/assets/diagrams/22-person-roads.ru.svg` | PASS | `0 0 1200 1876` | 174 | 7 | 16.0 | yes | — |
+| `docs/assets/diagrams/23-research-roots-mobile.en.svg` | PASS | `0 0 470 4191` | 158 | 0 | 16.0 | yes | no_svg_animation_tag |
+| `docs/assets/diagrams/23-research-roots-mobile.ru.svg` | PASS | `0 0 470 4347` | 165 | 0 | 16.0 | yes | no_svg_animation_tag |
+| `docs/assets/diagrams/23-research-roots.en.svg` | PASS | `0 0 1200 1736` | 202 | 0 | 16.0 | yes | no_svg_animation_tag |
+| `docs/assets/diagrams/23-research-roots.ru.svg` | PASS | `0 0 1200 1862` | 225 | 0 | 16.0 | yes | no_svg_animation_tag |
+| `docs/assets/diagrams/24-project-map-mobile.en.svg` | PASS | `0 0 470 8354` | 349 | 4 | 16.0 | yes | — |
+| `docs/assets/diagrams/24-project-map-mobile.ru.svg` | PASS | `0 0 470 8810` | 369 | 4 | 16.0 | yes | — |
+| `docs/assets/diagrams/24-project-map.en.svg` | PASS | `0 0 1200 3917` | 345 | 4 | 16.0 | yes | — |
+| `docs/assets/diagrams/24-project-map.ru.svg` | PASS | `0 0 1200 4097` | 360 | 4 | 16.0 | yes | — |
+| `docs/assets/diagrams/25-projects-connected-mobile.en.svg` | PASS | `0 0 480 1680` | 69 | 0 | 16.5 | yes | no_svg_animation_tag |
+| `docs/assets/diagrams/25-projects-connected-mobile.ru.svg` | PASS | `0 0 480 1680` | 68 | 0 | 16.5 | yes | no_svg_animation_tag |
+| `docs/assets/diagrams/25-projects-connected.en.svg` | PASS | `0 0 1200 880` | 61 | 0 | 16.0 | yes | no_svg_animation_tag |
+| `docs/assets/diagrams/25-projects-connected.ru.svg` | PASS | `0 0 1200 880` | 62 | 0 | 16.0 | yes | no_svg_animation_tag |
+| `docs/assets/diagrams/26-how-asrp-earns-mobile.en.svg` | PASS | `0 0 480 1056` | 37 | 0 | 16.5 | yes | no_svg_animation_tag |
+| `docs/assets/diagrams/26-how-asrp-earns-mobile.ru.svg` | PASS | `0 0 480 1056` | 38 | 0 | 16.5 | yes | no_svg_animation_tag |
+| `docs/assets/diagrams/26-how-asrp-earns.en.svg` | PASS | `0 0 1200 720` | 37 | 0 | 16.5 | yes | no_svg_animation_tag |
+| `docs/assets/diagrams/26-how-asrp-earns.ru.svg` | PASS | `0 0 1200 720` | 37 | 0 | 16.5 | yes | no_svg_animation_tag |
 | `docs/assets/icons/archive.svg` | PASS | `0 0 64 64` | 0 | 0 | — | yes | no_svg_animation_tag |
+| `docs/assets/icons/chip.svg` | PASS | `0 0 64 64` | 0 | 0 | — | yes | no_svg_animation_tag |
+| `docs/assets/icons/compass.svg` | PASS | `0 0 64 64` | 0 | 0 | — | yes | no_svg_animation_tag |
 | `docs/assets/icons/ecosystem.svg` | PASS | `0 0 64 64` | 0 | 0 | — | yes | no_svg_animation_tag |
 | `docs/assets/icons/funding.svg` | PASS | `0 0 64 64` | 0 | 0 | — | yes | no_svg_animation_tag |
 | `docs/assets/icons/graph.svg` | PASS | `0 0 64 64` | 0 | 0 | — | yes | no_svg_animation_tag |
@@ -98,19 +236,29 @@ Generated: `deterministic build (tools/gate0_inventory.py); see git log for the 
 | `docs/assets/icons/markets.svg` | PASS | `0 0 64 64` | 0 | 0 | — | yes | no_svg_animation_tag |
 | `docs/assets/icons/media.svg` | PASS | `0 0 64 64` | 0 | 0 | — | yes | no_svg_animation_tag |
 | `docs/assets/icons/money.svg` | PASS | `0 0 64 64` | 0 | 0 | — | yes | no_svg_animation_tag |
+| `docs/assets/icons/network.svg` | PASS | `0 0 64 64` | 0 | 0 | — | yes | no_svg_animation_tag |
 | `docs/assets/icons/outreach.svg` | PASS | `0 0 64 64` | 0 | 0 | — | yes | no_svg_animation_tag |
 | `docs/assets/icons/products.svg` | PASS | `0 0 64 64` | 0 | 0 | — | yes | no_svg_animation_tag |
 | `docs/assets/icons/report.svg` | PASS | `0 0 64 64` | 0 | 0 | — | yes | no_svg_animation_tag |
 | `docs/assets/icons/research.svg` | PASS | `0 0 64 64` | 0 | 0 | — | yes | no_svg_animation_tag |
 | `docs/assets/icons/roadmap.svg` | PASS | `0 0 64 64` | 0 | 0 | — | yes | no_svg_animation_tag |
+| `docs/assets/icons/school.svg` | PASS | `0 0 64 64` | 0 | 0 | — | yes | no_svg_animation_tag |
 | `docs/assets/icons/team.svg` | PASS | `0 0 64 64` | 0 | 0 | — | yes | no_svg_animation_tag |
 | `docs/assets/icons/terms.svg` | PASS | `0 0 64 64` | 0 | 0 | — | yes | no_svg_animation_tag |
 | `docs/assets/icons/track.svg` | PASS | `0 0 64 64` | 0 | 0 | — | yes | no_svg_animation_tag |
 | `docs/assets/icons/whitepaper.svg` | PASS | `0 0 64 64` | 0 | 0 | — | yes | no_svg_animation_tag |
+| `docs/assets/infographics/ecosystem-flow-2026q4-mobile.en.svg` | PASS | `0 0 480 2147` | 92 | 4 | 16.0 | yes | — |
+| `docs/assets/infographics/ecosystem-flow-2026q4-mobile.ru.svg` | PASS | `0 0 480 2247` | 97 | 4 | 16.0 | yes | — |
+| `docs/assets/infographics/ecosystem-flow-2026q4.en.svg` | PASS | `0 0 1200 1099` | 105 | 15 | 16.0 | yes | — |
+| `docs/assets/infographics/ecosystem-flow-2026q4.ru.svg` | PASS | `0 0 1200 1180` | 121 | 15 | 16.0 | yes | — |
 | `docs/assets/infographics/ecosystem-flow-mobile.en.svg` | PASS | `0 0 480 1300` | 36 | 0 | 15.0 | yes | no_svg_animation_tag |
 | `docs/assets/infographics/ecosystem-flow-mobile.ru.svg` | PASS | `0 0 480 1364` | 39 | 0 | 15.0 | yes | no_svg_animation_tag |
 | `docs/assets/infographics/ecosystem-flow.en.svg` | PASS | `0 0 1200 490` | 36 | 2 | 15.0 | yes | — |
 | `docs/assets/infographics/ecosystem-flow.ru.svg` | PASS | `0 0 1200 490` | 36 | 2 | 15.0 | yes | — |
+| `docs/assets/infographics/maturity-map-2026q4-mobile.en.svg` | PASS | `0 0 480 1939` | 68 | 11 | 16.0 | yes | — |
+| `docs/assets/infographics/maturity-map-2026q4-mobile.ru.svg` | PASS | `0 0 480 1987` | 70 | 11 | 16.0 | yes | — |
+| `docs/assets/infographics/maturity-map-2026q4.en.svg` | PASS | `0 0 1200 809` | 84 | 6 | 16.0 | yes | — |
+| `docs/assets/infographics/maturity-map-2026q4.ru.svg` | PASS | `0 0 1200 849` | 91 | 6 | 16.0 | yes | — |
 | `docs/assets/infographics/maturity-map-mobile.en.svg` | PASS | `0 0 480 1504` | 46 | 0 | 15.0 | yes | no_svg_animation_tag |
 | `docs/assets/infographics/maturity-map-mobile.ru.svg` | PASS | `0 0 480 1504` | 46 | 0 | 15.0 | yes | no_svg_animation_tag |
 | `docs/assets/infographics/maturity-map.en.svg` | PASS | `0 0 1200 600` | 43 | 0 | 15.0 | yes | no_svg_animation_tag |
@@ -171,6 +319,38 @@ Generated: `deterministic build (tools/gate0_inventory.py); see git log for the 
 | `docs/assets/infographics/valuation-tenders-mobile.ru.svg` | PASS | `0 0 480 1418` | 36 | 88 | 15.0 | yes | — |
 | `docs/assets/infographics/valuation-tenders.en.svg` | PASS | `0 0 1200 664` | 35 | 93 | 15.0 | yes | — |
 | `docs/assets/infographics/valuation-tenders.ru.svg` | PASS | `0 0 1200 674` | 39 | 93 | 15.0 | yes | — |
+| `docs/assets/links/region-1-research-mobile.en.svg` | PASS | `0 0 480 1994` | 103 | 0 | 16.0 | yes | no_svg_animation_tag |
+| `docs/assets/links/region-1-research-mobile.ru.svg` | PASS | `0 0 480 1994` | 107 | 0 | 16.0 | yes | no_svg_animation_tag |
+| `docs/assets/links/region-1-research.en.svg` | PASS | `0 0 1200 890` | 105 | 0 | 16.0 | yes | no_svg_animation_tag |
+| `docs/assets/links/region-1-research.ru.svg` | PASS | `0 0 1200 890` | 114 | 0 | 16.0 | yes | no_svg_animation_tag |
+| `docs/assets/links/region-2-school-mobile.en.svg` | PASS | `0 0 480 2773` | 147 | 0 | 16.0 | yes | no_svg_animation_tag |
+| `docs/assets/links/region-2-school-mobile.ru.svg` | PASS | `0 0 480 2773` | 154 | 0 | 16.0 | yes | no_svg_animation_tag |
+| `docs/assets/links/region-2-school.en.svg` | PASS | `0 0 1200 1362` | 153 | 0 | 16.0 | yes | no_svg_animation_tag |
+| `docs/assets/links/region-2-school.ru.svg` | PASS | `0 0 1200 1362` | 160 | 0 | 16.0 | yes | no_svg_animation_tag |
+| `docs/assets/links/region-3-devices-mobile.en.svg` | PASS | `0 0 480 1690` | 93 | 0 | 16.0 | yes | no_svg_animation_tag |
+| `docs/assets/links/region-3-devices-mobile.ru.svg` | PASS | `0 0 480 1690` | 99 | 0 | 16.0 | yes | no_svg_animation_tag |
+| `docs/assets/links/region-3-devices.en.svg` | PASS | `0 0 1200 774` | 95 | 0 | 16.0 | yes | no_svg_animation_tag |
+| `docs/assets/links/region-3-devices.ru.svg` | PASS | `0 0 1200 774` | 101 | 0 | 16.0 | yes | no_svg_animation_tag |
+| `docs/assets/links/region-4-rights-mobile.en.svg` | PASS | `0 0 480 1575` | 85 | 0 | 16.0 | yes | no_svg_animation_tag |
+| `docs/assets/links/region-4-rights-mobile.ru.svg` | PASS | `0 0 480 1575` | 90 | 0 | 16.0 | yes | no_svg_animation_tag |
+| `docs/assets/links/region-4-rights.en.svg` | PASS | `0 0 1200 886` | 86 | 0 | 16.0 | yes | no_svg_animation_tag |
+| `docs/assets/links/region-4-rights.ru.svg` | PASS | `0 0 1200 886` | 91 | 0 | 16.0 | yes | no_svg_animation_tag |
+| `docs/assets/links/region-5-art-mobile.en.svg` | PASS | `0 0 480 1260` | 62 | 0 | 16.0 | yes | no_svg_animation_tag |
+| `docs/assets/links/region-5-art-mobile.ru.svg` | PASS | `0 0 480 1260` | 65 | 0 | 16.0 | yes | no_svg_animation_tag |
+| `docs/assets/links/region-5-art.en.svg` | PASS | `0 0 1200 674` | 63 | 0 | 16.0 | yes | no_svg_animation_tag |
+| `docs/assets/links/region-5-art.ru.svg` | PASS | `0 0 1200 674` | 66 | 0 | 16.0 | yes | no_svg_animation_tag |
+| `docs/assets/links/region-6-goods-mobile.en.svg` | PASS | `0 0 480 1510` | 80 | 0 | 16.0 | yes | no_svg_animation_tag |
+| `docs/assets/links/region-6-goods-mobile.ru.svg` | PASS | `0 0 480 1510` | 83 | 0 | 16.0 | yes | no_svg_animation_tag |
+| `docs/assets/links/region-6-goods.en.svg` | PASS | `0 0 1200 750` | 84 | 0 | 16.0 | yes | no_svg_animation_tag |
+| `docs/assets/links/region-6-goods.ru.svg` | PASS | `0 0 1200 750` | 87 | 0 | 16.0 | yes | no_svg_animation_tag |
+| `docs/assets/links/region-7-media-mobile.en.svg` | PASS | `0 0 480 850` | 45 | 0 | 16.0 | yes | no_svg_animation_tag |
+| `docs/assets/links/region-7-media-mobile.ru.svg` | PASS | `0 0 480 850` | 49 | 0 | 16.0 | yes | no_svg_animation_tag |
+| `docs/assets/links/region-7-media.en.svg` | PASS | `0 0 1200 470` | 46 | 0 | 16.0 | yes | no_svg_animation_tag |
+| `docs/assets/links/region-7-media.ru.svg` | PASS | `0 0 1200 470` | 50 | 0 | 16.0 | yes | no_svg_animation_tag |
+| `docs/assets/links/region-8-base-mobile.en.svg` | PASS | `0 0 480 1080` | 51 | 0 | 16.0 | yes | no_svg_animation_tag |
+| `docs/assets/links/region-8-base-mobile.ru.svg` | PASS | `0 0 480 1080` | 53 | 0 | 16.0 | yes | no_svg_animation_tag |
+| `docs/assets/links/region-8-base.en.svg` | PASS | `0 0 1200 510` | 53 | 0 | 16.0 | yes | no_svg_animation_tag |
+| `docs/assets/links/region-8-base.ru.svg` | PASS | `0 0 1200 510` | 56 | 0 | 16.0 | yes | no_svg_animation_tag |
 | `docs/assets/market/market-adjacent-demand-mobile.en.svg` | PASS | `0 0 480 1952` | 107 | 0 | 15.0 | yes | no_svg_animation_tag |
 | `docs/assets/market/market-adjacent-demand-mobile.ru.svg` | PASS | `0 0 480 2012` | 110 | 0 | 15.0 | yes | no_svg_animation_tag |
 | `docs/assets/market/market-adjacent-demand.en.svg` | PASS | `0 0 1200 1274` | 61 | 0 | 15.0 | yes | no_svg_animation_tag |
@@ -303,3 +483,228 @@ Generated: `deterministic build (tools/gate0_inventory.py); see git log for the 
 | `docs/assets/market/market-wound-care-mobile.ru.svg` | PASS | `0 0 480 1951` | 62 | 0 | 15.0 | yes | no_svg_animation_tag |
 | `docs/assets/market/market-wound-care.en.svg` | PASS | `0 0 1200 800` | 51 | 0 | 15.0 | yes | no_svg_animation_tag |
 | `docs/assets/market/market-wound-care.ru.svg` | PASS | `0 0 1200 864` | 55 | 0 | 15.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/gate-art-mobile.en.svg` | PASS | `0 0 358 116` | 2 | 0 | 20.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/gate-art-mobile.ru.svg` | PASS | `0 0 358 116` | 2 | 0 | 20.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/gate-art.en.svg` | PASS | `0 0 766 150` | 2 | 0 | 18.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/gate-art.ru.svg` | PASS | `0 0 766 150` | 2 | 0 | 18.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/gate-company-mobile.en.svg` | PASS | `0 0 358 116` | 1 | 0 | 20.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/gate-company-mobile.ru.svg` | PASS | `0 0 358 116` | 1 | 0 | 20.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/gate-company.en.svg` | PASS | `0 0 766 150` | 2 | 0 | 18.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/gate-company.ru.svg` | PASS | `0 0 766 150` | 2 | 0 | 18.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/gate-earn-mobile.en.svg` | PASS | `0 0 358 116` | 1 | 0 | 20.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/gate-earn-mobile.ru.svg` | PASS | `0 0 358 116` | 2 | 0 | 20.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/gate-earn.en.svg` | PASS | `0 0 766 150` | 2 | 0 | 18.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/gate-earn.ru.svg` | PASS | `0 0 766 150` | 2 | 0 | 18.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/gate-gms-mobile.en.svg` | PASS | `0 0 358 116` | 2 | 0 | 20.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/gate-gms-mobile.ru.svg` | PASS | `0 0 358 116` | 2 | 0 | 20.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/gate-gms.en.svg` | PASS | `0 0 766 150` | 2 | 0 | 18.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/gate-gms.ru.svg` | PASS | `0 0 766 150` | 2 | 0 | 18.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/gate-media-mobile.en.svg` | PASS | `0 0 358 116` | 1 | 0 | 20.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/gate-media-mobile.ru.svg` | PASS | `0 0 358 116` | 1 | 0 | 20.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/gate-media.en.svg` | PASS | `0 0 766 150` | 2 | 0 | 18.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/gate-media.ru.svg` | PASS | `0 0 766 150` | 2 | 0 | 18.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/gate-partners-mobile.en.svg` | PASS | `0 0 358 116` | 2 | 0 | 20.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/gate-partners-mobile.ru.svg` | PASS | `0 0 358 116` | 2 | 0 | 20.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/gate-partners.en.svg` | PASS | `0 0 766 150` | 2 | 0 | 18.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/gate-partners.ru.svg` | PASS | `0 0 766 150` | 2 | 0 | 18.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/gate-repos-mobile.en.svg` | PASS | `0 0 358 116` | 2 | 0 | 20.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/gate-repos-mobile.ru.svg` | PASS | `0 0 358 116` | 1 | 0 | 20.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/gate-repos.en.svg` | PASS | `0 0 766 150` | 2 | 0 | 18.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/gate-repos.ru.svg` | PASS | `0 0 766 150` | 2 | 0 | 18.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/gate-research-mobile.en.svg` | PASS | `0 0 358 116` | 2 | 0 | 20.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/gate-research-mobile.ru.svg` | PASS | `0 0 358 116` | 2 | 0 | 20.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/gate-research.en.svg` | PASS | `0 0 766 150` | 2 | 0 | 18.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/gate-research.ru.svg` | PASS | `0 0 766 150` | 2 | 0 | 18.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/gate-school-mobile.en.svg` | PASS | `0 0 358 116` | 1 | 0 | 20.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/gate-school-mobile.ru.svg` | PASS | `0 0 358 116` | 1 | 0 | 20.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/gate-school.en.svg` | PASS | `0 0 766 150` | 2 | 0 | 18.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/gate-school.ru.svg` | PASS | `0 0 766 150` | 2 | 0 | 18.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/gate-tech-mobile.en.svg` | PASS | `0 0 358 116` | 2 | 0 | 20.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/gate-tech-mobile.ru.svg` | PASS | `0 0 358 116` | 2 | 0 | 20.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/gate-tech.en.svg` | PASS | `0 0 766 150` | 2 | 0 | 18.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/gate-tech.ru.svg` | PASS | `0 0 766 150` | 2 | 0 | 18.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/here-art.en.svg` | PASS | `0 0 148 96` | 2 | 0 | 11.5 | yes | font_below_15px; no_svg_animation_tag |
+| `docs/assets/sections/here-art.ru.svg` | PASS | `0 0 148 96` | 3 | 0 | 11.5 | yes | font_below_15px; no_svg_animation_tag |
+| `docs/assets/sections/here-company.en.svg` | PASS | `0 0 148 96` | 2 | 0 | 11.5 | yes | font_below_15px; no_svg_animation_tag |
+| `docs/assets/sections/here-company.ru.svg` | PASS | `0 0 148 96` | 2 | 0 | 11.5 | yes | font_below_15px; no_svg_animation_tag |
+| `docs/assets/sections/here-earn.en.svg` | PASS | `0 0 148 96` | 2 | 0 | 11.5 | yes | font_below_15px; no_svg_animation_tag |
+| `docs/assets/sections/here-earn.ru.svg` | PASS | `0 0 148 96` | 3 | 0 | 11.5 | yes | font_below_15px; no_svg_animation_tag |
+| `docs/assets/sections/here-gms.en.svg` | PASS | `0 0 148 96` | 3 | 0 | 11.5 | yes | font_below_15px; no_svg_animation_tag |
+| `docs/assets/sections/here-gms.ru.svg` | PASS | `0 0 148 96` | 3 | 0 | 11.5 | yes | font_below_15px; no_svg_animation_tag |
+| `docs/assets/sections/here-media.en.svg` | PASS | `0 0 148 96` | 2 | 0 | 11.5 | yes | font_below_15px; no_svg_animation_tag |
+| `docs/assets/sections/here-media.ru.svg` | PASS | `0 0 148 96` | 2 | 0 | 11.5 | yes | font_below_15px; no_svg_animation_tag |
+| `docs/assets/sections/here-partners.en.svg` | PASS | `0 0 148 96` | 3 | 0 | 11.5 | yes | font_below_15px; no_svg_animation_tag |
+| `docs/assets/sections/here-partners.ru.svg` | PASS | `0 0 148 96` | 3 | 0 | 11.5 | yes | font_below_15px; no_svg_animation_tag |
+| `docs/assets/sections/here-repos.en.svg` | PASS | `0 0 148 96` | 2 | 0 | 11.5 | yes | font_below_15px; no_svg_animation_tag |
+| `docs/assets/sections/here-repos.ru.svg` | PASS | `0 0 148 96` | 2 | 0 | 11.5 | yes | font_below_15px; no_svg_animation_tag |
+| `docs/assets/sections/here-research.en.svg` | PASS | `0 0 148 96` | 3 | 0 | 11.5 | yes | font_below_15px; no_svg_animation_tag |
+| `docs/assets/sections/here-research.ru.svg` | PASS | `0 0 148 96` | 3 | 0 | 11.5 | yes | font_below_15px; no_svg_animation_tag |
+| `docs/assets/sections/here-school.en.svg` | PASS | `0 0 148 96` | 2 | 0 | 11.5 | yes | font_below_15px; no_svg_animation_tag |
+| `docs/assets/sections/here-school.ru.svg` | PASS | `0 0 148 96` | 2 | 0 | 11.5 | yes | font_below_15px; no_svg_animation_tag |
+| `docs/assets/sections/here-tech.en.svg` | PASS | `0 0 148 96` | 2 | 0 | 11.5 | yes | font_below_15px; no_svg_animation_tag |
+| `docs/assets/sections/here-tech.ru.svg` | PASS | `0 0 148 96` | 2 | 0 | 11.5 | yes | font_below_15px; no_svg_animation_tag |
+| `docs/assets/sections/mini-art.en.svg` | PASS | `0 0 148 96` | 1 | 0 | 13.5 | yes | font_below_15px; no_svg_animation_tag |
+| `docs/assets/sections/mini-art.ru.svg` | PASS | `0 0 148 96` | 2 | 0 | 13.5 | yes | font_below_15px; no_svg_animation_tag |
+| `docs/assets/sections/mini-company.en.svg` | PASS | `0 0 148 96` | 1 | 0 | 13.5 | yes | font_below_15px; no_svg_animation_tag |
+| `docs/assets/sections/mini-company.ru.svg` | PASS | `0 0 148 96` | 1 | 0 | 13.5 | yes | font_below_15px; no_svg_animation_tag |
+| `docs/assets/sections/mini-earn.en.svg` | PASS | `0 0 148 96` | 1 | 0 | 13.5 | yes | font_below_15px; no_svg_animation_tag |
+| `docs/assets/sections/mini-earn.ru.svg` | PASS | `0 0 148 96` | 2 | 0 | 13.5 | yes | font_below_15px; no_svg_animation_tag |
+| `docs/assets/sections/mini-gms.en.svg` | PASS | `0 0 148 96` | 2 | 0 | 13.5 | yes | font_below_15px; no_svg_animation_tag |
+| `docs/assets/sections/mini-gms.ru.svg` | PASS | `0 0 148 96` | 2 | 0 | 13.5 | yes | font_below_15px; no_svg_animation_tag |
+| `docs/assets/sections/mini-media.en.svg` | PASS | `0 0 148 96` | 1 | 0 | 13.5 | yes | font_below_15px; no_svg_animation_tag |
+| `docs/assets/sections/mini-media.ru.svg` | PASS | `0 0 148 96` | 1 | 0 | 13.5 | yes | font_below_15px; no_svg_animation_tag |
+| `docs/assets/sections/mini-partners.en.svg` | PASS | `0 0 148 96` | 2 | 0 | 13.5 | yes | font_below_15px; no_svg_animation_tag |
+| `docs/assets/sections/mini-partners.ru.svg` | PASS | `0 0 148 96` | 2 | 0 | 13.5 | yes | font_below_15px; no_svg_animation_tag |
+| `docs/assets/sections/mini-repos.en.svg` | PASS | `0 0 148 96` | 1 | 0 | 13.5 | yes | font_below_15px; no_svg_animation_tag |
+| `docs/assets/sections/mini-repos.ru.svg` | PASS | `0 0 148 96` | 1 | 0 | 13.5 | yes | font_below_15px; no_svg_animation_tag |
+| `docs/assets/sections/mini-research.en.svg` | PASS | `0 0 148 96` | 2 | 0 | 13.5 | yes | font_below_15px; no_svg_animation_tag |
+| `docs/assets/sections/mini-research.ru.svg` | PASS | `0 0 148 96` | 2 | 0 | 13.5 | yes | font_below_15px; no_svg_animation_tag |
+| `docs/assets/sections/mini-school.en.svg` | PASS | `0 0 148 96` | 1 | 0 | 13.5 | yes | font_below_15px; no_svg_animation_tag |
+| `docs/assets/sections/mini-school.ru.svg` | PASS | `0 0 148 96` | 1 | 0 | 13.5 | yes | font_below_15px; no_svg_animation_tag |
+| `docs/assets/sections/mini-tech.en.svg` | PASS | `0 0 148 96` | 1 | 0 | 13.5 | yes | font_below_15px; no_svg_animation_tag |
+| `docs/assets/sections/mini-tech.ru.svg` | PASS | `0 0 148 96` | 1 | 0 | 13.5 | yes | font_below_15px; no_svg_animation_tag |
+| `docs/assets/sections/open-art-mobile.en.svg` | PASS | `0 0 358 318` | 3 | 0 | 18.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/open-art-mobile.ru.svg` | PASS | `0 0 358 318` | 3 | 0 | 18.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/open-art.en.svg` | PASS | `0 0 766 262` | 3 | 0 | 20.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/open-art.ru.svg` | PASS | `0 0 766 262` | 3 | 0 | 20.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/open-company-mobile.en.svg` | PASS | `0 0 358 318` | 3 | 0 | 18.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/open-company-mobile.ru.svg` | PASS | `0 0 358 318` | 3 | 0 | 18.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/open-company.en.svg` | PASS | `0 0 766 262` | 3 | 0 | 20.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/open-company.ru.svg` | PASS | `0 0 766 262` | 3 | 0 | 20.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/open-earn-mobile.en.svg` | PASS | `0 0 358 318` | 3 | 0 | 18.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/open-earn-mobile.ru.svg` | PASS | `0 0 358 318` | 3 | 0 | 18.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/open-earn.en.svg` | PASS | `0 0 766 262` | 3 | 0 | 20.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/open-earn.ru.svg` | PASS | `0 0 766 262` | 3 | 0 | 20.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/open-gms-mobile.en.svg` | PASS | `0 0 358 300` | 3 | 0 | 18.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/open-gms-mobile.ru.svg` | PASS | `0 0 358 300` | 3 | 0 | 18.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/open-gms.en.svg` | PASS | `0 0 766 262` | 3 | 0 | 20.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/open-gms.ru.svg` | PASS | `0 0 766 262` | 3 | 0 | 20.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/open-media-mobile.en.svg` | PASS | `0 0 358 318` | 3 | 0 | 18.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/open-media-mobile.ru.svg` | PASS | `0 0 358 318` | 3 | 0 | 18.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/open-media.en.svg` | PASS | `0 0 766 262` | 3 | 0 | 20.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/open-media.ru.svg` | PASS | `0 0 766 262` | 3 | 0 | 20.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/open-partners-mobile.en.svg` | PASS | `0 0 358 318` | 3 | 0 | 18.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/open-partners-mobile.ru.svg` | PASS | `0 0 358 318` | 3 | 0 | 18.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/open-partners.en.svg` | PASS | `0 0 766 262` | 3 | 0 | 20.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/open-partners.ru.svg` | PASS | `0 0 766 262` | 3 | 0 | 20.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/open-repos-mobile.en.svg` | PASS | `0 0 358 318` | 4 | 0 | 15.6 | yes | no_svg_animation_tag |
+| `docs/assets/sections/open-repos-mobile.ru.svg` | PASS | `0 0 358 318` | 4 | 0 | 15.6 | yes | no_svg_animation_tag |
+| `docs/assets/sections/open-repos.en.svg` | PASS | `0 0 766 262` | 4 | 0 | 15.6 | yes | no_svg_animation_tag |
+| `docs/assets/sections/open-repos.ru.svg` | PASS | `0 0 766 262` | 4 | 0 | 15.6 | yes | no_svg_animation_tag |
+| `docs/assets/sections/open-research-mobile.en.svg` | PASS | `0 0 358 318` | 3 | 0 | 18.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/open-research-mobile.ru.svg` | PASS | `0 0 358 318` | 3 | 0 | 18.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/open-research.en.svg` | PASS | `0 0 766 262` | 3 | 0 | 20.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/open-research.ru.svg` | PASS | `0 0 766 262` | 3 | 0 | 20.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/open-school-mobile.en.svg` | PASS | `0 0 358 318` | 6 | 0 | 16.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/open-school-mobile.ru.svg` | PASS | `0 0 358 318` | 6 | 0 | 16.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/open-school.en.svg` | PASS | `0 0 766 262` | 6 | 0 | 16.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/open-school.ru.svg` | PASS | `0 0 766 262` | 6 | 0 | 16.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/open-tech-mobile.en.svg` | PASS | `0 0 358 318` | 3 | 0 | 18.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/open-tech-mobile.ru.svg` | PASS | `0 0 358 318` | 3 | 0 | 18.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/open-tech.en.svg` | PASS | `0 0 766 262` | 3 | 0 | 20.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/open-tech.ru.svg` | PASS | `0 0 766 262` | 3 | 0 | 20.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/step-1-bot-mobile.en.svg` | PASS | `0 0 358 240` | 7 | 0 | 13.020000000000001 | yes | font_below_15px; no_svg_animation_tag |
+| `docs/assets/sections/step-1-bot-mobile.ru.svg` | PASS | `0 0 358 240` | 7 | 0 | 13.020000000000001 | yes | font_below_15px; no_svg_animation_tag |
+| `docs/assets/sections/step-1-bot.en.svg` | PASS | `0 0 766 142` | 7 | 0 | 14.0 | yes | font_below_15px; no_svg_animation_tag |
+| `docs/assets/sections/step-1-bot.ru.svg` | PASS | `0 0 766 142` | 7 | 0 | 14.0 | yes | font_below_15px; no_svg_animation_tag |
+| `docs/assets/sections/step-2-gms-mobile.en.svg` | PASS | `0 0 358 240` | 7 | 0 | 13.020000000000001 | yes | font_below_15px; no_svg_animation_tag |
+| `docs/assets/sections/step-2-gms-mobile.ru.svg` | PASS | `0 0 358 240` | 7 | 0 | 13.020000000000001 | yes | font_below_15px; no_svg_animation_tag |
+| `docs/assets/sections/step-2-gms.en.svg` | PASS | `0 0 766 142` | 7 | 0 | 14.0 | yes | font_below_15px; no_svg_animation_tag |
+| `docs/assets/sections/step-2-gms.ru.svg` | PASS | `0 0 766 142` | 7 | 0 | 14.0 | yes | font_below_15px; no_svg_animation_tag |
+| `docs/assets/sections/step-3-gfs-mobile.en.svg` | PASS | `0 0 358 240` | 8 | 0 | 13.020000000000001 | yes | font_below_15px; no_svg_animation_tag |
+| `docs/assets/sections/step-3-gfs-mobile.ru.svg` | PASS | `0 0 358 240` | 8 | 0 | 13.020000000000001 | yes | font_below_15px; no_svg_animation_tag |
+| `docs/assets/sections/step-3-gfs.en.svg` | PASS | `0 0 766 142` | 8 | 0 | 14.0 | yes | font_below_15px; no_svg_animation_tag |
+| `docs/assets/sections/step-3-gfs.ru.svg` | PASS | `0 0 766 142` | 8 | 0 | 14.0 | yes | font_below_15px; no_svg_animation_tag |
+| `docs/assets/sections/step-4-exchange-mobile.en.svg` | PASS | `0 0 358 240` | 8 | 0 | 13.020000000000001 | yes | font_below_15px; no_svg_animation_tag |
+| `docs/assets/sections/step-4-exchange-mobile.ru.svg` | PASS | `0 0 358 240` | 8 | 0 | 13.020000000000001 | yes | font_below_15px; no_svg_animation_tag |
+| `docs/assets/sections/step-4-exchange.en.svg` | PASS | `0 0 766 142` | 8 | 0 | 14.0 | yes | font_below_15px; no_svg_animation_tag |
+| `docs/assets/sections/step-4-exchange.ru.svg` | PASS | `0 0 766 142` | 8 | 0 | 14.0 | yes | font_below_15px; no_svg_animation_tag |
+| `docs/assets/sections/step-5-kapusta-mobile.en.svg` | PASS | `0 0 358 240` | 8 | 0 | 13.020000000000001 | yes | font_below_15px; no_svg_animation_tag |
+| `docs/assets/sections/step-5-kapusta-mobile.ru.svg` | PASS | `0 0 358 240` | 8 | 0 | 13.020000000000001 | yes | font_below_15px; no_svg_animation_tag |
+| `docs/assets/sections/step-5-kapusta.en.svg` | PASS | `0 0 766 142` | 8 | 0 | 14.0 | yes | font_below_15px; no_svg_animation_tag |
+| `docs/assets/sections/step-5-kapusta.ru.svg` | PASS | `0 0 766 142` | 8 | 0 | 14.0 | yes | font_below_15px; no_svg_animation_tag |
+| `docs/assets/sections/story-art-mobile.en.svg` | PASS | `0 0 358 280` | 11 | 0 | 13.020000000000001 | yes | font_below_15px; no_svg_animation_tag |
+| `docs/assets/sections/story-art-mobile.ru.svg` | PASS | `0 0 358 280` | 11 | 0 | 13.020000000000001 | yes | font_below_15px; no_svg_animation_tag |
+| `docs/assets/sections/story-art.en.svg` | PASS | `0 0 766 168` | 11 | 0 | 13.020000000000001 | yes | font_below_15px; no_svg_animation_tag |
+| `docs/assets/sections/story-art.ru.svg` | PASS | `0 0 766 168` | 11 | 0 | 13.020000000000001 | yes | font_below_15px; no_svg_animation_tag |
+| `docs/assets/sections/story-company-mobile.en.svg` | PASS | `0 0 358 280` | 8 | 0 | 15.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/story-company-mobile.ru.svg` | PASS | `0 0 358 280` | 8 | 0 | 15.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/story-company.en.svg` | PASS | `0 0 766 142` | 8 | 0 | 15.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/story-company.ru.svg` | PASS | `0 0 766 142` | 8 | 0 | 15.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/story-earn-mobile.en.svg` | PASS | `0 0 358 346` | 15 | 0 | 13.020000000000001 | yes | font_below_15px; no_svg_animation_tag |
+| `docs/assets/sections/story-earn-mobile.ru.svg` | PASS | `0 0 358 346` | 15 | 0 | 13.020000000000001 | yes | font_below_15px; no_svg_animation_tag |
+| `docs/assets/sections/story-earn.en.svg` | PASS | `0 0 766 168` | 15 | 0 | 13.020000000000001 | yes | font_below_15px; no_svg_animation_tag |
+| `docs/assets/sections/story-earn.ru.svg` | PASS | `0 0 766 168` | 15 | 0 | 13.020000000000001 | yes | font_below_15px; no_svg_animation_tag |
+| `docs/assets/sections/story-media-mobile.en.svg` | PASS | `0 0 358 280` | 10 | 0 | 13.020000000000001 | yes | font_below_15px; no_svg_animation_tag |
+| `docs/assets/sections/story-media-mobile.ru.svg` | PASS | `0 0 358 280` | 10 | 0 | 13.020000000000001 | yes | font_below_15px; no_svg_animation_tag |
+| `docs/assets/sections/story-media.en.svg` | PASS | `0 0 766 168` | 10 | 0 | 13.020000000000001 | yes | font_below_15px; no_svg_animation_tag |
+| `docs/assets/sections/story-media.ru.svg` | PASS | `0 0 766 168` | 10 | 0 | 13.020000000000001 | yes | font_below_15px; no_svg_animation_tag |
+| `docs/assets/sections/story-partners-mobile.en.svg` | PASS | `0 0 358 214` | 6 | 0 | 15.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/story-partners-mobile.ru.svg` | PASS | `0 0 358 214` | 6 | 0 | 15.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/story-partners.en.svg` | PASS | `0 0 766 142` | 6 | 0 | 15.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/story-partners.ru.svg` | PASS | `0 0 766 142` | 6 | 0 | 15.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/story-repos-mobile.en.svg` | PASS | `0 0 358 280` | 8 | 0 | 15.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/story-repos-mobile.ru.svg` | PASS | `0 0 358 280` | 8 | 0 | 15.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/story-repos.en.svg` | PASS | `0 0 766 142` | 8 | 0 | 15.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/story-repos.ru.svg` | PASS | `0 0 766 142` | 8 | 0 | 15.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/story-research-mobile.en.svg` | PASS | `0 0 358 280` | 8 | 0 | 15.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/story-research-mobile.ru.svg` | PASS | `0 0 358 280` | 8 | 0 | 15.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/story-research.en.svg` | PASS | `0 0 766 142` | 8 | 0 | 15.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/story-research.ru.svg` | PASS | `0 0 766 142` | 8 | 0 | 15.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/story-school-mobile.en.svg` | PASS | `0 0 358 280` | 12 | 0 | 13.020000000000001 | yes | font_below_15px; no_svg_animation_tag |
+| `docs/assets/sections/story-school-mobile.ru.svg` | PASS | `0 0 358 280` | 12 | 0 | 13.020000000000001 | yes | font_below_15px; no_svg_animation_tag |
+| `docs/assets/sections/story-school.en.svg` | PASS | `0 0 766 168` | 12 | 0 | 13.020000000000001 | yes | font_below_15px; no_svg_animation_tag |
+| `docs/assets/sections/story-school.ru.svg` | PASS | `0 0 766 168` | 12 | 0 | 13.020000000000001 | yes | font_below_15px; no_svg_animation_tag |
+| `docs/assets/sections/story-tech-mobile.en.svg` | PASS | `0 0 358 280` | 12 | 0 | 13.020000000000001 | yes | font_below_15px; no_svg_animation_tag |
+| `docs/assets/sections/story-tech-mobile.ru.svg` | PASS | `0 0 358 280` | 12 | 0 | 13.020000000000001 | yes | font_below_15px; no_svg_animation_tag |
+| `docs/assets/sections/story-tech.en.svg` | PASS | `0 0 766 168` | 12 | 0 | 13.020000000000001 | yes | font_below_15px; no_svg_animation_tag |
+| `docs/assets/sections/story-tech.ru.svg` | PASS | `0 0 766 168` | 12 | 0 | 13.020000000000001 | yes | font_below_15px; no_svg_animation_tag |
+| `docs/assets/sections/tile-aion.svg` | PASS | `0 0 120 120` | 0 | 0 | — | yes | no_svg_animation_tag |
+| `docs/assets/sections/tile-art.svg` | PASS | `0 0 120 120` | 0 | 0 | — | yes | no_svg_animation_tag |
+| `docs/assets/sections/tile-backbone.svg` | PASS | `0 0 120 120` | 0 | 0 | — | yes | no_svg_animation_tag |
+| `docs/assets/sections/tile-biophotonic.svg` | PASS | `0 0 120 120` | 0 | 0 | — | yes | no_svg_animation_tag |
+| `docs/assets/sections/tile-chains.svg` | PASS | `0 0 120 120` | 0 | 0 | — | yes | no_svg_animation_tag |
+| `docs/assets/sections/tile-channels.svg` | PASS | `0 0 120 120` | 0 | 0 | — | yes | no_svg_animation_tag |
+| `docs/assets/sections/tile-contract.svg` | PASS | `0 0 120 120` | 0 | 0 | — | yes | no_svg_animation_tag |
+| `docs/assets/sections/tile-daat.svg` | PASS | `0 0 120 120` | 0 | 0 | — | yes | no_svg_animation_tag |
+| `docs/assets/sections/tile-eco.svg` | PASS | `0 0 120 120` | 0 | 0 | — | yes | no_svg_animation_tag |
+| `docs/assets/sections/tile-ecosystem.svg` | PASS | `0 0 120 120` | 0 | 0 | — | yes | no_svg_animation_tag |
+| `docs/assets/sections/tile-engine.svg` | PASS | `0 0 120 120` | 0 | 0 | — | yes | no_svg_animation_tag |
+| `docs/assets/sections/tile-facts.svg` | PASS | `0 0 120 120` | 0 | 0 | — | yes | no_svg_animation_tag |
+| `docs/assets/sections/tile-fashion.svg` | PASS | `0 0 120 120` | 0 | 0 | — | yes | no_svg_animation_tag |
+| `docs/assets/sections/tile-fbhfs.svg` | PASS | `0 0 120 120` | 0 | 0 | — | yes | no_svg_animation_tag |
+| `docs/assets/sections/tile-five.svg` | PASS | `0 0 120 120` | 0 | 0 | — | yes | no_svg_animation_tag |
+| `docs/assets/sections/tile-funding.svg` | PASS | `0 0 120 120` | 0 | 0 | — | yes | no_svg_animation_tag |
+| `docs/assets/sections/tile-glance.svg` | PASS | `0 0 120 120` | 0 | 0 | — | yes | no_svg_animation_tag |
+| `docs/assets/sections/tile-goods.svg` | PASS | `0 0 120 120` | 0 | 0 | — | yes | no_svg_animation_tag |
+| `docs/assets/sections/tile-graph.svg` | PASS | `0 0 120 120` | 0 | 0 | — | yes | no_svg_animation_tag |
+| `docs/assets/sections/tile-history.svg` | PASS | `0 0 120 120` | 0 | 0 | — | yes | no_svg_animation_tag |
+| `docs/assets/sections/tile-inspira.svg` | PASS | `0 0 120 120` | 0 | 0 | — | yes | no_svg_animation_tag |
+| `docs/assets/sections/tile-journal.svg` | PASS | `0 0 120 120` | 0 | 0 | — | yes | no_svg_animation_tag |
+| `docs/assets/sections/tile-layer.svg` | PASS | `0 0 120 120` | 0 | 0 | — | yes | no_svg_animation_tag |
+| `docs/assets/sections/tile-legal.svg` | PASS | `0 0 120 120` | 0 | 0 | — | yes | no_svg_animation_tag |
+| `docs/assets/sections/tile-lines.svg` | PASS | `0 0 120 120` | 0 | 0 | — | yes | no_svg_animation_tag |
+| `docs/assets/sections/tile-list.svg` | PASS | `0 0 120 120` | 0 | 0 | — | yes | no_svg_animation_tag |
+| `docs/assets/sections/tile-market.svg` | PASS | `0 0 120 120` | 0 | 0 | — | yes | no_svg_animation_tag |
+| `docs/assets/sections/tile-media.svg` | PASS | `0 0 120 120` | 0 | 0 | — | yes | no_svg_animation_tag |
+| `docs/assets/sections/tile-outreach.svg` | PASS | `0 0 120 120` | 0 | 0 | — | yes | no_svg_animation_tag |
+| `docs/assets/sections/tile-p-art.svg` | PASS | `0 0 120 120` | 0 | 0 | — | yes | no_svg_animation_tag |
+| `docs/assets/sections/tile-p-dance.svg` | PASS | `0 0 120 120` | 0 | 0 | — | yes | no_svg_animation_tag |
+| `docs/assets/sections/tile-p-drift.svg` | PASS | `0 0 120 120` | 0 | 0 | — | yes | no_svg_animation_tag |
+| `docs/assets/sections/tile-p-food.svg` | PASS | `0 0 120 120` | 0 | 0 | — | yes | no_svg_animation_tag |
+| `docs/assets/sections/tile-papers.svg` | PASS | `0 0 120 120` | 0 | 0 | — | yes | no_svg_animation_tag |
+| `docs/assets/sections/tile-rip.svg` | PASS | `0 0 120 120` | 0 | 0 | — | yes | no_svg_animation_tag |
+| `docs/assets/sections/tile-roadmap.svg` | PASS | `0 0 120 120` | 0 | 0 | — | yes | no_svg_animation_tag |
+| `docs/assets/sections/tile-roles.svg` | PASS | `0 0 120 120` | 0 | 0 | — | yes | no_svg_animation_tag |
+| `docs/assets/sections/tile-school.svg` | PASS | `0 0 120 120` | 0 | 0 | — | yes | no_svg_animation_tag |
+| `docs/assets/sections/tile-science.svg` | PASS | `0 0 120 120` | 0 | 0 | — | yes | no_svg_animation_tag |
+| `docs/assets/sections/tile-sells.svg` | PASS | `0 0 120 120` | 0 | 0 | — | yes | no_svg_animation_tag |
+| `docs/assets/sections/tile-status.svg` | PASS | `0 0 120 120` | 0 | 0 | — | yes | no_svg_animation_tag |
+| `docs/assets/sections/tile-targets.svg` | PASS | `0 0 120 120` | 0 | 0 | — | yes | no_svg_animation_tag |
+| `docs/assets/sections/tile-team.svg` | PASS | `0 0 120 120` | 0 | 0 | — | yes | no_svg_animation_tag |
+| `docs/assets/sections/tile-terms.svg` | PASS | `0 0 120 120` | 0 | 0 | — | yes | no_svg_animation_tag |
+| `docs/assets/sections/tile-track.svg` | PASS | `0 0 120 120` | 0 | 0 | — | yes | no_svg_animation_tag |
+| `docs/assets/sections/tile-uap.svg` | PASS | `0 0 120 120` | 0 | 0 | — | yes | no_svg_animation_tag |
+| `docs/assets/sections/tile-valuation.svg` | PASS | `0 0 120 120` | 0 | 0 | — | yes | no_svg_animation_tag |
+| `docs/assets/sections/tile-wheel.svg` | PASS | `0 0 120 120` | 0 | 0 | — | yes | no_svg_animation_tag |
+| `docs/assets/sections/tile-where.svg` | PASS | `0 0 120 120` | 0 | 0 | — | yes | no_svg_animation_tag |
