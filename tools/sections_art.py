@@ -171,18 +171,21 @@ def sc_tech(c):
     arm = "<path d='M340 176L322 146' stroke='#fcd9bd' stroke-width='8' stroke-linecap='round'/>"
     return "<rect x='-400' y='222' width='1000' height='30' fill='#121e34'/>" + ln + dots + doc + arm + person(352, 223, "#38bdf8", 1.12)
 def sc_earn(c):
-    """Today's study, four counters (two open), and the next study that their income is meant to pay for: dotted, because that is a plan."""
-    def flask(x, y, k, on):
-        a = "fill='#121e34' stroke='#34d399' stroke-width='4'" if on else "fill='none' stroke='#a5b4ce' stroke-width='3.400' stroke-dasharray='1 7' stroke-linecap='round'"
-        liq = "<path d='M-26-34h52l15 24q3 7-6 7H-35q-9 0-6-7z' fill='#0f7a5c'/><circle cx='-10' cy='-16' r='5' fill='#6ee7b7'/><circle cx='12' cy='-24' r='4' fill='#6ee7b7'/>" if on else ""
-        return f"<g transform='translate({x} {y}) scale({k})'><path d='M-13-92v36L-44-12q-6 12 7 12h74q13 0 7-12L13-56v-36M-20-92h40' {a} stroke-linejoin='round'/>{liq}</g>"
+    """Who pays for what: a buyer, four kinds of deal (two open, two dotted; the third splits the price with an outside author), and the next study that income is meant to pay for: dotted, because that is a plan."""
+    st = lambda d, col, w=3, dash="": f"<path d='{d}' fill='none' stroke='{col}' stroke-width='{w}' stroke-linecap='round' stroke-linejoin='round'{dash}/>"
+    dot = " stroke-dasharray='1 6.500'"
     coin = lambda x, y, on=1: f"<circle cx='{x}' cy='{y}' r='10' " + (f"fill='{c}' stroke='#fff3b0' stroke-width='2'/>" if on else f"fill='none' stroke='{c}' stroke-width='2.600' stroke-dasharray='1 5.300' stroke-linecap='round'/>")
-    g = "<rect x='-400' y='226' width='1000' height='30' fill='#121e34'/>" + flask(48, 224, .92, 1) + "<path d='M48 126Q50 90 92 86M82 77l11 9-10 10' fill='none' stroke='#34d399' stroke-width='3.400' stroke-linecap='round' stroke-linejoin='round'/>"
-    g += "<path d='M112 226V56h156v170z' fill='#18284a'/><path d='M100 60l14-38h152l14 38z' fill='#4c3fa8'/><path d='M145 60l6-38M190 60V22M235 60l-6-38' stroke='#6d5bd6' stroke-width='4'/>"
+    def flask(x, y, k):
+        return f"<g transform='translate({x} {y}) scale({k})'><path d='M-13-92v36L-44-12q-6 12 7 12h74q13 0 7-12L13-56v-36M-20-92h40' fill='none' stroke='#a5b4ce' stroke-width='3.400' stroke-dasharray='1 7' stroke-linecap='round' stroke-linejoin='round'/></g>"
+    g = "<rect x='-400' y='226' width='1000' height='30' fill='#121e34'/>" + person(34, 227, "#38bdf8", 1.12)
+    g += st("M58 150Q78 104 104 100M94 91l11 9-11 9", c, 3.4) + coin(72, 118) + st("M58 184Q80 186 104 180M95 170l10 10-11 8", c, 3, dot)
     for x, y, ic, col, on in ((152, 100, "cap", "#34d399", 1), (228, 100, "code", "#38bdf8", 1), (152, 178, "brush", "#a5b4ce", 0), (228, 178, "key", "#a5b4ce", 0)):
         g += f"<rect x='{x-30}' y='{y-30}' width='60' height='60' rx='7' " + ("fill='#fde68a' stroke='#fff7d6' stroke-width='2.500'/>" + li(ic, x, y - 4, 38, "#18284a", 3.4) + f"<path d='M{x-30} {y+30}h60' stroke='{col}' stroke-width='8' stroke-linecap='round'/>" if on else f"fill='#121e34' stroke='{col}' stroke-width='2.600' stroke-dasharray='1 6' stroke-linecap='round'/>" + li(ic, x, y, 34, "#a5b4ce", 2.4))
-    for x, y, on in ((284, 88, 0), (308, 78, 0), (332, 84, 0), (348, 104, 0)): g += coin(x, y, on)
-    return g + flask(348, 224, .92, 0) + li("question", 348, 196, 34, "#fff", 2.8)
+    g += st("M124 218h40", "#f472b6", 5, " stroke-dasharray='1 8'") + st("M174 218h8", c, 5, " stroke-dasharray='1 8'")
+    for x, y in ((276, 104), (298, 88), (322, 86)): g += coin(x, y, 0)
+    g += st("M336 96q10 6 12 22M340 112l9 8 6-11", c, 3, dot)
+    return g + flask(348, 224, .92) + li("question", 348, 196, 34, "#fff", 2.8)
+
 def sc_partners(c):
     pl = lambda a, b: "".join(f"<path d='M{x} 150v-20' stroke='#a5b4ce' stroke-width='2.500'/>" for x in range(a, b, 18))
     return ("<path d='M-400 236V176H70q14 26 6 80zM500 260V176H336q-14 26-6 84z' fill='#241c5c'/><path d='M60 232h290v30H60z' fill='#0e3a66'/>" + house_dome(-28, 176, .8) + city(372, 460, 176, 24, 70, 4, "#121e34")

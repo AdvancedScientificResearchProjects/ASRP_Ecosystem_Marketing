@@ -84,7 +84,7 @@ Step-by-step:
 
 <img align="left" width="64" src="../docs/assets/sections/in-globe-repos.svg" alt=""> **`person · external`** · 11<br>*What it is:* Contacts at NSWC IHD, Stanford (2), NIH/NCI and Cortical Labs, shown by role (private individuals are not named)<br clear="left">
 
-<img align="left" width="64" src="../docs/assets/sections/in-person-repos-92.svg" alt=""> **`person · team`** · 10<br>*What it is:* People of the project and co-authors of its papers. The team today is three: Banchenko, Ovseannicova, Kapustin. Co-authors: Bilovodenko, Savelev, Sepehri, Grivtsova<br clear="left">
+<img align="left" width="64" src="../docs/assets/sections/in-person-repos-92.svg" alt=""> **`person · team`** · 10<br>*What it is:* Participants and co-authors as of Q2 2026. On 30 December 2026 the team is three: Banchenko, Ovseannicova, Kapustin. Co-authors of papers: Bilovodenko, Savelev, Sepehri, Grivtsova. Team members of that time: Zmiienko, Kryliuk, Gromyko<br clear="left">
 
 <img align="left" width="64" src="../docs/assets/sections/in-seal-repos-116.svg" alt=""> **`patent`** · 9<br>*What it is:* 6 KZ national applications listed in the ASRP Research Hub (none granted; the 7th, PCT/KZ2026/000010, deemed withdrawn, has no node) + GMS and Banchenko-Technology entries + 1 of the 3 US copyright registrations (works, not patents)<br clear="left">
 

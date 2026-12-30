@@ -25,9 +25,9 @@
 
 ## What problem it solves
 
-You cannot order your heart to beat more calmly, but you can slow your breathing. That is why breathing is part of many practices. The lucid dream method has it too, but there it is a different technique. The difficulty is that a person feels their own breathing poorly. They think they are breathing with the belly, while in fact the chest is working.
+Breathing is one of the few physiological processes a person controls voluntarily, which is why it is part of many practices. The lucid dream method has it too, but there it is a different technique. The difficulty is that people judge their own breathing imprecisely: a person may believe they breathe with the abdomen while the chest is working.
 
-Inspira-X shows this on a screen. One belt goes on the chest, the other on the belly, and the person sees two lines: how the rib cage moves and how the belly moves. The feeling "I think it is working" is replaced by a picture that lets a person correct themselves at once. This approach is called biofeedback. The full name of the device is long: Intelligent Neural Specialized Programmatic Instrument for Respiratory Analysis — eXtended Functionality.
+The Inspira-X screen shows two curves at once: one belt goes on the chest, the other on the abdomen. During an exercise they let a person compare the movements of the chest and the abdomen and correct the breathing. This is how biofeedback works in the trainer. The full name of the device: Intelligent Neural Specialized Programmatic Instrument for Respiratory Analysis — eXtended Functionality.
 
 ## What the first trial showed
 

@@ -84,7 +84,7 @@ python3 -m http.server 8765
 
 <img align="left" width="64" src="../docs/assets/sections/in-globe-repos.svg" alt=""> **`person · external`** · 11<br>*Что это:* Контакты в NSWC IHD, Стэнфорде (2), NIH/NCI и Cortical Labs — по ролям (частные лица не называются)<br clear="left">
 
-<img align="left" width="64" src="../docs/assets/sections/in-person-repos-92.svg" alt=""> **`person · team`** · 10<br>*Что это:* Люди проекта и соавторы его статей. Сейчас в команде трое: Banchenko, Ovseannicova, Kapustin. Соавторы: Bilovodenko, Savelev, Sepehri, Grivtsova<br clear="left">
+<img align="left" width="64" src="../docs/assets/sections/in-person-repos-92.svg" alt=""> **`person · team`** · 10<br>*Что это:* Участники и соавторы на Q2 2026. На 30 декабря 2026 года в команде трое: Banchenko, Ovseannicova, Kapustin. Соавторы статей: Bilovodenko, Savelev, Sepehri, Grivtsova. Участники команды того времени: Zmiienko, Kryliuk, Gromyko<br clear="left">
 
 <img align="left" width="64" src="../docs/assets/sections/in-seal-repos-116.svg" alt=""> **`patent`** · 9<br>*Что это:* 6 национальных заявок KZ из Научного хаба ASRP (ни одна не выдана; 7-я, PCT/KZ2026/000010, считается отозванной, узла нет) + записи GMS и Banchenko-Technology + 1 из 3 регистраций авторского права США (произведения, не патенты)<br clear="left">
 
