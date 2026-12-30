@@ -13,7 +13,7 @@
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-money-wheel-mobile.en.svg"><img src="assets/sections/facts-money-wheel.en.svg" width="100%" alt="In short. Buy from us: 14 courses, from $1,480 (running); Buy through us: 80% goes to the author (built); Order from us: contract engineering (running); Pay for access: this comes later (planned)"></picture>
 
-**On this page:** [The path of a sale: the money wheel](#the-path-of-a-sale-the-money-wheel) · [How to read the figure](#how-to-read-the-figure) · [The five steps of a sale](#the-five-steps-of-a-sale) · [Eight contours of the founder's model](#eight-contours-of-the-founders-model) · [Smaller loops between projects](#smaller-loops-between-projects) · [Inflows from outside](#inflows-from-outside) · [Operations and knowledge](#operations-and-knowledge) · [What is left to close the circle](#what-is-left-to-close-the-circle) · [How to say it outside ASRP](#how-to-say-it-outside-asrp) · [Where next](#where-next)
+**On this page:** [The founder's flow: six stations](#the-founders-flow-six-stations) · [The path of a sale: the money wheel](#the-path-of-a-sale-the-money-wheel) · [How to read the figure](#how-to-read-the-figure) · [The five steps of a sale](#the-five-steps-of-a-sale) · [Eight contours of the founder's model](#eight-contours-of-the-founders-model) · [Smaller loops between projects](#smaller-loops-between-projects) · [Inflows from outside](#inflows-from-outside) · [Operations and knowledge](#operations-and-knowledge) · [What is left to close the circle](#what-is-left-to-close-the-circle) · [How to say it outside ASRP](#how-to-say-it-outside-asrp) · [Where next](#where-next)
 
 <!-- section-nav:end -->
 
@@ -35,6 +35,20 @@ Four ways to earn: Bought from us (a course or a thing): school courses (running
 ASRP earns in four ways: people buy from us, buy through us, order from us and, later, pay for access. The first two are meant to pass through one shared payment; that path is the money wheel below. Orders, gifts and grants come from outside it. Research produces a publication, the publication brings a reader, the reader opens one account and buys a course, a product or access, the payment goes through the ecosystem payment, and the platform's share is meant to return to research. This page shows the ways to earn, the path of a sale, the eight contours of the founder's model, and the stage of each part: running, built, in development or planned.
 
 For example, if an author's course sells for USD 3,740, USD 2,992 goes to the author and USD 748 to the platform. The same rule applies to art and to paid reading by other authors. ASRP's own courses are not split this way.
+
+## The founder's flow: six stations
+
+The founder described how money appears in ASRP as one flow. A study comes out in the journal. The media tells about it in plain words. The reader comes to study at the school. A graduate of the school becomes an operator who checks a crystal before it is sold. Goods are sold in the shop, and the payment goes through the ecosystem payment. The platform's share is meant to return to the next study.
+
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/27-founder-flow-mobile.en.svg"><img src="assets/diagrams/27-founder-flow.en.svg" width="100%" alt="The founder's flow: from a study to the shop and back"></picture>
+
+<details><summary>Figure description</summary>
+
+One road with six stations; it starts at the observatory 'ASRP study' (works) and comes back to it. 1. ASRP.science journal publishes our studies, 3 articles with DOI (works); paid publications by other authors (planned): money is planned here. 2. ASRP.media: retelling the study in plain words is still ahead (planned); a banner leads to a product, the outlet gets a share of the sale (in development): money here is in development. 3. Arcanum12th school: readers come to learn, 14 courses on sale, from 1,480 to 9,990 dollars (works). This is the only station where money comes in today: the coin is full only here, at the other stations it is empty. 4. Certified operator: a school graduate checks every crystal before sale and gets a share (planned). 5. Shop: DAAT crystal, fundraiser on 12 January 2027; Tarot study cards, June 2027; chocolate for sleep, no date (all in development): money here is in development. 6. Ecosystem payment: 80% to the author or seller, 20% to the platform (built). Links in order: study to journal (works), journal to ASRP.media (planned), ASRP.media to school (works), school to operator (planned), operator to shop (planned), shop to payment (in development). A dotted arrow leads from the payment back to the study: the platform's share is meant for the next study (planned). Side branch: the Tarot course, then study cards in the shop (in development). Lights move only along links that work.
+
+</details>
+
+Today money comes in at one place of this flow: at the school, for courses. According to the owner, courses have already been paid for through the ecosystem payment; this is not verified. The other stations are partly built or still planned, and the picture shows this by the stage of each link. All sources and inflows are gathered below, in the money wheel.
 
 ## The path of a sale: the money wheel
 
