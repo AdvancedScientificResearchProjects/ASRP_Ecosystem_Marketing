@@ -423,6 +423,458 @@
     ]
    }
   },
+  "research": {
+   "RESEARCH_AND_IP": {
+    "icon": "~seal",
+    "scene": "springs",
+    "stage": null,
+    "next": "whitepaper/README",
+    "ru": {
+     "head": ["Два родника", "питают одну школу."],
+     "sub": "Сны и гиперболическое поле",
+     "desc": "Гора и два родника: под знаком луны и под знаком изогнутого пространства. Каждый ручей проходит мимо статьи и впадает в озеро, где на острове стоит школа.",
+     "reason": "Вы узнали, что изучает ASRP и какие заявки подала. Дальше: сами статьи."
+    },
+    "en": {
+     "head": ["Two springs", "feed one school."],
+     "sub": "Dreams and the hyperbolic field",
+     "desc": "A mountain with two springs, one under the sign of the moon, one under the sign of curved space. Each stream passes a paper and flows into a lake with a school on its island.",
+     "reason": "You know what ASRP studies and which applications it has filed. Next: the papers themselves."
+    },
+    "facts": [
+     {
+      "icon": "page",
+      "stage": null,
+      "ru": ["11 публикаций", "и отчётов", "11 публикаций и отчётов"],
+      "en": ["11 publications", "and reports", "11 publications and reports"]
+     },
+     {
+      "icon": "moon",
+      "stage": null,
+      "ru": ["366 снов", "в исследовании 2024 года", "учтено 366 снов"],
+      "en": ["366 dreams", "in the 2024 study", "counts 366 dreams"]
+     },
+     {
+      "icon": "seal",
+      "stage": null,
+      "ru": ["7 заявок", "поданы, 6 семейств", "Семь патентных заявок в шести семействах"],
+      "en": ["7 applications", "filed, 6 families", "Seven patent applications in six families"]
+     },
+     {
+      "icon": "pencil",
+      "stage": null,
+      "ru": ["3 регистрации", "авторских прав в США", "3 регистрации (произведения, не патенты)"],
+      "en": ["3 US copyrights", "registered", "3 registrations (works, not patents)"]
+     }
+    ]
+   },
+   "whitepaper/README": {
+    "icon": "~page",
+    "scene": "planes",
+    "stage": null,
+    "next": "PRODUCT_FBHFS",
+    "ru": {
+     "head": ["Сны, рынок, прогнозы:", "восемь работ."],
+     "sub": "Авторы, версии и ссылки",
+     "desc": "Со стопки бумаги взлетают пять бумажных самолётиков. Над ними знаки тем: луна, монета, сеть, волна и звезда.",
+     "reason": "Вы увидели, что уже опубликовано. Дальше: одна из самых смелых гипотез."
+    },
+    "en": {
+     "head": ["Dreams, a market, forecasts:", "eight works."],
+     "sub": "Authors, versions and links",
+     "desc": "Five paper planes take off from a sheet of paper. Above them are the signs of their subjects: a moon, a coin, a network, a wave and a star.",
+     "reason": "You have seen what is published. Next: one of the boldest hypotheses."
+    },
+    "facts": [
+     {
+      "icon": "page",
+      "stage": null,
+      "ru": ["8 работ", "на ResearchGate", "(8 работ)"],
+      "en": ["8 works", "on ResearchGate", "(8 works)"]
+     },
+     {
+      "icon": "shelf",
+      "stage": null,
+      "ru": ["11 публикаций", "в Научном хабе", "11 публикаций и отчётов"],
+      "en": ["11 publications", "in the Research Hub", "11 publications and reports"]
+     },
+     {
+      "icon": "link",
+      "stage": null,
+      "ru": ["10 с DOI", "можно сослаться", "(10 с DOI"],
+      "en": ["10 with a DOI", "ready to cite", "(10 with a DOI"]
+     },
+     {
+      "icon": "graph",
+      "stage": null,
+      "ru": ["GMS и GFS", "статья, январь 2025", "*Journal of Investment Banking and Finance*, январь 2025"],
+      "en": ["GMS and GFS", "article, January 2025", "*Journal of Investment Banking and Finance*, January 2025"]
+     }
+    ]
+   },
+   "PRODUCT_FBHFS": {
+    "icon": "fbhfs",
+    "scene": "saddle",
+    "stage": "plan",
+    "next": "PRODUCT_BIOPHOTONIC",
+    "ru": {
+     "head": ["А если расстояние", "устроено иначе?"],
+     "sub": "Гипотеза и как её проверить",
+     "desc": "Сетка в форме седла: так выглядит гиперболическая поверхность. Рядом два одинаковых прибора, А и Б. Один из них макет: сравнение показало бы, есть ли разница.",
+     "reason": "Вы увидели гипотезу о поле. Дальше: вопрос о свете, который излучает живая ткань."
+    },
+    "en": {
+     "head": ["What if distance", "works another way?"],
+     "sub": "A hypothesis and how to test it",
+     "desc": "A net in the shape of a saddle: this is what a hyperbolic surface looks like. Beside it are two identical devices, A and B. One of them is a dummy: comparing them would show whether there is a difference.",
+     "reason": "You have seen the hypothesis about a field. Next: a question about the light of living tissue."
+    },
+    "facts": [
+     {
+      "icon": "gear",
+      "stage": "plan",
+      "ru": ["7 частей", "в системе", "В системе семь частей"],
+      "en": ["7 parts", "in the system", "The system has seven parts"]
+     },
+     {
+      "icon": "flask",
+      "stage": null,
+      "ru": ["990 снимков", "дрожжи, 2026 год", "990 снимков"],
+      "en": ["990 images", "yeast, 2026", "990 images"]
+     },
+     {
+      "icon": "drop",
+      "stage": null,
+      "ru": ["101 фотография", "плазма крови, 2026", "101 фотография"],
+      "en": ["101 photographs", "blood plasma, 2026", "101 photographs"]
+     },
+     {
+      "icon": "seal",
+      "stage": null,
+      "ru": ["Заявка подана", "8 ноября 2025", "подана в Казпатент 8 ноября 2025 года"],
+      "en": ["Application filed", "8 November 2025", "was filed with Kazpatent on 8 November 2025"]
+     }
+    ],
+    "strip": {
+     "ru": "Четыре шага проверки",
+     "en": "Four steps of the test",
+     "items": [
+      [
+       "wave",
+       null,
+       ["1. Измерить", "сам излучатель"],
+       ["1. Measure", "the emitter itself"]
+      ],
+      [
+       "box",
+       null,
+       ["2. Сравнить", "с макетом без поля"],
+       ["2. Compare", "with a dummy"]
+      ],
+      [
+       "key",
+       null,
+       ["3. Закодировать", "образцы"],
+       ["3. Code", "the samples"]
+      ],
+      [
+       "rings",
+       null,
+       ["4. Повторить", "в другой лаборатории"],
+       ["4. Repeat", "in another laboratory"]
+      ]
+     ]
+    }
+   },
+   "PRODUCT_BIOPHOTONIC": {
+    "icon": "biophotonic",
+    "scene": "photons",
+    "stage": "plan",
+    "next": "PRODUCT_UAP_STUDY",
+    "ru": {
+     "head": ["Живое светится.", "О чём этот свет?"],
+     "sub": "Вопрос, на который нужен опыт",
+     "desc": "Тёмная комната. Из области глаза по одной летят искры света, проходят через фильтр, и прибор их считает. Таким мог бы быть первый опыт.",
+     "reason": "Вы увидели, как можно проверить идею о свете. Дальше: как изучают предмет, о котором спорят."
+    },
+    "en": {
+     "head": ["Living things glow.", "What does it say?"],
+     "sub": "A question that needs a test",
+     "desc": "A dark room. Sparks of light leave the area of the eye one by one, pass a filter, and an instrument counts them. A first test could look like this.",
+     "reason": "You have seen how an idea about light can be tested. Next: how a disputed object is studied."
+    },
+    "facts": [
+     {
+      "icon": "eye",
+      "stage": "plan",
+      "ru": ["Без касания", "система не светит сама", "ни к чему не прикасается и ничем не светит"],
+      "en": ["No contact", "it shines nothing", "would touch nothing and shine nothing"]
+     },
+     {
+      "icon": "box",
+      "stage": "plan",
+      "ru": ["3 варианта", "очки, шлем, установка", "В заявке описаны три варианта"],
+      "en": ["3 forms", "glasses, headset, unit", "The application describes three forms"]
+     },
+     {
+      "icon": "chart",
+      "stage": "plan",
+      "ru": ["До 8 каналов", "в лаборатории", "до восьми каналов"],
+      "en": ["Up to 8 channels", "in the laboratory", "up to eight channels"]
+     },
+     {
+      "icon": "seal",
+      "stage": null,
+      "ru": ["Заявка подана", "8 ноября 2025", "подана в Казпатент 8 ноября 2025 года"],
+      "en": ["Application filed", "8 November 2025", "was filed with Kazpatent on 8 November 2025"]
+     }
+    ],
+    "strip": {
+     "ru": "Как мог бы пройти первый опыт",
+     "en": "How a first test could run",
+     "items": [
+      [
+       "moon",
+       null,
+       ["Тёмная комната", "без лишнего света"],
+       ["A dark room", "no other light"]
+      ],
+      [
+       "star",
+       null,
+       ["Счётчик", "считает фотоны"],
+       ["A counter", "counts photons"]
+      ],
+      [
+       "wave",
+       null,
+       ["ЭЭГ", "в тот же момент"],
+       ["An EEG", "at the same moment"]
+      ],
+      [
+       "eye",
+       null,
+       ["Сравнение", "с искусственным глазом"],
+       ["Comparison", "with an artificial eye"]
+      ]
+     ]
+    }
+   },
+   "PRODUCT_UAP_STUDY": {
+    "icon": "uap",
+    "scene": "fossil",
+    "stage": "works",
+    "next": "PRODUCT_ECOMONITOR",
+    "ru": {
+     "head": ["Сначала измерить,", "потом объяснять."],
+     "sub": "Открытое исследование UAP",
+     "desc": "Верстак, на нём спиральная окаменелость под лупой, рядом штангенциркуль и ярлык с вопросом: происхождение изучаемого объекта не установлено.",
+     "reason": "Вы увидели, как проверяют необычное. Дальше: карта, на которую соберут обычные наблюдения."
+    },
+    "en": {
+     "head": ["Measure first,", "explain later."],
+     "sub": "The open UAP study",
+     "desc": "A workbench with a spiral fossil under a magnifier, a caliper and a label with a question mark: the origin of the object under study is not established.",
+     "reason": "You have seen how the unusual is checked. Next: a map meant to collect ordinary observations."
+    },
+    "facts": [
+     {
+      "icon": "shelf",
+      "stage": "works",
+      "ru": ["11 направлений", "в одном хабе", "Хаб из 11 направлений"],
+      "en": ["11 tracks", "in one hub", "Hub of 11 tracks"]
+     },
+     {
+      "icon": "globe",
+      "stage": "works",
+      "ru": ["Открыто всем", "публичный хаб", "публичный хаб, который может прочитать каждый"],
+      "en": ["Open to all", "a public hub", "a public hub"]
+     },
+     {
+      "icon": "rings",
+      "stage": null,
+      "ru": ["Эксперимент", "групповая сессия", "одна групповая сессия восприятия"],
+      "en": ["An experiment", "a group session", "one group session of perception"]
+     },
+     {
+      "icon": "cap",
+      "stage": "dev",
+      "ru": ["Курс", "для инженеров", "Курс «Реверс-инжиниринг UAP»"],
+      "en": ["A course", "for engineers", "UAP Reverse Engineering course"]
+     }
+    ]
+   },
+   "PRODUCT_ECOMONITOR": {
+    "icon": "eco",
+    "scene": "border",
+    "stage": "dev",
+    "next": "door:media",
+    "ru": {
+     "head": ["Дым не знает", "границ."],
+     "sub": "Одна карта для всех сведений",
+     "desc": "Дым и река пересекают границу. По замыслу спутник, прибор и телефон жителя отправят свои сведения на одну карту.",
+     "reason": "Вы прошли все страницы этой двери. Дальше: кто рассказывает об исследованиях."
+    },
+    "en": {
+     "head": ["Smoke knows", "no borders."],
+     "sub": "One map for every record",
+     "desc": "Smoke and a river cross a border. By design, a satellite, an instrument and a resident's phone will send their records to one map.",
+     "reason": "You have read every page behind this door. Next: who tells the world about the studies."
+    },
+    "facts": [
+     {
+      "icon": "map",
+      "stage": "works",
+      "ru": ["Демоверсия", "в браузере", "Демоверсия в браузере"],
+      "en": ["A demo", "in the browser", "Demo in the browser"]
+     },
+     {
+      "icon": "code",
+      "stage": "dev",
+      "ru": ["Новая версия", "на технике ASRP", "Новая версия на той же технической основе"],
+      "en": ["A new version", "on ASRP's own base", "New version on the same technical base"]
+     },
+     {
+      "icon": "wave",
+      "stage": null,
+      "ru": ["Открытые данные", "воздух и погода", "Открытые данные о воздухе, погоде и землетрясениях"],
+      "en": ["Open data", "air and weather", "Open data on air, weather and earthquakes"]
+     },
+     {
+      "icon": "globe",
+      "stage": "plan",
+      "ru": ["Открытая карта", "первый шаг", "Первый шаг — открытая карта"],
+      "en": ["An open map", "the first step", "The first step is an open map"]
+     }
+    ]
+   }
+  },
+  "school": {
+   "SCHOOL": {
+    "icon": "education",
+    "scene": "backpack",
+    "stage": "works",
+    "next": "ROLES",
+    "ru": {
+     "head": ["Пятнадцать курсов", "в одном рюкзаке."],
+     "sub": "От микросхем до снов",
+     "desc": "Раскрытый школьный рюкзак. Из него выглядывают карта Таро, микросхема, луна и гантель: инженерия, практика, сны и тело.",
+     "reason": "Вы увидели, чему здесь учат. Дальше: кем можно стать."
+    },
+    "en": {
+     "head": ["Fifteen courses", "in one backpack."],
+     "sub": "From microchips to dreams",
+     "desc": "An open school backpack. A Tarot card, a microchip, a moon and a dumbbell look out of it: engineering, practice, dreams and the body.",
+     "reason": "You have seen what to learn. Next: who you can become."
+    },
+    "facts": [
+     {
+      "icon": "cap",
+      "stage": "works",
+      "ru": ["14 курсов", "в продаже", "из них 14 продаются"],
+      "en": ["14 courses", "on sale", "14 of them on sale"]
+     },
+     {
+      "icon": "medal",
+      "stage": "works",
+      "ru": ["Диплом", "и аккредитация", "ASRP аккредитует его и выдаёт диплом"],
+      "en": ["A diploma", "and accreditation", "ASRP accredits them and issues a diploma"]
+     },
+     {
+      "icon": "coin",
+      "stage": null,
+      "ru": ["80 %", "автору курса", "80 % автору, 20 % платформе"],
+      "en": ["80%", "to the author", "80%"]
+     },
+     {
+      "icon": "page",
+      "stage": "works",
+      "ru": ["68 текстов", "читать бесплатно", "лежат 68 текстов"],
+      "en": ["68 texts", "free to read", "holds 68 texts"]
+     }
+    ],
+    "strip": {
+     "ru": "Пять ступеней инженерной лестницы",
+     "en": "Five steps of the engineering ladder",
+     "items": [
+      [
+       "box",
+       null,
+       ["1. Схемы", "микроэлектроника"],
+       ["1. Circuits", "microelectronics"]
+      ],
+      [
+       "code",
+       null,
+       ["2. Устройства", "встроенные системы"],
+       ["2. Devices", "embedded systems"]
+      ],
+      [
+       "clock",
+       null,
+       ["3. RTOS", "реальное время"],
+       ["3. RTOS", "real time"]
+      ],
+      [
+       "wave",
+       null,
+       ["4. Протоколы", "и телеметрия"],
+       ["4. Protocols", "and telemetry"]
+      ],
+      [
+       "gear",
+       null,
+       ["5. Роботы", "или безопасность"],
+       ["5. Robots", "or security"]
+      ]
+     ]
+    }
+   },
+   "ROLES": {
+    "icon": "~key",
+    "scene": "hats",
+    "stage": null,
+    "next": "door:gms",
+    "ru": {
+     "head": ["Примерьте роль", "по себе."],
+     "sub": "16 ролей, одна из них ваша",
+     "desc": "Вешалка и зеркало. На крючках берет, каска, шапочка выпускника и шляпа журналиста, а последний крючок ждёт вас.",
+     "reason": "Вы нашли свою роль. Дальше: что можно сделать со сном, который вы запомнили."
+    },
+    "en": {
+     "head": ["Try on a role", "that suits you."],
+     "sub": "16 roles, one of them yours",
+     "desc": "A coat rack and a mirror. On the hooks are a beret, a helmet, a graduate's cap and a journalist's hat, and the last hook is waiting for you.",
+     "reason": "You have found your role. Next: what can be done with a dream you remember."
+    },
+    "facts": [
+     {
+      "icon": "pencil",
+      "stage": "works",
+      "ru": ["Автор", "80 % с продажи", "С продажи 80 % ваши"],
+      "en": ["Author", "80% of each sale", "From a sale, 80% is yours"]
+     },
+     {
+      "icon": "cap",
+      "stage": "works",
+      "ru": ["Студент", "курс и диплом", "После курса школа аккредитует вас и выдаёт диплом"],
+      "en": ["Student", "a course, a diploma", "After a course the school accredits you and issues a diploma"]
+     },
+     {
+      "icon": "moon",
+      "stage": "works",
+      "ru": ["Сновидец", "дневник в боте", "Записываете сны в дневник в боте школы"],
+      "en": ["Dreamer", "a diary in the bot", "Write your dreams into the diary in the school bot"]
+     },
+     {
+      "icon": "question",
+      "stage": "works",
+      "ru": ["Журналист", "1 274 факта", "В памяти компании 1 274 факта"],
+      "en": ["Journalist", "1,274 facts", "The company memory holds 1,274 facts"]
+     }
+    ]
+   }
+  },
   "gms": {
    "PRODUCT_GMS": {
     "icon": "gms",

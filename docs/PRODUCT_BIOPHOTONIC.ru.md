@@ -2,20 +2,24 @@
 
 [Экосистема ASRP](../README.ru.md) → [Исследования и патенты](sections/RESEARCH.ru.md) → **Биофотонная нейродиагностическая система**
 
+# Экосистема ASRP — Биофотонная нейродиагностическая система
+
 <!-- section-nav:start -->
-В этом разделе: [Исследования и патентные заявки](RESEARCH_AND_IP.ru.md) · [Научные статьи](../whitepaper/README.ru.md) · [Система гиперболических полей](PRODUCT_FBHFS.ru.md) · **Биофотонная система** · [Исследование UAP](PRODUCT_UAP_STUDY.ru.md) · [EcoMonitor](PRODUCT_ECOMONITOR.ru.md)
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+**Стадия:** <img src="assets/sections/stage-6.ru.svg" height="24" align="absmiddle" alt="план">
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-biophotonic-mobile.ru.svg"><img src="assets/sections/open-product-biophotonic.ru.svg" width="100%" alt="Тёмная комната. Из области глаза по одной летят искры света, проходят через фильтр, и прибор их считает. Таким мог бы быть первый опыт."></picture>
+
+*Тёмная комната. Из области глаза по одной летят искры света, проходят через фильтр, и прибор их считает. Таким мог бы быть первый опыт.*
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/facts-product-biophotonic-mobile.ru.svg"><img src="assets/sections/facts-product-biophotonic.ru.svg" width="100%" alt="Главное. Без касания: система не светит сама (план); 3 варианта: очки, шлем, установка (план); До 8 каналов: в лаборатории (план); Заявка подана: 8 ноября 2025"></picture>
+
+**На этой странице:** [Идея](#идея) · [Что известно науке](#что-известно-науке) · [Чего мы не знаем](#чего-мы-не-знаем) · [Какой опыт дал бы ответ](#какой-опыт-дал-бы-ответ) · [Как она будет зарабатывать](#как-она-будет-зарабатывать) · [Патентный статус](#патентный-статус) · [Важно](#важно) · [Сотрудничество](#сотрудничество) · [Что стоит за этим](#что-стоит-за-этим) · [Куда дальше](#куда-дальше)
 
 <!-- section-nav:end -->
 
-<div align="center">
-
-# Экосистема ASRP — Биофотонная нейродиагностическая система
-
-</div>
-
 > Стадии на этой странице даны на 30 декабря 2026 года. Система в планах: это проект, описанный в патентной заявке. Работающего устройства, измерений, цены и продаж нет.
-
----
 
 **Может ли свет глаза рассказать о ритмах мозга?**
 
@@ -33,11 +37,15 @@
 
 ## Чего мы не знаем
 
-- Мы не публиковали измерений, сделанных этой системой.
-- В заявке описана работа при обычном комнатном освещении. Это не показано, а комнатный свет несравнимо ярче сигнала.
-- Моргание, движения глаз и блики могут выглядеть как ритм. Честная проверка должна их исключить.
+<img align="left" width="64" src="assets/sections/in-chart-research.svg" alt=""> Мы не публиковали измерений, сделанных этой системой.<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-bulb-research.svg" alt=""> В заявке описана работа при обычном комнатном освещении. Это не показано, а комнатный свет несравнимо ярче сигнала.<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-eye-research.svg" alt=""> Моргание, движения глаз и блики могут выглядеть как ритм. Честная проверка должна их исключить.<br clear="left">
 
 ## Какой опыт дал бы ответ
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/strip-product-biophotonic-mobile.ru.svg"><img src="assets/sections/strip-product-biophotonic.ru.svg" width="100%" alt="Как мог бы пройти первый опыт: Тёмная комната, без лишнего света; Счётчик, считает фотоны; ЭЭГ, в тот же момент; Сравнение, с искусственным глазом"></picture>
 
 Тёмная комната, счётчик фотонов и одновременная запись ЭЭГ. Для сравнения нужны закрытая заслонка и искусственный глаз. Если ритм исчезает, когда глаз закрыт заслонкой, есть что изучать. Если остаётся, прибор видит сам себя. Это наше предложение первого шага, а не назначенный эксперимент.
 
@@ -59,20 +67,38 @@
 
 ## Что стоит за этим
 
-- **Свет человеческого тела, 2009:** [Кобаяси и коллеги, PLOS ONE](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0006256).
-- **Возможная связь с ритмом мозга, 2025:** [Кейси и коллеги](https://pmc.ncbi.nlm.nih.gov/articles/PMC11927727/).
-- **Гораздо более слабый сигнал, 2026:** [Салари и коллеги, препринт](https://arxiv.org/html/2603.26630v2).
+<img align="left" width="64" src="assets/sections/in-person-research.svg" alt=""> **Свет человеческого тела, 2009:**<br>[Кобаяси и коллеги, PLOS ONE](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0006256).<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-wave-research.svg" alt=""> **Возможная связь с ритмом мозга, 2025:**<br>[Кейси и коллеги](https://pmc.ncbi.nlm.nih.gov/articles/PMC11927727/).<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-question-research.svg" alt=""> **Гораздо более слабый сигнал, 2026:**<br>[Салари и коллеги, препринт](https://arxiv.org/html/2603.26630v2).<br clear="left">
 
 Эти работы выполнила не ASRP, и ни в одной из них эту систему не проверяли.
 
 <!-- page-nav:start -->
-<!-- generated by tools/build_nav.py from docs/data/site_map.json; do not edit by hand -->
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+## Куда дальше
+
+Вы увидели, как можно проверить идею о свете. Дальше: как изучают предмет, о котором спорят. **[Исследование UAP →](PRODUCT_UAP_STUDY.ru.md)**
+
+<a href="PRODUCT_UAP_STUDY.ru.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/go-product-uap-study-mobile.ru.svg"><img src="assets/sections/go-product-uap-study.ru.svg" width="100%" alt="Исследование UAP"></picture></a>
+
+**Ещё за этой дверью**
+
+<a href="RESEARCH_AND_IP.ru.md"><img src="assets/sections/mini-research-and-ip.ru.svg" width="148" alt="Исследования и патентные заявки"></a> <a href="../whitepaper/README.ru.md"><img src="assets/sections/mini-whitepaper-readme.ru.svg" width="148" alt="Научные статьи"></a> <a href="PRODUCT_FBHFS.ru.md"><img src="assets/sections/mini-product-fbhfs.ru.svg" width="148" alt="Система гиперболических полей"></a> <img src="assets/sections/here-product-biophotonic.ru.svg" width="148" alt="Биофотонная система (вы здесь)"> <a href="PRODUCT_UAP_STUDY.ru.md"><img src="assets/sections/mini-product-uap-study.ru.svg" width="148" alt="Исследование UAP"></a> <a href="PRODUCT_ECOMONITOR.ru.md"><img src="assets/sections/mini-product-ecomonitor.ru.svg" width="148" alt="EcoMonitor"></a>
+
+[Исследования и патентные заявки](RESEARCH_AND_IP.ru.md) · [Научные статьи](../whitepaper/README.ru.md) · [Система гиперболических полей](PRODUCT_FBHFS.ru.md) · **Биофотонная система** · [Исследование UAP](PRODUCT_UAP_STUDY.ru.md) · [EcoMonitor](PRODUCT_ECOMONITOR.ru.md)
+
+**Вернуться к двери:** [Исследования и патенты](sections/RESEARCH.ru.md)
+
+<a href="sections/RESEARCH.ru.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/gate-research-mobile.ru.svg"><img src="assets/sections/gate-research.ru.svg" width="100%" alt="Исследования и патенты"></picture></a>
+
+**Все десять дверей:** [Компания](sections/COMPANY.ru.md) · [Исследования и патенты](sections/RESEARCH.ru.md) · [Медиа](sections/MEDIA_AND_JOURNAL.ru.md) · [Школа](sections/SCHOOL.ru.md) · [Экономика сознания](sections/GMS_AND_GFS.ru.md) · [Искусство, приборы, вещи](sections/ART_AND_GOODS.ru.md) · [Как мы зарабатываем](sections/HOW_ASRP_EARNS.ru.md) · [Партнёрам и меценатам](sections/PARTNERS_AND_PATRONS.ru.md) · [Технологии и ИИ](sections/TECHNOLOGY_AND_AI.ru.md) · [Память и хабы](sections/REPOSITORIES.ru.md)
+
+[Главная страница](../README.ru.md) · [Все страницы](README.ru.md)
 
 ---
-
-[← FBHFS, система гиперболических полей](PRODUCT_FBHFS.ru.md) · [Исследования и патенты](sections/RESEARCH.ru.md) · [Открытое исследование UAP →](PRODUCT_UAP_STUDY.ru.md)
-
-[↑ Главная](../README.ru.md) · [ASRP за пять минут](ASRP_IN_FIVE_MINUTES.ru.md) · [Все страницы](README.ru.md)
 
 **Последнее обновление:** 2026-12-30 · [↑ Наверх](#экосистема-asrp--биофотонная-нейродиагностическая-система) · [EN](PRODUCT_BIOPHOTONIC.md) · [RU](PRODUCT_BIOPHOTONIC.ru.md)
 

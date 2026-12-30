@@ -2,7 +2,7 @@
   "schema": "asrp.visual_audit.v1",
   "structural_status": "PASS",
   "human_browser_review": "PASS_WITH_RENDERER_WARNING",
-  "svg_count": 1073,
+  "svg_count": 1343,
   "errors": [],
   "warnings": [
     "docs/assets/sections/facts-asrp-in-five-minutes-mobile.en.svg: font below 15px (13.020000000000001)",
@@ -19,6 +19,14 @@
     "docs/assets/sections/facts-how-projects-connect.en.svg: font below 15px (13.020000000000001)",
     "docs/assets/sections/facts-how-projects-connect.ru.svg: font below 15px (13.020000000000001)",
     "docs/assets/sections/facts-legal-entities.ru.svg: font below 15px (14.6)",
+    "docs/assets/sections/facts-page-school-mobile.en.svg: font below 15px (13.020000000000001)",
+    "docs/assets/sections/facts-page-school-mobile.ru.svg: font below 15px (13.020000000000001)",
+    "docs/assets/sections/facts-page-school.en.svg: font below 15px (13.020000000000001)",
+    "docs/assets/sections/facts-page-school.ru.svg: font below 15px (13.020000000000001)",
+    "docs/assets/sections/facts-product-biophotonic-mobile.en.svg: font below 15px (13.020000000000001)",
+    "docs/assets/sections/facts-product-biophotonic-mobile.ru.svg: font below 15px (13.020000000000001)",
+    "docs/assets/sections/facts-product-biophotonic.en.svg: font below 15px (13.020000000000001)",
+    "docs/assets/sections/facts-product-biophotonic.ru.svg: font below 15px (13.020000000000001)",
     "docs/assets/sections/facts-product-body-food-mobile.en.svg: font below 15px (13.020000000000001)",
     "docs/assets/sections/facts-product-body-food-mobile.ru.svg: font below 15px (13.020000000000001)",
     "docs/assets/sections/facts-product-body-food.en.svg: font below 15px (13.020000000000001)",
@@ -31,10 +39,18 @@
     "docs/assets/sections/facts-product-drift-mobile.ru.svg: font below 15px (13.020000000000001)",
     "docs/assets/sections/facts-product-drift.en.svg: font below 15px (13.020000000000001)",
     "docs/assets/sections/facts-product-drift.ru.svg: font below 15px (13.020000000000001)",
+    "docs/assets/sections/facts-product-ecomonitor-mobile.en.svg: font below 15px (13.020000000000001)",
+    "docs/assets/sections/facts-product-ecomonitor-mobile.ru.svg: font below 15px (13.020000000000001)",
+    "docs/assets/sections/facts-product-ecomonitor.en.svg: font below 15px (13.020000000000001)",
+    "docs/assets/sections/facts-product-ecomonitor.ru.svg: font below 15px (13.020000000000001)",
     "docs/assets/sections/facts-product-exchange-mobile.en.svg: font below 15px (13.020000000000001)",
     "docs/assets/sections/facts-product-exchange-mobile.ru.svg: font below 15px (13.020000000000001)",
     "docs/assets/sections/facts-product-exchange.en.svg: font below 15px (13.020000000000001)",
     "docs/assets/sections/facts-product-exchange.ru.svg: font below 15px (13.020000000000001)",
+    "docs/assets/sections/facts-product-fbhfs-mobile.en.svg: font below 15px (13.020000000000001)",
+    "docs/assets/sections/facts-product-fbhfs-mobile.ru.svg: font below 15px (13.020000000000001)",
+    "docs/assets/sections/facts-product-fbhfs.en.svg: font below 15px (13.020000000000001)",
+    "docs/assets/sections/facts-product-fbhfs.ru.svg: font below 15px (13.020000000000001)",
     "docs/assets/sections/facts-product-gfs-mobile.en.svg: font below 15px (13.020000000000001)",
     "docs/assets/sections/facts-product-gfs-mobile.ru.svg: font below 15px (13.020000000000001)",
     "docs/assets/sections/facts-product-gfs.en.svg: font below 15px (13.020000000000001)",
@@ -47,10 +63,19 @@
     "docs/assets/sections/facts-product-kapusta-mobile.ru.svg: font below 15px (13.020000000000001)",
     "docs/assets/sections/facts-product-kapusta.en.svg: font below 15px (13.020000000000001)",
     "docs/assets/sections/facts-product-kapusta.ru.svg: font below 15px (13.020000000000001)",
+    "docs/assets/sections/facts-product-uap-study-mobile.en.svg: font below 15px (13.020000000000001)",
+    "docs/assets/sections/facts-product-uap-study-mobile.ru.svg: font below 15px (13.020000000000001)",
+    "docs/assets/sections/facts-product-uap-study.en.svg: font below 15px (13.020000000000001)",
+    "docs/assets/sections/facts-product-uap-study.ru.svg: font below 15px (13.020000000000001)",
+    "docs/assets/sections/facts-research-and-ip.ru.svg: font below 15px (13.7)",
     "docs/assets/sections/facts-roadmap-mobile.en.svg: font below 15px (13.020000000000001)",
     "docs/assets/sections/facts-roadmap-mobile.ru.svg: font below 15px (13.020000000000001)",
     "docs/assets/sections/facts-roadmap.en.svg: font below 15px (13.020000000000001)",
     "docs/assets/sections/facts-roadmap.ru.svg: font below 15px (13.020000000000001)",
+    "docs/assets/sections/facts-roles-mobile.en.svg: font below 15px (13.020000000000001)",
+    "docs/assets/sections/facts-roles-mobile.ru.svg: font below 15px (13.020000000000001)",
+    "docs/assets/sections/facts-roles.en.svg: font below 15px (13.020000000000001)",
+    "docs/assets/sections/facts-roles.ru.svg: font below 15px (13.020000000000001)",
     "docs/assets/sections/facts-status-today-mobile.en.svg: font below 15px (13.020000000000001)",
     "docs/assets/sections/facts-status-today-mobile.ru.svg: font below 15px (13.020000000000001)",
     "docs/assets/sections/facts-status-today.en.svg: font below 15px (13.020000000000001)",
@@ -77,28 +102,42 @@
     "docs/assets/sections/here-legal-entities.ru.svg: font below 15px (11.5)",
     "docs/assets/sections/here-media.en.svg: font below 15px (11.5)",
     "docs/assets/sections/here-media.ru.svg: font below 15px (11.5)",
+    "docs/assets/sections/here-page-school.en.svg: font below 15px (11.5)",
+    "docs/assets/sections/here-page-school.ru.svg: font below 15px (11.5)",
     "docs/assets/sections/here-partners.en.svg: font below 15px (11.5)",
     "docs/assets/sections/here-partners.ru.svg: font below 15px (11.5)",
+    "docs/assets/sections/here-product-biophotonic.en.svg: font below 15px (11.5)",
+    "docs/assets/sections/here-product-biophotonic.ru.svg: font below 15px (11.5)",
     "docs/assets/sections/here-product-body-food.en.svg: font below 15px (11.5)",
     "docs/assets/sections/here-product-body-food.ru.svg: font below 15px (11.5)",
     "docs/assets/sections/here-product-dance.en.svg: font below 15px (11.5)",
     "docs/assets/sections/here-product-dance.ru.svg: font below 15px (11.5)",
     "docs/assets/sections/here-product-drift.en.svg: font below 15px (11.5)",
     "docs/assets/sections/here-product-drift.ru.svg: font below 15px (11.5)",
+    "docs/assets/sections/here-product-ecomonitor.en.svg: font below 15px (11.5)",
+    "docs/assets/sections/here-product-ecomonitor.ru.svg: font below 15px (11.5)",
     "docs/assets/sections/here-product-exchange.en.svg: font below 15px (11.5)",
     "docs/assets/sections/here-product-exchange.ru.svg: font below 15px (11.5)",
+    "docs/assets/sections/here-product-fbhfs.en.svg: font below 15px (11.5)",
+    "docs/assets/sections/here-product-fbhfs.ru.svg: font below 15px (11.5)",
     "docs/assets/sections/here-product-gfs.en.svg: font below 15px (11.5)",
     "docs/assets/sections/here-product-gfs.ru.svg: font below 15px (11.5)",
     "docs/assets/sections/here-product-gms.en.svg: font below 15px (11.5)",
     "docs/assets/sections/here-product-gms.ru.svg: font below 15px (11.5)",
     "docs/assets/sections/here-product-kapusta.en.svg: font below 15px (11.5)",
     "docs/assets/sections/here-product-kapusta.ru.svg: font below 15px (11.5)",
+    "docs/assets/sections/here-product-uap-study.en.svg: font below 15px (11.5)",
+    "docs/assets/sections/here-product-uap-study.ru.svg: font below 15px (11.5)",
     "docs/assets/sections/here-repos.en.svg: font below 15px (11.5)",
     "docs/assets/sections/here-repos.ru.svg: font below 15px (11.5)",
+    "docs/assets/sections/here-research-and-ip.en.svg: font below 15px (11.5)",
+    "docs/assets/sections/here-research-and-ip.ru.svg: font below 15px (11.5)",
     "docs/assets/sections/here-research.en.svg: font below 15px (11.5)",
     "docs/assets/sections/here-research.ru.svg: font below 15px (11.5)",
     "docs/assets/sections/here-roadmap.en.svg: font below 15px (11.5)",
     "docs/assets/sections/here-roadmap.ru.svg: font below 15px (11.5)",
+    "docs/assets/sections/here-roles.en.svg: font below 15px (11.5)",
+    "docs/assets/sections/here-roles.ru.svg: font below 15px (11.5)",
     "docs/assets/sections/here-school.en.svg: font below 15px (11.5)",
     "docs/assets/sections/here-school.ru.svg: font below 15px (11.5)",
     "docs/assets/sections/here-status-today.en.svg: font below 15px (11.5)",
@@ -107,6 +146,8 @@
     "docs/assets/sections/here-team.ru.svg: font below 15px (11.5)",
     "docs/assets/sections/here-tech.en.svg: font below 15px (11.5)",
     "docs/assets/sections/here-tech.ru.svg: font below 15px (11.5)",
+    "docs/assets/sections/here-whitepaper-readme.en.svg: font below 15px (11.5)",
+    "docs/assets/sections/here-whitepaper-readme.ru.svg: font below 15px (11.5)",
     "docs/assets/sections/mini-art.en.svg: font below 15px (13.5)",
     "docs/assets/sections/mini-art.ru.svg: font below 15px (13.5)",
     "docs/assets/sections/mini-asrp-in-five-minutes.en.svg: font below 15px (13.5)",
@@ -129,28 +170,42 @@
     "docs/assets/sections/mini-legal-entities.ru.svg: font below 15px (13.5)",
     "docs/assets/sections/mini-media.en.svg: font below 15px (13.5)",
     "docs/assets/sections/mini-media.ru.svg: font below 15px (13.5)",
+    "docs/assets/sections/mini-page-school.en.svg: font below 15px (13.5)",
+    "docs/assets/sections/mini-page-school.ru.svg: font below 15px (13.5)",
     "docs/assets/sections/mini-partners.en.svg: font below 15px (13.5)",
     "docs/assets/sections/mini-partners.ru.svg: font below 15px (13.5)",
+    "docs/assets/sections/mini-product-biophotonic.en.svg: font below 15px (13.5)",
+    "docs/assets/sections/mini-product-biophotonic.ru.svg: font below 15px (13.5)",
     "docs/assets/sections/mini-product-body-food.en.svg: font below 15px (13.5)",
     "docs/assets/sections/mini-product-body-food.ru.svg: font below 15px (13.5)",
     "docs/assets/sections/mini-product-dance.en.svg: font below 15px (13.5)",
     "docs/assets/sections/mini-product-dance.ru.svg: font below 15px (13.5)",
     "docs/assets/sections/mini-product-drift.en.svg: font below 15px (13.5)",
     "docs/assets/sections/mini-product-drift.ru.svg: font below 15px (13.5)",
+    "docs/assets/sections/mini-product-ecomonitor.en.svg: font below 15px (13.5)",
+    "docs/assets/sections/mini-product-ecomonitor.ru.svg: font below 15px (13.5)",
     "docs/assets/sections/mini-product-exchange.en.svg: font below 15px (13.5)",
     "docs/assets/sections/mini-product-exchange.ru.svg: font below 15px (13.5)",
+    "docs/assets/sections/mini-product-fbhfs.en.svg: font below 15px (13.5)",
+    "docs/assets/sections/mini-product-fbhfs.ru.svg: font below 15px (13.5)",
     "docs/assets/sections/mini-product-gfs.en.svg: font below 15px (13.5)",
     "docs/assets/sections/mini-product-gfs.ru.svg: font below 15px (13.5)",
     "docs/assets/sections/mini-product-gms.en.svg: font below 15px (13.5)",
     "docs/assets/sections/mini-product-gms.ru.svg: font below 15px (13.5)",
     "docs/assets/sections/mini-product-kapusta.en.svg: font below 15px (13.5)",
     "docs/assets/sections/mini-product-kapusta.ru.svg: font below 15px (13.5)",
+    "docs/assets/sections/mini-product-uap-study.en.svg: font below 15px (13.5)",
+    "docs/assets/sections/mini-product-uap-study.ru.svg: font below 15px (13.5)",
     "docs/assets/sections/mini-repos.en.svg: font below 15px (13.5)",
     "docs/assets/sections/mini-repos.ru.svg: font below 15px (13.5)",
+    "docs/assets/sections/mini-research-and-ip.en.svg: font below 15px (13.5)",
+    "docs/assets/sections/mini-research-and-ip.ru.svg: font below 15px (13.5)",
     "docs/assets/sections/mini-research.en.svg: font below 15px (13.5)",
     "docs/assets/sections/mini-research.ru.svg: font below 15px (13.5)",
     "docs/assets/sections/mini-roadmap.en.svg: font below 15px (13.5)",
     "docs/assets/sections/mini-roadmap.ru.svg: font below 15px (13.5)",
+    "docs/assets/sections/mini-roles.en.svg: font below 15px (13.5)",
+    "docs/assets/sections/mini-roles.ru.svg: font below 15px (13.5)",
     "docs/assets/sections/mini-school.en.svg: font below 15px (13.5)",
     "docs/assets/sections/mini-school.ru.svg: font below 15px (13.5)",
     "docs/assets/sections/mini-status-today.en.svg: font below 15px (13.5)",
@@ -159,6 +214,8 @@
     "docs/assets/sections/mini-team.ru.svg: font below 15px (13.5)",
     "docs/assets/sections/mini-tech.en.svg: font below 15px (13.5)",
     "docs/assets/sections/mini-tech.ru.svg: font below 15px (13.5)",
+    "docs/assets/sections/mini-whitepaper-readme.en.svg: font below 15px (13.5)",
+    "docs/assets/sections/mini-whitepaper-readme.ru.svg: font below 15px (13.5)",
     "docs/assets/sections/stage-0.en.svg: font below 15px (12.88)",
     "docs/assets/sections/stage-0.ru.svg: font below 15px (12.88)",
     "docs/assets/sections/stage-1.en.svg: font below 15px (12.88)",
@@ -211,6 +268,8 @@
     "docs/assets/sections/story-tech-mobile.ru.svg: font below 15px (13.020000000000001)",
     "docs/assets/sections/story-tech.en.svg: font below 15px (13.020000000000001)",
     "docs/assets/sections/story-tech.ru.svg: font below 15px (13.020000000000001)",
+    "docs/assets/sections/strip-page-school.ru.svg: font below 15px (13.6)",
+    "docs/assets/sections/strip-product-biophotonic.ru.svg: font below 15px (14.7)",
     "docs/assets/sections/strip-product-dance-mobile.en.svg: font below 15px (13.020000000000001)",
     "docs/assets/sections/strip-product-dance-mobile.ru.svg: font below 15px (13.020000000000001)",
     "docs/assets/sections/strip-product-dance.en.svg: font below 15px (13.020000000000001)",
@@ -4620,6 +4679,78 @@
       "min_font": 14.6
     },
     {
+      "path": "docs/assets/sections/facts-page-school-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 306",
+      "min_font": 13.020000000000001
+    },
+    {
+      "path": "docs/assets/sections/facts-page-school-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 306",
+      "min_font": 13.020000000000001
+    },
+    {
+      "path": "docs/assets/sections/facts-page-school.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 192",
+      "min_font": 13.020000000000001
+    },
+    {
+      "path": "docs/assets/sections/facts-page-school.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 192",
+      "min_font": 13.020000000000001
+    },
+    {
+      "path": "docs/assets/sections/facts-product-biophotonic-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 306",
+      "min_font": 13.020000000000001
+    },
+    {
+      "path": "docs/assets/sections/facts-product-biophotonic-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 306",
+      "min_font": 13.020000000000001
+    },
+    {
+      "path": "docs/assets/sections/facts-product-biophotonic.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 192",
+      "min_font": 13.020000000000001
+    },
+    {
+      "path": "docs/assets/sections/facts-product-biophotonic.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 192",
+      "min_font": 13.020000000000001
+    },
+    {
       "path": "docs/assets/sections/facts-product-body-food-mobile.en.svg",
       "xml_valid": true,
       "png": true,
@@ -4728,6 +4859,42 @@
       "min_font": 13.020000000000001
     },
     {
+      "path": "docs/assets/sections/facts-product-ecomonitor-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 306",
+      "min_font": 13.020000000000001
+    },
+    {
+      "path": "docs/assets/sections/facts-product-ecomonitor-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 306",
+      "min_font": 13.020000000000001
+    },
+    {
+      "path": "docs/assets/sections/facts-product-ecomonitor.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 192",
+      "min_font": 13.020000000000001
+    },
+    {
+      "path": "docs/assets/sections/facts-product-ecomonitor.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 192",
+      "min_font": 13.020000000000001
+    },
+    {
       "path": "docs/assets/sections/facts-product-exchange-mobile.en.svg",
       "xml_valid": true,
       "png": true,
@@ -4756,6 +4923,42 @@
     },
     {
       "path": "docs/assets/sections/facts-product-exchange.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 192",
+      "min_font": 13.020000000000001
+    },
+    {
+      "path": "docs/assets/sections/facts-product-fbhfs-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 306",
+      "min_font": 13.020000000000001
+    },
+    {
+      "path": "docs/assets/sections/facts-product-fbhfs-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 306",
+      "min_font": 13.020000000000001
+    },
+    {
+      "path": "docs/assets/sections/facts-product-fbhfs.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 192",
+      "min_font": 13.020000000000001
+    },
+    {
+      "path": "docs/assets/sections/facts-product-fbhfs.ru.svg",
       "xml_valid": true,
       "png": true,
       "animations": 0,
@@ -4872,6 +5075,78 @@
       "min_font": 13.020000000000001
     },
     {
+      "path": "docs/assets/sections/facts-product-uap-study-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 306",
+      "min_font": 13.020000000000001
+    },
+    {
+      "path": "docs/assets/sections/facts-product-uap-study-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 306",
+      "min_font": 13.020000000000001
+    },
+    {
+      "path": "docs/assets/sections/facts-product-uap-study.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 192",
+      "min_font": 13.020000000000001
+    },
+    {
+      "path": "docs/assets/sections/facts-product-uap-study.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 192",
+      "min_font": 13.020000000000001
+    },
+    {
+      "path": "docs/assets/sections/facts-research-and-ip-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 306",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/sections/facts-research-and-ip-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 306",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/sections/facts-research-and-ip.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 164",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/sections/facts-research-and-ip.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 164",
+      "min_font": 13.7
+    },
+    {
       "path": "docs/assets/sections/facts-roadmap-mobile.en.svg",
       "xml_valid": true,
       "png": true,
@@ -4900,6 +5175,42 @@
     },
     {
       "path": "docs/assets/sections/facts-roadmap.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 192",
+      "min_font": 13.020000000000001
+    },
+    {
+      "path": "docs/assets/sections/facts-roles-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 306",
+      "min_font": 13.020000000000001
+    },
+    {
+      "path": "docs/assets/sections/facts-roles-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 306",
+      "min_font": 13.020000000000001
+    },
+    {
+      "path": "docs/assets/sections/facts-roles.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 192",
+      "min_font": 13.020000000000001
+    },
+    {
+      "path": "docs/assets/sections/facts-roles.ru.svg",
       "xml_valid": true,
       "png": true,
       "animations": 0,
@@ -4972,6 +5283,42 @@
     },
     {
       "path": "docs/assets/sections/facts-team.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 164",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/sections/facts-whitepaper-readme-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 306",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/sections/facts-whitepaper-readme-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 306",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/sections/facts-whitepaper-readme.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 164",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/sections/facts-whitepaper-readme.ru.svg",
       "xml_valid": true,
       "png": true,
       "animations": 0,
@@ -5520,6 +5867,42 @@
       "min_font": 16.0
     },
     {
+      "path": "docs/assets/sections/go-product-biophotonic-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 104",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/sections/go-product-biophotonic-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 104",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/sections/go-product-biophotonic.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 112",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/sections/go-product-biophotonic.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 112",
+      "min_font": 16.0
+    },
+    {
       "path": "docs/assets/sections/go-product-body-food-mobile.en.svg",
       "xml_valid": true,
       "png": true,
@@ -5628,6 +6011,42 @@
       "min_font": 16.0
     },
     {
+      "path": "docs/assets/sections/go-product-ecomonitor-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 104",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/sections/go-product-ecomonitor-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 104",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/sections/go-product-ecomonitor.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 112",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/sections/go-product-ecomonitor.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 112",
+      "min_font": 16.0
+    },
+    {
       "path": "docs/assets/sections/go-product-exchange-mobile.en.svg",
       "xml_valid": true,
       "png": true,
@@ -5656,6 +6075,42 @@
     },
     {
       "path": "docs/assets/sections/go-product-exchange.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 112",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/sections/go-product-fbhfs-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 104",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/sections/go-product-fbhfs-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 104",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/sections/go-product-fbhfs.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 112",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/sections/go-product-fbhfs.ru.svg",
       "xml_valid": true,
       "png": true,
       "animations": 0,
@@ -5736,6 +6191,42 @@
       "min_font": 16.0
     },
     {
+      "path": "docs/assets/sections/go-product-uap-study-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 104",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/sections/go-product-uap-study-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 104",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/sections/go-product-uap-study.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 112",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/sections/go-product-uap-study.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 112",
+      "min_font": 16.0
+    },
+    {
       "path": "docs/assets/sections/go-roadmap-mobile.en.svg",
       "xml_valid": true,
       "png": true,
@@ -5764,6 +6255,42 @@
     },
     {
       "path": "docs/assets/sections/go-roadmap.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 112",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/sections/go-roles-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 104",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/sections/go-roles-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 104",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/sections/go-roles.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 112",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/sections/go-roles.ru.svg",
       "xml_valid": true,
       "png": true,
       "animations": 0,
@@ -5836,6 +6363,42 @@
     },
     {
       "path": "docs/assets/sections/go-team.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 112",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/sections/go-whitepaper-readme-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 104",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/sections/go-whitepaper-readme-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 104",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/sections/go-whitepaper-readme.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 112",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/sections/go-whitepaper-readme.ru.svg",
       "xml_valid": true,
       "png": true,
       "animations": 0,
@@ -6042,6 +6605,24 @@
       "min_font": 11.5
     },
     {
+      "path": "docs/assets/sections/here-page-school.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 148 96",
+      "min_font": 11.5
+    },
+    {
+      "path": "docs/assets/sections/here-page-school.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 148 96",
+      "min_font": 11.5
+    },
+    {
       "path": "docs/assets/sections/here-partners.en.svg",
       "xml_valid": true,
       "png": true,
@@ -6052,6 +6633,24 @@
     },
     {
       "path": "docs/assets/sections/here-partners.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 148 96",
+      "min_font": 11.5
+    },
+    {
+      "path": "docs/assets/sections/here-product-biophotonic.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 148 96",
+      "min_font": 11.5
+    },
+    {
+      "path": "docs/assets/sections/here-product-biophotonic.ru.svg",
       "xml_valid": true,
       "png": true,
       "animations": 0,
@@ -6114,6 +6713,24 @@
       "min_font": 11.5
     },
     {
+      "path": "docs/assets/sections/here-product-ecomonitor.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 148 96",
+      "min_font": 11.5
+    },
+    {
+      "path": "docs/assets/sections/here-product-ecomonitor.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 148 96",
+      "min_font": 11.5
+    },
+    {
       "path": "docs/assets/sections/here-product-exchange.en.svg",
       "xml_valid": true,
       "png": true,
@@ -6124,6 +6741,24 @@
     },
     {
       "path": "docs/assets/sections/here-product-exchange.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 148 96",
+      "min_font": 11.5
+    },
+    {
+      "path": "docs/assets/sections/here-product-fbhfs.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 148 96",
+      "min_font": 11.5
+    },
+    {
+      "path": "docs/assets/sections/here-product-fbhfs.ru.svg",
       "xml_valid": true,
       "png": true,
       "animations": 0,
@@ -6186,6 +6821,24 @@
       "min_font": 11.5
     },
     {
+      "path": "docs/assets/sections/here-product-uap-study.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 148 96",
+      "min_font": 11.5
+    },
+    {
+      "path": "docs/assets/sections/here-product-uap-study.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 148 96",
+      "min_font": 11.5
+    },
+    {
       "path": "docs/assets/sections/here-repos.en.svg",
       "xml_valid": true,
       "png": true,
@@ -6196,6 +6849,24 @@
     },
     {
       "path": "docs/assets/sections/here-repos.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 148 96",
+      "min_font": 11.5
+    },
+    {
+      "path": "docs/assets/sections/here-research-and-ip.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 148 96",
+      "min_font": 11.5
+    },
+    {
+      "path": "docs/assets/sections/here-research-and-ip.ru.svg",
       "xml_valid": true,
       "png": true,
       "animations": 0,
@@ -6232,6 +6903,24 @@
     },
     {
       "path": "docs/assets/sections/here-roadmap.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 148 96",
+      "min_font": 11.5
+    },
+    {
+      "path": "docs/assets/sections/here-roles.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 148 96",
+      "min_font": 11.5
+    },
+    {
+      "path": "docs/assets/sections/here-roles.ru.svg",
       "xml_valid": true,
       "png": true,
       "animations": 0,
@@ -6312,6 +7001,24 @@
       "min_font": 11.5
     },
     {
+      "path": "docs/assets/sections/here-whitepaper-readme.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 148 96",
+      "min_font": 11.5
+    },
+    {
+      "path": "docs/assets/sections/here-whitepaper-readme.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 148 96",
+      "min_font": 11.5
+    },
+    {
       "path": "docs/assets/sections/in-art-gms-92.svg",
       "xml_valid": true,
       "png": true,
@@ -6321,7 +7028,43 @@
       "min_font": null
     },
     {
+      "path": "docs/assets/sections/in-art-research-116.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 218",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-art-research-92.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 172",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-art-research.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
       "path": "docs/assets/sections/in-asrp-company.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-asrp-research.svg",
       "xml_valid": true,
       "png": true,
       "animations": 0,
@@ -6348,7 +7091,52 @@
       "min_font": null
     },
     {
+      "path": "docs/assets/sections/in-bfs-research.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-biophotonic-research-92.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 172",
+      "min_font": null
+    },
+    {
       "path": "docs/assets/sections/in-box-gms.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-box-research.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-box-school-92.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 172",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-box-school.svg",
       "xml_valid": true,
       "png": true,
       "animations": 0,
@@ -6375,6 +7163,24 @@
       "min_font": null
     },
     {
+      "path": "docs/assets/sections/in-brush-school-116.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 218",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-brush-school-92.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 172",
+      "min_font": null
+    },
+    {
       "path": "docs/assets/sections/in-bulb-company.svg",
       "xml_valid": true,
       "png": true,
@@ -6390,6 +7196,51 @@
       "animations": 0,
       "human_review": "PENDING",
       "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-bulb-research-116.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 218",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-bulb-research.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-cap-research.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-cap-school-116.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 218",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-cap-school-92.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 172",
       "min_font": null
     },
     {
@@ -6420,6 +7271,33 @@
       "min_font": null
     },
     {
+      "path": "docs/assets/sections/in-cart-research-92.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 172",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-cart-school-92.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 172",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-cart-school.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
       "path": "docs/assets/sections/in-chart-company-164.svg",
       "xml_valid": true,
       "png": true,
@@ -6438,7 +7316,43 @@
       "min_font": null
     },
     {
+      "path": "docs/assets/sections/in-chart-research.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-chart-school-92.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 172",
+      "min_font": null
+    },
+    {
       "path": "docs/assets/sections/in-chat-gms.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-chat-school-116.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 218",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-chat-school.svg",
       "xml_valid": true,
       "png": true,
       "animations": 0,
@@ -6501,6 +7415,33 @@
       "min_font": null
     },
     {
+      "path": "docs/assets/sections/in-check-research.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-check-school-92.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 172",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-check-school.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
       "path": "docs/assets/sections/in-clock-company.svg",
       "xml_valid": true,
       "png": true,
@@ -6525,6 +7466,24 @@
       "animations": 0,
       "human_review": "PENDING",
       "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-code-research.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-code-school-92.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 172",
       "min_font": null
     },
     {
@@ -6564,6 +7523,42 @@
       "min_font": null
     },
     {
+      "path": "docs/assets/sections/in-coin-research-116.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 218",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-coin-research-212.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 398",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-coin-school-116.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 218",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-coin-school.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
       "path": "docs/assets/sections/in-daat-company-92.svg",
       "xml_valid": true,
       "png": true,
@@ -6582,6 +7577,42 @@
       "min_font": null
     },
     {
+      "path": "docs/assets/sections/in-daat-research-116.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 218",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-daat-research.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-daat-school-116.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 218",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-daat-school-92.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 172",
+      "min_font": null
+    },
+    {
       "path": "docs/assets/sections/in-dance-gms.svg",
       "xml_valid": true,
       "png": true,
@@ -6591,12 +7622,39 @@
       "min_font": null
     },
     {
+      "path": "docs/assets/sections/in-dance-school-92.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 172",
+      "min_font": null
+    },
+    {
       "path": "docs/assets/sections/in-doc2-company.svg",
       "xml_valid": true,
       "png": true,
       "animations": 0,
       "human_review": "PENDING",
       "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-doc2-research-92.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 172",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-doc2-school-116.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 218",
       "min_font": null
     },
     {
@@ -6618,12 +7676,57 @@
       "min_font": null
     },
     {
+      "path": "docs/assets/sections/in-drift-research-116.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 218",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-drift-research.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-drift-school-92.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 172",
+      "min_font": null
+    },
+    {
       "path": "docs/assets/sections/in-drop-gms.svg",
       "xml_valid": true,
       "png": true,
       "animations": 0,
       "human_review": "PENDING",
       "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-drop-research.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-eco-research-92.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 172",
       "min_font": null
     },
     {
@@ -6654,6 +7757,24 @@
       "min_font": null
     },
     {
+      "path": "docs/assets/sections/in-education-research.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-education-school-92.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 172",
+      "min_font": null
+    },
+    {
       "path": "docs/assets/sections/in-exchange-gms-92.svg",
       "xml_valid": true,
       "png": true,
@@ -6672,6 +7793,51 @@
       "min_font": null
     },
     {
+      "path": "docs/assets/sections/in-exchange-research.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-exchange-school.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-eye-research.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-eye-school-92.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 172",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-eye-school.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
       "path": "docs/assets/sections/in-fashion-gms.svg",
       "xml_valid": true,
       "png": true,
@@ -6681,7 +7847,43 @@
       "min_font": null
     },
     {
+      "path": "docs/assets/sections/in-fbhfs-research-92.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 172",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-fbhfs-research.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
       "path": "docs/assets/sections/in-flag-company.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-flag-research.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-flag-school.svg",
       "xml_valid": true,
       "png": true,
       "animations": 0,
@@ -6726,12 +7928,75 @@
       "min_font": null
     },
     {
+      "path": "docs/assets/sections/in-flask-research-92.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 172",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-flask-research.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-flask-school-116.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 218",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-flask-school-92.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 172",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-flask-school.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
       "path": "docs/assets/sections/in-gear-gms.svg",
       "xml_valid": true,
       "png": true,
       "animations": 0,
       "human_review": "PENDING",
       "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-gear-research.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-gear-school-92.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 172",
       "min_font": null
     },
     {
@@ -6745,6 +8010,42 @@
     },
     {
       "path": "docs/assets/sections/in-gfs-gms.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-gfs-research-188.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 352",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-gfs-research-92.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 172",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-gfs-research.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-gfs-school.svg",
       "xml_valid": true,
       "png": true,
       "animations": 0,
@@ -6772,6 +8073,24 @@
     },
     {
       "path": "docs/assets/sections/in-globe-gms.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-globe-research.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-globe-school.svg",
       "xml_valid": true,
       "png": true,
       "animations": 0,
@@ -6816,6 +8135,42 @@
       "min_font": null
     },
     {
+      "path": "docs/assets/sections/in-gms-research-116.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 218",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-gms-research-164.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 308",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-gms-research.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-gms-school.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
       "path": "docs/assets/sections/in-graph-company.svg",
       "xml_valid": true,
       "png": true,
@@ -6825,7 +8180,34 @@
       "min_font": null
     },
     {
+      "path": "docs/assets/sections/in-graph-research-140.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 262",
+      "min_font": null
+    },
+    {
       "path": "docs/assets/sections/in-heart-company.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-heart-research-92.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 172",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-heart-school.svg",
       "xml_valid": true,
       "png": true,
       "animations": 0,
@@ -6852,12 +8234,75 @@
       "min_font": null
     },
     {
+      "path": "docs/assets/sections/in-in-research.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-inspira-research-116.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 218",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-inspira-research-140.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 262",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-inspira-research-92.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 172",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-inspira-school-92.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 172",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-inspira-school.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
       "path": "docs/assets/sections/in-kapusta-gms.svg",
       "xml_valid": true,
       "png": true,
       "animations": 0,
       "human_review": "PENDING",
       "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-kapusta-research-92.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 172",
       "min_font": null
     },
     {
@@ -6885,6 +8330,42 @@
       "animations": 0,
       "human_review": "PENDING",
       "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-key-research-92.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 172",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-key-school-92.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 172",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-key-school.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-leaf-school-92.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 172",
       "min_font": null
     },
     {
@@ -6960,6 +8441,24 @@
       "min_font": null
     },
     {
+      "path": "docs/assets/sections/in-link-research.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-link-school-92.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 172",
+      "min_font": null
+    },
+    {
       "path": "docs/assets/sections/in-map-company.svg",
       "xml_valid": true,
       "png": true,
@@ -6970,6 +8469,15 @@
     },
     {
       "path": "docs/assets/sections/in-map-gms.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-map-research.svg",
       "xml_valid": true,
       "png": true,
       "animations": 0,
@@ -6996,12 +8504,48 @@
       "min_font": null
     },
     {
+      "path": "docs/assets/sections/in-medal-school-116.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 218",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-medal-school-92.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 172",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-medal-school.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
       "path": "docs/assets/sections/in-media-company.svg",
       "xml_valid": true,
       "png": true,
       "animations": 0,
       "human_review": "PENDING",
       "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-media-school-92.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 172",
       "min_font": null
     },
     {
@@ -7023,7 +8567,61 @@
       "min_font": null
     },
     {
+      "path": "docs/assets/sections/in-moon-research-116.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 218",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-moon-research-188.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 352",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-moon-research.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-moon-school-116.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 218",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-moon-school-92.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 172",
+      "min_font": null
+    },
+    {
       "path": "docs/assets/sections/in-out-gms.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-out-research.svg",
       "xml_valid": true,
       "png": true,
       "animations": 0,
@@ -7059,6 +8657,24 @@
       "min_font": null
     },
     {
+      "path": "docs/assets/sections/in-page-research-92.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 172",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-page-research.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
       "path": "docs/assets/sections/in-pencil-company.svg",
       "xml_valid": true,
       "png": true,
@@ -7086,6 +8702,42 @@
       "min_font": null
     },
     {
+      "path": "docs/assets/sections/in-pencil-research-164.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 308",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-pencil-school-116.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 218",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-pencil-school-92.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 172",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-pencil-school.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
       "path": "docs/assets/sections/in-person-company.svg",
       "xml_valid": true,
       "png": true,
@@ -7096,6 +8748,60 @@
     },
     {
       "path": "docs/assets/sections/in-person-gms.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-person-research.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-person-school.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-plants-research-92.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 172",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-plants-research.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-plasma-research-140.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 262",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-plasma-research.svg",
       "xml_valid": true,
       "png": true,
       "animations": 0,
@@ -7176,6 +8882,24 @@
       "min_font": null
     },
     {
+      "path": "docs/assets/sections/in-question-research.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-question-school-92.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 172",
+      "min_font": null
+    },
+    {
       "path": "docs/assets/sections/in-rings-company.svg",
       "xml_valid": true,
       "png": true,
@@ -7186,6 +8910,33 @@
     },
     {
       "path": "docs/assets/sections/in-rings-gms.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-rings-research-188.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 352",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-rings-research.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-rings-school.svg",
       "xml_valid": true,
       "png": true,
       "animations": 0,
@@ -7230,7 +8981,88 @@
       "min_font": null
     },
     {
+      "path": "docs/assets/sections/in-seal-research-116.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 218",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-seal-school-92.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 172",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-seal-school.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-shelf-research-92.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 172",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-shelf-research.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
       "path": "docs/assets/sections/in-star-gms.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-star-research-116.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 218",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-star-research-92.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 172",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-star-school-164.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 308",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-star-school.svg",
       "xml_valid": true,
       "png": true,
       "animations": 0,
@@ -7248,7 +9080,70 @@
       "min_font": null
     },
     {
+      "path": "docs/assets/sections/in-uap-research-116.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 218",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-uap-research-92.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 172",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-uap-school-92.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 172",
+      "min_font": null
+    },
+    {
       "path": "docs/assets/sections/in-wave-company.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-wave-research-116.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 218",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-wave-research-212.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 398",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-wave-research-92.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 172",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-wave-research.svg",
       "xml_valid": true,
       "png": true,
       "animations": 0,
@@ -7267,6 +9162,60 @@
     },
     {
       "path": "docs/assets/sections/in-wheel-gms.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-wrench-research.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 120",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-wrench-school-116.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 218",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-wrench-school-92.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 172",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-yeast-research-116.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 218",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-yeast-research-92.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 120 172",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/sections/in-yeast-research.svg",
       "xml_valid": true,
       "png": true,
       "animations": 0,
@@ -7473,6 +9422,24 @@
       "min_font": 13.5
     },
     {
+      "path": "docs/assets/sections/mini-page-school.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 148 96",
+      "min_font": 13.5
+    },
+    {
+      "path": "docs/assets/sections/mini-page-school.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 148 96",
+      "min_font": 13.5
+    },
+    {
       "path": "docs/assets/sections/mini-partners.en.svg",
       "xml_valid": true,
       "png": true,
@@ -7483,6 +9450,24 @@
     },
     {
       "path": "docs/assets/sections/mini-partners.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 148 96",
+      "min_font": 13.5
+    },
+    {
+      "path": "docs/assets/sections/mini-product-biophotonic.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 148 96",
+      "min_font": 13.5
+    },
+    {
+      "path": "docs/assets/sections/mini-product-biophotonic.ru.svg",
       "xml_valid": true,
       "png": true,
       "animations": 0,
@@ -7545,6 +9530,24 @@
       "min_font": 13.5
     },
     {
+      "path": "docs/assets/sections/mini-product-ecomonitor.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 148 96",
+      "min_font": 13.5
+    },
+    {
+      "path": "docs/assets/sections/mini-product-ecomonitor.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 148 96",
+      "min_font": 13.5
+    },
+    {
       "path": "docs/assets/sections/mini-product-exchange.en.svg",
       "xml_valid": true,
       "png": true,
@@ -7555,6 +9558,24 @@
     },
     {
       "path": "docs/assets/sections/mini-product-exchange.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 148 96",
+      "min_font": 13.5
+    },
+    {
+      "path": "docs/assets/sections/mini-product-fbhfs.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 148 96",
+      "min_font": 13.5
+    },
+    {
+      "path": "docs/assets/sections/mini-product-fbhfs.ru.svg",
       "xml_valid": true,
       "png": true,
       "animations": 0,
@@ -7617,6 +9638,24 @@
       "min_font": 13.5
     },
     {
+      "path": "docs/assets/sections/mini-product-uap-study.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 148 96",
+      "min_font": 13.5
+    },
+    {
+      "path": "docs/assets/sections/mini-product-uap-study.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 148 96",
+      "min_font": 13.5
+    },
+    {
       "path": "docs/assets/sections/mini-repos.en.svg",
       "xml_valid": true,
       "png": true,
@@ -7627,6 +9666,24 @@
     },
     {
       "path": "docs/assets/sections/mini-repos.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 148 96",
+      "min_font": 13.5
+    },
+    {
+      "path": "docs/assets/sections/mini-research-and-ip.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 148 96",
+      "min_font": 13.5
+    },
+    {
+      "path": "docs/assets/sections/mini-research-and-ip.ru.svg",
       "xml_valid": true,
       "png": true,
       "animations": 0,
@@ -7663,6 +9720,24 @@
     },
     {
       "path": "docs/assets/sections/mini-roadmap.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 148 96",
+      "min_font": 13.5
+    },
+    {
+      "path": "docs/assets/sections/mini-roles.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 148 96",
+      "min_font": 13.5
+    },
+    {
+      "path": "docs/assets/sections/mini-roles.ru.svg",
       "xml_valid": true,
       "png": true,
       "animations": 0,
@@ -7735,6 +9810,24 @@
     },
     {
       "path": "docs/assets/sections/mini-tech.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 148 96",
+      "min_font": 13.5
+    },
+    {
+      "path": "docs/assets/sections/mini-whitepaper-readme.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 148 96",
+      "min_font": 13.5
+    },
+    {
+      "path": "docs/assets/sections/mini-whitepaper-readme.ru.svg",
       "xml_valid": true,
       "png": true,
       "animations": 0,
@@ -8139,6 +10232,42 @@
       "min_font": 20.0
     },
     {
+      "path": "docs/assets/sections/open-page-school-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 318",
+      "min_font": 18.0
+    },
+    {
+      "path": "docs/assets/sections/open-page-school-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 318",
+      "min_font": 18.0
+    },
+    {
+      "path": "docs/assets/sections/open-page-school.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 262",
+      "min_font": 20.0
+    },
+    {
+      "path": "docs/assets/sections/open-page-school.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 262",
+      "min_font": 20.0
+    },
+    {
       "path": "docs/assets/sections/open-partners-mobile.en.svg",
       "xml_valid": true,
       "png": true,
@@ -8173,6 +10302,42 @@
       "human_review": "PENDING",
       "viewBox": "0 0 766 262",
       "min_font": 20.0
+    },
+    {
+      "path": "docs/assets/sections/open-product-biophotonic-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 318",
+      "min_font": 18.0
+    },
+    {
+      "path": "docs/assets/sections/open-product-biophotonic-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 318",
+      "min_font": 18.0
+    },
+    {
+      "path": "docs/assets/sections/open-product-biophotonic.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 262",
+      "min_font": 20.0
+    },
+    {
+      "path": "docs/assets/sections/open-product-biophotonic.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 262",
+      "min_font": 19.4
     },
     {
       "path": "docs/assets/sections/open-product-body-food-mobile.en.svg",
@@ -8283,6 +10448,42 @@
       "min_font": 20.0
     },
     {
+      "path": "docs/assets/sections/open-product-ecomonitor-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 318",
+      "min_font": 18.0
+    },
+    {
+      "path": "docs/assets/sections/open-product-ecomonitor-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 318",
+      "min_font": 18.0
+    },
+    {
+      "path": "docs/assets/sections/open-product-ecomonitor.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 262",
+      "min_font": 20.0
+    },
+    {
+      "path": "docs/assets/sections/open-product-ecomonitor.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 262",
+      "min_font": 20.0
+    },
+    {
       "path": "docs/assets/sections/open-product-exchange-mobile.en.svg",
       "xml_valid": true,
       "png": true,
@@ -8317,6 +10518,42 @@
       "human_review": "PENDING",
       "viewBox": "0 0 766 262",
       "min_font": 17.0
+    },
+    {
+      "path": "docs/assets/sections/open-product-fbhfs-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 318",
+      "min_font": 18.0
+    },
+    {
+      "path": "docs/assets/sections/open-product-fbhfs-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 318",
+      "min_font": 18.0
+    },
+    {
+      "path": "docs/assets/sections/open-product-fbhfs.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 262",
+      "min_font": 20.0
+    },
+    {
+      "path": "docs/assets/sections/open-product-fbhfs.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 262",
+      "min_font": 20.0
     },
     {
       "path": "docs/assets/sections/open-product-gfs-mobile.en.svg",
@@ -8427,6 +10664,42 @@
       "min_font": 19.5
     },
     {
+      "path": "docs/assets/sections/open-product-uap-study-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 318",
+      "min_font": 18.0
+    },
+    {
+      "path": "docs/assets/sections/open-product-uap-study-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 318",
+      "min_font": 18.0
+    },
+    {
+      "path": "docs/assets/sections/open-product-uap-study.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 262",
+      "min_font": 20.0
+    },
+    {
+      "path": "docs/assets/sections/open-product-uap-study.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 262",
+      "min_font": 20.0
+    },
+    {
       "path": "docs/assets/sections/open-repos-mobile.en.svg",
       "xml_valid": true,
       "png": true,
@@ -8461,6 +10734,42 @@
       "human_review": "PENDING",
       "viewBox": "0 0 766 262",
       "min_font": 15.6
+    },
+    {
+      "path": "docs/assets/sections/open-research-and-ip-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 318",
+      "min_font": 18.0
+    },
+    {
+      "path": "docs/assets/sections/open-research-and-ip-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 318",
+      "min_font": 18.0
+    },
+    {
+      "path": "docs/assets/sections/open-research-and-ip.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 262",
+      "min_font": 20.0
+    },
+    {
+      "path": "docs/assets/sections/open-research-and-ip.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 262",
+      "min_font": 20.0
     },
     {
       "path": "docs/assets/sections/open-research-mobile.en.svg",
@@ -8527,6 +10836,42 @@
     },
     {
       "path": "docs/assets/sections/open-roadmap.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 262",
+      "min_font": 20.0
+    },
+    {
+      "path": "docs/assets/sections/open-roles-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 318",
+      "min_font": 18.0
+    },
+    {
+      "path": "docs/assets/sections/open-roles-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 318",
+      "min_font": 18.0
+    },
+    {
+      "path": "docs/assets/sections/open-roles.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 262",
+      "min_font": 20.0
+    },
+    {
+      "path": "docs/assets/sections/open-roles.ru.svg",
       "xml_valid": true,
       "png": true,
       "animations": 0,
@@ -8671,6 +11016,42 @@
     },
     {
       "path": "docs/assets/sections/open-tech.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 262",
+      "min_font": 20.0
+    },
+    {
+      "path": "docs/assets/sections/open-whitepaper-readme-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 318",
+      "min_font": 18.0
+    },
+    {
+      "path": "docs/assets/sections/open-whitepaper-readme-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 318",
+      "min_font": 18.0
+    },
+    {
+      "path": "docs/assets/sections/open-whitepaper-readme.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 262",
+      "min_font": 20.0
+    },
+    {
+      "path": "docs/assets/sections/open-whitepaper-readme.ru.svg",
       "xml_valid": true,
       "png": true,
       "animations": 0,
@@ -9327,6 +11708,78 @@
       "min_font": 13.020000000000001
     },
     {
+      "path": "docs/assets/sections/strip-page-school-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 346",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/sections/strip-page-school-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 346",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/sections/strip-page-school.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 138",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/sections/strip-page-school.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 138",
+      "min_font": 13.6
+    },
+    {
+      "path": "docs/assets/sections/strip-product-biophotonic-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 280",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/sections/strip-product-biophotonic-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 280",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/sections/strip-product-biophotonic.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 138",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/sections/strip-product-biophotonic.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 138",
+      "min_font": 14.7
+    },
+    {
       "path": "docs/assets/sections/strip-product-dance-mobile.en.svg",
       "xml_valid": true,
       "png": true,
@@ -9361,6 +11814,42 @@
       "human_review": "PENDING",
       "viewBox": "0 0 766 166",
       "min_font": 13.020000000000001
+    },
+    {
+      "path": "docs/assets/sections/strip-product-fbhfs-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 280",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/sections/strip-product-fbhfs-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 358 280",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/sections/strip-product-fbhfs.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 138",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/sections/strip-product-fbhfs.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 766 138",
+      "min_font": 15.0
     },
     {
       "path": "docs/assets/sections/strip-product-gms-mobile.en.svg",

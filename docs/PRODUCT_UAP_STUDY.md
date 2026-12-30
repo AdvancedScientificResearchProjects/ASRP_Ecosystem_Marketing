@@ -2,20 +2,24 @@
 
 [ASRP ecosystem](../README.md) → [Research and patents](sections/RESEARCH.md) → **The open UAP study**
 
+# ASRP Ecosystem — The open UAP study
+
 <!-- section-nav:start -->
-In this section: [Studies and patent applications](RESEARCH_AND_IP.md) · [Papers](../whitepaper/README.md) · [Hyperbolic field system](PRODUCT_FBHFS.md) · [Biophotonic system](PRODUCT_BIOPHOTONIC.md) · **UAP study** · [EcoMonitor](PRODUCT_ECOMONITOR.md)
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+**Stage:** <img src="assets/sections/stage-0.en.svg" height="24" align="absmiddle" alt="running">
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-uap-study-mobile.en.svg"><img src="assets/sections/open-product-uap-study.en.svg" width="100%" alt="A workbench with a spiral fossil under a magnifier, a caliper and a label with a question mark: the origin of the object under study is not established."></picture>
+
+*A workbench with a spiral fossil under a magnifier, a caliper and a label with a question mark: the origin of the object under study is not established.*
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/facts-product-uap-study-mobile.en.svg"><img src="assets/sections/facts-product-uap-study.en.svg" width="100%" alt="In short. 11 tracks: in one hub (running); Open to all: a public hub (running); An experiment: a group session; A course: for engineers (in development)"></picture>
+
+**On this page:** [Who it is for](#who-it-is-for) · [Where it stands](#where-it-stands) · [How it will earn](#how-it-will-earn) · [What it takes and gives](#what-it-takes-and-gives) · [What stands behind it](#what-stands-behind-it) · [What is left to do](#what-is-left-to-do) · [Where next](#where-next)
 
 <!-- section-nav:end -->
 
-<div align="center">
-
-# ASRP Ecosystem — The open UAP study
-
-</div>
-
 > Statuses on this page are as of 29 December 2026. The study is running and its results are descriptive. No contract is signed, and no partner is claimed.
-
----
 
 UAP stands for unidentified anomalous phenomena. ASRP studies them in the open: the [UAP Reverse Engineering study](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study) is a public hub that anyone can read. It treats every claim as a hypothesis. The origin of the object it examines is not established.
 
@@ -25,12 +29,15 @@ Engineers who want to learn how to examine an unusual object, researchers, journ
 
 ## Where it stands
 
-| Part | Stage |
-|---|---|
-| Hub of 11 tracks: ten collect public material, one is ASRP's own small experiment | running |
-| The experiment: one group session of perception with descriptive results, and a control test with AI | done; confirms nothing |
-| UAP Reverse Engineering course at the top of the [engineering ladder](SCHOOL.md#the-engineering-ladder) | in development, not on sale |
-| Accredited UAP engineers, their work in ASRP projects, bids for tenders | planned |
+<sub>Part · Stage</sub>
+
+<img align="left" width="64" src="assets/sections/in-shelf-research.svg" alt=""> Hub of 11 tracks: ten collect public material, one is ASRP's own small experiment<br><img src="assets/sections/stage-0.en.svg" height="24" align="absmiddle" alt="running"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-rings-research.svg" alt=""> The experiment: one group session of perception with descriptive results, and a control test with AI<br>done; confirms nothing<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-education-research.svg" alt=""> UAP Reverse Engineering course at the top of the [engineering ladder](SCHOOL.md#the-engineering-ladder)<br><img src="assets/sections/stage-2.en.svg" height="24" align="absmiddle" alt="in development">, not on sale<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-wrench-research.svg" alt=""> Accredited UAP engineers, their work in ASRP projects, bids for tenders<br><img src="assets/sections/stage-3.en.svg" height="24" align="absmiddle" alt="planned"><br clear="left">
 
 In the control test the AI could not tell the object from fossils by its appearance.
 
@@ -40,10 +47,13 @@ The study itself is free to read. A course for engineers comes next (in developm
 
 ## What it takes and gives
 
-- **Takes:** readers from interviews and from the school's free texts of 2021 (running).
-- **Gives:** material for the course and, later, engineers. This is [contour 5](PRODUCT_LINES.md#contour-5-from-the-uap-study-to-engineers).
-- **Shares a subject** with the Extrasensory Perception course: attention and perception. The study does not confirm what the course teaches.
-- **Is to compare notes with** [ASRP EcoMonitor](PRODUCT_ECOMONITOR.md), the environmental monitoring project: reports of unusual sightings beside weather, lightning and flight records (planned, not built). Such a check looks for ordinary explanations first.
+<img align="left" width="64" src="assets/sections/in-in-research.svg" alt=""> **Takes:**<br>readers from interviews and from the school's free texts of 2021 (running).<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-out-research.svg" alt=""> **Gives:**<br>material for the course and, later, engineers. This is [contour 5](PRODUCT_LINES.md#contour-5-from-the-uap-study-to-engineers).<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-eye-research.svg" alt=""> **Shares a subject**<br>with the Extrasensory Perception course: attention and perception. The study does not confirm what the course teaches.<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-eco-research-92.svg" alt=""> **Is to compare notes with**<br>[ASRP EcoMonitor](PRODUCT_ECOMONITOR.md), the environmental monitoring project: reports of unusual sightings beside weather, lightning and flight records (planned, not built). Such a check looks for ordinary explanations first.<br clear="left">
 
 It passes no data to [GFS](PRODUCT_GFS.md) or the [Global Mental System](PRODUCT_GMS.md). They meet only in ASRP's [long-term vision](ECOSYSTEM.md#long-term-vision).
 
@@ -68,13 +78,29 @@ The public repository. There is no journal article and no patent application yet
 - prepare the first tender bid.
 
 <!-- page-nav:start -->
-<!-- generated by tools/build_nav.py from docs/data/site_map.json; do not edit by hand -->
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+## Where next
+
+You have seen how the unusual is checked. Next: a map meant to collect ordinary observations. **[EcoMonitor →](PRODUCT_ECOMONITOR.md)**
+
+<a href="PRODUCT_ECOMONITOR.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/go-product-ecomonitor-mobile.en.svg"><img src="assets/sections/go-product-ecomonitor.en.svg" width="100%" alt="EcoMonitor"></picture></a>
+
+**More behind this door**
+
+<a href="RESEARCH_AND_IP.md"><img src="assets/sections/mini-research-and-ip.en.svg" width="148" alt="Studies and patent applications"></a> <a href="../whitepaper/README.md"><img src="assets/sections/mini-whitepaper-readme.en.svg" width="148" alt="Papers"></a> <a href="PRODUCT_FBHFS.md"><img src="assets/sections/mini-product-fbhfs.en.svg" width="148" alt="Hyperbolic field system"></a> <a href="PRODUCT_BIOPHOTONIC.md"><img src="assets/sections/mini-product-biophotonic.en.svg" width="148" alt="Biophotonic system"></a> <img src="assets/sections/here-product-uap-study.en.svg" width="148" alt="UAP study (you are here)"> <a href="PRODUCT_ECOMONITOR.md"><img src="assets/sections/mini-product-ecomonitor.en.svg" width="148" alt="EcoMonitor"></a>
+
+[Studies and patent applications](RESEARCH_AND_IP.md) · [Papers](../whitepaper/README.md) · [Hyperbolic field system](PRODUCT_FBHFS.md) · [Biophotonic system](PRODUCT_BIOPHOTONIC.md) · **UAP study** · [EcoMonitor](PRODUCT_ECOMONITOR.md)
+
+**Back to the door:** [Research and patents](sections/RESEARCH.md)
+
+<a href="sections/RESEARCH.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/gate-research-mobile.en.svg"><img src="assets/sections/gate-research.en.svg" width="100%" alt="Research and patents"></picture></a>
+
+**All ten doors:** [Company](sections/COMPANY.md) · [Research and patents](sections/RESEARCH.md) · [Media](sections/MEDIA_AND_JOURNAL.md) · [School](sections/SCHOOL.md) · [Consciousness economy](sections/GMS_AND_GFS.md) · [Art, devices, objects](sections/ART_AND_GOODS.md) · [How ASRP earns](sections/HOW_ASRP_EARNS.md) · [For partners and patrons](sections/PARTNERS_AND_PATRONS.md) · [Technology and AI](sections/TECHNOLOGY_AND_AI.md) · [Memory and hubs](sections/REPOSITORIES.md)
+
+[Main page](../README.md) · [All pages](README.md)
 
 ---
-
-[← Biophotonic Neurodiagnostic System](PRODUCT_BIOPHOTONIC.md) · [Research and patents](sections/RESEARCH.md) · [ASRP EcoMonitor →](PRODUCT_ECOMONITOR.md)
-
-[↑ Main page](../README.md) · [ASRP in five minutes](ASRP_IN_FIVE_MINUTES.md) · [All pages](README.md)
 
 **Last updated:** 2026-12-30 · [↑ Back to top](#asrp-ecosystem--the-open-uap-study) · [EN](PRODUCT_UAP_STUDY.md) · [RU](PRODUCT_UAP_STUDY.ru.md)
 

@@ -2,41 +2,58 @@
 
 [ASRP ecosystem](../README.md) → [School](sections/SCHOOL.md) → **Your role in the ecosystem**
 
+# ASRP Ecosystem — Your role in the ecosystem
+
 <!-- section-nav:start -->
-In this section: [Courses and prices](SCHOOL.md) · **Roles: who you can become**
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-roles-mobile.en.svg"><img src="assets/sections/open-roles.en.svg" width="100%" alt="A coat rack and a mirror. On the hooks are a beret, a helmet, a graduate&#x27;s cap and a journalist&#x27;s hat, and the last hook is waiting for you."></picture>
+
+*A coat rack and a mirror. On the hooks are a beret, a helmet, a graduate's cap and a journalist's hat, and the last hook is waiting for you.*
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/facts-roles-mobile.en.svg"><img src="assets/sections/facts-roles.en.svg" width="100%" alt="In short. Author: 80% of each sale (running); Student: a course, a diploma (running); Dreamer: a diary in the bot (running); Journalist: 1,274 facts (running)"></picture>
+
+**On this page:** [Investor](#investor) · [Partner or advertiser](#partner-or-advertiser) · [Author](#author) · [Employee](#employee) · [Student](#student) · [After the diploma: roles that grow from the school](#after-the-diploma-roles-that-grow-from-the-school) · [Buyer](#buyer) · [Patron](#patron) · [Journalist or outside researcher](#journalist-or-outside-researcher) · [What is not offered here](#what-is-not-offered-here) · [Where next](#where-next)
 
 <!-- section-nav:end -->
 
-<div align="center">
-
-# ASRP Ecosystem — Your role in the ecosystem
-
-</div>
-
 > Statuses and figures on this page are as of 29 December 2026. Each money figure is given with its basis: signed documents, a published price, the owner's statement or a model; none is bank-confirmed.
 
----
+ASRP connects research, a journal, a media outlet, a school, an art marketplace and goods through one account and one payment system. Other money comes from orders, gifts and, as planned, grants: [How ASRP earns](MONEY_WHEEL.md). The first roles in the list can be taken up from outside; the roles in the middle grow from the school, and the road to them starts with a course. Find yourself in the list, then read your section: what works today, where your money or work goes, and what to read next.
 
-ASRP connects research, a journal, a media outlet, a school, an art marketplace and goods through one account and one payment system. Other money comes from orders, gifts and, as planned, grants: [How ASRP earns](MONEY_WHEEL.md). The first roles in the table can be taken up from outside; the roles in the middle grow from the school, and the road to them starts with a course. Find yourself in the table, then read your section: what works today, where your money or work goes, and what to read next.
+<sub>Role · What you get · what you give · start here</sub>
 
-| Role | What you get · what you give · start here |
-|---|---|
-| **Investor** | A clear view of the assets, the income evidence and the gaps<br>*What you give:* Attention and questions; no investment offer is made here<br>*Start here:* [Money wheel](MONEY_WHEEL.md) |
-| **Partner or advertiser** | A place beside ASRP's content, or an engineering team<br>*What you give:* An advertising proposal, a pilot or a project<br>*Start here:* [ASRP.media](PRODUCT_MEDIA.md) |
-| **Author** | A place to publish and sell, and 80% of each sale<br>*What you give:* A course, an article, a study or an artwork<br>*Start here:* [The backbone: asrp.tech](TECH_BACKBONE.md) |
-| **Employee** | Shared tools and AI agents that prepare drafts<br>*What you give:* Your skill and the final decision<br>*Start here:* [AION and the agents hierarchy](AION_AND_AGENTS.md) |
-| **Student** | A course, a study group and curators; after the course, accreditation and a diploma<br>*What you give:* The course fee and your time<br>*Start here:* [Arcanum12th school](SCHOOL.md) |
-| **Certified operator** (planned) | Pay for checking crystals and a share of sales, once the role opens<br>*What you give:* Training and careful assessment<br>*Start here:* Extrasensory Perception or Artifacts at the [school](SCHOOL.md#the-path-to-certified-operator) |
-| **Expert on ASRP.art** (built, applications in development) | A vote on which works go on sale; pay is planned<br>*What you give:* Blind reports on artworks<br>*Start here:* [ASRP.art](PRODUCT_ART.md) |
-| **Dream contributor** (diary running, reward planned) | An internal balance today; rights and a reward in the plan<br>*What you give:* Dreams written in the diary<br>*Start here:* The school bot; [GFS](PRODUCT_GFS.md) |
-| **Teacher or mentor** (planned) | A role in the school, and 80% from a course of your own<br>*What you give:* Lectures, help with homework<br>*Start here:* [Arcanum12th school](SCHOOL.md) |
-| **Researcher or study participant** (journal running, tariff in development) | A publication, or a discount on the course<br>*What you give:* A study, or consent to anonymised data<br>*Start here:* [Research](RESEARCH_AND_IP.md) |
-| **UAP engineer** (planned) | Work on ASRP's reverse-engineering projects<br>*What you give:* Engineering skill<br>*Start here:* [The engineering ladder](SCHOOL.md#the-engineering-ladder) |
-| **Dance-protocol holder** (planned) | A certificate and a licence for a movement<br>*What you give:* A movement and time for measurements<br>*Start here:* [Ecosystem map](ECOSYSTEM.md) |
-| **Member of a synchronised team** (planned) | Joint training for the team<br>*What you give:* Shared practice<br>*Start here:* [Arcanum12th school](SCHOOL.md) |
-| **Buyer** | A product, an artwork or paid reading<br>*What you give:* The price shown<br>*Start here:* [Goods and crowdfunding](GOODS_AND_CROWDFUNDING.md) |
-| **Patron** | A part in funding the research<br>*What you give:* A gift<br>*Start here:* [Funding sources and patrons](FUNDING.md) |
-| **Journalist or outside researcher** | Open records with sources and statuses<br>*What you give:* Questions, checks and criticism<br>*Start here:* [The knowledge layer](KNOWLEDGE_LAYER.md) |
+<img align="left" width="64" src="assets/sections/in-chart-school-92.svg" alt=""> **Investor**<br>A clear view of the assets, the income evidence and the gaps<br>*What you give:* Attention and questions; no investment offer is made here<br>*Start here:* [Money wheel](MONEY_WHEEL.md)<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-media-school-92.svg" alt=""> **Partner or advertiser**<br>A place beside ASRP's content, or an engineering team<br>*What you give:* An advertising proposal, a pilot or a project<br>*Start here:* [ASRP.media](PRODUCT_MEDIA.md)<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-pencil-school-92.svg" alt=""> **Author**<br>A place to publish and sell, and 80% of each sale<br>*What you give:* A course, an article, a study or an artwork<br>*Start here:* [The backbone: asrp.tech](TECH_BACKBONE.md)<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-gear-school-92.svg" alt=""> **Employee**<br>Shared tools and AI agents that prepare drafts<br>*What you give:* Your skill and the final decision<br>*Start here:* [AION and the agents hierarchy](AION_AND_AGENTS.md)<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-cap-school-116.svg" alt=""> **Student**<br>A course, a study group and curators; after the course, accreditation and a diploma<br>*What you give:* The course fee and your time<br>*Start here:* [Arcanum12th school](SCHOOL.md)<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-daat-school-92.svg" alt=""> **Certified operator** <img src="assets/sections/stage-3.en.svg" height="24" align="absmiddle" alt="planned"><br>Pay for checking crystals and a share of sales, once the role opens<br>*What you give:* Training and careful assessment<br>*Start here:* Extrasensory Perception or Artifacts at the [school](SCHOOL.md#the-path-to-certified-operator)<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-brush-school-92.svg" alt=""> **Expert on ASRP.art** <img src="assets/sections/stage-1.en.svg" height="24" align="absmiddle" alt="built">, applications <img src="assets/sections/stage-2.en.svg" height="24" align="absmiddle" alt="in development"><br>A vote on which works go on sale; pay is planned<br>*What you give:* Blind reports on artworks<br>*Start here:* [ASRP.art](PRODUCT_ART.md)<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-moon-school-92.svg" alt=""> **Dream contributor** · diary <img src="assets/sections/stage-0.en.svg" height="24" align="absmiddle" alt="running">, reward <img src="assets/sections/stage-3.en.svg" height="24" align="absmiddle" alt="planned"><br>An internal balance today; rights and a reward in the plan<br>*What you give:* Dreams written in the diary<br>*Start here:* The school bot; [GFS](PRODUCT_GFS.md)<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-education-school-92.svg" alt=""> **Teacher or mentor** <img src="assets/sections/stage-3.en.svg" height="24" align="absmiddle" alt="planned"><br>A role in the school, and 80% from a course of your own<br>*What you give:* Lectures, help with homework<br>*Start here:* [Arcanum12th school](SCHOOL.md)<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-flask-school-116.svg" alt=""> **Researcher or study participant** · journal <img src="assets/sections/stage-0.en.svg" height="24" align="absmiddle" alt="running">, tariff <img src="assets/sections/stage-2.en.svg" height="24" align="absmiddle" alt="in development"><br>A publication, or a discount on the course<br>*What you give:* A study, or consent to anonymised data<br>*Start here:* [Research](RESEARCH_AND_IP.md)<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-uap-school-92.svg" alt=""> **UAP engineer** <img src="assets/sections/stage-3.en.svg" height="24" align="absmiddle" alt="planned"><br>Work on ASRP's reverse-engineering projects<br>*What you give:* Engineering skill<br>*Start here:* [The engineering ladder](SCHOOL.md#the-engineering-ladder)<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-dance-school-92.svg" alt=""> **Dance-protocol holder** <img src="assets/sections/stage-3.en.svg" height="24" align="absmiddle" alt="planned"><br>A certificate and a licence for a movement<br>*What you give:* A movement and time for measurements<br>*Start here:* [Ecosystem map](ECOSYSTEM.md)<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-drift-school-92.svg" alt=""> **Member of a synchronised team** <img src="assets/sections/stage-3.en.svg" height="24" align="absmiddle" alt="planned"><br>Joint training for the team<br>*What you give:* Shared practice<br>*Start here:* [Arcanum12th school](SCHOOL.md)<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-cart-school-92.svg" alt=""> **Buyer**<br>A product, an artwork or paid reading<br>*What you give:* The price shown<br>*Start here:* [Goods and crowdfunding](GOODS_AND_CROWDFUNDING.md)<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-leaf-school-92.svg" alt=""> **Patron**<br>A part in funding the research<br>*What you give:* A gift<br>*Start here:* [Funding sources and patrons](FUNDING.md)<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-question-school-92.svg" alt=""> **Journalist or outside researcher**<br>Open records with sources and statuses<br>*What you give:* Questions, checks and criticism<br>*Start here:* [The knowledge layer](KNOWLEDGE_LAYER.md)<br clear="left">
 
 Stages: **running** works now; **built** is done in code and switched on by the owner's decision; **in development** is being made; **planned** is decided on but not being built yet. How the roles fit into the founder's eight contours, step by step, is in [From a course to a product and a role](PRODUCT_LINES.md).
 
@@ -47,12 +64,15 @@ Stages: **running** works now; **built** is done in code and switched on by the 
 - **Money.** ASRP describes co-operation without a transfer of shares, for information only; this is not an offer, and no return is promised.
 - **Read next.** [Valuation](VALUATION.md) for the whole ecosystem, [Funding](FUNDING.md), [Contract engineering](CONTRACT_ENGINEERING.md).
 
-| Basis | What it covers |
-|---|---|
-| **Owner-stated, not verified** | Courses already sold through ecosystem payment, no count or amount given; contracts or prepayments for 10 [DAAT crystals](PRODUCT_DAAT_CRYSTAL.md); 60 chocolate bars at EUR 50; about USD 165,000 from patrons, which is gifts, not revenue; a third finished and paid engineering engagement, no amount given |
-| **By signed documents** | Contract engineering: USD 41,666.67 (client A) and EUR 21,000 (client B) |
-| **Planned** | Crowdfunding, grants, company and state contracts |
-| **Modelled estimate** | Agents hierarchy: USD 439,448 (range 253,993–735,514; model run of 27 December 2026). AION, ASRP's internal control system: USD 0.74M (range 0.12M–1.39M) |
+<sub>Basis · What it covers</sub>
+
+<img align="left" width="64" src="assets/sections/in-chat-school-116.svg" alt=""> **Owner-stated, not verified**<br>Courses already sold through ecosystem payment, no count or amount given; contracts or prepayments for 10 [DAAT crystals](PRODUCT_DAAT_CRYSTAL.md); 60 chocolate bars at EUR 50; about USD 165,000 from patrons, which is gifts, not revenue; a third finished and paid engineering engagement, no amount given<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-seal-school.svg" alt=""> **By signed documents**<br>Contract engineering: USD 41,666.67 (client A) and EUR 21,000 (client B)<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-flag-school.svg" alt=""> **Planned**<br>Crowdfunding, grants, company and state contracts<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-chart-school-92.svg" alt=""> **Modelled estimate**<br>Agents hierarchy: USD 439,448 (range 253,993–735,514; model run of 27 December 2026). AION, ASRP's internal control system: USD 0.74M (range 0.12M–1.39M)<br clear="left">
 
 The estimates are indicative and internal, not an appraisal. Neither AION nor the hierarchy has revenue.
 
@@ -74,11 +94,13 @@ For researchers, journalists, course authors and artists.
 
 There are three forms of access to the products:
 
-| Form | What it is for · stage |
-|---|---|
-| **Web panels** | Writing and submitting work in a browser<br>*Stage:* running |
-| **Personal-key servers** | Your own AI assistant prepares drafts and submits them for review in the journal, media, school or art marketplace<br>*Stage:* running |
-| **AION packages** | A desktop workplace for ASRP's own team<br>*Stage:* IT and Course: built; media, journal, electronics: planned |
+<sub>Form · What it is for · stage</sub>
+
+<img align="left" width="64" src="assets/sections/in-globe-school.svg" alt=""> **Web panels**<br>Writing and submitting work in a browser<br>*Stage:* <img src="assets/sections/stage-0.en.svg" height="24" align="absmiddle" alt="running"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-key-school-92.svg" alt=""> **Personal-key servers**<br>Your own AI assistant prepares drafts and submits them for review in the journal, media, school or art marketplace<br>*Stage:* <img src="assets/sections/stage-0.en.svg" height="24" align="absmiddle" alt="running"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-box-school.svg" alt=""> **AION packages**<br>A desktop workplace for ASRP's own team<br>*Stage:* IT and Course: <img src="assets/sections/stage-1.en.svg" height="24" align="absmiddle" alt="built">; media, journal, electronics: <img src="assets/sections/stage-3.en.svg" height="24" align="absmiddle" alt="planned"><br clear="left">
 
 **Publication stays with people.** No server or package can publish. It sends a draft for review, and a person decides.
 
@@ -159,7 +181,7 @@ UAP stands for unidentified anomalous phenomena.
 
 ### Member of a synchronised team
 
-- **What you do.** Learn to work in step with your team. The method behind it is dream synchronisation, described in ASRP's 2024 paper.
+- **What you do.** Learn to work in step with your team. The method behind it is dream synchronisation, described in [ASRP's 2024 paper](https://doi.org/10.33140/IIMJ.02.01.06).
 - **What you get.** Joint training for a sports or work team. No effect on results is claimed: the paper followed eight people without a comparison group.
 - **Stage today.** [ASRP.drift](PRODUCT_DRIFT.md), the platform with sensors, is planned. Course training for a company team of three or more is available on request.
 - **Where to start.** The request form on any course page of the [school](SCHOOL.md).
@@ -194,13 +216,27 @@ This page is not an offer of securities or an investment, and it promises no ret
 Contacts are listed on [Partnerships, contacts and terms](PARTNERSHIPS_AND_TERMS.md).
 
 <!-- page-nav:start -->
-<!-- generated by tools/build_nav.py from docs/data/site_map.json; do not edit by hand -->
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+## Where next
+
+You have found your role. Next: what can be done with a dream you remember. **[Consciousness economy →](sections/GMS_AND_GFS.md)**
+
+<a href="sections/GMS_AND_GFS.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/gate-gms-mobile.en.svg"><img src="assets/sections/gate-gms.en.svg" width="100%" alt="Consciousness economy"></picture></a>
+
+**More behind this door**
+
+<a href="SCHOOL.md"><img src="assets/sections/mini-page-school.en.svg" width="148" alt="Courses and prices"></a> <img src="assets/sections/here-roles.en.svg" width="148" alt="Roles: who you can become (you are here)">
+
+[Courses and prices](SCHOOL.md) · **Roles: who you can become**
+
+**Back to the door:** [School](sections/SCHOOL.md)
+
+**All ten doors:** [Company](sections/COMPANY.md) · [Research and patents](sections/RESEARCH.md) · [Media](sections/MEDIA_AND_JOURNAL.md) · [School](sections/SCHOOL.md) · [Consciousness economy](sections/GMS_AND_GFS.md) · [Art, devices, objects](sections/ART_AND_GOODS.md) · [How ASRP earns](sections/HOW_ASRP_EARNS.md) · [For partners and patrons](sections/PARTNERS_AND_PATRONS.md) · [Technology and AI](sections/TECHNOLOGY_AND_AI.md) · [Memory and hubs](sections/REPOSITORIES.md)
+
+[Main page](../README.md) · [All pages](README.md)
 
 ---
-
-[← Arcanum12th school](SCHOOL.md) · [School](sections/SCHOOL.md)
-
-[↑ Main page](../README.md) · [ASRP in five minutes](ASRP_IN_FIVE_MINUTES.md) · [All pages](README.md)
 
 **Last updated:** 2026-12-30 · [↑ Back to top](#asrp-ecosystem--your-role-in-the-ecosystem) · [EN](ROLES.md) · [RU](ROLES.ru.md)
 

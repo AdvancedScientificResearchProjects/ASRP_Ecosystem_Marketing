@@ -120,7 +120,7 @@ def check():
                 if u.endswith((".ru", ".en")) and not (OUT / (u[:-3] + (".en" if u.endswith(".ru") else ".ru") + ".svg")).exists(): bad.append(f"{n}: no language twin {u}")
             for w in ("клинической валидации", "clinical validation", "Результаты предварительные", "2015", "2016", "2018", "Cortical", "Udemy", "баллы", "points for", "Савельев", "Savelev", "ведущих инженер", "lead engineer", "семь человек", "seven people", "{", "|text"):
                 if w in t: bad.append(f"{n}: word {w!r}")
-    used = set(re.findall(r"assets/sections/([\w.\-]+?)\.svg", "".join(x.read_text(encoding="utf-8") for x in [*SEC.glob("*.md"), *SEC.parent.glob("*.md")])))
+    used = set(re.findall(r"assets/sections/([\w.\-]+?)\.svg", "".join(x.read_text(encoding="utf-8") for x in [*SEC.glob("*.md"), *SEC.parent.glob("*.md"), *ROOT.glob("whitepaper/*.md"), *ROOT.glob("graph/*.md")])))
     bad += [f"unused picture {q.name}" for q in OUT.glob("*.svg") if q.stem not in used]
     print("\n".join(bad) or f"ok: {len(P)} sections, {len(used)} pictures"); return bool(bad)
 if "--check" in sys.argv: sys.exit(check())

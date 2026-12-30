@@ -1,21 +1,25 @@
 **[English](PRODUCT_FBHFS.md) | Русский**
 
-[Экосистема ASRP](../README.ru.md) → [Исследования и патенты](sections/RESEARCH.ru.md) → **FBHFS, система гиперболических полей**
-
-<!-- section-nav:start -->
-В этом разделе: [Исследования и патентные заявки](RESEARCH_AND_IP.ru.md) · [Научные статьи](../whitepaper/README.ru.md) · **Система гиперболических полей** · [Биофотонная система](PRODUCT_BIOPHOTONIC.ru.md) · [Исследование UAP](PRODUCT_UAP_STUDY.ru.md) · [EcoMonitor](PRODUCT_ECOMONITOR.ru.md)
-
-<!-- section-nav:end -->
-
-<div align="center">
+[Экосистема ASRP](../README.ru.md) → [Исследования и патенты](sections/RESEARCH.ru.md) → **Фрактальная биомедицинская система гиперболических полей (FBHFS)**
 
 # Экосистема ASRP — Фрактальная биомедицинская система гиперболических полей (FBHFS)
 
-</div>
+<!-- section-nav:start -->
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+**Стадия:** <img src="assets/sections/stage-6.ru.svg" height="24" align="absmiddle" alt="план">
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-fbhfs-mobile.ru.svg"><img src="assets/sections/open-product-fbhfs.ru.svg" width="100%" alt="Сетка в форме седла: так выглядит гиперболическая поверхность. Рядом два одинаковых прибора, А и Б. Один из них макет: сравнение показало бы, есть ли разница."></picture>
+
+*Сетка в форме седла: так выглядит гиперболическая поверхность. Рядом два одинаковых прибора, А и Б. Один из них макет: сравнение показало бы, есть ли разница.*
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/facts-product-fbhfs-mobile.ru.svg"><img src="assets/sections/facts-product-fbhfs.ru.svg" width="100%" alt="Главное. 7 частей: в системе (план); 990 снимков: дрожжи, 2026 год; 101 фотография: плазма крови, 2026; Заявка подана: 8 ноября 2025"></picture>
+
+**На этой странице:** [Что описано в заявке](#что-описано-в-заявке) · [Что уже пробовали](#что-уже-пробовали) · [Чего мы не знаем](#чего-мы-не-знаем) · [Что дало бы ответ](#что-дало-бы-ответ) · [Как она будет зарабатывать](#как-она-будет-зарабатывать) · [Патентный статус](#патентный-статус) · [Важно](#важно) · [Сотрудничество](#сотрудничество) · [Что значат номера каналов](#что-значат-номера-каналов) · [Что стоит за этим](#что-стоит-за-этим) · [Куда дальше](#куда-дальше)
+
+<!-- section-nav:end -->
 
 > Стадии на этой странице даны на 30 декабря 2026 года. Система в планах: есть патентная заявка и первые лабораторные пробы. Эффект не установлен. Цены и продаж нет.
-
----
 
 **Смелая гипотеза и способ её проверить.**
 
@@ -31,15 +35,19 @@
 
 ASRP провела первые пробы с лабораторным излучателем.
 
-- **Плазма крови, 2026 год.** Образцы 7 доноров, 101 фотография. Определённого результата нет, само свёртывание не измеряли.
-- **Дрожжи, 2026 год.** Три цикла, 990 снимков. В двух циклах при одной из настроек клеток было больше, но первый цикл этого не подтвердил. Эффект пока не воспроизводится.
-- **Растения.** Спроектирован большой опыт с семенами, в том числе на имитации лунного и марсианского грунта. Результатов пока нет.
+<img align="left" width="64" src="assets/sections/in-plasma-research.svg" alt=""> **Плазма крови, 2026 год.**<br>Образцы 7 доноров, 101 фотография. Определённого результата нет, само свёртывание не измеряли.<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-yeast-research.svg" alt=""> **Дрожжи, 2026 год.**<br>Три цикла, 990 снимков. В двух циклах при одной из настроек клеток было больше, но первый цикл этого не подтвердил. Эффект пока не воспроизводится.<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-plants-research.svg" alt=""> **Растения.**<br>Спроектирован большой опыт с семенами, в том числе на имитации лунного и марсианского грунта. Результатов пока нет.<br clear="left">
 
 ## Чего мы не знаем
 
 Излучатель создаёт и обычные воздействия: магнитное поле, тепло, звук, вибрацию. Любое из них может изменить живой образец. В первых пробах их не отделили от предполагаемого поля. Поэтому гипотеза не доказана и не опровергнута.
 
 ## Что дало бы ответ
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/strip-product-fbhfs-mobile.ru.svg"><img src="assets/sections/strip-product-fbhfs.ru.svg" width="100%" alt="Четыре шага проверки: 1. Измерить, сам излучатель; 2. Сравнить, с макетом без поля; 3. Закодировать, образцы; 4. Повторить, в другой лаборатории"></picture>
 
 Сначала измерить сам излучатель. Затем сравнить его с макетом, который так же греется и звучит, но поля не создаёт. После этого повторить опыты на образцах под кодами, чтобы никто не знал, где какой. Наконец, дать повторить всё независимой лаборатории. Такой порядок мы считаем верным, но сроков пока нет.
 
@@ -65,20 +73,38 @@ ASRP провела первые пробы с лабораторным излу
 
 ## Что стоит за этим
 
-- **Плазма крови и дрожжи:** общий отчёт, [DOI 10.66082/asrp-2026-003](https://doi.org/10.66082/asrp-2026-003), в собственном журнале ASRP; внешнее рецензирование не документировано.
-- **Открытые данные и метод:** публичные репозитории исследований перечислены на странице [Где что лежит](WHERE_THINGS_ARE.ru.md).
-- **От этих исследований к курсам и товарам:** [Исследования и ИС](RESEARCH_AND_IP.ru.md#второй-корень-гиперболическое-поле).
+<img align="left" width="64" src="assets/sections/in-page-research.svg" alt=""> **Плазма крови и дрожжи:**<br>общий отчёт, [DOI 10.66082/asrp-2026-003](https://doi.org/10.66082/asrp-2026-003), в собственном журнале ASRP; внешнее рецензирование не документировано.<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-shelf-research.svg" alt=""> **Открытые данные и метод:**<br>публичные репозитории исследований перечислены на странице [Где что лежит](WHERE_THINGS_ARE.ru.md).<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-cap-research.svg" alt=""> **От этих исследований к курсам и товарам:**<br>[Исследования и ИС](RESEARCH_AND_IP.ru.md#второй-корень-гиперболическое-поле).<br clear="left">
 
 В самой заявке названы клетки, ткани и кристаллические структуры. Связь с опытами на плазме, дрожжах и растениях — утверждение самой ASRP.
 
 <!-- page-nav:start -->
-<!-- generated by tools/build_nav.py from docs/data/site_map.json; do not edit by hand -->
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+## Куда дальше
+
+Вы увидели гипотезу о поле. Дальше: вопрос о свете, который излучает живая ткань. **[Биофотонная система →](PRODUCT_BIOPHOTONIC.ru.md)**
+
+<a href="PRODUCT_BIOPHOTONIC.ru.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/go-product-biophotonic-mobile.ru.svg"><img src="assets/sections/go-product-biophotonic.ru.svg" width="100%" alt="Биофотонная система"></picture></a>
+
+**Ещё за этой дверью**
+
+<a href="RESEARCH_AND_IP.ru.md"><img src="assets/sections/mini-research-and-ip.ru.svg" width="148" alt="Исследования и патентные заявки"></a> <a href="../whitepaper/README.ru.md"><img src="assets/sections/mini-whitepaper-readme.ru.svg" width="148" alt="Научные статьи"></a> <img src="assets/sections/here-product-fbhfs.ru.svg" width="148" alt="Система гиперболических полей (вы здесь)"> <a href="PRODUCT_BIOPHOTONIC.ru.md"><img src="assets/sections/mini-product-biophotonic.ru.svg" width="148" alt="Биофотонная система"></a> <a href="PRODUCT_UAP_STUDY.ru.md"><img src="assets/sections/mini-product-uap-study.ru.svg" width="148" alt="Исследование UAP"></a> <a href="PRODUCT_ECOMONITOR.ru.md"><img src="assets/sections/mini-product-ecomonitor.ru.svg" width="148" alt="EcoMonitor"></a>
+
+[Исследования и патентные заявки](RESEARCH_AND_IP.ru.md) · [Научные статьи](../whitepaper/README.ru.md) · **Система гиперболических полей** · [Биофотонная система](PRODUCT_BIOPHOTONIC.ru.md) · [Исследование UAP](PRODUCT_UAP_STUDY.ru.md) · [EcoMonitor](PRODUCT_ECOMONITOR.ru.md)
+
+**Вернуться к двери:** [Исследования и патенты](sections/RESEARCH.ru.md)
+
+<a href="sections/RESEARCH.ru.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/gate-research-mobile.ru.svg"><img src="assets/sections/gate-research.ru.svg" width="100%" alt="Исследования и патенты"></picture></a>
+
+**Все десять дверей:** [Компания](sections/COMPANY.ru.md) · [Исследования и патенты](sections/RESEARCH.ru.md) · [Медиа](sections/MEDIA_AND_JOURNAL.ru.md) · [Школа](sections/SCHOOL.ru.md) · [Экономика сознания](sections/GMS_AND_GFS.ru.md) · [Искусство, приборы, вещи](sections/ART_AND_GOODS.ru.md) · [Как мы зарабатываем](sections/HOW_ASRP_EARNS.ru.md) · [Партнёрам и меценатам](sections/PARTNERS_AND_PATRONS.ru.md) · [Технологии и ИИ](sections/TECHNOLOGY_AND_AI.ru.md) · [Память и хабы](sections/REPOSITORIES.ru.md)
+
+[Главная страница](../README.ru.md) · [Все страницы](README.ru.md)
 
 ---
-
-[← Научные статьи](../whitepaper/README.ru.md) · [Исследования и патенты](sections/RESEARCH.ru.md) · [Биофотонная нейродиагностическая система →](PRODUCT_BIOPHOTONIC.ru.md)
-
-[↑ Главная](../README.ru.md) · [ASRP за пять минут](ASRP_IN_FIVE_MINUTES.ru.md) · [Все страницы](README.ru.md)
 
 **Последнее обновление:** 2026-12-30 · [↑ Наверх](#экосистема-asrp--фрактальная-биомедицинская-система-гиперболических-полей-fbhfs) · [EN](PRODUCT_FBHFS.md) · [RU](PRODUCT_FBHFS.ru.md)
 

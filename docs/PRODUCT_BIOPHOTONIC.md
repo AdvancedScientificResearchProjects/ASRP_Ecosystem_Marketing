@@ -2,20 +2,24 @@
 
 [ASRP ecosystem](../README.md) → [Research and patents](sections/RESEARCH.md) → **Biophotonic Neurodiagnostic System**
 
+# ASRP Ecosystem — Biophotonic Neurodiagnostic System
+
 <!-- section-nav:start -->
-In this section: [Studies and patent applications](RESEARCH_AND_IP.md) · [Papers](../whitepaper/README.md) · [Hyperbolic field system](PRODUCT_FBHFS.md) · **Biophotonic system** · [UAP study](PRODUCT_UAP_STUDY.md) · [EcoMonitor](PRODUCT_ECOMONITOR.md)
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+**Stage:** <img src="assets/sections/stage-3.en.svg" height="24" align="absmiddle" alt="planned">
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-biophotonic-mobile.en.svg"><img src="assets/sections/open-product-biophotonic.en.svg" width="100%" alt="A dark room. Sparks of light leave the area of the eye one by one, pass a filter, and an instrument counts them. A first test could look like this."></picture>
+
+*A dark room. Sparks of light leave the area of the eye one by one, pass a filter, and an instrument counts them. A first test could look like this.*
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/facts-product-biophotonic-mobile.en.svg"><img src="assets/sections/facts-product-biophotonic.en.svg" width="100%" alt="In short. No contact: it shines nothing (planned); 3 forms: glasses, headset, unit (planned); Up to 8 channels: in the laboratory (planned); Application filed: 8 November 2025"></picture>
+
+**On this page:** [The idea](#the-idea) · [What science knows](#what-science-knows) · [What we do not know](#what-we-do-not-know) · [The test that would answer the question](#the-test-that-would-answer-the-question) · [How it will earn](#how-it-will-earn) · [Patent status](#patent-status) · [Please note](#please-note) · [Work with us](#work-with-us) · [What stands behind it](#what-stands-behind-it) · [Where next](#where-next)
 
 <!-- section-nav:end -->
 
-<div align="center">
-
-# ASRP Ecosystem — Biophotonic Neurodiagnostic System
-
-</div>
-
 > Statuses on this page are as of 30 December 2026. The system is planned: a design described in a patent application. There is no working device, no measurement, no price and no sale.
-
----
 
 **Can light from the eye tell us about brain rhythms?**
 
@@ -33,11 +37,15 @@ The faint light itself is well documented. In 2009 researchers in Japan imaged i
 
 ## What we do not know
 
-- We have not published any measurement made with this system.
-- The application describes use in ordinary room light. That has not been shown, and room light is vastly brighter than the signal.
-- Blinks, eye movements and reflections could look like a rhythm. A fair test must rule them out.
+<img align="left" width="64" src="assets/sections/in-chart-research.svg" alt=""> We have not published any measurement made with this system.<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-bulb-research.svg" alt=""> The application describes use in ordinary room light. That has not been shown, and room light is vastly brighter than the signal.<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-eye-research.svg" alt=""> Blinks, eye movements and reflections could look like a rhythm. A fair test must rule them out.<br clear="left">
 
 ## The test that would answer the question
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/strip-product-biophotonic-mobile.en.svg"><img src="assets/sections/strip-product-biophotonic.en.svg" width="100%" alt="How a first test could run: A dark room, no other light; A counter, counts photons; An EEG, at the same moment; Comparison, with an artificial eye"></picture>
 
 A dark room, a photon counter and an EEG recording at the same moment, compared with a closed shutter and an artificial eye. If the pattern disappears with the real eye covered, there is something to study. If it stays, the instrument is seeing itself. This is our proposal for a first step, not a scheduled experiment.
 
@@ -59,20 +67,38 @@ We would like to hear from photonics and EEG laboratories able to help design or
 
 ## What stands behind it
 
-- **Light from the human body, 2009:** [Kobayashi and colleagues, PLOS ONE](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0006256).
-- **A possible link with a brain rhythm, 2025:** [Casey and colleagues](https://pmc.ncbi.nlm.nih.gov/articles/PMC11927727/).
-- **A far weaker signal, 2026:** [Salari and colleagues, preprint](https://arxiv.org/html/2603.26630v2).
+<img align="left" width="64" src="assets/sections/in-person-research.svg" alt=""> **Light from the human body, 2009:**<br>[Kobayashi and colleagues, PLOS ONE](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0006256).<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-wave-research.svg" alt=""> **A possible link with a brain rhythm, 2025:**<br>[Casey and colleagues](https://pmc.ncbi.nlm.nih.gov/articles/PMC11927727/).<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-question-research.svg" alt=""> **A far weaker signal, 2026:**<br>[Salari and colleagues, preprint](https://arxiv.org/html/2603.26630v2).<br clear="left">
 
 None of these works is by ASRP, and none of them tested this system.
 
 <!-- page-nav:start -->
-<!-- generated by tools/build_nav.py from docs/data/site_map.json; do not edit by hand -->
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+## Where next
+
+You have seen how an idea about light can be tested. Next: how a disputed object is studied. **[UAP study →](PRODUCT_UAP_STUDY.md)**
+
+<a href="PRODUCT_UAP_STUDY.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/go-product-uap-study-mobile.en.svg"><img src="assets/sections/go-product-uap-study.en.svg" width="100%" alt="UAP study"></picture></a>
+
+**More behind this door**
+
+<a href="RESEARCH_AND_IP.md"><img src="assets/sections/mini-research-and-ip.en.svg" width="148" alt="Studies and patent applications"></a> <a href="../whitepaper/README.md"><img src="assets/sections/mini-whitepaper-readme.en.svg" width="148" alt="Papers"></a> <a href="PRODUCT_FBHFS.md"><img src="assets/sections/mini-product-fbhfs.en.svg" width="148" alt="Hyperbolic field system"></a> <img src="assets/sections/here-product-biophotonic.en.svg" width="148" alt="Biophotonic system (you are here)"> <a href="PRODUCT_UAP_STUDY.md"><img src="assets/sections/mini-product-uap-study.en.svg" width="148" alt="UAP study"></a> <a href="PRODUCT_ECOMONITOR.md"><img src="assets/sections/mini-product-ecomonitor.en.svg" width="148" alt="EcoMonitor"></a>
+
+[Studies and patent applications](RESEARCH_AND_IP.md) · [Papers](../whitepaper/README.md) · [Hyperbolic field system](PRODUCT_FBHFS.md) · **Biophotonic system** · [UAP study](PRODUCT_UAP_STUDY.md) · [EcoMonitor](PRODUCT_ECOMONITOR.md)
+
+**Back to the door:** [Research and patents](sections/RESEARCH.md)
+
+<a href="sections/RESEARCH.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/gate-research-mobile.en.svg"><img src="assets/sections/gate-research.en.svg" width="100%" alt="Research and patents"></picture></a>
+
+**All ten doors:** [Company](sections/COMPANY.md) · [Research and patents](sections/RESEARCH.md) · [Media](sections/MEDIA_AND_JOURNAL.md) · [School](sections/SCHOOL.md) · [Consciousness economy](sections/GMS_AND_GFS.md) · [Art, devices, objects](sections/ART_AND_GOODS.md) · [How ASRP earns](sections/HOW_ASRP_EARNS.md) · [For partners and patrons](sections/PARTNERS_AND_PATRONS.md) · [Technology and AI](sections/TECHNOLOGY_AND_AI.md) · [Memory and hubs](sections/REPOSITORIES.md)
+
+[Main page](../README.md) · [All pages](README.md)
 
 ---
-
-[← FBHFS, the hyperbolic field system](PRODUCT_FBHFS.md) · [Research and patents](sections/RESEARCH.md) · [The open UAP study →](PRODUCT_UAP_STUDY.md)
-
-[↑ Main page](../README.md) · [ASRP in five minutes](ASRP_IN_FIVE_MINUTES.md) · [All pages](README.md)
 
 **Last updated:** 2026-12-30 · [↑ Back to top](#asrp-ecosystem--biophotonic-neurodiagnostic-system) · [EN](PRODUCT_BIOPHOTONIC.md) · [RU](PRODUCT_BIOPHOTONIC.ru.md)
 

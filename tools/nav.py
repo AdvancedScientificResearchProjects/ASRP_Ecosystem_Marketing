@@ -23,7 +23,7 @@ def after(k): return ORDER[(ORDER.index(k) + 1) % len(ORDER)]
 KIDS = {"company": {"ASRP_IN_FIVE_MINUTES": "~clock", "AT_A_GLANCE": "~eye", "TEAM": "~person", "LEGAL_ENTITIES": "~seal", "STATUS_TODAY": "~check", "ROADMAP": "~map", "ECOSYSTEM": "~graph", "HISTORY_2026Q2": "~shelf"},
  "gms": {"PRODUCT_GMS": "gms", "PRODUCT_GFS": "gfs", "PRODUCT_EXCHANGE": "exchange", "PRODUCT_KAPUSTA": "kapusta", "PRODUCT_DRIFT": "drift", "PRODUCT_DANCE": "dance", "PRODUCT_BODY_FOOD": "bfs"}}
 PICON = {"SCHOOL": "education", "ROLES": "education", **{f"PRODUCT_{a}": b for a, b in dict(GMS="gms", GFS="gfs", EXCHANGE="exchange", KAPUSTA="kapusta", DRIFT="drift", DANCE="dance", BODY_FOOD="bfs", ART="art", FASHION="fashion", INSPIRA_X="inspira", DAAT_CRYSTAL="daat", ECOMONITOR="eco", FBHFS="fbhfs", BIOPHOTONIC="biophotonic", UAP_STUDY="uap", JOURNAL="science", MEDIA="media").items()}}
-SHORT = {p["page"].split("/")[-1]: (p["short_ru"], p["short_en"]) for s in SMAP["sections"] for p in s["pages"] if p["page"].startswith("docs/")}
+SHORT = {p["page"].removeprefix("docs/"): (p["short_ru"], p["short_en"]) for s in SMAP["sections"] for p in s["pages"]}
 
 def wid(t, fs): return HV.getlength(t) / 140 * fs * 1.09
 def wrap(t, fs, w):
@@ -48,9 +48,9 @@ def gate(k, lang):
     save(f"gate-{k}-mobile.{lang}", 358, 116, t, stars(200, 116, 14, k) + g.format(a=218, b=198, w=358, h=116, x=200, y=16, k=.42) + "".join(T(18, y + 5 + 25 * j, x, 20, w=700) for j, x in enumerate(ls)), col=c, glow=(.1, .5))
 def mini(name, ic, t, col, here, lang):
     """Small tile 148 x 96; the present one is filled and says so."""
-    ls = wrap(t, 13.5, 136); assert len(ls) < 3, (t, ls)
+    ls = wrap(t, 13.5, 136); n = len(ls); assert n < 4, (t, ls)
     hh = (T(74, 15, "вы здесь" if lang == "ru" else "you are here", 11.5, "#fff", 700, "middle") + f"<rect x='3' y='3' width='142' height='90' rx='10' fill='{col}' fill-opacity='.2' stroke='{col}' stroke-width='2'/>") if here else ""
-    save(name, 148, 96, t, hh + icon(ic, 74, 38, 32, col, 60) + "".join(T(74, (76 if len(ls) == 1 else 68) + 16 * j, x, 13.5, "#fff", 700, "middle") for j, x in enumerate(ls)), rx=12, col=col, glow=(.5, .2))
+    save(name, 148, 96, t, hh + icon(ic, 74, *((30, 24) if n == 3 else (38, 32)), col, 60) + "".join(T(74, {1: 76, 2: 68, 3: 56}[n] + (15 if n == 3 else 16) * j, x, 13.5, "#fff", 700, "middle") for j, x in enumerate(ls)), rx=12, col=col, glow=(.5, .2))
 def doors(lang):
     i = lang == "en"
     for k in ORDER:

@@ -27,7 +27,8 @@ KEY = {"ru": (("check", "ПРОВЕРЕНО", "есть подтверждени
 W = {"ru": dict(root="Экосистема ASRP", main="Главное", stage="Стадия", next="Куда дальше", go="Дальше", also="Ещё за этой дверью", back="Вернуться к двери", all="Все десять дверей", home="Главная страница", pages="Все страницы", twin="**[English]({0}.md) | Русский**"),
      "en": dict(root="ASRP ecosystem", main="In short", stage="Stage", next="Where next", go="Next", also="More behind this door", back="Back to the door", all="All ten doors", home="Main page", pages="All pages", twin="**English | [Русский]({0}.ru.md)**")}
 esc = html.escape
-def low(pg): return pg.lower().replace("_", "-").replace("/", "-")
+def low(pg):
+    s = pg.lower().replace("_", "-").replace("/", "-"); return "page-" + s if s in ORDER else s   # the page SCHOOL is not the door "school"
 
 # ---------- pictures: drawn into a temporary folder; only changed ones reach docs/assets/sections
 def opening(n, d, t, col, X):
@@ -75,9 +76,9 @@ def draw(texts):
             for pg, d in v.items():
                 s = low(pg); opening("open-" + s, d, d[X], col, X); strip("facts-" + s, [(f["icon"], f["stage"], *f[X][:2]) for f in d["facts"]], col, X, W[X]["main"])
                 if "strip" in d: strip("strip-" + s, [(a, b, *(c[i])) for a, b, *c in d["strip"]["items"]], col, X, "", True)
-                for here in (0, 1): mini(f"{'here' if here else 'mini'}-{s}.{X}", d["icon"], SHORT[pg.split('/')[-1]][i], col, here, X)
+                for here in (0, 1): mini(f"{'here' if here else 'mini'}-{s}.{X}", d["icon"], SHORT[pg][i], col, here, X)
                 nx = d["next"]
-                if nx[:5] != "door:": go("go-" + low(nx), SHORT[nx.split('/')[-1]][i], DATA[nx]["icon"], P[DATA[nx]["door"]]["col"], X)
+                if nx[:5] != "door:": go("go-" + low(nx), SHORT[nx][i], DATA[nx]["icon"], P[DATA[nx]["door"]]["col"], X)
         strip("proof-key", [(a, None, b, c) for a, b, c in KEY[X]], P["company"]["col"], X, "", False, [PROOF[x[0]] for x in KEY[X]])
         for j, w in enumerate(WORDS[X]): badge(f"stage-{j}.{X}", w, X)
     for n in set(re.findall(r"assets/sections/(in-[\w\-]+)\.svg", "".join(texts))): sign(n)
@@ -103,7 +104,7 @@ def split(t):
     m = re.search(r"^# (.+)$", t, re.M); return m[1], t[m.end():].strip()
 def page(pg, X, text):
     d = DATA[pg]; t = d[X]; f = file(pg, X); k = d["door"]; i = X == "en"; w = W[X]; s = low(pg); a = rel(f, "docs") + "/"; a = "" if a == "./" else a
-    title, body = split(text); short = lambda q: SHORT[q.split("/")[-1]][i]; kids = DOORS[k]; ST_ = {v: n for n, v in reversed(WORDS[X].items())}
+    title, body = split(text); short = lambda q: SHORT[q][i]; kids = DOORS[k]; ST_ = {v: n for n, v in reversed(WORDS[X].items())}
     facts = "; ".join(f"{x[X][0]}: {x[X][1]}" + (f" ({ST_[x['stage']]})" if x["stage"] else "") for x in d["facts"])
     heads = [x for x in re.findall(r"^## (.+)$", re.sub(r"^```.*?^```", "", body, flags=re.S | re.M), re.M)] + [w["next"]]
     top = ([f"**{w['stage']}:** " + f'<img src="{a}assets/sections/stage-{list(WORDS[X]).index(ST_[d["stage"]])}.{X}.svg" height="24" align="absmiddle" alt="{ST_[d["stage"]]}">'] if d["stage"] else []) + [picture("open-" + s, t["desc"], X, a), f"*{t['desc']}*", picture("facts-" + s, f"{w['main']}. {facts}", X, a), *contents(heads, X)]
