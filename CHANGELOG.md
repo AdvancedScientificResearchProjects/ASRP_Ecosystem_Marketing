@@ -6,6 +6,14 @@
 
 ## 2026-12-30 — two pictures on the main page, dream studies, pages for FBHFS and the biophotonic system
 
+- The DAAT crystal: two separate questions (the growth of crystals and a person’s response), the growing is attributed to the
+  April concept, the “signature of the field” is called a supposed property, and the series is “being prepared for sale”.
+- ASRP.art, ASRP.exchange and GMS no longer open with the same paragraph: each page has an opening of its own; the exchange
+  heading is “What is meant to be sold here” (the old anchor is kept).
+- “How ASRP earns”: the section opens with the two sources of income of today (the school’s own courses and engineering orders),
+  names the payer and the recipient of every sale and shows what returns to research in the model of eight contours. The
+  three lists (kinds of deal, contours, sources of funding) are told apart. The old anchors are kept.
+- School: the tile “Lucid dreams: the course and the study”. Journal: report 003 links to the three open series.
 - “Research and patents”: all 14 studies are shown as tiles in eight families (an icon, the question, the state, a link to the
   passport, the open repository and our page). The blocks “How results change what we build”, “Who might use the
   results”, “What we have published and what we are working on” and “How we test hypotheses and publish results” are removed;

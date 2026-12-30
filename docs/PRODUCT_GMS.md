@@ -21,9 +21,9 @@
 
 > Statuses on this page are as of 29 December 2026. The Global Mental System is planned as a network; some of its members already work. It has no sales, so this page gives no money figures.
 
-**The idea behind it.** What a person brings back from a special state of consciousness, for example a painting from a lucid dream, should have value, and the author decides: keep it, sell it or license it. This is ASRP's plan.
+**The idea behind it.** A dream, an insight or a movement found in practice lacks today what a song or an invention has: a record with an author and terms of use attached to it. GMS is conceived as a network that provides this link. An example of a work grown out of a dream is on the [ASRP.art](PRODUCT_ART.md) page.
 
-The **Global Mental System** (GMS) is the umbrella ASRP is building: a worldwide network of people, their states of mind and the rights to them. A state of mind here can be a dream, an insight, an artwork born from a dream, or a movement. The [paper of January 2025](https://doi.org/10.33140/JIBF.03.01.03) calls it a global network with subprojects that "include the Global Forecasting System and others". So GMS is the whole, and [GFS](PRODUCT_GFS.md) is one part of it.
+The **Global Mental System** (GMS) is the umbrella ASRP is building: a worldwide network of people, their states of mind and the rights to them. The network is meant to hold records of the states themselves (a dream, an insight) and what grew out of them: an artwork or a movement. The [paper of January 2025](https://doi.org/10.33140/JIBF.03.01.03) calls it a global network with subprojects that "include the Global Forecasting System and others". So GMS is the whole, and [GFS](PRODUCT_GFS.md) is one part of it.
 
 Why it is needed is easy to explain. A person dreamed of a picture or had an idea. A dream can already be written down in the diary of the school bot. Something else is missing: a link between the record, its author and what the author has allowed to be done with it. The network is to provide exactly this, and later the transfer of rights too.
 

@@ -21,9 +21,9 @@
 
 > Statuses on this page are as of 29 December 2026. The price is published; orders are owner-stated and not verified; launch dates are plans.
 
-The DAAT crystal is a disc of copper sulphate, grown by ASRP and sold as an object of art. The series has 32 pieces, each with its own number. The list price is USD 3,500. No effect on thinking or health is claimed.
+The DAAT crystal is a disc of copper sulphate that ASRP is preparing for sale as an object of art; the numbered series is in development. The series has 32 pieces, each with its own number. The list price is USD 3,500. No effect on thinking or health is claimed.
 
-Behind the crystal stands a research question: does a person's physiological response to a crystal grown next to the field emitter differ from the response to the same kind of crystal grown without the field? No such comparison has been made yet, and there is no answer.
+Behind the crystal stand two separate research questions. The first: does the growth of copper sulphate crystals change under different modes of the field emitter? The second: does a person's physiological response differ between outwardly identical samples grown in different conditions, when the person does not know which sample they received? Even if the growth turns out to differ, the human response will have to be tested separately. No such comparisons have been made yet, and there is no answer.
 
 ## What question it asks
 
@@ -33,13 +33,13 @@ Behind the crystal stands a research question: does a person's physiological res
 
 **2026: the hypothesis of Ovseannicova and Banchenko** ([part one](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p/content.en.md), [part two](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2/content.en.md)). It holds two thoughts. The first: what matters in a crystal is its form, not its substance. In the authors' view it radiates nothing, but its strict lattice can "remember" a certain order and maintain it around itself. The second: whether a person notices this depends on their training. From this comes their assumption: different people will respond differently, and such a difference should be treated as data, not as noise. The authors also write that a failure to reproduce the result does not disprove their idea. Such an idea cannot be tested, so before the experiment it is necessary to name the result at which the hypothesis will be given up.
 
-Today's design continues these thoughts; this is how the founders explain it. According to the founders, the crystal is grown for about a month from copper sulphate next to an emitter of a [hyperbolic field](PRODUCT_FBHFS.md); in the founders' design, it keeps the "signature" of that field. And each crystal is to be checked by a trained person, a certified operator.
+Today's design continues these thoughts. In the April 2026 concept of ASRP we described growing copper sulphate crystals for about a month with the emitter of a [hyperbolic field](PRODUCT_FBHFS.md) running; the crystal was supposed to keep the "signature" of that field. "Signature" is the name of a supposed property: no measurement that would detect it has been published. In the design each crystal is to be checked by a trained person, a certified operator; the rules of such a check are not described yet.
 
 ## How it is to be tested
 
 The April 2026 concept of ASRP describes the crystal as part of a set of instruments: "crystal + Inspira-X neurobreathing + neurointerface + ASRP.drift AI". There is no published protocol yet. The proposed experiment is this:
 
-- a person does a task on memory and attention with the DAAT crystal and with its double, without knowing which of the two is in front of them. In April the plan was simpler, tests before and after, but the second time a person will do better simply because they know the task;
+- a person does a task on memory and attention with the DAAT crystal and with its double, without knowing which of the two is in front of them. The April concept names only tests before and after, but in a repeated test the result may rise simply from knowing the task;
 - [Inspira-X](PRODUCT_INSPIRA_X.md) records the breathing and the heart, the neurointerface records brain signals, and a sensor records the electrical response of the skin;
 - the [ASRP.drift](PRODUCT_DRIFT.md) program is to bring the records together.
 
@@ -61,7 +61,7 @@ Collectors, and students and graduates of the school who know the story behind i
 
 ## One line since 2020
 
-In October 2020 a school lecture described a grown crystal called DAAT Ver. 2.0. Two auctions were held among students and graduates, so the first buyers were the school's own people. The crystal of 2026 continues that line (owner-stated, not verified).
+In October 2020 a school lecture described a grown crystal called DAAT Ver. 2.0. The school referred to two auctions among students and graduates; the number of buyers cannot be established from these references. The crystal of 2026 continues that line (owner-stated, not verified).
 
 ## Where it stands
 

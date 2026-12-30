@@ -15,17 +15,19 @@
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-product-exchange-mobile.en.svg"><img src="assets/sections/facts-product-exchange.en.svg" width="100%" alt="In short. The author: keep, sell or license (planned); The buyer: needs an idea or image (planned); The catalogue: dreams, forecasts, art (planned); Two papers: describe the design"></picture>
 
-**On this page:** [What exactly is sold here](#what-exactly-is-sold-here) · [Who it is for](#who-it-is-for) · [What will be listed](#what-will-be-listed) · [How it will earn](#how-it-will-earn) · [What it takes and gives](#what-it-takes-and-gives) · [What stands behind it](#what-stands-behind-it) · [What is left to do](#what-is-left-to-do) · [Where next](#where-next)
+**On this page:** [What is meant to be sold here](#what-is-meant-to-be-sold-here) · [Who it is for](#who-it-is-for) · [What will be listed](#what-will-be-listed) · [How it will earn](#how-it-will-earn) · [What it takes and gives](#what-it-takes-and-gives) · [What stands behind it](#what-stands-behind-it) · [What is left to do](#what-is-left-to-do) · [Where next](#where-next)
 
 <!-- section-nav:end -->
 
 > Statuses on this page are as of 29 December 2026. The exchange is planned: it is not built, nothing is traded on it, and this page offers nothing for sale.
 
-**The idea behind it.** What a person brings back from a special state of consciousness, for example a painting from a lucid dream, should have value, and the author decides: keep it, sell it or license it. This is ASRP's plan.
+**The idea behind it.** The author of a record (a dream, a forecast, an artwork) should be able to let others use it on the author’s own terms: to sell all the rights or to grant a licence. The exchange is conceived as the place where such a permission is drawn up. Where the works themselves come from is shown by [ASRP.art](PRODUCT_ART.md).
 
 [ASRP.exchange](https://asrp.tech/ru/projects/asrp.exchange), also called ASRP Market, is the planned marketplace of the [Global Mental System](PRODUCT_GMS.md). Authors would offer dreams, forecasts, art and other works born from states of mind there. A buyer would describe what is needed, the exchange would find matching records, and the right or a licence would pass from the author to the buyer.
 
-## What exactly is sold here
+<a name="what-exactly-is-sold-here"></a>
+
+## What is meant to be sold here
 
 Not the dream itself and not the idea itself, but the right to a record of it. The [2025 paper](https://doi.org/10.33140/JIBF.03.01.03) describes two kinds of deal:
 

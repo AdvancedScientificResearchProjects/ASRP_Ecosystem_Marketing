@@ -21,7 +21,7 @@
 
 > Statuses and figures on this page are as of 29 December 2026. No sales figure is on file, so the only money figure here is the platform's fixed 20% share.
 
-**The idea behind it.** What a person brings back from a special state of consciousness, for example a painting from a lucid dream, should have value, and the author decides: keep it, sell it or license it. This is ASRP's plan.
+**The idea behind it.** An artist paints a work from what was seen in a lucid dream and writes down the state in which it arose. What happens to the work next (keeping it, selling it or licensing it) is the author’s decision.
 
 [ASRP.art](https://asrp.art) is an art marketplace built to sell a work together with its passport and an assessment certificate: three experts check the documents before the work is listed. It is also planned as one part of the [Global Mental System](PRODUCT_LINES.md#the-map-of-the-global-mental-system) ([GMS](PRODUCT_GMS.md)), the network ASRP is building for people and their states of mind.
 

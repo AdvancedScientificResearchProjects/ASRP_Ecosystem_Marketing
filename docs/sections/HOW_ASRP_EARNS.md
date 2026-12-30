@@ -4,19 +4,28 @@
 
 # How ASRP earns
 
-We sell or are preparing to sell 38 items: courses, objects, paintings, articles, software to order, subscriptions. The deals are of four kinds. Today we sell our own courses and take orders for software; objects are still being prepared for sale. For future sales by authors through our platform 80% is set for the author and 20% for us: this part is built but not yet open. Charging for access, for example to forecasts, is still a plan. Part of the income is meant for new research; that is the plan.
+Today we earn in two ways: we sell the school's own courses and carry out engineering orders. At the school one can enrol in a course or apply for the training of a team of three people or more. For two completed software orders there are signed documents on the accepted work. A reader can already support the author of an article, choosing the sum. Still in preparation are objects, sales by outside authors through our platform (80% is set for the author and 20% for the platform; built but not open) and payment for access, for example to forecasts (planned). The catalogue holds 38 items in all. We plan to direct part of the income to new research.
 
 <picture><source media="(max-width: 600px)" srcset="../assets/sections/open-earn-mobile.en.svg"><img src="../assets/sections/open-earn.en.svg" width="100%" alt="On the left is a flask, today&#x27;s study. An arrow leads from it to a house with four windows. Two are lit: courses and software made to order. Two are still closed: sales of other authors&#x27; paintings and articles, and paid access. From the house dotted coins lead to the next flask, because paying for a new study out of income is still a plan."></picture>
 
 *On the left is a flask, today's study. An arrow leads from it to a house with four windows. Two are lit: courses and software made to order. Two are still closed: sales of other authors' paintings and articles, and paid access. From the house dotted coins lead to the next flask, because paying for a new study out of income is still a plan.*
 
-**On this page:** [One turn of the wheel](#one-turn-of-the-wheel) · [More than money goes round](#more-than-money-goes-round) · [Eight circles and one person's road](#eight-circles-and-one-persons-road) · [The five phases of the plan](#the-five-phases-of-the-plan) · [What may come next](#what-may-come-next) · [Where next](#where-next)
+**On this page:** [Who pays and who receives](#who-pays-and-who-receives) · [What returns to research](#what-returns-to-research) · [Eight circles and one person's road](#eight-circles-and-one-persons-road) · [The five phases of the plan](#the-five-phases-of-the-plan) · [What may come next](#what-may-come-next) · [Where next](#where-next)
 
-## One turn of the wheel
+<a name="one-turn-of-the-wheel"></a>
+
+## Who pays and who receives
 
 <picture><source media="(max-width: 600px)" srcset="../assets/sections/story-earn-mobile.en.svg"><img src="../assets/sections/story-earn.en.svg" width="100%" alt="A story, an account, a purchase, a payment, research"></picture>
 
-Take a made-up example. A person read a story, opened an account and bought something. Today that is a course. Payment for paintings on ASRP.art and paid reading of journal papers are not open yet, and the crystal and the forecast lie ahead. The rule for future sales by authors is one: 80% will go to the author and 20% to ASRP. If an outside author's course costs 3,740 dollars, the author will receive 2,992 and we 748. The rule is for the work of outside authors: when ASRP itself is the seller, there is no one to share the revenue with. Our share is meant for research, research gives a new paper, and the wheel turns again. Patronage and grants stand apart: they are support, not income.
+For every sale we name what the buyer pays for and who receives the money.
+
+- **The school's own course.** The buyer pays ASRP. This runs today; the published prices go from 1,480 to 9,990 dollars.
+- **A software order.** The client pays for an agreed scope of work. For two completed projects there are signed documents; our records hold no bank confirmation of the sums yet. Details: [contract engineering](../CONTRACT_ENGINEERING.md).
+- **The work of an outside author:** a course, a paper or a painting. Of the price, 80% will go to the author and 20% to the platform: for a course at 3,740 dollars that is 2,992 and 748. This part is built, but sales by outside authors are not open yet.
+- **A product of an outside shop.** Partner sales are planned. The buyer will pay the outside shop, and ASRP’s commission will depend on the terms of the contract. One such payout, by the owner’s account, already took place in 2024; we have no published confirmation ([track record](../TRACK_RECORD.md)).
+
+Our own objects (the crystal, the chocolate, the breathing trainer) are still being prepared for sale. Patronage and grants stand apart: they are support, not income.
 
 <a href="../MONEY_WHEEL.md"><img align="left" width="84" src="../assets/sections/tile-wheel.svg" alt="How ASRP earns, in detail"></a>
 **[How ASRP earns, in detail](../MONEY_WHEEL.md)**<br>
@@ -28,9 +37,19 @@ One list: courses, team training, software, art and objects, each with its stage
 
 The founder described the same road as six stations: journal, media, school, operator, shop, ecosystem payment. The [picture of the flow](../MONEY_WHEEL.md#the-road-of-money-as-the-founder-described-it-six-stations) shows where money comes in today and where it is only meant to appear.
 
-## More than money goes round
+<a name="more-than-money-goes-round"></a>
 
-Knowledge moves together with money. A student keeps a dream diary and takes a course. The plan is that, with consent, those records become material for research. Papers, [GFS](../PRODUCT_GFS.md) forecasts and works for the [future market](../PRODUCT_EXCHANGE.md) are meant to grow out of them. And [Kapusta](../PRODUCT_KAPUSTA.md), the internal unit of the school and the market, is meant to reward those whose forecasts are more accurate. Of this circle the dream diary and the courses run today; the rest is being built.
+## What returns to research
+
+In [Denis Banchenko's specification of 1 December 2026](../MONEY_ENGINE_TZ.md) the ecosystem is described as eight contours. A contour starts from a source of value (a study, a publication, a product, an event), passes through sales and returns to its start with a gain: new data, trained people, reputation, orders. This is a model: none of the eight contours is closed in full today.
+
+Three examples of what is meant to return:
+
+- **Data.** A student keeps a dream diary and takes a course. The plan is that, with the student's consent, those records become material for research and for [GFS](../PRODUCT_GFS.md) forecasts, and that [Kapusta](../PRODUCT_KAPUSTA.md), the internal unit of the school and the market, rewards those whose forecasts are more accurate. An entry in the diary is not in itself consent.
+- **People.** The open [UAP study](../PRODUCT_UAP_STUDY.md) gives material for an engineering course; its graduates will be able to work on devices and orders. The course is in development.
+- **Money.** We plan to direct our share of sales to the next studies, and a published result helps to support a grant application. There are no grants yet.
+
+Of all this, the dream diary and the courses run today; the rest is being built.
 
 ## Eight circles and one person's road
 
@@ -41,6 +60,8 @@ ASRP's founder described eight circles that money can follow: the crystal, the j
 <a href="../CHAINS.md"><img align="left" width="84" src="../assets/sections/tile-chains.svg" alt="What already works together"></a>
 **[What already works together](../CHAINS.md)**<br>
 Seven chains where one thing really led to another. You can see which steps are recorded and which link is missing.<br clear="left">
+
+These pages hold three different lists, and they answer different questions. The four kinds of deal say what exactly a buyer pays for ([in detail](../MONEY_WHEEL.md)). The eight contours say how a sale returns to research. The seven sources of funding say where the money for the work comes from, patrons and grants included ([the partners' section](PARTNERS_AND_PATRONS.md#seven-sources-of-money)).
 
 The diagrams of this section were drawn from [Denis Banchenko's specification of 1 December 2026](../MONEY_ENGINE_TZ.md). An [interactive model](https://advancedscientificresearchprojects.github.io/ASRP_Ecosystem_Marketing/) was made from it too: open it and follow the money yourself.
 
