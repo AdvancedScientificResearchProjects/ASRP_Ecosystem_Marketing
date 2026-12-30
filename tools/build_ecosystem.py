@@ -301,6 +301,7 @@ def llms_txt(meta: dict, eco: dict) -> str:
             f"- [The money wheel]({base}/docs/MONEY_WHEEL.md): how all projects earn through one circle, with the stage of each link",
             f"- [From a course to a product and a role]({base}/docs/PRODUCT_LINES.md): the eight contours and the roads of one person, step by step",
             f"- [Global Mental System]({base}/docs/PRODUCT_GMS.md): the umbrella network and its parts",
+            f"- [ASRP EcoMonitor]({base}/docs/PRODUCT_ECOMONITOR.md): environmental monitoring, in development; its links to GFS and to the UAP study are planned, not built",
             f"- [Research and IP]({base}/docs/RESEARCH_AND_IP.md): publications, patent applications, accreditations",
             f"- [Partnerships and terms]({base}/docs/PARTNERSHIPS_AND_TERMS.md): what ASRP offers and seeks",
             f"- [Site map]({base}/docs/README.md): every page by subject; each has a Russian twin (`NAME.ru.md`)", "",

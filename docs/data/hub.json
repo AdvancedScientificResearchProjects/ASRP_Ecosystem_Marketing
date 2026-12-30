@@ -39,6 +39,7 @@
   {"en": "Inspira-X breathing trainer", "ru": "дыхательный тренажёр Inspira-X", "page": "docs/PRODUCT_INSPIRA_X", "ref": "fixed:dev", "source": "docs/PRODUCT_INSPIRA_X.md"},
   {"en": "Global Forecasting System (GFS)", "ru": "Global Forecasting System (GFS)", "page": "docs/PRODUCT_GFS", "ref": "map:gfs"},
   {"en": "course on UAP reverse engineering", "ru": "курс по реверс-инжинирингу UAP", "ref": "step:contour-5-uap/course"},
+  {"en": "ASRP EcoMonitor, environmental monitoring (a demo in the browser)", "ru": "ASRP EcoMonitor, экологический мониторинг (демоверсия в браузере)", "page": "docs/PRODUCT_ECOMONITOR", "ref": "fixed:dev", "source": "docs/PRODUCT_ECOMONITOR.md"},
   {"en": "AION control system", "ru": "система управления AION", "page": "docs/AION_AND_AGENTS", "ref": "node:aion"},
   {"en": "Global Mental System (GMS) as a network", "ru": "Global Mental System (GMS) как сеть", "page": "docs/PRODUCT_GMS", "ref": "map:database"},
   {"en": "ASRP.exchange", "ru": "ASRP.exchange", "page": "docs/PRODUCT_EXCHANGE", "ref": "map:exchange"},

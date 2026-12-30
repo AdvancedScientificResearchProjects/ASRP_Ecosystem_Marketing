@@ -1009,7 +1009,7 @@
     {
      "step": 1,
      "dir": "in",
-     "stage": "built",
+     "stage": "dev",
      "en": "Research tariff of the school",
      "ru": "Исследовательский тариф школы",
      "fact_en": "a cheaper course for consent to the use of anonymised data; from the age of 18",
@@ -2804,13 +2804,13 @@
     {
      "step": 4,
      "dir": "out",
-     "stage": "built",
+     "stage": "dev",
      "en": "Research tariff",
      "ru": "Исследовательский тариф",
      "fact_en": "a discount for consent to the use of anonymised data; from the age of 18",
      "fact_ru": "скидка за согласие на использование обезличенных данных; с 18 лет",
      "link": {
-      "stage": "built",
+      "stage": "dev",
       "kind": "product",
       "en": "data for research",
       "ru": "данные для науки"

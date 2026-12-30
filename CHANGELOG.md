@@ -4,6 +4,21 @@
 
 # Changelog
 
+## 2026-12-30 — ASRP EcoMonitor, and stages checked against the code
+
+- New page "ASRP EcoMonitor" (`docs/PRODUCT_ECOMONITOR.md`): environmental monitoring, in development; a demo works in the browser.
+  It is on the project map, the taxonomy, the stage tables, `llms.txt` and the pages that list projects. Its links to GFS and to
+  the UAP study are plans (rulings of the owner, 30 December 2026); it belongs to none of the eight contours.
+- Security Core is named on the AION page as the protection layer being developed for AION.
+- Stages corrected: the research tariff is in development, not built, and readers are no longer sent to it. Paid reading in the
+  media and sales on ASRP.art are "built", opened by the owner's decision. Coupons are no longer said to cover the whole
+  ecosystem. The shop is planned to connect to the shared payment; the school bot takes no payments itself.
+
+## 2026-12-30 — a new header: an observatory of research
+
+- The header is a research observatory at night; its light reaches nine ASRP projects, drawn with their own icons, and the line under
+  each name takes its stage from the data of the stage table. The former header is kept in `archive/docs/assets/banner/`.
+
 ## 2026-12-30 — research is the centre
 
 - Ruling of the owner, 30 December 2026: the centre of the ecosystem is ASRP's research. Everything starts there, and money is

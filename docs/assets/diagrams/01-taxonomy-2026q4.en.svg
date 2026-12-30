@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1366" width="1200" height="1366" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1432" width="1200" height="1432" role="img" aria-labelledby="t d">
 <title id="t">What ASRP consists of</title>
-<desc id="d">One account (ASRP ID) and one payment on top; three clusters are connected to them, the Global Mental System with GFS is not yet; research and operations stand beside them. As of 29 December 2026. Cards: Backbone: asrp.tech: ASRP ID (one account for every connected product; running), Ecosystem payment (orders and payments for every connected product through asrp.tech; built), Kapusta (internal user balance, no token; built); Education: Arcanum12th school (14 courses on sale, USD 1,480 to 9,990; running), School bot (leads readers to a course; running), UAP reverse engineering course (not on sale yet; in development), Accreditation and diploma (after every course, the gate to a role (owner-stated, not verified); serial number planned; running), Certified operator (school graduate who certifies crystals for a share; planned); Science and media: ASRP.science journal (3 articles with DOI, own imprint; running), ASRP.media (interviews and articles; running), Paid reading (media premium, journal documents; built), Social and video (YouTube, TikTok and other channels; running), Press archive (61 entries from 29 sites; running); Art, goods, support: ASRP.art (works with a passport and three-expert review; built), Support for authors (support pages with statistics by source; running), DAAT crystal (numbered product, USD 3,500; campaign planned for 12 January 2027; in development), Inspira-X (breathing trainer, working unit; campaign planned for 13 April 2027; in development), Shop (follows the crowdfunding launches; in development); Global Mental System (GMS): GFS: plans, API keys, subscriptions (GFS is a subproject of GMS; built), GFS: billing and the flow of forecasts (no accuracy is claimed; in development), GFS: connection to ASRP ID (not connected yet; planned), GMS database (a dream or an image is sorted and gets its own identifier; planned), ASRP.exchange (dreams, forecasts, art, Tarot readings; not built; planned), ASRP.dance (a study of complex movement; the school would certify its protocols; planned), ASRP.drift (synchronising a team; planned), ASRP.fashion (living textiles from the same field idea; planned), Body Food System (personal nutrition; planned); Research: Studies (14 studies, 5 public; running), Patent applications (7 in 6 families, filed by individuals, none granted), UAP study (11 tracks, open; stands outside GMS; running); Operations and knowledge: AION (ship-style control system for ASRP products; internal prototype; in development), Agents hierarchy (915 agents in 53 domains; running), Knowledge layer (memory: 1,274 facts; research, patent applications, press, media and school hubs; running). Links: Backbone: asrp.tech → Global Mental System (GMS) (planned); Backbone: asrp.tech → Art, goods, support (one account, built); Backbone: asrp.tech → Science and media (one account, running); Backbone: asrp.tech → Education (one account, running). Line styles: solid is running, double is built, long dashes are in development, dots are planned.</desc>
+<desc id="d">One account (ASRP ID) and one payment on top; three clusters are connected to them, the Global Mental System with GFS is not yet; research and operations stand beside them. As of 29 December 2026. Cards: Backbone: asrp.tech: ASRP ID (one account for every connected product; running), Ecosystem payment (orders and payments for every connected product through asrp.tech; built), Kapusta (internal user balance, no token; built); Education: Arcanum12th school (14 courses on sale, USD 1,480 to 9,990; running), School bot (leads readers to a course; running), UAP reverse engineering course (not on sale yet; in development), Accreditation and diploma (after every course, the gate to a role (owner-stated, not verified); serial number planned; running), Certified operator (school graduate who certifies crystals for a share; planned); Science and media: ASRP.science journal (3 articles with DOI, own imprint; running), ASRP.media (interviews and articles; running), Paid reading (media premium, journal documents; built), Social and video (YouTube, TikTok and other channels; running), Press archive (61 entries from 29 sites; running); Art, goods, support: ASRP.art (works with a passport and three-expert review; built), Support for authors (support pages with statistics by source; running), DAAT crystal (numbered product, USD 3,500; campaign planned for 12 January 2027; in development), Inspira-X (breathing trainer, working unit; campaign planned for 13 April 2027; in development), Shop (follows the crowdfunding launches; in development); Global Mental System (GMS): GFS: plans, API keys, subscriptions (GFS is a subproject of GMS; built), GFS: billing and the flow of forecasts (no accuracy is claimed; in development), GFS: connection to ASRP ID (not connected yet; planned), GMS database (a dream or an image is sorted and gets its own identifier; planned), ASRP.exchange (dreams, forecasts, art, Tarot readings; not built; planned), ASRP.dance (a study of complex movement; the school would certify its protocols; planned), ASRP.drift (synchronising a team; planned), ASRP.fashion (living textiles from the same field idea; planned), Body Food System (personal nutrition; planned); Research: Studies (14 studies, 5 public; running), Patent applications (7 in 6 families, filed by individuals, none granted), UAP study (11 tracks, open; stands outside GMS; running), ASRP EcoMonitor (monitoring of nature; a demo works in the browser; in development); Operations and knowledge: AION (ship-style control system for ASRP products; internal prototype; in development), Agents hierarchy (915 agents in 53 domains; running), Knowledge layer (memory: 1,274 facts; research, patent applications, press, media and school hubs; running). Links: Backbone: asrp.tech → Global Mental System (GMS) (planned); Backbone: asrp.tech → Art, goods, support (one account, built); Backbone: asrp.tech → Science and media (one account, running); Backbone: asrp.tech → Education (one account, running). Line styles: solid is running, double is built, long dashes are in development, dots are planned.</desc>
 <defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#0b1220'/><stop offset='1' stop-color='#0f1a2e'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
-<rect width='1200' height='1366' rx='12' fill='url(#bg)'/>
+<rect width='1200' height='1432' rx='12' fill='url(#bg)'/>
 <style>.dv,.pl{animation:m 4s linear infinite}.dv{animation-duration:8s}.pl{animation-duration:12s}@keyframes m{to{stroke-dashoffset:-88}}@media (prefers-reduced-motion: reduce){.mv{display:none}.dv,.pl{animation:none}}</style>
 <path d='M36,220 L36,840 L77,840' fill='none' stroke='#94a3b8' stroke-width='3.2' stroke-dasharray='0.1 6.669' stroke-linecap='round' class='pl'/>
 <path d='M81.8,840 L70,847.1 L70,832.9 z' fill='#94a3b8'/>
@@ -12,14 +12,14 @@
 <path d='M81.8,464 L70,471.1 L70,456.9 z' fill='#34d399'/>
 <path d='M64,220 L64,276 L77,276' fill='none' stroke='#34d399' stroke-width='2.6'/>
 <path d='M81.8,276 L70,283.1 L70,268.9 z' fill='#34d399'/>
-<path d='M387.5,1313 L431.5,1313' fill='none' stroke='#34d399' stroke-width='2.6'/>
-<path d='M436.3,1313 L424.5,1320.1 L424.5,1305.9 z' fill='#34d399'/>
-<path d='M586.6,1313 L630.6,1313' fill='none' stroke='#38bdf8' stroke-width='5.5'/><path d='M586.6,1313 L630.6,1313' fill='none' stroke='#0b1220' stroke-width='2.5'/>
-<path d='M635.4,1313 L623.6,1320.1 L623.6,1305.9 z' fill='#38bdf8'/>
-<path d='M756.5,1313 L800.5,1313' fill='none' stroke='#818cf8' stroke-width='2.6' stroke-dasharray='14 8' class='dv'/>
-<path d='M805.3,1313 L793.5,1320.1 L793.5,1305.9 z' fill='#818cf8'/>
-<path d='M1026.4,1313 L1070.4,1313' fill='none' stroke='#94a3b8' stroke-width='3.2' stroke-dasharray='0.1 6.669' stroke-linecap='round' class='pl'/>
-<path d='M1075.2,1313 L1063.4,1320.1 L1063.4,1305.9 z' fill='#94a3b8'/>
+<path d='M387.5,1379 L431.5,1379' fill='none' stroke='#34d399' stroke-width='2.6'/>
+<path d='M436.3,1379 L424.5,1386.1 L424.5,1371.9 z' fill='#34d399'/>
+<path d='M586.6,1379 L630.6,1379' fill='none' stroke='#38bdf8' stroke-width='5.5'/><path d='M586.6,1379 L630.6,1379' fill='none' stroke='#0b1220' stroke-width='2.5'/>
+<path d='M635.4,1379 L623.6,1386.1 L623.6,1371.9 z' fill='#38bdf8'/>
+<path d='M756.5,1379 L800.5,1379' fill='none' stroke='#818cf8' stroke-width='2.6' stroke-dasharray='14 8' class='dv'/>
+<path d='M805.3,1379 L793.5,1386.1 L793.5,1371.9 z' fill='#818cf8'/>
+<path d='M1026.4,1379 L1070.4,1379' fill='none' stroke='#94a3b8' stroke-width='3.2' stroke-dasharray='0.1 6.669' stroke-linecap='round' class='pl'/>
+<path d='M1075.2,1379 L1063.4,1386.1 L1063.4,1371.9 z' fill='#94a3b8'/>
 <g class='mv' opacity='0'><set attributeName='opacity' to='1' begin='0s'/>
 <circle r='3.2' fill='#e8eef8'><animateMotion dur='18.3s' begin='-0.00s' repeatCount='indefinite' path='M50,220 L50,632 L77,632'/></circle>
 <circle r='3.2' fill='#e8eef8'><animateMotion dur='18.3s' begin='-4.57s' repeatCount='indefinite' path='M50,220 L50,632 L77,632'/></circle>
@@ -153,7 +153,7 @@
 <circle cx='855.3' cy='982' r='5.5' fill='none' stroke='#94a3b8' stroke-width='1.8' stroke-dasharray='2 2.3'/>
 <text x='869.3' y='987' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Body Food System</text>
 <text x='869.3' y='1007' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>personal nutrition</text>
-<rect x='24' y='1062' width='1152' height='88' rx='12' fill='#121e34' stroke='#2a3b5e'/>
+<rect x='24' y='1062' width='1152' height='154' rx='12' fill='#121e34' stroke='#2a3b5e'/>
 <text x='40' y='1089' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Research</text>
 <circle cx='240' cy='1084' r='6' fill='#34d399'/>
 <text x='254' y='1089' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Studies</text>
@@ -165,34 +165,38 @@
 <text x='866' y='1089' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>UAP study</text>
 <text x='866' y='1109' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>11 tracks, open; stands outside</text>
 <text x='866' y='1129' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>GMS</text>
-<rect x='24' y='1164' width='1152' height='108' rx='12' fill='#121e34' stroke='#2a3b5e'/>
-<text x='40' y='1191' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Operations and</text>
-<text x='40' y='1213' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>knowledge</text>
-<circle cx='240' cy='1186' r='5.5' fill='none' stroke='#818cf8' stroke-width='1.8'/><path d='M240,1180.5 a5.5,5.5 0 0 0 0,11z' fill='#818cf8'/>
-<text x='254' y='1191' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>AION</text>
-<text x='254' y='1211' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>ship-style control system for</text>
-<text x='254' y='1231' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>ASRP products; internal</text>
-<text x='254' y='1251' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>prototype</text>
-<circle cx='546' cy='1186' r='6' fill='#34d399'/>
-<text x='560' y='1191' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Agents hierarchy</text>
-<text x='560' y='1211' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>915 agents in 53 domains</text>
-<circle cx='852' cy='1186' r='6' fill='#34d399'/>
-<text x='866' y='1191' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Knowledge layer</text>
-<text x='866' y='1211' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>memory: 1,274 facts; research,</text>
-<text x='866' y='1231' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>patent applications, press,</text>
-<text x='866' y='1251' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>media and school hubs</text>
-<path d='M24,1292 H1176' stroke='#2a3b5e'/>
-<text x='24' y='1318' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>The line shows how far a link is built</text>
-<circle cx='451.5' cy='1313' r='6' fill='#34d399'/>
-<text x='463.5' y='1318' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#34d399' text-anchor='start' font-weight='700'>running</text>
-<circle cx='650.6' cy='1313' r='5.5' fill='none' stroke='#38bdf8' stroke-width='1.8'/><circle cx='650.6' cy='1313' r='2.3' fill='#38bdf8'/>
-<text x='662.6' y='1318' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#38bdf8' text-anchor='start' font-weight='700'>built</text>
-<circle cx='820.5' cy='1313' r='5.5' fill='none' stroke='#818cf8' stroke-width='1.8'/><path d='M820.5,1307.5 a5.5,5.5 0 0 0 0,11z' fill='#818cf8'/>
-<text x='832.5' y='1318' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#818cf8' text-anchor='start' font-weight='700'>in development</text>
-<circle cx='1090.4' cy='1313' r='5.5' fill='none' stroke='#94a3b8' stroke-width='1.8' stroke-dasharray='2 2.3'/>
-<text x='1102.4' y='1318' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#94a3b8' text-anchor='start' font-weight='700'>planned</text>
-<text x='24' y='1344' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>What travels</text>
-<circle cx='162.8' cy='1339' r='3.5' fill='#e8eef8'/>
-<text x='174.8' y='1344' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>attention</text>
-<text x='276.6' y='1344' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>Dots move only on running and built lines.</text>
+<circle cx='240' cy='1150' r='5.5' fill='none' stroke='#818cf8' stroke-width='1.8'/><path d='M240,1144.5 a5.5,5.5 0 0 0 0,11z' fill='#818cf8'/>
+<text x='254' y='1155' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>ASRP EcoMonitor</text>
+<text x='254' y='1175' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>monitoring of nature; a demo</text>
+<text x='254' y='1195' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>works in the browser</text>
+<rect x='24' y='1230' width='1152' height='108' rx='12' fill='#121e34' stroke='#2a3b5e'/>
+<text x='40' y='1257' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Operations and</text>
+<text x='40' y='1279' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>knowledge</text>
+<circle cx='240' cy='1252' r='5.5' fill='none' stroke='#818cf8' stroke-width='1.8'/><path d='M240,1246.5 a5.5,5.5 0 0 0 0,11z' fill='#818cf8'/>
+<text x='254' y='1257' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>AION</text>
+<text x='254' y='1277' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>ship-style control system for</text>
+<text x='254' y='1297' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>ASRP products; internal</text>
+<text x='254' y='1317' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>prototype</text>
+<circle cx='546' cy='1252' r='6' fill='#34d399'/>
+<text x='560' y='1257' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Agents hierarchy</text>
+<text x='560' y='1277' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>915 agents in 53 domains</text>
+<circle cx='852' cy='1252' r='6' fill='#34d399'/>
+<text x='866' y='1257' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Knowledge layer</text>
+<text x='866' y='1277' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>memory: 1,274 facts; research,</text>
+<text x='866' y='1297' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>patent applications, press,</text>
+<text x='866' y='1317' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>media and school hubs</text>
+<path d='M24,1358 H1176' stroke='#2a3b5e'/>
+<text x='24' y='1384' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>The line shows how far a link is built</text>
+<circle cx='451.5' cy='1379' r='6' fill='#34d399'/>
+<text x='463.5' y='1384' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#34d399' text-anchor='start' font-weight='700'>running</text>
+<circle cx='650.6' cy='1379' r='5.5' fill='none' stroke='#38bdf8' stroke-width='1.8'/><circle cx='650.6' cy='1379' r='2.3' fill='#38bdf8'/>
+<text x='662.6' y='1384' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#38bdf8' text-anchor='start' font-weight='700'>built</text>
+<circle cx='820.5' cy='1379' r='5.5' fill='none' stroke='#818cf8' stroke-width='1.8'/><path d='M820.5,1373.5 a5.5,5.5 0 0 0 0,11z' fill='#818cf8'/>
+<text x='832.5' y='1384' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#818cf8' text-anchor='start' font-weight='700'>in development</text>
+<circle cx='1090.4' cy='1379' r='5.5' fill='none' stroke='#94a3b8' stroke-width='1.8' stroke-dasharray='2 2.3'/>
+<text x='1102.4' y='1384' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#94a3b8' text-anchor='start' font-weight='700'>planned</text>
+<text x='24' y='1410' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>What travels</text>
+<circle cx='162.8' cy='1405' r='3.5' fill='#e8eef8'/>
+<text x='174.8' y='1410' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>attention</text>
+<text x='276.6' y='1410' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>Dots move only on running and built lines.</text>
 </svg>

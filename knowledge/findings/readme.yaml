@@ -715,7 +715,7 @@ findings:
     quote: VERIFIED** = checked by an automated request on 17 November 2026
     relation: undermines
   - source: self
-    locator: docs/ECOSYSTEM.md:190
+    locator: docs/ECOSYSTEM.md:194
     quote: VERIFIED** = confirmed by an automated request or by a file in this repository
     relation: undermines
   independence:

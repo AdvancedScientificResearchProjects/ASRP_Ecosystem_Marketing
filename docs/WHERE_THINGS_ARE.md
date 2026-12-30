@@ -68,6 +68,14 @@ Public study repositories (5), each with its own code, data and method:
 <sub>Repositories checked on GitHub on 2026-12-29. Private modules are not listed.</sub>
 <!-- ecosystem:end -->
 
+## Projects without a public repository
+
+The code of these projects is closed; the page here is the public source.
+
+- **ASRP EcoMonitor**, environmental monitoring, in development: [its page](PRODUCT_ECOMONITOR.md).
+- **AION and the agents hierarchy**, ASRP's own working tools: [their page](AION_AND_AGENTS.md).
+- **Global Forecasting System (GFS)**, forecasting, in development: [its page](PRODUCT_GFS.md).
+
 ## Interactive graph
 
 [Interactive graph](https://asrp-graph.surge.sh/preview.html): 147 entities · 246 connections, in the browser (EN/RU): click to explore relationships, filter by type, search, export PNG; source [`graph/`](../graph/). The money-flow reading of the same graph is in [`graph/MONEY_FLOW.md`](../graph/MONEY_FLOW.md).

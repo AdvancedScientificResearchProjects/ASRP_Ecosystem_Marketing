@@ -25,7 +25,7 @@ ASRP connects research, a journal, a media outlet, a school, an art marketplace 
 | **Expert on ASRP.art** (built, applications in development) | A vote on which works go on sale; pay is planned | Blind reports on artworks | [ASRP.art](PRODUCT_ART.md) |
 | **Dream contributor** (diary running, reward planned) | An internal balance today; rights and a reward in the plan | Dreams written in the diary | The school bot; [GFS](PRODUCT_GFS.md) |
 | **Teacher or mentor** (planned) | A role in the school, and 80% from a course of your own | Lectures, help with homework | [Arcanum12th school](SCHOOL.md) |
-| **Researcher or study participant** (tariff built) | A publication, or a discount on the course | A study, or consent to anonymised data | [Research](RESEARCH_AND_IP.md) |
+| **Researcher or study participant** (journal running, tariff in development) | A publication, or a discount on the course | A study, or consent to anonymised data | [Research](RESEARCH_AND_IP.md) |
 | **UAP engineer** (planned) | Work on ASRP's reverse-engineering projects | Engineering skill | [The engineering ladder](SCHOOL.md#the-engineering-ladder) |
 | **Dance-protocol holder** (planned) | A certificate and a licence for a movement | A movement and time for measurements | [Ecosystem map](ECOSYSTEM.md) |
 | **Member of a synchronised team** (planned) | Joint training for the team | Shared practice | [Arcanum12th school](SCHOOL.md) |
@@ -89,7 +89,7 @@ The three forms of access above are the same for staff, and AION is the one made
 ## Student
 
 - **Place on the wheel.** The school is a point of sale; your fee goes through ecosystem payment.
-- **Stage today.** The school is running: 14 courses are on sale, and complete courses have already been sold (owner-stated, not verified). Four have a ready programme; for the other ten the programme is being written and published in versions. The research tariff, a discount for optional consent to anonymised data use, is built and open from age 18. After a course the school accredits you and issues a diploma (owner-stated, not verified); its serial number is planned.
+- **Stage today.** The school is running: 14 courses are on sale, and complete courses have already been sold (owner-stated, not verified). Four have a ready programme; for the other ten the programme is being written and published in versions. The research tariff, a discount for optional consent to anonymised data use, is in development. After a course the school accredits you and issues a diploma (owner-stated, not verified); its serial number is planned.
 - **Money.** Published prices run from USD 1,480 to 9,990 per course: 80% to the author, 20% to the platform.
 - **Read next.** [Arcanum12th school](SCHOOL.md), including 68 free texts; the next section, on the roles after the diploma; [The wheel in action](CHAINS.md).
 
@@ -133,8 +133,8 @@ Three more things must come first: a serial number on the diploma, a crystal cer
 
 - **What you do.** A participant agrees to the use of anonymised data. A researcher prepares a study with ASRP and signs the article.
 - **What you get.** A participant pays less for the course. A researcher gets a publication with a DOI in ASRP's own journal.
-- **Stage today.** The research tariff is built: optional, from the age of 18, and consent can be withdrawn. The journal is running. The road from the school into a research team is planned.
-- **Where to start.** The research tariff at the [school](SCHOOL.md) or a draft for the [journal](PRODUCT_JOURNAL.md). What is being studied is in [Research, patent applications and accreditations](RESEARCH_AND_IP.md).
+- **Stage today.** The journal is running. The research tariff is in development and cannot be chosen yet; it will be optional, from the age of 18, and consent can be withdrawn. The road from the school into a research team is planned.
+- **Where to start.** A draft for the [journal](PRODUCT_JOURNAL.md). What is being studied is in [Research, patent applications and accreditations](RESEARCH_AND_IP.md).
 
 ### UAP engineer
 

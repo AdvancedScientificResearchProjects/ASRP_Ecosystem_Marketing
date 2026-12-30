@@ -71,6 +71,7 @@
 - **[Исследования и ИС](RESEARCH_AND_IP.ru.md)**: флагманские статьи, путь от каждого исследования до товара и курса, патентные заявки (7 в 6 семействах, не выданы) с номерами и стадией экспертизы, аккредитации, хронология
 - **[Научные статьи](../whitepaper/README.ru.md)**: полный список публикаций, аннотации, авторы, внешние научные ссылки
 - **[Открытое исследование UAP](PRODUCT_UAP_STUDY.ru.md)**: публичный хаб, где любое утверждение — гипотеза: что сделано, что не установлено, какой курс из него растёт
+- **[ASRP EcoMonitor](PRODUCT_ECOMONITOR.ru.md)**: экологический мониторинг в разработке: приборы, спутниковые слои и сообщения людей на одной карте; что показывает демоверсия и чего пока нет
 
 ## Партнёрам: деньги и рынки
 
@@ -126,7 +127,7 @@
 
 ## Графика
 
-`assets/banner/`, `assets/infographics/` и `assets/icons/` создаются скриптом [`tools/build_visuals.py`](../tools/build_visuals.py) и вручную не правятся. Баннер — сгенерированная иллюстрация, а не скриншот продукта; числа на инфографике взяты из [ECOSYSTEM.ru.md](ECOSYSTEM.ru.md). Рисунки текущего квартала (`*-2026q4*`) в обеих папках создаёт [`tools/diagrams_current.py`](../tools/diagrams_current.py); рисунки 2 квартала 2026 — на [странице истории](HISTORY_2026Q2.ru.md). Схемы в `assets/diagrams/` создаются скриптом [`tools/build_diagrams.py`](../tools/build_diagrams.py) отдельными файлами на русском и английском; исходные PNG сохранены в [`../assets/diagrams/`](../assets/diagrams/).
+`assets/banner/` создаёт [`tools/build_header.py`](../tools/build_header.py), `assets/infographics/` и `assets/icons/` — [`tools/build_visuals.py`](../tools/build_visuals.py); вручную они не правятся. Баннер — сгенерированная иллюстрация, а не скриншот продукта; числа на инфографике взяты из [ECOSYSTEM.ru.md](ECOSYSTEM.ru.md). Рисунки текущего квартала (`*-2026q4*`) в обеих папках создаёт [`tools/diagrams_current.py`](../tools/diagrams_current.py); рисунки 2 квартала 2026 — на [странице истории](HISTORY_2026Q2.ru.md). Схемы в `assets/diagrams/` создаются скриптом [`tools/build_diagrams.py`](../tools/build_diagrams.py) отдельными файлами на русском и английском; исходные PNG сохранены в [`../assets/diagrams/`](../assets/diagrams/).
 
 ## Чтение с телефона
 

@@ -54,6 +54,10 @@ AION is a working **internal prototype** (release line 0.1.0-alpha): a desktop a
 - **Who uses it.** ASRP only, for now; this is the owner's decision.
 - **What is not built yet.** The main design goal is that one short request, such as "develop a humanoid robot", runs a whole engineering project. AION cannot do this today.
 
+### The planned protection layer
+
+**Security Core** is ASRP's project for protecting the work of AI assistants, being developed as a protection layer for AION. Its purpose is to let an assistant do its job while the company's accounts and confidential materials stay out of its reach; it is an internal project in development, and it has not had an independent review.
+
 ## The hierarchy in numbers
 
 | Measure | Value | What it means |

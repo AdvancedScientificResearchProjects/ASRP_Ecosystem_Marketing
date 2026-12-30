@@ -88,7 +88,8 @@ ASRP_Ecosystem_Marketing/
 │     generator, money-flow notes
 ├── archive/
 │     # earlier README versions, kept
-│     verbatim
+│     verbatim, and the header of the
+│     last long one
 ├── tools/
 │     # inventory, no-loss check, visual
 │     generators

@@ -250,6 +250,13 @@
      "ru": "Открытое исследование UAP",
      "desc_en": "a public hub where every claim is a hypothesis: what was done, what is not established, the course that grows out of it",
      "desc_ru": "публичный хаб, где любое утверждение — гипотеза: что сделано, что не установлено, какой курс из него растёт"
+    },
+    {
+     "page": "docs/PRODUCT_ECOMONITOR",
+     "en": "ASRP EcoMonitor",
+     "ru": "ASRP EcoMonitor",
+     "desc_en": "environmental monitoring in development: instruments, satellite layers and people's reports on one map; what the demo shows, what is not built",
+     "desc_ru": "экологический мониторинг в разработке: приборы, спутниковые слои и сообщения людей на одной карте; что показывает демоверсия и чего пока нет"
     }
    ]
   },

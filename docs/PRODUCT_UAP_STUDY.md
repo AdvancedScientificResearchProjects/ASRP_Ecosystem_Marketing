@@ -38,6 +38,7 @@ The study itself is free to read. A course for engineers comes next (in developm
 - **Takes:** readers from interviews and from the school's free texts of 2021 (running).
 - **Gives:** material for the course and, later, engineers. This is [contour 5](PRODUCT_LINES.md#contour-5-from-the-uap-study-to-engineers).
 - **Shares a subject** with the Extrasensory Perception course: attention and perception. The study does not confirm what the course teaches.
+- **Is to compare notes with** [ASRP EcoMonitor](PRODUCT_ECOMONITOR.md), the environmental monitoring project: reports of unusual sightings beside weather, lightning and flight records (planned, not built). Such a check looks for ordinary explanations first.
 
 It passes no data to [GFS](PRODUCT_GFS.md) or the [Global Mental System](PRODUCT_GMS.md). They meet only in ASRP's [long-term vision](ECOSYSTEM.md#long-term-vision).
 
@@ -66,7 +67,7 @@ The public repository. There is no journal article and no patent application yet
 
 ---
 
-[← Whitepapers](../whitepaper/README.md) · [Research](README.md#research)
+[← Whitepapers](../whitepaper/README.md) · [Research](README.md#research) · [ASRP EcoMonitor →](PRODUCT_ECOMONITOR.md)
 
 [Main page](../README.md) · [ASRP in five minutes](ASRP_IN_FIVE_MINUTES.md) · [All pages](README.md)
 

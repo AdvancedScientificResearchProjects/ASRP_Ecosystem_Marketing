@@ -75,6 +75,10 @@ GFS grew out of ASRP's work on dreams. The idea can be followed through five pap
 
 A patent application for GFS has been filed by the researchers as individuals. It has not been granted; see [Research, patent applications and accreditations](RESEARCH_AND_IP.md).
 
+### A planned independent check
+
+[ASRP EcoMonitor](PRODUCT_ECOMONITOR.md), an environmental monitoring project in development, is planned to help with the checking. Its dated records of real events are to be set beside forecasts written down earlier, so that the outcome comes from a source that did not make the forecast. The link is not built, and the two projects exchange no data today.
+
 ### Where it may lead
 
 > **Long-term vision. Not a product, not a forecast, not an offer.** In ASRP's long-term vision, forecasting and UAP research (the study of unidentified anomalous phenomena) meet in one question: contact with other civilisations. GFS would carry the long-range forecast, and the hyperbolic field is the hypothesised carrier. Today the two share no data and no product, and this is an idea without results.
@@ -103,7 +107,7 @@ A patent application for GFS has been filed by the researchers as individuals. I
 | Billing | Plans and subscriptions | Working charges for a subscription |
 | Entry of dreams | The dream diary in the school bot | The [GMS](PRODUCT_GMS.md) database, and a clear consent for each use of a dream |
 | Forecast flow | The design, the marker model in development and API keys | A regular forecast delivered to a client |
-| Evidence | Publications on the idea | A dated public log: forecasts recorded before the event, hits and misses counted together |
+| Evidence | Publications on the idea | A dated public log: forecasts recorded before the event, hits and misses counted together; an independent record of events, planned from [EcoMonitor](PRODUCT_ECOMONITOR.md) |
 | First client | A description for companies and state bodies | A pilot with agreed success criteria |
 
 The log matters most. With it, a buyer can judge GFS by results.

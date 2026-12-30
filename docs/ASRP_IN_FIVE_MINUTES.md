@@ -70,6 +70,7 @@ Research grows from two roots. The first is **dreams**: five papers published be
 
 - the shop, the [DAAT crystal](PRODUCT_DAAT_CRYSTAL.md) and the [Inspira-X](PRODUCT_INSPIRA_X.md) breathing trainer: in development;
 - forecasts of the [Global Forecasting System](PRODUCT_GFS.md) and the UAP course: in development;
+- [ASRP EcoMonitor](PRODUCT_ECOMONITOR.md), environmental monitoring on one map: in development, a demo works in the browser;
 - diploma numbers, the role of certified operator and [ASRP.exchange](PRODUCT_EXCHANGE.md): planned.
 
 **Long-term vision** (not a product, not a forecast, not an offer)

@@ -70,6 +70,7 @@ Arcanum12th — онлайн-школа, в которой продаются 14
 
 - магазин, [кристалл DAAT](PRODUCT_DAAT_CRYSTAL.ru.md) и дыхательный тренажёр [Inspira-X](PRODUCT_INSPIRA_X.ru.md): в разработке;
 - прогнозы [Global Forecasting System](PRODUCT_GFS.ru.md) и курс по UAP: в разработке;
+- [ASRP EcoMonitor](PRODUCT_ECOMONITOR.ru.md), экологический мониторинг на одной карте: в разработке, демоверсия работает в браузере;
 - номера дипломов, роль сертифицированного оператора и [ASRP.exchange](PRODUCT_EXCHANGE.ru.md): план.
 
 **Долгосрочное видение** (не продукт, не прогноз и не предложение)

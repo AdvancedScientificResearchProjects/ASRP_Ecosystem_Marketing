@@ -81,7 +81,7 @@ Banners take the reader from one point to the next: from an article to a course,
 
 ### 4. Ecosystem payment
 
-Orders and payments for all connected products go through asrp.tech. The payment is built, and courses have already been sold through it (owner-stated, not verified). From every sale, 80% goes to the author or seller and 20% to the platform. A new product registers its item and price and uses the same payment, with no system of its own; the shop and the bot connect this way. Delivery of physical goods is handled with DHL (owner-stated, not verified); delivery, stock and returns inside the ecosystem payment are in development.
+Orders and payments for all connected products go through asrp.tech. The payment is built, and courses have already been sold through it (owner-stated, not verified). From every sale, 80% goes to the author or seller and 20% to the platform. A new product registers its item and price and uses the same payment, with no system of its own; the shop is planned to connect this way when it opens. Delivery of physical goods is handled with DHL (owner-stated, not verified); delivery, stock and returns inside the ecosystem payment are in development.
 
 ### 5. Back into research
 

@@ -576,7 +576,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: docs/ECOSYSTEM.md:192
+    locator: docs/ECOSYSTEM.md:196
     quote: asrp.media, asrp.science, asrp.tech, Arcanum12th_BOT, Arcanum12th.education and YouTube @ASRPtech are live
     relation: supports
   - source: self
@@ -1389,7 +1389,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: docs/ECOSYSTEM.md:168
+    locator: docs/ECOSYSTEM.md:172
     quote: 'Four study repositories are public: UAP Reverse Engineering, Blood Plasma, Agricultural, Yeast'
     relation: supports
   independence:
@@ -1483,11 +1483,11 @@ findings:
   design: n/a
   evidence:
   - source: study-hyperbolic-blood-plasma
-    locator: docs/ECOSYSTEM.md:175
+    locator: docs/ECOSYSTEM.md:179
     quote: Exploratory pilot; best result suggestive but inconclusive
     relation: supports
   - source: study-hyperbolic-blood-plasma
-    locator: docs/ECOSYSTEM.md:206
+    locator: docs/ECOSYSTEM.md:210
     quote: 'Blood plasma study: exploratory pilot, best result suggestive but inconclusive'
     relation: supports
   independence:
@@ -1532,7 +1532,7 @@ findings:
   design: n/a
   evidence:
   - source: study-hyperbolic-agricultural
-    locator: docs/ECOSYSTEM.md:176
+    locator: docs/ECOSYSTEM.md:180
     quote: Planned, no results (randomized trial designed; pilot material preliminary)
     relation: supports
   independence:
@@ -1577,7 +1577,7 @@ findings:
   design: n/a
   evidence:
   - source: study-hyperbolic-saccharomyces
-    locator: docs/ECOSYSTEM.md:177
+    locator: docs/ECOSYSTEM.md:181
     quote: "OSF project, registration not confirmed"
     relation: supports
   independence:
@@ -1667,11 +1667,11 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: docs/ECOSYSTEM.md:180
+    locator: docs/ECOSYSTEM.md:184
     quote: OSF preregistration was planned for 2026-04-22, no registration is linked
     relation: supports
   - source: self
-    locator: docs/ECOSYSTEM.md:180
+    locator: docs/ECOSYSTEM.md:184
     quote: OSF preregistration was planned for 2026-04-22, no registration is linked
     relation: supports
   independence:
@@ -1716,7 +1716,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: docs/ECOSYSTEM.md:184
+    locator: docs/ECOSYSTEM.md:188
     quote: Some materials require NDA.
     relation: supports
   independence:
@@ -1800,7 +1800,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: docs/ECOSYSTEM.md:190
+    locator: docs/ECOSYSTEM.md:194
     quote: VERIFIED** = confirmed by an automated request or by a file in this repository
     relation: supports
   independence:

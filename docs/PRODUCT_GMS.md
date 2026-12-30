@@ -50,7 +50,7 @@ GFS works between the database and the exchange. It is to compare dreams with ev
 | **[ASRP.fashion](PRODUCT_FASHION.md)** | clothing lines for dance and for lucid dreaming | planned |
 | **[Body Food System](PRODUCT_BODY_FOOD.md)** | personal nutrition; joined by theme, since diet is part of the 2023 dream method | planned |
 
-The UAP study stands outside the network. It passes no data to GMS or GFS and meets them only through the school.
+The UAP study stands outside the network. It passes no data to GMS or GFS and meets them only through the school. [ASRP EcoMonitor](PRODUCT_ECOMONITOR.md), environmental monitoring, stands outside too: its only planned link leads to GFS, as an independent record of real events.
 
 ## How it is meant to earn
 

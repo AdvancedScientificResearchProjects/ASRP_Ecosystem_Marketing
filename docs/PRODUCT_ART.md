@@ -36,7 +36,7 @@ ASRP.art is a point of sale: a person with an ASRP ID comes here to buy a work. 
 
 ## What is built today
 
-The whole path of a work is built:
+The whole path of a work is built. The payment step opens by the owner's decision, so sales are "built", not "running":
 
 1. The author files the work with its passport.
 2. Three experts report separately, without seeing each other's reports. The majority decides.

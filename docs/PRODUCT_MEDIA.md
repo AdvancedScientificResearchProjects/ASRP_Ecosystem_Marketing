@@ -43,7 +43,7 @@ Banners on articles already run. No advertiser, ad rate or banner revenue is rec
 ## What is built today
 
 - The site, with news and interviews written by authors and published by editors.
-- Paid access to premium articles through [ecosystem payment](TECH_BACKBONE.md).
+- Paid access to premium articles through [ecosystem payment](TECH_BACKBONE.md): built; it opens by the owner's decision.
 - A banner block on articles, fed from asrp.tech, where all promotions are kept.
 - Related materials: an article can link to a journal paper, a course or an artwork.
 - UTM tags: the site remembers which link brought a reader and stores it at registration.
@@ -80,7 +80,7 @@ The channels are described in [Media and channels](MEDIA_AND_CHANNELS.md).
 
 - "ASRP's own media outlet", not an independent publication.
 - An interview gives the speaker's view; it does not prove a scientific claim.
-- Paid reading is built. Do not name revenue or an audience in the millions.
+- Paid reading is built; do not say that it is running. Do not name revenue or an audience in the millions.
 - Agents draft, people publish.
 
 <!-- page-nav:start -->

@@ -13,7 +13,7 @@
       Columns: works (the start of every row, highlighted), applications, school courses, products. Meeting points are hypotheses
   24  all projects on one map: the five stations of the money wheel as bands from top to bottom, research first as the
       centre and the planned return of money to it up the margin; every project at its station with its stage and the
-      tabs of its contours, the school with its rule among the points of sale; under them the Global Mental System (what is being built, with the long-term vision as its own layer),
+      tabs of its contours, the school with its rule among the points of sale; under them the Global Mental System (what is being built, with the long-term vision as its own layer), EcoMonitor,
       the money from outside and operations and knowledge. The phone variant stacks the same groups
 
 One visual system with the money wheel and the contour figures (tools/money_wheel.py, tools/product_lines.py): the
@@ -467,7 +467,7 @@ TRUNK = (
      "panel": ("Open to a student", "Открыто ученику"),
      "next": ("on", "right", ("finished the course", "окончил курс")),
      "roles": (
-         {"stage": "built", "name": ("Research participant and co-author", "Участник исследований и соавтор"),
+         {"stage": "dev", "name": ("Research participant and co-author", "Участник исследований и соавтор"),
           "fact": ("the research tariff: a discount for voluntary consent that can be withdrawn; then an article with a DOI", "исследовательский тариф: скидка за добровольное согласие, которое можно отозвать; затем статья с DOI"), "pay": None},
          {"stage": "plan", "name": ("Member of a team trained together", "Участник команды, которая учится вместе"),
           "fact": ("teams learn to work in step; ASRP.drift is the planned platform", "команды учатся работать согласованно; ASRP.drift — запланированная платформа"), "pay": None},
@@ -862,6 +862,8 @@ T24 = {
     "parts": ("How a record is meant to move", "Как должна двигаться запись"), "inside": ("Projects inside the network", "Проекты внутри сети"),
     "vision": ("The economy of states of mind (contour 6): a recorded state has an author and can be licensed, and a fee on each exchange pays for basic science. The idea comes from the Banchenko-Market paper of 2023. No token and no marketplace exists.",
                "Экономика сознания (контур 6): у записанного состояния есть автор, его можно лицензировать, а комиссия с каждого обмена оплачивает фундаментальную науку. Идея взята из статьи «Рынок-Банченко» 2023 года. Ни токена, ни площадки не существует."),
+    "nature": ("What ASRP is building: monitoring of nature", "Что строит ASRP: наблюдение за природой"),
+    "nature_note": ("a separate project: outside GMS and the contours", "отдельный проект: вне GMS и вне контуров"),
     "outside": ("Money from outside", "Деньги извне"),
     "outside_note": ("for research and first batches; gifts and grants are not sales", "на исследования и первые партии; дары и гранты — не продажи"),
     "ops": ("Operations and knowledge", "Управление и знания"),
@@ -934,7 +936,7 @@ BANDS = (
         ("on", ("Engineering and science", "Инженерия и наука"),
          ("Embedded Systems; Microelectronics; RTOS and Embedded OS; Communication Protocols and Telemetry; Robotics; Security, SSH and Debugging; AI Agents; Finsler Geometry",
           "«Встроенные системы»; «Микроэлектроника»; «RTOS и встраиваемые ОС»; «Протоколы связи и телеметрия»; «Робототехника»; «Безопасность, SSH и отладка»; «ИИ-агенты»; «Финслерова геометрия»")),
-        ("built", ("Research tariff", "Исследовательский тариф"), ("a discount for voluntary consent that can be withdrawn", "скидка за добровольное согласие, которое можно отозвать")),
+        ("dev", ("Research tariff", "Исследовательский тариф"), ("a discount for voluntary consent that can be withdrawn", "скидка за добровольное согласие, которое можно отозвать")),
         ("on", ("Training for company teams", "Обучение команд компаний"), ("by request", "по запросу")),
         ("plan", ("Certified operator", "Сертифицированный оператор"), ("a role for a graduate who checks crystals", "роль выпускника, который проверяет кристаллы"))),
        ((_f("school")[0] + ", " + PRICE[0], _f("school")[1] + ", " + PRICE[1]), "on"), gate=True),
@@ -985,6 +987,12 @@ GMS_IN = (
         ("plan", ("ASRP.fashion", "ASRP.fashion"), ("clothing from living textiles", "одежда из живых тканей")),
         ("plan", ("Body Food System", "Body Food System"), ("personal nutrition", "персональное питание")))),
 )
+NATURE = G("ecomonitor", ("ASRP EcoMonitor", "ASRP EcoMonitor"), "dev", (),
+           ("Instruments, satellite layers, archives and people's reports on one map; each record is to show its source and how far it can be trusted. A demo works in the browser, there is no public service yet.",
+            "Приборы, спутниковые слои, архивы и сообщения людей на одной карте; у каждой записи будет виден источник и то, насколько ей можно доверять. Демоверсия работает в браузере, общедоступного сервиса пока нет."), (
+               ("plan", ("Link to GFS", "Связь с GFS"), ("dated records of real events as an independent check of forecasts", "записи о реальных событиях с датами как независимая проверка прогнозов")),
+               ("plan", ("Link to the UAP study", "Связь с исследованием UAP"), ("reports compared with weather, lightning and flight records", "сверка сообщений с данными о погоде, молниях и полётах"))),
+           (("installation and support, a workspace for companies, data services", "установка и поддержка, рабочее место для предприятий, услуги на основе данных"), "plan"))
 OUTSIDE = (
     G("patrons", _n("patrons"), "on", (8,), PATRONS),
     G("grants", ("Grants and funds", "Гранты и фонды"), "plan", (8,), _f("grants")),
@@ -1287,6 +1295,7 @@ def desc24(lang):
         L(T24["gms"]), words("plan", lang), L(T24["gms_note"]), L(T24["parts"]),
         " → ".join("%d. %s" % (k + 1, group_words(g, lang)) for k, g in enumerate(GMS_PARTS)),
         L(T24["inside"]), ". ".join(group_words(g, lang) for g in GMS_IN), pl.UI[lang]["vision_label"], L(T24["vision"]).rstrip(".")))
+    out.append("%s (%s): %s" % (L(T24["nature"]), L(T24["nature_note"]), group_words(NATURE, lang)))
     out.append("%s (%s): %s" % (L(T24["outside"]), L(T24["outside_note"]), ". ".join(group_words(g, lang) for g in OUTSIDE)))
     out.append("%s (%s): %s" % (L(T24["ops"]), L(T24["ops_note"]), ". ".join(group_words(g, lang) for g in OPS)))
     out.append(L(T24["key"]) + ": " + "; ".join("%d %s" % (c["number"], c["name_" + lang]) for c in CONTOURS))
@@ -1344,6 +1353,8 @@ def map_desktop(lang):
             f.link(poly((BX + 28, y + 3), (BX + 28, y + 25), (lane, y + 25), (lane, tops[0] + 28), (BX - 8, tops[0] + 28)), st, ARC_KIND24[i])
             y += 40
     y = gms_layer(f, X, y + 34, W, False)
+    y = section_head(f, X, y + 48, f.L(T24["nature"]), f.L(T24["nature_note"]), W) + 18
+    y = card_row(f, [NATURE], X, y, W)
     y = section_head(f, X, y + 48, f.L(T24["outside"]), f.L(T24["outside_note"]), W) + 18
     y = card_row(f, OUTSIDE, X, y, W, 12, [290, 190, 210, 240, 174])
     y = ops_strip(f, X, y + 34, W, 3)
@@ -1382,6 +1393,8 @@ def map_phone(lang):
             arc_caption(f, i, X + 50, y + 28, W - 60, f.L(T24["back"]))
             y += 28 + LEAD * 2
     y = gms_layer(f, X, y + 34, W, True)
+    y = section_head(f, X, y + 48, f.L(T24["nature"]), f.L(T24["nature_note"]), W) + 18
+    y = card_row(f, [NATURE], X, y, W)
     y = section_head(f, X, y + 48, f.L(T24["outside"]), f.L(T24["outside_note"]), W) + 18
     for g in OUTSIDE:
         y = card_row(f, [g], X, y, W) + 22

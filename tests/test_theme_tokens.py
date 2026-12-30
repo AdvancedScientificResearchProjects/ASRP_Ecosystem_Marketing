@@ -5,6 +5,9 @@
       free (fill-opacity, stroke-opacity, opacity) and so are none / url(#...) / currentColor
   T2  fonts: every font-family (attribute or CSS) is the theme's sans or mono stack
 
+The README header (docs/assets/banner) is not checked: it follows the headers of the other ASRP repositories, which have
+their own colours and font; tests/test_hub.py checks its stage colours and its font.
+
 docs/assets/interactive (the WebGL app) and the figures shown only on docs/VALUATION*.md (not ours: their generators
 are left as their owner wrote them) are not checked.
 """
@@ -19,6 +22,7 @@ ASSETS = os.path.join(ROOT, "docs", "assets")
 THEME = json.load(open(os.path.join(ROOT, "tools", "theme", "asrp-dark.json"), encoding="utf-8"))
 ALLOWED = {c.lower() for c in THEME["colors"].values()} | {"#1d6956", "#763d44"} | {"#ffffff", "#fff", "#000000", "#000"}
 NAMED_OK = {"none", "white", "black", "currentcolor", "transparent", "inherit"}
+HEADER = re.compile(r"^hero-banner(-mobile)?\.(en|ru)\.svg$")
 FONTS = {THEME["fonts"]["sans"], THEME["fonts"]["mono"]}
 VALUATION_ONLY = re.compile(r"^(valuation-(banchenko|bridge|crowdfunding|funding|scenarios|store|subsystems|tenders)(-mobile)?"
                             r"|money-engine|money-engine-full)\.(en|ru)\.svg$")
@@ -32,7 +36,7 @@ def figures():
         if "interactive" in os.path.relpath(d, ASSETS).split(os.sep):
             continue
         for f in sorted(files):
-            if f.endswith(".svg") and not VALUATION_ONLY.match(f):
+            if f.endswith(".svg") and not VALUATION_ONLY.match(f) and not HEADER.match(f):
                 yield os.path.join(d, f)
 
 

@@ -98,7 +98,7 @@ ASRP's own shop follows. A campaign launches the product, and the shop then keep
 
 ## How a product page connects to payment
 
-The shop does not need a payment system of its own. The product and its price are registered in [asrp.tech](TECH_BACKBONE.md), the buyer signs in with one ASRP ID, and the order goes through the ecosystem payment. This part is built, and courses have already been sold through it (owner-stated, not verified).
+The shop will not need a payment system of its own. By plan, the product and its price are registered in [asrp.tech](TECH_BACKBONE.md), the buyer signs in with one ASRP ID, and the order goes through the ecosystem payment. The payment is built, and courses have already been sold through it (owner-stated, not verified); the shop itself is in development.
 
 A course is delivered online. A crystal or a kit has to reach the buyer: delivery is handled with DHL (owner-stated, not verified). The delivery address, shipping, stock tracking and returns inside the ecosystem payment are in development.
 

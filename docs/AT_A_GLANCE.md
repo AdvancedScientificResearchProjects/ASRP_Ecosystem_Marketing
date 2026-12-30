@@ -42,15 +42,15 @@
 - **Who is behind it.** <!-- claim:s-mc-c13-readme -->Founders: Denis Banchenko (Founder & CEO) and Valeria Ovseannicova (Founder).<!-- /claim:s-mc-c13-readme --> CTO: Mykhailo Kapustin.
   [Team](TEAM.md).
 
-<picture><source media="(max-width: 600px)" srcset="assets/banner/hero-banner-mobile.en.svg"><img src="assets/banner/hero-banner.en.svg" width="100%" alt="ASRP Ecosystem Map: the ecosystem drawn as a building in section. Above the street, how far each part is built (9 running, 4 built, 6 in development, 10 planned, 1 long-term vision); below it, the piles it rests on (5 public studies, 11 publications and reports, 7 patent applications not granted, 2 legal entities); four doors: Partner, Support, Study, Read"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/banner/hero-banner-mobile.en.svg"><img src="assets/banner/hero-banner.en.svg" width="100%" alt="ASRP Ecosystem Map: a research observatory at night by a lake, its beam rising from an open dome. ASRP's projects glow above it as constellations, among them ASRP.science, the Arcanum12th school and GFS. The line under each name shows its stage: running, built, in development or planned."></picture>
 
 <details><summary>Figure description</summary>
 
-ASRP Ecosystem header drawn as a building in section. Above the street line is how far each part is built, one floor per stage and one window per part: 9 running (filled green), 4 built (double sky frames), 6 in development (violet dashes), 10 planned (grey dots) and 1 long-term vision (a star over the roof), counted from the stage table of the main page as of 29 December 2026. Piles going into the ground show what it rests on: 5 public studies and 11 publications and reports (ASRP Research Hub registry, checked 2026-12-21), 7 patent applications in 6 families, none granted (6 Kazakhstan national applications and PCT/KZ2026/000010, deemed withdrawn), and 2 legal entities (ASRP LLC, Florida, USA; TOO PNIR, Kazakhstan; the UK entity, dissolved in 2019, is not counted). Four doors at street level are the 4 ways to join: Partner, Support, Study, Read.
+Banner. Left: night, the Milky Way, mist between the hills, a lake. On a hill stands a research observatory; a crystal shines in its open faceted dome, a beam goes up into the sky and a person on the hill looks up. Light runs from the dome to every project: ASRP's own icons glow as constellations in the colour of their stage, lie on the water and flare as the beam passes. The line under each name shows its stage. Solid, running: Arcanum12th, ASRP.media, ASRP.science, UAP. Double, built: ASRP.art. Dashed, in development: DAAT, Inspira-X, GFS. Dotted, planned: GMS. GFS is joined to GMS, which it is a part of. The size of a constellation means distance, not importance. Right: the ASRP wordmark, 'Ecosystem map', the full name Advanced Scientific Research Projects, a short text and a key to the lines.
 
 </details>
 
-*The ecosystem as a building in section. Above the street, one window stands for one part in the [stage table of the main page](../README.md#how-far-each-part-is-built), as of 29 December 2026; below it are the piles it rests on.*
+*A research observatory and ASRP's projects as constellations above it. The line under each name shows the stage given in the [stage table of the main page](../README.md#how-far-each-part-is-built); size means distance, not importance.*
 
 ## How the parts feed each other
 

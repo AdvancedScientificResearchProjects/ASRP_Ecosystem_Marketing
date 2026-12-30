@@ -81,7 +81,7 @@ A revenue journal showing what each author has earned is built. Staff record the
 
 ## How a new product connects
 
-A new product registers its items and prices with asrp.tech and uses the same account and the same payment. The shop and the bot connect this way, and neither needs a payment system of its own.
+A new product registers its items and prices with asrp.tech and uses the same account and the same payment. The ASRP shop is planned to connect this way when it opens, so it will not need a payment system of its own. The school bot takes no payments: it sends the buyer to the website.
 
 A course or an article can be opened the moment it is paid for. A physical item also has to be delivered: delivery is handled with DHL (owner-stated, not verified), while the delivery address, shipping, stock and returns inside ecosystem payment are in development. The items themselves are listed in [Goods and crowdfunding](GOODS_AND_CROWDFUNDING.md).
 
@@ -90,7 +90,7 @@ A course or an article can be opened the moment it is paid for. A physical item 
 All promotions are managed in one place, asrp.tech:
 
 - **Banners** appear on the school, journal and art sites. The media shows them in its own block on article pages.
-- **Sales and coupons** are discount campaigns for the whole ecosystem, applied when the buyer pays.
+- **Sales and coupons** are discounts applied when the buyer pays. Coupons are built for the school and the media; in the journal they are built and open by the owner's decision; ASRP.art does not take them yet.
 
 This is how a reader of an article finds a course, and a student finds a product.
 

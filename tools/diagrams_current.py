@@ -806,7 +806,8 @@ def clusters(lang):
         ("res", mw.name("research", lang), None, [
             ("on", L("Studies", "Реестр исследований"), mw.fact("research", lang)),
             (None, L("Patent applications", "Патентные заявки"), L("7 in 6 families, filed by individuals, none granted", "7 в 6 семействах, поданы физическими лицами, ни одна не выдана")),
-            G("uap", L("11 tracks, open; stands outside GMS", "11 направлений, открытое; стоит вне GMS"))]),
+            G("uap", L("11 tracks, open; stands outside GMS", "11 направлений, открытое; стоит вне GMS")),
+            ("dev", "ASRP EcoMonitor", L("monitoring of nature; a demo works in the browser", "наблюдение за природой; демоверсия работает в браузере"))]),
         ("base", mw.UI[lang]["bridge"], None, [I("aion"), I("agents"), I("knowledge")]),
     )
 
@@ -893,12 +894,14 @@ def maturity(lang):
                    (None, L("Banners on articles", "Баннеры на статьях"), ""), (None, L("Authors' personal-key servers", "Серверы авторов с личным ключом"), L("journal, media, school, art", "журнал, СМИ, школа, арт")),
                    J("agents", mw.fact("agents", lang)), J("knowledge", L("memory and open hubs", "память и открытые хабы"))],
             "built": [J("payment", L("80% to the author or seller, 20% to the platform", "80 % автору или продавцу, 20 % платформе")), J("reading", mw.fact("reading", lang)),
-                      J("art", mw.fact("art", lang)), (None, L("Research tariff of the school", "Исследовательский тариф школы"), L("a discount for consent to use anonymised data", "скидка за согласие на использование обезличенных данных")),
+                      J("art", mw.fact("art", lang)),
                       (None, L("GFS plans, API keys, subscriptions", "Тарифы, ключи API и подписки GFS"), "")],
             "dev": [J("shop", L("delivery, stock and returns inside the ecosystem payment", "доставка, склад и возвраты внутри общей оплаты")), (None, L("Course programmes", "Программы курсов"), L("the programmes of 10 courses on sale are being written", "программы 10 курсов в продаже ещё пишутся")),
                     (None, L("UAP reverse engineering course", "Курс «Реверс-инжиниринг UAP»"), ""), (None, L("The media's share of banner sales", "Доля СМИ от продаж по баннеру"), ""),
                     (None, L("GFS billing and forecasts", "Счета и прогнозы GFS"), L("no accuracy is claimed", "точность не заявлена")),
-                    (None, L("Kapusta for subscriptions", "Оплата подписок «Капустой»"), L("an internal balance, no token", "внутренний баланс, без токена")), J("aion", L("internal prototype", "внутренний прототип"))],
+                    (None, L("Kapusta for subscriptions", "Оплата подписок «Капустой»"), L("an internal balance, no token", "внутренний баланс, без токена")),
+                    (None, L("Research tariff of the school", "Исследовательский тариф школы"), L("a discount for consent to use anonymised data", "скидка за согласие на использование обезличенных данных")),
+                    (None, "ASRP EcoMonitor", L("environmental monitoring; a demo works in the browser", "экологический мониторинг; демоверсия работает в браузере")), J("aion", L("internal prototype", "внутренний прототип"))],
             "plan": [(None, L("DAAT crystal campaign", "Кампания кристалла DAAT"), L("12 January 2027", "12 января 2027")), (None, L("ASRP.art prints campaign", "Кампания принтов ASRP.art"), L("2 March 2027", "2 марта 2027")),
                      (None, L("Inspira-X campaign", "Кампания Inspira-X"), L("13 April 2027", "13 апреля 2027")), (None, L("Tarot study cards", "Учебные карты Таро"), L("June 2027", "июнь 2027")),
                      (None, L("Embedded kit with book", "Набор по встроенным системам с книгой"), L("September 2027", "сентябрь 2027")),

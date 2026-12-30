@@ -12,8 +12,8 @@
       "png": true,
       "animations": 0,
       "human_review": "PENDING",
-      "viewBox": "0 0 470 916",
-      "min_font": 16.0
+      "viewBox": "0 0 480 967",
+      "min_font": 16.6
     },
     {
       "path": "docs/assets/banner/hero-banner-mobile.ru.svg",
@@ -21,8 +21,8 @@
       "png": true,
       "animations": 0,
       "human_review": "PENDING",
-      "viewBox": "0 0 470 916",
-      "min_font": 16.0
+      "viewBox": "0 0 480 994",
+      "min_font": 16.6
     },
     {
       "path": "docs/assets/banner/hero-banner.en.svg",
@@ -30,8 +30,8 @@
       "png": true,
       "animations": 0,
       "human_review": "PENDING",
-      "viewBox": "0 0 1200 636",
-      "min_font": 15.0
+      "viewBox": "0 0 1200 560",
+      "min_font": 16.7
     },
     {
       "path": "docs/assets/banner/hero-banner.ru.svg",
@@ -39,8 +39,8 @@
       "png": true,
       "animations": 0,
       "human_review": "PENDING",
-      "viewBox": "0 0 1200 636",
-      "min_font": 15.0
+      "viewBox": "0 0 1200 560",
+      "min_font": 16.7
     },
     {
       "path": "docs/assets/diagrams/01-taxonomy-2026q4-mobile.en.svg",
@@ -48,7 +48,7 @@
       "png": true,
       "animations": 13,
       "human_review": "PENDING",
-      "viewBox": "0 0 480 2437",
+      "viewBox": "0 0 480 2503",
       "min_font": 16.0
     },
     {
@@ -57,7 +57,7 @@
       "png": true,
       "animations": 14,
       "human_review": "PENDING",
-      "viewBox": "0 0 480 2577",
+      "viewBox": "0 0 480 2643",
       "min_font": 16.0
     },
     {
@@ -66,7 +66,7 @@
       "png": true,
       "animations": 9,
       "human_review": "PENDING",
-      "viewBox": "0 0 1200 1366",
+      "viewBox": "0 0 1200 1432",
       "min_font": 16.0
     },
     {
@@ -75,7 +75,7 @@
       "png": true,
       "animations": 9,
       "human_review": "PENDING",
-      "viewBox": "0 0 1200 1386",
+      "viewBox": "0 0 1200 1472",
       "min_font": 16.0
     },
     {
@@ -1270,7 +1270,7 @@
       "path": "docs/assets/diagrams/20-line-dreams-mobile.en.svg",
       "xml_valid": true,
       "png": true,
-      "animations": 10,
+      "animations": 9,
       "human_review": "PENDING",
       "viewBox": "0 0 480 3626",
       "min_font": 16.0
@@ -1279,7 +1279,7 @@
       "path": "docs/assets/diagrams/20-line-dreams-mobile.ru.svg",
       "xml_valid": true,
       "png": true,
-      "animations": 10,
+      "animations": 9,
       "human_review": "PENDING",
       "viewBox": "0 0 480 3689",
       "min_font": 16.0
@@ -1288,7 +1288,7 @@
       "path": "docs/assets/diagrams/20-line-dreams.en.svg",
       "xml_valid": true,
       "png": true,
-      "animations": 19,
+      "animations": 17,
       "human_review": "PENDING",
       "viewBox": "0 0 1200 1696",
       "min_font": 16.0
@@ -1297,7 +1297,7 @@
       "path": "docs/assets/diagrams/20-line-dreams.ru.svg",
       "xml_valid": true,
       "png": true,
-      "animations": 19,
+      "animations": 17,
       "human_review": "PENDING",
       "viewBox": "0 0 1200 1713",
       "min_font": 16.0
@@ -1596,7 +1596,7 @@
       "png": true,
       "animations": 4,
       "human_review": "PENDING",
-      "viewBox": "0 0 470 7955",
+      "viewBox": "0 0 470 8333",
       "min_font": 16.0
     },
     {
@@ -1605,7 +1605,7 @@
       "png": true,
       "animations": 4,
       "human_review": "PENDING",
-      "viewBox": "0 0 470 8432",
+      "viewBox": "0 0 470 8852",
       "min_font": 16.0
     },
     {
@@ -1614,7 +1614,7 @@
       "png": true,
       "animations": 4,
       "human_review": "PENDING",
-      "viewBox": "0 0 1200 3688",
+      "viewBox": "0 0 1200 3938",
       "min_font": 16.0
     },
     {
@@ -1623,7 +1623,7 @@
       "png": true,
       "animations": 4,
       "human_review": "PENDING",
-      "viewBox": "0 0 1200 3847",
+      "viewBox": "0 0 1200 4097",
       "min_font": 16.0
     },
     {
@@ -1857,7 +1857,7 @@
       "png": true,
       "animations": 11,
       "human_review": "PENDING",
-      "viewBox": "0 0 480 1872",
+      "viewBox": "0 0 480 1939",
       "min_font": 16.0
     },
     {
@@ -1866,7 +1866,7 @@
       "png": true,
       "animations": 11,
       "human_review": "PENDING",
-      "viewBox": "0 0 480 1920",
+      "viewBox": "0 0 480 1987",
       "min_font": 16.0
     },
     {
@@ -1875,7 +1875,7 @@
       "png": true,
       "animations": 6,
       "human_review": "PENDING",
-      "viewBox": "0 0 1200 769",
+      "viewBox": "0 0 1200 809",
       "min_font": 16.0
     },
     {

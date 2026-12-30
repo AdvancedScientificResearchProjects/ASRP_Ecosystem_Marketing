@@ -288,12 +288,12 @@
   {
    "check": "H9_december_en_missing",
    "match": ": ASRP Ecosystem header drawn as a building in section.",
-   "reason": "Text equivalent of the banner. The banner now counts the stage table of README (29 December 2026) instead of the Q2 list; the Q2 counts 4, 12 and 3 stand on docs/STATUS_TODAY, docs/AT_A_GLANCE and docs/HISTORY_2026Q2, the studies, applications and entities are unchanged in the new text."
+   "reason": "Text equivalent of a banner that is no longer shown (a building; since 30 December 2026 the header is an observatory). Its Q2 counts 4, 12 and 3 stand on docs/STATUS_TODAY, docs/AT_A_GLANCE and docs/HISTORY_2026Q2; studies, publications, applications and legal entities stand on docs/RESEARCH_AND_IP and docs/LEGAL_ENTITIES. The old banner itself is kept in archive/docs/assets/banner/."
   },
   {
    "check": "H9_december_ru_missing",
    "match": ": Шапка «Экосистема ASRP» нарисована как здание в разрезе.",
-   "reason": "Text equivalent of the banner. The banner now counts the stage table of README.ru (29 December 2026) instead of the Q2 list; the Q2 counts 4, 12 and 3 stand on docs/STATUS_TODAY.ru, docs/AT_A_GLANCE.ru and docs/HISTORY_2026Q2.ru, the studies, applications and entities are unchanged in the new text."
+   "reason": "Text equivalent of a banner that is no longer shown (a building; since 30 December 2026 the header is an observatory). Its Q2 counts 4, 12 and 3 stand on docs/STATUS_TODAY.ru, docs/AT_A_GLANCE.ru and docs/HISTORY_2026Q2.ru; studies, publications, applications and legal entities stand on docs/RESEARCH_AND_IP.ru and docs/LEGAL_ENTITIES.ru. The old banner itself is kept in archive/docs/assets/banner/."
   }
  ]
 }
