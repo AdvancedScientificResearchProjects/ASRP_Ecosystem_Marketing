@@ -25,7 +25,7 @@
 
 ## What question it asks
 
-The question grew out of one observation. In 2023 eight people from one group kept dream diaries, four of them irregularly. After a month they began to watch one series at a set time and to discuss it after each episode. The researchers compared the dreams of the 30 days before the viewing began and of the 30 days from its start ([2024 paper](https://doi.org/10.33140/IIMJ.02.01.06)).
+The scientific starting point is one observation; it does not establish how the question itself arose. In 2023 eight people from one group kept dream diaries, four of them irregularly. After a month they began to watch one series at a set time and to discuss it after each episode. The researchers compared the dreams of the 30 days before the viewing began and of the 30 days from its start ([2024 paper](https://doi.org/10.33140/IIMJ.02.01.06)).
 
 - The images that the researchers marked as shared markers became more frequent: doors, trees, flows of energy. Halls, a labyrinth and books were also dreamed of more often.
 - The participants began to appear in each other's dreams more often: in 55 dreams out of 202 (27%) against 21 out of 164 (13%). This includes one participant's dream about another; it does not mean that two people saw the same dream.

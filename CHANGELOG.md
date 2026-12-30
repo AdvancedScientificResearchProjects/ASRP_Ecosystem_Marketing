@@ -6,6 +6,8 @@
 
 ## 2026-12-30 — two pictures on the main page, dream studies, pages for FBHFS and the biophotonic system
 
+- The research section has a new block, “How results change what we build”: three examples with numbers from the papers and a
+  note on what has already changed and what is still a plan.
 - “How we earn” and “For partners”: today's sales (courses and software to order) are separated from future ones (objects,
   sales by authors with an 80% share, charging for access); the pilot for companies is an offer to discuss a joint test.
   The tile “BCI (neural interface)” leads to the technical review. The GFS page's contents link to “How we will check a forecast”.

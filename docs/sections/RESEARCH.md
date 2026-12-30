@@ -12,7 +12,7 @@ Research stands at the centre of ASRP. Our mission is to integrate scattered dis
 
 *An open scientific journal. On the left is a question, on the right a chart: the dotted line shows what was expected, the dots show what was measured. There is no growth, the page carries a red cross, and it is open to everyone all the same. The chart is only an illustration.*
 
-**On this page:** [Six areas of our scientific programme](#six-areas-of-our-scientific-programme) · [The questions we are testing now](#the-questions-we-are-testing-now) · [How we run a study](#how-we-run-a-study) · [Four methods of working with dreams](#four-methods-of-working-with-dreams) · [BCI (neural interface)](#bci-neural-interface) · [Who might use the results](#who-might-use-the-results) · [What we have published and what we are working on](#what-we-have-published-and-what-we-are-working-on) · [Projects and their stages](#projects-and-their-stages) · [Where to read about it](#where-to-read-about-it) · [What research gives other projects and what it takes](#what-research-gives-other-projects-and-what-it-takes) · [Patent applications](#patent-applications) · [Where next](#where-next)
+**On this page:** [Six areas of our scientific programme](#six-areas-of-our-scientific-programme) · [The questions we are testing now](#the-questions-we-are-testing-now) · [How we run a study](#how-we-run-a-study) · [Four methods of working with dreams](#four-methods-of-working-with-dreams) · [BCI (neural interface)](#bci-neural-interface) · [Who might use the results](#who-might-use-the-results) · [What we have published and what we are working on](#what-we-have-published-and-what-we-are-working-on) · [Projects and their stages](#projects-and-their-stages) · [Where to read about it](#where-to-read-about-it) · [How results change what we build](#how-results-change-what-we-build) · [What research gives other projects and what it takes](#what-research-gives-other-projects-and-what-it-takes) · [Patent applications](#patent-applications) · [Where next](#where-next)
 
 ## Six areas of our scientific programme
 
@@ -148,6 +148,14 @@ One list of 14 studies. It shows their stage, how they are linked with papers an
 <a href="../../whitepaper/README.md"><img align="left" width="84" src="../assets/sections/tile-papers.svg" alt="All scientific publications"></a>
 **[All scientific publications](../../whitepaper/README.md)**<br>
 ASRP papers in different journals, with authors and abstracts: dreams, forecasting, GMS and GFS, breathing.<br clear="left">
+
+## How results change what we build
+
+For us the result of an experiment is not only a number. More often it changes how we set up the next experiment and what we build next. Three examples, each saying what has already changed and what is still a plan.
+
+- **Blood plasma → a rule for reading images.** On the same images one AI model picked one sample 8 times out of 15 when it did not see the labels, and never when it did. The label suggested the answer. *Already changed:* we count only blind scores. Details on the [FBHFS](../PRODUCT_FBHFS.md) page.
+- **Breathing → the next experiment with Inspira-X.** In the [pilot](https://doi.org/10.66082/asrp-2026-001) 77 people over four weeks went on average from 16.6 to 12.5 breaths a minute. There was no comparison group, so the cause cannot be named. *Plan:* repeat the study with a comparison group; it stands in the list of work on [Inspira-X](../PRODUCT_INSPIRA_X.md).
+- **A group's dreams → the starting point of ASRP.drift.** In the diaries of eight participants we counted how often they dreamt of one another. After the group began to watch and discuss one series together, there were 55 such dreams out of 202 against 21 out of 164 ([a 2024 paper](https://doi.org/10.33140/IIMJ.02.01.06)). This is an observation without a comparison group, and it names no cause. *What we want to check in* [ASRP.drift](../PRODUCT_DRIFT.md): whether the agreement of participants' signals is linked to how a team copes with a shared task. We have not run such an experiment yet.
 
 ## What research gives other projects and what it takes
 
