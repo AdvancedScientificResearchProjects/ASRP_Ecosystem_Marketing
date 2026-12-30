@@ -16,15 +16,15 @@
 
 **Same research, different complexity, different audience.**
 
-<picture><source media="(max-width: 600px)" srcset="assets/diagrams/07-frequency-ladder-mobile.en.svg"><img src="assets/diagrams/07-frequency-ladder.en.svg" alt="Frequency ladder of content"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/07-frequency-ladder-2026q4-mobile.en.svg"><img src="assets/diagrams/07-frequency-ladder-2026q4.en.svg" alt="Frequency ladder: from a study to a course, 29 December 2026"></picture>
 
 <details><summary>Figure description</summary>
 
-Frequency ladder of content. ASRP.science: Self-published paper (peer review not documented), target: \~1K readers (live (stated)); ASRP.media: Science-popularising article, target: \~100K readers (live (stated)); YouTube @ASRPtech: Explainer video, target: \~1M viewers (in development); TikTok / Shorts / Reels: 30-sec hook, target: \~10M views (channels exist (stated)); Arcanum12th\_BOT: Funnel entry (live (stated)); Arcanum12th.education: Course (in development). Affiliate sale (Amazon affiliate banners; active (stated)).
+A ladder of four steps and the reader's way from the media to a course. As of 29 December 2026. Cards: 1. Study (for researchers; 14 studies, 5 public; running); 2. Journal article (ASRP.science, for specialists; 3 articles with DOI, own imprint; running); 3. Article or interview (ASRP.media, for any reader; 29 documents in the catalogue; running); 4. Post or video (for those who scroll a feed; followers on 30 June 2026, stated by the project:; YouTube 447, TikTok 6,014; running); School bot (free entry to the school; running); Arcanum12th school (14 courses on sale, USD 1,480 to 9,990; running). Links: 1. Study → 2. Journal article (study becomes a publication, running); 2. Journal article → 3. Article or interview (media retells the journal article, planned); 4. Post or video → 3. Article or interview (posts and video bring readers, running); 3. Article or interview → School bot (call to action in articles, running); School bot → Arcanum12th school (bot leads to a course, running). The numbers are what is on record, not targets of reach. The first task is the planned link: none of the three journal articles has been retold by the media yet. Line styles: solid is running, double is built, long dashes are in development, dots are planned.
 
 </details>
 
-> **Since the figure was drawn (29 December 2026).** The Arcanum12th school has 14 courses on sale and 1 in development ([School](SCHOOL.md)). No advertiser, affiliate or banner revenue is on record for ASRP.media ([ASRP.media](PRODUCT_MEDIA.md)).
+*As of 29 December 2026. The Q2 2026 figure is in the [history](HISTORY_2026Q2.md#07-frequency-ladder).*
 
 - Journal builds credibility.
 - Media translates for general audience.

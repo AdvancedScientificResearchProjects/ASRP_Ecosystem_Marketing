@@ -26,7 +26,13 @@ if HERE not in sys.path:
     sys.path.insert(0, HERE)
 
 from svgkit import (ROOT, C, BG0, PANEL, PANEL_HI, LINE, INK, MUTED, TEAL, VIOLET, GOLD, GREEN, PLANNED,  # noqa: E402
-                    RADIUS, FS_SMALL, FS_KICKER, svg_open, text, text_width, wrap)
+                    RADIUS, FS_KICKER, svg_open, text, text_width, wrap)
+
+# One type scale for every figure of this family (wheel, contours and roads, current-quarter figures, overviews):
+# title 28 (24 on the phone), subtitle 17, section head 18, body and captions 16. 16 units on a 1200 canvas stay
+# above 11 px in GitHub's 830 px column; nothing is drawn smaller.
+FS_SMALL = 16
+FS_HEAD = 18
 
 DATA = json.load(open(os.path.join(ROOT, "docs", "data", "money_wheel.json"), encoding="utf-8"))
 NODE = {n["id"]: n for n in DATA["nodes"]}
@@ -37,7 +43,15 @@ OUT = "docs/assets/diagrams/19-money-wheel%s.%s.svg"
 NB = "\u00a0"
 
 STAGES = ("on", "built", "dev", "plan")
-COLOR = {"on": GREEN, "built": TEAL, "dev": VIOLET, "plan": PLANNED}
+COLOR = {"on": GREEN, "built": TEAL, "dev": VIOLET, "plan": PLANNED, "vision": INK}
+# The fifth layer is not a stage of the data: the long-term vision has no plan and no date. It is drawn in its own
+# way everywhere (sparse light dots, a four-point star, its words) and never carries gold or travellers.
+VISION_WORD = {"en": "long-term vision", "ru": "долгосрочное видение"}
+VISION_DASH = " stroke-dasharray='0.1 7' stroke-linecap='round'"
+# where each of the founder's eight contours (figure 21, docs/data/product_lines.json) touches the wheel: arc index
+CONTOUR_ARC = {1: 1, 2: 4, 3: 0, 4: 2, 5: 1, 6: 2, 7: 0, 8: 3}
+LINES = json.load(open(os.path.join(ROOT, "docs", "data", "product_lines.json"), encoding="utf-8"))
+CONTOURS = LINES["contours"]
 MOVES = ("on", "built")
 
 # five stations, clockwise from the upper left; the arc after each station and the JSON lines it stands for
@@ -65,6 +79,8 @@ UI = {
         "lg_note": "Dots move only on running and built lines. The coin is empty where the wheel is not closed yet.",
         "lg_ev": "How an amount is known", "lg_bank": "No amount here is bank-confirmed.",
         "earn": ["ASRP earns here:", "20% of each sale"], "path": "Reader's path",
+        "bridge": "Operations and knowledge", "gate_tab": "gate to a role", "c": "contour ", "ckey": "Where the eight contours touch the wheel",
+        "cnote": "The wheel is the mechanism, the contours are the story: figure 21 shows all eight.",
     },
     "ru": {
         "title": "Колесо денег ASRP", "sub": "Как устроен общий заработок проектов ASRP. На" + NB + "%s.",
@@ -78,6 +94,8 @@ UI = {
         "lg_note": "Точки идут только по линиям «работает» и «построено». Монета пустая там, где круг ещё не замкнут.",
         "lg_ev": "Откуда известна сумма", "lg_bank": "Ни одна сумма не подтверждена банком.",
         "earn": ["Здесь зарабатывает ASRP:", "20 % с каждой продажи"], "path": "Путь читателя",
+        "bridge": "Управление и знания", "gate_tab": "вход в роль", "c": "контур ", "ckey": "Где восемь контуров касаются колеса",
+        "cnote": "Колесо — механизм, контуры — сюжет: все восемь на рисунке 21.",
     },
 }
 
@@ -136,7 +154,7 @@ def fact(nid, lang):
 
 
 def stage_word(st, lang):
-    return DATA["stages"][st][lang]
+    return VISION_WORD[lang] if st == "vision" else DATA["stages"][st][lang]
 
 
 def evidence(ev, lang):
@@ -203,21 +221,29 @@ def describe(lang):
             "the shop: %s, %s. Two side loops: %s (%s); %s, %s (%s). Reader's path: %s. "
             "Under the wheel, %s: %s. Line styles: solid is running, double is built, long dashes are in development, dots are "
             "planned; moving dots appear only on running and built lines, and the coin that goes round the wheel is an empty "
-            "outline on the others. No amount is bank-confirmed; patrons' gifts are not revenue. As of %s."
+            "outline on the others. %s No amount is bank-confirmed; patrons' gifts are not revenue. As of %s."
             % ("; ".join(steps), listed(SOURCES), listed([s for s, _ in SALES]), name("author_share", lang), name("platform_share", lang),
                w(EDGE["L19"]["stage"]), UI[lang]["arcs"][3], w(EDGE["L21"]["stage"]), earn, inflows, inflow(*LAUNCH), EDGE["L29"][lang], EDGE["L24"][lang], w(EDGE["L24"]["stage"]),
-               op[0], op[1], w(EDGE["L25"]["stage"]), path, RING["bridge"][lang].lower(), bases, date(lang)))
+               op[0], op[1], w(EDGE["L25"]["stage"]), path, UI[lang]["bridge"].lower(), bases, contour_words(lang), date(lang)))
     return glue(
         "Колесо из пяти станций, читается по часовой стрелке: %s. Каждая дуга показывает среднюю (медианную) стадию звеньев, "
         "которые она объединяет. Внимание приходит из источников: %s. Точки продажи: %s. Каждая продажа делится: %s, %s (%s); "
         "%s (%s), поэтому круг ещё не замкнут. У станции оплаты отмечено: %s. Внешние притоки предназначены для исследований: %s. "
         "Ещё один приток идёт в магазин: %s, %s. Две боковые петли: %s (%s); %s, %s (%s). Путь читателя: %s. Под колесом — %s: %s. Стили линий: сплошная — работает, двойная — построено, длинный "
         "штрих — в разработке, точечная — план; движущиеся точки есть только на линиях «работает» и «построено», а монета, "
-        "которая обходит круг, на остальных дугах превращается в пустой контур. Ни одна сумма не подтверждена банком; дары "
+        "которая обходит круг, на остальных дугах превращается в пустой контур. %s Ни одна сумма не подтверждена банком; дары "
         "меценатов — не выручка. Данные на %s."
         % ("; ".join(steps), listed(SOURCES), listed([s for s, _ in SALES]), name("author_share", lang), name("platform_share", lang),
            w(EDGE["L19"]["stage"]), UI[lang]["arcs"][3], w(EDGE["L21"]["stage"]), earn, inflows, inflow(*LAUNCH), EDGE["L29"][lang], EDGE["L24"][lang], w(EDGE["L24"]["stage"]),
-           op[0], op[1], w(EDGE["L25"]["stage"]), path, RING["bridge"][lang].lower(), bases, date(lang)))
+           op[0], op[1], w(EDGE["L25"]["stage"]), path, UI[lang]["bridge"].lower(), bases, contour_words(lang), date(lang)))
+
+
+def contour_words(lang):
+    """Which arc of the wheel each contour mark stands on."""
+    ring = [RING[s][lang] for s in STATIONS]
+    items = "; ".join("%s%d %s: %s → %s" % (UI[lang]["c"], c["number"], c["name_" + lang], ring[CONTOUR_ARC[c["number"]]],
+                                             ring[(CONTOUR_ARC[c["number"]] + 1) % 5]) for c in CONTOURS)
+    return "%s: %s. %s" % (UI[lang]["ckey"], items, UI[lang]["cnote"])
 
 
 # --- geometry ---------------------------------------------------------------------------------------------
@@ -281,6 +307,9 @@ class Fig:
         """Shape of a stage: full disc, ring with a dot, half disc, empty dotted circle."""
         c = COLOR[st]
         ring = "<circle cx='%s' cy='%s' r='5.5' fill='none' stroke='%s' stroke-width='1.8'%s/>"
+        if st == "vision":      # a four-point star
+            self.top.append("<path d='M%s,%s l2,5 l5,2 l-5,2 l-2,5 l-2,-5 l-5,-2 l5,-2 z' fill='%s'/>" % (f1(x), f1(y - 7), c))
+            return
         self.top.append({
             "on": "<circle cx='%s' cy='%s' r='6' fill='%s'/>" % (f1(x), f1(y), c),
             "built": ring % (f1(x), f1(y), c, "") + "<circle cx='%s' cy='%s' r='2.3' fill='%s'/>" % (f1(x), f1(y), c),
@@ -310,6 +339,8 @@ class Fig:
             self.lines.append(base % (cv.d, c, f1(w * 2.1), "") + base % (cv.d, BG0, f1(w * 0.95), ""))
         elif st == "dev":
             self.lines.append(base % (cv.d, c, w, " stroke-dasharray='14 8' class='dv'"))
+        elif st == "vision":
+            self.lines.append(base % (cv.d, c, f1(w * 0.85), VISION_DASH))
         else:
             dot = w * (1.25 if w < 4 else 0.85)
             gap = 88 / round(88 / (dot * 2.15))   # the march moves 88 units, a whole number of periods
@@ -382,6 +413,14 @@ class Fig:
             "<g>%s<circle r='%s' fill='%s' fill-opacity='.3'/><circle r='%s' fill='%s' stroke='%s' stroke-width='2'/></g>"
             "<circle r='%s' fill='%s' stroke='%s' stroke-width='2' stroke-dasharray='4 3' opacity='0'>%s</circle></g>"
             % (ring, tog % ";".join(full), f1(k * 1.7), GOLD, f1(k), GOLD, INK, f1(k), BG0, PLANNED, tog % ";".join(empty)))
+        # the eight contours: a numbered tab where each of them touches the wheel (on the track, or inside it on the phone)
+        inside = R < 200
+        for i in range(5):
+            ids = [n for n in sorted(CONTOUR_ARC) if CONTOUR_ARC[n] == i]
+            step = math.degrees(32 / R)
+            a0 = ANGLES[i] + trim + 1 + math.degrees(21 / R)
+            for k, n in enumerate(ids):   # on the phone the stations leave room for one tab only: two stand one behind the other
+                self.badge(*(polar(cx, cy, R - 27 - 28 * k, ANGLES[i] + 36) if inside else polar(cx, cy, R, a0 + k * step)), n)
         spots = []
         for i, s in enumerate(STATIONS):
             x, y = polar(cx, cy, R, ANGLES[i])
@@ -391,13 +430,47 @@ class Fig:
             extra = name("asrp_id", self.lang) if s == "account" else None
             n = len(lines) + (1 if extra else 0)
             ty = y - n * 10 + 24
-            self.t(x, ty - 22, str(i + 1), FS_KICKER, GOLD, "middle", 700)
+            self.t(x, ty - 22, str(i + 1), FS_KICKER, MUTED, "middle", 700)
             for ln in lines:
                 self.t(x, ty, ln, size, INK, "middle", 700)
                 ty += 20
             if extra:
                 self.t(x, ty, extra, FS_SMALL, MUTED, "middle")
         return spots
+
+    def gate_icon(self, x, y):
+        """An arch with a keyhole: the gate. (x, y) is its centre."""
+        self.top.append("<path d='M%s,%s v-9 a7,7 0 0 1 14,0 v9 z' fill='none' stroke='%s' stroke-width='1.8'/><circle cx='%s' cy='%s' r='1.9' fill='%s'/>"
+                        % (f1(x - 7), f1(y + 8), INK, f1(x), f1(y + 1), INK))
+
+    def gate_tab(self, right, y):
+        """The mark of accreditation on the upper edge of a card: the icon and the words, never a colour alone."""
+        word = UI[self.lang]["gate_tab"]
+        w = text_width(word, FS_SMALL, True) + 44
+        self.top.append("<rect x='%s' y='%s' width='%s' height='26' rx='13' fill='%s' stroke='%s' stroke-width='1.8'/>" % (f1(right - w), f1(y - 13), f1(w), BG0, INK))
+        self.gate_icon(right - w + 18, y - 1)
+        self.t(right - w + 32, y + 5.5, word, FS_SMALL, INK, "start", 700)
+
+    def badge(self, x, y, n):
+        """Mark of contour n: a small tab with its number, the same on figure 21."""
+        self.top.append("<rect x='%s' y='%s' width='26' height='24' rx='6' fill='%s' stroke='%s' stroke-width='1.8'/>" % (f1(x - 13), f1(y - 12), BG0, INK))
+        self.t(x, y + 5.5, str(n), FS_SMALL, INK, "middle", 700)
+
+    def contour_key(self, x, y, w, cols):
+        """The key of the eight tabs: number and name, then the sentence that ties the wheel to figure 21."""
+        ui = UI[self.lang]
+        self.t(x, y, ui["ckey"], FS_HEAD, TEAL, "start", 700)
+        y += 30
+        cw = w / cols
+        for r in range(0, len(CONTOURS), cols):
+            part = CONTOURS[r:r + cols]
+            rows = [wrap(glue(c["name_" + self.lang]), FS_SMALL, cw - 56) for c in part]
+            for k, (c, ls) in enumerate(zip(part, rows)):
+                self.badge(x + k * cw + 13, y - 5, c["number"])
+                for j, ln in enumerate(ls):
+                    self.t(x + k * cw + 38, y + 20 * j, ln, FS_SMALL, INK)
+            y += 20 * max(map(len, rows)) + 10
+        return self.para(x, y + 6, ui["cnote"], w)
 
     def sample(self, x, y, st):
         self.line(poly((x, y), (x + 44, y)), st, move=False)
@@ -459,11 +532,12 @@ def studies(lang):
 def reader_path(f, y):
     """One row across the figure: journal, media, school bot, school, with a captioned line between each two."""
     ui, lang = UI[f.lang], f.lang
-    f.t(16, y, ui["path"], FS_SMALL, TEAL, "start", 700)
+    f.t(16, y, ui["path"], FS_HEAD, TEAL, "start", 700)
     ids = [EDGE[PATH[0]]["from"]] + [EDGE[x]["to"] for x in PATH]
     ws = [text_width(name(i, lang), FS_SMALL, True) + 28 for i in ids]
     gap = (1168 - sum(ws)) / len(PATH)
-    y, x = y + 32, 16
+    tall = max(len(wrap(EDGE[k][lang], FS_SMALL, gap - 16)) for k in PATH)
+    y, x = y + 12 + 20 * tall, 16
     for k, i in enumerate(ids):
         b = f.card(x, y, ws[k], f.rows(ws[k], name(i, lang)), NODE[i]["stage"])
         mid = y + b[3] / 2
@@ -486,7 +560,7 @@ def desktop(lang):
     cx, cy, R, r = 607, 470, 255, 72
     spots = f.wheel(cx, cy, R, r, 16)
     att, _, sale, pay, res = spots
-    LX, LW, RX, RW = 16, 236, 956, 214
+    LX, LW, RX, RW = 16, 236, 948, 226
 
     # hub and arc captions, inside the ring
     for i, s in enumerate(ui["hub"]):
@@ -502,7 +576,7 @@ def desktop(lang):
 
     # attention sources -> station 1
     y = 114
-    f.t(LX, y, ui["sources"], FS_SMALL, TEAL, "start", 700)
+    f.t(LX, y, ui["sources"], FS_HEAD, TEAL, "start", 700)
     y += 12
     boxes = {}
     for n in SOURCES:
@@ -517,7 +591,7 @@ def desktop(lang):
 
     # outside inflows -> station 5
     y = max(y + 26, 505)
-    f.t(LX, y, ui["inflows"], FS_SMALL, TEAL, "start", 700)
+    f.t(LX, y, ui["inflows"], FS_HEAD, TEAL, "start", 700)
     y += 12
     for i, (n, lid) in enumerate(INFLOWS):
         b = f.card(LX, y, LW, inflow_rows(f, n, lid, LW), EDGE[lid]["stage"])
@@ -572,11 +646,12 @@ def desktop(lang):
 
     # legend in the space under the wheel, then the base band
     end = legend(f, 420, ey + 84 + 36, 480, 2)
-    y = reader_path(f, max(left_end, right_end, end) + 32)
+    y = f.contour_key(16, max(left_end, right_end, end) + 40, 1168, 4)
+    y = reader_path(f, y + 22)
     rows = [base_rows(f, n, 370) for n in BASE]
     h = max(f.card_h(x) for x in rows)
     f.under.append("<rect x='10' y='%s' width='1180' height='%s' rx='%d' fill='%s' stroke='%s'/>" % (f1(y), f1(h + 56), RADIUS + 2, PANEL_HI, LINE))
-    title = RING["bridge"][lang]
+    title = ui["bridge"]
     f.t(24, y + 28, title, FS_KICKER, INK, "start", 700)
     f.t(24 + text_width(title, FS_KICKER, True) + 14, y + 28, ui["base"], FS_SMALL, MUTED)
     for i, n in enumerate(BASE):
@@ -595,7 +670,7 @@ def phone(lang):
 
     # attention sources, two columns over the wheel
     y += 12
-    f.t(M, y, ui["sources"], FS_SMALL, TEAL, "start", 700)
+    f.t(M, y, ui["sources"], FS_HEAD, TEAL, "start", 700)
     y += 12
     cw, tops, last = 218, [y, y], []
     for i, n in enumerate(SOURCES):
@@ -624,7 +699,7 @@ def phone_svg(lang):
 
     f_y = cy + 172   # the studies, under the Research station
     for ln in studies(lang):
-        f.t(34, f_y, ln, FS_SMALL, MUTED)
+        f.t(26, f_y, ln, FS_SMALL, MUTED)
         f_y += 20
 
     # the split at station 4: what ASRP keeps on the left, the author's share on the right
@@ -651,7 +726,7 @@ def phone_svg(lang):
     ends = []
     for side, items, head in ((0, INFLOWS, ui["inflows"]), (1, SALES, ui["sales"])):
         x, yy = (LX, RX)[side], y
-        f.t(x, yy, head, FS_SMALL, TEAL, "start", 700, CW)
+        f.t(x, yy, head, FS_HEAD, TEAL, "start", 700, CW)
         yy += 14
         gs = groups(items, STAGES)
         for gi, (st, g) in enumerate(gs):
@@ -687,7 +762,7 @@ def phone_svg(lang):
     y = max(ends) + 14
 
     # side loops
-    f.t(M, y, ui["loops"], FS_SMALL, TEAL, "start", 700)
+    f.t(M, y, ui["loops"], FS_HEAD, TEAL, "start", 700)
     y += 12
 
     def loop(y, ids, stage, caption, both):
@@ -713,7 +788,7 @@ def phone_svg(lang):
 
     # reader's path: four names, the line between two of them captioned
     y += 14
-    f.t(M, y, ui["path"], FS_SMALL, TEAL, "start", 700)
+    f.t(M, y, ui["path"], FS_HEAD, TEAL, "start", 700)
     y += 12
     ids = [EDGE[PATH[0]]["from"]] + [EDGE[x]["to"] for x in PATH]
     for k, i in enumerate(ids):
@@ -730,12 +805,13 @@ def phone_svg(lang):
     # base band
     y += 6
     top = y
-    f.t(M + 8, y + 28, RING["bridge"][lang], FS_KICKER, INK, "start", 700, 430)
+    f.t(M + 8, y + 28, ui["bridge"], FS_KICKER, INK, "start", 700, 430)
     y = f.para(M + 8, y + 50, ui["base"], 430)
     for n in BASE:
         y += f.card(M + 4, y, 440, base_rows(f, n, 440), NODE[n]["stage"])[3] + 8
     f.under.append("<rect x='10' y='%s' width='460' height='%s' rx='%d' fill='%s' stroke='%s'/>" % (f1(top), f1(y - top + 4), RADIUS + 2, PANEL_HI, LINE))
-    y = legend(f, M, y + 36, 448, 2)
+    y = f.contour_key(M, y + 40, 448, 1)
+    y = legend(f, M, y + 22, 448, 2)
     return f.svg(int(math.ceil(y + 4)))
 
 

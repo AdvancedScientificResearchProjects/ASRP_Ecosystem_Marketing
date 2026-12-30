@@ -14,7 +14,7 @@
 
 **AION** is, in the words of ASRP founder Denis Banchenko (29 December 2026, translated from Russian), "a ship-style control system for ASRP's software, engineering, scientific and educational products". The name stands for Artificial Intelligence Ontological Nexus. The **agents hierarchy** is its crew: a registry of 915 AI specialists, each with a profession, tools and a reviewer.
 
-On the [money wheel](MONEY_WHEEL.md) the two form the bridge. They sell nothing themselves; they help a small team do more work and check it better.
+On the [money wheel](MONEY_WHEEL.md) the two stand in the "Operations and knowledge" part. They sell nothing themselves; they help a small team do more work and check it better.
 
 ## Why they were built
 

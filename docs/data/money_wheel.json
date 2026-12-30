@@ -23,7 +23,7 @@
     {"id": "payment", "en": "Ecosystem payment", "ru": "Общая оплата"},
     {"id": "research", "en": "Research", "ru": "Исследования"},
     {"id": "inflow", "en": "Outside inflows", "ru": "Внешние притоки"},
-    {"id": "bridge", "en": "Bridge and knowledge", "ru": "Мостик и знания"}
+    {"id": "bridge", "en": "Operations and knowledge", "ru": "Управление и знания"}
   ],
   "nodes": [
     {"id": "research", "ring": "research", "stage": "on", "en": "Research", "ru": "Исследования", "fact_en": "14 studies, 5 public", "fact_ru": "14 исследований, 5 открытых", "sources": ["S-RH"]},
@@ -66,8 +66,8 @@
     {"id": "L11", "from": "asrp_id", "to": "reading", "stage": "built", "kind": "attention", "en": "premium article or journal document", "ru": "премиум-статья или документ журнала", "sources": ["S-CORE"]},
     {"id": "L12", "from": "asrp_id", "to": "art", "stage": "built", "kind": "attention", "en": "artwork page", "ru": "страница работы", "sources": ["S-CORE"]},
     {"id": "L13", "from": "asrp_id", "to": "donate", "stage": "on", "kind": "attention", "en": "author's support page", "ru": "страница поддержки автора", "sources": ["S-CORE"]},
-    {"id": "L14", "from": "school", "to": "payment", "stage": "built", "kind": "money", "en": "course fee", "ru": "плата за курс", "amount": {"low": 1480, "high": 9990, "currency": "USD", "unit_en": "per course", "unit_ru": "за курс", "evidence": "price"}, "sources": ["S-SCHOOL"]},
-    {"id": "L15", "from": "shop", "to": "payment", "stage": "dev", "kind": "money", "en": "goods", "ru": "товары", "amount": {"value": 3500, "currency": "USD", "unit_en": "DAAT crystal", "unit_ru": "кристалл DAAT", "evidence": "price"}, "note_en": "Physical goods also need delivery, stock and returns, which the payment backend does not have yet.", "note_ru": "Физическим товарам нужны ещё доставка, склад и возвраты; в общей оплате их пока нет.", "sources": ["S-CROWD", "S-CORE"]},
+    {"id": "L14", "from": "school", "to": "payment", "stage": "on", "kind": "money", "en": "course fee", "ru": "плата за курс", "amount": {"low": 1480, "high": 9990, "currency": "USD", "unit_en": "per course", "unit_ru": "за курс", "evidence": "price"}, "note_en": "Courses have already been sold through the ecosystem payment: owner-stated, not verified; no count or amount is given. The amount on this line is the published price.", "note_ru": "Курсы уже продавались через общую оплату экосистемы: со слов владельца, не проверено; число и сумма не названы. Сумма на этой линии — опубликованная цена.", "sources": ["S-SCHOOL", "S-OWNER"]},
+    {"id": "L15", "from": "shop", "to": "payment", "stage": "dev", "kind": "money", "en": "goods", "ru": "товары", "amount": {"value": 3500, "currency": "USD", "unit_en": "DAAT crystal", "unit_ru": "кристалл DAAT", "evidence": "price"}, "note_en": "Delivery is handled with DHL (owner-stated, not verified); delivery, stock and returns inside the ecosystem payment are in development.", "note_ru": "Доставка идёт через DHL (со слов владельца, не проверено); доставка, склад и возвраты внутри общей оплаты — в разработке.", "sources": ["S-CROWD", "S-CORE", "S-OWNER"]},
     {"id": "L16", "from": "reading", "to": "payment", "stage": "built", "kind": "money", "en": "paid access", "ru": "платный доступ", "sources": ["S-CORE"]},
     {"id": "L17", "from": "art", "to": "payment", "stage": "built", "kind": "money", "en": "artwork sale", "ru": "продажа работы", "sources": ["S-CORE"]},
     {"id": "L18", "from": "donate", "to": "payment", "stage": "on", "kind": "money", "en": "support", "ru": "поддержка", "sources": ["S-CORE"]},

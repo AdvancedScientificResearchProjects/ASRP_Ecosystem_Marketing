@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 745" width="1200" height="745" role="img" aria-labelledby="t d">
+<title id="t">Кристалл DAAT: что продаётся и что изучается</title>
+<desc id="d">Две отдельные части. Товар ничего не обещает о сознании или здоровье; исследование планирует измерения, опубликованных результатов нет. На 29 декабря 2026 года. Карточки: Что получает покупатель (3 500 долларов; диск-кристалл из медного купороса со своим номером в серии из 32; опубликованная цена; в разработке); Чего не обещают (никакого когнитивного, лечебного или оздоровительного действия); Первая открытая продажа (краудфандинговая кампания намечена на 12 января 2027; план); Исследование кристалла DAAT (одно из 14 исследований Научного хаба, пока не опубликовано); Сигналы мозга (ЭЭГ; план); Ритм сердца (вариабельность ритма; план); Реакция кожи (электрокожный датчик; план); Дыхание (ремни Inspira-X; план); Меняется ли вообще рабочая память?; Меняется ли ментальный шум?; Меняется ли посильная человеку нагрузка?; Результаты (не опубликованы; выводов пока сделать нельзя). Связи: Меняется ли вообще рабочая память? → Результаты (ответ после публикации, план); Меняется ли ментальный шум? → Результаты (план); Меняется ли посильная человеку нагрузка? → Результаты (план). Все четыре измерения отвечают на все три вопроса. Стили линий: сплошная — работает, двойная — построено, длинный штрих — в разработке, точечная — план.</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#0b1220'/><stop offset='1' stop-color='#0f1a2e'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='1200' height='745' rx='12' fill='url(#bg)'/>
+<style>.dv,.pl{animation:m 4s linear infinite}.dv{animation-duration:8s}.pl{animation-duration:12s}@keyframes m{to{stroke-dashoffset:-88}}@media (prefers-reduced-motion: reduce){.mv{display:none}.dv,.pl{animation:none}}</style>
+<rect x='621' y='253' width='6' height='390' rx='3' fill='#2a3b5e'/>
+<rect x='24' y='108' width='302' height='561' rx='14' fill='#18284a' fill-opacity='0.45' stroke='#2a3b5e'/>
+<rect x='364' y='108' width='812' height='561' rx='14' fill='#18284a' fill-opacity='0.45' stroke='#2a3b5e'/>
+<path d='M578,290.5 L615,290.5' fill='none' stroke='#94a3b8' stroke-width='3.2' stroke-dasharray='0.1 6.669' stroke-linecap='round' class='pl'/>
+<path d='M619.8,290.5 L608,297.6 L608,283.4 z' fill='#94a3b8'/>
+<path d='M578,395.5 L615,395.5' fill='none' stroke='#94a3b8' stroke-width='3.2' stroke-dasharray='0.1 6.669' stroke-linecap='round' class='pl'/>
+<path d='M619.8,395.5 L608,402.6 L608,388.4 z' fill='#94a3b8'/>
+<path d='M578,500.5 L615,500.5' fill='none' stroke='#94a3b8' stroke-width='3.2' stroke-dasharray='0.1 6.669' stroke-linecap='round' class='pl'/>
+<path d='M619.8,500.5 L608,507.6 L608,493.4 z' fill='#94a3b8'/>
+<path d='M578,605.5 L615,605.5' fill='none' stroke='#94a3b8' stroke-width='3.2' stroke-dasharray='0.1 6.669' stroke-linecap='round' class='pl'/>
+<path d='M619.8,605.5 L608,612.6 L608,598.4 z' fill='#94a3b8'/>
+<path d='M629,327 L663,327' fill='none' stroke='#94a3b8' stroke-width='3.2' stroke-dasharray='0.1 6.669' stroke-linecap='round' class='pl'/>
+<path d='M667.8,327 L656,334.1 L656,319.9 z' fill='#94a3b8'/>
+<path d='M882,327 C922.5,327 922.5,434 963,434' fill='none' stroke='#94a3b8' stroke-width='3.2' stroke-dasharray='0.1 6.669' stroke-linecap='round' class='pl'/>
+<path d='M967.8,434.6 L955.1,440.1 L957,426 z' fill='#94a3b8'/>
+<path d='M629,448 L663,448' fill='none' stroke='#94a3b8' stroke-width='3.2' stroke-dasharray='0.1 6.669' stroke-linecap='round' class='pl'/>
+<path d='M667.8,448 L656,455.1 L656,440.9 z' fill='#94a3b8'/>
+<path d='M882,448 L963,448' fill='none' stroke='#94a3b8' stroke-width='3.2' stroke-dasharray='0.1 6.669' stroke-linecap='round' class='pl'/>
+<path d='M967.8,448 L956,455.1 L956,440.9 z' fill='#94a3b8'/>
+<path d='M629,569 L663,569' fill='none' stroke='#94a3b8' stroke-width='3.2' stroke-dasharray='0.1 6.669' stroke-linecap='round' class='pl'/>
+<path d='M667.8,569 L656,576.1 L656,561.9 z' fill='#94a3b8'/>
+<path d='M882,569 C922.5,569 922.5,462 963,462' fill='none' stroke='#94a3b8' stroke-width='3.2' stroke-dasharray='0.1 6.669' stroke-linecap='round' class='pl'/>
+<path d='M967.8,461.4 L957,470 L955.1,455.9 z' fill='#94a3b8'/>
+<path d='M497.7,712 L541.7,712' fill='none' stroke='#34d399' stroke-width='2.6'/>
+<path d='M546.5,712 L534.7,719.1 L534.7,704.9 z' fill='#34d399'/>
+<path d='M666.7,712 L710.7,712' fill='none' stroke='#38bdf8' stroke-width='5.5'/><path d='M666.7,712 L710.7,712' fill='none' stroke='#0b1220' stroke-width='2.5'/>
+<path d='M715.5,712 L703.7,719.1 L703.7,704.9 z' fill='#38bdf8'/>
+<path d='M847.5,712 L891.5,712' fill='none' stroke='#818cf8' stroke-width='2.6' stroke-dasharray='14 8' class='dv'/>
+<path d='M896.3,712 L884.4,719.1 L884.4,704.9 z' fill='#818cf8'/>
+<path d='M1054.9,712 L1098.9,712' fill='none' stroke='#94a3b8' stroke-width='3.2' stroke-dasharray='0.1 6.669' stroke-linecap='round' class='pl'/>
+<path d='M1103.7,712 L1091.9,719.1 L1091.9,704.9 z' fill='#94a3b8'/>
+
+<text x='24' y='46' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='28' fill='#e8eef8' text-anchor='start' font-weight='700'>Кристалл DAAT: что продаётся и что изучается</text>
+<text x='24' y='73' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#a5b4ce' text-anchor='start' font-weight='400'>Товар и исследование разделены: вопрос — это не обещание. На 29 декабря 2026 года.</text>
+<text x='40' y='136' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Товар</text>
+<text x='380' y='136' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Исследование: запланированные измерения и вопросы</text>
+<rect x='40' y='154' width='270' height='155' rx='12' fill='#121e34' stroke='#818cf8' stroke-width='1.4' stroke-dasharray='10 6'/>
+<text x='52' y='177' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Что получает покупатель</text>
+<text x='52' y='197' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#fbbf24' text-anchor='start' font-weight='700'>3 500 долларов</text>
+<text x='52' y='217' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>диск-кристалл из медного</text>
+<text x='52' y='237' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>купороса со своим номером</text>
+<text x='52' y='257' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>в серии из 32</text>
+<text x='52' y='277' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>опубликованная цена</text>
+<circle cx='58' cy='292' r='5.5' fill='none' stroke='#818cf8' stroke-width='1.8'/><path d='M58,286.5 a5.5,5.5 0 0 0 0,11z' fill='#818cf8'/>
+<text x='70' y='297' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#818cf8' text-anchor='start' font-weight='700'>в разработке</text>
+<rect x='40' y='321' width='270' height='95' rx='12' fill='#121e34' stroke='#2a3b5e' stroke-width='1.4'/>
+<text x='52' y='344' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Чего не обещают</text>
+<text x='52' y='364' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>никакого когнитивного,</text>
+<text x='52' y='384' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>лечебного или</text>
+<text x='52' y='404' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>оздоровительного действия</text>
+<rect x='40' y='428' width='270' height='135' rx='12' fill='#121e34' stroke='#94a3b8' stroke-width='1.4' stroke-dasharray='2 4'/>
+<text x='52' y='451' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Первая открытая</text>
+<text x='52' y='471' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>продажа</text>
+<text x='52' y='491' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>краудфандинговая</text>
+<text x='52' y='511' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>кампания намечена на</text>
+<text x='52' y='531' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>12 января 2027</text>
+<circle cx='58' cy='546' r='5.5' fill='none' stroke='#94a3b8' stroke-width='1.8' stroke-dasharray='2 2.3'/>
+<text x='70' y='551' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#94a3b8' text-anchor='start' font-weight='700'>план</text>
+<rect x='380' y='154' width='780' height='55' rx='12' fill='#121e34' stroke='#2a3b5e' stroke-width='1.4'/>
+<text x='392' y='177' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Исследование кристалла DAAT</text>
+<text x='392' y='197' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>одно из 14 исследований Научного хаба, пока не опубликовано</text>
+<rect x='380' y='243' width='196' height='95' rx='12' fill='#121e34' stroke='#94a3b8' stroke-width='1.4' stroke-dasharray='2 4'/>
+<text x='392' y='266' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Сигналы мозга</text>
+<text x='392' y='286' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>ЭЭГ</text>
+<circle cx='398' cy='321' r='5.5' fill='none' stroke='#94a3b8' stroke-width='1.8' stroke-dasharray='2 2.3'/>
+<text x='410' y='326' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#94a3b8' text-anchor='start' font-weight='700'>план</text>
+<rect x='380' y='348' width='196' height='95' rx='12' fill='#121e34' stroke='#94a3b8' stroke-width='1.4' stroke-dasharray='2 4'/>
+<text x='392' y='371' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Ритм сердца</text>
+<text x='392' y='391' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>вариабельность</text>
+<text x='392' y='411' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>ритма</text>
+<circle cx='398' cy='426' r='5.5' fill='none' stroke='#94a3b8' stroke-width='1.8' stroke-dasharray='2 2.3'/>
+<text x='410' y='431' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#94a3b8' text-anchor='start' font-weight='700'>план</text>
+<rect x='380' y='453' width='196' height='95' rx='12' fill='#121e34' stroke='#94a3b8' stroke-width='1.4' stroke-dasharray='2 4'/>
+<text x='392' y='476' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Реакция кожи</text>
+<text x='392' y='496' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>электрокожный</text>
+<text x='392' y='516' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>датчик</text>
+<circle cx='398' cy='531' r='5.5' fill='none' stroke='#94a3b8' stroke-width='1.8' stroke-dasharray='2 2.3'/>
+<text x='410' y='536' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#94a3b8' text-anchor='start' font-weight='700'>план</text>
+<rect x='380' y='558' width='196' height='95' rx='12' fill='#121e34' stroke='#94a3b8' stroke-width='1.4' stroke-dasharray='2 4'/>
+<text x='392' y='581' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Дыхание</text>
+<text x='392' y='601' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>ремни Inspira-X</text>
+<circle cx='398' cy='636' r='5.5' fill='none' stroke='#94a3b8' stroke-width='1.8' stroke-dasharray='2 2.3'/>
+<text x='410' y='641' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#94a3b8' text-anchor='start' font-weight='700'>план</text>
+<rect x='670' y='279.5' width='210' height='95' rx='12' fill='#121e34' stroke='#2a3b5e' stroke-width='1.4'/>
+<text x='682' y='302.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Меняется ли</text>
+<text x='682' y='322.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>вообще рабочая</text>
+<text x='682' y='342.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>память?</text>
+<rect x='670' y='400.5' width='210' height='95' rx='12' fill='#121e34' stroke='#2a3b5e' stroke-width='1.4'/>
+<text x='682' y='423.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Меняется ли</text>
+<text x='682' y='443.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>ментальный шум?</text>
+<rect x='670' y='521.5' width='210' height='95' rx='12' fill='#121e34' stroke='#2a3b5e' stroke-width='1.4'/>
+<text x='682' y='544.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Меняется ли</text>
+<text x='682' y='564.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>посильная</text>
+<text x='682' y='584.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>человеку</text>
+<text x='682' y='604.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>нагрузка?</text>
+<rect x='970' y='400.5' width='190' height='95' rx='12' fill='#121e34' stroke='#2a3b5e' stroke-width='1.4'/>
+<text x='982' y='423.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Результаты</text>
+<text x='982' y='443.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>не опубликованы;</text>
+<text x='982' y='463.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>выводов пока</text>
+<text x='982' y='483.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>сделать нельзя</text>
+<path d='M24,691 H1176' stroke='#2a3b5e'/>
+<text x='24' y='717' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Линия показывает, насколько звено построено</text>
+<circle cx='561.7' cy='712' r='6' fill='#34d399'/>
+<text x='573.7' y='717' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#34d399' text-anchor='start' font-weight='700'>работает</text>
+<circle cx='730.7' cy='712' r='5.5' fill='none' stroke='#38bdf8' stroke-width='1.8'/><circle cx='730.7' cy='712' r='2.3' fill='#38bdf8'/>
+<text x='742.7' y='717' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#38bdf8' text-anchor='start' font-weight='700'>построено</text>
+<circle cx='911.5' cy='712' r='5.5' fill='none' stroke='#818cf8' stroke-width='1.8'/><path d='M911.5,706.5 a5.5,5.5 0 0 0 0,11z' fill='#818cf8'/>
+<text x='923.5' y='717' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#818cf8' text-anchor='start' font-weight='700'>в разработке</text>
+<circle cx='1118.9' cy='712' r='5.5' fill='none' stroke='#94a3b8' stroke-width='1.8' stroke-dasharray='2 2.3'/>
+<text x='1130.9' y='717' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#94a3b8' text-anchor='start' font-weight='700'>план</text>
+</svg>

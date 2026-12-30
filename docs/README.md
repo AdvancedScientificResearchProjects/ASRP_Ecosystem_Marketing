@@ -16,21 +16,35 @@ Detail pages behind the [front-page README](../README.md). Statuses and figures 
 
 | | Page |
 |---|---|
-| <picture><img src="assets/icons/money.svg" width="30" alt=""></picture> | [The money wheel](MONEY_WHEEL.md)<br>how all projects earn through one circle: five steps, outside inflows, what is left to close it |
+| <picture><img src="assets/icons/ecosystem.svg" width="30" alt=""></picture> | [ASRP in five minutes](ASRP_IN_FIVE_MINUTES.md)<br>start here: the idea, the school, the money wheel, its eight contours and what stands where today, in plain words |
+| <picture><img src="assets/icons/money.svg" width="30" alt=""></picture> | [The money wheel](MONEY_WHEEL.md)<br>how all projects earn through one circle: five steps, eight contours, outside inflows, what is left to close it |
+| <picture><img src="assets/icons/roadmap.svg" width="30" alt=""></picture> | [From a course to a product and a role](PRODUCT_LINES.md)<br>the eight contours step by step, six roads of one person, the map of the Global Mental System |
+| <picture><img src="assets/icons/media.svg" width="30" alt=""></picture> | [How ASRP earns: the film](VIDEO.md)<br>a four-minute film in Russian and English: the wheel, the school and the eight contours, with subtitles and the narration text |
 | <picture><img src="assets/icons/team.svg" width="30" alt=""></picture> | [Your role in the ecosystem](ROLES.md)<br>investor, partner, author, employee, certified operator, student, buyer, patron, journalist: what is here for each |
-| <picture><img src="assets/icons/track.svg" width="30" alt=""></picture> | [The wheel in action: documented chains](CHAINS.md)<br>six chains step by step: what is documented and what each still needs; each step is tied to a fact in the shared memory |
+| <picture><img src="assets/icons/track.svg" width="30" alt=""></picture> | [The wheel in action: documented chains](CHAINS.md)<br>seven chains step by step: what is documented and what each still needs; each step is tied to a fact in the shared memory |
 | <picture><img src="assets/icons/graph.svg" width="30" alt=""></picture> | [The backbone: asrp.tech](TECH_BACKBONE.md)<br>one account, author accreditation, ecosystem payment with the 80/20 split, banners, UTM |
 | <picture><img src="assets/icons/whitepaper.svg" width="30" alt=""></picture> | [Arcanum12th school](SCHOOL.md)<br>three streams, 15 courses with prices and stage, how each course links to research and goods |
 | <picture><img src="assets/icons/products.svg" width="30" alt=""></picture> | [Goods and crowdfunding](GOODS_AND_CROWDFUNDING.md)<br>the goods catalogue with stage and price, the 2027 launch calendar, crowdfunding as the launch route |
 | <picture><img src="assets/icons/media.svg" width="30" alt=""></picture> | [ASRP.media](PRODUCT_MEDIA.md)<br>the media outlet: where it sits in the wheel, how it earns, what is built |
 | <picture><img src="assets/icons/research.svg" width="30" alt=""></picture> | [ASRP.science journal](PRODUCT_JOURNAL.md)<br>the journal: own imprint, DOI, paid reading, what is planned |
 | <picture><img src="assets/icons/products.svg" width="30" alt=""></picture> | [ASRP.art](PRODUCT_ART.md)<br>art with a passport and three expert reports; the 80/20 split |
-| <picture><img src="assets/icons/markets.svg" width="30" alt=""></picture> | [Global Forecasting System (GFS)](PRODUCT_GFS.md)<br>the forecasting system: concept and build state, no accuracy claims |
-| <picture><img src="assets/icons/terms.svg" width="30" alt=""></picture> | [Contract engineering](CONTRACT_ENGINEERING.md)<br>software built for outside clients: the best-documented inflow, anonymised |
+| <picture><img src="assets/icons/ecosystem.svg" width="30" alt=""></picture> | [Global Mental System (GMS)](PRODUCT_GMS.md)<br>the umbrella ASRP is building: a network of people, their states of mind and the rights to them; GFS is one part of it |
+| <picture><img src="assets/icons/markets.svg" width="30" alt=""></picture> | [Global Forecasting System (GFS)](PRODUCT_GFS.md)<br>a subproject of GMS: what is built, what is in development, no accuracy claims |
+| <picture><img src="assets/icons/markets.svg" width="30" alt=""></picture> | [ASRP.exchange](PRODUCT_EXCHANGE.md)<br>the planned marketplace of GMS for dreams, forecasts, art and other works born from states of mind |
+| <picture><img src="assets/icons/money.svg" width="30" alt=""></picture> | [Kapusta](PRODUCT_KAPUSTA.md)<br>the internal balance people earn and spend in the school bot today; the reward and the rating of GMS are planned |
+| <picture><img src="assets/icons/team.svg" width="30" alt=""></picture> | [ASRP.drift (PlayOne)](PRODUCT_DRIFT.md)<br>a planned platform that helps a team learn to work in step, and the signal hub of GMS |
+| <picture><img src="assets/icons/media.svg" width="30" alt=""></picture> | [ASRP.dance](PRODUCT_DANCE.md)<br>a planned project about complex and ritual movement: how to record, check and teach it under its author's name |
+| <picture><img src="assets/icons/products.svg" width="30" alt=""></picture> | [ASRP.fashion](PRODUCT_FASHION.md)<br>a planned clothing project: living textiles grown from plants, bacteria and fungi |
+| <picture><img src="assets/icons/report.svg" width="30" alt=""></picture> | [Body Food System](PRODUCT_BODY_FOOD.md)<br>an idea for personal nutrition: today a US copyright registration and a name in two courses, no product yet |
+| <picture><img src="assets/icons/products.svg" width="30" alt=""></picture> | [Inspira-X](PRODUCT_INSPIRA_X.md)<br>a breathing trainer in development: two belts, an ECG sensor and 22 breathing methods; not a medical device |
+| <picture><img src="assets/icons/products.svg" width="30" alt=""></picture> | [DAAT crystal](PRODUCT_DAAT_CRYSTAL.md)<br>a numbered disc of copper sulphate, a series of 32, sold as an object of art at USD 3,500; no effect is claimed |
+| <picture><img src="assets/icons/research.svg" width="30" alt=""></picture> | [The open UAP study](PRODUCT_UAP_STUDY.md)<br>a public hub where every claim is a hypothesis: what was done, what is not established, the course that grows out of it |
+| <picture><img src="assets/icons/terms.svg" width="30" alt=""></picture> | [Contract engineering](CONTRACT_ENGINEERING.md)<br>software built for outside clients: a separate line of work with signed documents, clients not named |
 | <picture><img src="assets/icons/graph.svg" width="30" alt=""></picture> | [AION and the agents hierarchy](AION_AND_AGENTS.md)<br>the control system and 915 agents: why they were built, what exists, model estimates |
 | <picture><img src="assets/icons/report.svg" width="30" alt=""></picture> | [The knowledge layer and GEO](KNOWLEDGE_LAYER.md)<br>the open hubs as a public archive and as the way AI assistants learn what ASRP does |
-| <picture><img src="assets/icons/ecosystem.svg" width="30" alt=""></picture> | [Ecosystem map and component status](ECOSYSTEM.md)<br>About, strategic thesis, core clusters, ecosystem map, component status, GMS meta-cluster, research repositories |
-| <picture><img src="assets/icons/research.svg" width="30" alt=""></picture> | [Research, patent applications and accreditations](RESEARCH_AND_IP.md)<br>Scientific whitepapers, research and patent applications (7 in 6 families, not granted), accreditations and credentials, epochs timeline |
+| <picture><img src="assets/icons/ecosystem.svg" width="30" alt=""></picture> | [Ecosystem map and component status](ECOSYSTEM.md)<br>About, strategic thesis, core clusters, ecosystem map, component status, Global Mental System with its members, long-term vision, research repositories |
+| <picture><img src="assets/icons/archive.svg" width="30" alt=""></picture> | [The ecosystem as of Q2 2026](HISTORY_2026Q2.md)<br>history: the nine Q2 2026 figures, what changed since, links to the current ones |
+| <picture><img src="assets/icons/research.svg" width="30" alt=""></picture> | [Research, patent applications and accreditations](RESEARCH_AND_IP.md)<br>Scientific whitepapers, the road from a study to a product and a course, research and patent applications (7 in 6 families, not granted), accreditations and credentials, epochs timeline |
 | <picture><img src="assets/icons/report.svg" width="30" alt=""></picture> | [Memory facts](MEMORY_FACTS.md)<br>each figure, patent, role and money claim beside its fact in ASRP_All_Memory: status, source, how we word it |
 | <picture><img src="assets/icons/team.svg" width="30" alt=""></picture> | [Leadership team](TEAM.md)<br>Leadership team |
 | <picture><img src="assets/icons/legal.svg" width="30" alt=""></picture> | [Legal entities and registry verification](LEGAL_ENTITIES.md)<br>Florida LLC, ТОО ПНИР (patent-correspondence address), ownership / UBO disclaimer |
@@ -54,7 +68,7 @@ Detail pages behind the [front-page README](../README.md). Statuses and figures 
 | | ↳ [Data registers](market/data/README.md) · register files: what a row is, row counts, key columns |
 | | ↳ [Folder map](market/README.md) · the pages of the folder in groups |
 | <picture><img src="assets/icons/roadmap.svg" width="30" alt=""></picture> | [Product and R&D rollout](ROADMAP.md)<br>Product and R&D rollout |
-| <picture><img src="assets/icons/products.svg" width="30" alt=""></picture> | [Interactive money engine](assets/interactive/money-engine/index.html) · [specification (TZ)](MONEY_ENGINE_TZ.md)<br>Evidence-linked WebGL graph: school, consent, neurodata, publications, media, products, graduates, UAP, temporal engineering, grants, contracts and separate financial statuses |
+| <picture><img src="assets/icons/products.svg" width="30" alt=""></picture> | [Interactive money engine](assets/interactive/money-engine/index.html) · [specification (TZ)](MONEY_ENGINE_TZ.md)<br>the founder's specification of 1 December 2026 with the eight contours. Evidence-linked WebGL graph: school, consent, neurodata, publications, media, products, graduates, UAP, temporal engineering, grants, contracts and separate financial statuses |
 | <picture><img src="assets/icons/report.svg" width="30" alt=""></picture> | [Agents sweep — repository recommendations](RECOMMENDATIONS.md)<br>per-repo findings, fixes and their valuation impact (17 repos, priorities) |
 | <picture><img src="assets/icons/terms.svg" width="30" alt=""></picture> | [Partnerships, contacts and terms](PARTNERSHIPS_AND_TERMS.md)<br>Partnerships and contacts, important notes, license |
 
@@ -70,7 +84,7 @@ Detail pages behind the [front-page README](../README.md). Statuses and figures 
 
 ## Visual assets
 
-`assets/banner/`, `assets/infographics/` and `assets/icons/` are generated by [`tools/build_visuals.py`](../tools/build_visuals.py) and are not edited by hand. The banner is a generated illustration, not a product screenshot; figures on the infographic are copied from [ECOSYSTEM.md](ECOSYSTEM.md). Diagrams in `assets/diagrams/` are generated by [`tools/build_diagrams.py`](../tools/build_diagrams.py) as separate English and Russian files; the original PNG versions are kept in [`../assets/diagrams/`](../assets/diagrams/).
+`assets/banner/`, `assets/infographics/` and `assets/icons/` are generated by [`tools/build_visuals.py`](../tools/build_visuals.py) and are not edited by hand. The banner is a generated illustration, not a product screenshot; figures on the infographic are copied from [ECOSYSTEM.md](ECOSYSTEM.md). The figures of the current quarter (`*-2026q4*`) in both folders are generated by [`tools/diagrams_current.py`](../tools/diagrams_current.py); the Q2 2026 ones are on the [history page](HISTORY_2026Q2.md). Diagrams in `assets/diagrams/` are generated by [`tools/build_diagrams.py`](../tools/build_diagrams.py) as separate English and Russian files; the original PNG versions are kept in [`../assets/diagrams/`](../assets/diagrams/).
 
 ## Reading on a phone
 

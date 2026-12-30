@@ -12,11 +12,11 @@
 
 ---
 
-[ASRP.art](https://asrp.art) is an art marketplace built to sell a work together with its passport and an assessment certificate: three experts check the documents before the work is listed.
+[ASRP.art](https://asrp.art) is an art marketplace built to sell a work together with its passport and an assessment certificate: three experts check the documents before the work is listed. It is also planned as one part of the [Global Mental System](PRODUCT_LINES.md#the-map-of-the-global-mental-system) ([GMS](PRODUCT_GMS.md)), the network ASRP is building for people and their states of mind.
 
 ## Where it sits in the money wheel
 
-ASRP.art is a point of sale: a person with an ASRP ID comes here to buy a work. The full circle is on the [Money wheel](MONEY_WHEEL.md) page.
+ASRP.art is a point of sale: a person with an ASRP ID comes here to buy a work. The full circle is on the [Money wheel](MONEY_WHEEL.md) page, and the expert's road, step by step, is in [From a course to a product and a role](PRODUCT_LINES.md#from-student-to-expert-on-asrpart).
 
 | Line | What happens | Stage |
 |---|---|---|
@@ -30,6 +30,8 @@ ASRP.art is a point of sale: a person with an ASRP ID comes here to buy a work. 
 | Mechanism | Stage | What is known about amounts |
 |---|---|---|
 | Commission on the sale of a work | built | 20% of the price, taken from the author's payout and not added to the buyer's price |
+| Paid certificate of viewers' reactions (SPR, see below) | planned | Not set |
+| Commission on works listed on [ASRP.exchange](PRODUCT_EXCHANGE.md) | planned | Not set |
 | Numbered prints with a passport, original and commissioned paintings | in development | Prices to be set; launch planned for 2 March 2027, see [Goods and crowdfunding](GOODS_AND_CROWDFUNDING.md) |
 
 ## What is built today
@@ -47,20 +49,36 @@ The experts check rules and documents. They do not set a value and do not confir
 
 ### What is already built close to the certified operator
 
-The ecosystem plans a role called the certified operator: a [school](SCHOOL.md) graduate who certifies crystals for a share of the sale. ASRP.art already has the closest built mechanism.
+The ecosystem plans a role called the certified operator: a [school](SCHOOL.md#what-a-graduate-becomes) graduate who certifies crystals for a share of the sale. ASRP.art already has the closest built mechanism.
 
 | Part | On ASRP.art | For the certified operator |
 |---|---|---|
 | Who assesses | Three experts, blind to each other: built | A school graduate: planned |
 | Proof for the buyer | Certificate with a QR code: built | Crystal certification programme: planned |
-| Link to the school | The expert application asks for a school certificate number: built | Numbered school certificates: planned |
+| Link to the school | The expert application asks for the number of the school's document: built | Accreditation and a diploma after the course: running (owner-stated, not verified); its serial number: planned |
 | Pay for the assessor | Payment to experts: planned | A share of the sale: planned |
 
-One step, numbered school certificates, moves both paths forward.
+One step, a serial number on the school's diploma, moves both paths forward.
+
+## Its place in the Global Mental System
+
+ASRP.art and the crystal have one root. The school's 2020 lectures on artifacts spoke of a made object that carries its maker's state of mind. One branch of that idea became the [DAAT crystal](PRODUCT_DAAT_CRYSTAL.md), the other a marketplace where a work is shown together with the story of its creation. That is the school's teaching, not a scientific finding.
+
+Inside [GMS](PRODUCT_GMS.md) the idea goes further, and each step has its own stage:
+
+| Step | What happens | Stage |
+|---|---|---|
+| **An artist learns to hold a state** | the Lucid Dreams course can serve as training for artists who work from dreams | course: running |
+| **A work is made and assessed** | passport, three blind reports, certificate | built |
+| **Reactions are measured** | SPR, the Sensing Platform of Reactions, is to record how viewers respond to a work and add that to its passport | planned |
+| **The work enters the network** | GMS keeps a record of the work and of its author's rights | planned |
+| **The work is offered on [ASRP.exchange](PRODUCT_EXCHANGE.md)** | certified art stands there next to dreams, forecasts and Tarot readings | planned |
+
+Today's experts check rules and documents. They do not judge the state in which a work was made, and SPR has no results to show yet.
 
 ## How authors and staff work
 
-- **Web panel.** Authors file works, experts write reports, staff list works and record payouts. An author applies for accreditation once on asrp.tech. New applications are waiting for now: outgoing e-mail from asrp.tech is in development, and a new expert cannot yet give a school certificate number, because numbered certificates are planned (see [The backbone](TECH_BACKBONE.md) and [the school](SCHOOL.md)).
+- **Web panel.** Authors file works, experts write reports, staff list works and record payouts. An author applies for accreditation once on asrp.tech. New applications are waiting for now: outgoing e-mail from asrp.tech is in development, and a new expert cannot yet give the number of a diploma, because serial numbers are planned (see [The backbone](TECH_BACKBONE.md) and [the school](SCHOOL.md)).
 - **Personal-key server.** An author can connect their own AI assistant with a personal key. It has 49 tools for preparing a work and submitting it for review. None of them can publish.
 - **People decide.** The assessment, the listing and the payout stay with people.
 
@@ -78,10 +96,11 @@ One step, numbered school certificates, moves both paths forward.
 | Link | What exists | What is missing |
 |---|---|---|
 | Catalogue | Three works on the site | More works, creation records for them, and real profiles in place of test ones |
-| Expert programme | The expert role and the assessment process | Training and certification tied to school certificates |
+| Expert programme | The expert role and the assessment process | A list of the courses that prepare an expert; serial numbers on the school's diplomas |
 | Payment to experts | Payouts to authors are recorded by staff | A rule and a rate for experts |
-| Physical delivery | Ecosystem payment | Address, delivery and returns |
+| Physical delivery | Ecosystem payment; delivery of goods is handled with DHL (owner-stated, not verified) | Address, delivery and returns inside ecosystem payment — in development |
 | Automatic payouts | Recorded payouts with a second person's check | Automatic transfer |
+| Place in [GMS](PRODUCT_GMS.md) | The marketplace and the assessment | SPR measurements, the GMS record and the exchange |
 
 ## How to say it outside
 

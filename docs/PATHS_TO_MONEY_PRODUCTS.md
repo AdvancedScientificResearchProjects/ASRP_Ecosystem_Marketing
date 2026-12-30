@@ -49,9 +49,11 @@ Research-driven paths (UAP reverse engineering, blood plasma / hyperbolic biomed
 3. **Private outreach** — via curators, sales directors, advisory boards.
 4. **Pilot** — 5–10 works, SPR-scored, compared to normal sales. If +X% price → we are in.
 
-> Long-term civilizational vision for ASRP.art (inter-species art-as-currency framing, GMS + GFS + Kapusta.money + hyperbolic-field links) is documented in [`whitepaper/README.md`](../whitepaper/README.md) — deliberately kept outside the commercial pitch.
+> Long-term civilizational vision for ASRP.art (inter-species art-as-currency framing, [GMS](PRODUCT_GMS.md) + GFS + Kapusta.money + hyperbolic-field links) is documented in [`whitepaper/README.md`](../whitepaper/README.md) — deliberately kept outside the commercial pitch.
 
 ## ASRP.drift → Neurointegrative Platform
+
+**Today (29 December 2026).** ASRP.drift is planned: [ASRP.drift](PRODUCT_DRIFT.md). The lines below are the Q2 2026 plan.
 
 > Sourced figures for this market: [Wellness economy, workplace wellness, neurofeedback](market/markets/wellness_corporate.md)
 
@@ -72,7 +74,7 @@ Research-driven paths (UAP reverse engineering, blood plasma / hyperbolic biomed
 
 > Sourced figures for this market: [Online education](market/markets/education_online.md)
 
-- **Streams:** 14 courses on sale at USD 1,480–9,990 and 1 more in development (29 December 2026); 80% of the price goes to the author, 20% to the platform; numbered school certificates are planned. Details: [School](SCHOOL.md). The Q2 2026 plan listed courses at $9–499, premium subs at $5–50/mo, certificates at $29–99 and an author share of 30–70%.
+- **Streams:** 14 courses on sale at USD 1,480–9,990 and 1 more in development (29 December 2026); 80% of the price goes to the author, 20% to the platform; every course ends with accreditation and a diploma (owner-stated, not verified), the diploma's serial number is planned. Details: [School](SCHOOL.md). The Q2 2026 plan listed courses at $9–499, premium subs at $5–50/mo, certificates at $29–99 and an author share of 30–70%.
 - **Proof:** Course pages and prices are public on [arcanum12th.education](https://arcanum12th.education); 4 of the 14 courses on sale have a ready programme, 10 are still being filled. In Q2 2026 the project reported ~10 courses in pilot.
 - **Channel:** Email rollouts, YouTube → course landings, bot-to-course upsell + cross-promotion banners (see below).
 
@@ -80,17 +82,19 @@ Research-driven paths (UAP reverse engineering, blood plasma / hyperbolic biomed
 
 **Every piece of content — article, interview, video, course — carries a targeted banner. Two kinds:**
 
-<picture><source media="(max-width: 600px)" srcset="assets/diagrams/11-cross-promo-mobile.en.svg"><img src="assets/diagrams/11-cross-promo.en.svg" alt="Cross-Promotion money path"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/11-cross-promo-2026q4-mobile.en.svg"><img src="assets/diagrams/11-cross-promo-2026q4.en.svg" alt="Cross-promotion: how a banner leads to a sale, 29 December 2026"></picture>
 
 <details><summary>Figure description</summary>
 
-Content (article, interview, video, course; ASRP.science, ASRP.media, YouTube, Arcanum12th; live, stated) carries a banner from the Banner layer, which has two kinds. Internal banner: our product (direct sale; Inspira-X, DAAT, courses; ASRPshop planned; some sales, stated), leading to Direct purchase and then to the full sale price going to ASRP. External affiliate: partner product (% commission; Amazon, protein, equipment; active, stated), leading to Partner purchase and then to a % affiliate commission. Sums are not published. Examples from the page: an Arcanum12th course on lucid dreaming carries a banner for a DAAT Crystal; an ASRP.media article on sleep masks carries an Amazon affiliate link.
+The path from a banner to a sale, and the path of the tag that has to prove where the sale came from. As of 29 December 2026. Cards: Content with a banner (ASRP.media articles; banner places on the school, journal and ASRP.art sites; running); School course (USD 1,480 to 9,990; published price; running); Shop and goods (DAAT crystal USD 3,500; published price; in development); Ecosystem payment (through asrp.tech; built); 80% to the author or seller (built); 20% to the platform (built); The media's share of the sale (the size of the share is not recorded yet; in development); Tag in the banner link (a UTM tag added automatically; in development); Tag saved at sign-up (the account remembers its source; running); Tag carried into the order (ties the sale to the banner; in development); Article on lucid dreams; Lucid Dreams course (USD 3,740); Breathing Practices course; Inspira-X (campaign planned for 13 April 2027); Artifacts course; DAAT crystal (campaign planned for 12 January 2027). Links: Content with a banner → School course (banner, running); Content with a banner → Shop and goods (banner to a goods page, in development); School course → Ecosystem payment (course fee, running); Shop and goods → Ecosystem payment (goods, in development); Ecosystem payment → 80% to the author or seller (built); Ecosystem payment → 20% to the platform (built); Tag in the banner link → Tag saved at sign-up (in development); Tag saved at sign-up → Tag carried into the order (in development); Tag carried into the order → The media's share of the sale (in development); Article on lucid dreams → Lucid Dreams course (a banner that could be shown, planned); Breathing Practices course → Inspira-X (a banner that could be shown, planned); Artifacts course → DAAT crystal (a banner that could be shown, planned). A pair shares a subject; it does not confirm an effect of the product. Outside advertising and partner programmes: no revenue on record. Line styles: solid is running, double is built, long dashes are in development, dots are planned.
 
 </details>
 
+*As of 29 December 2026. The Q2 2026 figure is in the [history](HISTORY_2026Q2.md#11-cross-promo).*
+
 - 🟢 **Internal banner** — our own product (direct sale through the ecosystem payment: 80% to the author or seller, 20% to the platform; the Q2 2026 plan assumed 100% revenue). Examples:
-  - ASRP.science article on Inspira-X → banner → purchase via ASRPshop.
-  - Arcanum12th course on lucid dreaming → banner → DAAT Crystal purchase.
+  - ASRP.science article on [Inspira-X](PRODUCT_INSPIRA_X.md) → banner → purchase via ASRPshop.
+  - Arcanum12th course on lucid dreaming → banner → [DAAT Crystal](PRODUCT_DAAT_CRYSTAL.md) purchase.
   - ASRP.media interview on sleep science → banner → Arcanum12th course upsell.
 - 🟡 **External affiliate** — partner product (% commission). Examples:
   - Arcanum12th course on bodybuilding → protein-brand banner → affiliate %.
@@ -103,20 +107,24 @@ This pattern applies consistently across **ASRP.science, ASRP.media, YouTube, Ar
 
 ## ASRP.dance → Movement Neuroscience
 
+**Today (29 December 2026).** The project is planned: [ASRP.dance](PRODUCT_DANCE.md). The lines below are the Q2 2026 plan.
+
 > Sourced figures for this market: [Wellness economy, workplace wellness, neurofeedback](market/markets/wellness_corporate.md)
 
-**Concept.** Each body part — fingers, limbs, specific articulations — maps to a distinct cortical representation area; executing complex, algorithmic movement sequences selectively activates those cortical regions and recruits inter-area blood flow. ASRP.dance is a research programme that investigates whether **complex choreographic dynamics and algorithmic movement sequences** can be used to expand and strengthen human cognitive capacity — operating in parallel to the DAAT Crystal pathway: **both study questions about cognition, but through different routes** (dance = motor-cortex-mediated activation of otherwise-dormant regions; crystal = a hypothesised field effect on EEG/autonomic measures). No cognitive effect is shown for either.
+**Concept.** Each body part — fingers, limbs, specific articulations — maps to a distinct cortical representation area; executing complex, algorithmic movement sequences selectively activates those cortical regions and recruits inter-area blood flow. [ASRP.dance](PRODUCT_DANCE.md) is a research programme that investigates whether **complex choreographic dynamics and algorithmic movement sequences** can be used to expand and strengthen human cognitive capacity — operating in parallel to the [DAAT Crystal](PRODUCT_DAAT_CRYSTAL.md) pathway: **both study questions about cognition, but through different routes** (dance = motor-cortex-mediated activation of otherwise-dormant regions; crystal = a hypothesised field effect on EEG/autonomic measures). No cognitive effect is shown for either.
 
 - **Client:** Neurology & rehab clinics, high-performance sports teams, wellness studios, cognitive-neuroscience labs.
 - **Offer:** Structured movement protocols (Toltec magical passes, Gurdjieff movements, Dervish dances) with real-time EEG / myography / hyperbolic-field monitoring → measurable cortical activation (target: activation of cortical areas normally inactive during routine movement).
-- **Proof:** Project page [asrp.tech/ru/projects/asrp.dance](https://asrp.tech/ru/projects/asrp.dance) · connection to ASRP.drift BCI platform · research-project stage (no published study yet).
+- **Proof:** Project page [asrp.tech/ru/projects/asrp.dance](https://asrp.tech/ru/projects/asrp.dance) · connection to [ASRP.drift](PRODUCT_DRIFT.md) BCI platform · research-project stage (no published study yet).
 - **Channel:** Institutional pilots → whitelabel protocols → certification via Arcanum12th.
 
 ## ASRP.fashion → Living Biocompatible Textiles
 
+**Today (29 December 2026).** The project is planned, there is no prototype: [ASRP.fashion](PRODUCT_FASHION.md). The lines below are the Q2 2026 plan.
+
 > Sourced figures for this market: [Bio-based materials and fashion](market/markets/biomaterials_fashion.md)
 
-**Concept.** ASRP.fashion produces **fully-living biocompatible textiles** — not biodegradable, but *actively alive* — grown from plants, bacteria and fungal mycelium under hyperbolic- and quantum-field exposure. Garments retain the "field signature" imprint and interact with the wearer's body throughout use; dedicated designers handle the aesthetic layer.
+**Concept.** [ASRP.fashion](PRODUCT_FASHION.md) produces **fully-living biocompatible textiles** — not biodegradable, but *actively alive* — grown from plants, bacteria and fungal mycelium under hyperbolic- and quantum-field exposure. Garments retain the "field signature" imprint and interact with the wearer's body throughout use; dedicated designers handle the aesthetic layer.
 
 - **Client:** Premium fashion brands, wellness retail, medical textiles (anti-thrombosis apparel is a hypothesis only, not a medical claim), space/defense textile R&D.
 - **Offer:** Fabrics grown from plants, bacteria and fungi under hyperbolic + quantum field exposure — bioenergetic, biocompatible, **charge-preserving**.
@@ -130,7 +138,7 @@ This pattern applies consistently across **ASRP.science, ASRP.media, YouTube, Ar
 
 > Sourced figures for this market: [Wellness wearables and crystals](market/markets/cognitive_wearables_crystals.md)
 
-**Positioning (29 December 2026).** The DAAT crystal disc is a numbered copper-sulphate crystal, a series of 32: a product concept, not a verified product. **No cognitive, therapeutic or health effect is claimed.** Launch is planned for 12 January 2027 by crowdfunding, then in the shop; see [Goods and crowdfunding](GOODS_AND_CROWDFUNDING.md). The stack described below (crystal + Inspira-X neurobreath + neurointerface + ASRP.drift AI) is a Q2 2026 research plan: what the project wants to study, not what a buyer is promised.
+**Positioning (29 December 2026).** The [DAAT crystal](PRODUCT_DAAT_CRYSTAL.md) disc is a numbered copper-sulphate crystal, a series of 32; it is in development. **No cognitive, therapeutic or health effect is claimed.** Launch is planned for 12 January 2027 by crowdfunding, then in the shop; see [Goods and crowdfunding](GOODS_AND_CROWDFUNDING.md). The stack described below (crystal + [Inspira-X](PRODUCT_INSPIRA_X.md) neurobreath + neurointerface + [ASRP.drift](PRODUCT_DRIFT.md) AI) is a Q2 2026 research plan: what the project wants to study, not what a buyer is promised.
 
 - **Client:** Premium B2C (high-load professionals, tech visionaries) + B2B corporate (executive wellness programs for top management, high-performance teams).
 - **Offer:** A numbered DAAT crystal (by the project's account grown over ~1 month from copper sulfate in a non-stop hyperbolic-geometry field; the "field signature" is not verified). **Research plan, not part of the offer:** use together with Inspira-X respiratory biosensor + neurointerface (EEG, electrodermal/skin-galvanic response) + ASRP.drift AI interpretation. **Endpoints the study plans to measure:** EEG waveform analysis (gamma/alpha ratio), heart-rate variability (HRV), electrodermal response, autonomic nervous system (SNS/PNS) balance, pre/post cognitive tests. **Questions of the study:** whether working memory, mental noise and cognitive-load capacity change at all. No results are published.
@@ -138,30 +146,36 @@ This pattern applies consistently across **ASRP.science, ASRP.media, YouTube, Ar
 - **B2B pilots (public signal):** Bank-executive testing programme — crystals already acquired by top-management at a financial institution (owner-reported, not verified; institution name undisclosed; testing phase). Individual wearers include persons **on the Forbes list** (publicly announced by the founder in a broadcast Telegram post on 2026-04-20, views:288 · forwards:2 — names not disclosed). These are early pilot signals, not revenue-stage pipelines.
 - **Hypothesised mechanisms (not tested for this product; no effect shown):** neuroplasticity (LTP, gamma oscillations, synaptic reinforcement), adult neurogenesis (BDNF, NGF, IGF-1, VEGF surrogate markers), heart-brain coherence (HRV), neuroendocrine axes (pineal, pituitary, thalamus, vagus nerve).
 - **Evidence so far:** no results published; ASRP_Hyperbolic_Field_DAAT_Crystal_Study (private repository; recruitment phase per the project), <!-- claim:s-pmp-daat-patents -->patent applications KZ 2025/1095.1 (FBHFS) + KZ 2026/0347.1 (ASRP.drift), not granted<!-- /claim:s-pmp-daat-patents -->.
-- **Channel:** Crowdfunding first (planned for 12 January 2027), then direct sales via `asrp.tech` + **ASRPshop** (🟡 domain reportedly acquired, final URL pending · B2C storefront for crystals and ASRP.fashion items) + Arcanum12th community + ASRP.media / ASRP.art content marketing.
+- **Channel:** Crowdfunding first (planned for 12 January 2027), then direct sales via `asrp.tech` + **ASRPshop** (🟡 domain reportedly acquired, final URL pending · B2C storefront for crystals and [ASRP.fashion](PRODUCT_FASHION.md) items) + Arcanum12th community + ASRP.media / ASRP.art content marketing.
 - **Long-term hypothesis (Q2 2026):** The project saw DAAT Crystal + Inspira-X + neurointerface as a possible mass-market product for "biological-intelligence amplification". This is a research hypothesis; without study results it says nothing about what the crystal does.
 
-<picture><source media="(max-width: 600px)" srcset="assets/diagrams/08-cognitive-stack-mobile.en.svg"><img src="assets/diagrams/08-cognitive-stack.en.svg" alt="Cognitive Enhancement Stack"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/08-cognitive-stack-2026q4-mobile.en.svg"><img src="assets/diagrams/08-cognitive-stack-2026q4.en.svg" alt="DAAT crystal: what is sold and what is studied, 29 December 2026"></picture>
 
 <details><summary>Figure description</summary>
 
-The user feeds four inputs, each leading to the ASRP.drift AI (interpretation + feedback; in development, patent application, not granted): DAAT Crystal (focusing element, worn on chest; in development), Inspira-X (neuro-breath interface; in development), Neurointerface (EEG + GSR; stated, not verified) and Cognitive commands (mental commands, attention, focus; a concept). Dashed arrows lead to three target outcomes, not measured: Working memory up, Mental noise down, Attention control up. The DAAT crystal study is private and has no results yet.
+Two separate parts. The product promises nothing about the mind or health; the study plans measurements and has no published results. As of 29 December 2026. Cards: What a buyer gets (USD 3,500; a crystal disc of copper sulphate with its number in a series of 32; published price; in development); What is not promised (no cognitive, therapeutic or health effect); First sale to the public (crowdfunding campaign planned for 12 January 2027; planned); DAAT crystal study (one of the 14 studies of the Research Hub, not published yet); Brain signals (EEG; planned); Heart rhythm (heart-rate variability; planned); Skin response (electrodermal sensor; planned); Breathing (Inspira-X belts; planned); Does working memory change at all?; Does mental noise change?; Does the load a person can handle change?; Results (none published; nothing can be concluded yet). Links: Does working memory change at all? → Results (answer after publication, planned); Does mental noise change? → Results (planned); Does the load a person can handle change? → Results (planned). All four measurements serve all three questions. Line styles: solid is running, double is built, long dashes are in development, dots are planned.
 
 </details>
 
-<picture><source media="(max-width: 600px)" srcset="assets/diagrams/09-daat-loop-mobile.en.svg"><img src="assets/diagrams/09-daat-loop.en.svg" alt="DAAT Crystal measurement loop"></picture>
+*As of 29 December 2026. The Q2 2026 figure is in the [history](HISTORY_2026Q2.md#08-cognitive-stack).*
+
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/09-daat-loop-2026q4-mobile.en.svg"><img src="assets/diagrams/09-daat-loop-2026q4.en.svg" alt="DAAT crystal: from the workshop to the buyer, 29 December 2026"></picture>
 
 <details><summary>Figure description</summary>
 
-DAAT Crystal (grown in hyperbolic field; in development) is worn by user. The user is measured by four sensors: EEG (gamma / alpha ratio), HRV (heart-brain coherence) and GSR (SNS / PNS balance), stated, not verified, and Inspira-X (respiratory biosensor; in development). All four go into the ASRP.drift AI (interpretation; in development), which is meant to produce Metrics: plus working memory, minus mental noise, plus cognitive load (target, not measured). Metrics lead to Premium B2C + B2B (individuals, executives; target market). Full study results are pending.
+The way of the DAAT crystal as a product (contour 1), with the school course, accreditation as the gate and the planned certified operator beside it. As of 29 December 2026. Cards: DAAT crystal disc (USD 3,500; copper sulphate, numbered series of 32; published price; in development); Crowdfunding (first campaign planned for 12 January 2027; planned); ASRP shop (follows the campaign; delivery, stock and returns are being added to the payment; in development); Ecosystem payment (80% to the author or seller; 20% to the platform; built); Extrasensory Perception course (USD 3,420; published price; one of two courses named for the operator, with Artifacts, USD 3,374; the choice is being decided; running); Accreditation and diploma (the school's rule for every course; owner-stated, not verified; serial number planned; running); Certified operator (school graduate who certifies crystals for a share; planned); Orders so far (contracts or prepayments for 10 crystals at list price; 3 of the 10 below full price or on prepayment terms; shipment pending; owner-stated, not verified); Delivery of goods (with DHL; owner-stated, not verified). Links: DAAT crystal disc → Crowdfunding (planned); Crowdfunding → ASRP shop (planned); ASRP shop → Ecosystem payment (in development); Extrasensory Perception course → Accreditation and diploma (finished the course, running); Accreditation and diploma → Certified operator (graduate becomes a certified operator, planned); Certified operator → ASRP shop (operator certifies a crystal and earns a share, planned); DAAT crystal disc → Extrasensory Perception course (the buyer of a crystal gets a discount on the course; its size is not set, planned). No cognitive, therapeutic or health effect is claimed. The crystal is a numbered product; the patent application (not granted) covers the field system and does not name the crystal. Line styles: solid is running, double is built, long dashes are in development, dots are planned. No amount here is bank-confirmed.
 
 </details>
+
+*As of 29 December 2026. The Q2 2026 figure is in the [history](HISTORY_2026Q2.md#09-daat-loop).*
 
 ## GMS → Banchenko-Market
 
+**Today (29 December 2026).** The network and the exchange are planned, the token is long-term vision: [Global Mental System](PRODUCT_GMS.md), [ASRP.exchange](PRODUCT_EXCHANGE.md), [Kapusta](PRODUCT_KAPUSTA.md). The lines below are the Q2 2026 plan.
+
 > Sourced figures for these markets: [NFTs, tokenised assets and token issuance](market/markets/tokens_nft_crypto.md) · [Sleep economy and lucid dreaming](market/markets/sleep_dream_economy.md)
 
-**Driver.** As AI and robotics progressively displace mid-skill labour, cognitive and consciousness states become the new scarcity-anchored value class. GMS is ASRP's infrastructure bet on that shift.
+**Driver.** As AI and robotics progressively displace mid-skill labour, cognitive and consciousness states become the new scarcity-anchored value class. [GMS](PRODUCT_GMS.md) is ASRP's infrastructure bet on that shift.
 
 **Concept.** <!-- claim:s-pmp-gms-banchenko-market-def -->*Banchenko-Market* — the internal name for the Global Market of Lucid Dreams and Other Transcendental States of Consciousness.<!-- /claim:s-pmp-gms-banchenko-market-def --> Consciousness states are recorded via neurointerface, objectified as stable neural patterns (EEG / MEG / fMRI), classified by AI, tokenized on a quantum-resistant ledger and traded on the marketplace layer. **Naming.** `ASRP.exchange`, `ASRP Market` and `stock.asrp.*` are three public aliases used interchangeably for the **same product** (the CEO uses all three in conversation; unified branding to be fixed later). A Mental Object is framed as a **proposed new asset class** — conceptually analogous to tokenized real estate or securities, but with consciousness state as the underlying asset (priced similarly to how tokenized music or tokenized real estate is traded).
 
@@ -174,9 +188,9 @@ A linear eight-step concept flow (2026-Q2); only the entry runs today. 1: User i
 </details>
 
 - **Client:** End-users (dreamers, artists, forecasters), platforms buying mental-state content, enterprises running GMS-based internal programs.
-- **Offer:** Unified marketplace (ASRP.exchange / ASRP Market) + Kapusta, today an internal user balance (a quantum-resistant settlement layer, Kapusta.money, is a concept; no token has been issued) + education & certification (Arcanum12th) + forecast layer (GFS) + art certification (ASRP.art).
+- **Offer:** Unified marketplace ([ASRP.exchange / ASRP Market](PRODUCT_EXCHANGE.md)) + [Kapusta](PRODUCT_KAPUSTA.md), today an internal user balance (a quantum-resistant settlement layer, Kapusta.money, is long-term vision; no token has been issued) + education & certification (Arcanum12th) + forecast layer (GFS) + art certification (ASRP.art).
 - **Proof:** <!-- claim:s-pmp-gms-five-components-live -->All 5 components live or in active development<!-- /claim:s-pmp-gms-five-components-live -->; scientific foundation in the [whitepapers](RESEARCH_AND_IP.md); GMS umbrella page at [asrp.tech](https://asrp.tech/ru/projects/gms).
-- **Channel (planned):** Exchange commissions + Arcanum12th certification fees + premium content subscriptions. Transaction fees on Kapusta.money belong to the Q2 2026 concept; [Kapusta today](GOODS_AND_CROWDFUNDING.md#kapusta-the-internal-currency) is a balance spent on dream interpretation and comic generation.
+- **Channel (planned):** Exchange commissions + Arcanum12th certification fees + premium content subscriptions. Transaction fees on Kapusta.money are long-term vision; [Kapusta today](GOODS_AND_CROWDFUNDING.md#kapusta-the-internal-currency) is a balance spent on dream interpretation and comic generation.
 
 ---
 

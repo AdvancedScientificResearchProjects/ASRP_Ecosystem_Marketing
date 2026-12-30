@@ -8,11 +8,11 @@
 
 </div>
 
-> Statuses and figures on this page are as of 29 December 2026. Course prices are the published prices on the school site; they are not a record of sales.
+> Statuses and figures on this page are as of 29 December 2026. Course prices are the published prices on the school site; that courses have been sold is owner-stated, not verified, and no counts are given.
 
 ---
 
-Arcanum12th is ASRP's online school: 15 courses, from microelectronics to lucid dreaming, 14 of them on sale at [arcanum12th.education](https://arcanum12th.education). In the [money wheel](MONEY_WHEEL.md) it is a point of sale, and also the place where most other lines meet. Research becomes a course, articles and the Telegram bot bring learners, a course leads on to a book, a kit or a device, and the course fee goes through ecosystem payment: 80% to the author, 20% to the platform.
+Arcanum12th is ASRP's online school: 15 courses, from microelectronics to lucid dreaming, 14 of them on sale at [arcanum12th.education](https://arcanum12th.education). In the [money wheel](MONEY_WHEEL.md) it is a point of sale, and also the place where most other lines meet and where a reader becomes a person with a role. Research becomes a course, articles and the Telegram bot bring learners, a course leads on to a book, a kit or a device, and the course fee goes through ecosystem payment: 80% to the author, 20% to the platform. Courses have already been sold this way (owner-stated, not verified).
 
 ## Three streams
 
@@ -24,7 +24,7 @@ Arcanum12th is ASRP's online school: 15 courses, from microelectronics to lucid 
 
 ## All courses
 
-Four courses have a ready programme. Another ten are on sale while their programme is still being filled, so check the course page for what is available today before you enrol.
+Complete courses are on sale and have already been sold (owner-stated, not verified); four courses have a ready programme today. For the other ten on sale, the programme is being written and published in versions. The school is also writing the next versions of its courses and new ones. The "Content" column shows the stage of each.
 
 | Course | Stream | Price, USD | Content |
 |---|---|---|---|
@@ -44,7 +44,7 @@ Four courses have a ready programme. Another ten are on sale while their program
 | **Bodybuilding for Women** | body | 3,000 | in development |
 | **UAP Reverse Engineering** | engineering research | not on sale | in development |
 
-What each course teaches and who it is for is described in the public [course catalogue](https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog). The lessons themselves are closed and sold on the school site.
+What each course teaches and who it is for is described in the public [course catalogue](https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog). The lessons themselves are closed and sold on the school site. Companies can ask for training for a team of three or more: each course page has a request form.
 
 ### The engineering ladder
 
@@ -56,7 +56,7 @@ The engineering courses are meant to be taken in order, each building on the one
 4. Communication Protocols and Telemetry
 5. Robotics, or Security, SSH and Debugging
 
-The second step is ready; the others are in development. AI Agents and Finsler Geometry stand beside the ladder and can be taken separately.
+All steps are on sale. The programme of the second is ready; the programmes of the others are being written. AI Agents and Finsler Geometry stand beside the ladder and can be taken separately. The UAP course is meant to stand at the top. It is in development, and the plan goes further: its accredited graduates would work on ASRP's reverse-engineering projects, and that team would bid for tenders ([contour 5](PRODUCT_LINES.md#contour-5-from-the-uap-study-to-engineers)).
 
 ## Each course is a small wheel
 
@@ -64,20 +64,20 @@ A course rarely stands alone. It has a study behind it, a product beside it, and
 
 | Course | Research | Goods | Media and school texts |
 |---|---|---|---|
-| **Lucid Dreams** | 2023 paper on inducing lucid dreaming | Inspira-X breathing trainer; "Thirty Mornings" dream diary | 20 media pieces in 2023, free lecture fragments, the school bot |
+| **Lucid Dreams** | 2023 paper on inducing lucid dreaming | [Inspira-X](PRODUCT_INSPIRA_X.md) breathing trainer; "Thirty Mornings" dream diary | 20 media pieces in 2023, free lecture fragments, the school bot |
 | **Breathing Practices** | Inspira-X study and journal article | Inspira-X | none yet |
-| **Tarot** | none | D. Banchenko's 2018 Tarot book; study cards with a guide-journal, June 2027 | a free school text |
+| **Tarot** | a theoretical journal article (DOI 10.66082/asrp-2026-002) with a section on Tarot; it reports no experiment | D. Banchenko's 2018 Tarot book; study cards with a guide-journal, June 2027. ASRP holds the copyright in both the book and the course (owner-stated) | a free school text |
 | **Embedded Systems** | none | embedded kit with book, September 2027; "Bench cards" | free engineering texts |
-| **Artifacts** | DAAT crystal study | DAAT crystal; works on ASRP.art | free course fragments |
-| **Extrasensory Perception** | perception protocol of the UAP study | none | free school texts |
+| **Artifacts** | [DAAT crystal](PRODUCT_DAAT_CRYSTAL.md) study | DAAT crystal; works on ASRP.art | free course fragments |
+| **Extrasensory Perception** | perception protocol of the [UAP study](PRODUCT_UAP_STUDY.md) | none | free school texts |
 | **UAP Reverse Engineering** | UAP study, 11 tracks | none | two interviews in 2025 |
 | **AI Agents** | ASRP's own agents hierarchy and AION | none | free texts on AI |
 
-The Tarot line is almost complete: a 2018 book, a ready course of 25 lessons for USD 1,480 and ready study cards; the launch of the cards is planned for June 2027.
+Tarot shows how far one subject can go. It began with the 2018 book and has a ready course of 25 lessons for USD 1,480. After the course come accreditation and a diploma, then the Extrasensory Perception course, whose module 8 prepares an operator. The study cards are ready and planned for June 2027, a full deck of the school's own is planned, and so is a category for Tarot readings on [ASRP.exchange](PRODUCT_EXCHANGE.md). The road is drawn in [From a course to a product and a role](PRODUCT_LINES.md#tarot-book-course-diploma-cards-exchange).
 
 The dates are plans. Inspira-X is a wellness trainer, not a medical device. Stages, prices and wording limits for the goods are in [Goods and crowdfunding](GOODS_AND_CROWDFUNDING.md); AION and the hierarchy have [their own page](AION_AND_AGENTS.md).
 
-Lucid dreams have come furthest: a paper, articles, an invitation to the bot, a course on sale. What is missing is a payment record and the platform share going back into research. The records are in [The wheel in action](CHAINS.md).
+Lucid dreams have come furthest: a paper, articles, an invitation to the bot, a course on sale. The next step is to record which sales came along this path and to return the platform share to research. The records are in [The wheel in action](CHAINS.md).
 
 ## How a course runs
 
@@ -87,6 +87,61 @@ Lucid dreams have come furthest: a paper, articles, an invitation to the bot, a 
 - **One account.** A learner signs in with ASRP ID, the same account used for the media, the journal and ASRP.art ([how it works](TECH_BACKBONE.md)).
 
 **The research tariff** is built. It is the same course at a discount, in exchange for consent to the use of anonymised data in research. It is optional, open only to people aged 18 or over, and consent can be withdrawn.
+
+## What a graduate becomes
+
+The school's rule is the same for every course. **A person passes a course, ASRP accredits them and issues a diploma, and the accreditation opens the way to a role** (owner-stated, not verified). The diploma has no serial number yet; the number is planned. This is how a reader becomes part of the ecosystem: first an account, then a course, then a diploma, then work with a share or a reward of its own.
+
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/22-person-roads-mobile.en.svg"><img src="assets/diagrams/22-person-roads.en.svg" alt="All the roads of one person: from a reader to a student, a diploma and a role"></picture>
+
+<details><summary>Figure description</summary>
+
+Where can a reader go? One trunk for everybody: reader, one account, student, accreditation and diploma. Roles branch off at each point.. 1. Reader (reads an article, watches a video, sees a post; running) → registers once (running). Open to a reader: Dreamer in the school bot (keeps a dream diary; comparison of dreams with events (GFS) is in development; pay: activity points in Kapusta, an internal balance, built; running); Patron (gives to research (owner-stated, not verified); gifts are not revenue; running); Backer of a launch (supports a product at its crowdfunding launch; the first is planned for 12 January 2027; planned). 2. One account: ASRP ID (one registration for all connected products; running) → buys a course through the ecosystem payment (built). With one account: Author (one author accreditation on asrp.tech for all products (its e-mails are in development); people review and publish; pay: 80% to the author, built; built); Artist on ASRP.art (a passport of the work, three experts, a certificate, then the sale; pay: 80% to the seller, built; built); Client of forecasts (a GFS plan and an API key are built; billing and the forecasts are in development; in development). 3. Student of the school (learns in a group, with homework and curators; 14 courses are on sale; running) → finished the course (running). Open to a student: Research participant and co-author (the research tariff: a discount for voluntary consent that can be withdrawn; then an article with a DOI; built); Member of a team trained together (teams learn to work in step; ASRP.drift is the planned platform; planned). 4. Accreditation and diploma (ASRP accredits the graduate and issues a diploma (owner-stated, not verified); the serial number is planned; running). After accreditation: roles: Certified operator of crystals (checks every DAAT crystal before the sale; the certification programme is planned; pay: the operator's share, not set, planned; planned); Expert on ASRP.art (reviews a work blind, with two other experts; checks rules and documents; pay: payment to the expert, planned; built); Teacher and mentor (helps with homework, teaches, gives lectures; planned); UAP engineer (the course is in development; then ASRP projects and tenders; pay: contracts; none exists, planned; planned); Dance specialist of ASRP.dance (checks and teaches certified protocols of movement; planned); Specialist in states of mind for GMS (assesses states, art or movement in the projects of the network; planned). The rule of all roads: pass a course, be accredited and receive a diploma; accreditation is the gate to a role. Today no role opens automatically when a course is bought: each has its own admission. Roads by subject (Tarot, lucid dreams, operator, art expert, author, engineering) are drawn step by step in the road figures. As of 2026-12-29.
+
+</details>
+
+Some of these roads can be walked today, others are being built. Each role also has rules of its own: an author, for example, applies once more on asrp.tech.
+
+| Role | What the graduate does | Where the road starts | Stage |
+|---|---|---|---|
+| **Author** | publishes articles, artworks or courses and receives 80% of each sale | any course, then an application on [asrp.tech](TECH_BACKBONE.md) | publishing: running; new applications: in development |
+| **Teacher or mentor** | helps with homework, gives lectures, leads a group | the course the person has passed | planned as a programme |
+| **Expert on ASRP.art** | reviews an artwork together with two other experts | a course and diploma; which courses count is not set | role: built; new applications: in development; pay: planned |
+| **Certified operator** | checks [DAAT crystals](PRODUCT_DAAT_CRYSTAL.md) and earns a share | Extrasensory Perception (its module 8 prepares an operator) or Artifacts; which of the two is being decided | courses: running; role: planned |
+| **Dream contributor** | gives dreams to the [Global Mental System](PRODUCT_GMS.md) and is rewarded | the school bot; Lucid Dreams | dream diary: running; reward for a confirmed dream: planned |
+| **Study participant** | agrees to anonymised use of data and pays less for the course | the research tariff | built |
+| **Researcher and co-author** | prepares a study with ASRP and signs the article | a course, then the [journal](PRODUCT_JOURNAL.md) | journal: running; road from the school: planned |
+| **UAP engineer** | works on ASRP's reverse-engineering projects | the engineering ladder, then the UAP course | course: in development; role: planned |
+| **Dance-protocol holder** | has a movement certified and licenses it | the school together with [ASRP.dance](PRODUCT_DANCE.md) | planned |
+| **Member of a synchronised team** | trains with the team on the [ASRP.drift](PRODUCT_DRIFT.md) platform | company training; dream synchronisation | training by request: running; platform: planned |
+
+What each person does, receives and reads first is on the [roles page](ROLES.md). The roads are drawn step by step in [From a course to a product and a role](PRODUCT_LINES.md#part-2-one-persons-road).
+
+### The path to certified operator
+
+A certified operator checks crystals before they are sold and earns a share for it. Part of the ground is already there. Two courses lead towards the role: Extrasensory Perception (USD 3,420), whose module 8 prepares an operator, and Artifacts (USD 3,374), whose subject is close to the crystal. Which of the two is the operator's course is being decided. Tarot is one way in: it leads on to Extrasensory Perception, where module 6 is about Tarot and the elements.
+
+| Step | What exists | Stage |
+|---|---|---|
+| **Training** | Extrasensory Perception, module 8 "Minor Arcana practicum: higher school of the operator"; or Artifacts | running: both on sale; 37 of 40 lessons ready in the first, the programme of the second is being written |
+| **Accreditation and diploma** | the school's rule for every course (owner-stated, not verified) | running |
+| **Diploma serial number** | the ASRP.art expert application already asks for the number of the school's document | planned |
+| **Crystal certification programme** | a related process on [ASRP.art](PRODUCT_ART.md): three experts review a work independently | planned |
+| **Share for certifying a crystal** | the shared payment can divide a sale; the operator's share is not set | planned |
+
+The Extrasensory Perception course describes an operator as a person with stable attention, a journal, body sensitivity and the skill of telling signal from noise. That is the school's own description of a practice, not a scientifically confirmed ability. A buyer of a crystal is meant to come to the same road: the plan gives them a discount on a course ([contour 1](PRODUCT_LINES.md#contour-1-the-daat-crystal)).
+
+### The school inside the Global Mental System
+
+The [Global Mental System (GMS)](PRODUCT_GMS.md) is the network ASRP is building: people, their states of mind and the rights to them. The school is the part that brings people in and prepares them. The links have different stages:
+
+- **School → bot: running.** The school teaches lucid dreaming, and its bot keeps a dream diary.
+- **Bot → GMS: planned.** Dreams are to enter the network's database, each with its own identifier and with the rights kept by the dreamer.
+- **GMS → GFS: planned.** The [Global Forecasting System](PRODUCT_GFS.md), one part of GMS, is to compare those dreams with real events. Its forecast flow is in development.
+- **School → specialists of the network: planned.** Accredited graduates would help to sort and assess states of mind, art and movement.
+- **School → [ASRP.exchange](PRODUCT_EXCHANGE.md): planned.** Tarot readings are one of the categories of the future exchange, next to dreams, forecasts and art.
+
+The whole map is on the page [From a course to a product and a role](PRODUCT_LINES.md#the-map-of-the-global-mental-system).
 
 ## How authors make courses
 
@@ -98,19 +153,6 @@ Lucid dreams have come furthest: a paper, articles, an invitation to the bot, a 
 
 On every route, a person makes the decision to publish.
 
-## The path to certified operator
-
-A certified operator is a school graduate who certifies crystals and earns a share for it. The role is planned; part of the ground is already there.
-
-| Step | What exists | Stage |
-|---|---|---|
-| **Training** | Extrasensory Perception course; module 8 is "Minor Arcana practicum: higher school of the operator" | course on sale, 37 of 40 lessons |
-| **Numbered school certificate** | the ASRP.art expert application already asks for its number | planned |
-| **Crystal certification programme** | a related process on [ASRP.art](PRODUCT_ART.md): three experts review a work independently | planned |
-| **Share for certifying a crystal** | the 80/20 split in ecosystem payment | planned |
-
-The course describes an operator as a person with stable attention, a journal, body sensitivity and the skill of telling signal from noise. That is the school's own description of a practice, not a scientifically confirmed ability.
-
 ## What the school does not promise
 
 The catalogue puts a frame on every course card:
@@ -118,7 +160,7 @@ The catalogue puts a frame on every course card:
 - **Practice and tradition:** the author's approach, not a scientifically confirmed method. A Tarot spread is not a way to predict the future.
 - **Health:** education, not medical advice.
 - **Research:** the UAP course treats the claims it studies as hypotheses to be tested.
-- **Education:** the catalogue describes a course and does not certify the learner's skills.
+- **Education:** the catalogue only describes a course; accreditation and the diploma come from the school after the course. The diploma is ASRP's own document, not a state licence.
 
 ## Free school texts
 
@@ -128,10 +170,10 @@ Anyone can get to know the school before paying. The [open archive](https://gith
 
 | Area | What exists | What is left to do |
 |---|---|---|
-| **Programmes** | 4 ready courses | fill 10 courses already on sale; finish and launch the UAP course |
+| **Programmes** | 4 ready courses; complete courses already sold (owner-stated, not verified) | publish the next versions; finish the programmes of 10 courses on sale; launch the UAP course |
 | **Extrasensory Perception** | 37 of 40 lessons | the last three lessons |
-| **Breathing and Inspira-X** | a course page, a study and a working device | link the course, the device and a media story |
+| **Breathing and [Inspira-X](PRODUCT_INSPIRA_X.md)** | a course page, a study and a working device | link the course, the device and a media story |
 | **Goods beside courses** | Tarot cards are ready, the embedded kit is planned | launch them in June and September 2027 |
-| **Certificates** | the operator module in a ready course | numbered certificates and the crystal certification programme |
+| **Diplomas and roles** | accreditation and a diploma after a course (owner-stated, not verified); the operator module in a ready course | diploma serial numbers, the choice of the operator's course, rules for each role and the crystal certification programme |
 | **Sales by source** | UTM tags (labels in a link that show where a visitor came from) reach the learner's registration | carry the tag into the order, in development |
-| **Return to research** | the 20% platform share is set | record payments and direct the share to research |
+| **Return to research** | the 20% platform share is set; courses are sold through ecosystem payment (owner-stated, not verified) | add payment confirmation and direct the share to research |

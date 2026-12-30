@@ -184,6 +184,13 @@ def llms_txt(meta: dict, eco: dict) -> str:
            "## Read first",
            f"- [README]({base}/README.md): what ASRP has built, what backs it, how to partner or support "
            f"(Russian: [README.ru.md]({base}/README.ru.md))",
+           f"- [ASRP in five minutes]({base}/docs/ASRP_IN_FIVE_MINUTES.md): the idea, the school, the money wheel and what "
+           "stands where, in plain words",
+           f"- [The money wheel]({base}/docs/MONEY_WHEEL.md): how all projects earn through one circle, with the stage of each link",
+           f"- [From a course to a product and a role]({base}/docs/PRODUCT_LINES.md): the eight contours step by step and the "
+           "roads of one person",
+           f"- [Global Mental System]({base}/docs/PRODUCT_GMS.md): the umbrella network ASRP is building, with the Global "
+           "Forecasting System as one part of it",
            f"- [Ecosystem]({base}/docs/ECOSYSTEM.md): clusters, component status, money flow",
            f"- [Research and IP]({base}/docs/RESEARCH_AND_IP.md): publications, patent applications, accreditations",
            f"- [Partnerships and terms]({base}/docs/PARTNERSHIPS_AND_TERMS.md): what ASRP offers and seeks per partner type",

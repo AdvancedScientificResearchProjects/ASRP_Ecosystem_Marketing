@@ -8,7 +8,7 @@
 
 </div>
 
-> Statuses and figures on this page are as of 29 December 2026. The only money figures here are the fixed 80/20 split and one published course price; no payments received are reported.
+> Statuses and figures on this page are as of 29 December 2026. The only money figures here are the fixed 80/20 split and one published course price; that courses have been sold is owner-stated, not verified.
 
 ---
 
@@ -50,13 +50,13 @@ Readers need no accreditation; authors need it to publish. The author applies on
 | Media | news, interview |
 | ASRP.art | author, expert |
 
-Once an author is verified for one product, every other product accepts it: a verified course author does not apply again to write for the media. The art expert is a separate case and needs a school certificate number.
+Once an author is verified for one product, every other product accepts it: a verified course author does not apply again to write for the media. The art expert is a separate case and needs the number of a school diploma, and serial numbers on diplomas are planned.
 
 Before an application can be submitted, the applicant confirms their e-mail address. Outgoing mail from asrp.tech is in development, so new applications wait at this step for now.
 
 ## Ecosystem payment, step by step
 
-Ecosystem payment is built. A sale goes through five steps:
+Ecosystem payment is built, and courses have already been sold through it (owner-stated, not verified). A sale goes through five steps:
 
 1. **The item is registered.** The product tells asrp.tech what is for sale and at what price.
 2. **The buyer places an order** under their own ASRP ID.
@@ -83,7 +83,7 @@ A revenue journal showing what each author has earned is built. Staff record the
 
 A new product registers its items and prices with asrp.tech and uses the same account and the same payment. The shop and the bot connect this way, and neither needs a payment system of its own.
 
-A course or an article can be opened the moment it is paid for. A physical item also needs a delivery address, shipping, stock and returns; that part is in development. The items themselves are listed in [Goods and crowdfunding](GOODS_AND_CROWDFUNDING.md).
+A course or an article can be opened the moment it is paid for. A physical item also has to be delivered: delivery is handled with DHL (owner-stated, not verified), while the delivery address, shipping, stock and returns inside ecosystem payment are in development. The items themselves are listed in [Goods and crowdfunding](GOODS_AND_CROWDFUNDING.md).
 
 ## Banners, sales and coupons
 
@@ -125,7 +125,7 @@ The last two rows matter most for the money wheel. Once they are done, the ecosy
 |---|---|---|
 | Accreditation of new authors | Application, review, one status for all products | Connect outgoing e-mail so applicants can confirm their address — in development |
 | Share of sales through a banner | Banners; the source is known at registration | Add tags to banner links and carry the source into the order — in development |
-| Physical goods | Registering items, orders, payment | Address, delivery, stock and returns — in development |
+| Physical goods | Registering items, orders, payment; delivery with DHL (owner-stated, not verified) | Address, delivery, stock and returns inside ecosystem payment — in development |
 | Payouts to authors | The 80/20 split, the revenue journal, payouts recorded by staff | Automatic payouts — planned |
 | GFS | Its own plans, subscriptions and API keys | Connect it to the one account and ecosystem payment |
 

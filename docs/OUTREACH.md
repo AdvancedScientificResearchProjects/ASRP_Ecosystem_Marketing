@@ -55,7 +55,7 @@ Eight-step funnel in two rows; status per step. 1 Reverse engineering (research 
 
 - *Date observed:* 4 February 2026
 - *Actor:* a principal investigator at Stanford University (life sciences; name withheld: the exchange was private correspondence).
-- *Channel:* LinkedIn direct message from Denis Banchenko (ASRP CEO); a short reply referred ASRP to the lab office.
+- *Channel:* LinkedIn direct message from Denis Banchenko (ASRP Founder & CEO); a short reply referred ASRP to the lab office.
 - *Trigger:* ASRP positioning around rare cancers with atypical field-mediated pathology (including UAP-associated cases) + documented NCI SBIR FY26 track (see [Track Record #9](TRACK_RECORD.md)).
 - *Messages:* private correspondence, not quoted here.
 - *Follow-up:* same-day scientific-position letter sent to the lab office outlining ASRP's hypothesis (temporal desynchronization as primary pathogenic factor in UAP-adjacent oncology), NCI submission backstory, and current experimental status (prototypes, documented data, publication deliberately delayed for IP reasons).

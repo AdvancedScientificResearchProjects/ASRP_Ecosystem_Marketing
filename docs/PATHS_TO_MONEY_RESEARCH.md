@@ -16,9 +16,11 @@
 
 **Each direction has a concrete monetization funnel — not theory, but a documented route from research to revenue.**
 
-Product and platform paths (ASRP.art, ASRP.drift, ASRP.media, Arcanum12th, cross-promotion, ASRP.dance, ASRP.fashion, DAAT Crystals, GMS → Banchenko-Market) continue in [Paths to Money: Products and Platforms](PATHS_TO_MONEY_PRODUCTS.md).
+Product and platform paths (ASRP.art, [ASRP.drift](PRODUCT_DRIFT.md), ASRP.media, Arcanum12th, cross-promotion, [ASRP.dance](PRODUCT_DANCE.md), [ASRP.fashion](PRODUCT_FASHION.md), [DAAT Crystals](PRODUCT_DAAT_CRYSTAL.md), [GMS](PRODUCT_GMS.md) → Banchenko-Market) continue in [Paths to Money: Products and Platforms](PATHS_TO_MONEY_PRODUCTS.md).
 
 ### UAP Reverse Engineering → Defense Contracts
+
+What the study is and what it has not established: [The open UAP study](PRODUCT_UAP_STUDY.md).
 
 > Sourced figures for this market: [Defense R&D funding](market/markets/defense_rd.md)
 
@@ -33,7 +35,7 @@ Five-step target funnel; no contract or grant so far (2026-Q2). 1 Open reverse-e
 - **Client (targets, no engagement agreed):** DoD primes — target organisations: **Boeing** (reverse-engineering patents and DoD reverse-engineering spend under congressional scrutiny), **a Stanford University laboratory** (Gulf War Syndrome research; one LinkedIn contact, no response recorded), **DoE / Los Alamos National Laboratory** (UAP-adjacent reverse-engineering side that funded IBM-supercomputer simulations), plus DARPA-class R&D funds and VA (Gulf War Syndrome programs).
 
   > ⚠️ The English and Russian versions of this passage differ in the source.
-- **Offer:** Reverse-engineering research in **open public repositories** (UAP study + Hyperbolic Field Blood Plasma); <!-- claim:s-pmr-uap-descriptive -->the UAP study is descriptive and generates hypotheses, it does not validate a capability<!-- /claim:s-pmr-uap-descriptive --> → subcontracts on engineered-object research.
+- **Offer:** Reverse-engineering research in **open public repositories** ([UAP study](PRODUCT_UAP_STUDY.md) + Hyperbolic Field Blood Plasma); <!-- claim:s-pmr-uap-descriptive -->the UAP study is descriptive and generates hypotheses, it does not validate a capability<!-- /claim:s-pmr-uap-descriptive --> → subcontracts on engineered-object research.
 - **Public material:** `UAP_Reverse_Engineering_Study` repo (descriptive, not a validation), <!-- claim:s-pmr-uap-ecp-session -->Hyperbolic Field Blood Plasma study (exploratory pilot), ECP-2026-04-04 session (descriptive)<!-- /claim:s-pmr-uap-ecp-session -->. <!-- claim:s-pmr-doe-read-repo -->The project states that within hours of publication it saw access to the UAP repository from a U.S. federal IP range, which it attributes to the Department of Energy<!-- /claim:s-pmr-doe-read-repo -->; this is an inference, and DoE has not confirmed it.
 - **Channel:** LinkedIn + direct intros + scientific publications + public repositories timed to industry hype windows.
 - **Scale context (illustrative, per founder):** Boeing-class DoD reverse-engineering spend is tracked to **~$40 M / year** on single technology lines (per congressional disclosure patterns); a first-tier subcontractor in the same flow can realistically target **~$2 M / year** on entry-level R&D subcontracts. Figures are order-of-magnitude indicators, not committed amounts.
@@ -109,8 +111,8 @@ Main chain (2026-Q2): Arcanum12th\_BOT (dream ingest; live, stated) feeds the ge
 
 - **Client:** governments (geophysical / military threat forecasts), private desks (markets, commodities, securities), and individual users placing bets on the Market.
 - **Offer (planned):** Forecasts based on distributed human bio-sensors (Arcanum12th_BOT data stream is **non-optional** — <!-- claim:s-pmr-gfs-bot-required -->GFS cannot function without the bot's dream/biosensor input<!-- /claim:s-pmr-gfs-bot-required -->) + open environmental data.
-- **User funnel:** Arcanum12th_BOT + Arcanum12th courses collect dream and biosensor data (genetic, EEG, electrodermal, autonomic nervous-system) → GFS ingests → **Kapusta rating substrate** motivates, stimulates and filters: accurate forecasts raise contributor status + credit more Kapusta, inaccurate ones lower status → validated forecasts publish to **ASRP.exchange / ASRP Market** → users place stakes → on fulfilment, payouts split across taxes, team premiums, shareholders, and contributor rewards. Over large data the mechanism is meant to yield (a) accurate forecasts, (b) high-precision biological sensors, (c) system reliability — <!-- claim:s-pmr-gfs-patent-not-granted -->all described in the GFS patent application (not granted)<!-- /claim:s-pmr-gfs-patent-not-granted -->.
-- **Status (29 December 2026):** Forecasts are at the concept stage; **no accuracy is claimed**, and no dated public log of forecasts exists. In Q2 2026 the project stated that two forecasts it had logged earlier, (a) tactical-nuclear weapon employment risk and (b) extraterrestrial-contact signal, were "on trajectory". These are the project's own unverified statements, not proof that GFS works. Details: [GFS](PRODUCT_GFS.md).
+- **User funnel:** Arcanum12th_BOT + Arcanum12th courses collect dream and biosensor data (genetic, EEG, electrodermal, autonomic nervous-system) → GFS ingests → **[Kapusta](PRODUCT_KAPUSTA.md) rating substrate** motivates, stimulates and filters: accurate forecasts raise contributor status + credit more Kapusta, inaccurate ones lower status → validated forecasts publish to **[ASRP.exchange / ASRP Market](PRODUCT_EXCHANGE.md)** → users place stakes → on fulfilment, payouts split across taxes, team premiums, shareholders, and contributor rewards. Over large data the mechanism is meant to yield (a) accurate forecasts, (b) high-precision biological sensors, (c) system reliability — <!-- claim:s-pmr-gfs-patent-not-granted -->all described in the GFS patent application (not granted)<!-- /claim:s-pmr-gfs-patent-not-granted -->.
+- **Status (29 December 2026):** The flow of forecasts is in development and their sale is planned; **no accuracy is claimed**, and no dated public log of forecasts exists. In Q2 2026 the project stated that two forecasts it had logged earlier, (a) tactical-nuclear weapon employment risk and (b) extraterrestrial-contact signal, were "on trajectory". These are the project's own unverified statements, not proof that GFS works. Details: [GFS](PRODUCT_GFS.md).
 - **Channel:** B2G direct, B2B terminal-style API, and B2C via the ASRP.exchange/Market betting UI.
 
 ---

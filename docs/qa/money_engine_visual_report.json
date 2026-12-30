@@ -2,7 +2,7 @@
   "schema": "asrp.visual_audit.v1",
   "structural_status": "PASS",
   "human_browser_review": "PASS_WITH_RENDERER_WARNING",
-  "svg_count": 289,
+  "svg_count": 397,
   "errors": [],
   "warnings": [],
   "files": [
@@ -43,6 +43,42 @@
       "min_font": 15.0
     },
     {
+      "path": "docs/assets/diagrams/01-taxonomy-2026q4-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 13,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 2437",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/01-taxonomy-2026q4-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 14,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 2577",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/01-taxonomy-2026q4.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 9,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 1366",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/01-taxonomy-2026q4.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 9,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 1386",
+      "min_font": 16.0
+    },
+    {
       "path": "docs/assets/diagrams/01-taxonomy-mobile.en.svg",
       "xml_valid": true,
       "png": true,
@@ -77,6 +113,42 @@
       "human_review": "PENDING",
       "viewBox": "0 0 1200 787",
       "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/diagrams/02-money-flow-2026q4-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 10,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 2465",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/02-money-flow-2026q4-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 10,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 2704",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/02-money-flow-2026q4.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 23,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 1420",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/02-money-flow-2026q4.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 23,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 1480",
+      "min_font": 16.0
     },
     {
       "path": "docs/assets/diagrams/02-money-flow-mobile.en.svg",
@@ -187,6 +259,42 @@
       "min_font": 15.0
     },
     {
+      "path": "docs/assets/diagrams/06-funding-stack-2026q4-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 1,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 1673",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/06-funding-stack-2026q4-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 1,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 1733",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/06-funding-stack-2026q4.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 11,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 1105",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/06-funding-stack-2026q4.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 11,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 1125",
+      "min_font": 16.0
+    },
+    {
       "path": "docs/assets/diagrams/06-funding-stack-mobile.en.svg",
       "xml_valid": true,
       "png": true,
@@ -221,6 +329,42 @@
       "human_review": "PENDING",
       "viewBox": "0 0 1200 1048",
       "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/diagrams/07-frequency-ladder-2026q4-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 3,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 1269",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/07-frequency-ladder-2026q4-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 3,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 1330",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/07-frequency-ladder-2026q4.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 7,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 682",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/07-frequency-ladder-2026q4.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 7,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 702",
+      "min_font": 16.0
     },
     {
       "path": "docs/assets/diagrams/07-frequency-ladder-mobile.en.svg",
@@ -259,6 +403,42 @@
       "min_font": 15.0
     },
     {
+      "path": "docs/assets/diagrams/08-cognitive-stack-2026q4-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 1246",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/08-cognitive-stack-2026q4-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 1346",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/08-cognitive-stack-2026q4.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 665",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/08-cognitive-stack-2026q4.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 745",
+      "min_font": 16.0
+    },
+    {
       "path": "docs/assets/diagrams/08-cognitive-stack-mobile.en.svg",
       "xml_valid": true,
       "png": true,
@@ -293,6 +473,42 @@
       "human_review": "PENDING",
       "viewBox": "0 0 1200 668",
       "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/diagrams/09-daat-loop-2026q4-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 1,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 1869",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/09-daat-loop-2026q4-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 1,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 1989",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/09-daat-loop-2026q4.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 1,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 917",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/09-daat-loop-2026q4.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 1,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 978",
+      "min_font": 16.0
     },
     {
       "path": "docs/assets/diagrams/09-daat-loop-mobile.en.svg",
@@ -365,6 +581,42 @@
       "human_review": "PENDING",
       "viewBox": "0 0 1200 540",
       "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/diagrams/11-cross-promo-2026q4-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 4,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 1686",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/11-cross-promo-2026q4-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 4,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 1706",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/11-cross-promo-2026q4.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 6,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 792",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/11-cross-promo-2026q4.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 6,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 852",
+      "min_font": 16.0
     },
     {
       "path": "docs/assets/diagrams/11-cross-promo-mobile.en.svg",
@@ -660,7 +912,7 @@
       "png": true,
       "animations": 36,
       "human_review": "PENDING",
-      "viewBox": "0 0 480 3141",
+      "viewBox": "0 0 480 3563",
       "min_font": 15.0
     },
     {
@@ -669,17 +921,17 @@
       "png": true,
       "animations": 37,
       "human_review": "PENDING",
-      "viewBox": "0 0 480 3344",
+      "viewBox": "0 0 480 3866",
       "min_font": 15.0
     },
     {
       "path": "docs/assets/diagrams/19-money-wheel.en.svg",
       "xml_valid": true,
       "png": true,
-      "animations": 48,
+      "animations": 46,
       "human_review": "PENDING",
-      "viewBox": "0 0 1200 1516",
-      "min_font": 15.0
+      "viewBox": "0 0 1200 1722",
+      "min_font": 16.0
     },
     {
       "path": "docs/assets/diagrams/19-money-wheel.ru.svg",
@@ -687,8 +939,656 @@
       "png": true,
       "animations": 53,
       "human_review": "PENDING",
-      "viewBox": "0 0 1200 1516",
-      "min_font": 15.0
+      "viewBox": "0 0 1200 1802",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/20-line-author-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 11,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 3245",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/20-line-author-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 11,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 3329",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/20-line-author.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 15,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 1383",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/20-line-author.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 15,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 1450",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/20-line-contour-1-crystal-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 1,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 2384",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/20-line-contour-1-crystal-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 1,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 2552",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/20-line-contour-1-crystal.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 2,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 1216",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/20-line-contour-1-crystal.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 2,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 1283",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/20-line-contour-2-journal-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 1,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 1880",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/20-line-contour-2-journal-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 1,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 1922",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/20-line-contour-2-journal.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 2,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 875",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/20-line-contour-2-journal.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 2,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 956",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/20-line-contour-3-banners-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 3,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 2856",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/20-line-contour-3-banners-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 3,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 2889",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/20-line-contour-3-banners.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 6,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 1195",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/20-line-contour-3-banners.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 6,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 1233",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/20-line-contour-4-dreams-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 2375",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/20-line-contour-4-dreams-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 2450",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/20-line-contour-4-dreams.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 1065",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/20-line-contour-4-dreams.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 1114",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/20-line-contour-5-uap-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 1,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 2002",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/20-line-contour-5-uap-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 1,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 2107",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/20-line-contour-5-uap.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 3,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 1039",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/20-line-contour-5-uap.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 3,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 1119",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/20-line-contour-6-economy-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 1953",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/20-line-contour-6-economy-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 1944",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/20-line-contour-6-economy.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 886",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/20-line-contour-6-economy.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 977",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/20-line-contour-7-chocolate-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 2037",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/20-line-contour-7-chocolate-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 2121",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/20-line-contour-7-chocolate.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 1080",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/20-line-contour-7-chocolate.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 1213",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/20-line-contour-8-grants-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 1,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 2010",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/20-line-contour-8-grants-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 1,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 2073",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/20-line-contour-8-grants.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 3,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 881",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/20-line-contour-8-grants.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 3,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 930",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/20-line-dreams-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 10,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 3626",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/20-line-dreams-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 10,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 3689",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/20-line-dreams.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 19,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 1696",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/20-line-dreams.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 19,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 1713",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/20-line-engineering-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 4,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 2950",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/20-line-engineering-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 4,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 3013",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/20-line-engineering.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 6,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 1349",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/20-line-engineering.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 6,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 1419",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/20-line-expert-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 13,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 3274",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/20-line-expert-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 13,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 3295",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/20-line-expert.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 17,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 1417",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/20-line-expert.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 17,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 1427",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/20-line-frontier-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 3,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 5063",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/20-line-frontier-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 3,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 5252",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/20-line-frontier.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 6,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 2158",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/20-line-frontier.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 6,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 2270",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/20-line-operator-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 8,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 3537",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/20-line-operator-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 8,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 3609",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/20-line-operator.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 16,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 1773",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/20-line-operator.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 16,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 1791",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/20-line-tarot-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 7,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 3547",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/20-line-tarot-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 7,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 3571",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/20-line-tarot.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 11,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 1753",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/20-line-tarot.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 11,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 1739",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/21-eight-contours-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 8,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 3220",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/21-eight-contours-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 8,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 3283",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/21-eight-contours.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 40,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 1617",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/21-eight-contours.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 40,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 1708",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/22-person-roads-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 18,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 3528",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/22-person-roads-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 19,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 3696",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/22-person-roads.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 6,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 1747",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/22-person-roads.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 7,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 1876",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/23-research-roots-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 4191",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/23-research-roots-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 4368",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/23-research-roots.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 1739",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/23-research-roots.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 1865",
+      "min_font": 16.0
     },
     {
       "path": "docs/assets/icons/archive.svg",
@@ -844,6 +1744,42 @@
       "min_font": null
     },
     {
+      "path": "docs/assets/infographics/ecosystem-flow-2026q4-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 4,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 2147",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/infographics/ecosystem-flow-2026q4-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 4,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 2247",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/infographics/ecosystem-flow-2026q4.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 15,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 1099",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/infographics/ecosystem-flow-2026q4.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 15,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 1180",
+      "min_font": 16.0
+    },
+    {
       "path": "docs/assets/infographics/ecosystem-flow-mobile.en.svg",
       "xml_valid": true,
       "png": true,
@@ -878,6 +1814,42 @@
       "human_review": "PENDING",
       "viewBox": "0 0 1200 490",
       "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/infographics/maturity-map-2026q4-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 11,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 1872",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/infographics/maturity-map-2026q4-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 11,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 1920",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/infographics/maturity-map-2026q4.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 6,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 769",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/infographics/maturity-map-2026q4.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 6,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 849",
+      "min_font": 16.0
     },
     {
       "path": "docs/assets/infographics/maturity-map-mobile.en.svg",

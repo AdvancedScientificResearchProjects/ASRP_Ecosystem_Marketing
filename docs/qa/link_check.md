@@ -1,6 +1,6 @@
 # External link check
 
-Run date: 2026-12-08
+Run date: 2026-12-30
 
 **What this can and cannot tell.**
 
@@ -16,18 +16,18 @@ Run date: 2026-12-08
 
 ## Totals
 
-- ok: 832
-- redirected: 83
-- refused: 480
-- gone: 61
+- ok: 896
+- redirected: 86
+- refused: 482
+- gone: 57
 - server_error: 10
-- dns_or_connect_failure: 62
+- dns_or_connect_failure: 63
 - timeout: 13
-- other: 21
+- other: 25
 - not checked yet: 0
-- unique URLs: 1562
+- unique URLs: 1632
 
-## Gone (404/410): 61
+## Gone (404/410): 57
 
 - <https://asrp.tech/contacts>
   - `docs/PARTNERSHIPS_AND_TERMS.md:50`
@@ -77,30 +77,8 @@ Run date: 2026-12-08
   - `MARKET_SECONDARY_RECHECK.csv:GFI report PDFs (direct):tried`
   - `MARKET_SECONDARY_RECHECK.csv:GFI report PDF (direct URL):tried`
 - <https://github.com/AdvancedScientificResearchProjects/ASRP_Investment_Due_Diligence_and_Deal_Analysis>
-  - `docs/VALUATION.md:289`
-  - `docs/VALUATION.ru.md:288`
-- <https://github.com/AdvancedScientificResearchProjects/Axionetic_Sensing_Reactions_Platform_in_Art>
-  - `README.md:305`
-  - `README.ru.md:301`
-  - `docs/ECOSYSTEM.md:89`
-  - `docs/ECOSYSTEM.ru.md:89`
-- <https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_DAAT_Crystal_Study>
-  - `README.md:313`
-  - `README.md:340`
-  - `README.ru.md:309`
-  - `README.ru.md:336`
-  - `docs/ECOSYSTEM.md:97`
-  - `docs/ECOSYSTEM.md:124`
-  - `docs/ECOSYSTEM.ru.md:97`
-  - `docs/ECOSYSTEM.ru.md:124`
-  - and 2 more
-- <https://github.com/AdvancedScientificResearchProjects/asrp.memory>
-  - `README.md:4`
-- <https://github.com/AdvancedScientificResearchProjects/gfs-model>
-  - `README.md:307`
-  - `README.ru.md:303`
-  - `docs/ECOSYSTEM.md:91`
-  - `docs/ECOSYSTEM.ru.md:91`
+  - `docs/VALUATION.md:294`
+  - `docs/VALUATION.ru.md:295`
 - <https://old.adilet.zan.kz/rus/docs/Z030000508>
   - `MARKET_VERIFICATION_LOG.csv:R31-095:checked_url`
   - `MARKET_VERIFICATION_LOG.csv:R31-096:checked_url`
@@ -142,8 +120,8 @@ Run date: 2026-12-08
 - <https://support.google.com/adspolicy/answer/15596627>
   - `MARKET_SOURCE_CACHE.csv:R25-008:source_url`
   - `MARKET_VERIFICATION_LOG.csv:R25-008:checked_url`
-  - `docs/market/markets/cognitive_wearables_crystals.md:152`
-  - `docs/market/markets/cognitive_wearables_crystals.ru.md:152`
+  - `docs/market/markets/cognitive_wearables_crystals.md:158`
+  - `docs/market/markets/cognitive_wearables_crystals.ru.md:158`
 - <https://support.google.com/adspolicy/answer/15936857>
   - `MARKET_SOURCE_CACHE.csv:R25-001:source_url`
   - `MARKET_SOURCE_CACHE.csv:R25-002:source_url`
@@ -175,8 +153,8 @@ Run date: 2026-12-08
   - `MARKET_VERIFICATION_LOG.csv:R31-104:checked_url`
   - `docs/market/markets/dietary_supplements.md:215`
   - `docs/market/markets/dietary_supplements.ru.md:215`
-  - `docs/market/markets/wound_care.md:143`
-  - `docs/market/markets/wound_care.ru.md:143`
+  - `docs/market/markets/wound_care.md:149`
+  - `docs/market/markets/wound_care.ru.md:149`
 - <https://support.google.com/googleplay/android-developer/answer/13607354?hl=en>
   - `MARKET_SOURCE_CACHE.csv:R25-156:source_url`
   - `MARKET_SOURCE_CACHE.csv:R25-157:source_url`
@@ -263,15 +241,15 @@ Run date: 2026-12-08
   - `MARKET_VERIFICATION_LOG.csv:R12-045:checked_url`
   - `MARKET_VERIFICATION_LOG.csv:R12-V04:checked_url`
   - `MARKET_VIEWS.csv:R12-V04:source_url`
-  - `docs/market/markets/cognitive_wearables_crystals.md:96`
-  - `docs/market/markets/cognitive_wearables_crystals.md:271`
-  - `docs/market/markets/cognitive_wearables_crystals.md:314`
+  - `docs/market/markets/cognitive_wearables_crystals.md:102`
+  - `docs/market/markets/cognitive_wearables_crystals.md:277`
+  - `docs/market/markets/cognitive_wearables_crystals.md:320`
   - and 3 more
 - <https://www.ftc.gov/news-events/news/press-releases/2020/03/marketers-pain-relief-device-settle-ftc-false-advertising-complaint>
   - `MARKET_SOURCE_CACHE.csv:R12-046:source_url`
   - `MARKET_VERIFICATION_LOG.csv:R12-046:checked_url`
-  - `docs/market/markets/cognitive_wearables_crystals.md:97`
-  - `docs/market/markets/cognitive_wearables_crystals.ru.md:97`
+  - `docs/market/markets/cognitive_wearables_crystals.md:103`
+  - `docs/market/markets/cognitive_wearables_crystals.ru.md:103`
 - <https://www.ftc.gov/news-events/news/press-releases/2025/06/ftc-case-leads-order-banning-ascend-ecom-its-owners-business-opportunity-marketing>
   - `MARKET_VERIFICATION_LOG.csv:R26-039:checked_url`
 - <https://www.ftc.gov/news-events/news/press-releases/2026/04/ftc-takes-action-against-truheight-deceptive-unsubstantiated-advertising-supposed-height-enhancing>
@@ -306,8 +284,8 @@ Run date: 2026-12-08
 - <https://www.gov.kz/uploads/2025/9/25/c1f76fb4773a5f4df0f0537868e92792_original.128872.docx>
   - `MARKET_SOURCE_CACHE.csv:R22-116:source_url`
   - `MARKET_VERIFICATION_LOG.csv:R22-116:checked_url`
-  - `docs/market/markets/defense_rd.md:95`
-  - `docs/market/markets/defense_rd.ru.md:95`
+  - `docs/market/markets/defense_rd.md:101`
+  - `docs/market/markets/defense_rd.ru.md:101`
 - <https://www.mdpi.com/2673-7116/2/3/19/htm>
   - `MARKET_SOURCE_CACHE.csv:R2-036:source_url`
   - `MARKET_VERIFICATION_LOG.csv:R2-036 (re-check):checked_url`
@@ -326,7 +304,7 @@ Run date: 2026-12-08
   - `MARKET_SECONDARY_RECHECK.csv:R4-040:tried`
   - `MARKET_SECONDARY_RECHECK.csv:R4-041:tried`
 
-## DNS or connection failure: 62
+## DNS or connection failure: 63
 
 - <https://arcanum.pro/lucid_dreams> (dns: [Errno 8] nodename nor servname provided, or not known)
   - `MARKET_SECONDARY_RECHECK.csv:Arcanum lucid-dream course (arcanum.pro/lucid_dreams):tried`
@@ -344,8 +322,8 @@ Run date: 2026-12-08
   - `MARKET_SECONDARY_RECHECK.csv:R11-G04:tried`
 - <https://cdmrp.health.mil/pubs/press/2026/FY26_Appropriations.aspx> (dns: [Errno 8] nodename nor servname provided, or not known)
   - `MARKET_SOURCE_CACHE.csv:R11-006:source_url`
-  - `docs/market/markets/defense_rd.md:69`
-  - `docs/market/markets/defense_rd.ru.md:69`
+  - `docs/market/markets/defense_rd.md:75`
+  - `docs/market/markets/defense_rd.ru.md:75`
 - <https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_ci_ac_i?format=JSON&lang=en&geo=EU27_2020&ind_type=IND_TOTAL&indic_is=I_IUOLC&unit=PC_IND> (tls: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local )
   - `MARKET_SOURCE_CACHE.csv:R24-027:source_url`
   - `MARKET_SOURCE_CACHE.csv:R24-028:source_url`
@@ -559,10 +537,10 @@ Run date: 2026-12-08
   - `docs/market/markets/sleep_dream_economy.md:195`
   - `docs/market/markets/sleep_dream_economy.ru.md:195`
 - <https://kyc.kz/search/bin/240140033296> (tls: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local )
-  - `README.md:457`
-  - `README.ru.md:450`
-  - `docs/LEGAL_ENTITIES.md:49`
-  - `docs/LEGAL_ENTITIES.ru.md:49`
+  - `README.md:1098`
+  - `README.ru.md:1092`
+  - `docs/LEGAL_ENTITIES.md:55`
+  - `docs/LEGAL_ENTITIES.ru.md:55`
 - <https://lab-marketing.com/spec/rossijskij-ryinok-bezalkogolnyix-napitkov> (tls: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.)
   - `MARKET_SECONDARY_RECHECK.csv:Part3 MarketingLab soft-drinks study:tried`
 - <https://leeds-faculty.colorado.edu/bhagat/AfterCampaignCrowdfunding.pdf> (tls: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local )
@@ -618,6 +596,10 @@ Run date: 2026-12-08
   - and 22 more
 - <https://tenchat.ru/media/2155871-keep-mindful-ring-koltso-sokhraneniya-osoznannosti-na-boomstarter> (tls: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.)
   - `MARKET_SECONDARY_RECHECK.csv:Boomstarter 'Keep Mindful Ring' campaign:tried`
+- <https://web.archive.org/web/20260618165236/https://boomstarter.ru/projects/596742/tretiy_uroven> (tls: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.)
+  - `MARKET_SOURCE_CACHE.csv:R28-047:source_url`
+  - `docs/market/markets/education_online.md:286`
+  - `docs/market/markets/education_online.ru.md:286`
 - <https://ww> (dns: [Errno 8] nodename nor servname provided, or not known)
   - `MARKET_VERIFICATION_LOG.csv:R28-012:evidence`
 - <https://www.darpa.mil/> (dns: [Errno 8] nodename nor servname provided, or not known)
@@ -629,31 +611,31 @@ Run date: 2026-12-08
   - `MARKET_SOURCE_CACHE.csv:R11-008:source_url`
   - `MARKET_VERIFICATION_LOG.csv:R11-V03:checked_url`
   - `MARKET_VIEWS.csv:R11-V03:source_url`
-  - `docs/market/CLAIM_CHECKS_AND_SCENARIOS.md:198`
-  - `docs/market/CLAIM_CHECKS_AND_SCENARIOS.ru.md:198`
-  - `docs/market/markets/defense_rd.md:70`
+  - `docs/market/CLAIM_CHECKS_AND_SCENARIOS.md:204`
+  - `docs/market/CLAIM_CHECKS_AND_SCENARIOS.ru.md:204`
+  - `docs/market/markets/defense_rd.md:76`
   - and 7 more
 - <https://www.darpa.mil/research/programs/bioelectronics-for-tissue-regeneration> (dns: [Errno 8] nodename nor servname provided, or not known)
   - `MARKET_PLAYERS.csv:R6-P01:source_url`
-  - `docs/market/CLAIM_CHECKS_AND_SCENARIOS.md:183`
-  - `docs/market/CLAIM_CHECKS_AND_SCENARIOS.ru.md:183`
-  - `docs/market/markets/defense_rd.md:175`
-  - `docs/market/markets/defense_rd.ru.md:175`
+  - `docs/market/CLAIM_CHECKS_AND_SCENARIOS.md:189`
+  - `docs/market/CLAIM_CHECKS_AND_SCENARIOS.ru.md:189`
+  - `docs/market/markets/defense_rd.md:181`
+  - `docs/market/markets/defense_rd.ru.md:181`
 - <https://www.dia.mil/FOIA/FOIA-Electronic-Reading-Room/FileId/170052/> (dns: [Errno 8] nodename nor servname provided, or not known)
   - `MARKET_SECONDARY_RECHECK.csv:R6-005:tried`
   - `MARKET_SECONDARY_RECHECK.csv:R6-006:tried`
 - <https://www.dodig.mil/In-the-Spotlight/Article/3656428/> (dns: [Errno 8] nodename nor servname provided, or not known)
   - `MARKET_PLAYERS.csv:R11-P04:source_url`
-  - `docs/market/markets/defense_rd.md:189`
-  - `docs/market/markets/defense_rd.ru.md:189`
+  - `docs/market/markets/defense_rd.md:195`
+  - `docs/market/markets/defense_rd.ru.md:195`
 - <https://www.dtnpf.com/agriculture/web/ag/news/article/2026/03/26/11th-circuit-floridas-lab-meat-ban> (tls: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certific)
   - `MARKET_SOURCE_CACHE.csv:R26-047:source_url`
   - `MARKET_VERIFICATION_LOG.csv:R26-V03:checked_url`
   - `MARKET_VIEWS.csv:R26-V03:source_url`
-  - `docs/market/markets/cultured_meat.md:92`
-  - `docs/market/markets/cultured_meat.md:201`
-  - `docs/market/markets/cultured_meat.ru.md:92`
-  - `docs/market/markets/cultured_meat.ru.md:201`
+  - `docs/market/markets/cultured_meat.md:98`
+  - `docs/market/markets/cultured_meat.md:207`
+  - `docs/market/markets/cultured_meat.ru.md:98`
+  - `docs/market/markets/cultured_meat.ru.md:207`
 - <https://www.ecb.europa.eu/press/financial-stability-publications/fsr/special/html/ecb.fsrart202505_01~62255f2625.en.html> (tls: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local )
   - `MARKET_SOURCE_CACHE.csv:R24-165:source_url`
   - `MARKET_VERIFICATION_LOG.csv:R24-165:checked_url`
@@ -666,20 +648,20 @@ Run date: 2026-12-08
   - `MARKET_SOURCE_CACHE.csv:R23-080:source_url`
   - `MARKET_SOURCE_CACHE.csv:R23-081:source_url`
   - `MARKET_SOURCE_CACHE.csv:R23-082:source_url`
-  - `docs/market/markets/cognitive_wearables_crystals.md:143`
-  - `docs/market/markets/cognitive_wearables_crystals.md:144`
-  - `docs/market/markets/cognitive_wearables_crystals.md:145`
-  - `docs/market/markets/cognitive_wearables_crystals.ru.md:143`
+  - `docs/market/markets/cognitive_wearables_crystals.md:149`
+  - `docs/market/markets/cognitive_wearables_crystals.md:150`
+  - `docs/market/markets/cognitive_wearables_crystals.md:151`
+  - `docs/market/markets/cognitive_wearables_crystals.ru.md:149`
   - and 2 more
 - <https://www.law.cornell.edu/cfr/text/13/121.702> (tls: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local )
   - `MARKET_VERIFICATION_LOG.csv:R11-V02:checked_url`
   - `MARKET_VIEWS.csv:R11-V02:source_url`
-  - `docs/market/markets/defense_rd.md:232`
-  - `docs/market/markets/defense_rd.ru.md:232`
+  - `docs/market/markets/defense_rd.md:238`
+  - `docs/market/markets/defense_rd.ru.md:238`
 - <https://www.law.cornell.edu/cfr/text/32/117.11> (tls: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local )
   - `MARKET_PLAYERS.csv:R6-P04:source_url`
-  - `docs/market/markets/defense_rd.md:178`
-  - `docs/market/markets/defense_rd.ru.md:178`
+  - `docs/market/markets/defense_rd.md:184`
+  - `docs/market/markets/defense_rd.ru.md:184`
 - <https://www.mycotechnology.com> (tls: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.)
   - `docs/TARGET_MARKETS.md:49`
   - `docs/TARGET_MARKETS.ru.md:49`
@@ -701,8 +683,8 @@ Run date: 2026-12-08
   - `MARKET_SECONDARY_RECHECK.csv:R8-036:tried`
 - <https://www.rscf.ru/fondfiles/documents/otchet-RSF-2024.pdf> (tls: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.)
   - `MARKET_PLAYERS.csv:R22-P11:source_url`
-  - `docs/market/markets/defense_rd.md:195`
-  - `docs/market/markets/defense_rd.ru.md:195`
+  - `docs/market/markets/defense_rd.md:201`
+  - `docs/market/markets/defense_rd.ru.md:201`
 - <https://www.rttnews.com/3609831/lindt-spr-ngli-2025-organic-sales-growth-at-12-4.aspx> (tls: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local )
   - `MARKET_PLAYERS.csv:R4-P25:source_url`
   - `MARKET_SOURCE_CACHE.csv:R4-106:notes`
@@ -732,10 +714,10 @@ Run date: 2026-12-08
   - `MARKET_SOURCE_CACHE.csv:R26-117:source_url`
   - `MARKET_SOURCE_CACHE.csv:R26-118:source_url`
   - `MARKET_VERIFICATION_LOG.csv:R26-118:checked_url`
-  - `docs/market/markets/wound_care.md:132`
-  - `docs/market/markets/wound_care.md:133`
-  - `docs/market/markets/wound_care.ru.md:132`
-  - `docs/market/markets/wound_care.ru.md:133`
+  - `docs/market/markets/wound_care.md:138`
+  - `docs/market/markets/wound_care.md:139`
+  - `docs/market/markets/wound_care.ru.md:138`
+  - `docs/market/markets/wound_care.ru.md:139`
 - <https://api.fda.gov/drug/enforcement.json?search=report_date:[YYYY0101+TO+YYYY1231>
   - `MARKET_SOURCE_CACHE.csv:R26-070:source_url`
   - `MARKET_VERIFICATION_LOG.csv:R26-070:checked_url`
@@ -782,9 +764,9 @@ Run date: 2026-12-08
   - `docs/market/markets/digital_media_ads.md:180`
   - `docs/market/markets/digital_media_ads.ru.md:180`
 
-## Redirected to another host or to a root path: 24
+## Redirected to another host or to a root path: 31
 
-(All redirected: 83; the rest changed only the path.)
+(All redirected: 86; the rest changed only the path.)
 
 - <https://ads.vk.com/help/articles/moderation>
   - now: <https://ads.vk.ru:443/help/articles/moderation>
@@ -806,11 +788,46 @@ Run date: 2026-12-08
 - <https://doi.org/10.1038/s43016-023-00857-z>
   - now: <https://www.nature.com/articles/s43016-023-00857-z?error=cookies_not_supported&code=4a117214-48e4-443d-8ab0-07f9e4ae4405>
   - `MARKET_SOURCE_CACHE.csv:R22-046:quote`
+- <https://doi.org/10.15761/JBN.1000134>
+  - now: <https://www.oatext.com/research-on-methods-of-inducing-lucid-dreaming-in-the-framework-of-banchenko-algorithm.php>
+  - `docs/PRODUCT_BODY_FOOD.md:31`
+  - `docs/PRODUCT_BODY_FOOD.ru.md:31`
+  - `docs/PRODUCT_GMS.md:70`
 - <https://doi.org/10.17605/OSF.IO/P9KHU>
   - now: <https://osf.io/p9khu/>
-  - `README.md:360`
-  - `README.ru.md:355`
+  - `README.md:530`
+  - `README.ru.md:529`
   - `docs/RESEARCH_AND_IP.md:20`
+- <https://doi.org/10.33140/IIMJ.02.01.06>
+  - now: <https://www.opastpublishers.com/open-access-articles/the-application-of-the-banchenkos-mnemonic-dream-synchronization-method-for-the-joint-synchronization-of-dream-elements-.pdf>
+  - `README.md:581`
+  - `README.ru.md:579`
+  - `docs/PRODUCT_DRIFT.md:44`
+- <https://doi.org/10.33140/JIBF.03.01.03>
+  - now: <https://www.opastpublishers.com/open-access-articles/technological-transformations-formation-of-gms-global-mental-system-and-gfs-global-forecasting-systemrightbrain-technolo.pdf>
+  - `README.md:409`
+  - `README.md:530`
+  - `README.ru.md:410`
+- <https://doi.org/10.58372/2835-6276.1206>
+  - now: <https://ajmcrr.com/index.php/pub/article/view/229>
+  - `docs/PRODUCT_DRIFT.md:45`
+  - `docs/PRODUCT_DRIFT.ru.md:45`
+  - `docs/RESEARCH_AND_IP.md:54`
+- <https://doi.org/10.66082/asrp-2026-001>
+  - now: <https://asrp.science/en/articles/inspira-x>
+  - `docs/GOODS_AND_CROWDFUNDING.md:64`
+  - `docs/GOODS_AND_CROWDFUNDING.ru.md:64`
+  - `docs/PRODUCT_INSPIRA_X.md:41`
+- <https://doi.org/10.66082/asrp-2026-002>
+  - now: <https://asrp.science/en/articles/reincarnation-interdisciplinary-research>
+  - `docs/PRODUCT_JOURNAL.md:50`
+  - `docs/PRODUCT_JOURNAL.ru.md:50`
+  - `docs/PRODUCT_LINES.md:297`
+- <https://doi.org/10.66082/asrp-2026-003>
+  - now: <https://asrp.science/en/articles/hyperbolic-field-chrono-regulatory-effects>
+  - `docs/PRODUCT_JOURNAL.md:51`
+  - `docs/PRODUCT_JOURNAL.ru.md:51`
+  - `docs/RESEARCH_AND_IP.md:62`
 - <https://eumofa.eu/documents/20178/432372/Sturgeon+meat.pdf/>
   - now: <https://fishery-aquaculture-market-observatory.ec.europa.eu/en/publications/other-publications/sturgeon-meat-and-other-by-products-of-caviar>
   - `MARKET_SOURCE_CACHE.csv:R2-033:source_url`
@@ -833,14 +850,14 @@ Run date: 2026-12-08
   - now: <https://unblock.federalregister.gov/>
   - note: lands on root path (possible soft-404)
   - `MARKET_SOURCE_CACHE.csv:R11-004:source_url`
-  - `docs/market/markets/defense_rd.md:67`
-  - `docs/market/markets/defense_rd.ru.md:67`
+  - `docs/market/markets/defense_rd.md:73`
+  - `docs/market/markets/defense_rd.ru.md:73`
 - <https://www.ecfr.gov/current/title-13/chapter-I/part-121/subpart-A/section-121.702>
   - now: <https://unblock.federalregister.gov/>
   - note: lands on root path (possible soft-404)
   - `MARKET_SOURCE_CACHE.csv:R11-003:source_url`
-  - `docs/market/markets/defense_rd.md:66`
-  - `docs/market/markets/defense_rd.ru.md:66`
+  - `docs/market/markets/defense_rd.md:72`
+  - `docs/market/markets/defense_rd.ru.md:72`
 - <https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-101/subpart-F/section-101.93>
   - now: <https://unblock.federalregister.gov/>
   - note: lands on root path (possible soft-404)
@@ -902,14 +919,14 @@ Run date: 2026-12-08
   - `MARKET_SOURCE_CACHE.csv:R28-051:source_url`
   - `MARKET_VERIFICATION_LOG.csv:R28-050:checked_url`
 
-## Refused automated client: 480
+## Refused automated client: 482
 
 Need a human with a browser. Count per host:
 
 - www.sec.gov: 214
 - data.sec.gov: 75
 - www.grandviewresearch.com: 13
-- doi.org: 11
+- doi.org: 12
 - pubmed.ncbi.nlm.nih.gov: 11
 - www.indiegogo.com: 7
 - www.researchgate.net: 7
@@ -958,6 +975,7 @@ Need a human with a browser. Count per host:
 - materialinnovation.org: 1
 - mimedx.gcs-web.com: 1
 - nap.nationalacademies.org: 1
+- ror.org: 1
 - search.sunbiz.org: 1
 - sec.gov: 1
 - seed.nih.gov: 1
@@ -1003,18 +1021,18 @@ Need a human with a browser. Count per host:
 - www150.statcan.gc.ca: 1
 - www2.census.gov: 1
 
-## Timeout or other: 34
+## Timeout or other: 38
 
 Not evidence of a dead link. Count per host:
 
-- img.shields.io: 12
+- img.shields.io: 15
 - fred.stlouisfed.org: 4
 - www.businesswire.com: 4
+- doi.org: 2
 - www.mckinsey.com: 2
 - www.sartorius.com: 2
 - api.reporter.nih.gov: 1
 - businesswire.com: 1
-- doi.org: 1
 - goszakup.gov.kz: 1
 - journals.ub.uni-heidelberg.de: 1
 - news.rice.edu: 1

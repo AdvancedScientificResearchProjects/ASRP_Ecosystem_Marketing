@@ -12,33 +12,40 @@
 
 ---
 
-ASRP connects research, a journal, a media outlet, a school, an art marketplace and goods through one account and one payment system. Together they form the [money wheel](MONEY_WHEEL.md). Find yourself in the table, then read your section: what works today, where your money or work goes, and what to read next.
+ASRP connects research, a journal, a media outlet, a school, an art marketplace and goods through one account and one payment system. Together they form the [money wheel](MONEY_WHEEL.md). The first roles in the table can be taken up from outside; the roles in the middle grow from the school, and the road to them starts with a course. Find yourself in the table, then read your section: what works today, where your money or work goes, and what to read next.
 
 | Role | What you get | What you give | Start here |
 |---|---|---|---|
 | **Investor** | A clear view of the assets, the income evidence and the gaps | Attention and questions; no investment offer is made here | [Money wheel](MONEY_WHEEL.md) |
-| **Partner or advertiser** | An engineering team, or a place beside ASRP's content | A project, a pilot or an advertising proposal | [Contract engineering](CONTRACT_ENGINEERING.md) |
+| **Partner or advertiser** | A place beside ASRP's content, or an engineering team | An advertising proposal, a pilot or a project | [ASRP.media](PRODUCT_MEDIA.md) |
 | **Author** | A place to publish and sell, and 80% of each sale | A course, an article, a study or an artwork | [The backbone: asrp.tech](TECH_BACKBONE.md) |
 | **Employee** | Shared tools and AI agents that prepare drafts | Your skill and the final decision | [AION and the agents hierarchy](AION_AND_AGENTS.md) |
-| **Certified operator** (planned) | A share for certifying crystals, once the role opens | Training and careful assessment | [Arcanum12th school](SCHOOL.md) |
-| **Student** | A course, a study group and curators | The course fee and your time | [Arcanum12th school](SCHOOL.md) |
+| **Student** | A course, a study group and curators; after the course, accreditation and a diploma | The course fee and your time | [Arcanum12th school](SCHOOL.md) |
+| **Certified operator** (planned) | Pay for checking crystals and a share of sales, once the role opens | Training and careful assessment | Extrasensory Perception or Artifacts at the [school](SCHOOL.md#the-path-to-certified-operator) |
+| **Expert on ASRP.art** (built, applications in development) | A vote on which works go on sale; pay is planned | Blind reports on artworks | [ASRP.art](PRODUCT_ART.md) |
+| **Dream contributor** (diary running, reward planned) | An internal balance today; rights and a reward in the plan | Dreams written in the diary | The school bot; [GFS](PRODUCT_GFS.md) |
+| **Teacher or mentor** (planned) | A role in the school, and 80% from a course of your own | Lectures, help with homework | [Arcanum12th school](SCHOOL.md) |
+| **Researcher or study participant** (tariff built) | A publication, or a discount on the course | A study, or consent to anonymised data | [Research](RESEARCH_AND_IP.md) |
+| **UAP engineer** (planned) | Work on ASRP's reverse-engineering projects | Engineering skill | [The engineering ladder](SCHOOL.md#the-engineering-ladder) |
+| **Dance-protocol holder** (planned) | A certificate and a licence for a movement | A movement and time for measurements | [Ecosystem map](ECOSYSTEM.md) |
+| **Member of a synchronised team** (planned) | Joint training for the team | Shared practice | [Arcanum12th school](SCHOOL.md) |
 | **Buyer** | A product, an artwork or paid reading | The price shown | [Goods and crowdfunding](GOODS_AND_CROWDFUNDING.md) |
 | **Patron** | A part in funding the research | A gift | [Funding sources and patrons](FUNDING.md) |
 | **Journalist or outside researcher** | Open records with sources and statuses | Questions, checks and criticism | [The knowledge layer](KNOWLEDGE_LAYER.md) |
 
-Stages: **running** works now; **built** is done in code and switched on by the owner's decision; **in development** is being made; **planned** is decided on but not being built yet.
+Stages: **running** works now; **built** is done in code and switched on by the owner's decision; **in development** is being made; **planned** is decided on but not being built yet. How the roles fit into the founder's eight contours, step by step, is in [From a course to a product and a role](PRODUCT_LINES.md).
 
 ## Investor
 
 - **Place on the wheel.** You look at the whole circle, the outside inflows and the assets beneath them.
-- **Stage today.** Contract engineering, the school and the media are running. Ecosystem payment is built. The shop is in development. Returning the platform's share to research is planned.
+- **Stage today.** The school and the media are running. Ecosystem payment is built, and courses have already been sold through it (owner-stated, not verified). The shop is in development. Returning the platform's share to research is planned. Among the outside inflows, patronage and contract engineering are running.
 - **Money.** ASRP describes co-operation without a transfer of shares, for information only; this is not an offer, and no return is promised.
-- **Read next.** [Valuation](VALUATION.md) for the whole ecosystem, [Contract engineering](CONTRACT_ENGINEERING.md), [Funding](FUNDING.md).
+- **Read next.** [Valuation](VALUATION.md) for the whole ecosystem, [Funding](FUNDING.md), [Contract engineering](CONTRACT_ENGINEERING.md).
 
 | Basis | What it covers |
 |---|---|
+| **Owner-stated, not verified** | Courses already sold through ecosystem payment, no count or amount given; contracts or prepayments for 10 [DAAT crystals](PRODUCT_DAAT_CRYSTAL.md); 60 chocolate bars at EUR 50; about USD 165,000 from patrons, which is gifts, not revenue; a third finished and paid engineering engagement, no amount given |
 | **By signed documents** | Contract engineering: USD 41,666.67 (client A) and EUR 21,000 (client B) |
-| **Owner-stated, not verified** | A third finished and paid engagement, no amount given; contracts or prepayments for 10 DAAT crystals; 60 chocolate bars at EUR 50; about USD 165,000 from patrons, which is gifts, not revenue |
 | **Planned** | Crowdfunding, grants, company and state contracts |
 | **Modelled estimate** | Agents hierarchy: USD 439,448 (range 253,993–735,514). AION, ASRP's internal control system: USD 0.74M (range 0.12M–1.39M) |
 
@@ -46,10 +53,10 @@ The estimates are indicative and internal, not an appraisal. Neither AION nor th
 
 ## Partner or advertiser
 
-- **Place on the wheel.** A client enters through an outside inflow. An advertiser stands at the first step, attention.
-- **Stage today.** Contract engineering is running: two engagements are documented, a third is owner-stated. Banners on media articles are running. Counting the sales a banner brought is in development. Company contracts for GFS, the forecasting project, are planned.
-- **Money.** Contract work is paid by the client directly, outside ecosystem payment. Advertising prices and the media's share of banner sales are not set; no advertiser is on record yet.
-- **Read next.** [ASRP.media](PRODUCT_MEDIA.md), [Global Forecasting System](PRODUCT_GFS.md), [Partnerships and terms](PARTNERSHIPS_AND_TERMS.md).
+- **Place on the wheel.** An advertiser stands at the first step, attention. An engineering client enters through an outside inflow.
+- **Stage today.** Banners on media articles are running. Counting the sales a banner brought is in development. Company contracts for GFS, the forecasting project, are planned. Contract engineering is running: two engagements are documented, a third is owner-stated.
+- **Money.** Advertising prices and the media's share of banner sales are not set; no advertiser is on record yet. Contract work is paid by the client directly, outside ecosystem payment.
+- **Read next.** [Global Forecasting System](PRODUCT_GFS.md), [Contract engineering](CONTRACT_ENGINEERING.md), [Partnerships and terms](PARTNERSHIPS_AND_TERMS.md).
 
 ## Author
 
@@ -79,28 +86,83 @@ There are three forms of access to the products:
 
 The three forms of access above are the same for staff, and AION is the one made for internal work. It asks a person to approve an action before it runs. Publication always happens under a person's own rights.
 
-## Certified operator
-
-**This role is planned. Nobody can take it up today, and buying a course does not grant it.** The idea: a school graduate certifies crystals and earns a share.
-
-- **Place on the wheel.** Between the school and the shop.
-- **Stage today.** Two related things exist. The Extrasensory Perception course is on sale and has a module on the operator; it teaches practice and tradition, not a scientifically confirmed method. On ASRP.art, assessment of works by three experts, who do not see each other's reports, is built.
-- **Money.** The operator's share is not set. The course costs USD 3,420.
-- **Read next.** [Arcanum12th school](SCHOOL.md), [ASRP.art](PRODUCT_ART.md).
-
-Three things must come first: numbered school certificates, a crystal certification programme, and a rule for the operator's share. All three are planned.
-
 ## Student
 
 - **Place on the wheel.** The school is a point of sale; your fee goes through ecosystem payment.
-- **Stage today.** The school is running: 14 courses are on sale. Four have a ready programme; ten are still being filled, so check the course page before paying. The research tariff, a discount for optional consent to anonymised data use, is built and open from age 18. Numbered certificates are planned.
+- **Stage today.** The school is running: 14 courses are on sale, and complete courses have already been sold (owner-stated, not verified). Four have a ready programme; for the other ten the programme is being written and published in versions. The research tariff, a discount for optional consent to anonymised data use, is built and open from age 18. After a course the school accredits you and issues a diploma (owner-stated, not verified); its serial number is planned.
 - **Money.** Published prices run from USD 1,480 to 9,990 per course: 80% to the author, 20% to the platform.
-- **Read next.** [Arcanum12th school](SCHOOL.md), including 68 free texts; [The wheel in action](CHAINS.md).
+- **Read next.** [Arcanum12th school](SCHOOL.md), including 68 free texts; the next section, on the roles after the diploma; [The wheel in action](CHAINS.md).
+
+## After the diploma: roles that grow from the school
+
+The rule is the same for every course: a person passes it, ASRP accredits them and issues a diploma (owner-stated, not verified). The diploma's serial number is planned. Accreditation is the gate to the roles below; each of them then has its own rules. All these roads are on one picture on the [school page](SCHOOL.md#what-a-graduate-becomes).
+
+### Certified operator
+
+The person who checks a crystal before it is sold. The founder's first word for this role was "censor", meaning simply "the one who checks"; the name used today is certified operator.
+
+- **What you do.** Check numbered [DAAT crystals](PRODUCT_DAAT_CRYSTAL.md) and confirm each one with a certificate.
+- **What you get.** Pay for every check and a share of later sales. The size is not set.
+- **Stage today.** Planned. Passing a course gives accreditation and a diploma; the operator's role itself opens when the crystal programme starts. Two related things exist: the courses are on sale (practice and tradition, not a scientifically confirmed method), and assessment by three experts is built on ASRP.art.
+- **Where to start.** Extrasensory Perception, USD 3,420, whose module 8 prepares an operator, or Artifacts, USD 3,374; which of the two is the operator's course is being decided. The Tarot course, USD 1,480, leads into the first. The road by steps is in [From student to certified operator](PRODUCT_LINES.md#from-student-to-certified-operator).
+
+Three more things must come first: a serial number on the diploma, a crystal certification programme, and a rule for the operator's share. All three are planned.
+
+### Expert on ASRP.art
+
+- **What you do.** Review an artwork together with two other experts. Nobody sees the others' reports, and the majority decides. An expert checks rules and documents, not value or authenticity.
+- **What you get.** A place among the people whose decision puts a work on sale. Pay for experts is planned; the rate is not set.
+- **Stage today.** The role is built. New applications wait for the e-mail step, which is in development, and the form asks for the number of the school's document.
+- **Where to start.** A course and a diploma, then the application on asrp.tech. Which courses count is not set yet. Read [ASRP.art](PRODUCT_ART.md).
+
+### Dream contributor
+
+- **What you do.** Write your dreams into the diary in the school bot. In the plan they enter the [Global Mental System (GMS)](PRODUCT_GMS.md), and the Global Forecasting System compares them with real events.
+- **What you get.** Today the bot adds [Kapusta](PRODUCT_KAPUSTA.md), an internal balance that can be spent on dream interpretation and comics. In the plan you keep the rights to your dream, may sell or license it, and receive more when an event confirms it.
+- **Stage today.** The diary is running and the balance is built. The GMS database, the rights and the reward for a confirmed dream are planned.
+- **Where to start.** The school bot; then the Lucid Dreams course, USD 3,740. Read [GFS](PRODUCT_GFS.md).
+
+### Teacher or mentor
+
+- **What you do.** Come back to the school: help with homework, give lectures, lead a group or write a course of your own.
+- **What you get.** For your own course, 80% of each sale, as any author. Pay for mentors is not set.
+- **Stage today.** Curators already support the groups. A programme that turns graduates into mentors is planned.
+- **Where to start.** The course you would like to help with, then an author's application on [asrp.tech](TECH_BACKBONE.md).
+
+### Researcher or study participant
+
+- **What you do.** A participant agrees to the use of anonymised data. A researcher prepares a study with ASRP and signs the article.
+- **What you get.** A participant pays less for the course. A researcher gets a publication with a DOI in ASRP's own journal.
+- **Stage today.** The research tariff is built: optional, from the age of 18, and consent can be withdrawn. The journal is running. The road from the school into a research team is planned.
+- **Where to start.** The research tariff at the [school](SCHOOL.md) or a draft for the [journal](PRODUCT_JOURNAL.md). What is being studied is in [Research, patent applications and accreditations](RESEARCH_AND_IP.md).
+
+### UAP engineer
+
+UAP stands for unidentified anomalous phenomena.
+
+- **What you do.** Work as an engineer on ASRP's reverse-engineering projects, treating every claim as a hypothesis to be tested.
+- **What you get.** A place in a team that is meant to bid for research and defence tenders. No contract is signed yet.
+- **Stage today.** The open study is running and the engineering ladder is on sale. The UAP course is in development. Accreditation of engineers, the projects and the tenders are planned.
+- **Where to start.** Microelectronics or Embedded Systems, USD 3,000 each. The whole plan is [contour 5](PRODUCT_LINES.md#contour-5-from-the-uap-study-to-engineers).
+
+### Dance-protocol holder
+
+- **What you do.** Bring a movement or a ritual dance to be recorded, checked with sensors and certified through the school.
+- **What you get.** A certificate and the right to license the movement or list it on [ASRP.exchange](PRODUCT_EXCHANGE.md).
+- **Stage today.** Planned throughout: [ASRP.dance](PRODUCT_DANCE.md) has no study yet, and the exchange is not built.
+- **Where to start.** The section on ASRP.dance in the [ecosystem map](ECOSYSTEM.md).
+
+### Member of a synchronised team
+
+- **What you do.** Learn to work in step with your team. The method behind it is dream synchronisation, described in ASRP's 2024 paper.
+- **What you get.** Joint training for a sports or work team. No effect on results is claimed: the paper followed eight people without a comparison group.
+- **Stage today.** [ASRP.drift](PRODUCT_DRIFT.md), the platform with sensors, is planned. Course training for a company team of three or more is available on request.
+- **Where to start.** The request form on any course page of the [school](SCHOOL.md).
 
 ## Buyer
 
 - **Place on the wheel.** Points of sale: goods, art and paid reading.
-- **Stage today.** Art sales and paid reading are built. The shop, delivery and returns are in development. Crowdfunding is planned, starting with the DAAT crystal on 12 January 2027.
+- **Stage today.** Art sales and paid reading are built. The shop is in development. Delivery is handled with DHL (owner-stated, not verified); delivery, stock and returns inside ecosystem payment are in development. Crowdfunding is planned, starting with the [DAAT crystal](PRODUCT_DAAT_CRYSTAL.md) on 12 January 2027. A discount on a school course for the buyer of a crystal is planned too: it is how a buyer can become an operator.
 - **Money.** The DAAT crystal has a published price of USD 3,500; prices of the other goods are not set. Of each sale, 80% goes to the author or seller and 20% to the platform. The commission is not added to your price.
 - **Read next.** [Goods and crowdfunding](GOODS_AND_CROWDFUNDING.md), [ASRP.art](PRODUCT_ART.md).
 

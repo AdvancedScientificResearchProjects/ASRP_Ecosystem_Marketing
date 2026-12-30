@@ -40,6 +40,8 @@ Outside these 8 streams (29 December 2026): contract engineering for outside cli
 
 ## 3. Per-project revenue route
 
+The marks at the end of the lines are the Q2 2026 ones. On 29 December 2026 ASRP.drift, ASRP.dance, ASRP.fashion, the Global Mental System and ASRP.exchange are planned, ASRP.art is built, and GFS and ASRPshop are in development.
+
 - 🛸 **UAP Reverse Engineering** — DoD primes + DARPA + DoE + VA pay for reverse-engineering subcontracts via LinkedIn + open-repo timing · target ~$2M/yr entry R&D · 🎯 target
 - 🩸 **Blood Plasma / Hyperbolic Biomed** — biocomputing (Cortical Labs Q2 2026) + medcentres + pharma license hyperbolic-field plasma protocols via the LinkedIn engagement playbook · 🔄 talks with one company, no agreement
 - 🌱 **Agricultural Study** — UA/MD post-conflict soil-restoration grants + agri-holdings pay for hyperbolic-field germination/yield protocols via grant proposals → pilots → royalty · 🔄 pipeline
@@ -51,8 +53,8 @@ Outside these 8 streams (29 December 2026): contract engineering for outside cli
 - 💃 **ASRP.dance** — neuro/rehab clinics + high-perf sports + wellness studios + cog-neuro labs pay for movement-cortex protocols via institutional pilots → whitelabel + Arcanum12th cert · 🟡 active-dev
 - 👗 **ASRP.fashion** — premium fashion + wellness retail + medical textiles + space/defense R&D pay for living biocompatible textiles via designer pilots → bio-fabric licensing · 🟡 active-dev
 - 💎 **DAAT Crystals** — buyers pay USD 3,500 for a numbered crystal, no cognitive or health effect claimed; the crystal+Inspira-X+neurointerface+ASRP.drift stack is a research plan · crowdfunding, then asrp.tech / ASRPshop / Arcanum12th community · 🟡 orders/prepayments, shipment pending (owner-reported, not verified)
-- 🧘 **Global Mental System / Banchenko-Market** — end-users + content platforms + GMS-program enterprises are to pay exchange commissions + Arcanum12th cert fees + premium subs; tx fees on Kapusta.money are a concept, Kapusta today is an internal user balance and no token has been issued · 🟡 active-dev
-- 🔁 **ASRP.exchange / ASRP Market** — bettors + Mental-Object holders + governments pay forecast/stake fees + listing/cert + B2G subscriptions; settlement in Kapusta.money is a concept · 🟡 active-dev
+- 🧘 **Global Mental System / Banchenko-Market** — end-users + content platforms + GMS-program enterprises are to pay exchange commissions + Arcanum12th cert fees + premium subs; tx fees on Kapusta.money are long-term vision, Kapusta today is an internal user balance and no token has been issued · 🟡 active-dev
+- 🔁 **ASRP.exchange / ASRP Market** — bettors + Mental-Object holders + governments pay forecast/stake fees + listing/cert + B2G subscriptions; settlement in Kapusta.money is long-term vision · 🟡 active-dev
 - 🛒 **ASRPshop** — premium B2C buyers pay direct for DAAT crystals + ASRP.fashion items via own storefront · 🟠 planned
 - 🚀 **Inspira-X crowdfunding** — backers pre-pay for the dual-channel pneumograph+ECG via Kickstarter-class campaign · 🟡 in preparation
 - 🫁 **Inspira-X (product)** — backers + B2C wellness + B2B clinics pay for the biofeedback device + DAAT-stack component via crowdfunding launch + direct sales · 🟡 active-dev

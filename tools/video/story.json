@@ -1,0 +1,1208 @@
+{
+ "meta": {
+  "status": "locked 2026-12-29 against the company synthesis, docs/data/money_wheel.json, docs/data/product_lines.json and docs/MONEY_ENGINE_TZ",
+  "title": {
+   "ru": "Как зарабатывает ASRP",
+   "en": "How ASRP earns"
+  },
+  "arc_stage": [
+   "on",
+   "built",
+   "built",
+   "plan",
+   "on"
+  ]
+ },
+ "scenes": [
+  {
+   "id": "s00",
+   "kind": "title",
+   "chapter": {
+    "ru": "Вопрос",
+    "en": "The question"
+   },
+   "lines": [
+    {
+     "ru": "Машины берут на себя рутинную работу ума.",
+     "ru_say": "Машины берут на себя рутинную работу ума.",
+     "en": "Machines are taking over the routine work of the mind.",
+     "en_say": "Machines are taking over the routine work of the mind."
+    },
+    {
+     "ru": "Ценность смещается к тому, что остаётся человеческим: сновидения, внимание, творчество, прогноз.",
+     "ru_say": "Ценность смещается к тому, что остаётся человеческим: сновидения, внимание, творчество, прогноз.",
+     "en": "Value is moving to what stays human: dreams, attention, creativity, foresight.",
+     "en_say": "Value is moving to what stays human: dreams, attention, creativity, foresight."
+    },
+    {
+     "ru": "ASRP строит для этого школу, инструменты и рынок.",
+     "ru_say": "Эй-Эс-Ар-Пи строит для этого школу, инструменты и рынок.",
+     "en": "ASRP is building the school, the instruments and the marketplace for it.",
+     "en_say": "A S R P is building the school, the instruments and the marketplace for it."
+    },
+    {
+     "ru": "Как эта экосистема зарабатывает?",
+     "ru_say": "Как эта экосистема зарабатывает?",
+     "en": "How does this ecosystem earn?",
+     "en_say": "How does this ecosystem earn?"
+    }
+   ],
+   "title": {
+    "ru": "Как зарабатывает ASRP",
+    "en": "How ASRP earns"
+   },
+   "sub": {
+    "ru": "Одно колесо. Восемь контуров.",
+    "en": "One wheel. Eight contours."
+   },
+   "cards": [
+    {
+     "line": 0,
+     "ru": "Машины берут на себя рутинную работу ума",
+     "en": "Machines are taking over the routine work of the mind"
+    },
+    {
+     "line": 1,
+     "ru": "Ценность смещается к тому, что остаётся человеческим",
+     "en": "Value is moving to what stays human",
+     "sub_ru": "сновидения · внимание · творчество · прогноз",
+     "sub_en": "dreams · attention · creativity · foresight"
+    },
+    {
+     "line": 2,
+     "ru": "ASRP строит для этого школу, инструменты и рынок",
+     "en": "ASRP is building the school, the instruments and the marketplace for it"
+    }
+   ]
+  },
+  {
+   "id": "s01",
+   "kind": "station",
+   "chapter": {
+    "ru": "Колесо · 1 Внимание",
+    "en": "The wheel · 1 Attention"
+   },
+   "lines": [
+    {
+     "ru": "У всех проектов один общий механизм — колесо.",
+     "ru_say": "У всех проектов один общий механизм — колесо.",
+     "en": "All the projects share one mechanism: the wheel.",
+     "en_say": "All the projects share one mechanism: the wheel."
+    },
+    {
+     "ru": "Первая станция — внимание: журнал, СМИ, соцсети и видео, пресса, ответы ИИ-ассистентов и бот школы.",
+     "ru_say": "Первая станция — внимание: журнал, сми, соцсети и видео, пресса, ответы ассистентов искусственного интеллекта и бот школы.",
+     "en": "Station one is attention: the journal, the media site, social networks and video, the press, answers from AI assistants, and the school bot.",
+     "en_say": "Station one is attention: the journal, the media site, social networks and video, the press, answers from A I assistants, and the school bot."
+    }
+   ],
+   "k": 1,
+   "labels": [
+    {
+     "anchor": "attention",
+     "ru": "1 Внимание",
+     "en": "1 Attention",
+     "line": 1,
+     "dt": 0.0,
+     "big": true
+    },
+    {
+     "anchor": "src_journal",
+     "ru": "Журнал ASRP.science",
+     "en": "ASRP.science journal",
+     "line": 1,
+     "dt": 1.6,
+     "stage": "on"
+    },
+    {
+     "anchor": "src_media",
+     "ru": "ASRP.media",
+     "en": "ASRP.media",
+     "line": 1,
+     "dt": 2.4,
+     "stage": "on"
+    },
+    {
+     "anchor": "src_social",
+     "ru": "Соцсети и видео",
+     "en": "Social and video",
+     "line": 1,
+     "dt": 3.2,
+     "stage": "on"
+    },
+    {
+     "anchor": "src_press",
+     "ru": "Пресса",
+     "en": "Press",
+     "line": 1,
+     "dt": 4.4,
+     "stage": "on"
+    },
+    {
+     "anchor": "src_geo",
+     "ru": "Ответы ИИ",
+     "en": "AI answers",
+     "line": 1,
+     "dt": 5.2,
+     "stage": "on"
+    },
+    {
+     "anchor": "src_bot",
+     "ru": "Бот школы",
+     "en": "School bot",
+     "line": 1,
+     "dt": 6.6,
+     "stage": "on"
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "kind": "station",
+   "chapter": {
+    "ru": "Колесо · 2 Один аккаунт",
+    "en": "The wheel · 2 One account"
+   },
+   "lines": [
+    {
+     "ru": "Вторая — один аккаунт, ASRP ID: он действует во всех подключённых продуктах.",
+     "ru_say": "Вторая — один аккаунт, Эй-Эс-Ар-Пи ай-ди: он действует во всех подключённых продуктах.",
+     "en": "Station two is one account, the ASRP ID: it works in every connected product.",
+     "en_say": "Station two is one account, the A S R P I D: it works in every connected product."
+    }
+   ],
+   "k": 2,
+   "labels": [
+    {
+     "anchor": "account",
+     "ru": "2 Один аккаунт",
+     "en": "2 One account",
+     "line": 0,
+     "dt": 0.0,
+     "stage": "on",
+     "note_ru": "ASRP ID",
+     "note_en": "ASRP ID",
+     "big": true
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "kind": "station",
+   "chapter": {
+    "ru": "Колесо · 3 Точки продажи",
+    "en": "The wheel · 3 Points of sale"
+   },
+   "lines": [
+    {
+     "ru": "Третья — точки продажи.",
+     "ru_say": "Третья — точки продажи.",
+     "en": "Station three is the points of sale.",
+     "en_say": "Station three is the points of sale."
+    },
+    {
+     "ru": "Школа Arcanum12th: 14 курсов, от 1 480 до 9 990 долларов — это опубликованные цены.",
+     "ru_say": "Школа Арканум твелфс: четырнадцать курсов, от тысячи четырёхсот восьмидесяти до девяти тысяч девятисот девяноста долларов — это опубликованные цены.",
+     "en": "The Arcanum12th school: 14 courses, from 1,480 to 9,990 dollars; these are published prices.",
+     "en_say": "The Arcanum Twelfth school: fourteen courses, from one thousand four hundred eighty to nine thousand nine hundred ninety dollars; these are published prices."
+    }
+   ],
+   "k": 3,
+   "labels": [
+    {
+     "anchor": "sale",
+     "ru": "3 Точки продажи",
+     "en": "3 Points of sale",
+     "line": 0,
+     "dt": 0.0,
+     "big": true
+    },
+    {
+     "anchor": "sale_school",
+     "ru": "Школа Arcanum12th",
+     "en": "Arcanum12th school",
+     "line": 1,
+     "dt": 0.0,
+     "stage": "on",
+     "note_ru": "14 курсов · 1 480–9 990 $ · опубликованная цена",
+     "note_en": "14 courses · USD 1,480–9,990 · published price"
+    },
+    {
+     "anchor": "sale_shop",
+     "ru": "Магазин и товары",
+     "en": "Shop and goods",
+     "line": 1,
+     "dt": 4.0,
+     "stage": "dev"
+    },
+    {
+     "anchor": "sale_reading",
+     "ru": "Платное чтение",
+     "en": "Paid reading",
+     "line": 1,
+     "dt": 5.2,
+     "stage": "built"
+    },
+    {
+     "anchor": "sale_art",
+     "ru": "ASRP.art",
+     "en": "ASRP.art",
+     "line": 1,
+     "dt": 6.4,
+     "stage": "built"
+    },
+    {
+     "anchor": "sale_donate",
+     "ru": "Поддержка авторов",
+     "en": "Support for authors",
+     "line": 1,
+     "dt": 7.6,
+     "stage": "on"
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "kind": "split",
+   "chapter": {
+    "ru": "Колесо · 4 Общая оплата",
+    "en": "The wheel · 4 Ecosystem payment"
+   },
+   "lines": [
+    {
+     "ru": "Четвёртая — общая оплата экосистемы.",
+     "ru_say": "Четвёртая — общая оплата экосистемы.",
+     "en": "Station four is the ecosystem payment.",
+     "en_say": "Station four is the ecosystem payment."
+    },
+    {
+     "ru": "Курс стоит 3 740 долларов: 2 992 получает автор, 748 — платформа.",
+     "ru_say": "Курс стоит три тысячи семьсот сорок долларов: две тысячи девятьсот девяносто два получает автор, семьсот сорок восемь — платформа.",
+     "en": "A course costs 3,740 dollars: 2,992 go to the author, 748 to the platform.",
+     "en_say": "A course costs three thousand seven hundred forty dollars: two thousand nine hundred ninety-two go to the author, seven hundred forty-eight to the platform."
+    },
+    {
+     "ru": "Здесь зарабатывает ASRP.",
+     "ru_say": "Здесь зарабатывает Эй-Эс-Ар-Пи.",
+     "en": "This is where ASRP earns.",
+     "en_say": "This is where A S R P earns."
+    }
+   ],
+   "k": 4,
+   "split_line": 1,
+   "split_dt": 3.4,
+   "labels": [
+    {
+     "anchor": "payment",
+     "ru": "4 Общая оплата экосистемы",
+     "en": "4 Ecosystem payment",
+     "line": 0,
+     "dt": 0.0,
+     "stage": "built",
+     "big": true
+    },
+    {
+     "anchor": "stack",
+     "ru": "Курс «Осознанные сновидения»: 3 740 $",
+     "en": "Lucid Dreams course: USD 3,740",
+     "line": 1,
+     "dt": 0.0,
+     "note_ru": "опубликованная цена",
+     "note_en": "published price",
+     "until_line": 3
+    },
+    {
+     "anchor": "tray_author",
+     "ru": "80 % автору или продавцу",
+     "en": "80% to the author or seller",
+     "line": 1,
+     "dt": 4.4,
+     "note_ru": "2 992 $",
+     "note_en": "USD 2,992"
+    },
+    {
+     "anchor": "tray_platform",
+     "ru": "20 % платформе",
+     "en": "20% to the platform",
+     "line": 1,
+     "dt": 6.2,
+     "note_ru": "748 $ · здесь зарабатывает ASRP",
+     "note_en": "USD 748 · ASRP earns here",
+     "gold": true
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "kind": "station",
+   "chapter": {
+    "ru": "Колесо · 5 Исследования",
+    "en": "The wheel · 5 Research"
+   },
+   "lines": [
+    {
+     "ru": "Пятая — исследования.",
+     "ru_say": "Пятая — исследования.",
+     "en": "Station five is research.",
+     "en_say": "Station five is research."
+    },
+    {
+     "ru": "Доля платформы предназначена для них; этот возврат пока в плане.",
+     "ru_say": "Доля платформы предназначена для них; этот возврат пока в плане.",
+     "en": "The platform's share is meant for research; that return is still planned.",
+     "en_say": "The platform's share is meant for research; that return is still planned."
+    },
+    {
+     "ru": "Исследования дают новые публикации, курсы и товары — и круг начинается заново.",
+     "ru_say": "Исследования дают новые публикации, курсы и товары — и круг начинается заново.",
+     "en": "Research produces new publications, courses and goods, and the circle starts again.",
+     "en_say": "Research produces new publications, courses and goods, and the circle starts again."
+    }
+   ],
+   "k": 5,
+   "labels": [
+    {
+     "anchor": "research",
+     "ru": "5 Исследования",
+     "en": "5 Research",
+     "line": 0,
+     "dt": 1.0,
+     "big": true
+    },
+    {
+     "anchor": "coin",
+     "ru": "доля платформы → исследования",
+     "en": "platform share → research",
+     "line": 1,
+     "dt": 0.0,
+     "stage": "plan",
+     "until_line": 2
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "kind": "idea",
+   "chapter": {
+    "ru": "Восемь контуров",
+    "en": "Eight contours"
+   },
+   "lines": [
+    {
+     "ru": "Колесо вращают восемь контуров — это модель основателя.",
+     "ru_say": "Колесо вращают восемь контуров — это модель основателя.",
+     "en": "Eight contours turn the wheel: this is the founder's model.",
+     "en_say": "Eight contours turn the wheel: this is the founder's model."
+    },
+    {
+     "ru": "Каждый задуман как замкнутый круг, который возвращается в начало сильнее.",
+     "ru_say": "Каждый задуман как замкнутый круг, который возвращается в начало сильнее.",
+     "en": "Each is designed as a closed loop that returns to its start stronger.",
+     "en_say": "Each is designed as a closed loop that returns to its start stronger."
+    },
+    {
+     "ru": "В центре — школа: после курса она аккредитует выпускника и выдаёт диплом.",
+     "ru_say": "В центре — школа: после курса она аккредитует выпускника и выдаёт диплом.",
+     "en": "At the centre is the school: after a course it accredits the graduate and issues a diploma.",
+     "en_say": "At the centre is the school: after a course it accredits the graduate and issues a diploma."
+    },
+    {
+     "ru": "Так покупатель может стать участником: экспертом, оператором, автором.",
+     "ru_say": "Так покупатель может стать участником: экспертом, оператором, автором.",
+     "en": "So a buyer can become a participant: an expert, an operator, an author.",
+     "en_say": "So a buyer can become a participant: an expert, an operator, an author."
+    }
+   ],
+   "title": {
+    "ru": "Восемь контуров",
+    "en": "Eight contours"
+   },
+   "sub": {
+    "ru": "модель основателя · у каждого шага показана стадия",
+    "en": "the founder's model · every step shows its stage"
+   },
+   "flow": [
+    {
+     "id": "course",
+     "x": 330,
+     "y": 470,
+     "line": 2,
+     "dt": 0.2,
+     "stage": "on",
+     "ru": "Курс в школе",
+     "en": "A course at the school"
+    },
+    {
+     "id": "diploma",
+     "x": 850,
+     "y": 470,
+     "line": 2,
+     "dt": 2.2,
+     "stage": "on",
+     "from": "course",
+     "ru": "Аккредитация и диплом",
+     "en": "Accreditation and diploma",
+     "note_ru": "серийный номер диплома — план",
+     "note_en": "diploma serial number: planned"
+    },
+    {
+     "id": "expert",
+     "x": 1480,
+     "y": 290,
+     "line": 3,
+     "dt": 0.5,
+     "stage": "built",
+     "link": "dev",
+     "from": "diploma",
+     "ru": "Эксперт ASRP.art",
+     "en": "Expert on ASRP.art",
+     "note_ru": "заявка эксперта — в разработке",
+     "note_en": "expert application: in development"
+    },
+    {
+     "id": "operator",
+     "x": 1480,
+     "y": 470,
+     "line": 3,
+     "dt": 0.9,
+     "stage": "plan",
+     "from": "diploma",
+     "ru": "Сертифицированный оператор",
+     "en": "Certified operator"
+    },
+    {
+     "id": "author",
+     "x": 1480,
+     "y": 640,
+     "line": 3,
+     "dt": 1.3,
+     "stage": "built",
+     "link": "dev",
+     "from": "diploma",
+     "ru": "Автор",
+     "en": "Author",
+     "note_ru": "80 % автору",
+     "note_en": "80% to the author"
+    }
+   ]
+  },
+  {
+   "id": "c1",
+   "kind": "loop",
+   "chapter": {
+    "ru": "Контур 1 · Кристалл DAAT",
+    "en": "Contour 1 · The DAAT crystal"
+   },
+   "lines": [
+    {
+     "ru": "Первый контур — кристалл DAAT.",
+     "ru_say": "Первый контур — кристалл Даат.",
+     "en": "Contour one is the DAAT crystal.",
+     "en_say": "Contour one is the Da-at crystal."
+    },
+    {
+     "ru": "Номерной кристалл продаётся как предмет искусства: 3 500 долларов, опубликованная цена.",
+     "ru_say": "Номерной кристалл продаётся как предмет искусства: три тысячи пятьсот долларов, опубликованная цена.",
+     "en": "A numbered crystal is sold as an object of art: 3,500 dollars, published price.",
+     "en_say": "A numbered crystal is sold as an object of art: three thousand five hundred dollars, published price."
+    },
+    {
+     "ru": "Покупателя приглашают на курс школы.",
+     "ru_say": "Покупателя приглашают на курс школы.",
+     "en": "Its buyer is invited to a school course.",
+     "en_say": "Its buyer is invited to a school course."
+    },
+    {
+     "ru": "Аккредитованный выпускник должен сертифицировать следующие кристаллы и получать долю.",
+     "ru_say": "Аккредитованный выпускник должен сертифицировать следующие кристаллы и получать долю.",
+     "en": "An accredited graduate is meant to certify the next crystals and earn a share.",
+     "en_say": "An accredited graduate is meant to certify the next crystals and earn a share."
+    }
+   ],
+   "n": 1,
+   "closed": true,
+   "steps": [
+    {
+     "model": "crystal",
+     "stage": "dev",
+     "ru": "Кристалл DAAT",
+     "en": "DAAT crystal",
+     "line": 1,
+     "dt": 0.0,
+     "note_ru": "3 500 $ · опубликованная цена · кампания намечена на 12 января 2027",
+     "note_en": "USD 3,500 · published price · campaign planned for 12 January 2027"
+    },
+    {
+     "model": "course",
+     "stage": "on",
+     "ru": "Курс школы",
+     "en": "School course",
+     "line": 2,
+     "dt": 0.0,
+     "pays": true
+    },
+    {
+     "model": "certificate",
+     "stage": "on",
+     "ru": "Аккредитация и диплом",
+     "en": "Accreditation and diploma",
+     "line": 3,
+     "dt": 0.0,
+     "note_ru": "серийный номер диплома — план",
+     "note_en": "diploma serial number: planned"
+    },
+    {
+     "model": "operator",
+     "stage": "plan",
+     "ru": "Сертифицированный оператор",
+     "en": "Certified operator",
+     "line": 3,
+     "dt": 2.0,
+     "note_ru": "программа сертификации — план; доля не установлена",
+     "note_en": "certification programme planned; share not set"
+    }
+   ],
+   "links": [
+    "plan",
+    "on",
+    "plan",
+    "plan"
+   ]
+  },
+  {
+   "id": "c2",
+   "kind": "loop",
+   "chapter": {
+    "ru": "Контур 2 · От исследования к товару",
+    "en": "Contour 2 · From research to product"
+   },
+   "lines": [
+    {
+     "ru": "Второй — от исследования к товару.",
+     "ru_say": "Второй — от исследования к товару.",
+     "en": "Contour two runs from research to a product.",
+     "en_say": "Contour two runs from research to a product."
+    },
+    {
+     "ru": "Исследование становится статьёй в журнале ASRP.science, материалом в СМИ, курсом и товаром,",
+     "ru_say": "Исследование становится статьёй в журнале Эй-Эс-Ар-Пи сайенс, материалом в сми, курсом и товаром,",
+     "en": "A study becomes an article in the ASRP.science journal, a story in the media, a course and a product,",
+     "en_say": "A study becomes an article in the A S R P science journal, a story in the media, a course and a product,"
+    },
+    {
+     "ru": "а товар возвращает читателя к журналу.",
+     "ru_say": "а товар возвращает читателя к журналу.",
+     "en": "and the product brings the reader back to the journal.",
+     "en_say": "and the product brings the reader back to the journal."
+    },
+    {
+     "ru": "Для осознанных сновидений дорога от статьи до курса уже работает; пересказ журнала в СМИ — план.",
+     "ru_say": "Для осознанных сновидений дорога от статьи до курса уже работает; пересказ журнала в сми — план.",
+     "en": "For lucid dreams the road from paper to course already runs; retelling the journal in the media is planned.",
+     "en_say": "For lucid dreams the road from paper to course already runs; retelling the journal in the media is planned."
+    }
+   ],
+   "n": 2,
+   "closed": true,
+   "steps": [
+    {
+     "model": "atom",
+     "stage": "on",
+     "ru": "Исследование",
+     "en": "Study",
+     "line": 1,
+     "dt": 0.0
+    },
+    {
+     "model": "book",
+     "stage": "on",
+     "ru": "Статья в ASRP.science",
+     "en": "Article in ASRP.science",
+     "line": 1,
+     "dt": 1.6
+    },
+    {
+     "model": "screen",
+     "stage": "plan",
+     "ru": "Новость в ASRP.media",
+     "en": "News in ASRP.media",
+     "line": 1,
+     "dt": 3.4
+    },
+    {
+     "model": "course",
+     "stage": "on",
+     "ru": "Курс в школе",
+     "en": "Course at the school",
+     "line": 1,
+     "dt": 4.6,
+     "pays": true
+    },
+    {
+     "model": "box",
+     "stage": "dev",
+     "ru": "Товар",
+     "en": "Product",
+     "line": 1,
+     "dt": 5.6
+    }
+   ],
+   "links": [
+    "on",
+    "plan",
+    "plan",
+    "dev",
+    "plan"
+   ]
+  },
+  {
+   "id": "c3",
+   "kind": "loop",
+   "chapter": {
+    "ru": "Контур 3 · Баннеры",
+    "en": "Contour 3 · Banners"
+   },
+   "lines": [
+    {
+     "ru": "Третий — баннеры.",
+     "ru_say": "Третий — баннеры.",
+     "en": "Contour three is banners.",
+     "en_say": "Contour three is banners."
+    },
+    {
+     "ru": "Статья рекомендует курс или товар; когда продажу засчитали статье, СМИ получает долю.",
+     "ru_say": "Статья рекомендует курс или товар; когда продажу засчитали статье, сми получает долю.",
+     "en": "An article recommends a course or a product; when the sale is counted back to the article, the media earns a share.",
+     "en_say": "An article recommends a course or a product; when the sale is counted back to the article, the media earns a share."
+    },
+    {
+     "ru": "Баннеры работают, учёт продаж в разработке.",
+     "ru_say": "Баннеры работают, учёт продаж в разработке.",
+     "en": "Banners are running; counting the sales is in development.",
+     "en_say": "Banners are running; counting the sales is in development."
+    }
+   ],
+   "n": 3,
+   "closed": true,
+   "steps": [
+    {
+     "model": "screen",
+     "stage": "on",
+     "ru": "ASRP.media и YouTube",
+     "en": "ASRP.media and YouTube",
+     "line": 1,
+     "dt": 0.0
+    },
+    {
+     "model": "banner",
+     "stage": "on",
+     "ru": "Баннер",
+     "en": "Banner",
+     "line": 1,
+     "dt": 1.2,
+     "kw": {
+      "play": true
+     }
+    },
+    {
+     "model": "box",
+     "stage": "dev",
+     "ru": "Товар в магазине ASRP",
+     "en": "Item in the ASRP shop",
+     "line": 1,
+     "dt": 2.4
+    },
+    {
+     "model": "token",
+     "stage": "dev",
+     "ru": "Доля СМИ",
+     "en": "The media’s share",
+     "line": 1,
+     "dt": 4.6,
+     "note_ru": "учёт продаж в разработке; размер не установлен",
+     "note_en": "sales counting in development; size not set",
+     "kw": {
+      "accent": "e_indigo"
+     }
+    }
+   ],
+   "links": [
+    "on",
+    "dev",
+    "dev",
+    "plan"
+   ]
+  },
+  {
+   "id": "c4",
+   "kind": "loop",
+   "chapter": {
+    "ru": "Контур 4 · Сновидения и прогнозы",
+    "en": "Contour 4 · Dreams and forecasts"
+   },
+   "lines": [
+    {
+     "ru": "Четвёртый — сновидения.",
+     "ru_say": "Четвёртый — сновидения.",
+     "en": "Contour four is dreams.",
+     "en_say": "Contour four is dreams."
+    },
+    {
+     "ru": "Люди записывают сны в дневник бота школы — это работает.",
+     "ru_say": "Люди записывают сны в дневник бота школы — это работает.",
+     "en": "People write their dreams into the diary of the school bot; this is running.",
+     "en_say": "People write their dreams into the diary of the school bot; this is running."
+    },
+    {
+     "ru": "Дальше — план: глобальная ментальная система, GMS, хранит записи и права автора,",
+     "ru_say": "Дальше — план: глобальная ментальная система, Джи-Эм-Эс, хранит записи и права автора,",
+     "en": "Next comes the plan: the Global Mental System, GMS, keeps the records and the author's rights,",
+     "en_say": "Next comes the plan: the Global Mental System, G M S, keeps the records and the author's rights,"
+    },
+    {
+     "ru": "а её часть, система прогнозов GFS, сравнивает сны с событиями.",
+     "ru_say": "а её часть, система прогнозов Джи-Эф-Эс, сравнивает сны с событиями.",
+     "en": "and its part, the forecasting system GFS, compares dreams with events.",
+     "en_say": "and its part, the forecasting system G F S, compares dreams with events."
+    },
+    {
+     "ru": "Автора поощряют «Капустой» — сегодня это внутренний баланс.",
+     "ru_say": "Автора поощряют Капустой — сегодня это внутренний баланс.",
+     "en": "The author is rewarded with Kapusta; today it is an internal balance.",
+     "en_say": "The author is rewarded with Kapusta; today it is an internal balance."
+    }
+   ],
+   "n": 4,
+   "closed": true,
+   "ring": {
+    "ru": "GMS · глобальная ментальная система · план",
+    "en": "GMS · Global Mental System · planned"
+   },
+   "steps": [
+    {
+     "model": "phone",
+     "stage": "on",
+     "ru": "Дневник снов в боте школы",
+     "en": "Dream diary in the school bot",
+     "line": 1,
+     "dt": 0.0
+    },
+    {
+     "model": "globe",
+     "stage": "plan",
+     "ru": "База GMS",
+     "en": "GMS database",
+     "line": 2,
+     "dt": 1.6,
+     "note_ru": "записи и права автора",
+     "note_en": "records and the author's rights"
+    },
+    {
+     "model": "chart",
+     "stage": "dev",
+     "ru": "GFS: глобальная система прогнозирования",
+     "en": "GFS: Global Forecasting System",
+     "line": 3,
+     "dt": 0.0,
+     "note_ru": "о точности не заявляется",
+     "note_en": "no accuracy is claimed"
+    },
+    {
+     "model": "paper",
+     "stage": "plan",
+     "ru": "Прогнозы",
+     "en": "Forecasts",
+     "line": 3,
+     "dt": 2.6,
+     "kw": {
+      "n": 2
+     }
+    },
+    {
+     "model": "token",
+     "stage": "plan",
+     "ru": "Награда в «Капусте»",
+     "en": "Reward in Kapusta",
+     "line": 4,
+     "dt": 0.0,
+     "note_ru": "сегодня внутренний баланс; токен не выпущен",
+     "note_en": "today an internal balance; no token issued"
+    }
+   ],
+   "links": [
+    "plan",
+    "plan",
+    "plan",
+    "plan",
+    "plan"
+   ]
+  },
+  {
+   "id": "c5",
+   "kind": "loop",
+   "chapter": {
+    "ru": "Контур 5 · Инженеры",
+    "en": "Contour 5 · Engineers"
+   },
+   "lines": [
+    {
+     "ru": "Пятый — инженеры.",
+     "ru_say": "Пятый — инженеры.",
+     "en": "Contour five is engineers.",
+     "en_say": "Contour five is engineers."
+    },
+    {
+     "ru": "Открытое исследование UAP превращается в учебную программу;",
+     "ru_say": "Открытое исследование Ю-Эй-Пи превращается в учебную программу;",
+     "en": "The open UAP study is turning into a training programme;",
+     "en_say": "The open U A P study is turning into a training programme;"
+    },
+    {
+     "ru": "аккредитованные выпускники должны составить команду, способную брать исследовательские контракты.",
+     "ru_say": "аккредитованные выпускники должны составить команду, способную брать исследовательские контракты.",
+     "en": "accredited graduates are meant to form a team able to take on research contracts.",
+     "en_say": "accredited graduates are meant to form a team able to take on research contracts."
+    }
+   ],
+   "n": 5,
+   "closed": true,
+   "steps": [
+    {
+     "model": "atom",
+     "stage": "on",
+     "ru": "Открытое исследование UAP",
+     "en": "Open UAP study",
+     "line": 1,
+     "dt": 0.0
+    },
+    {
+     "model": "course",
+     "stage": "dev",
+     "ru": "Курс для инженеров",
+     "en": "Course for engineers",
+     "line": 1,
+     "dt": 1.8
+    },
+    {
+     "model": "certificate",
+     "stage": "plan",
+     "ru": "Аккредитация и диплом",
+     "en": "Accreditation and diploma",
+     "line": 2,
+     "dt": 0.0
+    },
+    {
+     "model": "gear",
+     "stage": "plan",
+     "ru": "Инженер в проектах ASRP",
+     "en": "Engineer in ASRP projects",
+     "line": 2,
+     "dt": 1.6
+    },
+    {
+     "model": "paper",
+     "stage": "plan",
+     "ru": "Тендеры и контракты",
+     "en": "Tenders and contracts",
+     "line": 2,
+     "dt": 3.4,
+     "kw": {
+      "n": 2,
+      "seal": "red"
+     }
+    }
+   ],
+   "links": [
+    "dev",
+    "plan",
+    "plan",
+    "plan",
+    "plan"
+   ]
+  },
+  {
+   "id": "c6",
+   "kind": "loop",
+   "chapter": {
+    "ru": "Контур 6 · Рынок состояний сознания",
+    "en": "Contour 6 · The market of states of mind"
+   },
+   "lines": [
+    {
+     "ru": "Шестой — рынок состояний сознания: это наше долгосрочное видение.",
+     "ru_say": "Шестой — рынок состояний сознания: это наше долгосрочное видение.",
+     "en": "Contour six is a market of states of mind: this is our long-term vision.",
+     "en_say": "Contour six is a market of states of mind: this is our long-term vision."
+    },
+    {
+     "ru": "Статья 2023 года описала такой рынок.",
+     "ru_say": "Статья две тысячи двадцать третьего года описала такой рынок.",
+     "en": "A 2023 paper described such a market.",
+     "en_say": "A twenty twenty-three paper described such a market."
+    },
+    {
+     "ru": "Биржа ASRP.exchange задумана как место, где автор регистрирует и лицензирует сны, работы, расклады Таро.",
+     "ru_say": "Биржа Эй-Эс-Ар-Пи эксчейндж задумана как место, где автор регистрирует и лицензирует сны, работы, расклады Таро.",
+     "en": "The ASRP.exchange is conceived as a place where an author registers and licenses dreams, artworks, Tarot readings.",
+     "en_say": "The A S R P exchange is conceived as a place where an author registers and licenses dreams, artworks, Tarot readings."
+    },
+    {
+     "ru": "Сегодня построена арт-площадка; токен не выпущен.",
+     "ru_say": "Сегодня построена арт-площадка; токен не выпущен.",
+     "en": "Today the art marketplace is built; no token has been issued.",
+     "en_say": "Today the art marketplace is built; no token has been issued."
+    }
+   ],
+   "n": 6,
+   "closed": true,
+   "vision": true,
+   "steps": [
+    {
+     "model": "book",
+     "stage": "on",
+     "ru": "Статья «Рынок-Банченко», 2023",
+     "en": "“Banchenko-Market” paper, 2023",
+     "line": 1,
+     "dt": 0.0
+    },
+    {
+     "model": "chart",
+     "stage": "plan",
+     "ru": "ASRP.exchange",
+     "en": "ASRP.exchange",
+     "line": 2,
+     "dt": 0.6,
+     "note_ru": "токен не выпущен",
+     "note_en": "no token issued"
+    },
+    {
+     "model": "cards",
+     "stage": "plan",
+     "ru": "Сны, работы, расклады Таро",
+     "en": "Dreams, artworks, Tarot readings",
+     "line": 2,
+     "dt": 3.6
+    },
+    {
+     "model": "art",
+     "stage": "built",
+     "ru": "ASRP.art: оценка экспертов",
+     "en": "ASRP.art: expert review",
+     "line": 3,
+     "dt": 0.0
+    }
+   ],
+   "links": [
+    "plan",
+    "plan",
+    "plan",
+    "plan"
+   ]
+  },
+  {
+   "id": "c7",
+   "kind": "loop",
+   "chapter": {
+    "ru": "Контур 7 · Товары для сна",
+    "en": "Contour 7 · Sleep goods"
+   },
+   "lines": [
+    {
+     "ru": "Седьмой — товары для сна.",
+     "ru_say": "Седьмой — товары для сна.",
+     "en": "Contour seven is sleep goods.",
+     "en_say": "Contour seven is sleep goods."
+    },
+    {
+     "ru": "Тот, кто читает о сновидениях, покупает дневник, дыхательный тренажёр, плитку шоколада.",
+     "ru_say": "Тот, кто читает о сновидениях, покупает дневник, дыхательный тренажёр, плитку шоколада.",
+     "en": "People who read about dreams also buy a diary, a breathing trainer, a bar of chocolate.",
+     "en_say": "People who read about dreams also buy a diary, a breathing trainer, a bar of chocolate."
+    },
+    {
+     "ru": "Собственная линейка товаров в разработке.",
+     "ru_say": "Собственная линейка товаров в разработке.",
+     "en": "ASRP's own line of goods is in development.",
+     "en_say": "A S R P's own line of goods is in development."
+    }
+   ],
+   "n": 7,
+   "closed": true,
+   "steps": [
+    {
+     "model": "screen",
+     "stage": "on",
+     "ru": "Материалы о сне и сновидениях",
+     "en": "Content about sleep and dreams",
+     "line": 1,
+     "dt": 0.0
+    },
+    {
+     "model": "diary",
+     "stage": "dev",
+     "ru": "Дневник сновидений",
+     "en": "Dream diary",
+     "line": 1,
+     "dt": 2.2
+    },
+    {
+     "model": "trainer",
+     "stage": "dev",
+     "ru": "Тренажёр Inspira-X",
+     "en": "Inspira-X trainer",
+     "line": 1,
+     "dt": 3.2,
+     "note_ru": "для хорошего самочувствия, не медицинское изделие",
+     "note_en": "a wellness trainer, not a medical device"
+    },
+    {
+     "model": "chocolate",
+     "stage": "dev",
+     "ru": "Шоколад «Канал 19»",
+     "en": "“Channel 19” chocolate",
+     "line": 1,
+     "dt": 4.6
+    },
+    {
+     "model": "box",
+     "stage": "dev",
+     "ru": "Магазин ASRP",
+     "en": "ASRP shop",
+     "line": 2,
+     "dt": 0.0
+    }
+   ],
+   "links": [
+    "plan",
+    "dev",
+    "dev",
+    "dev",
+    "plan"
+   ]
+  },
+  {
+   "id": "c8",
+   "kind": "loop",
+   "chapter": {
+    "ru": "Контур 8 · Гранты",
+    "en": "Contour 8 · Grants"
+   },
+   "lines": [
+    {
+     "ru": "Восьмой — гранты.",
+     "ru_say": "Восьмой — гранты.",
+     "en": "Contour eight is grants.",
+     "en_say": "Contour eight is grants."
+    },
+    {
+     "ru": "Открытые исследования создают доверие, на которое смотрят фонды.",
+     "ru_say": "Открытые исследования создают доверие, на которое смотрят фонды.",
+     "en": "Open research earns trust, and trust is what foundations look at.",
+     "en_say": "Open research earns trust, and trust is what foundations look at."
+    },
+    {
+     "ru": "Заявки поданы, грантов пока нет.",
+     "ru_say": "Заявки поданы, грантов пока нет.",
+     "en": "Applications are filed; no grant has come yet.",
+     "en_say": "Applications are filed; no grant has come yet."
+    },
+    {
+     "ru": "Сегодня эту часть несут меценаты: около 165 тысяч долларов — со слов владельца, не проверено; это дары, не выручка.",
+     "ru_say": "Сегодня эту часть несут меценаты: около ста шестидесяти пяти тысяч долларов — со слов владельца, не проверено; это дары, не выручка.",
+     "en": "Today patrons carry this part: about 165 thousand dollars, owner-stated, not verified; these are gifts, not revenue.",
+     "en_say": "Today patrons carry this part: about one hundred sixty-five thousand dollars, owner-stated, not verified; these are gifts, not revenue."
+    }
+   ],
+   "n": 8,
+   "closed": true,
+   "steps": [
+    {
+     "model": "book",
+     "stage": "on",
+     "ru": "Публикации и открытые исследования",
+     "en": "Publications and open studies",
+     "line": 1,
+     "dt": 0.0
+    },
+    {
+     "model": "paper",
+     "stage": "dev",
+     "ru": "Заявки в фонды",
+     "en": "Applications to funds",
+     "line": 2,
+     "dt": 0.0,
+     "note_ru": "поданы; грантов пока нет",
+     "note_en": "filed; none received yet",
+     "kw": {
+      "n": 3
+     }
+    },
+    {
+     "model": "certificate",
+     "stage": "plan",
+     "ru": "Грант",
+     "en": "Grant",
+     "line": 2,
+     "dt": 1.4
+    },
+    {
+     "model": "atom",
+     "stage": "plan",
+     "ru": "Лаборатория, новые результаты и публикации",
+     "en": "Laboratory, new results and publications",
+     "line": 2,
+     "dt": 2.4
+    },
+    {
+     "model": "gift",
+     "stage": "on",
+     "ru": "Меценаты",
+     "en": "Patrons",
+     "line": 3,
+     "dt": 0.0,
+     "note_ru": "около 165 тыс. $ · со слов владельца, не проверено · дары, не выручка",
+     "note_en": "about USD 165 thousand · owner-stated, not verified · gifts, not revenue",
+     "pays": true
+    }
+   ],
+   "links": [
+    "dev",
+    "plan",
+    "plan",
+    "none",
+    "on"
+   ]
+  },
+  {
+   "id": "s21",
+   "kind": "outro",
+   "chapter": {
+    "ru": "Итог",
+    "en": "In short"
+   },
+   "lines": [
+    {
+     "ru": "Часть конструкции работает, часть построена, часть строится — на схеме видно, какая.",
+     "ru_say": "Часть конструкции работает, часть построена, часть строится — на схеме видно, какая.",
+     "en": "Part of the structure is running, part is built, part is being built; the picture shows which is which.",
+     "en_say": "Part of the structure is running, part is built, part is being built; the picture shows which is which."
+    },
+    {
+     "ru": "Так зарабатывает ASRP: внимание становится деньгами, деньги — исследованиями.",
+     "ru_say": "Так зарабатывает Эй-Эс-Ар-Пи: внимание становится деньгами, деньги — исследованиями.",
+     "en": "That is how ASRP earns: attention becomes money, and money becomes research.",
+     "en_say": "That is how A S R P earns: attention becomes money, and money becomes research."
+    }
+   ],
+   "title": {
+    "ru": "Внимание становится деньгами, деньги — исследованиями",
+    "en": "Attention becomes money, and money becomes research"
+   },
+   "sub": {
+    "ru": "Статусы и цифры на 29 декабря 2026 года",
+    "en": "Statuses and figures as of 29 December 2026"
+   },
+   "hold": 2.5
+  }
+ ]
+}

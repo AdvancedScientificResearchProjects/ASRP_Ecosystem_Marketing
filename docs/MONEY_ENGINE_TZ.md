@@ -8,6 +8,13 @@
 
 </div>
 
+> **Note of 29 December 2026.** The eight contours below are the founder's, from his specification of 1 December 2026. Since then only the layout and notes on evidence have changed.
+>
+> - **Where the contours are drawn now.** All eight, with today's stage of each step, are on [From a course to a product and a role](PRODUCT_LINES.md); the circle they turn is on the [Money wheel](MONEY_WHEEL.md) page. Those two pages also give the current stages; the statuses in section 2 are older.
+> - **"Censor" is now "certified operator".** This is the person trained at the school who is to check the crystals.
+> - **Numbering.** Contour 7 is the market of goods for sleep, as section 1 describes it; the "Channel 19" chocolate named in section 2 is its first own product. GFS belongs to contour 4; section 3.3 places it in contour 5 by mistake.
+> - **Year-one figures** in section 2, the defence and grant amounts included, are the founder's model. They are not income and not a promise. No token has been issued, and this page offers none.
+
 **Status:** Specification for an animated interactive diagram "how the ASRP money engine works".
 **Author:** Denis Banchenko (Founder & CEO) + visual agent team (art direction, UX/UI, infographics, QA).
 **Date:** 2026-12-01. **Version:** 1.0. **Target output:** a living diagram (animated SVG with SMIL)

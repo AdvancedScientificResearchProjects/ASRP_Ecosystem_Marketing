@@ -18,9 +18,9 @@ The team uses the same skills for clients as for ASRP's own products.
 
 ## Why it matters on the money wheel
 
-Most of the [money wheel](MONEY_WHEEL.md) turns through ASRP's own readers and buyers: a publication brings a reader, the reader buys a course or a product. Contract engineering is different. It is an outside inflow: a client pays for finished work, and the money can support research without waiting for the rest of the wheel to turn.
+Most of the [money wheel](MONEY_WHEEL.md) turns through ASRP's own readers and buyers: a publication brings a reader, the reader buys a course or a product. Contract engineering is different. It is an outside inflow: a client pays for finished work, and the money can support research directly.
 
-It is also the best-documented inflow on the wheel. For clients A and B there are documents signed for each period of work.
+For clients A and B there are documents signed for each period of work.
 
 ## Engagements
 

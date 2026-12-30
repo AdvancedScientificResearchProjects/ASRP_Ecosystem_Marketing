@@ -40,7 +40,7 @@ marks:
   sha: {en: 'h1:d8700f4c3945d0f87e156b062f3ecf015d1690f36d470e5b942d73dfa4b559b7', ru: 'h1:9722238fcee1b12bb1b621bb1040d5fb34acb91204f5e637ca8473fc000e5e91'}
 - id: eco-subproducts-reinforce
   at: docs/ECOSYSTEM.md
-  sha: {en: 'h1:00e6f435c0795db76900a52e21e5427a581a646f71d921abdd33dd6271f89115', ru: 'h1:993d494a5897dfcc222ac814f0e8746ce3221716cb87c832be75fa054c21f4aa'}
+  sha: {en: 'h1:bc554f46ae3a082c181640b5e7576129293390eaaf727d811eac317c759ea6dd', ru: 'h1:7a4bc9a8f1fd5fb29a7df2a0a33598d6822f1ac18a958d37bb3b3937b8dea858'}
 - id: eco-gms-binds
   at: docs/ECOSYSTEM.md
   sha: {en: 'h1:ec22bac3a5213e83d2c94e42f4403fc6109323e17abcc07144bd1ffafaea0450', ru: 'h1:8b881acb6f573f23b3567b1e6eb1b91f1f2568336461c193852e2646cbdf91b0'}
@@ -52,7 +52,7 @@ marks:
   sha: {en: 'h1:94b9f9be21cce25b1fe16f64e22c20f4c44a8e520fba38fd8a5c7c80a4f1b5f1', ru: 'h1:a6dc190eb32a2394a237f41c19e5d6e3cd8856c7a16bc728ee8da7d86cd12c97'}
 - id: eco-kapusta-rating
   at: docs/ECOSYSTEM.md
-  sha: {en: 'h1:5bd768fd9b09e230dce4ad03b2c5986dfde74838e1dd33129cebdddc82e53694', ru: 'h1:78987644c43815f15d4cc641abb259de9e8ebbd4433ca301c741f4749600bb04'}
+  sha: {en: 'h1:61c3d9fa2ebe476b939e58f495339721829720dbf4dc91a511837ef334a2a586', ru: 'h1:26604f63b6dda2ff14852a8447aa493b90e5d6f2c607e8ed64a4494d2ca22c84'}
 - id: eco-bot-lead-biosensor
   at: docs/ECOSYSTEM.md
   sha: {en: 'h1:cf6b84e465fac6a3c097e16e8a37a543d655ccb95aab5086f811d64aa9e5c569', ru: 'h1:5595bc8abe16b383cf553f05d0dbaee0df25b34bf757558181eca27aee7c8bf1'}

@@ -37,7 +37,7 @@ Three separate metrics. They are never added together, and patron gifts are neve
 | Metric | What counts | Figure today | Status |
 |---|---|---|---|
 | **Community support** | patron gifts — not payment for goods or services | ≈$165 k from 22 named patrons, the project's figure on asrp.tech; the itemised list below adds up to $164.1 k (the ≈$165 k is that sum rounded, or includes gifts not itemised — to be confirmed by the owner) | owner-reported, not verified (self-reported by the project; no payment records in this repository) |
-| **Commercial validation** | paid orders, prepayments, delivered products, repeat purchases | DAAT Crystal: 10 units at the $3,500 list price under contracts/prepayments, shipment pending — at most $35,000, since 3 of 10 were below full price; 19-channel chocolate: 60 bars × €50 (€3,000 ≈ $3,240) reported as sold; repeat purchases not reported | owner-reported, not verified |
+| **Commercial validation** | paid orders, prepayments, delivered products, repeat purchases | DAAT Crystal: 10 units at the $3,500 list price under contracts/prepayments, shipment pending — at most $35,000, since 3 of 10 were below full price or on prepayment terms; "Channel 19" chocolate: 60 bars × €50 (€3,000 ≈ $3,240) reported as sold; repeat purchases not reported | owner-reported, not verified |
 | **Operating performance** | recognised revenue, costs, margin, cash flow | not published | — |
 
 Terms used for ASRP's own product money:
@@ -51,15 +51,15 @@ Projected contracts, tender envelopes and potential grants are targets, not clie
 
 ### Funding stack
 
-<picture><source media="(max-width: 600px)" srcset="assets/diagrams/06-funding-stack-mobile.en.svg"><img src="assets/diagrams/06-funding-stack.en.svg" alt="Funding stack"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/06-funding-stack-2026q4-mobile.en.svg"><img src="assets/diagrams/06-funding-stack-2026q4.en.svg" alt="Funding stack: where the money comes from, 29 December 2026"></picture>
 
 <details><summary>Figure description</summary>
 
-Seven funding sources with their status as stated by the project (2026-Q2): Patrons (about \$165k in gifts, owner-reported, not verified; active, stated), Investors (non-equity co-operation; information only), Crowdfunding (Inspira-X campaign; planned), Government contracts (civilian and defense tenders; target), Research grants (agri UA / MD, foundations; in pipeline, not awarded), B2B licensing (talks, no agreement; in pipeline), Ads and Affiliate (ASRP.media CPM / CPC, Amazon; active, stated). All seven feed Operations and R&amp;D, which feeds Products, studies and patent applications. A dashed arrow back to Patrons is the intended loop: results attract new patrons (not measured). Patron gifts are support, not revenue; open, pipeline, planned and target sources are not income.
+Seven sources of money and what each is meant for: research, launches of goods or the media. As of 29 December 2026. Cards: Contract engineering (USD 41,666.67; EUR 21,000; by signed documents; two clients, work delivered in 2025–2026; running); Patrons (about USD 165k; from 22 named patrons; owner-stated, not verified; gifts, not revenue; running); Platform's share of sales (20% of each sale through the ecosystem payment; the return to research is planned; built); Grants (applications filed, none received yet; planned); Company and state contracts (GFS forecasting, licensing; no contract signed; planned); Crowdfunding (DAAT crystal: 12 January 2027; ASRP.art prints: 2 March 2027; Inspira-X: 13 April 2027; Tarot study cards: June 2027; embedded kit: September 2027; planned); The media's share of banner sales (banners run; no advertiser revenue on record; in development); Research (studies, publications, new products; running); Launches of goods (first batches; the shop follows; in development); ASRP.media (interviews and articles; running). Links: Contract engineering → Research (running); Patrons → Research (running); Platform's share of sales → Research (planned); Grants → Research (planned); Company and state contracts → Research (planned); Crowdfunding → Launches of goods (planned); The media's share of banner sales → ASRP.media (in development). Co-operation with investors without a share in the company is described for information only: it is not an offer. Line styles: solid is running, double is built, long dashes are in development, dots are planned. No amount here is bank-confirmed.
 
 </details>
 
-> **Since the figure was drawn (29 December 2026).** Ads and Affiliate is in development, not an active income stream, and the first planned campaign is the DAAT crystal. Contract engineering is not in the figure.
+*As of 29 December 2026. The Q2 2026 figure is in the [history](HISTORY_2026Q2.md#06-funding-stack).*
 
 ### Current patrons
 

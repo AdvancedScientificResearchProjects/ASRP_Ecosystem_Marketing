@@ -4,6 +4,10 @@
 
 ## Read first
 - [README](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/README.md): what ASRP has built, what backs it, how to partner or support (Russian: [README.ru.md](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/README.ru.md))
+- [ASRP in five minutes](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/docs/ASRP_IN_FIVE_MINUTES.md): the idea, the school, the money wheel and what stands where, in plain words
+- [The money wheel](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/docs/MONEY_WHEEL.md): how all projects earn through one circle, with the stage of each link
+- [From a course to a product and a role](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/docs/PRODUCT_LINES.md): the eight contours step by step and the roads of one person
+- [Global Mental System](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/docs/PRODUCT_GMS.md): the umbrella network ASRP is building, with the Global Forecasting System as one part of it
 - [Ecosystem](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/docs/ECOSYSTEM.md): clusters, component status, money flow
 - [Research and IP](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/docs/RESEARCH_AND_IP.md): publications, patent applications, accreditations
 - [Partnerships and terms](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/docs/PARTNERSHIPS_AND_TERMS.md): what ASRP offers and seeks per partner type

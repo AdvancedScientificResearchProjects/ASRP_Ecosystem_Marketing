@@ -4,6 +4,31 @@
 
 # Changelog
 
+## 2026-12-29 — second phase: eight contours, one person's roads, the GMS map
+
+- New page "From a course to a product and a role" (`docs/PRODUCT_LINES.md`): Denis Banchenko's eight contours step by step,
+  the roads one person can take, from a course and a diploma to a role, and the map of the Global Mental System (GMS).
+- Money wheel: a section on the eight contours that turn it, and three new loops: course → diploma → role, the crystal
+  buyer's discount, bot → GMS → GFS. The README shows the contours in one table.
+- Ecosystem page: the main idea in plain words; GMS described as the umbrella network with GFS as one of its subprojects, its
+  members with their stages, and the long-term vision in its own labelled paragraph. The Kapusta rating is now called the
+  project's concept: the GFS patent application documents only a reward.
+- Research page: a figure and tables from each study to its paper, application, product, course and contour.
+- Eleven new pages: "ASRP in five minutes" (`docs/ASRP_IN_FIVE_MINUTES.md`) for a first reader, and one page each for the
+  Global Mental System, ASRP.exchange, Kapusta, ASRP.drift, ASRP.dance, ASRP.fashion, Body Food System, Inspira-X, the DAAT
+  crystal and the open UAP study (`docs/PRODUCT_*.md`). They are in both indexes and linked from the pages that name them.
+- One stage word per project on every page. The token steps of contour 6 are now marked as long-term vision; Kapusta is built as
+  a balance; the flow of GFS forecasts is in development; the DAAT crystal is in development.
+- Figures now show the current quarter (`*-2026q4*`); the Q2 2026 ones moved to `docs/HISTORY_2026Q2.md`.
+- Rulings of the owner, 29 December 2026: Denis Banchenko's title Founder & CEO confirmed; a passed course gives
+  accreditation and a diploma, its serial number is planned; the role is called "certified operator" (earlier "censor"); Tarot
+  readings are a category of ASRP.exchange; the crystals of 2020 and 2026 are one line; ASRP holds the copyright in the Tarot
+  book and course; emitter channels 17, 19 and 21 are named after the Tree of Life channels of journal article 002; the April
+  2026 yeast work was done in ASRP's own laboratory in Moldova.
+- The founder's specification (`docs/MONEY_ENGINE_TZ.md`): a dated note under the title; three damaged words repaired in the
+  Russian text.
+- The film "How ASRP earns" (4 min 12 s, Russian and English, synthetic voice, subtitles, narration text): `docs/VIDEO.md`, files in `docs/assets/video/`, build scripts in `tools/video/`.
+
 ## 2026-12-29 — the money wheel: how the ecosystem earns as one circle
 
 - New page "The money wheel" with an animated figure (desktop and phone, EN and RU) drawn from one data file,

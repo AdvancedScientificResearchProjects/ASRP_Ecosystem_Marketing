@@ -11,7 +11,7 @@ description: "Ecosystem graph (kumu), whitepaper, money-flow one-pager and marke
 description_ru: "Граф экосистемы (kumu), whitepaper, money-flow и маркетинговая карта; исходник граф-seed ASRP_All_Memory. Числа и статусы исследований — по ASRP_Research_Hub."
 language: [en, ru]
 memory_path: sources/ecosystem-map
-last_updated: "2026-12-19"
+last_updated: "2026-12-29"
 research_source_of_truth: https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub
 # --- ASRP ecosystem map ------------------------------------------------------------------------------------------
 # One source for "where what lives". tools/build_ecosystem.py renders it into README.md / README.ru.md (section
@@ -25,8 +25,8 @@ ecosystem:
   graph: https://asrp-graph.surge.sh/preview.html          # interactive graph, linked from the README block
   self:
     repo: ASRP_Ecosystem_Marketing
-    role_en: "the entry point: what ASRP has built, what it rests on and how to partner, support, study or read"
-    role_ru: "точка входа: что построено в ASRP, на чём это стоит и как стать партнёром, поддержать, учиться или читать"
+    role_en: "the entry point: what ASRP has built, how it earns (the money wheel and its eight contours), what it rests on and how to partner, support, study or read"
+    role_ru: "точка входа: что построено в ASRP, как она зарабатывает (колесо денег и его восемь контуров), на чём это стоит и как стать партнёром, поддержать, учиться или читать"
   # groups are rendered in this order (the order of the doors: Read, Study, Read, shared); the generator does not sort
   groups:
     - id: research

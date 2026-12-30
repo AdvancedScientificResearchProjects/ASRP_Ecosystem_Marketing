@@ -20,6 +20,8 @@ ASRP Ecosystem header drawn as a building in section. Above the street line is w
 
 **Advanced Scientific Research Projects (ASRP)** is an early-stage private research group that runs research, education, media and commerce as one cross-linked ecosystem.<!-- /claim:rd-what-it-is --> This page is the entry point: what is built, what it rests on, and how to partner, support, study or read. <!-- claim:s-rd-preliminary-no-clinical -->Results are preliminary, there is no clinical validation, and the patent entries are applications, not patents.<!-- /claim:s-rd-preliminary-no-clinical -->
 
+**New here?** [ASRP in five minutes](docs/ASRP_IN_FIVE_MINUTES.md)
+
 <div align="center">
 
 ![Status: early stage](https://img.shields.io/badge/status-early_stage-94A3B8?style=flat-square&labelColor=121E34)
@@ -33,13 +35,15 @@ ASRP Ecosystem header drawn as a building in section. Above the street line is w
 
 ## How the ecosystem earns
 
-All ASRP projects earn through one circle, the money wheel. Part of it already runs, part is built and waiting to be switched on, part is planned; the figure and the page say which is which.
+Artificial intelligence is taking over the routine work of the mind, so value moves to what stays human: attention, insight, dreams, creative states. ASRP is building the school that trains such states, the instruments that measure and record them, and the marketplace where people can exchange what comes out and keep their rights. The school already sells courses; the marketplace is planned.
+
+All projects earn through one circle, the money wheel. Part of it already runs, part is built and waiting to be switched on, part is planned; the figure says which is which.
 
 <picture><source media="(max-width: 600px)" srcset="docs/assets/diagrams/19-money-wheel-mobile.en.svg"><img src="docs/assets/diagrams/19-money-wheel.en.svg" alt="ASRP money wheel: attention, one account, points of sale, ecosystem payment, research"></picture>
 
 <details><summary>Figure description</summary>
 
-A wheel of five stations, read clockwise: Attention → One account (ASRP ID) (running); One account (ASRP ID) → Points of sale (built); Points of sale → Ecosystem payment (built); Ecosystem payment → Research (planned); Research → Attention (running). Each arc carries the median stage of the links it stands for. Attention comes from: ASRP.media (interviews and articles; running), ASRP.science journal (3 articles with DOI, own imprint; running), Social and video (running), Press archive (61 entries from 29 sites; running), AI answers (GEO) (open hubs that AI assistants read; running), School bot (running). Points of sale: Shop and goods (DAAT crystal USD 3,500; chocolate, Tarot study cards, Inspira-X; launches during 2027; in development), Arcanum12th school (14 courses on sale, USD 1,480 to 9,990; running), Paid reading (media premium, journal documents; built), ASRP.art (works with a passport and three-expert review; built), Support for authors (support pages with statistics by source; running). Every sale is split: 80% to the author or seller, 20% to the platform (built); the platform's share is meant for research (planned), so the wheel is not closed yet. The payment station is marked: ASRP earns here: 20% of each sale. Outside inflows are meant for research: Contract engineering: USD 41,666.67 and EUR 21,000, by signed documents (running); Patrons: about USD 165k from 22 named patrons, owner-stated, not verified (running); Grants: applications filed, none received yet (planned); Company and state contracts: GFS forecasting, licensing (planned). One more inflow goes to the shop: Crowdfunding: first campaign planned for 12 January 2027 (planned), campaigns launch goods. Two side loops: banner leads to a product; a share of the sale goes to the media (in development); graduate becomes a certified operator, operator certifies a crystal and earns a share (planned). Reader's path: ASRP.science journal → ASRP.media (planned); ASRP.media → School bot (running); School bot → Arcanum12th school (running). Under the wheel, bridge and knowledge: AION: ship-style control system for ASRP products; internal prototype; estimate P50: USD 0.74M, modelled estimate (in development); Agents hierarchy: 915 agents in 53 domains; estimate P50: USD 439,448, modelled estimate (running); Knowledge layer: memory: 1,274 facts; research, patent applications, press, media and school hubs (running). Line styles: solid is running, double is built, long dashes are in development, dots are planned; moving dots appear only on running and built lines, and the coin that goes round the wheel is an empty outline on the others. No amount is bank-confirmed; patrons' gifts are not revenue. As of 2026-12-29.
+A wheel of five stations, read clockwise: Attention → One account (ASRP ID) (running); One account (ASRP ID) → Points of sale (built); Points of sale → Ecosystem payment (built); Ecosystem payment → Research (planned); Research → Attention (running). Each arc carries the median stage of the links it stands for. Attention comes from: ASRP.media (interviews and articles; running), ASRP.science journal (3 articles with DOI, own imprint; running), Social and video (running), Press archive (61 entries from 29 sites; running), AI answers (GEO) (open hubs that AI assistants read; running), School bot (running). Points of sale: Shop and goods (DAAT crystal USD 3,500; chocolate, Tarot study cards, Inspira-X; launches during 2027; in development), Arcanum12th school (14 courses on sale, USD 1,480 to 9,990; running), Paid reading (media premium, journal documents; built), ASRP.art (works with a passport and three-expert review; built), Support for authors (support pages with statistics by source; running). Every sale is split: 80% to the author or seller, 20% to the platform (built); the platform's share is meant for research (planned), so the wheel is not closed yet. The payment station is marked: ASRP earns here: 20% of each sale. Outside inflows are meant for research: Contract engineering: USD 41,666.67 and EUR 21,000, by signed documents (running); Patrons: about USD 165k from 22 named patrons, owner-stated, not verified (running); Grants: applications filed, none received yet (planned); Company and state contracts: GFS forecasting, licensing (planned). One more inflow goes to the shop: Crowdfunding: first campaign planned for 12 January 2027 (planned), campaigns launch goods. Two side loops: banner leads to a product; a share of the sale goes to the media (in development); graduate becomes a certified operator, operator certifies a crystal and earns a share (planned). Reader's path: ASRP.science journal → ASRP.media (planned); ASRP.media → School bot (running); School bot → Arcanum12th school (running). Under the wheel, operations and knowledge: AION: ship-style control system for ASRP products; internal prototype; estimate P50: USD 0.74M, modelled estimate (in development); Agents hierarchy: 915 agents in 53 domains; estimate P50: USD 439,448, modelled estimate (running); Knowledge layer: memory: 1,274 facts; research, patent applications, press, media and school hubs (running). Line styles: solid is running, double is built, long dashes are in development, dots are planned; moving dots appear only on running and built lines, and the coin that goes round the wheel is an empty outline on the others. Where the eight contours touch the wheel: contour 1 The DAAT crystal: One account → Points of sale; contour 2 From the journal to a product and back: Research → Attention; contour 3 Banners and partners: Attention → One account; contour 4 From dreams to forecasts: Points of sale → Ecosystem payment; contour 5 From the UAP study to engineers: One account → Points of sale; contour 6 The economy of states of mind: Points of sale → Ecosystem payment; contour 7 Chocolate and goods for sleep: Attention → One account; contour 8 Grants and funds: Ecosystem payment → Research. The wheel is the mechanism, the contours are the story: figure 21 shows all eight. No amount is bank-confirmed; patrons' gifts are not revenue. As of 2026-12-29.
 
 </details>
 
@@ -48,6 +52,23 @@ A wheel of five stations, read clockwise: Attention → One account (ASRP ID) (r
 3. **Points of sale.** School courses, goods, paid reading, ASRP.art, support for authors.
 4. **Ecosystem payment.** One payment through asrp.tech: 80% to the author or seller, 20% to the platform.
 5. **Research.** The platform's share is meant for research, which produces the next publications, courses and goods.
+
+**What turns the wheel: eight contours.** Each is a closed loop with its own source of value, designed by Denis Banchenko, Founder & CEO. None is fully closed yet.
+
+| Contour | What goes round, and the stage today |
+|---|---|
+| **[1. The DAAT crystal](docs/PRODUCT_LINES.md#contour-1-the-daat-crystal)** | the buyer studies and is meant to check the next crystals<br>*Crystal in development, the operator’s role planned* |
+| **[2. From the journal to a product and back](docs/PRODUCT_LINES.md#contour-2-from-the-journal-to-a-product-and-back)** | a study becomes an article, a news story, a course and a product<br>*Journal and courses running, retelling in the media planned* |
+| **[3. Banners and partners](docs/PRODUCT_LINES.md#contour-3-banners-and-partners)** | an article brings a buyer, and the media earns a share<br>*Banners running, counting the sale in development* |
+| **[4. From dreams to forecasts](docs/PRODUCT_LINES.md#contour-4-from-dreams-to-forecasts)** | dreams go through GMS to GFS and become forecasts<br>*Dream diary running, GFS in development, sale of forecasts planned* |
+| **[5. From the UAP study to engineers](docs/PRODUCT_LINES.md#contour-5-from-the-uap-study-to-engineers)** | an open study trains engineers who can take contracts<br>*Study running, course in development, contracts planned* |
+| **[6. The economy of states of mind](docs/PRODUCT_LINES.md#contour-6-the-economy-of-states-of-mind)** | a market for dreams, insights and art pays for science<br>*Long-term vision; ASRP.exchange planned* |
+| **[7. Chocolate and goods for sleep](docs/PRODUCT_LINES.md#contour-7-chocolate-and-goods-for-sleep)** | readers of dream stories buy goods for the night<br>*Stories running, chocolate and shop in development* |
+| **[8. Grants and funds](docs/PRODUCT_LINES.md#contour-8-grants-and-funds)** | open research earns trust, and trust brings a grant<br>*Applications filed, no grant received yet* |
+
+**Long-term vision** *(not a product, not a forecast, not an offer).* An open economy of states of consciousness, where a recorded state has an author and can be licensed, and a fee on each exchange pays for basic science: [the vision in full](docs/ECOSYSTEM.md#long-term-vision).
+
+Watch it in four minutes: **[The film](docs/VIDEO.md)** · every contour and road step by step: **[From a course to a product and a role](docs/PRODUCT_LINES.md)** · how the dream projects fit together: **[the GMS map](docs/PRODUCT_LINES.md#the-map-of-the-global-mental-system)** · what the picture was in the second quarter: **[Q2 2026](docs/HISTORY_2026Q2.md)**
 
 Full page: **[The money wheel](docs/MONEY_WHEEL.md)** · find yourself in it: **[Your role in the ecosystem](docs/ROLES.md)** · the parts that already work, step by step: **[The wheel in action](docs/CHAINS.md)**.
 
@@ -73,25 +94,39 @@ Full page: **[The money wheel](docs/MONEY_WHEEL.md)** · find yourself in it: **
 
 </details>
 
-<details><summary>All detail pages (30)</summary>
+<details><summary>All detail pages (44)</summary>
 
 | | Page |
 |---|---|
-| <picture><img src="docs/assets/icons/money.svg" width="44" alt=""></picture> | **[The money wheel](docs/MONEY_WHEEL.md)**<br>how all projects earn through one circle: five steps, outside inflows, what is left to close it |
+| <picture><img src="docs/assets/icons/ecosystem.svg" width="44" alt=""></picture> | **[ASRP in five minutes](docs/ASRP_IN_FIVE_MINUTES.md)**<br>start here: the idea, the school, the money wheel, its eight contours and what stands where today, in plain words |
+| <picture><img src="docs/assets/icons/money.svg" width="44" alt=""></picture> | **[The money wheel](docs/MONEY_WHEEL.md)**<br>how all projects earn through one circle: five steps, eight contours, outside inflows, what is left to close it |
+| <picture><img src="docs/assets/icons/roadmap.svg" width="44" alt=""></picture> | **[From a course to a product and a role](docs/PRODUCT_LINES.md)**<br>the eight contours step by step, six roads of one person, the map of the Global Mental System |
+| <picture><img src="docs/assets/icons/media.svg" width="44" alt=""></picture> | **[How ASRP earns: the film](docs/VIDEO.md)**<br>a four-minute film in Russian and English: the wheel, the school and the eight contours, with subtitles and the full narration text |
 | <picture><img src="docs/assets/icons/team.svg" width="44" alt=""></picture> | **[Your role in the ecosystem](docs/ROLES.md)**<br>investor, partner, author, employee, certified operator, student, buyer, patron, journalist: what is here for each |
-| <picture><img src="docs/assets/icons/track.svg" width="44" alt=""></picture> | **[The wheel in action: documented chains](docs/CHAINS.md)**<br>six chains step by step: what is documented and what each still needs; each step is tied to a fact in the shared memory |
+| <picture><img src="docs/assets/icons/track.svg" width="44" alt=""></picture> | **[The wheel in action: documented chains](docs/CHAINS.md)**<br>seven chains step by step: what is documented and what each still needs; each step is tied to a fact in the shared memory |
 | <picture><img src="docs/assets/icons/graph.svg" width="44" alt=""></picture> | **[The backbone: asrp.tech](docs/TECH_BACKBONE.md)**<br>one account, author accreditation, ecosystem payment with the 80/20 split, banners, UTM |
 | <picture><img src="docs/assets/icons/whitepaper.svg" width="44" alt=""></picture> | **[Arcanum12th school](docs/SCHOOL.md)**<br>three streams, 15 courses with prices and stage, how each course links to research and goods |
 | <picture><img src="docs/assets/icons/products.svg" width="44" alt=""></picture> | **[Goods and crowdfunding](docs/GOODS_AND_CROWDFUNDING.md)**<br>the goods catalogue with stage and price, the 2027 launch calendar, crowdfunding as the launch route |
 | <picture><img src="docs/assets/icons/media.svg" width="44" alt=""></picture> | **[ASRP.media](docs/PRODUCT_MEDIA.md)**<br>the media outlet: where it sits in the wheel, how it earns, what is built |
 | <picture><img src="docs/assets/icons/research.svg" width="44" alt=""></picture> | **[ASRP.science journal](docs/PRODUCT_JOURNAL.md)**<br>the journal: own imprint, DOI, paid reading, what is planned |
 | <picture><img src="docs/assets/icons/products.svg" width="44" alt=""></picture> | **[ASRP.art](docs/PRODUCT_ART.md)**<br>art with a passport and three expert reports; the 80/20 split |
-| <picture><img src="docs/assets/icons/markets.svg" width="44" alt=""></picture> | **[Global Forecasting System (GFS)](docs/PRODUCT_GFS.md)**<br>the forecasting system: concept and build state, no accuracy claims |
-| <picture><img src="docs/assets/icons/terms.svg" width="44" alt=""></picture> | **[Contract engineering](docs/CONTRACT_ENGINEERING.md)**<br>software built for outside clients: the best-documented inflow, anonymised |
+| <picture><img src="docs/assets/icons/ecosystem.svg" width="44" alt=""></picture> | **[Global Mental System (GMS)](docs/PRODUCT_GMS.md)**<br>the umbrella ASRP is building: a network of people, their states of mind and the rights to them; GFS is one part of it |
+| <picture><img src="docs/assets/icons/markets.svg" width="44" alt=""></picture> | **[Global Forecasting System (GFS)](docs/PRODUCT_GFS.md)**<br>a subproject of GMS: what is built, what is in development, no accuracy claims |
+| <picture><img src="docs/assets/icons/markets.svg" width="44" alt=""></picture> | **[ASRP.exchange](docs/PRODUCT_EXCHANGE.md)**<br>the planned marketplace of GMS for dreams, forecasts, art and other works born from states of mind |
+| <picture><img src="docs/assets/icons/money.svg" width="44" alt=""></picture> | **[Kapusta](docs/PRODUCT_KAPUSTA.md)**<br>the internal balance people earn and spend in the school bot today; the reward and the rating of GMS are planned |
+| <picture><img src="docs/assets/icons/team.svg" width="44" alt=""></picture> | **[ASRP.drift (PlayOne)](docs/PRODUCT_DRIFT.md)**<br>a planned platform that helps a team learn to work in step, and the signal hub of GMS |
+| <picture><img src="docs/assets/icons/media.svg" width="44" alt=""></picture> | **[ASRP.dance](docs/PRODUCT_DANCE.md)**<br>a planned project about complex and ritual movement: how to record, check and teach it under its author's name |
+| <picture><img src="docs/assets/icons/products.svg" width="44" alt=""></picture> | **[ASRP.fashion](docs/PRODUCT_FASHION.md)**<br>a planned clothing project: living textiles grown from plants, bacteria and fungi |
+| <picture><img src="docs/assets/icons/report.svg" width="44" alt=""></picture> | **[Body Food System](docs/PRODUCT_BODY_FOOD.md)**<br>an idea for personal nutrition: today a US copyright registration and a name in two courses, no product yet |
+| <picture><img src="docs/assets/icons/products.svg" width="44" alt=""></picture> | **[Inspira-X](docs/PRODUCT_INSPIRA_X.md)**<br>a breathing trainer in development: two belts, an ECG sensor and 22 breathing methods; not a medical device |
+| <picture><img src="docs/assets/icons/products.svg" width="44" alt=""></picture> | **[DAAT crystal](docs/PRODUCT_DAAT_CRYSTAL.md)**<br>a numbered disc of copper sulphate, a series of 32, sold as an object of art at USD 3,500; no effect is claimed |
+| <picture><img src="docs/assets/icons/research.svg" width="44" alt=""></picture> | **[The open UAP study](docs/PRODUCT_UAP_STUDY.md)**<br>a public hub where every claim is a hypothesis: what was done, what is not established, the course that grows out of it |
+| <picture><img src="docs/assets/icons/terms.svg" width="44" alt=""></picture> | **[Contract engineering](docs/CONTRACT_ENGINEERING.md)**<br>software built for outside clients: a separate line of work with signed documents, clients not named |
 | <picture><img src="docs/assets/icons/graph.svg" width="44" alt=""></picture> | **[AION and the agents hierarchy](docs/AION_AND_AGENTS.md)**<br>the control system and 915 agents: why they were built, what exists, model estimates |
 | <picture><img src="docs/assets/icons/report.svg" width="44" alt=""></picture> | **[The knowledge layer and GEO](docs/KNOWLEDGE_LAYER.md)**<br>the open hubs as a public archive and as the way AI assistants learn what ASRP does |
-| <picture><img src="docs/assets/icons/ecosystem.svg" width="44" alt=""></picture> | **[Ecosystem](docs/ECOSYSTEM.md)**<br>strategic thesis, six clusters, taxonomy / data-flow / money-flow diagrams, status of every component |
-| <picture><img src="docs/assets/icons/research.svg" width="44" alt=""></picture> | **[Research and IP](docs/RESEARCH_AND_IP.md)**<br>flagship papers, patent applications with numbers and exam status, accreditations, timeline |
+| <picture><img src="docs/assets/icons/ecosystem.svg" width="44" alt=""></picture> | **[Ecosystem](docs/ECOSYSTEM.md)**<br>strategic thesis, Global Mental System, long-term vision, six clusters, taxonomy / data-flow / money-flow diagrams, status of every component |
+| <picture><img src="docs/assets/icons/archive.svg" width="44" alt=""></picture> | **[The ecosystem as of Q2 2026](docs/HISTORY_2026Q2.md)**<br>history: the nine Q2 2026 figures, what changed since, links to the current ones |
+| <picture><img src="docs/assets/icons/research.svg" width="44" alt=""></picture> | **[Research and IP](docs/RESEARCH_AND_IP.md)**<br>flagship papers, the road from each study to a product and a course, patent applications with numbers and exam status, accreditations, timeline |
 | <picture><img src="docs/assets/icons/whitepaper.svg" width="44" alt=""></picture> | **[Whitepapers](whitepaper/README.md)**<br>complete publication list, abstracts, authors, external scientific references |
 | <picture><img src="docs/assets/icons/money.svg" width="44" alt=""></picture> | **[Paths to money: research](docs/PATHS_TO_MONEY_RESEARCH.md)**<br>UAP reverse engineering, blood plasma / hyperbolic biomed, agricultural study, GFS forecasting |
 | <picture><img src="docs/assets/icons/products.svg" width="44" alt=""></picture> | **[Paths to money: products](docs/PATHS_TO_MONEY_PRODUCTS.md)**<br>ASRP.art, ASRP.drift, ASRP.media, Arcanum12th, cross-promotion, ASRP.dance, ASRP.fashion, DAAT Crystals, GMS |
@@ -137,7 +172,7 @@ Full list: [documentation index](docs/README.md).
   (contract engineering for outside clients is a separate line, with [signed documents](docs/CONTRACT_ENGINEERING.md)),
   no clinical or regulatory claims<!-- /claim:rd-not-claimed -->. Commercial
   validation is owner-reported, not verified: 10 DAAT crystals ordered at the $3,500 list price (3 of 10 below full price) under contracts/prepayments,
-  shipment pending, and 60 bars of 19-channel irradiated chocolate × €50 reported sold —
+  shipment pending, and 60 bars of 19-channel irradiated chocolate × €50 reported sold ("Channel 19" is its name; no effect is claimed) —
   see [Valuation → Stated product sales](docs/VALUATION.md#stated-product-sales-owner-disclosure) and
   [how money is counted](docs/FUNDING.md#how-money-is-counted-on-these-pages). Cost figures are cost basis
   (repositories $1.81M; computed asset core $1.28M); $4–6M / $10–22M are modelled valuation scenarios, not an independent valuation or a market price.
@@ -147,20 +182,23 @@ Full list: [documentation index](docs/README.md).
   [Team](docs/TEAM.md).
 
 <div align="center">
-<picture><source media="(max-width: 600px)" srcset="docs/assets/infographics/ecosystem-flow-mobile.en.svg"><img src="docs/assets/infographics/ecosystem-flow.en.svg" width="100%" alt="Flow diagram: education and audience feed R&amp;D, R&amp;D results go to science and media; trust and reach to commerce and revenue back to R&amp;D are dashed target arrows; funding from patrons, grants and investors flows into R&amp;D. Every box states its status in words"></picture>
+<picture><source media="(max-width: 600px)" srcset="docs/assets/infographics/ecosystem-flow-2026q4-mobile.en.svg"><img src="docs/assets/infographics/ecosystem-flow-2026q4.en.svg" width="100%" alt="How the parts of ASRP feed each other, 29 December 2026"></picture>
 
 <details><summary>Figure description</summary>
 
-Flow diagram with a text status in every box. Education and audience (Telegram bot: live; Arcanum12th courses: pilot) sends data and attention to R&amp;D and deep tech (studies, patent applications: in development), which sends results to Science and media (papers, open repos, ASRP.media: live). Dashed target arrows: trust and reach from Science and media to Commerce (B2B / B2G, products, licensing: planned) and revenue from Commerce back to R&amp;D. Funding (patrons: active, stated; grants: targets, none awarded; investors: information only) flows into R&amp;D.
+Four parts in a circle: research, publications and audience, points of sale, ecosystem payment. Outside inflows feed research; AION, the agents and the knowledge layer support every part. As of 29 December 2026. Cards: Outside inflows: Contract engineering (USD 41,666.67 + EUR 21,000, by signed documents; running), Patrons (about USD 165k, owner-stated, not verified; running), Grants (applications filed, none received yet; planned), Company and state contracts (GFS forecasting, licensing; planned); Research: Studies (14 studies, 5 public; running), Patent applications (7 in 6 families, filed by individuals, none granted); Publications and audience: ASRP.science journal (3 articles with DOI, own imprint; running), ASRP.media (interviews and articles; running), Social and video (running), Press archive (61 entries from 29 sites; running), AI answers (GEO) (open hubs that AI assistants read; running), School bot (running); Points of sale: Arcanum12th school (14 courses on sale, USD 1,480 to 9,990; running), Support for authors (running), Paid reading (built), ASRP.art (built), Shop and goods (DAAT crystal USD 3,500; launches during 2027, by crowdfunding first; in development); Ecosystem payment: 80% to the author or seller (built), 20% to the platform (built); AION (ship-style control system for ASRP products; internal prototype; in development); Agents hierarchy (915 agents in 53 domains; running); Knowledge layer (memory: 1,274 facts; research, patent applications, press, media and school hubs; running). Links: Research → Publications and audience (study becomes a publication, running); Publications and audience → Points of sale (reader signs up once, running); Points of sale → Ecosystem payment (pays in one place, built); Ecosystem payment → Research (the platform's share is meant for research, planned); Research → Points of sale (research becomes a course, running); Research → Points of sale (research becomes a product, in development); Outside inflows → Research (contracts and gifts, running); Outside inflows → Research (grants, company and state contracts, planned); AION → Agents hierarchy (AION assigns work to specialists, in development); Knowledge layer → Agents hierarchy (agents read the memory, running); Agents hierarchy → Publications and audience (newsroom of agents drafts; people publish, running); Knowledge layer → Publications and audience (hubs feed AI answers, running). The number of a contour of figure 21 that this line belongs to. study becomes a publication — 2; reader signs up once — 3, 7; pays in one place — 4, 6; research becomes a course — 5; research becomes a product — 1; Grants — 8. Line styles: solid is running, double is built, long dashes are in development, dots are planned. No amount here is bank-confirmed.
 
 </details>
 </div>
 
-*How the pieces fit, as the project describes its own model.* Each box carries its status in words. Solid
-arrows are flows that already run: the bot and pilot courses feed research, research is published, patrons
-fund the work. <!-- claim:rd-model-flow -->Dashed arrows are the commercial loop the ecosystem is built for; the project reports first<!-- /claim:rd-model-flow -->
-isolated orders and sales (owner-reported, not verified) but publishes no recognised revenue. Details:
-[Ecosystem map and component status](docs/ECOSYSTEM.md).
+*As of 29 December 2026. The Q2 2026 figure is in the [history](docs/HISTORY_2026Q2.md#ecosystem-flow).*
+
+*How the pieces fit, as the project describes its own model.* Each item carries its stage in words. Solid
+arrows already run: a study becomes a publication, a publication brings readers, a reader signs up once and buys a
+course; patrons and contract engineering fund the work. The double arrow is built: one payment for every connected
+product, 80% to the author or seller and 20% to the platform. <!-- claim:rd-model-flow -->Dotted arrows are the plan: the platform's share returning to research closes the commercial loop the ecosystem is built for<!-- /claim:rd-model-flow -->.
+The project reports first isolated orders and sales (owner-reported, not verified) but publishes no recognised
+revenue. Details: [Ecosystem map and component status](docs/ECOSYSTEM.md).
 
 ---
 
@@ -222,7 +260,7 @@ Public study repositories (5), each with its own code, data and method:
 |---|---|
 | [Engineering portfolio](https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public)<br>`asrp-portfolio-public` | public portfolio of software the ASRP team delivered for outside clients; some cases are anonymised<br>*Go there to:* see what the team has built for clients |
 
-*You are here:* `ASRP_Ecosystem_Marketing` — the entry point: what ASRP has built, what it rests on and how to partner, support, study or read.
+*You are here:* `ASRP_Ecosystem_Marketing` — the entry point: what ASRP has built, how it earns (the money wheel and its eight contours), what it rests on and how to partner, support, study or read.
 
 </details>
 
@@ -264,22 +302,24 @@ page.
 
 What ASRP is, how its parts reinforce each other, the strategic thesis and why this entry point exists, in the project's own words.
 
-<details><summary>About ASRP: one account, GMS meta-cluster, strategic thesis</summary>
+<details><summary>About ASRP: the main idea, one account, GMS, strategic thesis</summary>
 
 <!-- excerpt ECOSYSTEM 0 -->
+**The idea in plain words.** Artificial intelligence is taking over the routine work of the mind, so value moves to what stays human: attention, insight, dreams, creative states. ASRP is building the place where such states can be trained, measured, recorded with their author's rights, and exchanged. The school and the bot with a dream diary already run; the record of rights and the exchange are planned.
+
 **ASRP (Advanced Scientific Research Projects)** is a modular ecosystem that combines education, science, media, R&D / deep tech, consciousness technology and commerce into one cross-linked system.
 
 **One account = access to every service** — the moment a user registers in ASRP.media, they simultaneously gain access to the journal (ASRP.science), the school (Arcanum12th), the bot, and the marketplace layer. The account is called ASRP ID and is issued by asrp.tech; the forecasting system (GFS) is not connected to it yet. See [Tech backbone](docs/TECH_BACKBONE.md).
 
-All sub-products reinforce each other: the bot feeds data to the forecasting system, the journal links to project repos, the media turns research into mass content, and B2B/B2G contracts are meant to convert the R&D into revenue (no R&D licence or state contract signed yet). Contract engineering for outside clients is a separate inflow, backed by signed documents: see [Contract engineering](docs/CONTRACT_ENGINEERING.md). The whole circle is on the [Money wheel](docs/MONEY_WHEEL.md) page.
+All sub-products reinforce each other: the bot is meant to feed dreams through the Global Mental System to the forecasting system, the journal links to project repos, the media turns research into mass content, and B2B/B2G contracts are meant to convert the R&D into revenue (no R&D licence or state contract signed yet). Contract engineering for outside clients is a separate inflow, backed by signed documents: see [Contract engineering](docs/CONTRACT_ENGINEERING.md). The whole circle is on the [Money wheel](docs/MONEY_WHEEL.md) page.
 
-A meta-cluster — **Global Mental System (GMS)** — binds GFS, Arcanum12th, ASRP.Exchange, ASRP.art and Kapusta.money into a single consciousness-economy layer.
+A meta-cluster — **Global Mental System (GMS)** — binds GFS, Arcanum12th, ASRP.Exchange, ASRP.art and Kapusta.money into a single consciousness-economy layer. GMS is the whole network that ASRP is building, and GFS is one of its subprojects: see [Global Mental System](docs/PRODUCT_GMS.md) and its [members](docs/ECOSYSTEM.md#meta-cluster--global-mental-system-gms).
 
 The organisation holds **DARPA BAA proposal-portal access (an account to submit proposals, not an award) and a Tesla Business Program registration (a customer programme, not an endorsement)** (see [Accreditations](docs/RESEARCH_AND_IP.md) for the distinction), plus 7 patent applications in 6 families filed by ASRP researchers as individuals (6 national in Kazakhstan, 1 PCT deemed withdrawn; none granted), 3 US copyright registrations (works, not patents) and an ASRP.drift technical report. Studies, publications and patent applications are registered in the [ASRP Research Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub), the source of truth for research.
 
 ### Strategic thesis
 
-As AI and robotics progressively displace mid-skill labour (accounting, law, translation, then manufacturing), economic value migrates toward **complex cognitive processes** that machines cannot yet reproduce — consciousness research, lucid dreaming, forecasting, art valuation, deep science. ASRP's bet is on the layer above that shift: **measure cognitive states, tokenise them, and trade them** as a new asset class. Every ASRP product (DAAT Crystal, ASRP.dance, ASRP.fashion, Inspira-X, GMS, ASRP.exchange, Kapusta.money) is an instrument within that single thesis — hardware for cognition research on one side (no cognitive effect is shown), consciousness-state marketplace on the other.
+As AI and robotics displace mid-skill labour (accounting, law, translation, then manufacturing), economic value moves toward **complex cognitive processes** that machines cannot yet reproduce — consciousness research, lucid dreaming, forecasting, art valuation, deep science. ASRP's bet is on the layer above that shift: **measure cognitive states, tokenise them, and trade them** as a new asset class. Today this layer consists of a school, a dream diary and an internal balance called Kapusta; no token has been issued, and trade in such states is a [long-term vision](docs/ECOSYSTEM.md#long-term-vision). Every ASRP product (DAAT Crystal, ASRP.dance, ASRP.fashion, Inspira-X, GMS, ASRP.exchange, Kapusta.money) serves this one thesis: hardware for cognition research on one side (no cognitive effect is shown), a marketplace for states of consciousness on the other. How the thesis is meant to earn is described by the [eight contours of the money wheel](docs/MONEY_WHEEL.md#eight-contours-turn-the-wheel).
 
 ### Why this hub exists
 
@@ -305,23 +345,29 @@ ASRP's public surface is fragmented across sites, repos, papers and social chann
 ## Component status
 
 <div align="center">
-<picture><source media="(max-width: 600px)" srcset="docs/assets/infographics/maturity-map-mobile.en.svg"><img src="docs/assets/infographics/maturity-map.en.svg" width="100%" alt="Four columns: Live 4, Active development 12, Planned 3, Studies shown 5 of 14 in the Research Hub, each listing component names with a text status"></picture>
+<picture><source media="(max-width: 600px)" srcset="docs/assets/infographics/maturity-map-2026q4-mobile.en.svg"><img src="docs/assets/infographics/maturity-map-2026q4.en.svg" width="100%" alt="How far each part is built, 29 December 2026"></picture>
 
 <details><summary>Figure description</summary>
 
-Four columns with text status labels. Live (4): Arcanum12th\_BOT, ASRP.media, ASRP.science, asrp.tech. Active development (12): Arcanum12th.education, YouTube @ASRPtech, ASRP.art, ASRP.drift (PlayOne), GFS, Global Mental System, Body Food System, Inspira-X, ASRP.dance, ASRP.fashion, DAAT Crystal, ASRP.exchange / ASRP Market. Planned (3): ASRPshop, ASRP Market /stock subdomain, Inspira-X crowdfunding. Public studies (5 of the 14 in the ASRP Research Hub, status as the Research Hub gives it, checked 2026-12-26): UAP reverse engineering (descriptive results), Blood plasma (available), Agricultural (planned, no results), Yeast (available), QTDSA sensor array (available); the other 9 studies are private and not named.
+Four columns, one per stage. As of 29 December 2026. Cards: Running: ASRP ID (one account for every connected product), Arcanum12th school (14 courses on sale), ASRP.science journal, ASRP.media, School bot, Social and video, Support for authors, Banners on articles, Authors' personal-key servers (journal, media, school, art), Agents hierarchy (915 agents in 53 domains), Knowledge layer (memory and open hubs); Built: Ecosystem payment (80% to the author or seller, 20% to the platform), Paid reading (media premium, journal documents), ASRP.art (works with a passport and three-expert review), Research tariff of the school (a discount for consent to use anonymised data), GFS plans, API keys, subscriptions; In development: Shop and goods (delivery, stock and returns inside the ecosystem payment), Course programmes (the programmes of 10 courses on sale are being written), UAP reverse engineering course, The media's share of banner sales, GFS billing and forecasts (no accuracy is claimed), Kapusta for subscriptions (an internal balance, no token), AION (internal prototype); Planned: DAAT crystal campaign (12 January 2027), ASRP.art prints campaign (2 March 2027), Inspira-X campaign (13 April 2027), Tarot study cards (June 2027), Embedded kit with book (September 2027), Certified operator (serial numbers on school diplomas come first), Automatic payouts to authors, Platform's share into research, Global Mental System (the GMS database with authors' rights, ASRP.exchange, ASRP.dance, ASRP.drift, ASRP.fashion, Body Food System). Line styles: solid is running, double is built, long dashes are in development, dots are planned.
 
 </details>
 </div>
 
-"Live" means a public service that is online. "Active development" is the project's own label for components
-with a working prototype, a patent application (not granted) or an active pilot; it includes a YouTube channel and research-stage
-programmes, and it is not the same as a shipped product. Five of the 14 studies in the
-[ASRP Research Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub) are shown, with the
-hub's status for each; <!-- claim:s-rd-two-planned-preregs -->two more lines are planned preregistrations, not studies yet<!-- /claim:s-rd-two-planned-preregs -->. The lists below are the
+*As of 29 December 2026. The Q2 2026 figure is in the [history](docs/HISTORY_2026Q2.md#maturity-map).*
+
+"Running" means the mechanism works now; "built" that it is done in code and switched on by the owner's decision;
+"in development" that it is being made; "planned" that it is decided on but not being built yet. The figure lists parts of the system and gives no totals.
+
+In Q2 2026 the project's own list read: Live (4): Arcanum12th_BOT, ASRP.media, ASRP.science, asrp.tech. Active development
+(12), see the lists below. Planned (3): ASRPshop, ASRP Market /stock subdomain, Inspira-X crowdfunding. "Active development" was the project's label for
+components with a working prototype, a patent application (not granted) or an active pilot, not for a shipped product.
+
+Five of the 14 studies in the [ASRP Research Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub)
+are public, with the hub's status for each; <!-- claim:s-rd-two-planned-preregs -->two more lines are planned preregistrations, not studies yet<!-- /claim:s-rd-two-planned-preregs -->. The lists below are the
 project's own, dated 2026-Q2.
 
-<details><summary>Component lists (project's own, 2026-Q2): live, in development, planned, GMS, research repositories</summary>
+<details><summary>Component lists (project's own, 2026-Q2; the GMS section is of 29 December 2026): live, in development, planned, GMS, research repositories</summary>
 
 <!-- excerpt ECOSYSTEM 2 -->
 ### Live & Ready to Scale
@@ -335,38 +381,66 @@ project's own, dated 2026-Q2.
 
 ### Active Development
 
-> Products with working prototypes, patent applications (not granted, so no patent protection yet), or active pilots.
+> Products with working prototypes, patent applications (not granted, so no patent protection yet), or active pilots. The list is the project's own, from Q2 2026. On 29 December 2026 ASRP.drift, ASRP.dance, ASRP.fashion, Body Food System, the Global Mental System and ASRP.exchange stand at the planned stage.
 
 - 🎓 **Arcanum12th.education** — [arcanum12th.education](https://arcanum12th.education)<br>*Focus:* Educational platform: 14 courses on sale, 1 in development (29 December 2026) · [School](docs/SCHOOL.md)<br>*Monetization Target:* Course sales at USD 1,480–9,990 (80% author, 20% platform); certification planned
 - ▶️ **YouTube @ASRPtech** — [@ASRPtech](https://www.youtube.com/@ASRPtech)<br>*Focus:* Science & research video<br>*Monetization Target:* AdSense, sponsorships
 - 🎨 **ASRP.art** — [asrp.tech/projects](https://asrp.tech/ru/projects) · repository private<br>*Focus:* Art marketplace: experts check rules and documents, not value; neurophysiological reaction measurement is a separate research idea · [ASRP.art](docs/PRODUCT_ART.md)<br>*Monetization Target:* Art marketplaces, galleries
-- 🧠 **ASRP.drift (PlayOne)** — [asrp.tech/projects](https://asrp.tech/ru/projects)<br>*Focus:* Neurointegration for team synchronization<br>*Monetization Target:* B2B clinical, defense, sports
-- 🌐 **GFS — Global Forecasting System** — [asrp.tech/projects](https://asrp.tech/ru/projects) · repository private (code not public)<br>*Focus:* Dream + biosensor analysis → forecasts · **product narrative fully public** (see [GFS path to money](docs/PATHS_TO_MONEY_RESEARCH.md)) · source code private for security · forecasts are at the concept stage, no accuracy is claimed ([GFS](docs/PRODUCT_GFS.md))<br>*Monetization Target:* B2G, B2B forecasts + Kapusta-rewarded user bets
-- 🧘 **Global Mental System** — [asrp.tech/projects](https://asrp.tech/ru/projects)<br>*Focus:* Cognitive process synchronization<br>*Monetization Target:* Enterprise performance, wellness
-- 🥗 **Body Food System** — [documentation repo](https://github.com/denisbanchenko/Kazpatent_Body_Food_System_Patent)<br>*Focus:* Genetics-based personalized nutrition (US Copyright TXu002116250; a copyright, not a patent)<br>*Monetization Target:* B2C, licensing
-- 💓 **Inspira-X** — [patent repo](https://github.com/denisbanchenko/Kazpatent_Inspira-X_Respiratory_Analysis_Patent) · [asrp.tech](https://asrp.tech/ru/projects/inspira-x)<br>*Focus:* Dual-channel pneumograph + ECG, 22 breathing methodics · a wellness trainer, not a medical device · planned respiratory biosensor of the DAAT Crystal research stack · also serves as an ASRP.drift module<br>*Monetization Target:* Crowdfunding planned for 13 April 2027, then the shop; DAAT Crystal bundle<br>Treatment benefit and superiority over other devices have not been established.
-- 💃 **ASRP.dance** — [asrp.tech](https://asrp.tech/ru/projects/asrp.dance)<br>*Focus:* Movement neuroscience — cortical activation via ritual/complex motion sequences<br>*Monetization Target:* B2B clinics, sports, wellness
-- 👗 **ASRP.fashion** — [asrp.tech](https://asrp.tech/ru/projects/asrp.fashion) · [YouTube @ASRPfashion](https://www.youtube.com/@ASRPfashion)<br>*Focus:* Living biocompatible textiles grown from plants/bacteria/fungi under hyperbolic + quantum field exposure<br>*Monetization Target:* Premium fashion, medical textiles, licensing
-- 💎 **DAAT Crystal** (product) — study repository private · [asrp.tech](https://asrp.tech/ru/projects)<br>*Focus:* Numbered copper-sulphate crystal, a product concept; no cognitive or health effect is claimed (a stack with Inspira-X and a neurointerface is a research plan)<br>*Monetization Target:* USD 3,500 per crystal; crowdfunding planned for 12 January 2027, then the shop · [Goods and crowdfunding](docs/GOODS_AND_CROWDFUNDING.md)
-- 🔄 **ASRP.exchange / ASRP Market** — [asrp.tech](https://asrp.tech/ru/projects/asrp.exchange)<br>*Focus:* Consciousness-state marketplace (`/stock` subdomain = Mental Objects DB)<br>*Monetization Target:* Exchange commissions; transaction fees via Kapusta.money are a concept
+- 🧠 **ASRP.drift (PlayOne)** — [asrp.tech/projects](https://asrp.tech/ru/projects)<br>*Focus:* Neurointegration for team synchronization · [ASRP.drift](docs/PRODUCT_DRIFT.md)<br>*Monetization Target:* B2B clinical, defense, sports
+- 🌐 **GFS — Global Forecasting System** — [asrp.tech/projects](https://asrp.tech/ru/projects) · repository private (code not public)<br>*Focus:* Dream + biosensor analysis → forecasts · **product narrative fully public** (see [GFS path to money](docs/PATHS_TO_MONEY_RESEARCH.md)) · source code private for security · the flow of forecasts is in development, their sale is planned, no accuracy is claimed ([GFS](docs/PRODUCT_GFS.md))<br>*Monetization Target:* B2G, B2B forecasts; a Kapusta reward for people whose dreams are confirmed is planned
+- 🧘 **Global Mental System** — [asrp.tech/projects](https://asrp.tech/ru/projects)<br>*Focus:* Cognitive process synchronization · [GMS](docs/PRODUCT_GMS.md)<br>*Monetization Target:* Enterprise performance, wellness
+- 🥗 **Body Food System** — [documentation repo](https://github.com/denisbanchenko/Kazpatent_Body_Food_System_Patent)<br>*Focus:* Genetics-based personalized nutrition (US Copyright TXu002116250; a copyright, not a patent) · [Body Food System](docs/PRODUCT_BODY_FOOD.md)<br>*Monetization Target:* B2C, licensing
+- 💓 **Inspira-X** — [patent repo](https://github.com/denisbanchenko/Kazpatent_Inspira-X_Respiratory_Analysis_Patent) · [asrp.tech](https://asrp.tech/ru/projects/inspira-x)<br>*Focus:* Dual-channel pneumograph + ECG, 22 breathing methodics · a wellness trainer, not a medical device · planned respiratory biosensor of the DAAT Crystal research stack · also serves as an ASRP.drift module · [Inspira-X](docs/PRODUCT_INSPIRA_X.md)<br>*Monetization Target:* Crowdfunding planned for 13 April 2027, then the shop; DAAT Crystal bundle<br>Treatment benefit and superiority over other devices have not been established.
+- 💃 **ASRP.dance** — [asrp.tech](https://asrp.tech/ru/projects/asrp.dance)<br>*Focus:* Movement neuroscience — cortical activation via ritual/complex motion sequences · [ASRP.dance](docs/PRODUCT_DANCE.md)<br>*Monetization Target:* B2B clinics, sports, wellness
+- 👗 **ASRP.fashion** — [asrp.tech](https://asrp.tech/ru/projects/asrp.fashion) · [YouTube @ASRPfashion](https://www.youtube.com/@ASRPfashion)<br>*Focus:* Living biocompatible textiles grown from plants/bacteria/fungi under hyperbolic + quantum field exposure · [ASRP.fashion](docs/PRODUCT_FASHION.md)<br>*Monetization Target:* Premium fashion, medical textiles, licensing
+- 💎 **DAAT Crystal** (product) — study repository private · [asrp.tech](https://asrp.tech/ru/projects)<br>*Focus:* Numbered copper-sulphate crystal, a product concept; no cognitive or health effect is claimed (a stack with Inspira-X and a neurointerface is a research plan) · in development, orders not shipped yet · [DAAT crystal](docs/PRODUCT_DAAT_CRYSTAL.md)<br>*Monetization Target:* USD 3,500 per crystal; crowdfunding planned for 12 January 2027, then the shop · [Goods and crowdfunding](docs/GOODS_AND_CROWDFUNDING.md)
+- 🔄 **ASRP.exchange / ASRP Market** — [asrp.tech](https://asrp.tech/ru/projects/asrp.exchange)<br>*Focus:* Consciousness-state marketplace (`/stock` subdomain = Mental Objects DB) · [ASRP.exchange](docs/PRODUCT_EXCHANGE.md)<br>*Monetization Target:* Exchange commissions; transaction fees via Kapusta.money are long-term vision
 
 ### Planned
 
 > Domains acquired and product scope defined; technical launch pending.
 
-- 🛒 **ASRPshop**<br>*Status:* 🟡 Planned<br>*Purpose:* B2C storefront for DAAT crystals and ASRP.fashion items
+- 🛒 **ASRPshop**<br>*Status:* 🟡 Planned in Q2 2026, in development on 29 December 2026<br>*Purpose:* B2C storefront for DAAT crystals and ASRP.fashion items
 - 📊 **ASRP Market `/stock` subdomain**<br>*Status:* 🟡 Planned<br>*Purpose:* Consciousness-state database, connected to neurointerface ingest
 - 🚀 **Inspira-X crowdfunding**<br>*Status:* 🟡 Planned<br>*Purpose:* Kickstarter-class campaign, planned for 13 April 2027, after the DAAT crystal campaign (12 January 2027) · [Goods and crowdfunding](docs/GOODS_AND_CROWDFUNDING.md)
 
 ### Meta-Cluster — Global Mental System (GMS)
 
-**GMS is an umbrella ecosystem that binds GFS, Arcanum12th, ASRP.Exchange, ASRP.art and Kapusta.money into a single consciousness-economy layer.**
+**The Global Mental System is the umbrella network ASRP is building: people around the world, their states of consciousness and the rights to them. The Global Forecasting System (GFS) is one of its subprojects.** Its own page: [Global Mental System](docs/PRODUCT_GMS.md). The design is described in the [paper of January 2025](https://doi.org/10.33140/JIBF.03.01.03). GMS binds GFS, Arcanum12th, ASRP.Exchange, ASRP.art and Kapusta.money into a single consciousness-economy layer. As a network it is planned and not deployed; some of its members already run. Stages in this section are as of 29 December 2026.
 
-- 🌐 **GFS** — [asrp.tech](https://asrp.tech/ru/projects/global_foresight_system)<br>*Role in GMS:* Forecasts as tradable asset
-- 🎓 **Arcanum12th** — [asrp.tech](https://asrp.tech/ru/projects/arcanum12th)<br>*Role in GMS:* Certification of consciousness specialists
-- 🔄 **ASRP.exchange** — [asrp.tech](https://asrp.tech/ru/projects/asrp.exchange)<br>*Role in GMS:* Mental-state exchange (dreams, predictions, art)
-- 🎨 **ASRP.art** — [asrp.tech](https://asrp.tech/ru/projects/asrp.art)<br>*Role in GMS:* Consciousness-state art certification
-- 💰 **Kapusta.money** — [asrp.tech](https://asrp.tech/ru/projects/kapusta.money)<br>*Role in GMS:* Today an internal user balance, spent on dream interpretation and comic generation; no token has been issued. Concept: **rating-system substrate** — centralised + decentralised layers; status rises with accurate forecasts (+ more Kapusta credited), falls with inaccurate ones; produces three outcomes at scale: (a) accurate forecasts, (b) high-precision biological sensors (humans), (c) system reliability · mechanism described in the GFS patent application (not granted)
+<picture><source media="(max-width: 600px)" srcset="docs/assets/diagrams/20-line-frontier-mobile.en.svg"><img src="docs/assets/diagrams/20-line-frontier.en.svg" alt="The Global Mental System map: the school, GFS and UAP"></picture>
+
+<details><summary>Figure description</summary>
+
+Global Mental System (GMS): a network of people and their states of mind. A map with the school in the middle: GFS: Global Forecasting System (a subproject of GMS: compares dreams with events and news; subscriptions are built, the forecast flow is in development, no accuracy is claimed; in development); Arcanum12th school (trains people: courses on lucid dreams and extrasensory perception, a bot with a dream diary; accredits graduates and issues a diploma (owner-stated, not verified); running); UAP study (11 tracks, one experiment of its own: a single group session of perception with descriptive matches only, and an AI control test; the origin of the object is not established; running); Person (a dreamer, an artist, a forecaster; running); Entry: dream diary in the school bot (collection for forecasts is stated by the project, not verified; an event diary and a neurointerface are planned; running); GMS database (a dream or an image is sorted and gets its own identifier; planned); Rights of the author (keep it, sell it in full or give a licence; planned); ASRP.exchange (dreams, forecasts, art, Tarot readings; not built; planned); Reward in Kapusta (more for a dream confirmed by an event; today Kapusta is an internal balance, no token is issued; planned); ASRP.art (accredited experts assess art; the site is built, its place in GMS is planned; built); ASRP.dance (a study of complex movement; the school would certify its protocols; planned). Links: Person → Entry: dream diary in the school bot: writes down a dream (running); Entry: dream diary in the school bot → GMS database: the dream gets its own number (planned); GMS database → GFS: Global Forecasting System: dreams (planned); GFS: Global Forecasting System → GMS database: forecast cases (planned); GMS database → Rights of the author: the author decides (planned); Rights of the author → ASRP.exchange: a right or a licence (planned); ASRP.exchange → Reward in Kapusta: the buyer pays (planned); Reward in Kapusta → Person: the author is rewarded (planned); Arcanum12th school → Entry: dream diary in the school bot: teaches and runs the bot (running); Arcanum12th school → GFS: Global Forecasting System: trained dreamers (planned); Arcanum12th school → UAP study: a shared subject: perception (running); UAP study → Arcanum12th school: the study becomes a course (in development). Long-term vision. Not a product, not a forecast, not an offer. GFS ↔ UAP, GFS carries the long-range forecast; UAP and GFS meet in ASRP’s long-term vision: GFS carries the long-range forecast, and the hyperbolic field is the hypothesised carrier. It is what ASRP is building, not a result. Today the UAP study and GFS meet only in the school. The common thread: a trained person as the sensor. This is ASRP's design idea, not a proven fact: Dreams → a forecast (GFS: in development, no accuracy is claimed); Perception → an object (UAP study: one session held, no conclusion); Assessment → a crystal or an artwork (artwork: built; crystal: planned). Also on the frontier: ASRP.drift (synchronising a team; planned as a hub that passes signals to five systems: GFS, ASRP.art, Inspira-X, the field system and the biophotonic system; planned); ASRP.fashion (living textiles from the same field idea; lines for dance and, with the school, for lucid dreaming; no prototype is documented; planned); Body Food System (personal nutrition; named in the titles of two school courses, no product yet; planned). How the GFS idea grew: dated publications. They show the order, not that forecasts work: 2023: inducing lucid dreams (paper) → 2023: Banchenko-Market (paper on funding research) → 2024: dream synchronisation (paper) → 2024: forecasting (paper; cites the three before it) → January 2025: GMS and GFS (article, DOI 10.33140/JIBF.03.01.03) → November 2025: patent application (filed; no patent is granted) → GFS site (subscriptions are built, forecasts are not delivered yet; in development). As of 2026-12-29.
+
+</details>
+
+**Four working parts, in the paper's order**
+
+1. **Entry.** A dream or another state of mind comes in from a person. The dream diary in the school bot is running; an event diary and a neurointerface are planned.
+2. **GMS database.** The record is stored, sorted and given its own identifier. Planned.
+3. **Rights.** The creator keeps the record, sells it in full or gives a licence, and the creator's account shows who owns what. Planned.
+4. **ASRP.exchange.** A buyer asks, the exchange finds matching records in the database, and the right or licence passes to the buyer. Planned.
+
+**How it is meant to flow.** Person → bot → GMS database → GFS → ASRP.exchange → reward → person. GFS takes dreams from the database, adds event diaries, news and market data, and looks for matches with real events. A confirmed match is a forecast case and raises the value of the dream. No forecast accuracy is claimed. The [GMS map](docs/PRODUCT_LINES.md#the-map-of-the-global-mental-system) lists every link with its stage.
+
+**Members of the network**
+
+- 🌐 **GFS** — [asrp.tech](https://asrp.tech/ru/projects/global_foresight_system)<br>*Role in GMS:* the subproject that turns dreams and events into forecasts<br>*Stage:* plans, subscriptions and API keys are built; billing and the flow of forecasts are in development; the sale of forecasts is planned · [GFS](docs/PRODUCT_GFS.md)
+- 🎓 **Arcanum12th** — [asrp.tech](https://asrp.tech/ru/projects/arcanum12th)<br>*Role in GMS:* trains the people, accredits them and issues a diploma (owner-stated, not verified)<br>*Stage:* running; the diploma's serial number and the role of a GMS specialist are planned · [School](docs/SCHOOL.md)
+- 🔄 **ASRP.exchange** — [asrp.tech](https://asrp.tech/ru/projects/asrp.exchange)<br>*Role in GMS:* the marketplace for dreams, insights, forecasts, Tarot readings, certified art and movement<br>*Stage:* planned · [ASRP.exchange](docs/PRODUCT_EXCHANGE.md)
+- 🎨 **ASRP.art** — [asrp.tech](https://asrp.tech/ru/projects/asrp.art)<br>*Role in GMS:* art born in special states of consciousness, reviewed by accredited people; today's review checks rules and documents, not the state<br>*Stage:* the marketplace and the three-expert review are built; the link to GMS is planned · [ASRP.art](docs/PRODUCT_ART.md)
+- 💃 **ASRP.dance** — [asrp.tech](https://asrp.tech/ru/projects/asrp.dance)<br>*Role in GMS:* protocols of complex and ritual movement, certified and taught through the school<br>*Stage:* planned · [ASRP.dance](docs/PRODUCT_DANCE.md)
+- 🧠 **ASRP.drift** — [asrp.tech](https://asrp.tech/ru/projects/asrp.drift)<br>*Role in GMS:* the signal hub. It is to follow a team through stress, dream synchronisation and forecasting, and pass the data on to five systems: Inspira-X, the hyperbolic-field system, the biophotonic system, GFS and ASRP.art<br>*Stage:* planned · [ASRP.drift](docs/PRODUCT_DRIFT.md)
+- 👗 **ASRP.fashion** — [asrp.tech](https://asrp.tech/ru/projects/asrp.fashion)<br>*Role in GMS:* clothing lines for dance and for lucid dreaming, designed together with the school; no health effect is claimed<br>*Stage:* planned, there is no prototype · [ASRP.fashion](docs/PRODUCT_FASHION.md)
+- 🥗 **Body Food System** — [documentation repo](https://github.com/denisbanchenko/Kazpatent_Body_Food_System_Patent)<br>*Role in GMS:* a planned personal nutrition project, linked by subject: diet is part of the 2023 method of inducing lucid dreams<br>*Stage:* planned · [Body Food System](docs/PRODUCT_BODY_FOOD.md)
+- 💰 **Kapusta.money** — [asrp.tech](https://asrp.tech/ru/projects/kapusta.money)<br>*Role in GMS:* the planned unit and rating of the network. Today it is an internal user balance, spent on dream interpretation and comic generation; no token has been issued. The concept is a **rating-system substrate** with centralised and decentralised layers: status rises with accurate forecasts (more Kapusta is credited) and falls with inaccurate ones. At scale it is meant to give accurate forecasts, people trained as high-precision biological sensors, and a reliable system<br>*Stage:* the balance is built; the rating is planned; a token is long-term vision · [Kapusta](docs/PRODUCT_KAPUSTA.md). The text of the GFS patent application (not granted) documents a reward for data and for confirmed matches; the rating that rises and falls is the project's concept
+
+The [UAP study](docs/PRODUCT_UAP_STUDY.md) stands outside the network: it passes no data to GMS or GFS and meets them through the school.
+
+<a name="long-term-vision"></a>
+> **Long-term vision. Not a product, not a forecast, not an offer.** ASRP looks towards an open economy of states of consciousness: a recorded state has an author and can be licensed, Kapusta becomes the unit of settlement, and a fee on each exchange pays for basic science. Further out stands the question of contact with other civilisations. There forecasting and UAP research meet: GFS would carry the long-range forecast, and the hyperbolic field is the hypothesised carrier. Today they share no data and no product, and the idea has no results. The full text of the vision is on the [papers page](whitepaper/README.md#long-term-civilizational-vision).
 
 ### Research Repositories
 
@@ -399,15 +473,15 @@ Two separate views for clarity: **what we have** (taxonomy) and **how money move
 
 ### A. Taxonomy — main clusters
 
-<picture><source media="(max-width: 600px)" srcset="docs/assets/diagrams/01-taxonomy-mobile.en.svg"><img src="docs/assets/diagrams/01-taxonomy.en.svg" alt="ASRP ecosystem taxonomy"></picture>
+<picture><source media="(max-width: 600px)" srcset="docs/assets/diagrams/01-taxonomy-2026q4-mobile.en.svg"><img src="docs/assets/diagrams/01-taxonomy-2026q4.en.svg" alt="What ASRP consists of, 29 December 2026"></picture>
 
 <details><summary>Figure description</summary>
 
-Single Sign-On (asrp.tech, arcanum12th; one login for every service, stated, not verified) on top, linked to five clusters. Every item carries its status as stated by the project (2026-Q2). Edu and Audience: Arcanum12th\_BOT live; Arcanum12th school and YouTube @ASRPtech in development. Content and Media: ASRP.science (journal) and ASRP.media (news and ads) live. R&amp;D and patent applications: public studies UAP reverse engineering, blood plasma, agri and yeast; in development ASRP.drift (PlayOne), ASRP.dance, Inspira-X and Body Food System; patent applications, not granted, for Inspira-X, Biophotonic, ASRP.drift and GFS; the DAAT crystal study is private, with no results. GMS meta-cluster: GFS, ASRP.art, ASRP.exchange / ASRP Market and Arcanum12th (certification) in development; /stock subdomain planned; Kapusta.money a concept. Commerce and Lifestyle: ASRP.fashion and DAAT Crystal (product) in development; ASRPshop (B2C storefront) planned.
+One account (ASRP ID) and one payment on top; three clusters are connected to them, the Global Mental System with GFS is not yet; research and operations stand beside them. As of 29 December 2026. Cards: Backbone: asrp.tech: ASRP ID (one account for every connected product; running), Ecosystem payment (orders and payments for every connected product through asrp.tech; built), Kapusta (internal user balance, no token; built); Education: Arcanum12th school (14 courses on sale, USD 1,480 to 9,990; running), School bot (leads readers to a course; running), UAP reverse engineering course (not on sale yet; in development), Accreditation and diploma (after every course, the gate to a role (owner-stated, not verified); serial number planned; running), Certified operator (school graduate who certifies crystals for a share; planned); Science and media: ASRP.science journal (3 articles with DOI, own imprint; running), ASRP.media (interviews and articles; running), Paid reading (media premium, journal documents; built), Social and video (YouTube, TikTok and other channels; running), Press archive (61 entries from 29 sites; running); Art, goods, support: ASRP.art (works with a passport and three-expert review; built), Support for authors (support pages with statistics by source; running), DAAT crystal (numbered product, USD 3,500; campaign planned for 12 January 2027; in development), Inspira-X (breathing trainer, working unit; campaign planned for 13 April 2027; in development), Shop (follows the crowdfunding launches; in development); Global Mental System (GMS): GFS: plans, API keys, subscriptions (GFS is a subproject of GMS; built), GFS: billing and the flow of forecasts (no accuracy is claimed; in development), GFS: connection to ASRP ID (not connected yet; planned), GMS database (a dream or an image is sorted and gets its own identifier; planned), ASRP.exchange (dreams, forecasts, art, Tarot readings; not built; planned), ASRP.dance (a study of complex movement; the school would certify its protocols; planned), ASRP.drift (synchronising a team; planned), ASRP.fashion (living textiles from the same field idea; planned), Body Food System (personal nutrition; planned); Research: Studies (14 studies, 5 public; running), Patent applications (7 in 6 families, filed by individuals, none granted), UAP study (11 tracks, open; stands outside GMS; running); Operations and knowledge: AION (ship-style control system for ASRP products; internal prototype; in development), Agents hierarchy (915 agents in 53 domains; running), Knowledge layer (memory: 1,274 facts; research, patent applications, press, media and school hubs; running). Links: Backbone: asrp.tech → Global Mental System (GMS) (planned); Backbone: asrp.tech → Art, goods, support (one account, built); Backbone: asrp.tech → Science and media (one account, running); Backbone: asrp.tech → Education (one account, running). Line styles: solid is running, double is built, long dashes are in development, dots are planned.
 
 </details>
 
-> **Since the figure was drawn (29 December 2026).** The Arcanum12th school has 14 courses on sale and 1 in development ([School](docs/SCHOOL.md)). One login is in use: one account, ASRP ID, across the connected products ([Tech backbone](docs/TECH_BACKBONE.md)). Kapusta is an internal user balance; no token has been issued.
+*As of 29 December 2026. The Q2 2026 figure is in the [history](docs/HISTORY_2026Q2.md#01-taxonomy).*
 
 > **Proposed data flow.** The diagram describes possible uses of students’ genetic, physiological and medical data. Actual collection and transfers are unverified. Until data flows, purposes, grounds for processing, participant ages and recipients have been reviewed, this proposal recommends neither new collection nor secondary use, including commercial reuse. The clusters are not isolated silos — Edu → R&D → Content & Media → Commerce is designed as a single data-and-revenue pipeline (no recognised revenue published).
 
@@ -419,21 +493,21 @@ Data design; what runs and what is a concept is marked. Sources: Arcanum12th cou
 
 </details>
 
-> The diagram above shows the **data semantics the taxonomy above does not**: Arcanum12 courses + Arcanum12th_BOT feed the analytical layer → three downstream outputs (publications, GFS forecasts, GMS tokens) → the **Kapusta rating substrate** closes the loop by filtering low-quality forecasts, promoting accurate contributors, and motivating biological sensors (described in the GFS patent application, not granted).
+> The diagram above shows the **data semantics the taxonomy above does not**: Arcanum12 courses + Arcanum12th_BOT feed the analytical layer → three downstream outputs (publications, GFS forecasts, GMS tokens) → the **Kapusta rating substrate** closes the loop by filtering low-quality forecasts, promoting accurate contributors, and motivating biological sensors (the project's concept; the text of the GFS patent application, not granted, documents only a reward in Kapusta for data and for a dream confirmed by an event).
 
 ### B. Money flow — who pays for what
 
-<picture><source media="(max-width: 600px)" srcset="docs/assets/diagrams/02-money-flow-mobile.en.svg"><img src="docs/assets/diagrams/02-money-flow.en.svg" alt="Money flow: who pays for what"></picture>
+<picture><source media="(max-width: 600px)" srcset="docs/assets/diagrams/02-money-flow-2026q4-mobile.en.svg"><img src="docs/assets/diagrams/02-money-flow-2026q4.en.svg" alt="Money flow: who pays for what, 29 December 2026"></picture>
 
 <details><summary>Figure description</summary>
 
-Left: clusters that generate value. Right: who pays. R&amp;D and patent applications are paid by B2B (licensing, R&amp;D contracts) and B2G / Defense (DoD, VA, government forecasts). GMS meta-cluster is paid by B2G / Defense and by transaction fees (Kapusta.money). Content and Media is paid by Ads and Affiliate (CPM, CPC, Amazon). Edu and Audience and Commerce and Lifestyle are paid by B2C (courses, subscriptions, products). One dashed data flow: Arcanum12th\_BOT (dream data) feeds biosensor data into GMS. Status: B2B and B2G are targets, transaction fees a concept, ads and affiliate active (stated), B2C has some sales (stated).
+Who pays ASRP, for what, and where the money goes. As of 29 December 2026. Cards: Students; Supporters; Readers; Art buyers; Goods buyers; Campaign backers; Client companies; Patrons; Grant funds; Companies and states; Arcanum12th school (course fee, USD 1,480 to 9,990; published price; courses have been sold, owner-stated; running); Support for authors (support pages with statistics by source; running); Paid reading (media premium, journal documents; built); ASRP.art (works with a passport and three-expert review; built); Shop and goods (DAAT crystal USD 3,500; published price; in development); Crowdfunding (first campaign planned for 12 January 2027; planned); Contract engineering (USD 41,666.67; EUR 21,000; by signed documents; running); Gifts, not revenue (about USD 165k; from 22 named patrons; owner-stated, not verified; running); Grants (applications filed, none received yet; planned); Forecasts and licences (GFS forecasting, licensing; no contract signed; planned); Ecosystem payment (one payment for every connected product; built); 80% to the author or seller (built); 20% to the platform (ASRP earns here; built); Research (14 studies, 5 public; running); Advertising (banners on ASRP.media run; no advertiser revenue on record; the media's share of sales is being made; in development); Kapusta (internal user balance: no token and no transaction fees). Links: Students → Arcanum12th school (running); Supporters → Support for authors (running); Readers → Paid reading (built); Art buyers → ASRP.art (built); Goods buyers → Shop and goods (in development); Arcanum12th school → Ecosystem payment (course fee, running); Support for authors → Ecosystem payment (support, running); Paid reading → Ecosystem payment (paid access, built); ASRP.art → Ecosystem payment (artwork sale, built); Shop and goods → Ecosystem payment (goods, in development); Ecosystem payment → 80% to the author or seller (built); Ecosystem payment → 20% to the platform (built); Campaign backers → Crowdfunding (planned); Crowdfunding → Shop and goods (campaigns launch goods, planned); Client companies → Contract engineering (running); Patrons → Gifts, not revenue (running); Grant funds → Grants (planned); Companies and states → Forecasts and licences (planned); Contract engineering → Research (running); Gifts, not revenue → Research (running); Grants → Research (planned); Forecasts and licences → Research (planned); 20% to the platform → Research (the platform's share is meant for research, planned). The number of a contour of figure 21 that takes money through this card. Contour 6 is a long-term vision and takes no money today. Arcanum12th school — 1, 2, 5; Paid reading — 2; Shop and goods — 1, 3, 7; Grants — 8; Forecasts and licences — 4; Advertising — 2, 3. Line styles: solid is running, double is built, long dashes are in development, dots are planned. No amount here is bank-confirmed.
 
 </details>
 
-> **Since the figure was drawn (29 December 2026).** No advertiser, ad rate or banner revenue is on record for ASRP.media, and contract engineering for outside clients is not in the figure. The current picture is the [Money wheel](docs/MONEY_WHEEL.md).
+*As of 29 December 2026. The Q2 2026 figure is in the [history](docs/HISTORY_2026Q2.md#02-money-flow).*
 
-> One dashed flow is shown explicitly: the bot supplies biosensor data to R&D (feeding GFS). The full flow chain from research to media and audience lives in the separate [Frequency Ladder](docs/MEDIA_AND_CHANNELS.md) diagram below.
+> The full flow chain from research to media and audience lives in the separate [Frequency Ladder](docs/MEDIA_AND_CHANNELS.md) diagram. How the income lines close into one circle is on the [Money wheel](docs/MONEY_WHEEL.md) page.
 <!-- /excerpt -->
 
 </details>
@@ -452,7 +526,7 @@ Full page: [Ecosystem map and component status](docs/ECOSYSTEM.md).
 <!-- excerpt RESEARCH_AND_IP 0 -->
 The ASRP business model and scientific foundation are documented across **a family of publications on ResearchGate** — most went through several journal rejections (typically 4–5, the project's account) before acceptance. They are journal articles except the **Inspira-X article, self-published under ASRP's own imprint (ASRP Science)**, and the **BCI / Neural-Interfaces Technical Report**, issued as a report (a journal article is in preparation). Three flagship works are summarised below; the ResearchGate list (8 canonical works, including multiple versions — the ResearchGate subset of the [ASRP Research Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/publications/README.md)'s 11 publications and reports, 10 with a DOI) lives in [`whitepaper/README.md → Complete publication list`](whitepaper/README.md#-complete-publication-list--полный-список-публикаций).
 
-**GMS / GFS architectural whitepaper (October 2024 → January 2025):**
+**[GMS](docs/PRODUCT_GMS.md) / GFS architectural whitepaper (October 2024 → January 2025):**
 > Banchenko D., Kapustin M., Bilovodenko V., Ovseannicova V., Savelev I., Sepehri A., Grivtsova I. *«Technological transformations, formation of GMS (Global Mental System) and GFS (Global Forecasting System) — right-brain technologies based on biological entities with consciousness, artificial intelligence, quantum computing, and blockchain: Banchenko-Market (Global Market of Lucid Dreams and Other Transcendental States of Consciousness)»* · Preprint: [RG 384668260](https://www.researchgate.net/publication/384668260) (October 2024) · Extended preprint: [RG 384706504](https://www.researchgate.net/publication/384706504) · **Published article: [RG 388438082](https://www.researchgate.net/publication/388438082)** in *Journal of Investment Banking and Finance*, January 2025 · [DOI: 10.33140/JIBF.03.01.03](https://doi.org/10.33140/JIBF.03.01.03) · OSF registration: [10.17605/OSF.IO/P9KHU](https://doi.org/10.17605/OSF.IO/P9KHU) · License (published article): CC BY.
 
 **Banchenko-Market economic whitepaper (August 2023, Moscow Economic Journal, [DOI 10.55186/2413046X_2023_8_8_414](https://doi.org/10.55186/2413046X_2023_8_8_414)):**
@@ -463,28 +537,24 @@ The ASRP business model and scientific foundation are documented across **a fami
 > Banchenko D., Kapustin M., Burilova T., Shishkin L. *«Application of the Banchenko Dream Synchronization Mnemonics Method for Joint Synchronization of Dream Elements (including Lucid Dreams) within the Blokhin Dream Network Concept and Analysis of Results based on the Kapustin Dream Match Search AI Model»* · Preprint: [RG 377492383](https://www.researchgate.net/publication/377492383) (January 2024) · **Published article: [RG 378492219](https://www.researchgate.net/publication/378492219)** · The published article prints these authors: Banchenko D., Kapustin M., Bukach I., Budanova A., Burilova T., Mutsalkhanova-Yushchenko O., Blohin I., Shishkin L. · License: CC BY.
 
 See [`whitepaper/README.md`](whitepaper/README.md) for the **complete publication list**, full bilingual abstracts, author roles, README-section mapping and foundational methods list.
-
----
-
-<a name="research--patents-portfolio"></a>
 <!-- /excerpt -->
 
 </details>
 
 ### Patent applications and copyright
 
-<!-- excerpt RESEARCH_AND_IP 1 -->
+<!-- excerpt RESEARCH_AND_IP 2 -->
 **Seven patent applications in six families: six national applications with Kazpatent (Republic of Kazakhstan) and one PCT application (PCT/KZ2026/000010, deemed withdrawn on 12 May 2026); none has been granted.** The applicants are the individual inventors; no assignment to an ASRP company is documented, and «ТОО ПНИР» is the address for patent correspondence. Application numbers and statuses follow the [ASRP Research Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/patents/README.md). Public documentation repositories are listed below.
 
 | # · Patent application | App № · Status · Public Repo |
 |---|---|
 | 1. **GFS — Global Forecasting System** | KZ 2025/1096.1<br>✅ Formal exam done → Substantive exam<br>[patent repo](https://github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent) |
-| 2. **ASRP.drift — Advanced Synchro Resonance Platform** | KZ 2026/0347.1 (incoming no. 413554)<br>🟡 Status after the 18 Aug 2026 reply deadline unconfirmed<br>[patent repo](https://github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent) |
+| 2. **[ASRP.drift](docs/PRODUCT_DRIFT.md) — Advanced Synchro Resonance Platform** | KZ 2026/0347.1 (incoming no. 413554)<br>🟡 Status after the 18 Aug 2026 reply deadline unconfirmed<br>[patent repo](https://github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent) |
 | 3. **ASRP.art — Axionetic Sensing Reactions Platform in Art** | KZ 2025/0592.1<br>Formal examination passed 2025-09-17 (source dated 2025-09-24; later status unconfirmed)<br>PCT/KZ2026/000010 deemed withdrawn 12 May 2026 (fees not paid)<br>[patent repo](https://github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent) |
 | 4. **Biophotonic Neurodiagnostic System** | KZ 2025/1097.1<br>✅ Formal exam done → Substantive<br>[patent repo](https://github.com/denisbanchenko/Kazpatent_Biophotonic_Neurodiagnostic_System_Patent) |
 | 5. **Fractal Biomedical Hyperbolic Field System** | KZ 2025/1095.1<br>✅ Formal exam done → Substantive<br>[patent repo](https://github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent) |
-| 6. **Inspira-X — Respiratory Analysis** | KZ 2025/0914.1 (399693)<br>✅ Formal exam done → Substantive pending<br>[patent repo](https://github.com/denisbanchenko/Kazpatent_Inspira-X_Respiratory_Analysis_Patent) |
-| 7. **Body Food System** (a copyright, not a patent) | US Copyright TXu002116250; no patent application<br>✅ Registered (US)<br>[documentation repo](https://github.com/denisbanchenko/Kazpatent_Body_Food_System_Patent) |
+| 6. **[Inspira-X](docs/PRODUCT_INSPIRA_X.md) — Respiratory Analysis** | KZ 2025/0914.1 (399693)<br>✅ Formal exam done → Substantive pending<br>[patent repo](https://github.com/denisbanchenko/Kazpatent_Inspira-X_Respiratory_Analysis_Patent) |
+| 7. **[Body Food System](docs/PRODUCT_BODY_FOOD.md)** (a copyright, not a patent) | US Copyright TXu002116250; no patent application<br>✅ Registered (US)<br>[documentation repo](https://github.com/denisbanchenko/Kazpatent_Body_Food_System_Patent) |
 
 > ⚠️ The English and Russian versions of this passage differ in the source.
 
@@ -498,7 +568,7 @@ Complete publication list: [whitepaper/README.md](whitepaper/README.md).
 
 <details><summary>Accreditations, registrations and the chronology of filings</summary>
 
-<!-- excerpt RESEARCH_AND_IP 2 -->
+<!-- excerpt RESEARCH_AND_IP 3 -->
 **External registrations and accounts we hold. None is an award, certification, contract or endorsement.** They are **DARPA BAA proposal-portal access (an account to submit proposals to U.S. defense R&D solicitations; no ASRP proposal has been funded)** and a **Tesla Business Program registration (a business-customer programme, not an accreditation or partnership)** — plus patent-office, copyright and peer-review signals below. The DARPA item grants authenticated access to submit and track Broad Agency Announcement proposals; it is not a merit-based award and should not be presented as one.
 
 | Authority · Date | Program · Reference |
@@ -506,7 +576,7 @@ Complete publication list: [whitepaper/README.md](whitepaper/README.md).
 | 🇺🇸 **DARPA** (U.S. Defense Advanced Research Projects Agency)<br>**16 Sep 2025** | BAA Proposal-Portal Access<br>Extranet account active (login provided under NDA) |
 | 🇺🇸 **Tesla, Inc.**<br>**22 Aug 2025** | Tesla Business Program<br>Registered entity: ASRP LLC (FL) · Email: `info@asrp.tech` |
 | 🇰🇿 **Kazpatent** (Ministry of Justice of RK)<br>2025–2026 (first filing 20 Jun 2025) | 7 patent applications in 6 families, none granted (the PCT application deemed withdrawn)<br>See [Research and patent applications](docs/RESEARCH_AND_IP.md#research-and-patent-applications) |
-| 🇺🇸 **U.S. Copyright Office**<br>2018–2026 | 3 registrations (works, not patents): Global Foresight System TXu002114560 · Body Food System TXu002116250 · Bearer of Souls (ASRP.art painting) VAu001586295 — per the [ASRP Patents Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub) |
+| 🇺🇸 **U.S. Copyright Office**<br>2018–2026 | 3 registrations (works, not patents): Global Foresight System TXu002114560 · [Body Food System](docs/PRODUCT_BODY_FOOD.md) TXu002116250 · Bearer of Souls (ASRP.art painting) VAu001586295 — per the [ASRP Patents Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub)<br>Outside this count: ASRP holds the copyright in Denis Banchenko's Tarot book of 2018 and in the school's Tarot course (owner-stated, not verified) |
 | 🌐 **OSF**<br>2026 | Yeast study: OSF project, not a registration<br>[osf.io/Jgt3h](https://osf.io/Jgt3h) |
 | 📝 **International Internal Medicine Journal**<br>2024 | Dream-synchronisation article, [DOI 10.33140/IIMJ.02.01.06](https://doi.org/10.33140/IIMJ.02.01.06)<br>Linked from [asrp.drift page on asrp.tech](https://asrp.tech/ru/projects/asrp.drift) |
 | 🧪 **ResearchGate**<br>Active | Institutional lab page<br>[researchgate.net](https://www.researchgate.net/lab/Advanced-Scientific-Research-Projects-Denis-Banchenko) |
@@ -603,30 +673,30 @@ Products and platforms:
 <details><summary>Product funnels (4 diagrams)</summary>
 
 <!-- excerpt PATHS_TO_MONEY_PRODUCTS 4 mode=images -->
-<a href="docs/PATHS_TO_MONEY_PRODUCTS.md#cross-promotion-pattern"><picture><source media="(max-width: 600px)" srcset="docs/assets/diagrams/11-cross-promo-mobile.en.svg"><img src="docs/assets/diagrams/11-cross-promo.en.svg" width="100%" alt="Cross-Promotion money path"></picture></a>
+<a href="docs/PATHS_TO_MONEY_PRODUCTS.md#cross-promotion-pattern"><picture><source media="(max-width: 600px)" srcset="docs/assets/diagrams/11-cross-promo-2026q4-mobile.en.svg"><img src="docs/assets/diagrams/11-cross-promo-2026q4.en.svg" width="100%" alt="Cross-promotion: how a banner leads to a sale, 29 December 2026"></picture></a>
 
 <details><summary>Figure description</summary>
 
-Content (article, interview, video, course; ASRP.science, ASRP.media, YouTube, Arcanum12th; live, stated) carries a banner from the Banner layer, which has two kinds. Internal banner: our product (direct sale; Inspira-X, DAAT, courses; ASRPshop planned; some sales, stated), leading to Direct purchase and then to the full sale price going to ASRP. External affiliate: partner product (% commission; Amazon, protein, equipment; active, stated), leading to Partner purchase and then to a % affiliate commission. Sums are not published. Examples from the page: an Arcanum12th course on lucid dreaming carries a banner for a DAAT Crystal; an ASRP.media article on sleep masks carries an Amazon affiliate link.
+The path from a banner to a sale, and the path of the tag that has to prove where the sale came from. As of 29 December 2026. Cards: Content with a banner (ASRP.media articles; banner places on the school, journal and ASRP.art sites; running); School course (USD 1,480 to 9,990; published price; running); Shop and goods (DAAT crystal USD 3,500; published price; in development); Ecosystem payment (through asrp.tech; built); 80% to the author or seller (built); 20% to the platform (built); The media's share of the sale (the size of the share is not recorded yet; in development); Tag in the banner link (a UTM tag added automatically; in development); Tag saved at sign-up (the account remembers its source; running); Tag carried into the order (ties the sale to the banner; in development); Article on lucid dreams; Lucid Dreams course (USD 3,740); Breathing Practices course; Inspira-X (campaign planned for 13 April 2027); Artifacts course; DAAT crystal (campaign planned for 12 January 2027). Links: Content with a banner → School course (banner, running); Content with a banner → Shop and goods (banner to a goods page, in development); School course → Ecosystem payment (course fee, running); Shop and goods → Ecosystem payment (goods, in development); Ecosystem payment → 80% to the author or seller (built); Ecosystem payment → 20% to the platform (built); Tag in the banner link → Tag saved at sign-up (in development); Tag saved at sign-up → Tag carried into the order (in development); Tag carried into the order → The media's share of the sale (in development); Article on lucid dreams → Lucid Dreams course (a banner that could be shown, planned); Breathing Practices course → Inspira-X (a banner that could be shown, planned); Artifacts course → DAAT crystal (a banner that could be shown, planned). A pair shares a subject; it does not confirm an effect of the product. Outside advertising and partner programmes: no revenue on record. Line styles: solid is running, double is built, long dashes are in development, dots are planned.
 
 </details>
 
 <!-- /excerpt -->
 
 <!-- excerpt PATHS_TO_MONEY_PRODUCTS 7 mode=images -->
-<a href="docs/PATHS_TO_MONEY_PRODUCTS.md#daat-crystals--numbered-crystal-series"><picture><source media="(max-width: 600px)" srcset="docs/assets/diagrams/08-cognitive-stack-mobile.en.svg"><img src="docs/assets/diagrams/08-cognitive-stack.en.svg" width="100%" alt="Cognitive Enhancement Stack"></picture></a>
+<a href="docs/PATHS_TO_MONEY_PRODUCTS.md#daat-crystals--numbered-crystal-series"><picture><source media="(max-width: 600px)" srcset="docs/assets/diagrams/08-cognitive-stack-2026q4-mobile.en.svg"><img src="docs/assets/diagrams/08-cognitive-stack-2026q4.en.svg" width="100%" alt="DAAT crystal: what is sold and what is studied, 29 December 2026"></picture></a>
 
 <details><summary>Figure description</summary>
 
-The user feeds four inputs, each leading to the ASRP.drift AI (interpretation + feedback; in development, patent application, not granted): DAAT Crystal (focusing element, worn on chest; in development), Inspira-X (neuro-breath interface; in development), Neurointerface (EEG + GSR; stated, not verified) and Cognitive commands (mental commands, attention, focus; a concept). Dashed arrows lead to three target outcomes, not measured: Working memory up, Mental noise down, Attention control up. The DAAT crystal study is private and has no results yet.
+Two separate parts. The product promises nothing about the mind or health; the study plans measurements and has no published results. As of 29 December 2026. Cards: What a buyer gets (USD 3,500; a crystal disc of copper sulphate with its number in a series of 32; published price; in development); What is not promised (no cognitive, therapeutic or health effect); First sale to the public (crowdfunding campaign planned for 12 January 2027; planned); DAAT crystal study (one of the 14 studies of the Research Hub, not published yet); Brain signals (EEG; planned); Heart rhythm (heart-rate variability; planned); Skin response (electrodermal sensor; planned); Breathing (Inspira-X belts; planned); Does working memory change at all?; Does mental noise change?; Does the load a person can handle change?; Results (none published; nothing can be concluded yet). Links: Does working memory change at all? → Results (answer after publication, planned); Does mental noise change? → Results (planned); Does the load a person can handle change? → Results (planned). All four measurements serve all three questions. Line styles: solid is running, double is built, long dashes are in development, dots are planned.
 
 </details>
 
-<a href="docs/PATHS_TO_MONEY_PRODUCTS.md#daat-crystals--numbered-crystal-series"><picture><source media="(max-width: 600px)" srcset="docs/assets/diagrams/09-daat-loop-mobile.en.svg"><img src="docs/assets/diagrams/09-daat-loop.en.svg" width="100%" alt="DAAT Crystal measurement loop"></picture></a>
+<a href="docs/PATHS_TO_MONEY_PRODUCTS.md#daat-crystals--numbered-crystal-series"><picture><source media="(max-width: 600px)" srcset="docs/assets/diagrams/09-daat-loop-2026q4-mobile.en.svg"><img src="docs/assets/diagrams/09-daat-loop-2026q4.en.svg" width="100%" alt="DAAT crystal: from the workshop to the buyer, 29 December 2026"></picture></a>
 
 <details><summary>Figure description</summary>
 
-DAAT Crystal (grown in hyperbolic field; in development) is worn by user. The user is measured by four sensors: EEG (gamma / alpha ratio), HRV (heart-brain coherence) and GSR (SNS / PNS balance), stated, not verified, and Inspira-X (respiratory biosensor; in development). All four go into the ASRP.drift AI (interpretation; in development), which is meant to produce Metrics: plus working memory, minus mental noise, plus cognitive load (target, not measured). Metrics lead to Premium B2C + B2B (individuals, executives; target market). Full study results are pending.
+The way of the DAAT crystal as a product (contour 1), with the school course, accreditation as the gate and the planned certified operator beside it. As of 29 December 2026. Cards: DAAT crystal disc (USD 3,500; copper sulphate, numbered series of 32; published price; in development); Crowdfunding (first campaign planned for 12 January 2027; planned); ASRP shop (follows the campaign; delivery, stock and returns are being added to the payment; in development); Ecosystem payment (80% to the author or seller; 20% to the platform; built); Extrasensory Perception course (USD 3,420; published price; one of two courses named for the operator, with Artifacts, USD 3,374; the choice is being decided; running); Accreditation and diploma (the school's rule for every course; owner-stated, not verified; serial number planned; running); Certified operator (school graduate who certifies crystals for a share; planned); Orders so far (contracts or prepayments for 10 crystals at list price; 3 of the 10 below full price or on prepayment terms; shipment pending; owner-stated, not verified); Delivery of goods (with DHL; owner-stated, not verified). Links: DAAT crystal disc → Crowdfunding (planned); Crowdfunding → ASRP shop (planned); ASRP shop → Ecosystem payment (in development); Extrasensory Perception course → Accreditation and diploma (finished the course, running); Accreditation and diploma → Certified operator (graduate becomes a certified operator, planned); Certified operator → ASRP shop (operator certifies a crystal and earns a share, planned); DAAT crystal disc → Extrasensory Perception course (the buyer of a crystal gets a discount on the course; its size is not set, planned). No cognitive, therapeutic or health effect is claimed. The crystal is a numbered product; the patent application (not granted) covers the field system and does not name the crystal. Line styles: solid is running, double is built, long dashes are in development, dots are planned. No amount here is bank-confirmed.
 
 </details>
 
@@ -690,7 +760,7 @@ Three separate metrics. They are never added together, and patron gifts are neve
 | Metric | What counts · Figure today · Status |
 |---|---|
 | **Community support** | patron gifts — not payment for goods or services<br>≈$165 k from 22 named patrons, the project's figure on asrp.tech; the itemised list below adds up to $164.1 k (the ≈$165 k is that sum rounded, or includes gifts not itemised — to be confirmed by the owner)<br>*Status:* owner-reported, not verified (self-reported by the project; no payment records in this repository) |
-| **Commercial validation** | paid orders, prepayments, delivered products, repeat purchases<br>DAAT Crystal: 10 units at the $3,500 list price under contracts/prepayments, shipment pending — at most $35,000, since 3 of 10 were below full price; 19-channel chocolate: 60 bars × €50 (€3,000 ≈ $3,240) reported as sold; repeat purchases not reported<br>*Status:* owner-reported, not verified |
+| **Commercial validation** | paid orders, prepayments, delivered products, repeat purchases<br>DAAT Crystal: 10 units at the $3,500 list price under contracts/prepayments, shipment pending — at most $35,000, since 3 of 10 were below full price or on prepayment terms; "Channel 19" chocolate: 60 bars × €50 (€3,000 ≈ $3,240) reported as sold; repeat purchases not reported<br>*Status:* owner-reported, not verified |
 | **Operating performance** | recognised revenue, costs, margin, cash flow<br>not published<br>*Status:* — |
 
 Terms used for ASRP's own product money:
@@ -704,15 +774,15 @@ Projected contracts, tender envelopes and potential grants are targets, not clie
 
 ### Funding stack
 
-<picture><source media="(max-width: 600px)" srcset="docs/assets/diagrams/06-funding-stack-mobile.en.svg"><img src="docs/assets/diagrams/06-funding-stack.en.svg" alt="Funding stack"></picture>
+<picture><source media="(max-width: 600px)" srcset="docs/assets/diagrams/06-funding-stack-2026q4-mobile.en.svg"><img src="docs/assets/diagrams/06-funding-stack-2026q4.en.svg" alt="Funding stack: where the money comes from, 29 December 2026"></picture>
 
 <details><summary>Figure description</summary>
 
-Seven funding sources with their status as stated by the project (2026-Q2): Patrons (about \$165k in gifts, owner-reported, not verified; active, stated), Investors (non-equity co-operation; information only), Crowdfunding (Inspira-X campaign; planned), Government contracts (civilian and defense tenders; target), Research grants (agri UA / MD, foundations; in pipeline, not awarded), B2B licensing (talks, no agreement; in pipeline), Ads and Affiliate (ASRP.media CPM / CPC, Amazon; active, stated). All seven feed Operations and R&amp;D, which feeds Products, studies and patent applications. A dashed arrow back to Patrons is the intended loop: results attract new patrons (not measured). Patron gifts are support, not revenue; open, pipeline, planned and target sources are not income.
+Seven sources of money and what each is meant for: research, launches of goods or the media. As of 29 December 2026. Cards: Contract engineering (USD 41,666.67; EUR 21,000; by signed documents; two clients, work delivered in 2025–2026; running); Patrons (about USD 165k; from 22 named patrons; owner-stated, not verified; gifts, not revenue; running); Platform's share of sales (20% of each sale through the ecosystem payment; the return to research is planned; built); Grants (applications filed, none received yet; planned); Company and state contracts (GFS forecasting, licensing; no contract signed; planned); Crowdfunding (DAAT crystal: 12 January 2027; ASRP.art prints: 2 March 2027; Inspira-X: 13 April 2027; Tarot study cards: June 2027; embedded kit: September 2027; planned); The media's share of banner sales (banners run; no advertiser revenue on record; in development); Research (studies, publications, new products; running); Launches of goods (first batches; the shop follows; in development); ASRP.media (interviews and articles; running). Links: Contract engineering → Research (running); Patrons → Research (running); Platform's share of sales → Research (planned); Grants → Research (planned); Company and state contracts → Research (planned); Crowdfunding → Launches of goods (planned); The media's share of banner sales → ASRP.media (in development). Co-operation with investors without a share in the company is described for information only: it is not an offer. Line styles: solid is running, double is built, long dashes are in development, dots are planned. No amount here is bank-confirmed.
 
 </details>
 
-> **Since the figure was drawn (29 December 2026).** Ads and Affiliate is in development, not an active income stream, and the first planned campaign is the DAAT crystal. Contract engineering is not in the figure.
+*As of 29 December 2026. The Q2 2026 figure is in the [history](docs/HISTORY_2026Q2.md#06-funding-stack).*
 <!-- /excerpt -->
 
 </details>
@@ -793,15 +863,15 @@ Content-factory pipeline, channel inventory with reach figures and press topics:
 <!-- excerpt MEDIA_AND_CHANNELS 0 -->
 **Same research, different complexity, different audience.**
 
-<picture><source media="(max-width: 600px)" srcset="docs/assets/diagrams/07-frequency-ladder-mobile.en.svg"><img src="docs/assets/diagrams/07-frequency-ladder.en.svg" alt="Frequency ladder of content"></picture>
+<picture><source media="(max-width: 600px)" srcset="docs/assets/diagrams/07-frequency-ladder-2026q4-mobile.en.svg"><img src="docs/assets/diagrams/07-frequency-ladder-2026q4.en.svg" alt="Frequency ladder: from a study to a course, 29 December 2026"></picture>
 
 <details><summary>Figure description</summary>
 
-Frequency ladder of content. ASRP.science: Self-published paper (peer review not documented), target: \~1K readers (live (stated)); ASRP.media: Science-popularising article, target: \~100K readers (live (stated)); YouTube @ASRPtech: Explainer video, target: \~1M viewers (in development); TikTok / Shorts / Reels: 30-sec hook, target: \~10M views (channels exist (stated)); Arcanum12th\_BOT: Funnel entry (live (stated)); Arcanum12th.education: Course (in development). Affiliate sale (Amazon affiliate banners; active (stated)).
+A ladder of four steps and the reader's way from the media to a course. As of 29 December 2026. Cards: 1. Study (for researchers; 14 studies, 5 public; running); 2. Journal article (ASRP.science, for specialists; 3 articles with DOI, own imprint; running); 3. Article or interview (ASRP.media, for any reader; 29 documents in the catalogue; running); 4. Post or video (for those who scroll a feed; followers on 30 June 2026, stated by the project:; YouTube 447, TikTok 6,014; running); School bot (free entry to the school; running); Arcanum12th school (14 courses on sale, USD 1,480 to 9,990; running). Links: 1. Study → 2. Journal article (study becomes a publication, running); 2. Journal article → 3. Article or interview (media retells the journal article, planned); 4. Post or video → 3. Article or interview (posts and video bring readers, running); 3. Article or interview → School bot (call to action in articles, running); School bot → Arcanum12th school (bot leads to a course, running). The numbers are what is on record, not targets of reach. The first task is the planned link: none of the three journal articles has been retold by the media yet. Line styles: solid is running, double is built, long dashes are in development, dots are planned.
 
 </details>
 
-> **Since the figure was drawn (29 December 2026).** The Arcanum12th school has 14 courses on sale and 1 in development ([School](docs/SCHOOL.md)). No advertiser, affiliate or banner revenue is on record for ASRP.media ([ASRP.media](docs/PRODUCT_MEDIA.md)).
+*As of 29 December 2026. The Q2 2026 figure is in the [history](docs/HISTORY_2026Q2.md#07-frequency-ladder).*
 
 - Journal builds credibility.
 - Media translates for general audience.
@@ -1040,7 +1110,7 @@ Potential, not realized; owner-stated sales; caveats inside →
 
 <details><summary>Ecosystem valuation: methods, ranges and caveats</summary>
 
-**What this section is.** A methodology-based estimate of what the ASRP ecosystem could be worth. **It is potential, not realized.** <!-- claim:s-rd-valuation-no-customer -->No patent is granted (7 applications in 6 families), no signed customer is published<!-- /claim:s-rd-valuation-no-customer -->, and this is not a public offer. Money is counted in three separate kinds, as on asrp.tech: community support (patrons, about $165k), commercial validation (owner-reported orders, **not verified**; not recognised revenue) and operating performance (none published yet). See [How money is counted](docs/FUNDING.md#how-money-is-counted-on-these-pages).
+**What this section is.** A methodology-based estimate of what the ASRP ecosystem could be worth. **It is potential, not realized.** <!-- claim:s-rd-valuation-no-customer -->No patent is granted (7 applications in 6 families), no signed R&D licence, product customer contract or state contract is on file (contract engineering for outside clients is a [separate line](docs/CONTRACT_ENGINEERING.md))<!-- /claim:s-rd-valuation-no-customer -->, and this is not a public offer. Money is counted in three separate kinds, as on asrp.tech: community support (patrons, about $165k), commercial validation (owner-reported orders, **not verified**; not recognised revenue) and operating performance (none published yet). See [How money is counted](docs/FUNDING.md#how-money-is-counted-on-these-pages).
 
 <picture><source media="(max-width: 600px)" srcset="docs/assets/infographics/valuation-dashboard-mobile.en.svg"><img src="docs/assets/infographics/valuation-dashboard.en.svg" alt="Ecosystem valuation dashboard"></picture>
 
