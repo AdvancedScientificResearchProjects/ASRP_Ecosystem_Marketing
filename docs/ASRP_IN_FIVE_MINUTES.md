@@ -2,20 +2,22 @@
 
 [ASRP ecosystem](../README.md) → [Company](sections/COMPANY.md) → **ASRP in five minutes**
 
+# ASRP Ecosystem — ASRP in five minutes
+
 <!-- section-nav:start -->
-In this section: **ASRP in five minutes** · [Facts and proof](AT_A_GLANCE.md) · [How projects connect](HOW_PROJECTS_CONNECT.md) · [Team](TEAM.md) · [Legal entities](LEGAL_ENTITIES.md) · [What is built today](STATUS_TODAY.md) · [Roadmap](ROADMAP.md) · [Ecosystem in detail](ECOSYSTEM.md) · [Q2 2026](HISTORY_2026Q2.md)
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-asrp-in-five-minutes-mobile.en.svg"><img src="assets/sections/open-asrp-in-five-minutes.en.svg" width="100%" alt="A cup of tea with four signs above it: a flask for research, a graduate&#x27;s cap, a moon for dreams and a coin. This page is about them."></picture>
+
+*A cup of tea with four signs above it: a flask for research, a graduate's cap, a moon for dreams and a coin. This page is about them.*
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/facts-asrp-in-five-minutes-mobile.en.svg"><img src="assets/sections/facts-asrp-in-five-minutes.en.svg" width="100%" alt="In short. Research: is the centre; 14 courses: at the Arcanum12th school (running); Dream diary: in the school&#x27;s bot (running); 8 contours: by Denis Banchenko"></picture>
+
+**On this page:** [The idea](#the-idea) · [Research is the centre](#research-is-the-centre) · [The school: a reader becomes a participant](#the-school-a-reader-becomes-a-participant) · [How ASRP earns](#how-asrp-earns) · [Eight contours of the founder's model](#eight-contours-of-the-founders-model) · [The umbrella: Global Mental System](#the-umbrella-global-mental-system) · [Where the ideas come from](#where-the-ideas-come-from) · [Where things stand](#where-things-stand) · [Choose your path](#choose-your-path) · [Where next](#where-next)
 
 <!-- section-nav:end -->
 
-<div align="center">
-
-# ASRP Ecosystem — ASRP in five minutes
-
-</div>
-
 > For a reader who has never heard of ASRP. Stages and figures are as of 29 December 2026. **Running** works now; **built** is done in code and switched on by the owner's decision; **in development** is being made; **planned** is decided but not started; **long-term vision** is a direction without a date.
-
----
 
 ## The idea
 
@@ -27,7 +29,7 @@ Everything starts with ASRP's own studies, and money is meant to return to them 
 
 ## The school: a reader becomes a participant
 
-Arcanum12th is an online school with 14 courses on sale, from USD 1,480 to USD 9,990 (running). You pass a course, ASRP accredits you and issues a diploma. Accreditation opens the way to a role: author, art expert, certified operator, engineer. Each role has its own stage, and most are still planned. More: [the school](SCHOOL.md), [roles](ROLES.md).
+Arcanum12th is an online school with 14 courses on sale, from USD 1,480 to USD 9,990 (running). You pass a course, ASRP accredits you and issues a diploma. Accreditation opens the way to a role. Authors are published today. The role of art expert is built. The certified operator and the engineer are planned. Each role has its own stage, and most are still planned. More: [the school](SCHOOL.md), [roles](ROLES.md).
 
 <a name="one-mechanism-for-every-project"></a>
 ## How ASRP earns
@@ -51,16 +53,23 @@ Four ways to earn: Bought from us (a course or a thing): school courses (running
 
 Beside the money wheel there are eight contours, designed by Denis Banchenko, Founder & CEO. Each is a closed loop with its own source of value: it starts with something of value, turns, and is meant to come back to its start stronger. None is fully closed yet.
 
-| Contour | In one sentence · stage today |
-|---|---|
-| **[1. DAAT crystal](PRODUCT_LINES.md#contour-1-the-daat-crystal)** | A buyer of a numbered crystal studies and may later check the next crystals.<br>*Stage today:* crystal in development, checking planned |
-| **[2. Journal](PRODUCT_LINES.md#contour-2-from-the-journal-to-a-product-and-back)** | One study becomes an article, a news story, a course and a product.<br>*Stage today:* journal and courses running, news planned |
-| **[3. Banners](PRODUCT_LINES.md#contour-3-banners-and-partners)** | An article recommends a useful thing, and the media earns a share of the sale.<br>*Stage today:* banners running, the share in development |
-| **[4. Dreams](PRODUCT_LINES.md#contour-4-from-dreams-to-forecasts)** | People write down dreams, and a system looks for matches with real events.<br>*Stage today:* diary running, forecasts in development |
-| **[5. UAP](PRODUCT_LINES.md#contour-5-from-the-uap-study-to-engineers)** | An open study of anomalous phenomena becomes training for engineers.<br>*Stage today:* study running, course in development |
-| **[6. Economy of states of mind](PRODUCT_LINES.md#contour-6-the-economy-of-states-of-mind)** | Authors exchange dreams, insights and art, and a fee pays for science.<br>*Stage today:* long-term vision; exchange planned |
-| **[7. Goods for sleep](PRODUCT_LINES.md#contour-7-chocolate-and-goods-for-sleep)** | People who read about dreams buy a diary, chocolate or a breathing trainer.<br>*Stage today:* goods and shop in development |
-| **[8. Grants](PRODUCT_LINES.md#contour-8-grants-and-funds)** | Open research earns trust, and trust can bring a grant.<br>*Stage today:* applications filed, no grant yet |
+<sub>Contour · In one sentence · stage today</sub>
+
+<a href="PRODUCT_LINES.md#contour-1-the-daat-crystal"><img align="left" width="64" src="assets/sections/in-daat-company.svg" alt=""></a> **[1. DAAT crystal](PRODUCT_LINES.md#contour-1-the-daat-crystal)**<br>A buyer of a numbered crystal studies and may later check the next crystals.<br>*Stage today:* crystal <img src="assets/sections/stage-2.en.svg" height="24" align="absmiddle" alt="in development">, checking <img src="assets/sections/stage-3.en.svg" height="24" align="absmiddle" alt="planned"><br clear="left">
+
+<a href="PRODUCT_LINES.md#contour-2-from-the-journal-to-a-product-and-back"><img align="left" width="64" src="assets/sections/in-science-company.svg" alt=""></a> **[2. Journal](PRODUCT_LINES.md#contour-2-from-the-journal-to-a-product-and-back)**<br>One study becomes an article, a news story, a course and a product.<br>*Stage today:* journal and courses <img src="assets/sections/stage-0.en.svg" height="24" align="absmiddle" alt="running">, news <img src="assets/sections/stage-3.en.svg" height="24" align="absmiddle" alt="planned"><br clear="left">
+
+<a href="PRODUCT_LINES.md#contour-3-banners-and-partners"><img align="left" width="64" src="assets/sections/in-media-company.svg" alt=""></a> **[3. Banners](PRODUCT_LINES.md#contour-3-banners-and-partners)**<br>An article recommends a useful thing, and the media earns a share of the sale.<br>*Stage today:* banners <img src="assets/sections/stage-0.en.svg" height="24" align="absmiddle" alt="running">, the share in development<br clear="left">
+
+<a href="PRODUCT_LINES.md#contour-4-from-dreams-to-forecasts"><img align="left" width="64" src="assets/sections/in-moon-company.svg" alt=""></a> **[4. Dreams](PRODUCT_LINES.md#contour-4-from-dreams-to-forecasts)**<br>People write down dreams, and a system looks for matches with real events.<br>*Stage today:* diary <img src="assets/sections/stage-0.en.svg" height="24" align="absmiddle" alt="running">, forecasts <img src="assets/sections/stage-2.en.svg" height="24" align="absmiddle" alt="in development"><br clear="left">
+
+<a href="PRODUCT_LINES.md#contour-5-from-the-uap-study-to-engineers"><img align="left" width="64" src="assets/sections/in-uap-company.svg" alt=""></a> **[5. UAP](PRODUCT_LINES.md#contour-5-from-the-uap-study-to-engineers)**<br>An open study of anomalous phenomena becomes training for engineers.<br>*Stage today:* study <img src="assets/sections/stage-0.en.svg" height="24" align="absmiddle" alt="running">, course <img src="assets/sections/stage-2.en.svg" height="24" align="absmiddle" alt="in development"><br clear="left">
+
+<a href="PRODUCT_LINES.md#contour-6-the-economy-of-states-of-mind"><img align="left" width="64" src="assets/sections/in-gms-company.svg" alt=""></a> **[6. Economy of states of mind](PRODUCT_LINES.md#contour-6-the-economy-of-states-of-mind)**<br>Authors exchange dreams, insights and art, and a fee pays for science.<br>*Stage today:* long-term vision; exchange <img src="assets/sections/stage-3.en.svg" height="24" align="absmiddle" alt="planned"><br clear="left">
+
+<a href="PRODUCT_LINES.md#contour-7-chocolate-and-goods-for-sleep"><img align="left" width="64" src="assets/sections/in-cart-company.svg" alt=""></a> **[7. Goods for sleep](PRODUCT_LINES.md#contour-7-chocolate-and-goods-for-sleep)**<br>People who read about dreams buy a diary, chocolate or a breathing trainer.<br>*Stage today:* goods and shop <img src="assets/sections/stage-2.en.svg" height="24" align="absmiddle" alt="in development"><br clear="left">
+
+<a href="PRODUCT_LINES.md#contour-8-grants-and-funds"><img align="left" width="64" src="assets/sections/in-coin-company.svg" alt=""></a> **[8. Grants](PRODUCT_LINES.md#contour-8-grants-and-funds)**<br>Open research earns trust, and trust can bring a grant.<br>*Stage today:* applications filed, no grant yet<br clear="left">
 
 ## The umbrella: Global Mental System
 
@@ -68,7 +77,7 @@ Many of these projects are meant to join one network, the [Global Mental System]
 
 ## Where the ideas come from
 
-Research grows from two roots. The first is **dreams**: five papers published between 2023 and 2025. The second is the **hyperbolic field**, ASRP's own hypothesis, studied in small pilots. Beside them stands an open [study of UAP](PRODUCT_UAP_STUDY.md), unidentified anomalous phenomena. No effect of any product is confirmed. The studies, papers and courses are matched on the [research page](RESEARCH_AND_IP.md#from-a-study-to-a-product-and-a-course).
+Research grows from two roots. The first is **dreams**: five papers published between 2023 and 2025: [lucid dreams](https://doi.org/10.15761/JBN.1000134), [a market of dreams](https://doi.org/10.55186/2413046X_2023_8_8_414), [dream synchronisation](https://doi.org/10.33140/IIMJ.02.01.06), [forecasting from dreams](https://doi.org/10.33425/2690-8077.1119), [the GMS and GFS network](https://doi.org/10.33140/JIBF.03.01.03). The second is the **hyperbolic field**, ASRP's own hypothesis, studied in small pilots. Beside them stands an open [study of UAP](PRODUCT_UAP_STUDY.md), unidentified anomalous phenomena. No effect of any product is confirmed. The studies, papers and courses are matched on the [research page](RESEARCH_AND_IP.md#from-a-study-to-a-product-and-a-course).
 
 ## Where things stand
 
@@ -88,22 +97,42 @@ Research grows from two roots. The first is **dreams**: five papers published be
 
 - an open economy in which a state of mind has an author and a value, and its market pays for basic science.
 
-## Where to go next
+## Choose your path
 
-- **Student:** [the school](SCHOOL.md), then [where a graduate can go](PRODUCT_LINES.md#where-a-graduate-can-go).
-- **Buyer:** [goods and launch dates](GOODS_AND_CROWDFUNDING.md).
-- **Author or artist:** [your role](ROLES.md#author) and [ASRP.art](PRODUCT_ART.md).
-- **Investor or partner:** [the money wheel](MONEY_WHEEL.md), then [the eight contours](PRODUCT_LINES.md).
-- **Researcher or journalist:** [research and patent applications](RESEARCH_AND_IP.md) and [documented chains](CHAINS.md).
+<img align="left" width="64" src="assets/sections/in-education-company.svg" alt=""> **Student:**<br>[the school](SCHOOL.md), then [where a graduate can go](PRODUCT_LINES.md#where-a-graduate-can-go).<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-cart-company.svg" alt=""> **Buyer:**<br>[goods and launch dates](GOODS_AND_CROWDFUNDING.md).<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-brush-company.svg" alt=""> **Author or artist:**<br>[your role](ROLES.md#author) and [ASRP.art](PRODUCT_ART.md).<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-rings-company.svg" alt=""> **Investor or partner:**<br>[the money wheel](MONEY_WHEEL.md), then [the eight contours](PRODUCT_LINES.md).<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-page-company.svg" alt=""> **Researcher or journalist:**<br>[research and patent applications](RESEARCH_AND_IP.md) and [documented chains](CHAINS.md).<br clear="left">
 
 <!-- page-nav:start -->
-<!-- generated by tools/build_nav.py from docs/data/site_map.json; do not edit by hand -->
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+## Where next
+
+You know the essentials now. Next: what backs these words. **[Facts and proof →](AT_A_GLANCE.md)**
+
+<a href="AT_A_GLANCE.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/go-at-a-glance-mobile.en.svg"><img src="assets/sections/go-at-a-glance.en.svg" width="100%" alt="Facts and proof"></picture></a>
+
+**More behind this door**
+
+<img src="assets/sections/here-asrp-in-five-minutes.en.svg" width="148" alt="ASRP in five minutes (you are here)"> <a href="AT_A_GLANCE.md"><img src="assets/sections/mini-at-a-glance.en.svg" width="148" alt="Facts and proof"></a> <a href="STATUS_TODAY.md"><img src="assets/sections/mini-status-today.en.svg" width="148" alt="What is built today"></a> <a href="HOW_PROJECTS_CONNECT.md"><img src="assets/sections/mini-how-projects-connect.en.svg" width="148" alt="How projects connect"></a> <a href="ECOSYSTEM.md"><img src="assets/sections/mini-ecosystem.en.svg" width="148" alt="Ecosystem in detail"></a> <a href="ROADMAP.md"><img src="assets/sections/mini-roadmap.en.svg" width="148" alt="Roadmap"></a> <a href="TEAM.md"><img src="assets/sections/mini-team.en.svg" width="148" alt="Team"></a> <a href="LEGAL_ENTITIES.md"><img src="assets/sections/mini-legal-entities.en.svg" width="148" alt="Legal entities"></a> <a href="HISTORY_2026Q2.md"><img src="assets/sections/mini-history-2026q2.en.svg" width="148" alt="Q2 2026"></a>
+
+**ASRP in five minutes** · [Facts and proof](AT_A_GLANCE.md) · [What is built today](STATUS_TODAY.md) · [How projects connect](HOW_PROJECTS_CONNECT.md) · [Ecosystem in detail](ECOSYSTEM.md) · [Roadmap](ROADMAP.md) · [Team](TEAM.md) · [Legal entities](LEGAL_ENTITIES.md) · [Q2 2026](HISTORY_2026Q2.md)
+
+**Back to the door:** [Company](sections/COMPANY.md)
+
+<a href="sections/COMPANY.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/gate-company-mobile.en.svg"><img src="assets/sections/gate-company.en.svg" width="100%" alt="Company"></picture></a>
+
+**All ten doors:** [Company](sections/COMPANY.md) · [Research and patents](sections/RESEARCH.md) · [Media](sections/MEDIA_AND_JOURNAL.md) · [School](sections/SCHOOL.md) · [Consciousness economy](sections/GMS_AND_GFS.md) · [Art, devices, objects](sections/ART_AND_GOODS.md) · [How ASRP earns](sections/HOW_ASRP_EARNS.md) · [For partners and patrons](sections/PARTNERS_AND_PATRONS.md) · [Technology and AI](sections/TECHNOLOGY_AND_AI.md) · [Memory and hubs](sections/REPOSITORIES.md)
+
+[Main page](../README.md) · [All pages](README.md)
 
 ---
-
-[Company](sections/COMPANY.md) · [At a glance and proof points →](AT_A_GLANCE.md)
-
-[↑ Main page](../README.md) · [All pages](README.md)
 
 **Last updated:** 2026-12-30 · [↑ Back to top](#asrp-ecosystem--asrp-in-five-minutes) · [EN](ASRP_IN_FIVE_MINUTES.md) · [RU](ASRP_IN_FIVE_MINUTES.ru.md)
 

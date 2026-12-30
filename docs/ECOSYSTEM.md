@@ -1,21 +1,23 @@
 **English | [Русский](ECOSYSTEM.ru.md)**
 
-[ASRP ecosystem](../README.md) → [Company](sections/COMPANY.md) → **Ecosystem**
-
-<!-- section-nav:start -->
-In this section: [ASRP in five minutes](ASRP_IN_FIVE_MINUTES.md) · [Facts and proof](AT_A_GLANCE.md) · [How projects connect](HOW_PROJECTS_CONNECT.md) · [Team](TEAM.md) · [Legal entities](LEGAL_ENTITIES.md) · [What is built today](STATUS_TODAY.md) · [Roadmap](ROADMAP.md) · **Ecosystem in detail** · [Q2 2026](HISTORY_2026Q2.md)
-
-<!-- section-nav:end -->
-
-<div align="center">
+[ASRP ecosystem](../README.md) → [Company](sections/COMPANY.md) → **Ecosystem Map and Component Status**
 
 # ASRP Ecosystem — Ecosystem Map and Component Status
 
-</div>
+<!-- section-nav:start -->
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-ecosystem-mobile.en.svg"><img src="assets/sections/open-ecosystem.en.svg" width="100%" alt="A tree. The roots are studies; the branches are the school, media, art, software, dreams and goods."></picture>
+
+*A tree. The roots are studies; the branches are the school, media, art, software, dreams and goods.*
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/facts-ecosystem-mobile.en.svg"><img src="assets/sections/facts-ecosystem.en.svg" width="100%" alt="In short. One account: called ASRP ID; The GMS network: dreams, forecasts, rights (planned); 7 applications: in 6 families; 14 studies: in 8 families"></picture>
+
+**On this page:** [About](#about) · [Ecosystem Map](#ecosystem-map) · [Component Status](#component-status) · [Evidence status](#evidence-status) · [Where next](#where-next)
+
+<!-- section-nav:end -->
 
 > Statuses and figures on this page are as of 2026-Q2 unless a date is given, and are stated by the project; they have not been independently re-verified.<!-- /claim:eco-stance-stated-not-verified --> Lines dated 29 December 2026 were updated on that day; undated lines still describe Q2 2026.
-
----
 
 ## About
 
@@ -51,8 +53,6 @@ ASRP's public surface is fragmented across sites, repos, papers and social chann
 - ⚙️ **R&D / Deep Tech** — UAP reverse engineering, hyperbolic field studies, forecasting, neurointerfaces, biomed, AI, environmental monitoring ([EcoMonitor](PRODUCT_ECOMONITOR.md)).
 - 🎨 **Consciousness Technology** — ASRP.art, ASRP.drift (PlayOne), Global Mental System, ASRP.dance.
 - 💱 **Commerce & Lifestyle** — ASRP.exchange, ASRP.fashion, Kapusta.money, Body Food System.
-
----
 
 ## Ecosystem Map
 
@@ -97,8 +97,6 @@ Who pays ASRP, for what, and where the money goes. As of 29 December 2026. Cards
 *As of 29 December 2026. The Q2 2026 figure is in the [history](HISTORY_2026Q2.md#02-money-flow).*
 
 > The full flow chain from research to media and audience lives in the separate [Frequency Ladder](MEDIA_AND_CHANNELS.md) diagram. The ways to earn, with their stages, are on [How ASRP earns](MONEY_WHEEL.md).
-
----
 
 ## Component Status
 
@@ -196,46 +194,85 @@ The [ASRP Research Hub](https://github.com/AdvancedScientificResearchProjects/AS
 
 > 🔐 Some materials require NDA.
 
----
-
 ## Evidence status
 
 Checked on 17 November 2026. **VERIFIED** = confirmed by an automated request or by a file in this repository; **STATED** = the project's own statement with a public link a reader can follow, not re-checked; **NOT VERIFIED** = no public evidence in this repository.
 
-- **STATED** · asrp.media, asrp.science, asrp.tech, Arcanum12th_BOT, Arcanum12th.education and YouTube @ASRPtech are live<br>*Evidence:* The listed URLs returned HTTP 200 on 2026-11-17; this shows the pages exist, not what they contain or their usage
-- **STATED** · One account, ASRP ID, is in use across the media, journal, school, bot and art marketplace (29 December 2026)<br>*Evidence:* described on [Tech backbone](TECH_BACKBONE.md) from the product code, which is closed; not checked from public sources
-- **STATED** · ASRP.science is a self-published scientific journal (peer review not documented)<br>*Evidence:* Link asrp.science returned 200; no review process, issues or editorial board shown on this page
-- **NOT VERIFIED** · The organisation holds DARPA BAA proposal-portal access (not an award) and a Tesla Business Program registration<br>*Evidence:* Refers to the Research and IP page; there the DARPA login is described as provided under NDA and no public document is linked
-- **STATED** · 7 patent applications in 6 families (6 national with Kazpatent, none granted; the ASRP.art PCT application was deemed withdrawn on 12 May 2026), 3 US copyright registrations (works, not patents) and an ASRP.drift technical report<br>*Evidence:* Figures as in the ASRP Research Hub; patent repositories and the asrp.drift page (200) are linked from the Research and IP page; no registry record was checked
-- **VERIFIED** · Public repositories exist for the Inspira-X patent application and the Body Food System copyright<br>*Evidence:* Both GitHub URLs returned 200 on 2026-11-17
-- **STATED** · Collecting students' data (genetics, EEG, skin-galvanic response, autonomic metrics) for publications, GFS and GMS is a plan and would need separate consent; none of it is collected today<br>*Evidence:* the project's statement, 30 December 2026
-- **STATED** · The Kapusta rating (accuracy raises status, inaccuracy lowers it) is the project's concept; the GFS patent application documents only a reward for data and for confirmed matches<br>*Evidence:* The application text was compared with this page on 2026-12-11 and has no rating in it; the GFS patent-application repository is linked on the Research and IP page
-- **STATED** · GMS is the umbrella network and GFS its subproject; the network is a design and is not deployed<br>*Evidence:* paper DOI 10.33140/JIBF.03.01.03 and the owner's statement of 29 December 2026
-- **NOT VERIFIED** · GFS product narrative is fully public and its source code is private<br>*Evidence:* Linked repository gfs-model not publicly reachable (404); no public evidence of the code or of its privacy reasons
-- **NOT VERIFIED** · The ASRP.art repository and the DAAT Crystal Study repository exist; the DAAT study is at the recruitment stage<br>*Evidence:* Both repositories not publicly reachable (404); recruitment is not evidenced
-- **NOT VERIFIED** · Products under Active Development have working prototypes, patent applications or active pilots<br>*Evidence:* Only asrp.tech project pages (200) are linked; no prototype, pilot or protection document is shown
-- **STATED** · Inspira-X is a dual-channel pneumograph plus ECG with 22 breathing methodics<br>*Evidence:* Project page asrp.tech/ru/projects/inspira-x and patent repository returned 200; specifications not re-checked
-- **VERIFIED** · Four study repositories marketed here are public: UAP Reverse Engineering, Blood Plasma, Agricultural, Yeast; <!-- claim:s-eco-four-repos-public -->the ASRP Research Hub counts 5 public of 14<!-- /claim:s-eco-four-repos-public --> (the fifth is [QTDSA](https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA))<br>*Evidence:* All four GitHub URLs returned 200 on 2026-11-17; the count of 5 is the hub's (2026-12-21)
-- **STATED** · Blood plasma study: exploratory pilot, best result suggestive but inconclusive; Agricultural study: planned, no results; UAP study: descriptive results, not a validation<br>*Evidence:* Statuses as given by the ASRP Research Hub on 2026-12-26
-- **NOT VERIFIED** · UAP study is public with NDA-tier materials<br>*Evidence:* Repository exists (200); the NDA-tier materials cannot be checked from public sources
-- **STATED** · Yeast study has an OSF project; registration not confirmed<br>*Evidence:* <!-- claim:s-eco-yeast-osf-link -->Link osf.io/Jgt3h (given on the Research and IP page) returned 200; it is a project, not a registration<!-- /claim:s-eco-yeast-osf-link -->
-- **NOT VERIFIED** · OSF preregistration of the Plants and Fish Caviar studies was planned for 2026-04-22<br>*Evidence:* Planned date is before the check date; no registration or link on this page
-- **NOT VERIFIED** · Domains for ASRPshop, the /stock subdomain and Inspira-X crowdfunding are acquired and product scope is defined<br>*Evidence:* none on this page
-- **NOT VERIFIED** · Three passages (each marked ⚠️ on this page) are marked as differing between the English and Russian source texts<br>*Evidence:* The two language versions differ; see the report linked in the page notes; the differing wording was not resolved
+<picture><source media="(max-width: 600px)" srcset="assets/sections/proof-key-mobile.en.svg"><img src="assets/sections/proof-key.en.svg" width="100%" alt="VERIFIED: evidence was found; STATED: there is a public link; NOT VERIFIED: no evidence here"></picture>
+
+<img align="left" width="44" src="assets/sections/in-link-proof-134.svg" alt=""> **STATED** · asrp.media, asrp.science, asrp.tech, Arcanum12th_BOT, Arcanum12th.education and YouTube @ASRPtech are live<br>*Evidence:* The listed URLs returned HTTP 200 on 2026-11-17; this shows the pages exist, not what they contain or their usage<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-link-proof-134.svg" alt=""> **STATED** · One account, ASRP ID, is in use across the media, journal, school, bot and art marketplace (29 December 2026)<br>*Evidence:* described on [Tech backbone](TECH_BACKBONE.md) from the product code, which is closed; not checked from public sources<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-link-proof-134.svg" alt=""> **STATED** · ASRP.science is a self-published scientific journal (peer review not documented)<br>*Evidence:* Link asrp.science returned 200; no review process, issues or editorial board shown on this page<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof-134.svg" alt=""> **NOT VERIFIED** · The organisation holds DARPA BAA proposal-portal access (not an award) and a Tesla Business Program registration<br>*Evidence:* Refers to the Research and IP page; there the DARPA login is described as provided under NDA and no public document is linked<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-link-proof-205.svg" alt=""> **STATED** · 7 patent applications in 6 families (6 national with Kazpatent, none granted; the ASRP.art PCT application was deemed withdrawn on 12 May 2026), 3 US copyright registrations (works, not patents) and an ASRP.drift technical report<br>*Evidence:* Figures as in the ASRP Research Hub; patent repositories and the asrp.drift page (200) are linked from the Research and IP page; no registry record was checked<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-check-proof-100.svg" alt=""> **VERIFIED** · Public repositories exist for the Inspira-X patent application and the Body Food System copyright<br>*Evidence:* Both GitHub URLs returned 200 on 2026-11-17<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-link-proof-134.svg" alt=""> **STATED** · Collecting students' data (genetics, EEG, skin-galvanic response, autonomic metrics) for publications, GFS and GMS is a plan and would need separate consent; none of it is collected today<br>*Evidence:* the project's statement, 30 December 2026<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-link-proof-205.svg" alt=""> **STATED** · The Kapusta rating (accuracy raises status, inaccuracy lowers it) is the project's concept; the GFS patent application documents only a reward for data and for confirmed matches<br>*Evidence:* The application text was compared with this page on 2026-12-11 and has no rating in it; the GFS patent-application repository is linked on the Research and IP page<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-link-proof-134.svg" alt=""> **STATED** · GMS is the umbrella network and GFS its subproject; the network is a design and is not deployed<br>*Evidence:* paper DOI 10.33140/JIBF.03.01.03 and the owner's statement of 29 December 2026<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof-134.svg" alt=""> **NOT VERIFIED** · GFS product narrative is fully public and its source code is private<br>*Evidence:* Linked repository gfs-model not publicly reachable (404); no public evidence of the code or of its privacy reasons<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof-134.svg" alt=""> **NOT VERIFIED** · The ASRP.art repository and the DAAT Crystal Study repository exist; the DAAT study is at the recruitment stage<br>*Evidence:* Both repositories not publicly reachable (404); recruitment is not evidenced<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof-134.svg" alt=""> **NOT VERIFIED** · Products under Active Development have working prototypes, patent applications or active pilots<br>*Evidence:* Only asrp.tech project pages (200) are linked; no prototype, pilot or protection document is shown<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-link-proof-134.svg" alt=""> **STATED** · Inspira-X is a dual-channel pneumograph plus ECG with 22 breathing methodics<br>*Evidence:* Project page asrp.tech/ru/projects/inspira-x and patent repository returned 200; specifications not re-checked<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-check-proof-170.svg" alt=""> **VERIFIED** · Four study repositories marketed here are public: UAP Reverse Engineering, Blood Plasma, Agricultural, Yeast; <!-- claim:s-eco-four-repos-public -->the ASRP Research Hub counts 5 public of 14<!-- /claim:s-eco-four-repos-public --> (the fifth is [QTDSA](https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA))<br>*Evidence:* All four GitHub URLs returned 200 on 2026-11-17; the count of 5 is the hub's (2026-12-21)<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-link-proof-134.svg" alt=""> **STATED** · Blood plasma study: exploratory pilot, best result suggestive but inconclusive; Agricultural study: planned, no results; UAP study: descriptive results, not a validation<br>*Evidence:* Statuses as given by the ASRP Research Hub on 2026-12-26<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof-100.svg" alt=""> **NOT VERIFIED** · UAP study is public with NDA-tier materials<br>*Evidence:* Repository exists (200); the NDA-tier materials cannot be checked from public sources<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-link-proof-100.svg" alt=""> **STATED** · Yeast study has an OSF project; registration not confirmed<br>*Evidence:* <!-- claim:s-eco-yeast-osf-link -->Link osf.io/Jgt3h (given on the Research and IP page) returned 200; it is a project, not a registration<!-- /claim:s-eco-yeast-osf-link --><br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof-134.svg" alt=""> **NOT VERIFIED** · OSF preregistration of the Plants and Fish Caviar studies was planned for 2026-04-22<br>*Evidence:* Planned date is before the check date; no registration or link on this page<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof-100.svg" alt=""> **NOT VERIFIED** · Domains for ASRPshop, the /stock subdomain and Inspira-X crowdfunding are acquired and product scope is defined<br>*Evidence:* none on this page<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof-134.svg" alt=""> **NOT VERIFIED** · Three passages (each marked ⚠️ on this page) are marked as differing between the English and Russian source texts<br>*Evidence:* The two language versions differ; see the report linked in the page notes; the differing wording was not resolved<br clear="left">
+
+<details><summary>The facts of this page and their sources</summary>
 
 <!-- memory-facts:start -->
 <!-- generated by tools/check_memory_sync.py --write; do not edit by hand -->
 **Memory facts.** Each figure here links to its fact in the shared memory [ASRP_All_Memory](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory), with its status and source: [Studies: 14 in the Research Hub registry](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/research-hub.md#research-hub.registry-14-studies) · [Study families: 8](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/research-hub.md#research-hub.registry-8-families) · [Public studies: 5 of 14](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/research-hub.md#research-hub.registry-5-public-studies). All claims and how we word them: [Memory facts](MEMORY_FACTS.md).
 <!-- memory-facts:end -->
 
+</details>
+
 <!-- page-nav:start -->
-<!-- generated by tools/build_nav.py from docs/data/site_map.json; do not edit by hand -->
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+## Where next
+
+You have seen every branch. Next: the order in which they are meant to grow. **[Roadmap →](ROADMAP.md)**
+
+<a href="ROADMAP.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/go-roadmap-mobile.en.svg"><img src="assets/sections/go-roadmap.en.svg" width="100%" alt="Roadmap"></picture></a>
+
+**More behind this door**
+
+<a href="ASRP_IN_FIVE_MINUTES.md"><img src="assets/sections/mini-asrp-in-five-minutes.en.svg" width="148" alt="ASRP in five minutes"></a> <a href="AT_A_GLANCE.md"><img src="assets/sections/mini-at-a-glance.en.svg" width="148" alt="Facts and proof"></a> <a href="STATUS_TODAY.md"><img src="assets/sections/mini-status-today.en.svg" width="148" alt="What is built today"></a> <a href="HOW_PROJECTS_CONNECT.md"><img src="assets/sections/mini-how-projects-connect.en.svg" width="148" alt="How projects connect"></a> <img src="assets/sections/here-ecosystem.en.svg" width="148" alt="Ecosystem in detail (you are here)"> <a href="ROADMAP.md"><img src="assets/sections/mini-roadmap.en.svg" width="148" alt="Roadmap"></a> <a href="TEAM.md"><img src="assets/sections/mini-team.en.svg" width="148" alt="Team"></a> <a href="LEGAL_ENTITIES.md"><img src="assets/sections/mini-legal-entities.en.svg" width="148" alt="Legal entities"></a> <a href="HISTORY_2026Q2.md"><img src="assets/sections/mini-history-2026q2.en.svg" width="148" alt="Q2 2026"></a>
+
+[ASRP in five minutes](ASRP_IN_FIVE_MINUTES.md) · [Facts and proof](AT_A_GLANCE.md) · [What is built today](STATUS_TODAY.md) · [How projects connect](HOW_PROJECTS_CONNECT.md) · **Ecosystem in detail** · [Roadmap](ROADMAP.md) · [Team](TEAM.md) · [Legal entities](LEGAL_ENTITIES.md) · [Q2 2026](HISTORY_2026Q2.md)
+
+**Back to the door:** [Company](sections/COMPANY.md)
+
+<a href="sections/COMPANY.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/gate-company-mobile.en.svg"><img src="assets/sections/gate-company.en.svg" width="100%" alt="Company"></picture></a>
+
+**All ten doors:** [Company](sections/COMPANY.md) · [Research and patents](sections/RESEARCH.md) · [Media](sections/MEDIA_AND_JOURNAL.md) · [School](sections/SCHOOL.md) · [Consciousness economy](sections/GMS_AND_GFS.md) · [Art, devices, objects](sections/ART_AND_GOODS.md) · [How ASRP earns](sections/HOW_ASRP_EARNS.md) · [For partners and patrons](sections/PARTNERS_AND_PATRONS.md) · [Technology and AI](sections/TECHNOLOGY_AND_AI.md) · [Memory and hubs](sections/REPOSITORIES.md)
+
+[Main page](../README.md) · [All pages](README.md)
 
 ---
-
-[← Roadmap](ROADMAP.md) · [Company](sections/COMPANY.md) · [The ecosystem as of Q2 2026 →](HISTORY_2026Q2.md)
-
-[↑ Main page](../README.md) · [ASRP in five minutes](ASRP_IN_FIVE_MINUTES.md) · [All pages](README.md)
 
 **Last updated:** 2026-12-30 · [↑ Back to top](#asrp-ecosystem--ecosystem-map-and-component-status) · [EN](ECOSYSTEM.md) · [RU](ECOSYSTEM.ru.md)
 

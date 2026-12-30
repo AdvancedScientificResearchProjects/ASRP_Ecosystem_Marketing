@@ -1,21 +1,21 @@
 **[English](TEAM.md) | Русский**
 
-[Экосистема ASRP](../README.ru.md) → [Компания](sections/COMPANY.ru.md) → **Команда**
-
-<!-- section-nav:start -->
-В этом разделе: [ASRP за пять минут](ASRP_IN_FIVE_MINUTES.ru.md) · [Факты и подтверждения](AT_A_GLANCE.ru.md) · [Как связаны проекты](HOW_PROJECTS_CONNECT.ru.md) · **Команда** · [Юридические лица](LEGAL_ENTITIES.ru.md) · [Что построено сегодня](STATUS_TODAY.ru.md) · [Дорожная карта](ROADMAP.ru.md) · [Экосистема подробно](ECOSYSTEM.ru.md) · [2 квартал 2026](HISTORY_2026Q2.ru.md)
-
-<!-- section-nav:end -->
-
-<div align="center">
+[Экосистема ASRP](../README.ru.md) → [Компания](sections/COMPANY.ru.md) → **Команда руководства**
 
 # Экосистема ASRP — Команда руководства
 
-</div>
+<!-- section-nav:start -->
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-team-mobile.ru.svg"><img src="assets/sections/open-team.ru.svg" width="100%" alt="Три рабочих места: карта маршрута, колба с ростком, ноутбук с кодом. Это знаки работы, а не портреты."></picture>
+
+*Три рабочих места: карта маршрута, колба с ростком, ноутбук с кодом. Это знаки работы, а не портреты.*
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/facts-team-mobile.ru.svg"><img src="assets/sections/facts-team.ru.svg" width="100%" alt="Главное. Денис Банченко: основатель, CEO; Валерия Овсянникова: основатель, CBE; Михаил Капустин: сооснователь, CTO"></picture>
+
+<!-- section-nav:end -->
 
 > Статусы и цифры на этой странице приведены на 2 квартал 2026, если не указана другая дата, и даны со слов проекта; независимо они не перепроверялись.
-
----
 
 ## Команда руководства
 
@@ -29,41 +29,69 @@
 >
 > **Состав авторов статьи отличается.** У статьи GMS/GFS семь соавторов — трое из команды выше, Иван Савельев, а также Влада Биловоденко (CRO по препринту), Алиреза Сепехри (CPO, Иран — по препринту) и Ирина Гривцова (центр «Стратегия», Томск). У экономической статьи шесть авторов, и список другой. Полный список всех статей ASRP с авторами и статусом публикации — в [`whitepaper/README.ru.md → Полный список публикаций`](../whitepaper/README.ru.md#-complete-publication-list--полный-список-публикаций).
 
-| Должность · Имя | Примечания |
-|---|---|
-| <!-- claim:s-team-founder-cbe -->**Основатель, CBE**<br>Валерия Овсянникова<!-- /claim:s-team-founder-cbe --> | Главный биомедицинский инженер — авторство и воспроизведение протоколов (плазма/агро/дрожжи) |
-| **CTO, сооснователь**<br>Михаил Капустин | Технический директор |
-| <!-- claim:s-team-founder-ceo -->**Основатель и генеральный директор (CEO)**<br>Денис Банченко<!-- /claim:s-team-founder-ceo --> | Основатель, стратегия |
+<sub>Должность · Имя · Примечания</sub>
 
----
+<img align="left" width="64" src="assets/sections/in-flask-company-92.svg" alt=""> <!-- claim:s-team-founder-cbe -->**Основатель, CBE**<br>Валерия Овсянникова<!-- /claim:s-team-founder-cbe --><br>Главный биомедицинский инженер — авторство и воспроизведение протоколов (плазма/агро/дрожжи)<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-code-company.svg" alt=""> **CTO, сооснователь**<br>Михаил Капустин<br>Технический директор<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-bulb-company.svg" alt=""> <!-- claim:s-team-founder-ceo -->**Основатель и генеральный директор (CEO)**<br>Денис Банченко<!-- /claim:s-team-founder-ceo --><br>Основатель, стратегия<br clear="left">
 
 ## Статус подтверждений
 
 Проверено 17 ноября 2026. **ПРОВЕРЕНО** — подтверждено автоматическим запросом или файлом в этом репозитории; **ЗАЯВЛЕНО** — утверждение самого проекта с публичной ссылкой, по которой может пройти читатель, повторно не проверялось; **НЕ ПРОВЕРЕНО** — публичного подтверждения в этом репозитории нет.
 
-| Утверждение на этой странице / Статус | Подтверждение |
-|---|---|
-| Источник по команде, asrp.tech/ru/team, существует<br>**ПРОВЕРЕНО** | URL вернул 200 17.11.2026 |
-| Сейчас в команде трое: CEO, CBE и CTO<br>**ЗАЯВЛЕНО** | Состав на 30 декабря 2026 года; страница команды на сайте с таблицей не сверялась |
-| Валерия Овсянникова — основатель ASRP; Капустин указан как сооснователь<br>**ЗАЯВЛЕНО** | Решение владельца от 19.12.2026 (основатель); страница команды и реестр Флориды повторно не читались |
-| Ключевые члены команды готовы к релокации; активные направления: Австралия через Cortical Labs, США через DARPA BAA / Tesla / DoE, Великобритания, Канада<br>**НЕ ПРОВЕРЕНО** | на странице нет |
-| Белая книга GMS/GFS указывает семь соавторов, включая Биловоденко, Сепехри и Гривцову<br>**ПРОВЕРЕНО** | whitepaper/​README.md указывает те же семь авторов для статьи GMS / GFS (строка 3) и шесть для экономической (строка 7, другой список) |
-| Роли Биловоденко (CRO), Сепехри (CPO) и Гривцовой (Stress Relief Center «Стратегия», Томск)<br>**НЕ ПРОВЕРЕНО** | Указаны по данным препринта; whitepaper/​README.md их повторяет; внешних записей нет |
-| Овсянникова — автор и воспроизводила протоколы по плазме, агро и дрожжам<br>**НЕ ПРОВЕРЕНО** | на странице нет |
+<picture><source media="(max-width: 600px)" srcset="assets/sections/proof-key-mobile.ru.svg"><img src="assets/sections/proof-key.ru.svg" width="100%" alt="ПРОВЕРЕНО: есть подтверждение; ЗАЯВЛЕНО: есть публичная ссылка; НЕ ПРОВЕРЕНО: подтверждения здесь нет"></picture>
+
+<sub>Утверждение на этой странице / Статус · Подтверждение</sub>
+
+<img align="left" width="44" src="assets/sections/in-check-proof.svg" alt=""> Источник по команде, asrp.tech/ru/team, существует · **ПРОВЕРЕНО**<br>URL вернул 200 17.11.2026<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-link-proof.svg" alt=""> Сейчас в команде трое: CEO, CBE и CTO · **ЗАЯВЛЕНО**<br>Состав на 30 декабря 2026 года; страница команды на сайте с таблицей не сверялась<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-link-proof-100.svg" alt=""> Валерия Овсянникова — основатель ASRP; Капустин указан как сооснователь · **ЗАЯВЛЕНО**<br>Состав на 19 декабря 2026 года (основатель); страница команды и реестр Флориды повторно не читались<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof-134.svg" alt=""> Ключевые члены команды готовы к релокации; активные направления: Австралия через Cortical Labs, США через DARPA BAA / Tesla / DoE, Великобритания, Канада · **НЕ ПРОВЕРЕНО**<br>на странице нет<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-check-proof-134.svg" alt=""> Белая книга GMS/GFS указывает семь соавторов, включая Биловоденко, Сепехри и Гривцову · **ПРОВЕРЕНО**<br>whitepaper/​README.md указывает те же семь авторов для статьи GMS / GFS (строка 3) и шесть для экономической (строка 7, другой список)<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof-134.svg" alt=""> Роли Биловоденко (CRO), Сепехри (CPO) и Гривцовой (Stress Relief Center «Стратегия», Томск) · **НЕ ПРОВЕРЕНО**<br>Указаны по данным препринта; whitepaper/​README.md их повторяет; внешних записей нет<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof-100.svg" alt=""> Овсянникова — автор и воспроизводила протоколы по плазме, агро и дрожжам · **НЕ ПРОВЕРЕНО**<br>на странице нет<br clear="left">
+
+<details><summary>Факты этой страницы и их источники</summary>
 
 <!-- memory-facts:start -->
 <!-- generated by tools/check_memory_sync.py --write; do not edit by hand -->
 **Факты в памяти.** Каждая цифра здесь ведёт к своему факту в общей памяти [ASRP_All_Memory](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory), со статусом и источником: [Денис Банченко: основатель и генеральный директор (CEO)](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/denis-banchenko.md#denis-banchenko.role-founder-ceo) · [Михаил Капустин: сооснователь, CTO](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/mykhailo-kapustin.md#mykhailo-kapustin.role-cto) · [Валерия Овсянникова: основатель, CBE](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp.md#asrp.team-cbe-cofounder). Все утверждения и как мы их формулируем: [Факты в памяти](MEMORY_FACTS.ru.md).
 <!-- memory-facts:end -->
 
+</details>
+
 <!-- page-nav:start -->
-<!-- generated by tools/build_nav.py from docs/data/site_map.json; do not edit by hand -->
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+## Куда дальше
+
+Вы узнали, кто за что отвечает. Дальше: через какие юридические лица работает ASRP. **[Юридические лица →](LEGAL_ENTITIES.ru.md)**
+
+<a href="LEGAL_ENTITIES.ru.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/go-legal-entities-mobile.ru.svg"><img src="assets/sections/go-legal-entities.ru.svg" width="100%" alt="Юридические лица"></picture></a>
+
+**Ещё за этой дверью**
+
+<a href="ASRP_IN_FIVE_MINUTES.ru.md"><img src="assets/sections/mini-asrp-in-five-minutes.ru.svg" width="148" alt="ASRP за пять минут"></a> <a href="AT_A_GLANCE.ru.md"><img src="assets/sections/mini-at-a-glance.ru.svg" width="148" alt="Факты и подтверждения"></a> <a href="STATUS_TODAY.ru.md"><img src="assets/sections/mini-status-today.ru.svg" width="148" alt="Что построено сегодня"></a> <a href="HOW_PROJECTS_CONNECT.ru.md"><img src="assets/sections/mini-how-projects-connect.ru.svg" width="148" alt="Как связаны проекты"></a> <a href="ECOSYSTEM.ru.md"><img src="assets/sections/mini-ecosystem.ru.svg" width="148" alt="Экосистема подробно"></a> <a href="ROADMAP.ru.md"><img src="assets/sections/mini-roadmap.ru.svg" width="148" alt="Дорожная карта"></a> <img src="assets/sections/here-team.ru.svg" width="148" alt="Команда (вы здесь)"> <a href="LEGAL_ENTITIES.ru.md"><img src="assets/sections/mini-legal-entities.ru.svg" width="148" alt="Юридические лица"></a> <a href="HISTORY_2026Q2.ru.md"><img src="assets/sections/mini-history-2026q2.ru.svg" width="148" alt="2 квартал 2026"></a>
+
+[ASRP за пять минут](ASRP_IN_FIVE_MINUTES.ru.md) · [Факты и подтверждения](AT_A_GLANCE.ru.md) · [Что построено сегодня](STATUS_TODAY.ru.md) · [Как связаны проекты](HOW_PROJECTS_CONNECT.ru.md) · [Экосистема подробно](ECOSYSTEM.ru.md) · [Дорожная карта](ROADMAP.ru.md) · **Команда** · [Юридические лица](LEGAL_ENTITIES.ru.md) · [2 квартал 2026](HISTORY_2026Q2.ru.md)
+
+**Вернуться к двери:** [Компания](sections/COMPANY.ru.md)
+
+<a href="sections/COMPANY.ru.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/gate-company-mobile.ru.svg"><img src="assets/sections/gate-company.ru.svg" width="100%" alt="Компания"></picture></a>
+
+**Все десять дверей:** [Компания](sections/COMPANY.ru.md) · [Исследования и патенты](sections/RESEARCH.ru.md) · [Медиа](sections/MEDIA_AND_JOURNAL.ru.md) · [Школа](sections/SCHOOL.ru.md) · [Экономика сознания](sections/GMS_AND_GFS.ru.md) · [Искусство, приборы, вещи](sections/ART_AND_GOODS.ru.md) · [Как мы зарабатываем](sections/HOW_ASRP_EARNS.ru.md) · [Партнёрам и меценатам](sections/PARTNERS_AND_PATRONS.ru.md) · [Технологии и ИИ](sections/TECHNOLOGY_AND_AI.ru.md) · [Память и хабы](sections/REPOSITORIES.ru.md)
+
+[Главная страница](../README.ru.md) · [Все страницы](README.ru.md)
 
 ---
-
-[← Как связаны проекты](HOW_PROJECTS_CONNECT.ru.md) · [Компания](sections/COMPANY.ru.md) · [Юридические лица →](LEGAL_ENTITIES.ru.md)
-
-[↑ Главная](../README.ru.md) · [ASRP за пять минут](ASRP_IN_FIVE_MINUTES.ru.md) · [Все страницы](README.ru.md)
 
 **Последнее обновление:** 2026-12-30 · [↑ Наверх](#экосистема-asrp--команда-руководства) · [EN](TEAM.md) · [RU](TEAM.ru.md)
 

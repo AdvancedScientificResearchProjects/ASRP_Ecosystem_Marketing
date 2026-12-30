@@ -2,20 +2,24 @@
 
 [ASRP ecosystem](../README.md) → [Consciousness economy](sections/GMS_AND_GFS.md) → **Kapusta**
 
+# ASRP Ecosystem — Kapusta
+
 <!-- section-nav:start -->
-In this section: [GMS](PRODUCT_GMS.md) · [GFS](PRODUCT_GFS.md) · [ASRP.exchange](PRODUCT_EXCHANGE.md) · **Kapusta** · [ASRP.drift](PRODUCT_DRIFT.md) · [ASRP.dance](PRODUCT_DANCE.md) · [Body Food System](PRODUCT_BODY_FOOD.md)
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+**Stage:** <img src="assets/sections/stage-1.en.svg" height="24" align="absmiddle" alt="built">
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-kapusta-mobile.en.svg"><img src="assets/sections/open-product-kapusta.en.svg" width="100%" alt="The first sprout is already being watered: it is the balance in the bot. Two cabbages beside it are dotted: layers still to come."></picture>
+
+*The first sprout is already being watered: it is the balance in the bot. Two cabbages beside it are dotted: layers still to come.*
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/facts-product-kapusta-mobile.en.svg"><img src="assets/sections/facts-product-kapusta.en.svg" width="100%" alt="In short. Balance: for activity in the bot (built); Subscriptions: paid from the balance (in development); Reward: for a contribution (planned); Rating: for accuracy (planned)"></picture>
+
+**On this page:** [Who it is for](#who-it-is-for) · [Layers and their stages](#layers-and-their-stages) · [How it earns](#how-it-earns) · [What it takes and gives](#what-it-takes-and-gives) · [What stands behind it](#what-stands-behind-it) · [Where it may lead](#where-it-may-lead) · [What is left to do](#what-is-left-to-do) · [Where next](#where-next)
 
 <!-- section-nav:end -->
 
-<div align="center">
-
-# ASRP Ecosystem — Kapusta
-
-</div>
-
 > Statuses on this page are as of 29 December 2026. No Kapusta token has been issued. This page is not an offer to buy anything.
-
----
 
 [Kapusta](https://asrp.tech/ru/projects/kapusta.money) is the internal balance of the ASRP ecosystem. Today a person earns it for activity in the school bot and spends it there. It is planned to grow into the reward and the rating of the [Global Mental System](PRODUCT_GMS.md).
 
@@ -25,13 +29,17 @@ For people who use the school bot and keep a dream diary. Later, for everyone wh
 
 ## Layers and their stages
 
-| Layer | What it means | Stage |
-|---|---|---|
-| **Balance** | Kapusta for activity in the bot. It pays for dream interpretation and for making comics | built |
-| **Paying for subscriptions** | The same balance is used for a subscription | in development |
-| **Reward** | An author gets Kapusta for a contribution, and more for a dream confirmed by an event | planned |
-| **Rating** | Accurate contributions raise a person's status, inaccurate ones lower it | planned |
-| **Token** | A unit of settlement between people | long-term vision |
+<sub>Layer · What it means · Stage</sub>
+
+<img align="left" width="64" src="assets/sections/in-coin-gms-92.svg" alt=""> **Balance**<br>Kapusta for activity in the bot. It pays for dream interpretation and for making comics<br>*Stage:* <img src="assets/sections/stage-1.en.svg" height="24" align="absmiddle" alt="built"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-check-gms.svg" alt=""> **Paying for subscriptions**<br>The same balance is used for a subscription<br>*Stage:* <img src="assets/sections/stage-2.en.svg" height="24" align="absmiddle" alt="in development"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-medal-gms-92.svg" alt=""> **Reward**<br>An author gets Kapusta for a contribution, and more for a dream confirmed by an event<br>*Stage:* <img src="assets/sections/stage-3.en.svg" height="24" align="absmiddle" alt="planned"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-chart-gms.svg" alt=""> **Rating**<br>Accurate contributions raise a person's status, inaccurate ones lower it<br>*Stage:* <img src="assets/sections/stage-3.en.svg" height="24" align="absmiddle" alt="planned"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-kapusta-gms.svg" alt=""> **Token**<br>A unit of settlement between people<br>*Stage:* long-term vision<br clear="left">
 
 ## How it earns
 
@@ -39,8 +47,9 @@ Kapusta brings in no money of its own today. Its job is to give people a reason 
 
 ## What it takes and gives
 
-- **Takes:** activity from the bot (running) and, later, confirmed matches from [GFS](PRODUCT_GFS.md) (planned).
-- **Gives:** a reward to the dreamer, which closes [contour 4](PRODUCT_LINES.md#contour-4-from-dreams-to-forecasts), and a rating for [ASRP.exchange](PRODUCT_EXCHANGE.md), a step of [contour 6](PRODUCT_LINES.md#contour-6-the-economy-of-states-of-mind). Both links are planned.
+<img align="left" width="64" src="assets/sections/in-in-gms.svg" alt=""> **Takes:**<br>activity from the bot (running) and, later, confirmed matches from [GFS](PRODUCT_GFS.md) (planned).<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-out-gms.svg" alt=""> **Gives:**<br>a reward to the dreamer, which closes [contour 4](PRODUCT_LINES.md#contour-4-from-dreams-to-forecasts), and a rating for [ASRP.exchange](PRODUCT_EXCHANGE.md), a step of [contour 6](PRODUCT_LINES.md#contour-6-the-economy-of-states-of-mind). Both links are planned.<br clear="left">
 
 ## What stands behind it
 
@@ -58,13 +67,29 @@ The [forecasting paper of July 2024](https://doi.org/10.33425/2690-8077.1119) de
 - decide whether Kapusta stays a balance.
 
 <!-- page-nav:start -->
-<!-- generated by tools/build_nav.py from docs/data/site_map.json; do not edit by hand -->
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+## Where next
+
+You have seen how one person is thanked. Next: what the dreams of a whole team could do. **[ASRP.drift →](PRODUCT_DRIFT.md)**
+
+<a href="PRODUCT_DRIFT.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/go-product-drift-mobile.en.svg"><img src="assets/sections/go-product-drift.en.svg" width="100%" alt="ASRP.drift"></picture></a>
+
+**More behind this door**
+
+<a href="PRODUCT_GMS.md"><img src="assets/sections/mini-product-gms.en.svg" width="148" alt="GMS"></a> <a href="PRODUCT_GFS.md"><img src="assets/sections/mini-product-gfs.en.svg" width="148" alt="GFS"></a> <a href="PRODUCT_EXCHANGE.md"><img src="assets/sections/mini-product-exchange.en.svg" width="148" alt="ASRP.exchange"></a> <img src="assets/sections/here-product-kapusta.en.svg" width="148" alt="Kapusta (you are here)"> <a href="PRODUCT_DRIFT.md"><img src="assets/sections/mini-product-drift.en.svg" width="148" alt="ASRP.drift"></a> <a href="PRODUCT_DANCE.md"><img src="assets/sections/mini-product-dance.en.svg" width="148" alt="ASRP.dance"></a> <a href="PRODUCT_BODY_FOOD.md"><img src="assets/sections/mini-product-body-food.en.svg" width="148" alt="Body Food System"></a>
+
+[GMS](PRODUCT_GMS.md) · [GFS](PRODUCT_GFS.md) · [ASRP.exchange](PRODUCT_EXCHANGE.md) · **Kapusta** · [ASRP.drift](PRODUCT_DRIFT.md) · [ASRP.dance](PRODUCT_DANCE.md) · [Body Food System](PRODUCT_BODY_FOOD.md)
+
+**Back to the door:** [Consciousness economy](sections/GMS_AND_GFS.md)
+
+<a href="sections/GMS_AND_GFS.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/gate-gms-mobile.en.svg"><img src="assets/sections/gate-gms.en.svg" width="100%" alt="Consciousness economy"></picture></a>
+
+**All ten doors:** [Company](sections/COMPANY.md) · [Research and patents](sections/RESEARCH.md) · [Media](sections/MEDIA_AND_JOURNAL.md) · [School](sections/SCHOOL.md) · [Consciousness economy](sections/GMS_AND_GFS.md) · [Art, devices, objects](sections/ART_AND_GOODS.md) · [How ASRP earns](sections/HOW_ASRP_EARNS.md) · [For partners and patrons](sections/PARTNERS_AND_PATRONS.md) · [Technology and AI](sections/TECHNOLOGY_AND_AI.md) · [Memory and hubs](sections/REPOSITORIES.md)
+
+[Main page](../README.md) · [All pages](README.md)
 
 ---
-
-[← ASRP.exchange](PRODUCT_EXCHANGE.md) · [Consciousness economy](sections/GMS_AND_GFS.md) · [ASRP.drift (PlayOne) →](PRODUCT_DRIFT.md)
-
-[↑ Main page](../README.md) · [ASRP in five minutes](ASRP_IN_FIVE_MINUTES.md) · [All pages](README.md)
 
 **Last updated:** 2026-12-30 · [↑ Back to top](#asrp-ecosystem--kapusta) · [EN](PRODUCT_KAPUSTA.md) · [RU](PRODUCT_KAPUSTA.ru.md)
 

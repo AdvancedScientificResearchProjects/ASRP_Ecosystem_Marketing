@@ -2,16 +2,20 @@
 
 [ASRP ecosystem](../README.md) → [Company](sections/COMPANY.md) → **How the projects connect**
 
-<!-- section-nav:start -->
-In this section: [ASRP in five minutes](ASRP_IN_FIVE_MINUTES.md) · [Facts and proof](AT_A_GLANCE.md) · **How projects connect** · [Team](TEAM.md) · [Legal entities](LEGAL_ENTITIES.md) · [What is built today](STATUS_TODAY.md) · [Roadmap](ROADMAP.md) · [Ecosystem in detail](ECOSYSTEM.md) · [Q2 2026](HISTORY_2026Q2.md)
-
-<!-- section-nav:end -->
-
-<div align="center">
-
 # ASRP Ecosystem — How the projects connect
 
-</div>
+<!-- section-nav:start -->
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-how-projects-connect-mobile.en.svg"><img src="assets/sections/open-how-projects-connect.en.svg" width="100%" alt="A metro map. Research is in the centre, solid lines lead to the school, the journal and the dream diary. Dotted lines are planned or being built."></picture>
+
+*A metro map. Research is in the centre, solid lines lead to the school, the journal and the dream diary. Dotted lines are planned or being built.*
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/facts-how-projects-connect-mobile.en.svg"><img src="assets/sections/facts-how-projects-connect.en.svg" width="100%" alt="In short. Studies: become courses (running); Studies: are published (running); The school&#x27;s bot: keeps a dream diary (running); 72 links: planned or being built"></picture>
+
+**On this page:** [All links, group by group](#all-links-group-by-group) · [Research](#research) · [School](#school) · [Devices, teams and nature](#devices-teams-and-nature) · [Rights and forecasts](#rights-and-forecasts) · [Art and movement](#art-and-movement) · [Goods and nutrition](#goods-and-nutrition) · [Media and journal](#media-and-journal) · [Shared base](#shared-base) · [Pages of the projects](#pages-of-the-projects) · [Where next](#where-next)
+
+<!-- section-nav:end -->
 
 Three links work today: studies become courses, studies are published, and the school's bot keeps a dream diary. The dotted lines are planned links. The round mark beside a name is the stage of the project itself.
 
@@ -205,23 +209,44 @@ The other numbers in the picture: [School](#school): 22, 23; [Devices, teams and
 
 ## Pages of the projects
 
-- **Research:** [Research and patent applications](RESEARCH_AND_IP.md) · [ASRP.science](PRODUCT_JOURNAL.md) · [UAP study](PRODUCT_UAP_STUDY.md) · [hyperbolic field system](PRODUCT_FBHFS.md) · [biophotonic system](PRODUCT_BIOPHOTONIC.md) · [EcoMonitor](PRODUCT_ECOMONITOR.md)
-- **School:** [Arcanum12th school](SCHOOL.md) · [your role in the ecosystem](ROLES.md)
-- **Technology and AI:** [AION and the agents](AION_AND_AGENTS.md) · [one account and payment](TECH_BACKBONE.md) · [open knowledge for AI](KNOWLEDGE_LAYER.md) · [contract engineering](CONTRACT_ENGINEERING.md)
-- **Media:** [ASRP.media](PRODUCT_MEDIA.md) · [channels and press](MEDIA_AND_CHANNELS.md)
-- **Consciousness economy:** [GMS](PRODUCT_GMS.md) · [GFS](PRODUCT_GFS.md) · [ASRP.exchange](PRODUCT_EXCHANGE.md) · [Kapusta](PRODUCT_KAPUSTA.md) · [ASRP.drift](PRODUCT_DRIFT.md) · [ASRP.dance](PRODUCT_DANCE.md) · [Body Food System](PRODUCT_BODY_FOOD.md)
-- **Art, devices, objects:** [ASRP.art](PRODUCT_ART.md) · [DAAT crystal](PRODUCT_DAAT_CRYSTAL.md) · [Inspira-X](PRODUCT_INSPIRA_X.md) · [ASRP.fashion](PRODUCT_FASHION.md) · [goods and launch dates](GOODS_AND_CROWDFUNDING.md)
+<img align="left" width="64" src="assets/sections/in-flask-company.svg" alt=""> **Research:**<br>[Research and patent applications](RESEARCH_AND_IP.md) · [ASRP.science](PRODUCT_JOURNAL.md) · [UAP study](PRODUCT_UAP_STUDY.md) · [hyperbolic field system](PRODUCT_FBHFS.md) · [biophotonic system](PRODUCT_BIOPHOTONIC.md) · [EcoMonitor](PRODUCT_ECOMONITOR.md)<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-education-company.svg" alt=""> **School:**<br>[Arcanum12th school](SCHOOL.md) · [your role in the ecosystem](ROLES.md)<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-asrp-company.svg" alt=""> **Technology and AI:**<br>[AION and the agents](AION_AND_AGENTS.md) · [one account and payment](TECH_BACKBONE.md) · [open knowledge for AI](KNOWLEDGE_LAYER.md) · [contract engineering](CONTRACT_ENGINEERING.md)<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-media-company.svg" alt=""> **Media:**<br>[ASRP.media](PRODUCT_MEDIA.md) · [channels and press](MEDIA_AND_CHANNELS.md)<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-gms-company.svg" alt=""> **Consciousness economy:**<br>[GMS](PRODUCT_GMS.md) · [GFS](PRODUCT_GFS.md) · [ASRP.exchange](PRODUCT_EXCHANGE.md) · [Kapusta](PRODUCT_KAPUSTA.md) · [ASRP.drift](PRODUCT_DRIFT.md) · [ASRP.dance](PRODUCT_DANCE.md) · [Body Food System](PRODUCT_BODY_FOOD.md)<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-brush-company.svg" alt=""> **Art, devices, objects:**<br>[ASRP.art](PRODUCT_ART.md) · [DAAT crystal](PRODUCT_DAAT_CRYSTAL.md) · [Inspira-X](PRODUCT_INSPIRA_X.md) · [ASRP.fashion](PRODUCT_FASHION.md) · [goods and launch dates](GOODS_AND_CROWDFUNDING.md)<br clear="left">
 
 **Next:** [the stage of each part](STATUS_TODAY.md) · [what already works together](CHAINS.md) · [ecosystem in detail](ECOSYSTEM.md)
 
 <!-- page-nav:start -->
-<!-- generated by tools/build_nav.py from docs/data/site_map.json; do not edit by hand -->
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+## Where next
+
+You have seen the links between the projects. Next: each project on its own. **[Ecosystem in detail →](ECOSYSTEM.md)**
+
+<a href="ECOSYSTEM.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/go-ecosystem-mobile.en.svg"><img src="assets/sections/go-ecosystem.en.svg" width="100%" alt="Ecosystem in detail"></picture></a>
+
+**More behind this door**
+
+<a href="ASRP_IN_FIVE_MINUTES.md"><img src="assets/sections/mini-asrp-in-five-minutes.en.svg" width="148" alt="ASRP in five minutes"></a> <a href="AT_A_GLANCE.md"><img src="assets/sections/mini-at-a-glance.en.svg" width="148" alt="Facts and proof"></a> <a href="STATUS_TODAY.md"><img src="assets/sections/mini-status-today.en.svg" width="148" alt="What is built today"></a> <img src="assets/sections/here-how-projects-connect.en.svg" width="148" alt="How projects connect (you are here)"> <a href="ECOSYSTEM.md"><img src="assets/sections/mini-ecosystem.en.svg" width="148" alt="Ecosystem in detail"></a> <a href="ROADMAP.md"><img src="assets/sections/mini-roadmap.en.svg" width="148" alt="Roadmap"></a> <a href="TEAM.md"><img src="assets/sections/mini-team.en.svg" width="148" alt="Team"></a> <a href="LEGAL_ENTITIES.md"><img src="assets/sections/mini-legal-entities.en.svg" width="148" alt="Legal entities"></a> <a href="HISTORY_2026Q2.md"><img src="assets/sections/mini-history-2026q2.en.svg" width="148" alt="Q2 2026"></a>
+
+[ASRP in five minutes](ASRP_IN_FIVE_MINUTES.md) · [Facts and proof](AT_A_GLANCE.md) · [What is built today](STATUS_TODAY.md) · **How projects connect** · [Ecosystem in detail](ECOSYSTEM.md) · [Roadmap](ROADMAP.md) · [Team](TEAM.md) · [Legal entities](LEGAL_ENTITIES.md) · [Q2 2026](HISTORY_2026Q2.md)
+
+**Back to the door:** [Company](sections/COMPANY.md)
+
+<a href="sections/COMPANY.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/gate-company-mobile.en.svg"><img src="assets/sections/gate-company.en.svg" width="100%" alt="Company"></picture></a>
+
+**All ten doors:** [Company](sections/COMPANY.md) · [Research and patents](sections/RESEARCH.md) · [Media](sections/MEDIA_AND_JOURNAL.md) · [School](sections/SCHOOL.md) · [Consciousness economy](sections/GMS_AND_GFS.md) · [Art, devices, objects](sections/ART_AND_GOODS.md) · [How ASRP earns](sections/HOW_ASRP_EARNS.md) · [For partners and patrons](sections/PARTNERS_AND_PATRONS.md) · [Technology and AI](sections/TECHNOLOGY_AND_AI.md) · [Memory and hubs](sections/REPOSITORIES.md)
+
+[Main page](../README.md) · [All pages](README.md)
 
 ---
-
-[← At a glance and proof points](AT_A_GLANCE.md) · [Company](sections/COMPANY.md) · [Team →](TEAM.md)
-
-[↑ Main page](../README.md) · [ASRP in five minutes](ASRP_IN_FIVE_MINUTES.md) · [All pages](README.md)
 
 **Last updated:** 2026-12-30 · [↑ Back to top](#asrp-ecosystem--how-the-projects-connect) · [EN](HOW_PROJECTS_CONNECT.md) · [RU](HOW_PROJECTS_CONNECT.ru.md)
 

@@ -2,16 +2,20 @@
 
 [Экосистема ASRP](../README.ru.md) → [Компания](sections/COMPANY.ru.md) → **Как связаны проекты**
 
-<!-- section-nav:start -->
-В этом разделе: [ASRP за пять минут](ASRP_IN_FIVE_MINUTES.ru.md) · [Факты и подтверждения](AT_A_GLANCE.ru.md) · **Как связаны проекты** · [Команда](TEAM.ru.md) · [Юридические лица](LEGAL_ENTITIES.ru.md) · [Что построено сегодня](STATUS_TODAY.ru.md) · [Дорожная карта](ROADMAP.ru.md) · [Экосистема подробно](ECOSYSTEM.ru.md) · [2 квартал 2026](HISTORY_2026Q2.ru.md)
-
-<!-- section-nav:end -->
-
-<div align="center">
-
 # Экосистема ASRP — Как связаны проекты
 
-</div>
+<!-- section-nav:start -->
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-how-projects-connect-mobile.ru.svg"><img src="assets/sections/open-how-projects-connect.ru.svg" width="100%" alt="Схема метро. Исследования — в центре, сплошные линии ведут к школе, журналу и дневнику снов. Точечные линии в планах или строятся."></picture>
+
+*Схема метро. Исследования — в центре, сплошные линии ведут к школе, журналу и дневнику снов. Точечные линии в планах или строятся.*
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/facts-how-projects-connect-mobile.ru.svg"><img src="assets/sections/facts-how-projects-connect.ru.svg" width="100%" alt="Главное. Исследования: становятся курсами (работает); Исследования: публикует журнал (работает); Бот школы: ведёт дневник снов (работает); 72 связи: в планах или строятся"></picture>
+
+**На этой странице:** [Все связи по разделам](#все-связи-по-разделам) · [Исследования](#исследования) · [Школа](#школа) · [Приборы, команды и природа](#приборы-команды-и-природа) · [Права и прогнозы](#права-и-прогнозы) · [Искусство и движение](#искусство-и-движение) · [Товары и питание](#товары-и-питание) · [Медиа и журнал](#медиа-и-журнал) · [Общая основа](#общая-основа) · [Страницы проектов](#страницы-проектов) · [Куда дальше](#куда-дальше)
+
+<!-- section-nav:end -->
 
 Три связи есть сегодня: исследования становятся курсами, их публикуют, а бот школы ведёт дневник снов. Пунктирные линии — планируемые связи. Круглый значок у имени — стадия самого проекта.
 
@@ -205,23 +209,44 @@
 
 ## Страницы проектов
 
-- **Исследования:** [исследования и патентные заявки](RESEARCH_AND_IP.ru.md) · [ASRP.science](PRODUCT_JOURNAL.ru.md) · [исследование UAP](PRODUCT_UAP_STUDY.ru.md) · [система гиперболических полей](PRODUCT_FBHFS.ru.md) · [биофотонная система](PRODUCT_BIOPHOTONIC.ru.md) · [EcoMonitor](PRODUCT_ECOMONITOR.ru.md)
-- **Школа:** [школа Arcanum12th](SCHOOL.ru.md) · [ваша роль в экосистеме](ROLES.ru.md)
-- **Технологии и ИИ:** [AION и агенты](AION_AND_AGENTS.ru.md) · [один аккаунт и оплата](TECH_BACKBONE.ru.md) · [открытые знания для ИИ](KNOWLEDGE_LAYER.ru.md) · [разработка на заказ](CONTRACT_ENGINEERING.ru.md)
-- **Медиа:** [ASRP.media](PRODUCT_MEDIA.ru.md) · [каналы и пресса](MEDIA_AND_CHANNELS.ru.md)
-- **Экономика сознания:** [GMS](PRODUCT_GMS.ru.md) · [GFS](PRODUCT_GFS.ru.md) · [ASRP.exchange](PRODUCT_EXCHANGE.ru.md) · [«Капуста»](PRODUCT_KAPUSTA.ru.md) · [ASRP.drift](PRODUCT_DRIFT.ru.md) · [ASRP.dance](PRODUCT_DANCE.ru.md) · [Body Food System](PRODUCT_BODY_FOOD.ru.md)
-- **Искусство, приборы, вещи:** [ASRP.art](PRODUCT_ART.ru.md) · [кристалл DAAT](PRODUCT_DAAT_CRYSTAL.ru.md) · [Inspira-X](PRODUCT_INSPIRA_X.ru.md) · [ASRP.fashion](PRODUCT_FASHION.ru.md) · [товары и даты запуска](GOODS_AND_CROWDFUNDING.ru.md)
+<img align="left" width="64" src="assets/sections/in-flask-company.svg" alt=""> **Исследования:**<br>[исследования и патентные заявки](RESEARCH_AND_IP.ru.md) · [ASRP.science](PRODUCT_JOURNAL.ru.md) · [исследование UAP](PRODUCT_UAP_STUDY.ru.md) · [система гиперболических полей](PRODUCT_FBHFS.ru.md) · [биофотонная система](PRODUCT_BIOPHOTONIC.ru.md) · [EcoMonitor](PRODUCT_ECOMONITOR.ru.md)<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-education-company.svg" alt=""> **Школа:**<br>[школа Arcanum12th](SCHOOL.ru.md) · [ваша роль в экосистеме](ROLES.ru.md)<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-asrp-company.svg" alt=""> **Технологии и ИИ:**<br>[AION и агенты](AION_AND_AGENTS.ru.md) · [один аккаунт и оплата](TECH_BACKBONE.ru.md) · [открытые знания для ИИ](KNOWLEDGE_LAYER.ru.md) · [разработка на заказ](CONTRACT_ENGINEERING.ru.md)<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-media-company.svg" alt=""> **Медиа:**<br>[ASRP.media](PRODUCT_MEDIA.ru.md) · [каналы и пресса](MEDIA_AND_CHANNELS.ru.md)<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-gms-company.svg" alt=""> **Экономика сознания:**<br>[GMS](PRODUCT_GMS.ru.md) · [GFS](PRODUCT_GFS.ru.md) · [ASRP.exchange](PRODUCT_EXCHANGE.ru.md) · [«Капуста»](PRODUCT_KAPUSTA.ru.md) · [ASRP.drift](PRODUCT_DRIFT.ru.md) · [ASRP.dance](PRODUCT_DANCE.ru.md) · [Body Food System](PRODUCT_BODY_FOOD.ru.md)<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-brush-company.svg" alt=""> **Искусство, приборы, вещи:**<br>[ASRP.art](PRODUCT_ART.ru.md) · [кристалл DAAT](PRODUCT_DAAT_CRYSTAL.ru.md) · [Inspira-X](PRODUCT_INSPIRA_X.ru.md) · [ASRP.fashion](PRODUCT_FASHION.ru.md) · [товары и даты запуска](GOODS_AND_CROWDFUNDING.ru.md)<br clear="left">
 
 **Дальше:** [стадия каждой части](STATUS_TODAY.ru.md) · [что уже работает вместе](CHAINS.ru.md) · [экосистема подробно](ECOSYSTEM.ru.md)
 
 <!-- page-nav:start -->
-<!-- generated by tools/build_nav.py from docs/data/site_map.json; do not edit by hand -->
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+## Куда дальше
+
+Вы увидели связи между проектами. Дальше: каждый проект по отдельности. **[Экосистема подробно →](ECOSYSTEM.ru.md)**
+
+<a href="ECOSYSTEM.ru.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/go-ecosystem-mobile.ru.svg"><img src="assets/sections/go-ecosystem.ru.svg" width="100%" alt="Экосистема подробно"></picture></a>
+
+**Ещё за этой дверью**
+
+<a href="ASRP_IN_FIVE_MINUTES.ru.md"><img src="assets/sections/mini-asrp-in-five-minutes.ru.svg" width="148" alt="ASRP за пять минут"></a> <a href="AT_A_GLANCE.ru.md"><img src="assets/sections/mini-at-a-glance.ru.svg" width="148" alt="Факты и подтверждения"></a> <a href="STATUS_TODAY.ru.md"><img src="assets/sections/mini-status-today.ru.svg" width="148" alt="Что построено сегодня"></a> <img src="assets/sections/here-how-projects-connect.ru.svg" width="148" alt="Как связаны проекты (вы здесь)"> <a href="ECOSYSTEM.ru.md"><img src="assets/sections/mini-ecosystem.ru.svg" width="148" alt="Экосистема подробно"></a> <a href="ROADMAP.ru.md"><img src="assets/sections/mini-roadmap.ru.svg" width="148" alt="Дорожная карта"></a> <a href="TEAM.ru.md"><img src="assets/sections/mini-team.ru.svg" width="148" alt="Команда"></a> <a href="LEGAL_ENTITIES.ru.md"><img src="assets/sections/mini-legal-entities.ru.svg" width="148" alt="Юридические лица"></a> <a href="HISTORY_2026Q2.ru.md"><img src="assets/sections/mini-history-2026q2.ru.svg" width="148" alt="2 квартал 2026"></a>
+
+[ASRP за пять минут](ASRP_IN_FIVE_MINUTES.ru.md) · [Факты и подтверждения](AT_A_GLANCE.ru.md) · [Что построено сегодня](STATUS_TODAY.ru.md) · **Как связаны проекты** · [Экосистема подробно](ECOSYSTEM.ru.md) · [Дорожная карта](ROADMAP.ru.md) · [Команда](TEAM.ru.md) · [Юридические лица](LEGAL_ENTITIES.ru.md) · [2 квартал 2026](HISTORY_2026Q2.ru.md)
+
+**Вернуться к двери:** [Компания](sections/COMPANY.ru.md)
+
+<a href="sections/COMPANY.ru.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/gate-company-mobile.ru.svg"><img src="assets/sections/gate-company.ru.svg" width="100%" alt="Компания"></picture></a>
+
+**Все десять дверей:** [Компания](sections/COMPANY.ru.md) · [Исследования и патенты](sections/RESEARCH.ru.md) · [Медиа](sections/MEDIA_AND_JOURNAL.ru.md) · [Школа](sections/SCHOOL.ru.md) · [Экономика сознания](sections/GMS_AND_GFS.ru.md) · [Искусство, приборы, вещи](sections/ART_AND_GOODS.ru.md) · [Как мы зарабатываем](sections/HOW_ASRP_EARNS.ru.md) · [Партнёрам и меценатам](sections/PARTNERS_AND_PATRONS.ru.md) · [Технологии и ИИ](sections/TECHNOLOGY_AND_AI.ru.md) · [Память и хабы](sections/REPOSITORIES.ru.md)
+
+[Главная страница](../README.ru.md) · [Все страницы](README.ru.md)
 
 ---
-
-[← Коротко и с подтверждениями](AT_A_GLANCE.ru.md) · [Компания](sections/COMPANY.ru.md) · [Команда →](TEAM.ru.md)
-
-[↑ Главная](../README.ru.md) · [ASRP за пять минут](ASRP_IN_FIVE_MINUTES.ru.md) · [Все страницы](README.ru.md)
 
 **Последнее обновление:** 2026-12-30 · [↑ Наверх](#экосистема-asrp--как-связаны-проекты) · [EN](HOW_PROJECTS_CONNECT.md) · [RU](HOW_PROJECTS_CONNECT.ru.md)
 

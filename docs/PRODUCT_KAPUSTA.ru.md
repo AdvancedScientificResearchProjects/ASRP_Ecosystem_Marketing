@@ -2,20 +2,24 @@
 
 [Экосистема ASRP](../README.ru.md) → [Экономика сознания](sections/GMS_AND_GFS.ru.md) → **«Капуста»**
 
+# Экосистема ASRP — «Капуста»
+
 <!-- section-nav:start -->
-В этом разделе: [GMS](PRODUCT_GMS.ru.md) · [GFS](PRODUCT_GFS.ru.md) · [ASRP.exchange](PRODUCT_EXCHANGE.ru.md) · **«Капуста»** · [ASRP.drift](PRODUCT_DRIFT.ru.md) · [ASRP.dance](PRODUCT_DANCE.ru.md) · [Body Food System](PRODUCT_BODY_FOOD.ru.md)
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+**Стадия:** <img src="assets/sections/stage-1.ru.svg" height="24" align="absmiddle" alt="построено">
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-kapusta-mobile.ru.svg"><img src="assets/sections/open-product-kapusta.ru.svg" width="100%" alt="Первый росток уже поливают: это баланс в боте. Два кочана рядом обведены пунктиром: это будущие слои."></picture>
+
+*Первый росток уже поливают: это баланс в боте. Два кочана рядом обведены пунктиром: это будущие слои.*
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/facts-product-kapusta-mobile.ru.svg"><img src="assets/sections/facts-product-kapusta.ru.svg" width="100%" alt="Главное. Баланс: за активность в боте (построено); Оплата подписок: тем же балансом (в разработке); Награда: автору за вклад (план); Рейтинг: за точный вклад (план)"></picture>
+
+**На этой странице:** [Для кого она](#для-кого-она) · [Слои и их стадии](#слои-и-их-стадии) · [Как она зарабатывает](#как-она-зарабатывает) · [Что берёт и что даёт](#что-берёт-и-что-даёт) · [Что за ней стоит](#что-за-ней-стоит) · [Куда это может привести](#куда-это-может-привести) · [Что осталось сделать](#что-осталось-сделать) · [Куда дальше](#куда-дальше)
 
 <!-- section-nav:end -->
 
-<div align="center">
-
-# Экосистема ASRP — «Капуста»
-
-</div>
-
 > Статусы на этой странице приведены на 29 декабря 2026 года. Токен «Капуста» не выпускался. Эта страница ничего не предлагает купить.
-
----
 
 [«Капуста»](https://asrp.tech/ru/projects/kapusta.money) — внутренний баланс экосистемы ASRP. Сегодня человек получает её за активность в боте школы и там же тратит. По плану она вырастет в награду и рейтинг [Global Mental System](PRODUCT_GMS.ru.md).
 
@@ -25,13 +29,17 @@
 
 ## Слои и их стадии
 
-| Слой | Что это значит | Стадия |
-|---|---|---|
-| **Баланс** | «Капуста» за активность в боте. Ею оплачивают толкование снов и создание комиксов | построено |
-| **Оплата подписок** | Тем же балансом платят за подписку | в разработке |
-| **Награда** | Автор получает «Капусту» за вклад, и больше — за сон, который подтвердило событие | план |
-| **Рейтинг** | Точный вклад повышает статус человека, неточный понижает | план |
-| **Токен** | Единица расчётов между людьми | долгосрочное видение |
+<sub>Слой · Что это значит · Стадия</sub>
+
+<img align="left" width="64" src="assets/sections/in-coin-gms.svg" alt=""> **Баланс**<br>«Капуста» за активность в боте. Ею оплачивают толкование снов и создание комиксов<br>*Стадия:* <img src="assets/sections/stage-1.ru.svg" height="24" align="absmiddle" alt="построено"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-check-gms.svg" alt=""> **Оплата подписок**<br>Тем же балансом платят за подписку<br>*Стадия:* <img src="assets/sections/stage-5.ru.svg" height="24" align="absmiddle" alt="в разработке"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-medal-gms.svg" alt=""> **Награда**<br>Автор получает «Капусту» за вклад, и больше — за сон, который подтвердило событие<br>*Стадия:* <img src="assets/sections/stage-6.ru.svg" height="24" align="absmiddle" alt="план"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-chart-gms.svg" alt=""> **Рейтинг**<br>Точный вклад повышает статус человека, неточный понижает<br>*Стадия:* <img src="assets/sections/stage-6.ru.svg" height="24" align="absmiddle" alt="план"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-kapusta-gms.svg" alt=""> **Токен**<br>Единица расчётов между людьми<br>*Стадия:* долгосрочное видение<br clear="left">
 
 ## Как она зарабатывает
 
@@ -39,8 +47,9 @@
 
 ## Что берёт и что даёт
 
-- **Берёт:** активность из бота (работает), а позже — подтверждённые совпадения из [GFS](PRODUCT_GFS.ru.md) (план).
-- **Даёт:** награду сновидцу, которая замыкает [контур 4](PRODUCT_LINES.ru.md#контур-4-от-снов-к-прогнозам), и рейтинг для [ASRP.exchange](PRODUCT_EXCHANGE.ru.md), один из шагов [контура 6](PRODUCT_LINES.ru.md#контур-6-экономика-сознания). Обе связи в планах.
+<img align="left" width="64" src="assets/sections/in-in-gms.svg" alt=""> **Берёт:**<br>активность из бота (работает), а позже — подтверждённые совпадения из [GFS](PRODUCT_GFS.ru.md) (план).<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-out-gms.svg" alt=""> **Даёт:**<br>награду сновидцу, которая замыкает [контур 4](PRODUCT_LINES.ru.md#контур-4-от-снов-к-прогнозам), и рейтинг для [ASRP.exchange](PRODUCT_EXCHANGE.ru.md), один из шагов [контура 6](PRODUCT_LINES.ru.md#контур-6-экономика-сознания). Обе связи в планах.<br clear="left">
 
 ## Что за ней стоит
 
@@ -58,13 +67,29 @@
 - решить, останется ли «Капуста» балансом.
 
 <!-- page-nav:start -->
-<!-- generated by tools/build_nav.py from docs/data/site_map.json; do not edit by hand -->
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+## Куда дальше
+
+Вы узнали, как благодарят одного человека. Дальше: что могут делать сны целой команды. **[ASRP.drift →](PRODUCT_DRIFT.ru.md)**
+
+<a href="PRODUCT_DRIFT.ru.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/go-product-drift-mobile.ru.svg"><img src="assets/sections/go-product-drift.ru.svg" width="100%" alt="ASRP.drift"></picture></a>
+
+**Ещё за этой дверью**
+
+<a href="PRODUCT_GMS.ru.md"><img src="assets/sections/mini-product-gms.ru.svg" width="148" alt="GMS"></a> <a href="PRODUCT_GFS.ru.md"><img src="assets/sections/mini-product-gfs.ru.svg" width="148" alt="GFS"></a> <a href="PRODUCT_EXCHANGE.ru.md"><img src="assets/sections/mini-product-exchange.ru.svg" width="148" alt="ASRP.exchange"></a> <img src="assets/sections/here-product-kapusta.ru.svg" width="148" alt="«Капуста» (вы здесь)"> <a href="PRODUCT_DRIFT.ru.md"><img src="assets/sections/mini-product-drift.ru.svg" width="148" alt="ASRP.drift"></a> <a href="PRODUCT_DANCE.ru.md"><img src="assets/sections/mini-product-dance.ru.svg" width="148" alt="ASRP.dance"></a> <a href="PRODUCT_BODY_FOOD.ru.md"><img src="assets/sections/mini-product-body-food.ru.svg" width="148" alt="Body Food System"></a>
+
+[GMS](PRODUCT_GMS.ru.md) · [GFS](PRODUCT_GFS.ru.md) · [ASRP.exchange](PRODUCT_EXCHANGE.ru.md) · **«Капуста»** · [ASRP.drift](PRODUCT_DRIFT.ru.md) · [ASRP.dance](PRODUCT_DANCE.ru.md) · [Body Food System](PRODUCT_BODY_FOOD.ru.md)
+
+**Вернуться к двери:** [Экономика сознания](sections/GMS_AND_GFS.ru.md)
+
+<a href="sections/GMS_AND_GFS.ru.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/gate-gms-mobile.ru.svg"><img src="assets/sections/gate-gms.ru.svg" width="100%" alt="Экономика сознания"></picture></a>
+
+**Все десять дверей:** [Компания](sections/COMPANY.ru.md) · [Исследования и патенты](sections/RESEARCH.ru.md) · [Медиа](sections/MEDIA_AND_JOURNAL.ru.md) · [Школа](sections/SCHOOL.ru.md) · [Экономика сознания](sections/GMS_AND_GFS.ru.md) · [Искусство, приборы, вещи](sections/ART_AND_GOODS.ru.md) · [Как мы зарабатываем](sections/HOW_ASRP_EARNS.ru.md) · [Партнёрам и меценатам](sections/PARTNERS_AND_PATRONS.ru.md) · [Технологии и ИИ](sections/TECHNOLOGY_AND_AI.ru.md) · [Память и хабы](sections/REPOSITORIES.ru.md)
+
+[Главная страница](../README.ru.md) · [Все страницы](README.ru.md)
 
 ---
-
-[← ASRP.exchange](PRODUCT_EXCHANGE.ru.md) · [Экономика сознания](sections/GMS_AND_GFS.ru.md) · [ASRP.drift (PlayOne) →](PRODUCT_DRIFT.ru.md)
-
-[↑ Главная](../README.ru.md) · [ASRP за пять минут](ASRP_IN_FIVE_MINUTES.ru.md) · [Все страницы](README.ru.md)
 
 **Последнее обновление:** 2026-12-30 · [↑ Наверх](#экосистема-asrp--капуста) · [EN](PRODUCT_KAPUSTA.md) · [RU](PRODUCT_KAPUSTA.ru.md)
 

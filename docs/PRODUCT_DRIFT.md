@@ -2,20 +2,24 @@
 
 [ASRP ecosystem](../README.md) → [Consciousness economy](sections/GMS_AND_GFS.md) → **ASRP.drift (PlayOne)**
 
+# ASRP Ecosystem — ASRP.drift (PlayOne)
+
 <!-- section-nav:start -->
-In this section: [GMS](PRODUCT_GMS.md) · [GFS](PRODUCT_GFS.md) · [ASRP.exchange](PRODUCT_EXCHANGE.md) · [Kapusta](PRODUCT_KAPUSTA.md) · **ASRP.drift** · [ASRP.dance](PRODUCT_DANCE.md) · [Body Food System](PRODUCT_BODY_FOOD.md)
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+**Stage:** <img src="assets/sections/stage-3.en.svg" height="24" align="absmiddle" alt="planned">
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-drift-mobile.en.svg"><img src="assets/sections/open-product-drift.en.svg" width="100%" alt="A boat with four rowers and four waves of one rhythm above it. The platform is meant to help teams learn to act in step."></picture>
+
+*A boat with four rowers and four waves of one rhythm above it. The platform is meant to help teams learn to act in step.*
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/facts-product-drift-mobile.en.svg"><img src="assets/sections/facts-product-drift.en.svg" width="100%" alt="In short. 1. Stress: calm down before work (planned); 2. Shared dreams: diaries on one theme (planned); 3. Forecast: AI reads the signals (planned); 366 dreams: in the 2024 paper"></picture>
+
+**On this page:** [Who it is for](#who-it-is-for) · [How it is meant to work](#how-it-is-meant-to-work) · [How it will earn](#how-it-will-earn) · [What it takes and gives](#what-it-takes-and-gives) · [What stands behind it](#what-stands-behind-it) · [What is left to do](#what-is-left-to-do) · [Where next](#where-next)
 
 <!-- section-nav:end -->
 
-<div align="center">
-
-# ASRP Ecosystem — ASRP.drift (PlayOne)
-
-</div>
-
 > Statuses on this page are as of 29 December 2026. ASRP.drift is planned. It has no sales and no price.
-
----
 
 [ASRP.drift](https://asrp.tech/ru/projects/asrp.drift), also called PlayOne, is a planned platform that helps a team learn to work in step. It is also meant to be the signal hub of the [Global Mental System](PRODUCT_GMS.md): the place where sensor signals are collected and passed to other systems.
 
@@ -25,11 +29,13 @@ Teams whose result depends on acting together: sports teams, work teams, groups 
 
 ## How it is meant to work
 
-| Level | What the team does | What exists |
-|---|---|---|
-| **1. Stress** | learns to calm down before the work | a published method |
-| **2. Shared dreams** | keeps dream diaries on shared themes | a published method |
-| **3. Forecast** | an AI model reads the signals of the team | a design |
+<sub>Level · What the team does · What exists</sub>
+
+<img align="left" width="64" src="assets/sections/in-drop-gms.svg" alt=""> **1. Stress**<br>learns to calm down before the work<br>*What exists:* a published method<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-moon-gms.svg" alt=""> **2. Shared dreams**<br>keeps dream diaries on shared themes<br>*What exists:* a published method<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-chart-gms.svg" alt=""> **3. Forecast**<br>an AI model reads the signals of the team<br>*What exists:* a design<br clear="left">
 
 As a platform, all three levels are planned.
 
@@ -39,16 +45,19 @@ Through programmes for teams and joint projects with sports and research organis
 
 ## What it takes and gives
 
-- **Takes (planned):** brain signals from a neurointerface, breathing signals from [Inspira-X](PRODUCT_INSPIRA_X.md), later readings of the biophotonic system, and dream diaries from the school, part of [contour 4](PRODUCT_LINES.md#contour-4-from-dreams-to-forecasts).
-- **Gives:** data to four systems: [GFS](PRODUCT_GFS.md), [ASRP.art](PRODUCT_ART.md), Inspira-X itself and the hyperbolic field system.
+<img align="left" width="64" src="assets/sections/in-in-gms-92.svg" alt=""> **Takes (planned):**<br>brain signals from a neurointerface, breathing signals from [Inspira-X](PRODUCT_INSPIRA_X.md), later readings of the biophotonic system, and dream diaries from the school, part of [contour 4](PRODUCT_LINES.md#contour-4-from-dreams-to-forecasts).<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-out-gms.svg" alt=""> **Gives:**<br>data to four systems: [GFS](PRODUCT_GFS.md), [ASRP.art](PRODUCT_ART.md), Inspira-X itself and the hyperbolic field system.<br clear="left">
 
 All these links are planned. The [GMS map](PRODUCT_LINES.md#the-map-of-the-global-mental-system) shows them.
 
 ## What stands behind it
 
-- **Paper on dream synchronisation**, January 2024, [DOI 10.33140/IIMJ.02.01.06](https://doi.org/10.33140/IIMJ.02.01.06): 8 people, 366 dreams. Some shared images became more frequent, lucid dreams did not. There was no comparison group.
-- **Paper on stress**, September 2024, [DOI 10.58372/2835-6276.1206](https://doi.org/10.58372/2835-6276.1206): 25 people. The authors report calmer indicators; no comparison group is described.
-- **Patent application** KZ 2026/0347.1: filed, not granted.
+<img align="left" width="64" src="assets/sections/in-moon-gms.svg" alt=""> **Paper on dream synchronisation**, January 2024, [DOI 10.33140/IIMJ.02.01.06](https://doi.org/10.33140/IIMJ.02.01.06): 8 people, 366 dreams. Some shared images became more frequent, lucid dreams did not. There was no comparison group.<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-drop-gms.svg" alt=""> **Paper on stress**, September 2024, [DOI 10.58372/2835-6276.1206](https://doi.org/10.58372/2835-6276.1206): 25 people. The authors report calmer indicators; no comparison group is described.<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-seal-gms.svg" alt=""> **Patent application**<br>KZ 2026/0347.1: filed, not granted.<br clear="left">
 
 These works describe methods. They do not show that a team performs better.
 
@@ -60,13 +69,29 @@ These works describe methods. They do not show that a team performs better.
 - set the rules of consent for a team's data.
 
 <!-- page-nav:start -->
-<!-- generated by tools/build_nav.py from docs/data/site_map.json; do not edit by hand -->
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+## Where next
+
+You have seen how a team is meant to learn one rhythm. Next: how a movement itself can be written down. **[ASRP.dance →](PRODUCT_DANCE.md)**
+
+<a href="PRODUCT_DANCE.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/go-product-dance-mobile.en.svg"><img src="assets/sections/go-product-dance.en.svg" width="100%" alt="ASRP.dance"></picture></a>
+
+**More behind this door**
+
+<a href="PRODUCT_GMS.md"><img src="assets/sections/mini-product-gms.en.svg" width="148" alt="GMS"></a> <a href="PRODUCT_GFS.md"><img src="assets/sections/mini-product-gfs.en.svg" width="148" alt="GFS"></a> <a href="PRODUCT_EXCHANGE.md"><img src="assets/sections/mini-product-exchange.en.svg" width="148" alt="ASRP.exchange"></a> <a href="PRODUCT_KAPUSTA.md"><img src="assets/sections/mini-product-kapusta.en.svg" width="148" alt="Kapusta"></a> <img src="assets/sections/here-product-drift.en.svg" width="148" alt="ASRP.drift (you are here)"> <a href="PRODUCT_DANCE.md"><img src="assets/sections/mini-product-dance.en.svg" width="148" alt="ASRP.dance"></a> <a href="PRODUCT_BODY_FOOD.md"><img src="assets/sections/mini-product-body-food.en.svg" width="148" alt="Body Food System"></a>
+
+[GMS](PRODUCT_GMS.md) · [GFS](PRODUCT_GFS.md) · [ASRP.exchange](PRODUCT_EXCHANGE.md) · [Kapusta](PRODUCT_KAPUSTA.md) · **ASRP.drift** · [ASRP.dance](PRODUCT_DANCE.md) · [Body Food System](PRODUCT_BODY_FOOD.md)
+
+**Back to the door:** [Consciousness economy](sections/GMS_AND_GFS.md)
+
+<a href="sections/GMS_AND_GFS.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/gate-gms-mobile.en.svg"><img src="assets/sections/gate-gms.en.svg" width="100%" alt="Consciousness economy"></picture></a>
+
+**All ten doors:** [Company](sections/COMPANY.md) · [Research and patents](sections/RESEARCH.md) · [Media](sections/MEDIA_AND_JOURNAL.md) · [School](sections/SCHOOL.md) · [Consciousness economy](sections/GMS_AND_GFS.md) · [Art, devices, objects](sections/ART_AND_GOODS.md) · [How ASRP earns](sections/HOW_ASRP_EARNS.md) · [For partners and patrons](sections/PARTNERS_AND_PATRONS.md) · [Technology and AI](sections/TECHNOLOGY_AND_AI.md) · [Memory and hubs](sections/REPOSITORIES.md)
+
+[Main page](../README.md) · [All pages](README.md)
 
 ---
-
-[← Kapusta](PRODUCT_KAPUSTA.md) · [Consciousness economy](sections/GMS_AND_GFS.md) · [ASRP.dance →](PRODUCT_DANCE.md)
-
-[↑ Main page](../README.md) · [ASRP in five minutes](ASRP_IN_FIVE_MINUTES.md) · [All pages](README.md)
 
 **Last updated:** 2026-12-30 · [↑ Back to top](#asrp-ecosystem--asrpdrift-playone) · [EN](PRODUCT_DRIFT.md) · [RU](PRODUCT_DRIFT.ru.md)
 

@@ -46,6 +46,7 @@ T = {"en": dict(root="ASRP ecosystem", home="Main page", five="ASRP in five minu
 MAP = json.load(open(os.path.join(ROOT, "docs", "data", "site_map.json"), encoding="utf-8"))
 SECTION = {p["page"]: s for s in MAP["sections"] for p in s["pages"]}
 ENTRY = {p["page"]: p for s in MAP["sections"] for p in s["pages"]}
+FRAMED = {"docs/" * ("/" not in p) + p for d in json.load(open(os.path.join(ROOT, "docs", "data", "doors.json"), encoding="utf-8"))["doors"].values() for p in d}   # tools/build_doors.py writes the navigation of these pages
 HUB = build_ecosystem.Hub()
 for _u in MAP["unlisted"]:
     SECTION[_u["page"]] = next(s for s in MAP["sections"] if s["id"] == _u["section"])
@@ -141,7 +142,7 @@ def footer(path, text):
 
 def managed(path):
     stem, _ = split(path)
-    return stem in SECTION and stem not in MAP["frozen"]
+    return stem in SECTION and stem not in MAP["frozen"] and stem not in FRAMED
 
 
 def apply(path, text):

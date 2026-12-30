@@ -2,20 +2,22 @@
 
 [Экосистема ASRP](../README.ru.md) → [Компания](sections/COMPANY.ru.md) → **ASRP за пять минут**
 
+# Экосистема ASRP — ASRP за пять минут
+
 <!-- section-nav:start -->
-В этом разделе: **ASRP за пять минут** · [Факты и подтверждения](AT_A_GLANCE.ru.md) · [Как связаны проекты](HOW_PROJECTS_CONNECT.ru.md) · [Команда](TEAM.ru.md) · [Юридические лица](LEGAL_ENTITIES.ru.md) · [Что построено сегодня](STATUS_TODAY.ru.md) · [Дорожная карта](ROADMAP.ru.md) · [Экосистема подробно](ECOSYSTEM.ru.md) · [2 квартал 2026](HISTORY_2026Q2.ru.md)
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-asrp-in-five-minutes-mobile.ru.svg"><img src="assets/sections/open-asrp-in-five-minutes.ru.svg" width="100%" alt="Чашка чая, над ней — четыре знака: колба исследований, шапка выпускника, луна снов и монета. Обо всём этом — на странице."></picture>
+
+*Чашка чая, над ней — четыре знака: колба исследований, шапка выпускника, луна снов и монета. Обо всём этом — на странице.*
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/facts-asrp-in-five-minutes-mobile.ru.svg"><img src="assets/sections/facts-asrp-in-five-minutes.ru.svg" width="100%" alt="Главное. Исследования: в центре всего; 14 курсов: в школе Arcanum12th (работает); Дневник снов: в боте школы (работает); 8 контуров: описал Денис Банченко"></picture>
+
+**На этой странице:** [Главная мысль](#главная-мысль) · [В центре — исследования](#в-центре--исследования) · [Школа: читатель становится участником](#школа-читатель-становится-участником) · [Как зарабатывает ASRP](#как-зарабатывает-asrp) · [Восемь контуров модели основателя](#восемь-контуров-модели-основателя) · [Зонтик: Global Mental System](#зонтик-global-mental-system) · [Откуда берутся идеи](#откуда-берутся-идеи) · [Что на какой стадии](#что-на-какой-стадии) · [Выберите свой путь](#выберите-свой-путь) · [Куда дальше](#куда-дальше)
 
 <!-- section-nav:end -->
 
-<div align="center">
-
-# Экосистема ASRP — ASRP за пять минут
-
-</div>
-
 > Для тех, кто слышит об ASRP впервые. Стадии и цифры даны на 29 декабря 2026 года. **Работает** — действует сейчас; **построено** — сделано в коде, включается решением владельца; **в разработке** — делается; **план** — решено, но не начато; **долгосрочное видение** — направление без даты.
-
----
 
 ## Главная мысль
 
@@ -27,7 +29,7 @@
 
 ## Школа: читатель становится участником
 
-Arcanum12th — онлайн-школа, в которой продаются 14 курсов, от 1 480 до 9 990 долларов (работает). Вы проходите курс, ASRP аккредитует вас и выдаёт диплом. Аккредитация открывает путь к роли: автора, эксперта по искусству, сертифицированного оператора, инженера. У каждой роли своя стадия, и большинство пока в планах. Подробнее: [школа](SCHOOL.ru.md), [роли](ROLES.ru.md).
+Arcanum12th — онлайн-школа, в которой продаются 14 курсов, от 1 480 до 9 990 долларов (работает). Вы проходите курс, ASRP аккредитует вас и выдаёт диплом. Аккредитация открывает путь к роли. Авторы публикуются уже сегодня. Роль эксперта по искусству построена. Сертифицированный оператор и инженер в планах. У каждой роли своя стадия, и большинство пока в планах. Подробнее: [школа](SCHOOL.ru.md), [роли](ROLES.ru.md).
 
 <a name="один-механизм-для-всех-проектов"></a>
 ## Как зарабатывает ASRP
@@ -51,16 +53,23 @@ Arcanum12th — онлайн-школа, в которой продаются 14
 
 Рядом с колесом денег есть восемь контуров; их описал Денис Банченко, основатель и генеральный директор (CEO). Каждый — замкнутый круг со своим источником ценности: он начинается с чего-то ценного и по замыслу возвращается к началу сильнее. Полностью пока не замкнут ни один.
 
-| Контур | Суть · стадия сегодня |
-|---|---|
-| **[1. Кристалл DAAT](PRODUCT_LINES.ru.md#контур-1-кристалл-daat)** | Покупатель номерного кристалла учится и со временем может проверять следующие кристаллы.<br>*Стадия сегодня:* кристалл в разработке, проверка в планах |
-| **[2. Журнал](PRODUCT_LINES.ru.md#контур-2-от-журнала-к-товару-и-обратно)** | Из одной научной работы вырастают статья, новость, курс и товар.<br>*Стадия сегодня:* журнал и курсы работают, новости в планах |
-| **[3. Баннеры](PRODUCT_LINES.ru.md#контур-3-баннеры-и-партнёры)** | Статья советует полезную вещь, а СМИ получает долю с продажи.<br>*Стадия сегодня:* баннеры работают, доля в разработке |
-| **[4. Сны](PRODUCT_LINES.ru.md#контур-4-от-снов-к-прогнозам)** | Люди записывают сны, а система ищет совпадения с реальными событиями.<br>*Стадия сегодня:* дневник работает, прогнозы в разработке |
-| **[5. UAP](PRODUCT_LINES.ru.md#контур-5-от-исследования-uap-к-инженерам)** | Открытое изучение аномальных явлений становится обучением инженеров.<br>*Стадия сегодня:* изучение работает, курс в разработке |
-| **[6. Экономика сознания](PRODUCT_LINES.ru.md#контур-6-экономика-сознания)** | Авторы обмениваются снами, озарениями и искусством, а комиссия оплачивает науку.<br>*Стадия сегодня:* долгосрочное видение; биржа в планах |
-| **[7. Товары для сна](PRODUCT_LINES.ru.md#контур-7-шоколад-и-товары-для-сна)** | Те, кто читает о снах, покупают дневник, шоколад или дыхательный тренажёр.<br>*Стадия сегодня:* товары и магазин в разработке |
-| **[8. Гранты](PRODUCT_LINES.ru.md#контур-8-гранты-и-фонды)** | Открытая наука вызывает доверие, а доверие может принести грант.<br>*Стадия сегодня:* заявки поданы, грантов пока нет |
+<sub>Контур · Суть · стадия сегодня</sub>
+
+<a href="PRODUCT_LINES.ru.md#контур-1-кристалл-daat"><img align="left" width="64" src="assets/sections/in-daat-company-92.svg" alt=""></a> **[1. Кристалл DAAT](PRODUCT_LINES.ru.md#контур-1-кристалл-daat)**<br>Покупатель номерного кристалла учится и со временем может проверять следующие кристаллы.<br>*Стадия сегодня:* кристалл <img src="assets/sections/stage-5.ru.svg" height="24" align="absmiddle" alt="в разработке">, проверка <img src="assets/sections/stage-7.ru.svg" height="24" align="absmiddle" alt="в планах"><br clear="left">
+
+<a href="PRODUCT_LINES.ru.md#контур-2-от-журнала-к-товару-и-обратно"><img align="left" width="64" src="assets/sections/in-science-company.svg" alt=""></a> **[2. Журнал](PRODUCT_LINES.ru.md#контур-2-от-журнала-к-товару-и-обратно)**<br>Из одной научной работы вырастают статья, новость, курс и товар.<br>*Стадия сегодня:* журнал и курсы <img src="assets/sections/stage-8.ru.svg" height="24" align="absmiddle" alt="работают">, новости <img src="assets/sections/stage-7.ru.svg" height="24" align="absmiddle" alt="в планах"><br clear="left">
+
+<a href="PRODUCT_LINES.ru.md#контур-3-баннеры-и-партнёры"><img align="left" width="64" src="assets/sections/in-media-company.svg" alt=""></a> **[3. Баннеры](PRODUCT_LINES.ru.md#контур-3-баннеры-и-партнёры)**<br>Статья советует полезную вещь, а СМИ получает долю с продажи.<br>*Стадия сегодня:* баннеры <img src="assets/sections/stage-8.ru.svg" height="24" align="absmiddle" alt="работают">, доля <img src="assets/sections/stage-5.ru.svg" height="24" align="absmiddle" alt="в разработке"><br clear="left">
+
+<a href="PRODUCT_LINES.ru.md#контур-4-от-снов-к-прогнозам"><img align="left" width="64" src="assets/sections/in-moon-company.svg" alt=""></a> **[4. Сны](PRODUCT_LINES.ru.md#контур-4-от-снов-к-прогнозам)**<br>Люди записывают сны, а система ищет совпадения с реальными событиями.<br>*Стадия сегодня:* дневник <img src="assets/sections/stage-0.ru.svg" height="24" align="absmiddle" alt="работает">, прогнозы <img src="assets/sections/stage-5.ru.svg" height="24" align="absmiddle" alt="в разработке"><br clear="left">
+
+<a href="PRODUCT_LINES.ru.md#контур-5-от-исследования-uap-к-инженерам"><img align="left" width="64" src="assets/sections/in-uap-company.svg" alt=""></a> **[5. UAP](PRODUCT_LINES.ru.md#контур-5-от-исследования-uap-к-инженерам)**<br>Открытое изучение аномальных явлений становится обучением инженеров.<br>*Стадия сегодня:* изучение <img src="assets/sections/stage-0.ru.svg" height="24" align="absmiddle" alt="работает">, курс <img src="assets/sections/stage-5.ru.svg" height="24" align="absmiddle" alt="в разработке"><br clear="left">
+
+<a href="PRODUCT_LINES.ru.md#контур-6-экономика-сознания"><img align="left" width="64" src="assets/sections/in-gms-company.svg" alt=""></a> **[6. Экономика сознания](PRODUCT_LINES.ru.md#контур-6-экономика-сознания)**<br>Авторы обмениваются снами, озарениями и искусством, а комиссия оплачивает науку.<br>*Стадия сегодня:* долгосрочное видение; биржа <img src="assets/sections/stage-7.ru.svg" height="24" align="absmiddle" alt="в планах"><br clear="left">
+
+<a href="PRODUCT_LINES.ru.md#контур-7-шоколад-и-товары-для-сна"><img align="left" width="64" src="assets/sections/in-cart-company.svg" alt=""></a> **[7. Товары для сна](PRODUCT_LINES.ru.md#контур-7-шоколад-и-товары-для-сна)**<br>Те, кто читает о снах, покупают дневник, шоколад или дыхательный тренажёр.<br>*Стадия сегодня:* товары и магазин <img src="assets/sections/stage-5.ru.svg" height="24" align="absmiddle" alt="в разработке"><br clear="left">
+
+<a href="PRODUCT_LINES.ru.md#контур-8-гранты-и-фонды"><img align="left" width="64" src="assets/sections/in-coin-company.svg" alt=""></a> **[8. Гранты](PRODUCT_LINES.ru.md#контур-8-гранты-и-фонды)**<br>Открытая наука вызывает доверие, а доверие может принести грант.<br>*Стадия сегодня:* заявки поданы, грантов пока нет<br clear="left">
 
 ## Зонтик: Global Mental System
 
@@ -68,7 +77,7 @@ Arcanum12th — онлайн-школа, в которой продаются 14
 
 ## Откуда берутся идеи
 
-Исследования растут из двух корней. Первый — **сны**: пять статей, вышедших с 2023 по 2025 год. Второй — **гиперболическое поле**, собственная гипотеза ASRP, которую изучают в небольших пилотах. Рядом стоит открытое [исследование UAP](PRODUCT_UAP_STUDY.ru.md), неопознанных аномальных явлений. Действие ни одного товара не подтверждено. Как связаны исследования, статьи и курсы, показано на [странице исследований](RESEARCH_AND_IP.ru.md#от-исследования-до-товара-и-курса).
+Исследования растут из двух корней. Первый — **сны**: пять статей, вышедших с 2023 по 2025 год: [осознанные сны](https://doi.org/10.15761/JBN.1000134), [рынок снов](https://doi.org/10.55186/2413046X_2023_8_8_414), [синхронизация снов](https://doi.org/10.33140/IIMJ.02.01.06), [прогнозирование по снам](https://doi.org/10.33425/2690-8077.1119), [сеть GMS и GFS](https://doi.org/10.33140/JIBF.03.01.03). Второй — **гиперболическое поле**, собственная гипотеза ASRP, которую изучают в небольших пилотах. Рядом стоит открытое [исследование UAP](PRODUCT_UAP_STUDY.ru.md), неопознанных аномальных явлений. Действие ни одного товара не подтверждено. Как связаны исследования, статьи и курсы, показано на [странице исследований](RESEARCH_AND_IP.ru.md#от-исследования-до-товара-и-курса).
 
 ## Что на какой стадии
 
@@ -88,22 +97,42 @@ Arcanum12th — онлайн-школа, в которой продаются 14
 
 - открытая экономика, в которой у состояния сознания есть автор и ценность, а его рынок оплачивает фундаментальную науку.
 
-## Куда идти дальше
+## Выберите свой путь
 
-- **Ученику:** [школа](SCHOOL.ru.md), затем [куда может пойти выпускник](PRODUCT_LINES.ru.md#куда-может-пойти-выпускник).
-- **Покупателю:** [товары и даты запусков](GOODS_AND_CROWDFUNDING.ru.md).
-- **Автору или художнику:** [ваша роль](ROLES.ru.md#автор) и [ASRP.art](PRODUCT_ART.ru.md).
-- **Инвестору или партнёру:** [колесо денег](MONEY_WHEEL.ru.md), затем [восемь контуров](PRODUCT_LINES.ru.md).
-- **Исследователю или журналисту:** [исследования и патентные заявки](RESEARCH_AND_IP.ru.md) и [задокументированные цепочки](CHAINS.ru.md).
+<img align="left" width="64" src="assets/sections/in-education-company.svg" alt=""> **Ученику:**<br>[школа](SCHOOL.ru.md), затем [куда может пойти выпускник](PRODUCT_LINES.ru.md#куда-может-пойти-выпускник).<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-cart-company.svg" alt=""> **Покупателю:**<br>[товары и даты запусков](GOODS_AND_CROWDFUNDING.ru.md).<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-brush-company.svg" alt=""> **Автору или художнику:**<br>[ваша роль](ROLES.ru.md#автор) и [ASRP.art](PRODUCT_ART.ru.md).<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-rings-company.svg" alt=""> **Инвестору или партнёру:**<br>[колесо денег](MONEY_WHEEL.ru.md), затем [восемь контуров](PRODUCT_LINES.ru.md).<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-page-company.svg" alt=""> **Исследователю или журналисту:**<br>[исследования и патентные заявки](RESEARCH_AND_IP.ru.md) и [задокументированные цепочки](CHAINS.ru.md).<br clear="left">
 
 <!-- page-nav:start -->
-<!-- generated by tools/build_nav.py from docs/data/site_map.json; do not edit by hand -->
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+## Куда дальше
+
+Вы узнали главное о компании. Дальше: чем подтверждены эти слова. **[Факты и подтверждения →](AT_A_GLANCE.ru.md)**
+
+<a href="AT_A_GLANCE.ru.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/go-at-a-glance-mobile.ru.svg"><img src="assets/sections/go-at-a-glance.ru.svg" width="100%" alt="Факты и подтверждения"></picture></a>
+
+**Ещё за этой дверью**
+
+<img src="assets/sections/here-asrp-in-five-minutes.ru.svg" width="148" alt="ASRP за пять минут (вы здесь)"> <a href="AT_A_GLANCE.ru.md"><img src="assets/sections/mini-at-a-glance.ru.svg" width="148" alt="Факты и подтверждения"></a> <a href="STATUS_TODAY.ru.md"><img src="assets/sections/mini-status-today.ru.svg" width="148" alt="Что построено сегодня"></a> <a href="HOW_PROJECTS_CONNECT.ru.md"><img src="assets/sections/mini-how-projects-connect.ru.svg" width="148" alt="Как связаны проекты"></a> <a href="ECOSYSTEM.ru.md"><img src="assets/sections/mini-ecosystem.ru.svg" width="148" alt="Экосистема подробно"></a> <a href="ROADMAP.ru.md"><img src="assets/sections/mini-roadmap.ru.svg" width="148" alt="Дорожная карта"></a> <a href="TEAM.ru.md"><img src="assets/sections/mini-team.ru.svg" width="148" alt="Команда"></a> <a href="LEGAL_ENTITIES.ru.md"><img src="assets/sections/mini-legal-entities.ru.svg" width="148" alt="Юридические лица"></a> <a href="HISTORY_2026Q2.ru.md"><img src="assets/sections/mini-history-2026q2.ru.svg" width="148" alt="2 квартал 2026"></a>
+
+**ASRP за пять минут** · [Факты и подтверждения](AT_A_GLANCE.ru.md) · [Что построено сегодня](STATUS_TODAY.ru.md) · [Как связаны проекты](HOW_PROJECTS_CONNECT.ru.md) · [Экосистема подробно](ECOSYSTEM.ru.md) · [Дорожная карта](ROADMAP.ru.md) · [Команда](TEAM.ru.md) · [Юридические лица](LEGAL_ENTITIES.ru.md) · [2 квартал 2026](HISTORY_2026Q2.ru.md)
+
+**Вернуться к двери:** [Компания](sections/COMPANY.ru.md)
+
+<a href="sections/COMPANY.ru.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/gate-company-mobile.ru.svg"><img src="assets/sections/gate-company.ru.svg" width="100%" alt="Компания"></picture></a>
+
+**Все десять дверей:** [Компания](sections/COMPANY.ru.md) · [Исследования и патенты](sections/RESEARCH.ru.md) · [Медиа](sections/MEDIA_AND_JOURNAL.ru.md) · [Школа](sections/SCHOOL.ru.md) · [Экономика сознания](sections/GMS_AND_GFS.ru.md) · [Искусство, приборы, вещи](sections/ART_AND_GOODS.ru.md) · [Как мы зарабатываем](sections/HOW_ASRP_EARNS.ru.md) · [Партнёрам и меценатам](sections/PARTNERS_AND_PATRONS.ru.md) · [Технологии и ИИ](sections/TECHNOLOGY_AND_AI.ru.md) · [Память и хабы](sections/REPOSITORIES.ru.md)
+
+[Главная страница](../README.ru.md) · [Все страницы](README.ru.md)
 
 ---
-
-[Компания](sections/COMPANY.ru.md) · [Коротко и с подтверждениями →](AT_A_GLANCE.ru.md)
-
-[↑ Главная](../README.ru.md) · [Все страницы](README.ru.md)
 
 **Последнее обновление:** 2026-12-30 · [↑ Наверх](#экосистема-asrp--asrp-за-пять-минут) · [EN](ASRP_IN_FIVE_MINUTES.md) · [RU](ASRP_IN_FIVE_MINUTES.ru.md)
 

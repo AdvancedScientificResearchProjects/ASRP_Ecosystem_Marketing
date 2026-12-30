@@ -46,7 +46,7 @@ def _canon(d):
 
 
 QUARTER_RES = (re.compile(r"\b(\d{4})Q([1-4])\b"), re.compile(r"\bQ([1-4])\b"),
-               re.compile(r"\b(IV|I{1,3}|[1-4])\s*кв\b\.?"))
+               re.compile(r"\b(IV|I{1,3}|[1-4])\s*кв(?:артал\w*|\b\.?)"))
 ROMAN = {"I": 1, "II": 2, "III": 3, "IV": 4}
 NUM = re.compile(r"\d{1,3}(?:[ ,]\d{3}(?!\d))+(?:[.,]\d+)?|\d+(?:[.,]\d+)*")
 

@@ -1,0 +1,791 @@
+{
+ "about": "Pages behind the ten doors, in reading order. Read by tools/build_doors.py. facts and strip items: icon, stage, [word, line, phrase of the page the fact rests on]. next: a page, or door:<id>.",
+ "doors": {
+  "company": {
+   "ASRP_IN_FIVE_MINUTES": {
+    "icon": "~clock",
+    "scene": "tea",
+    "stage": null,
+    "next": "AT_A_GLANCE",
+    "ru": {
+     "head": ["Вся ASRP", "за одну чашку чая."],
+     "sub": "Наука, школа, сны, деньги",
+     "desc": "Чашка чая, над ней — четыре знака: колба исследований, шапка выпускника, луна снов и монета. Обо всём этом — на странице.",
+     "reason": "Вы узнали главное о компании. Дальше: чем подтверждены эти слова."
+    },
+    "en": {
+     "head": ["All of ASRP", "over one cup of tea."],
+     "sub": "Science, school, dreams, money",
+     "desc": "A cup of tea with four signs above it: a flask for research, a graduate's cap, a moon for dreams and a coin. This page is about them.",
+     "reason": "You know the essentials now. Next: what backs these words."
+    },
+    "facts": [
+     {
+      "icon": "flask",
+      "stage": null,
+      "ru": ["Исследования", "в центре всего", "Всё начинается с собственных исследований ASRP"],
+      "en": ["Research", "is the centre", "Everything starts with ASRP's own studies"]
+     },
+     {
+      "icon": "cap",
+      "stage": "works",
+      "ru": ["14 курсов", "в школе Arcanum12th", "продаются 14 курсов"],
+      "en": ["14 courses", "at the Arcanum12th school", "14 courses on sale"]
+     },
+     {
+      "icon": "moon",
+      "stage": "works",
+      "ru": ["Дневник снов", "в боте школы", "Дневник снов в боте школы работает"],
+      "en": ["Dream diary", "in the school's bot", "The dream diary in the school's bot is running"]
+     },
+     {
+      "icon": "graph",
+      "stage": null,
+      "ru": ["8 контуров", "описал Денис Банченко", "их описал Денис Банченко"],
+      "en": ["8 contours", "by Denis Banchenko", "designed by Denis Banchenko"]
+     }
+    ]
+   },
+   "AT_A_GLANCE": {
+    "icon": "~eye",
+    "scene": "proof",
+    "stage": null,
+    "next": "STATUS_TODAY",
+    "ru": {
+     "head": ["Верить на слово", "не нужно."],
+     "sub": "Чем подтверждено каждое слово",
+     "desc": "Три листа с утверждениями: проверено, заявлено со ссылкой, не проверено.",
+     "reason": "Вы увидели, чем подтверждены слова. Дальше: что из этого уже построено."
+    },
+    "en": {
+     "head": ["You need not take", "our word for it."],
+     "sub": "What backs each statement",
+     "desc": "Three sheets with statements: verified, stated with a link, not verified.",
+     "reason": "You have seen what backs the words. Next: how much of it is already built."
+    },
+    "facts": [
+     {
+      "icon": "flask",
+      "stage": null,
+      "ru": ["14 исследований", "5 открытых репозиториев", "14 исследований в 8 семействах, у 5 из них публичный"],
+      "en": ["14 studies", "5 public repositories", "14 studies in 8 families, 5 of them with a public repository"]
+     },
+     {
+      "icon": "page",
+      "stage": null,
+      "ru": ["11 публикаций", "и отчётов", "11 публикаций и отчётов"],
+      "en": ["11 publications", "and reports", "lists 11 publications and reports in all"]
+     },
+     {
+      "icon": "seal",
+      "stage": null,
+      "ru": ["7 заявок", "в 6 семействах", "Есть 7 заявок в 6 семействах, ни одна не выдана"],
+      "en": ["7 applications", "in 6 families", "The 7 applications in 6 families: none granted"]
+     },
+     {
+      "icon": "globe",
+      "stage": null,
+      "ru": ["4 сервиса", "в сети, 2 кв. 2026", "4 публичных сервиса в сети"],
+      "en": ["4 services", "online, Q2 2026", "4 public services online"]
+     }
+    ]
+   },
+   "STATUS_TODAY": {
+    "icon": "~check",
+    "scene": "street",
+    "stage": null,
+    "next": "HOW_PROJECTS_CONNECT",
+    "ru": {
+     "head": ["Что уже стоит,", "а что на бумаге."],
+     "sub": "Четыре слова о готовности",
+     "desc": "Улица из четырёх домов: в первом горит свет, второй готов, но в окнах темно, третий под краном, вместо четвёртого пока участок с флажком.",
+     "reason": "Вы увидели, что построено. Дальше: как эти части помогают друг другу."
+    },
+    "en": {
+     "head": ["What already stands,", "what is on paper."],
+     "sub": "Four words for readiness",
+     "desc": "A street of four houses: the first has its lights on, the second is ready but dark, the third is under a crane, the fourth is still a plot with a flag.",
+     "reason": "You have seen what is built. Next: how these parts help one another."
+    },
+    "facts": [
+     {
+      "icon": "check",
+      "stage": "works",
+      "ru": ["Работает", "действует сейчас", "механизм действует сейчас"],
+      "en": ["Running", "works now", "the mechanism works now"]
+     },
+     {
+      "icon": "box",
+      "stage": "built",
+      "ru": ["Построено", "сделано в коде", "сделано в коде и включается решением владельца"],
+      "en": ["Built", "done in code", "done in code and switched on by the owner's decision"]
+     },
+     {
+      "icon": "wrench",
+      "stage": "dev",
+      "ru": ["В разработке", "делается", "«в разработке» — делается"],
+      "en": ["In development", "being made", "that it is being made"]
+     },
+     {
+      "icon": "flag",
+      "stage": "plan",
+      "ru": ["План", "решение принято", "решение принято, но сборка ещё не начата"],
+      "en": ["Planned", "decided on", "decided on but not being built yet"]
+     }
+    ]
+   },
+   "HOW_PROJECTS_CONNECT": {
+    "icon": "~link",
+    "scene": "metro",
+    "stage": null,
+    "next": "ECOSYSTEM",
+    "ru": {
+     "head": ["Как один проект", "помогает другому."],
+     "sub": "92 связи, 20 есть сегодня",
+     "desc": "Схема метро. Исследования — в центре, сплошные линии ведут к школе, журналу и дневнику снов. Точечные линии в планах или строятся.",
+     "reason": "Вы увидели связи между проектами. Дальше: каждый проект по отдельности."
+    },
+    "en": {
+     "head": ["How one project", "helps another."],
+     "sub": "92 links, 20 exist today",
+     "desc": "A metro map. Research is in the centre, solid lines lead to the school, the journal and the dream diary. Dotted lines are planned or being built.",
+     "reason": "You have seen the links between the projects. Next: each project on its own."
+    },
+    "facts": [
+     {
+      "icon": "cap",
+      "stage": "works",
+      "ru": ["Исследования", "становятся курсами", "исследования становятся курсами"],
+      "en": ["Studies", "become courses", "studies become courses"]
+     },
+     {
+      "icon": "page",
+      "stage": "works",
+      "ru": ["Исследования", "публикует журнал", "их публикуют"],
+      "en": ["Studies", "are published", "studies are published"]
+     },
+     {
+      "icon": "moon",
+      "stage": "works",
+      "ru": ["Бот школы", "ведёт дневник снов", "а бот школы ведёт дневник снов"],
+      "en": ["The school's bot", "keeps a dream diary", "the school's bot keeps a dream diary"]
+     },
+     {
+      "icon": "map",
+      "stage": null,
+      "ru": ["72 связи", "в планах или строятся", "ещё 72 в планах или строятся"],
+      "en": ["72 links", "planned or being built", "92 links"]
+     }
+    ]
+   },
+   "ECOSYSTEM": {
+    "icon": "~graph",
+    "scene": "tree",
+    "stage": null,
+    "next": "ROADMAP",
+    "ru": {
+     "head": ["Дерево проектов,", "корни в науке."],
+     "sub": "Карта и стадия каждой ветви",
+     "desc": "Дерево: корни — это исследования, на ветвях — школа, медиа, искусство, программы, сны и товары.",
+     "reason": "Вы увидели все ветви. Дальше: в каком порядке они должны расти."
+    },
+    "en": {
+     "head": ["A tree of projects", "rooted in science."],
+     "sub": "The map and stage of each branch",
+     "desc": "A tree. The roots are studies; the branches are the school, media, art, software, dreams and goods.",
+     "reason": "You have seen every branch. Next: the order in which they are meant to grow."
+    },
+    "facts": [
+     {
+      "icon": "key",
+      "stage": null,
+      "ru": ["Один аккаунт", "зовётся ASRP ID", "Аккаунт называется ASRP ID"],
+      "en": ["One account", "called ASRP ID", "ASRP ID"]
+     },
+     {
+      "icon": "graph",
+      "stage": "plan",
+      "ru": ["Сеть GMS", "сны, прогнозы, права", "GMS — это вся сеть, которую строит ASRP"],
+      "en": ["The GMS network", "dreams, forecasts, rights", "GMS is the whole network that ASRP is building"]
+     },
+     {
+      "icon": "seal",
+      "stage": null,
+      "ru": ["7 заявок", "в 6 семействах", "7 патентных заявок в 6 семействах"],
+      "en": ["7 applications", "in 6 families", "7 patent applications in 6 families"]
+     },
+     {
+      "icon": "flask",
+      "stage": null,
+      "ru": ["14 исследований", "в 8 семействах", "14 исследований в 8 семействах"],
+      "en": ["14 studies", "in 8 families", "14 studies in 8 families"]
+     }
+    ]
+   },
+   "ROADMAP": {
+    "icon": "~map",
+    "scene": "trail",
+    "stage": null,
+    "next": "TEAM",
+    "ru": {
+     "head": ["Пять привалов", "на пути к вершине."],
+     "sub": "План 2 квартала 2026",
+     "desc": "Горная тропа с пятью флажками. У первого уже стоит палатка, остальные четыре обведены пунктиром.",
+     "reason": "Вы увидели, куда идёт компания. Дальше: кто её ведёт."
+    },
+    "en": {
+     "head": ["Five camps", "on the way up."],
+     "sub": "The plan of Q2 2026",
+     "desc": "A mountain trail with five flags. A tent already stands at the first one, the other four are dotted.",
+     "reason": "You have seen where the company is going. Next: who leads it."
+    },
+    "facts": [
+     {
+      "icon": "flag",
+      "stage": null,
+      "ru": ["5 этапов", "от науки к фарме", "от научного доказательства к фарме"],
+      "en": ["5 phases", "from science to pharma", "from research proof-of-concept to pharma"]
+     },
+     {
+      "icon": "cap",
+      "stage": "works",
+      "ru": ["14 курсов", "уже в продаже", "14 курсов в продаже"],
+      "en": ["14 courses", "already on sale", "14 courses on sale"]
+     },
+     {
+      "icon": "star",
+      "stage": "dev",
+      "ru": ["Кристалл DAAT", "запуск 12 января 2027", "кристалл DAAT 12 января 2027"],
+      "en": ["DAAT crystal", "launch 12 January 2027", "12 January 2027"]
+     },
+     {
+      "icon": "wave",
+      "stage": "dev",
+      "ru": ["Inspira-X", "запуск 13 апреля 2027", "Inspira-X 13 апреля 2027"],
+      "en": ["Inspira-X", "launch 13 April 2027", "13 April 2027"]
+     }
+    ],
+    "strip": {
+     "ru": "Пять этапов плана 2 квартала 2026",
+     "en": "Five phases of the Q2 2026 plan",
+     "items": [
+      [
+       "flask",
+       null,
+       ["0–3 месяца", "проверка эффекта"],
+       ["0–3 months", "test the effect"]
+      ],
+      [
+       "coin",
+       null,
+       ["3–9 месяцев", "цель: выручка"],
+       ["3–9 months", "target: revenue"]
+      ],
+      [
+       "plate",
+       null,
+       ["6–18 месяцев", "питание, MVP"],
+       ["6–18 months", "nutrition MVP"]
+      ],
+      [
+       "bulb",
+       null,
+       ["12–24 месяца", "нейросистемы"],
+       ["12–24 months", "neurosystems"]
+      ],
+      [
+       "heart",
+       null,
+       ["2+ года", "фарма, клиника"],
+       ["2+ years", "pharma, clinics"]
+      ]
+     ]
+    }
+   },
+   "TEAM": {
+    "icon": "~person",
+    "scene": "desks",
+    "stage": null,
+    "next": "LEGAL_ENTITIES",
+    "ru": {
+     "head": ["Кто за что", "отвечает."],
+     "sub": "Стратегия, протоколы, техника",
+     "desc": "Три рабочих места: карта маршрута, колба с ростком, ноутбук с кодом. Это знаки работы, а не портреты.",
+     "reason": "Вы узнали, кто за что отвечает. Дальше: через какие юридические лица работает ASRP."
+    },
+    "en": {
+     "head": ["Who is responsible", "for what."],
+     "sub": "Strategy, protocols, technology",
+     "desc": "Three desks: a route map, a flask with a sprout, a laptop with code. These are signs of the work, not portraits.",
+     "reason": "You know who is responsible for what. Next: the legal entities ASRP works through."
+    },
+    "facts": [
+     {
+      "icon": "bulb",
+      "stage": null,
+      "ru": ["Денис Банченко", "основатель, CEO", "Денис Банченко (основатель и генеральный директор (CEO))"],
+      "en": ["Denis Banchenko", "Founder & CEO", "Denis Banchenko (Founder & CEO)"]
+     },
+     {
+      "icon": "flask",
+      "stage": null,
+      "ru": ["Валерия Овсянникова", "основатель, CBE", "**Основатель, CBE**<br>Валерия Овсянникова"],
+      "en": ["Valeria Ovseannicova", "Founder, CBE", "**Founder, CBE**<br>Valeria Ovseannicova"]
+     },
+     {
+      "icon": "code",
+      "stage": null,
+      "ru": ["Михаил Капустин", "сооснователь, CTO", "**CTO, сооснователь**<br>Михаил Капустин"],
+      "en": ["Mykhailo Kapustin", "Co-Founder, CTO", "**CTO, Co-Founder**<br>Mykhailo Kapustin"]
+     }
+    ]
+   },
+   "LEGAL_ENTITIES": {
+    "icon": "~seal",
+    "scene": "lands",
+    "stage": null,
+    "next": "HISTORY_2026Q2",
+    "ru": {
+     "head": ["Две компании,", "две страны."],
+     "sub": "США с 2017, Казахстан с 2024",
+     "desc": "Слева — пальма Флориды, справа — юрта в казахской степи. Между ними — регистрационные листы двух компаний.",
+     "reason": "Вы узнали, через какие компании работает ASRP. Дальше: как всё выглядело полгода назад."
+    },
+    "en": {
+     "head": ["Two companies,", "two countries."],
+     "sub": "USA since 2017, Kazakhstan since 2024",
+     "desc": "A Florida palm on the left, a yurt in the Kazakh steppe on the right. Between them, the registration papers of the two companies.",
+     "reason": "You know the companies ASRP works through. Next: how everything looked half a year ago."
+    },
+    "facts": [
+     {
+      "icon": "doc2",
+      "stage": null,
+      "ru": ["ASRP LLC", "Флорида, с 2017 года", "**ASRP LLC** (Флорида, с 2017)"],
+      "en": ["ASRP LLC", "Florida, since 2017", "**ASRP LLC** (Florida, active since 2017)"]
+     },
+     {
+      "icon": "doc2",
+      "stage": null,
+      "ru": ["ТОО ПНИР", "Байконур, с 2024 года", "**ТОО ПНИР** в Казахстане (Байконур, 2024)"],
+      "en": ["ТОО ПНИР", "Baikonur, since 2024", "27 January 2024"]
+     },
+     {
+      "icon": "seal",
+      "stage": null,
+      "ru": ["7 заявок", "поданы изобретателями", "поданы самими изобретателями"],
+      "en": ["7 applications", "filed by the inventors", "7 applications in 6 families"]
+     },
+     {
+      "icon": "page",
+      "stage": null,
+      "ru": ["Годовые отчёты", "поданы за 2024–2026", "2024 (подан 10 июня 2025) · 2025 (подан 10 июня 2025) · 2026 (подан 28 февраля 2026)"],
+      "en": ["Annual reports", "filed for 2024–2026", "2024 (filed 10 Jun 2025) · 2025 (filed 10 Jun 2025) · 2026 (filed 28 Feb 2026)"]
+     }
+    ]
+   },
+   "HISTORY_2026Q2": {
+    "icon": "~shelf",
+    "scene": "album",
+    "stage": null,
+    "next": "door:research",
+    "ru": {
+     "head": ["Как всё выглядело", "полгода назад."],
+     "sub": "Девять рисунков 2 квартала 2026",
+     "desc": "Старые снимки на верёвке с подписью «2 квартал 2026». Под каждым рисунком страницы сказано, что изменилось с тех пор.",
+     "reason": "Вы прошли все страницы о компании. Дальше: какие вопросы она исследует."
+    },
+    "en": {
+     "head": ["How it all looked", "half a year ago."],
+     "sub": "Nine figures of Q2 2026",
+     "desc": "Old snapshots on a line, marked Q2 2026. Under each figure the page says what has changed since.",
+     "reason": "You have read every page about the company. Next: the questions it studies."
+    },
+    "facts": [
+     {
+      "icon": "chart",
+      "stage": null,
+      "ru": ["9 рисунков", "без изменений", "Здесь без изменений хранятся девять рисунков"],
+      "en": ["9 figures", "kept unchanged", "It keeps the nine figures"]
+     },
+     {
+      "icon": "clock",
+      "stage": null,
+      "ru": ["2 квартал 2026", "запись того времени", "запись, а не текущее состояние"],
+      "en": ["Q2 2026", "a record of that time", "a record, not the current state"]
+     },
+     {
+      "icon": "link",
+      "stage": null,
+      "ru": ["Что теперь", "ссылка у рисунка", "по ссылкам под каждым рисунком"],
+      "en": ["What is true now", "linked at each figure", "under each figure"]
+     }
+    ]
+   }
+  },
+  "gms": {
+   "PRODUCT_GMS": {
+    "icon": "gms",
+    "scene": "catalogue",
+    "stage": "plan",
+    "next": "PRODUCT_GFS",
+    "ru": {
+     "head": ["Картотека снов", "со всего мира."],
+     "sub": "Такой задумана сеть GMS",
+     "desc": "Каталожный шкаф снов: из открытого ящика выплывает кит с карточкой автора. Так задумана сеть GMS.",
+     "reason": "Вы узнали, как задумана сеть. Дальше: как её часть, GFS, должна сравнивать сны с событиями."
+    },
+    "en": {
+     "head": ["A card index of", "the world's dreams."],
+     "sub": "This is how GMS is designed",
+     "desc": "A cabinet of dreams: a whale swims out of an open drawer with its author's card. This is how the GMS network is designed.",
+     "reason": "You have seen how the network is designed. Next: how its part, GFS, is meant to compare dreams with events."
+    },
+    "facts": [
+     {
+      "icon": "pencil",
+      "stage": "works",
+      "ru": ["Дневник снов", "вход в сеть", "дневник: работает"],
+      "en": ["Dream diary", "the way in", "diary: running"]
+     },
+     {
+      "icon": "graph",
+      "stage": "plan",
+      "ru": ["Сама сеть", "база и права", "Global Mental System как сеть в планах"],
+      "en": ["The network", "database and rights", "The Global Mental System is planned as a network"]
+     },
+     {
+      "icon": "key",
+      "stage": "plan",
+      "ru": ["Решает автор", "оставить или передать", "Автор оставляет запись себе, продаёт целиком или даёт лицензию"],
+      "en": ["The author decides", "to keep or pass on", "The author keeps the record, sells it in full or gives a licence"]
+     },
+     {
+      "icon": "page",
+      "stage": null,
+      "ru": ["Пять статей", "с 2023 по 2025 год", "Пять статей ведут идею от дневника снов к сети"],
+      "en": ["Five papers", "from 2023 to 2025", "Five papers take the idea from a dream diary to a network"]
+     }
+    ],
+    "strip": {
+     "ru": "Пять статей по порядку",
+     "en": "Five papers in order",
+     "items": [
+      [
+       "eye",
+       null,
+       ["2023", "осознанные сны"],
+       ["2023", "lucid dreams"]
+      ],
+      [
+       "coin",
+       null,
+       ["Август 2023", "рынок снов"],
+       ["August 2023", "a dream market"]
+      ],
+      [
+       "rings",
+       null,
+       ["Январь 2024", "синхронизация"],
+       ["January 2024", "synchronisation"]
+      ],
+      [
+       "chart",
+       null,
+       ["Июль 2024", "прогноз по снам"],
+       ["July 2024", "forecasting"]
+      ],
+      [
+       "graph",
+       null,
+       ["Январь 2025", "GMS и GFS"],
+       ["January 2025", "GMS and GFS"]
+      ]
+     ]
+    }
+   },
+   "PRODUCT_GFS": {
+    "icon": "gfs",
+    "scene": "markers",
+    "stage": "dev",
+    "next": "PRODUCT_EXCHANGE",
+    "ru": {
+     "head": ["Сон рядом", "с утренней газетой."],
+     "sub": "Что GFS должна сравнивать",
+     "desc": "Запись сна и газета. Одинаковые маркеры соединены пунктиром, один остался без пары, между листами — знак вопроса.",
+     "reason": "Вы узнали, как сон сравнивают с новостями. Дальше: где автор сможет предложить свою запись."
+    },
+    "en": {
+     "head": ["A dream beside", "the morning paper."],
+     "sub": "What GFS is meant to compare",
+     "desc": "A dream record and a newspaper. Matching markers are joined by dots, one has no pair, a question mark hangs between the sheets.",
+     "reason": "You have seen how a dream is set beside the news. Next: where an author could offer a record."
+    },
+    "facts": [
+     {
+      "icon": "pencil",
+      "stage": "works",
+      "ru": ["Дневник снов", "в боте школы", "человек записывает сон в дневник в боте школы"],
+      "en": ["Dream diary", "in the school's bot", "the person writes the dream into the diary in the school bot"]
+     },
+     {
+      "icon": "key",
+      "stage": "built",
+      "ru": ["API-ключи", "тарифы и подписки", "API-ключи: построено"],
+      "en": ["API keys", "plans, subscriptions", "API keys: built"]
+     },
+     {
+      "icon": "chart",
+      "stage": "dev",
+      "ru": ["Прогнозы", "для компаний и людей", "которые смогут купить компании, государства и люди"],
+      "en": ["Forecasts", "for firms and people", "forecasts that companies, states and people can buy"]
+     },
+     {
+      "icon": "graph",
+      "stage": "dev",
+      "ru": ["Модель маркеров", "места, люди, предметы", "маркеры: места, людей, предметы, компании"],
+      "en": ["Marker model", "places, people, objects", "an algorithm takes markers out of each text: places, people, objects, companies"]
+     }
+    ]
+   },
+   "PRODUCT_EXCHANGE": {
+    "icon": "exchange",
+    "scene": "stall",
+    "stage": "plan",
+    "next": "PRODUCT_KAPUSTA",
+    "ru": {
+     "head": ["Прилавок", "для озарений."],
+     "sub": "Будущая площадка сети GMS",
+     "desc": "Пунктирный прилавок, на нём — банки: сон, озарение, картина, идея. Пунктир означает, что биржа в планах.",
+     "reason": "Вы узнали, что должно продаваться на бирже. Дальше: чем сеть благодарит автора."
+    },
+    "en": {
+     "head": ["A market stall", "for insights."],
+     "sub": "The planned marketplace of GMS",
+     "desc": "A dotted stall with jars on it: a dream, an insight, a painting, an idea. Dotted lines mean the exchange is planned.",
+     "reason": "You have seen what the exchange is meant to list. Next: how the network thanks an author."
+    },
+    "facts": [
+     {
+      "icon": "person",
+      "stage": "plan",
+      "ru": ["Автор", "оставить или продать", "автор решает: оставить себе, продать или дать лицензию"],
+      "en": ["The author", "keep, sell or license", "the author decides: keep it, sell it or license it"]
+     },
+     {
+      "icon": "cart",
+      "stage": "plan",
+      "ru": ["Покупатель", "ищет идею или образ", "люди, которым нужна идея или образ"],
+      "en": ["The buyer", "needs an idea or image", "people looking for an idea or an image"]
+     },
+     {
+      "icon": "box",
+      "stage": "plan",
+      "ru": ["Каталог", "сны, прогнозы, искусство", "сны, прогнозы, искусство и другие работы"],
+      "en": ["The catalogue", "dreams, forecasts, art", "Authors would offer dreams, forecasts, art and other works"]
+     },
+     {
+      "icon": "page",
+      "stage": null,
+      "ru": ["Две статьи", "описывают замысел", "Две опубликованные статьи"],
+      "en": ["Two papers", "describe the design", "Two published papers"]
+     }
+    ]
+   },
+   "PRODUCT_KAPUSTA": {
+    "icon": "kapusta",
+    "scene": "garden",
+    "stage": "built",
+    "next": "PRODUCT_DRIFT",
+    "ru": {
+     "head": ["Грядка,", "где растёт «Капуста»."],
+     "sub": "Внутренний баланс экосистемы",
+     "desc": "Первый росток уже поливают: это баланс в боте. Два кочана рядом обведены пунктиром: это будущие слои.",
+     "reason": "Вы узнали, как благодарят одного человека. Дальше: что могут делать сны целой команды."
+    },
+    "en": {
+     "head": ["A garden bed", "for Kapusta."],
+     "sub": "The ecosystem's internal balance",
+     "desc": "The first sprout is already being watered: it is the balance in the bot. Two cabbages beside it are dotted: layers still to come.",
+     "reason": "You have seen how one person is thanked. Next: what the dreams of a whole team could do."
+    },
+    "facts": [
+     {
+      "icon": "coin",
+      "stage": "built",
+      "ru": ["Баланс", "за активность в боте", "«Капуста» за активность в боте"],
+      "en": ["Balance", "for activity in the bot", "Kapusta for activity in the bot"]
+     },
+     {
+      "icon": "check",
+      "stage": "dev",
+      "ru": ["Оплата подписок", "тем же балансом", "Тем же балансом платят за подписку"],
+      "en": ["Subscriptions", "paid from the balance", "The same balance is used for a subscription"]
+     },
+     {
+      "icon": "medal",
+      "stage": "plan",
+      "ru": ["Награда", "автору за вклад", "Автор получает «Капусту» за вклад"],
+      "en": ["Reward", "for a contribution", "An author gets Kapusta for a contribution"]
+     },
+     {
+      "icon": "chart",
+      "stage": "plan",
+      "ru": ["Рейтинг", "за точный вклад", "Точный вклад повышает статус человека"],
+      "en": ["Rating", "for accuracy", "Accurate contributions raise a person's status"]
+     }
+    ]
+   },
+   "PRODUCT_DRIFT": {
+    "icon": "drift",
+    "scene": "boat",
+    "stage": "plan",
+    "next": "PRODUCT_DANCE",
+    "ru": {
+     "head": ["Команда гребёт", "в одном ритме."],
+     "sub": "ASRP.drift, она же PlayOne",
+     "desc": "Лодка с четырьмя гребцами, над ней — четыре волны одного ритма. Платформа задумана, чтобы команды учились действовать слаженно.",
+     "reason": "Вы узнали, как команда должна учиться общему ритму. Дальше: как можно записать само движение."
+    },
+    "en": {
+     "head": ["A crew rowing", "in one rhythm."],
+     "sub": "ASRP.drift, also called PlayOne",
+     "desc": "A boat with four rowers and four waves of one rhythm above it. The platform is meant to help teams learn to act in step.",
+     "reason": "You have seen how a team is meant to learn one rhythm. Next: how a movement itself can be written down."
+    },
+    "facts": [
+     {
+      "icon": "drop",
+      "stage": "plan",
+      "ru": ["1. Стресс", "снять напряжение", "учится снимать напряжение перед работой"],
+      "en": ["1. Stress", "calm down before work", "learns to calm down before the work"]
+     },
+     {
+      "icon": "moon",
+      "stage": "plan",
+      "ru": ["2. Общие сны", "дневники на одну тему", "ведёт дневники снов на общие темы"],
+      "en": ["2. Shared dreams", "diaries on one theme", "keeps dream diaries on shared themes"]
+     },
+     {
+      "icon": "chart",
+      "stage": "plan",
+      "ru": ["3. Прогноз", "ИИ читает сигналы", "модель ИИ читает сигналы команды"],
+      "en": ["3. Forecast", "AI reads the signals", "an AI model reads the signals of the team"]
+     },
+     {
+      "icon": "page",
+      "stage": null,
+      "ru": ["366 снов", "в статье 2024 года", "8 человек, 366 снов"],
+      "en": ["366 dreams", "in the 2024 paper", "8 people, 366 dreams"]
+     }
+    ]
+   },
+   "PRODUCT_DANCE": {
+    "icon": "dance",
+    "scene": "spin",
+    "stage": "plan",
+    "next": "PRODUCT_BODY_FOOD",
+    "ru": {
+     "head": ["Танец, который", "можно записать."],
+     "sub": "Движение под именем автора",
+     "desc": "Кружащийся дервиш в белой юбке, рядом — нотный стан. Проект задуман, чтобы записывать такие движения.",
+     "reason": "Вы узнали, как можно записать движение. Дальше: что в этой экономике связано с едой."
+    },
+    "en": {
+     "head": ["A dance that can", "be written down."],
+     "sub": "A movement under its author's name",
+     "desc": "A whirling dervish in a white skirt beside a musical staff. The project is meant to record movements like this one.",
+     "reason": "You have seen how a movement can be written down. Next: where food comes into this economy."
+    },
+    "facts": [
+     {
+      "icon": "star",
+      "stage": null,
+      "ru": ["Три традиции", "толтеки, Гурджиев, дервиши", "пасах толтеков, движениях Гурджиева, танцах дервишей"],
+      "en": ["Three traditions", "Toltec, Gurdjieff, dervish", "Toltec passes, Gurdjieff movements, dervish dances"]
+     },
+     {
+      "icon": "person",
+      "stage": "plan",
+      "ru": ["Танцоры", "запись под своим именем", "чтобы движение было записано с их именем"],
+      "en": ["Dancers", "a record in their name", "who want their movement recorded with their name on it"]
+     },
+     {
+      "icon": "key",
+      "stage": "plan",
+      "ru": ["Студии", "лицензия на протокол", "получить лицензию на проверенный протокол"],
+      "en": ["Studios", "a licence for a protocol", "could license a checked protocol"]
+     }
+    ],
+    "strip": {
+     "ru": "Четыре шага, все в планах",
+     "en": "Four steps, all planned",
+     "items": [
+      [
+       "pencil",
+       "plan",
+       ["1. Запись", "человек и движение"],
+       ["1. Record", "a person, a movement"]
+      ],
+      [
+       "wave",
+       "plan",
+       ["2. Повтор", "танцоры и датчики"],
+       ["2. Repeat", "dancers and sensors"]
+      ],
+      [
+       "cap",
+       "plan",
+       ["3. Сертификат", "выдаёт школа"],
+       ["3. Certificate", "from the school"]
+      ],
+      [
+       "key",
+       "plan",
+       ["4. Лицензия", "даёт автор"],
+       ["4. Licence", "from the author"]
+      ]
+     ]
+    }
+   },
+   "PRODUCT_BODY_FOOD": {
+    "icon": "bfs",
+    "scene": "plate",
+    "stage": "plan",
+    "next": "door:art",
+    "ru": {
+     "head": ["Еда, подобранная", "под одного человека."],
+     "sub": "Идея персонального питания",
+     "desc": "Тарелка, на которой вместо еды лежит спираль ДНК. По замыслу выбирать еду помогали бы генетические данные.",
+     "reason": "Вы прошли все страницы этой двери. Дальше: вещи, которые вырастают из таких идей."
+    },
+    "en": {
+     "head": ["Food chosen", "for one person."],
+     "sub": "An idea for personal nutrition",
+     "desc": "A plate with a DNA spiral on it instead of food. The idea is that genetic data would help to choose what to eat.",
+     "reason": "You have read every page behind this door. Next: the objects that grow out of such ideas."
+    },
+    "facts": [
+     {
+      "icon": "seal",
+      "stage": null,
+      "ru": ["Авторское право", "США, 2018 год", "зарегистрированное в 2018 году"],
+      "en": ["US copyright", "registered in 2018", "registered in 2018"]
+     },
+     {
+      "icon": "cap",
+      "stage": null,
+      "ru": ["Два курса", "с этим именем", "Имя стоит в названиях двух работающих курсов"],
+      "en": ["Two courses", "carry the name", "The name stands in the titles of two running courses"]
+     },
+     {
+      "icon": "person",
+      "stage": "plan",
+      "ru": ["Личный план", "по генетическим данным", "выбирать еду помогали бы генетические данные человека"],
+      "en": ["A personal plan", "from genetic data", "a person's genetic data would help to choose their food"]
+     }
+    ]
+   }
+  }
+ }
+}

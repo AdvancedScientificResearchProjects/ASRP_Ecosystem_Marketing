@@ -1,23 +1,25 @@
 **English | [Русский](ROADMAP.ru.md)**
 
-[ASRP ecosystem](../README.md) → [Company](sections/COMPANY.md) → **Roadmap**
-
-<!-- section-nav:start -->
-In this section: [ASRP in five minutes](ASRP_IN_FIVE_MINUTES.md) · [Facts and proof](AT_A_GLANCE.md) · [How projects connect](HOW_PROJECTS_CONNECT.md) · [Team](TEAM.md) · [Legal entities](LEGAL_ENTITIES.md) · [What is built today](STATUS_TODAY.md) · **Roadmap** · [Ecosystem in detail](ECOSYSTEM.md) · [Q2 2026](HISTORY_2026Q2.md)
-
-<!-- section-nav:end -->
-
-<div align="center">
+[ASRP ecosystem](../README.md) → [Company](sections/COMPANY.md) → **Product and R&D Rollout**
 
 # ASRP Ecosystem — Product and R&D Rollout
 
-</div>
+<!-- section-nav:start -->
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-roadmap-mobile.en.svg"><img src="assets/sections/open-roadmap.en.svg" width="100%" alt="A mountain trail with five flags. A tent already stands at the first one, the other four are dotted."></picture>
+
+*A mountain trail with five flags. A tent already stands at the first one, the other four are dotted.*
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/facts-roadmap-mobile.en.svg"><img src="assets/sections/facts-roadmap.en.svg" width="100%" alt="In short. 5 phases: from science to pharma; 14 courses: already on sale (running); DAAT crystal: launch 12 January 2027 (in development); Inspira-X: launch 13 April 2027 (in development)"></picture>
+
+<!-- section-nav:end -->
 
 > Statuses and figures on this page are as of 2026-Q2 unless a date is given, and are stated by the project; they have not been independently re-verified. Lines dated 29 December 2026 were updated on that day; undated lines still describe Q2 2026.
 
----
-
 ## Product & R&D Rollout
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/strip-roadmap-mobile.en.svg"><img src="assets/sections/strip-roadmap.en.svg" width="100%" alt="Five phases of the Q2 2026 plan: 0–3 months, test the effect; 3–9 months, target: revenue; 6–18 months, nutrition MVP; 12–24 months, neurosystems; 2+ years, pharma, clinics"></picture>
 
 > Sourced figures on the horizon: [Market analysis — scheduled events and labelled forecasts, 2027–2030](market/BEYOND_MARKET_SIZE.md#f-horizon-20272030-scheduled-events-and-labelled-forecasts)
 
@@ -27,90 +29,85 @@ Markers: ✅ done · 🔄 in progress · 🎯 🚀 🌍 planned or target (not s
 
 > **Where dates are newer (29 December 2026).** The phases below are the Q2 2026 plan and have not been re-dated. Since then the Arcanum12th school has 14 courses on sale ([School](SCHOOL.md)), and the goods have their own launch calendar: DAAT crystal on 12 January 2027, Inspira-X on 13 April 2027 ([Goods and crowdfunding](GOODS_AND_CROWDFUNDING.md)).
 
-```text
-🧪 Phase 1  ·  0–3 months
-   Test the effect
-├─ ✅ Hyperbolic Field Blood Plasma
-│     Study (published)
-├─ 🔄 Yeast study (OSF project)
-├─ 🔄 Agricultural study: trial
-│     designed, no results
-├─ 🔄 Cortical Labs — talks, no
-│     agreement
-└─ 🎯 Reproducibility dataset +
-      peer-review submission
+<img align="left" width="64" src="assets/sections/in-flask-company.svg" alt=""> **🧪 Phase 1 · 0–3 months**<br>Test the effect<br clear="left">
 
-💰 Phase 2  ·  3–9 months
-   First revenue (target)
-├─ 🎯 Probiotics & fermentation
-│     partnerships
-├─ 🎯 Sports-nutrition licensing
-│     talks
-├─ 🎯 ASRP.media growth + ASRPshop
-│     beta (soft launch to patrons &
-│     community)
-├─ 🎯 First B2G forecast sale (GFS)
-└─ 🎯 Inspira-X crowdfunding campaign
+- ✅ Hyperbolic Field Blood Plasma Study (published)
+- 🔄 Yeast study (OSF project)
+- 🔄 Agricultural study: trial designed, no results
+- 🔄 Cortical Labs — talks, no agreement
+- 🎯 Reproducibility dataset + peer-review submission
 
-🧬 Phase 3  ·  6–18 months
-   Body Food System MVP
-├─ 🚀 BFS — genetics + microbiome
-│     integration
-├─ 🚀 Functional-drinks pilots (targets:
-│     Nestlé Health Science, Danone)
-├─ 🚀 Sports-nutrition pilots (targets:
-│     Abbott, DSM-Firmenich)
-└─ 🚀 Arcanum12th.education full
-      launch + subscription stack
+<img align="left" width="64" src="assets/sections/in-coin-company.svg" alt=""> **💰 Phase 2 · 3–9 months**<br>First revenue (target)<br clear="left">
 
-🧠 Phase 4  ·  12–24 months
-   Neurogenesis & cognitive systems
-├─ 🎯 Cortical Labs joint research
-│     (target; no agreement)
-├─ 🎯 Koniku — biohybrid
-│     neural-silicon integration
-├─ 🎯 ASRP.art institutional
-│     partnerships (top-tier auction
-│     houses)
-└─ 🎯 GMS + Banchenko-Market pilot
-      launch
+- 🎯 Probiotics & fermentation partnerships
+- 🎯 Sports-nutrition licensing talks
+- 🎯 ASRP.media growth + ASRPshop beta (soft launch to patrons & community)
+- 🎯 First B2G forecast sale (GFS)
+- 🎯 Inspira-X crowdfunding campaign
 
-🏛 Phase 5  ·  2+ years
-   Pharma, clinical, defense
-├─ 🌍 Pharma partnerships:
-│     scar-resorption ointments,
-│     oncology-adjunct protocols
-├─ 🌍 Gut-healing functional
-│     beverages (17-ch modulation)
-├─ 🌍 Military wound-healing
-│     protocols (Gulf War Syndrome
-│     track)
-└─ 🌍 DARPA-class R&D subcontracts
-      (UAP reverse-engineering)
-```
+<img align="left" width="64" src="assets/sections/in-plate-company.svg" alt=""> **🧬 Phase 3 · 6–18 months**<br>Body Food System MVP<br clear="left">
+
+- 🚀 BFS — genetics + microbiome integration
+- 🚀 Functional-drinks pilots (targets: Nestlé Health Science, Danone)
+- 🚀 Sports-nutrition pilots (targets: Abbott, DSM-Firmenich)
+- 🚀 Arcanum12th.education full launch + subscription stack
+
+<img align="left" width="64" src="assets/sections/in-bulb-company.svg" alt=""> **🧠 Phase 4 · 12–24 months**<br>Neurogenesis & cognitive systems<br clear="left">
+
+- 🎯 Cortical Labs joint research (target; no agreement)
+- 🎯 Koniku — biohybrid neural-silicon integration
+- 🎯 ASRP.art institutional partnerships (top-tier auction houses)
+- 🎯 GMS + Banchenko-Market pilot launch
+
+<img align="left" width="64" src="assets/sections/in-heart-company.svg" alt=""> **🏛 Phase 5 · 2+ years**<br>Pharma, clinical, defense<br clear="left">
+
+- 🌍 Pharma partnerships: scar-resorption ointments, oncology-adjunct protocols
+- 🌍 Gut-healing functional beverages (17-ch modulation)
+- 🌍 Military wound-healing protocols (Gulf War Syndrome track)
+- 🌍 DARPA-class R&D subcontracts (UAP reverse-engineering)
 
 > Marketing operations (email campaigns, CRM rollout, YouTube AdSense, landing pages, annual reports) run in parallel across all phases and are tracked internally rather than duplicated here.
-
----
 
 ## Evidence status
 
 Checked on 17 November 2026. **VERIFIED** = confirmed by an automated request or by a file in this repository; **STATED** = the project's own statement with a public link a reader can follow, not re-checked; **NOT VERIFIED** = no public evidence in this repository.
 
-- **STATED** · Hyperbolic Field Blood Plasma Study: ✅ "published"<br>*Evidence:* The public GitHub repository Hyperbolic_Field_BloodPlasma_Study returned 200 (redirects to ASRP_Hyperbolic_Field_BloodPlasma_Study); the repository is not linked on this page; whitepaper/README.md lists no plasma-study journal article or preprint
-- **STATED** · Yeast study: 🔄 "OSF project"<br>*Evidence:* osf.io/Jgt3h (cited in README.md) returned 200, it is an OSF project, not a registration; the repository Hyperbolic_Field_SaccharomycesCerevisiae_Study returned 200; neither is linked on this page
-- **NOT VERIFIED** · Agricultural study: trial designed, no results<br>*Evidence:* none on this page; the repository Hyperbolic_Field_Agricultural_Study returned 200 but is not linked here and its trial status was not checked
-- **NOT VERIFIED** · Cortical Labs: 🔄 "talks, no agreement"<br>*Evidence:* none on this page; counterparty has not confirmed publicly
-- **NOT VERIFIED** · Marketing operations (email campaigns, CRM rollout, YouTube AdSense, landing pages, annual reports) run in parallel<br>*Evidence:* none on this page; the page says they are tracked internally
+<picture><source media="(max-width: 600px)" srcset="assets/sections/proof-key-mobile.en.svg"><img src="assets/sections/proof-key.en.svg" width="100%" alt="VERIFIED: evidence was found; STATED: there is a public link; NOT VERIFIED: no evidence here"></picture>
+
+<img align="left" width="44" src="assets/sections/in-link-proof-170.svg" alt=""> **STATED** · Hyperbolic Field Blood Plasma Study: ✅ "published"<br>*Evidence:* The public GitHub repository Hyperbolic_Field_BloodPlasma_Study returned 200 (redirects to ASRP_Hyperbolic_Field_BloodPlasma_Study); the repository is not linked on this page; whitepaper/README.md lists no plasma-study journal article or preprint<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-link-proof-134.svg" alt=""> **STATED** · Yeast study: 🔄 "OSF project"<br>*Evidence:* osf.io/Jgt3h (cited in README.md) returned 200, it is an OSF project, not a registration; the repository Hyperbolic_Field_SaccharomycesCerevisiae_Study returned 200; neither is linked on this page<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof-100.svg" alt=""> **NOT VERIFIED** · Agricultural study: trial designed, no results<br>*Evidence:* none on this page; the repository Hyperbolic_Field_Agricultural_Study returned 200 but is not linked here and its trial status was not checked<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof.svg" alt=""> **NOT VERIFIED** · Cortical Labs: 🔄 "talks, no agreement"<br>*Evidence:* none on this page; counterparty has not confirmed publicly<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof-100.svg" alt=""> **NOT VERIFIED** · Marketing operations (email campaigns, CRM rollout, YouTube AdSense, landing pages, annual reports) run in parallel<br>*Evidence:* none on this page; the page says they are tracked internally<br clear="left">
 
 <!-- page-nav:start -->
-<!-- generated by tools/build_nav.py from docs/data/site_map.json; do not edit by hand -->
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+## Where next
+
+You have seen where the company is going. Next: who leads it. **[Team →](TEAM.md)**
+
+<a href="TEAM.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/go-team-mobile.en.svg"><img src="assets/sections/go-team.en.svg" width="100%" alt="Team"></picture></a>
+
+**More behind this door**
+
+<a href="ASRP_IN_FIVE_MINUTES.md"><img src="assets/sections/mini-asrp-in-five-minutes.en.svg" width="148" alt="ASRP in five minutes"></a> <a href="AT_A_GLANCE.md"><img src="assets/sections/mini-at-a-glance.en.svg" width="148" alt="Facts and proof"></a> <a href="STATUS_TODAY.md"><img src="assets/sections/mini-status-today.en.svg" width="148" alt="What is built today"></a> <a href="HOW_PROJECTS_CONNECT.md"><img src="assets/sections/mini-how-projects-connect.en.svg" width="148" alt="How projects connect"></a> <a href="ECOSYSTEM.md"><img src="assets/sections/mini-ecosystem.en.svg" width="148" alt="Ecosystem in detail"></a> <img src="assets/sections/here-roadmap.en.svg" width="148" alt="Roadmap (you are here)"> <a href="TEAM.md"><img src="assets/sections/mini-team.en.svg" width="148" alt="Team"></a> <a href="LEGAL_ENTITIES.md"><img src="assets/sections/mini-legal-entities.en.svg" width="148" alt="Legal entities"></a> <a href="HISTORY_2026Q2.md"><img src="assets/sections/mini-history-2026q2.en.svg" width="148" alt="Q2 2026"></a>
+
+[ASRP in five minutes](ASRP_IN_FIVE_MINUTES.md) · [Facts and proof](AT_A_GLANCE.md) · [What is built today](STATUS_TODAY.md) · [How projects connect](HOW_PROJECTS_CONNECT.md) · [Ecosystem in detail](ECOSYSTEM.md) · **Roadmap** · [Team](TEAM.md) · [Legal entities](LEGAL_ENTITIES.md) · [Q2 2026](HISTORY_2026Q2.md)
+
+**Back to the door:** [Company](sections/COMPANY.md)
+
+<a href="sections/COMPANY.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/gate-company-mobile.en.svg"><img src="assets/sections/gate-company.en.svg" width="100%" alt="Company"></picture></a>
+
+**All ten doors:** [Company](sections/COMPANY.md) · [Research and patents](sections/RESEARCH.md) · [Media](sections/MEDIA_AND_JOURNAL.md) · [School](sections/SCHOOL.md) · [Consciousness economy](sections/GMS_AND_GFS.md) · [Art, devices, objects](sections/ART_AND_GOODS.md) · [How ASRP earns](sections/HOW_ASRP_EARNS.md) · [For partners and patrons](sections/PARTNERS_AND_PATRONS.md) · [Technology and AI](sections/TECHNOLOGY_AND_AI.md) · [Memory and hubs](sections/REPOSITORIES.md)
+
+[Main page](../README.md) · [All pages](README.md)
 
 ---
-
-[← How far each part is built](STATUS_TODAY.md) · [Company](sections/COMPANY.md) · [Ecosystem →](ECOSYSTEM.md)
-
-[↑ Main page](../README.md) · [ASRP in five minutes](ASRP_IN_FIVE_MINUTES.md) · [All pages](README.md)
 
 **Last updated:** 2026-12-30 · [↑ Back to top](#asrp-ecosystem--product-and-rd-rollout) · [EN](ROADMAP.md) · [RU](ROADMAP.ru.md)
 

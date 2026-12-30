@@ -2,20 +2,24 @@
 
 [ASRP ecosystem](../README.md) → [Consciousness economy](sections/GMS_AND_GFS.md) → **ASRP.exchange**
 
+# ASRP Ecosystem — ASRP.exchange
+
 <!-- section-nav:start -->
-In this section: [GMS](PRODUCT_GMS.md) · [GFS](PRODUCT_GFS.md) · **ASRP.exchange** · [Kapusta](PRODUCT_KAPUSTA.md) · [ASRP.drift](PRODUCT_DRIFT.md) · [ASRP.dance](PRODUCT_DANCE.md) · [Body Food System](PRODUCT_BODY_FOOD.md)
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+**Stage:** <img src="assets/sections/stage-3.en.svg" height="24" align="absmiddle" alt="planned">
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-exchange-mobile.en.svg"><img src="assets/sections/open-product-exchange.en.svg" width="100%" alt="A dotted stall with jars on it: a dream, an insight, a painting, an idea. Dotted lines mean the exchange is planned."></picture>
+
+*A dotted stall with jars on it: a dream, an insight, a painting, an idea. Dotted lines mean the exchange is planned.*
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/facts-product-exchange-mobile.en.svg"><img src="assets/sections/facts-product-exchange.en.svg" width="100%" alt="In short. The author: keep, sell or license (planned); The buyer: needs an idea or image (planned); The catalogue: dreams, forecasts, art (planned); Two papers: describe the design"></picture>
+
+**On this page:** [Who it is for](#who-it-is-for) · [What will be listed](#what-will-be-listed) · [How it will earn](#how-it-will-earn) · [What it takes and gives](#what-it-takes-and-gives) · [What stands behind it](#what-stands-behind-it) · [What is left to do](#what-is-left-to-do) · [Where next](#where-next)
 
 <!-- section-nav:end -->
 
-<div align="center">
-
-# ASRP Ecosystem — ASRP.exchange
-
-</div>
-
 > Statuses on this page are as of 29 December 2026. The exchange is planned: it is not built, nothing is traded on it, and this page offers nothing for sale.
-
----
 
 **The idea behind it.** What a person brings back from a special state of consciousness, for example a painting from a lucid dream, should have value: the author decides: keep it, sell it or license it. This is ASRP's plan.
 
@@ -23,19 +27,25 @@ In this section: [GMS](PRODUCT_GMS.md) · [GFS](PRODUCT_GFS.md) · **ASRP.exchan
 
 ## Who it is for
 
-- **Authors:** dreamers, artists, forecasters, Tarot practitioners, holders of movement protocols.
-- **Buyers:** companies, researchers, collectors, people looking for an idea or an image.
+<img align="left" width="64" src="assets/sections/in-person-gms.svg" alt=""> **Authors:**<br>dreamers, artists, forecasters, Tarot practitioners, holders of movement protocols.<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-cart-gms.svg" alt=""> **Buyers:**<br>companies, researchers, collectors, people looking for an idea or an image.<br clear="left">
 
 ## What will be listed
 
-| Category | Where it would come from |
-|---|---|
-| **Dreams and lucid dreams** | the dream diary in the school bot (running) |
-| **Insights and mystical states** | records of the authors (planned) |
-| **Forecasts** | [GFS](PRODUCT_GFS.md) (in development) |
-| **Tarot readings** | [the Tarot road](PRODUCT_LINES.md#tarot-book-course-diploma-cards-exchange) of the school (course running). A reading is a practice, not a way to know the future |
-| **Intuitive solutions** | authors' ideas for a stated task (planned) |
-| **Art and movement** | [ASRP.art](PRODUCT_ART.md) (built) and [ASRP.dance](PRODUCT_DANCE.md) (planned) |
+<sub>Category · Where it would come from</sub>
+
+<img align="left" width="64" src="assets/sections/in-moon-gms.svg" alt=""> **Dreams and lucid dreams**<br>the dream diary in the school bot (running)<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-star-gms.svg" alt=""> **Insights and mystical states**<br>records of the authors (planned)<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-gfs-gms.svg" alt=""> **Forecasts**<br>[GFS](PRODUCT_GFS.md) (in development)<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-map-gms.svg" alt=""> **Tarot readings**<br>[the Tarot road](PRODUCT_LINES.md#tarot-book-course-diploma-cards-exchange) of the school (course running). A reading is a practice, not a way to know the future<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-bulb-gms.svg" alt=""> **Intuitive solutions**<br>authors' ideas for a stated task (planned)<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-brush-gms.svg" alt=""> **Art and movement**<br>[ASRP.art](PRODUCT_ART.md) (built) and [ASRP.dance](PRODUCT_DANCE.md) (planned)<br clear="left">
 
 Behind the listing stands a database of **mental objects**: records of a state of mind with an author, a description and a number. The database is planned. Treating such records as an asset is long-term vision.
 
@@ -45,8 +55,9 @@ ASRP is to take a fee from each deal (planned). The size of the fee and the auth
 
 ## What it takes and gives
 
-- **Takes:** records and rights from the GMS database, forecasts from GFS, reviewed works from ASRP.art. All these links are planned.
-- **Gives:** payment to the author, a reward in [Kapusta](PRODUCT_KAPUSTA.md) and, in the long-term vision, money for basic science. These are steps of [contour 4](PRODUCT_LINES.md#contour-4-from-dreams-to-forecasts) and [contour 6](PRODUCT_LINES.md#contour-6-the-economy-of-states-of-mind).
+<img align="left" width="64" src="assets/sections/in-in-gms.svg" alt=""> **Takes:**<br>records and rights from the GMS database, forecasts from GFS, reviewed works from ASRP.art. All these links are planned.<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-out-gms.svg" alt=""> **Gives:**<br>payment to the author, a reward in [Kapusta](PRODUCT_KAPUSTA.md) and, in the long-term vision, money for basic science. These are steps of [contour 4](PRODUCT_LINES.md#contour-4-from-dreams-to-forecasts) and [contour 6](PRODUCT_LINES.md#contour-6-the-economy-of-states-of-mind).<br clear="left">
 
 <picture><source media="(max-width: 600px)" srcset="assets/diagrams/20-line-contour-6-economy-mobile.en.svg"><img src="assets/diagrams/20-line-contour-6-economy.en.svg" width="100%" alt="Contour 6. The economy of states of mind"></picture>
 
@@ -69,13 +80,29 @@ Two published papers: the ["Banchenko Market"](https://doi.org/10.55186/2413046X
 - build the database and the first version of the exchange.
 
 <!-- page-nav:start -->
-<!-- generated by tools/build_nav.py from docs/data/site_map.json; do not edit by hand -->
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+## Where next
+
+You have seen what the exchange is meant to list. Next: how the network thanks an author. **[Kapusta →](PRODUCT_KAPUSTA.md)**
+
+<a href="PRODUCT_KAPUSTA.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/go-product-kapusta-mobile.en.svg"><img src="assets/sections/go-product-kapusta.en.svg" width="100%" alt="Kapusta"></picture></a>
+
+**More behind this door**
+
+<a href="PRODUCT_GMS.md"><img src="assets/sections/mini-product-gms.en.svg" width="148" alt="GMS"></a> <a href="PRODUCT_GFS.md"><img src="assets/sections/mini-product-gfs.en.svg" width="148" alt="GFS"></a> <img src="assets/sections/here-product-exchange.en.svg" width="148" alt="ASRP.exchange (you are here)"> <a href="PRODUCT_KAPUSTA.md"><img src="assets/sections/mini-product-kapusta.en.svg" width="148" alt="Kapusta"></a> <a href="PRODUCT_DRIFT.md"><img src="assets/sections/mini-product-drift.en.svg" width="148" alt="ASRP.drift"></a> <a href="PRODUCT_DANCE.md"><img src="assets/sections/mini-product-dance.en.svg" width="148" alt="ASRP.dance"></a> <a href="PRODUCT_BODY_FOOD.md"><img src="assets/sections/mini-product-body-food.en.svg" width="148" alt="Body Food System"></a>
+
+[GMS](PRODUCT_GMS.md) · [GFS](PRODUCT_GFS.md) · **ASRP.exchange** · [Kapusta](PRODUCT_KAPUSTA.md) · [ASRP.drift](PRODUCT_DRIFT.md) · [ASRP.dance](PRODUCT_DANCE.md) · [Body Food System](PRODUCT_BODY_FOOD.md)
+
+**Back to the door:** [Consciousness economy](sections/GMS_AND_GFS.md)
+
+<a href="sections/GMS_AND_GFS.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/gate-gms-mobile.en.svg"><img src="assets/sections/gate-gms.en.svg" width="100%" alt="Consciousness economy"></picture></a>
+
+**All ten doors:** [Company](sections/COMPANY.md) · [Research and patents](sections/RESEARCH.md) · [Media](sections/MEDIA_AND_JOURNAL.md) · [School](sections/SCHOOL.md) · [Consciousness economy](sections/GMS_AND_GFS.md) · [Art, devices, objects](sections/ART_AND_GOODS.md) · [How ASRP earns](sections/HOW_ASRP_EARNS.md) · [For partners and patrons](sections/PARTNERS_AND_PATRONS.md) · [Technology and AI](sections/TECHNOLOGY_AND_AI.md) · [Memory and hubs](sections/REPOSITORIES.md)
+
+[Main page](../README.md) · [All pages](README.md)
 
 ---
-
-[← Global Forecasting System (GFS)](PRODUCT_GFS.md) · [Consciousness economy](sections/GMS_AND_GFS.md) · [Kapusta →](PRODUCT_KAPUSTA.md)
-
-[↑ Main page](../README.md) · [ASRP in five minutes](ASRP_IN_FIVE_MINUTES.md) · [All pages](README.md)
 
 **Last updated:** 2026-12-30 · [↑ Back to top](#asrp-ecosystem--asrpexchange) · [EN](PRODUCT_EXCHANGE.md) · [RU](PRODUCT_EXCHANGE.ru.md)
 

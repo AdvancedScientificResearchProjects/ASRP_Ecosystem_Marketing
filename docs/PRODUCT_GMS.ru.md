@@ -2,20 +2,24 @@
 
 [Экосистема ASRP](../README.ru.md) → [Экономика сознания](sections/GMS_AND_GFS.ru.md) → **Global Mental System (GMS)**
 
+# Экосистема ASRP — Global Mental System (GMS)
+
 <!-- section-nav:start -->
-В этом разделе: **GMS** · [GFS](PRODUCT_GFS.ru.md) · [ASRP.exchange](PRODUCT_EXCHANGE.ru.md) · [«Капуста»](PRODUCT_KAPUSTA.ru.md) · [ASRP.drift](PRODUCT_DRIFT.ru.md) · [ASRP.dance](PRODUCT_DANCE.ru.md) · [Body Food System](PRODUCT_BODY_FOOD.ru.md)
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+**Стадия:** <img src="assets/sections/stage-6.ru.svg" height="24" align="absmiddle" alt="план">
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-gms-mobile.ru.svg"><img src="assets/sections/open-product-gms.ru.svg" width="100%" alt="Каталожный шкаф снов: из открытого ящика выплывает кит с карточкой автора. Так задумана сеть GMS."></picture>
+
+*Каталожный шкаф снов: из открытого ящика выплывает кит с карточкой автора. Так задумана сеть GMS.*
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/facts-product-gms-mobile.ru.svg"><img src="assets/sections/facts-product-gms.ru.svg" width="100%" alt="Главное. Дневник снов: вход в сеть (работает); Сама сеть: база и права (план); Решает автор: оставить или передать (план); Пять статей: с 2023 по 2025 год"></picture>
+
+**На этой странице:** [Как она устроена: четыре части и награда](#как-она-устроена-четыре-части-и-награда) · [Кто входит в сеть](#кто-входит-в-сеть) · [Как она должна зарабатывать](#как-она-должна-зарабатывать) · [Что за ней стоит](#что-за-ней-стоит) · [Куда это может привести](#куда-это-может-привести) · [Что осталось построить](#что-осталось-построить) · [Куда дальше](#куда-дальше)
 
 <!-- section-nav:end -->
 
-<div align="center">
-
-# Экосистема ASRP — Global Mental System (GMS)
-
-</div>
-
 > Статусы на этой странице приведены на 29 декабря 2026 года. Global Mental System как сеть в планах, часть её участников уже работает. Продаж у неё нет, поэтому денежных сумм здесь нет.
-
----
 
 **Замысел.** То, что человек приносит из особого состояния сознания, например картина из осознанного сна, должно иметь ценность: автор решает: оставить себе, продать или дать лицензию. Таков план ASRP.
 
@@ -33,44 +37,61 @@ Global Mental System (GMS): сеть людей и их состояний со�
 
 ## Как она устроена: четыре части и награда
 
-| Часть | Что происходит · стадия |
-|---|---|
-| **1. Вход** | Человек записывает сон в дневник бота школы. Позже должны добавиться дневник событий и нейроинтерфейс.<br>*Стадия:* дневник: работает; остальное: план |
-| **2. База** | Запись сохраняют, относят к категории и дают ей идентификатор.<br>*Стадия:* план |
-| **3. Права** | Автор оставляет запись себе, продаёт целиком или даёт лицензию. Его аккаунт показывает, кому что принадлежит.<br>*Стадия:* план |
-| **4. Биржа** | Покупатель отправляет запрос, [ASRP.exchange](PRODUCT_EXCHANGE.ru.md) находит подходящие записи, и право переходит к покупателю.<br>*Стадия:* план |
-| **Награда** | Автор получает [«Капусту»](PRODUCT_KAPUSTA.ru.md), и больше — за сон, который подтвердило событие.<br>*Стадия:* внутренний баланс: построено; такая награда: план |
+<sub>Часть · Что происходит · стадия</sub>
+
+<img align="left" width="64" src="assets/sections/in-pencil-gms-92.svg" alt=""> **1. Вход**<br>Человек записывает сон в дневник бота школы. Позже должны добавиться дневник событий и нейроинтерфейс.<br>*Стадия:* дневник: <img src="assets/sections/stage-0.ru.svg" height="24" align="absmiddle" alt="работает">; остальное: <img src="assets/sections/stage-6.ru.svg" height="24" align="absmiddle" alt="план"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-box-gms.svg" alt=""> **2. База**<br>Запись сохраняют, относят к категории и дают ей идентификатор.<br>*Стадия:* <img src="assets/sections/stage-6.ru.svg" height="24" align="absmiddle" alt="план"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-key-gms-92.svg" alt=""> **3. Права**<br>Автор оставляет запись себе, продаёт целиком или даёт лицензию. Его аккаунт показывает, кому что принадлежит.<br>*Стадия:* <img src="assets/sections/stage-6.ru.svg" height="24" align="absmiddle" alt="план"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-cart-gms-92.svg" alt=""> **4. Биржа**<br>Покупатель отправляет запрос, [ASRP.exchange](PRODUCT_EXCHANGE.ru.md) находит подходящие записи, и право переходит к покупателю.<br>*Стадия:* <img src="assets/sections/stage-6.ru.svg" height="24" align="absmiddle" alt="план"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-kapusta-gms.svg" alt=""> **Награда**<br>Автор получает [«Капусту»](PRODUCT_KAPUSTA.ru.md), и больше — за сон, который подтвердило событие.<br>*Стадия:* внутренний баланс: <img src="assets/sections/stage-1.ru.svg" height="24" align="absmiddle" alt="построено">; такая награда: <img src="assets/sections/stage-6.ru.svg" height="24" align="absmiddle" alt="план"><br clear="left">
 
 GFS работает между базой и биржей. Она должна сравнивать сны с дневниками событий, новостями и данными рынков, а совпадения предлагать как прогнозы. Точность не заявлена. Все шаги собраны здесь: [контур 4](PRODUCT_LINES.ru.md#контур-4-от-снов-к-прогнозам).
 
 ## Кто входит в сеть
 
-| Участник | Роль в GMS · стадия участника |
-|---|---|
-| **[Школа Arcanum12th](SCHOOL.ru.md#школа-внутри-global-mental-system)** | обучает людей, аккредитует их и выдаёт диплом; ведёт бот<br>*Стадия участника:* работает |
-| **[GFS](PRODUCT_GFS.ru.md)** | превращает сны и события в прогнозы<br>*Стадия участника:* тарифы и API-ключи построены; приём оплаты и прогнозы в разработке |
-| **[ASRP.art](PRODUCT_ART.ru.md)** | искусство из особых состояний сознания; сегодня три эксперта проверяют правила и документы, а не состояние<br>*Стадия участника:* площадка построена; связь с GMS в планах |
-| **[Биржа ASRP](PRODUCT_EXCHANGE.ru.md)** | место, где передают права и лицензии<br>*Стадия участника:* план |
-| **[«Капуста»](PRODUCT_KAPUSTA.ru.md)** | единица и рейтинг сети<br>*Стадия участника:* баланс построен; рейтинг в планах |
-| **[ASRP.dance](PRODUCT_DANCE.ru.md)** | протоколы движений с сертификатом школы<br>*Стадия участника:* план |
-| **[ASRP.drift](PRODUCT_DRIFT.ru.md)** | узел сигналов для команд; передаёт данные четырём системам, среди них GFS и ASRP.art<br>*Стадия участника:* план |
-| **[ASRP.fashion](PRODUCT_FASHION.ru.md)** | линии одежды для танца и для осознанных сновидений<br>*Стадия участника:* план |
-| **[Body Food System](PRODUCT_BODY_FOOD.ru.md)** | личное питание; связано по теме, потому что диета — часть метода работы со снами 2023 года<br>*Стадия участника:* план |
+<sub>Участник · Роль в GMS · стадия участника</sub>
+
+<a href="SCHOOL.ru.md#школа-внутри-global-mental-system"><img align="left" width="64" src="assets/sections/in-education-gms.svg" alt=""></a> **[Школа Arcanum12th](SCHOOL.ru.md#школа-внутри-global-mental-system)**<br>обучает людей, аккредитует их и выдаёт диплом; ведёт бот<br>*Стадия участника:* <img src="assets/sections/stage-0.ru.svg" height="24" align="absmiddle" alt="работает"><br clear="left">
+
+<a href="PRODUCT_GFS.ru.md"><img align="left" width="64" src="assets/sections/in-gfs-gms-92.svg" alt=""></a> **[GFS](PRODUCT_GFS.ru.md)**<br>превращает сны и события в прогнозы<br>*Стадия участника:* тарифы и API-ключи построены; приём оплаты и прогнозы <img src="assets/sections/stage-5.ru.svg" height="24" align="absmiddle" alt="в разработке"><br clear="left">
+
+<a href="PRODUCT_ART.ru.md"><img align="left" width="64" src="assets/sections/in-art-gms-92.svg" alt=""></a> **[ASRP.art](PRODUCT_ART.ru.md)**<br>искусство из особых состояний сознания; сегодня три эксперта проверяют правила и документы, а не состояние<br>*Стадия участника:* площадка <img src="assets/sections/stage-4.ru.svg" height="24" align="absmiddle" alt="построена">; связь с GMS <img src="assets/sections/stage-7.ru.svg" height="24" align="absmiddle" alt="в планах"><br clear="left">
+
+<a href="PRODUCT_EXCHANGE.ru.md"><img align="left" width="64" src="assets/sections/in-exchange-gms.svg" alt=""></a> **[Биржа ASRP](PRODUCT_EXCHANGE.ru.md)**<br>место, где передают права и лицензии<br>*Стадия участника:* <img src="assets/sections/stage-6.ru.svg" height="24" align="absmiddle" alt="план"><br clear="left">
+
+<a href="PRODUCT_KAPUSTA.ru.md"><img align="left" width="64" src="assets/sections/in-kapusta-gms.svg" alt=""></a> **[«Капуста»](PRODUCT_KAPUSTA.ru.md)**<br>единица и рейтинг сети<br>*Стадия участника:* баланс <img src="assets/sections/stage-2.ru.svg" height="24" align="absmiddle" alt="построен">; рейтинг <img src="assets/sections/stage-7.ru.svg" height="24" align="absmiddle" alt="в планах"><br clear="left">
+
+<a href="PRODUCT_DANCE.ru.md"><img align="left" width="64" src="assets/sections/in-dance-gms.svg" alt=""></a> **[ASRP.dance](PRODUCT_DANCE.ru.md)**<br>протоколы движений с сертификатом школы<br>*Стадия участника:* <img src="assets/sections/stage-6.ru.svg" height="24" align="absmiddle" alt="план"><br clear="left">
+
+<a href="PRODUCT_DRIFT.ru.md"><img align="left" width="64" src="assets/sections/in-drift-gms-92.svg" alt=""></a> **[ASRP.drift](PRODUCT_DRIFT.ru.md)**<br>узел сигналов для команд; передаёт данные четырём системам, среди них GFS и ASRP.art<br>*Стадия участника:* <img src="assets/sections/stage-6.ru.svg" height="24" align="absmiddle" alt="план"><br clear="left">
+
+<a href="PRODUCT_FASHION.ru.md"><img align="left" width="64" src="assets/sections/in-fashion-gms.svg" alt=""></a> **[ASRP.fashion](PRODUCT_FASHION.ru.md)**<br>линии одежды для танца и для осознанных сновидений<br>*Стадия участника:* <img src="assets/sections/stage-6.ru.svg" height="24" align="absmiddle" alt="план"><br clear="left">
+
+<a href="PRODUCT_BODY_FOOD.ru.md"><img align="left" width="64" src="assets/sections/in-bfs-gms-92.svg" alt=""></a> **[Body Food System](PRODUCT_BODY_FOOD.ru.md)**<br>личное питание; связано по теме, потому что диета — часть [метода работы со снами 2023 года](https://doi.org/10.15761/JBN.1000134)<br>*Стадия участника:* <img src="assets/sections/stage-6.ru.svg" height="24" align="absmiddle" alt="план"><br clear="left">
 
 Исследование UAP стоит вне сети. Данных в GMS и GFS оно не передаёт и встречается с ними только через школу. Вне сети стоит и [ASRP EcoMonitor](PRODUCT_ECOMONITOR.ru.md), экологический мониторинг: единственная запланированная связь ведёт в GFS, как независимая запись о реальных событиях.
 
 ## Как она должна зарабатывать
 
-| Источник | Стадия · что известно о суммах |
-|---|---|
-| Комиссия с каждой сделки на ASRP.exchange | план<br>*Что известно о суммах:* не установлена |
-| Прогнозы: подписки, доступ по API, договоры | приём оплаты в разработке; продажи в планах<br>*Что известно о суммах:* не установлены; договоров нет |
-| Сертификация работ, движений и людей | план<br>*Что известно о суммах:* не установлена |
-| Программы для компаний | план<br>*Что известно о суммах:* не установлены |
+<sub>Источник · Стадия · что известно о суммах</sub>
+
+<img align="left" width="64" src="assets/sections/in-coin-gms.svg" alt=""> **Комиссия с каждой сделки на ASRP.exchange**<br><img src="assets/sections/stage-6.ru.svg" height="24" align="absmiddle" alt="план"><br>*Что известно о суммах:* не установлена<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-chart-gms.svg" alt=""> **Прогнозы: подписки, доступ по API, договоры**<br>приём оплаты <img src="assets/sections/stage-5.ru.svg" height="24" align="absmiddle" alt="в разработке">; продажи <img src="assets/sections/stage-7.ru.svg" height="24" align="absmiddle" alt="в планах"><br>*Что известно о суммах:* не установлены; договоров нет<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-medal-gms.svg" alt=""> **Сертификация работ, движений и людей**<br><img src="assets/sections/stage-6.ru.svg" height="24" align="absmiddle" alt="план"><br>*Что известно о суммах:* не установлена<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-rings-gms.svg" alt=""> **Программы для компаний**<br><img src="assets/sections/stage-6.ru.svg" height="24" align="absmiddle" alt="план"><br>*Что известно о суммах:* не установлены<br clear="left">
 
 Токен не выпускался, и эта страница не предлагает его купить.
 
 ## Что за ней стоит
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/strip-product-gms-mobile.ru.svg"><img src="assets/sections/strip-product-gms.ru.svg" width="100%" alt="Пять статей по порядку: 2023, осознанные сны; Август 2023, рынок снов; Январь 2024, синхронизация; Июль 2024, прогноз по снам; Январь 2025, GMS и GFS"></picture>
 
 Пять статей ведут идею от дневника снов к сети:
 
@@ -88,25 +109,46 @@ GFS работает между базой и биржей. Она должна 
 
 ## Что осталось построить
 
-| Звено | Что есть · чего не хватает |
-|---|---|
-| Вход | Дневник снов в боте<br>*Чего не хватает:* Ясное согласие на каждое использование сна; дневник событий |
-| База | Схема в статье 2025 года<br>*Чего не хватает:* Первая версия с категориями и идентификаторами |
-| Права | Описаны три решения автора: оставить, продать, дать лицензию<br>*Чего не хватает:* Правовые правила и запись в аккаунте |
-| GFS | Тарифы, подписки, API-ключи<br>*Чего не хватает:* Приём оплаты, регулярный прогноз и открытый журнал прогнозов с датой до события |
-| Биржа | Страница проекта и список категорий<br>*Чего не хватает:* Первая работающая версия, размер комиссии |
-| Награда | Внутренний баланс «Капуста»<br>*Чего не хватает:* Правило награды и рейтинга |
+<sub>Звено · Что есть · чего не хватает</sub>
+
+<img align="left" width="64" src="assets/sections/in-pencil-gms.svg" alt=""> **Вход**<br>Дневник снов в боте<br>*Чего не хватает:* Ясное согласие на каждое использование сна; дневник событий<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-box-gms.svg" alt=""> **База**<br>Схема в [статье 2025 года](https://doi.org/10.33140/JIBF.03.01.03)<br>*Чего не хватает:* Первая версия с категориями и идентификаторами<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-key-gms.svg" alt=""> **Права**<br>Описаны три решения автора: оставить, продать, дать лицензию<br>*Чего не хватает:* Правовые правила и запись в аккаунте<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-gfs-gms-92.svg" alt=""> **GFS**<br>Тарифы, подписки, API-ключи<br>*Чего не хватает:* Приём оплаты, регулярный прогноз и открытый журнал прогнозов с датой до события<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-exchange-gms.svg" alt=""> **Биржа**<br>Страница проекта и список категорий<br>*Чего не хватает:* Первая работающая версия, размер комиссии<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-kapusta-gms.svg" alt=""> **Награда**<br>Внутренний баланс «Капуста»<br>*Чего не хватает:* Правило награды и рейтинга<br clear="left">
 
 Первый шаг — связать бот с базой: тогда у сна появятся номер и владелец.
 
 <!-- page-nav:start -->
-<!-- generated by tools/build_nav.py from docs/data/site_map.json; do not edit by hand -->
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+## Куда дальше
+
+Вы узнали, как задумана сеть. Дальше: как её часть, GFS, должна сравнивать сны с событиями. **[GFS →](PRODUCT_GFS.ru.md)**
+
+<a href="PRODUCT_GFS.ru.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/go-product-gfs-mobile.ru.svg"><img src="assets/sections/go-product-gfs.ru.svg" width="100%" alt="GFS"></picture></a>
+
+**Ещё за этой дверью**
+
+<img src="assets/sections/here-product-gms.ru.svg" width="148" alt="GMS (вы здесь)"> <a href="PRODUCT_GFS.ru.md"><img src="assets/sections/mini-product-gfs.ru.svg" width="148" alt="GFS"></a> <a href="PRODUCT_EXCHANGE.ru.md"><img src="assets/sections/mini-product-exchange.ru.svg" width="148" alt="ASRP.exchange"></a> <a href="PRODUCT_KAPUSTA.ru.md"><img src="assets/sections/mini-product-kapusta.ru.svg" width="148" alt="«Капуста»"></a> <a href="PRODUCT_DRIFT.ru.md"><img src="assets/sections/mini-product-drift.ru.svg" width="148" alt="ASRP.drift"></a> <a href="PRODUCT_DANCE.ru.md"><img src="assets/sections/mini-product-dance.ru.svg" width="148" alt="ASRP.dance"></a> <a href="PRODUCT_BODY_FOOD.ru.md"><img src="assets/sections/mini-product-body-food.ru.svg" width="148" alt="Body Food System"></a>
+
+**GMS** · [GFS](PRODUCT_GFS.ru.md) · [ASRP.exchange](PRODUCT_EXCHANGE.ru.md) · [«Капуста»](PRODUCT_KAPUSTA.ru.md) · [ASRP.drift](PRODUCT_DRIFT.ru.md) · [ASRP.dance](PRODUCT_DANCE.ru.md) · [Body Food System](PRODUCT_BODY_FOOD.ru.md)
+
+**Вернуться к двери:** [Экономика сознания](sections/GMS_AND_GFS.ru.md)
+
+<a href="sections/GMS_AND_GFS.ru.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/gate-gms-mobile.ru.svg"><img src="assets/sections/gate-gms.ru.svg" width="100%" alt="Экономика сознания"></picture></a>
+
+**Все десять дверей:** [Компания](sections/COMPANY.ru.md) · [Исследования и патенты](sections/RESEARCH.ru.md) · [Медиа](sections/MEDIA_AND_JOURNAL.ru.md) · [Школа](sections/SCHOOL.ru.md) · [Экономика сознания](sections/GMS_AND_GFS.ru.md) · [Искусство, приборы, вещи](sections/ART_AND_GOODS.ru.md) · [Как мы зарабатываем](sections/HOW_ASRP_EARNS.ru.md) · [Партнёрам и меценатам](sections/PARTNERS_AND_PATRONS.ru.md) · [Технологии и ИИ](sections/TECHNOLOGY_AND_AI.ru.md) · [Память и хабы](sections/REPOSITORIES.ru.md)
+
+[Главная страница](../README.ru.md) · [Все страницы](README.ru.md)
 
 ---
-
-[Экономика сознания](sections/GMS_AND_GFS.ru.md) · [Global Forecasting System (GFS) →](PRODUCT_GFS.ru.md)
-
-[↑ Главная](../README.ru.md) · [ASRP за пять минут](ASRP_IN_FIVE_MINUTES.ru.md) · [Все страницы](README.ru.md)
 
 **Последнее обновление:** 2026-12-30 · [↑ Наверх](#экосистема-asrp--global-mental-system-gms) · [EN](PRODUCT_GMS.md) · [RU](PRODUCT_GMS.ru.md)
 

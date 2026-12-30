@@ -2,66 +2,75 @@
 
 [Экосистема ASRP](../README.ru.md) → [Компания](sections/COMPANY.ru.md) → **Коротко и с подтверждениями**
 
+# Экосистема ASRP — Коротко и с подтверждениями
+
 <!-- section-nav:start -->
-В этом разделе: [ASRP за пять минут](ASRP_IN_FIVE_MINUTES.ru.md) · **Факты и подтверждения** · [Как связаны проекты](HOW_PROJECTS_CONNECT.ru.md) · [Команда](TEAM.ru.md) · [Юридические лица](LEGAL_ENTITIES.ru.md) · [Что построено сегодня](STATUS_TODAY.ru.md) · [Дорожная карта](ROADMAP.ru.md) · [Экосистема подробно](ECOSYSTEM.ru.md) · [2 квартал 2026](HISTORY_2026Q2.ru.md)
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-at-a-glance-mobile.ru.svg"><img src="assets/sections/open-at-a-glance.ru.svg" width="100%" alt="Три листа с утверждениями: проверено, заявлено со ссылкой, не проверено."></picture>
+
+*Три листа с утверждениями: проверено, заявлено со ссылкой, не проверено.*
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/facts-at-a-glance-mobile.ru.svg"><img src="assets/sections/facts-at-a-glance.ru.svg" width="100%" alt="Главное. 14 исследований: 5 открытых репозиториев; 11 публикаций: и отчётов; 7 заявок: в 6 семействах; 4 сервиса: в сети, 2 кв. 2026"></picture>
+
+**На этой странице:** [Главное в трёх пунктах](#главное-в-трёх-пунктах) · [Коротко](#коротко) · [Как части питают друг друга](#как-части-питают-друг-друга) · [Подтверждения](#подтверждения) · [Как читать подробные страницы](#как-читать-подробные-страницы) · [Куда дальше](#куда-дальше)
 
 <!-- section-nav:end -->
 
-<div align="center">
-
-# Экосистема ASRP — Коротко и с подтверждениями
-
-</div>
-
 > Что такое ASRP, что уже есть, чем подтверждено каждое утверждение и насколько оно проверено. Число компонентов и охват каналов — на 2 квартал 2026, репозитории проверены 21 декабря 2026, рисунок со связями — на 29 декабря 2026.
-
----
 
 ## Главное в трёх пунктах
 
 Искусственный интеллект забирает рутинную умственную работу, и ценность переходит к тому, что остаётся за человеком: вниманию, озарению, снам, творческим состояниям. ASRP строит школу, где такие состояния тренируют, приборы, которые их измеряют и записывают, и площадку, где люди смогут обмениваться результатами; автор решает: оставить, продать или дать лицензию (план). Школа уже продаёт курсы; площадка в планах.
 
-- **В центре — исследования.** С них всё начинается, и к ним должны возвращаться деньги (план). Проекты соединяют один аккаунт и общая оплата. Темы: сны и прогнозирование, собственная гипотеза ASRP о гиперболическом поле и открытое исследование UAP (неопознанных аномальных явлений). В реестре 14 исследований в 8 семействах, у 5 из них публичный репозиторий; всего он перечисляет 11 публикаций и отчётов. Подробнее: [Исследования и ИС](RESEARCH_AND_IP.ru.md).
-- **В школе читатель становится участником.** [Arcanum12th](SCHOOL.ru.md) — онлайн-школа. Её правило: вы проходите курс, ASRP аккредитует вас и выдаёт диплом, а диплом открывает путь к роли: автор, эксперт по искусству, сертифицированный оператор, инженер. Большинство [ролей](ROLES.ru.md) пока в планах.
-- **Общая сеть ещё строится.** [Global Mental System (GMS)](PRODUCT_GMS.ru.md) должна стать сетью людей, состояний их сознания и прав на них. Вход в неё, дневник снов в боте школы, работает; сама сеть в планах. [Global Forecasting System (GFS)](PRODUCT_GFS.ru.md) — один из подпроектов внутри неё.
+<img align="left" width="64" src="assets/sections/in-flask-company-140.svg" alt=""> **В центре — исследования.**<br>С них всё начинается, и к ним должны возвращаться деньги (план). Проекты соединяют один аккаунт и общая оплата. Темы: сны и прогнозирование, собственная гипотеза ASRP о гиперболическом поле и открытое исследование UAP (неопознанных аномальных явлений). В реестре 14 исследований в 8 семействах, у 5 из них публичный репозиторий; всего он перечисляет 11 публикаций и отчётов. Подробнее: [Исследования и ИС](RESEARCH_AND_IP.ru.md).<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-education-company-116.svg" alt=""> **В школе читатель становится участником.**<br>[Arcanum12th](SCHOOL.ru.md) — онлайн-школа. Её правило: вы проходите курс, ASRP аккредитует вас и выдаёт диплом, а диплом открывает путь к роли. Авторы публикуются уже сегодня. Роль эксперта по искусству построена. Сертифицированный оператор и инженер в планах. Большинство [ролей](ROLES.ru.md) пока в планах.<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-gms-company-92.svg" alt=""> **Общая сеть ещё строится.**<br>[Global Mental System (GMS)](PRODUCT_GMS.ru.md) должна стать сетью людей, состояний их сознания и прав на них. Вход в неё, дневник снов в боте школы, работает; сама сеть в планах. [Global Forecasting System (GFS)](PRODUCT_GFS.ru.md) — один из подпроектов внутри неё.<br clear="left">
 
 ## Коротко
 
-- **Что это.** ASRP — частная исследовательская группа на ранней стадии (Advanced Scientific Research Projects LLC, Флорида,<!-- claim:s-rd-kz-since-2017 -->
-  с 2017 года; «ТОО ПНИР» в Казахстане — адрес для патентной переписки; бывшая компания в Великобритании ликвидирована в 2019 году<!-- /claim:s-rd-kz-since-2017 -->). Направления
-  исследований нестандартные: действие гиперболического поля на плазму крови, семена и дрожжи;
-  прогнозирование по данным снов и биосенсоров (GFS); реверс-инжиниринг UAP. Вокруг них группа развивает
-  образование, сайт журнала, медиа и коммерцию как одну связанную систему. Этот репозиторий — единая точка
-  входа для внешнего читателя.
-- **Что есть сегодня.** 4 публичных сервиса в сети, 12 компонентов, которые проект относит к активной
-  разработке, 3 в планах: это собственный список проекта на 2 квартал 2026. Стадии на 29 декабря 2026: [Насколько построена каждая часть](STATUS_TODAY.ru.md). Сами исследования ведутся в [Научном хабе ASRP](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/README.ru.md) — источнике истины по<!-- claim:s-rd-registry-14-studies -->
-  исследованиям, публикациям и патентным заявкам: 14 исследований в 8 семействах, у 5 из них публичный<!-- /claim:s-rd-registry-14-studies -->
-  репозиторий.
-- **Чем это подтверждено.** Проверено 21 декабря 2026: 5 публичных репозиториев исследований и 7
-  публичных репозиториев с патентной документацией. Заявлено проектом, со ссылками, повторно не<!-- claim:s-rd-publications-11 -->
-  проверялось: 11 публикаций и отчётов в Научном хабе<!-- /claim:s-rd-publications-11 --> (3 под собственным префиксом ASRP 10.66082), 7 патентных<!-- claim:s-rd-patents-7 -->
-  заявок в 6 семействах (6 национальных в Казахстане, ни одна не выдана; заявка PCT по ASRP.art считается отозванной<!-- /claim:s-rd-patents-7 -->
-  с мая 2026), <!-- claim:s-rd-copyrights-3 -->3 регистрации авторского права в США (произведения, не патенты), два юрлица с номерами в реестрах<!-- /claim:s-rd-copyrights-3 -->,
-  поддержка сообщества ≈$165 тыс. от 22 названных меценатов (со слов владельца, не проверено; поимённый список даёт
-  $164,1 тыс.; пожертвования, не выручка). Подтверждение и статус проверки по каждому пункту — в разделе
-  [Подтверждения](#подтверждения).
-- **Чего эта страница не утверждает.** Признанная выручка не публикуется (расходы, маржа и денежный поток —
-  тоже), подписанных контрактов B2B/B2G нет, клинических и регуляторных утверждений нет.
-  Коммерческая
-  проверка спроса — со слов владельца, не проверено: 10 кристаллов DAAT заказаны по прейскурантной цене $3,5 тыс. (3 из 10 ниже полной цены) по
-  контрактам/предоплатам, отгрузка не произведена, и 60 плиток шоколада, облучённого 19-каналом, × €50
-  заявлены как проданные — см. [Оценка → Заявленные продажи](VALUATION.ru.md#заявленные-продажи-раскрытие-владельца)
-  и [как считаются деньги](FUNDING.ru.md#как-на-этих-страницах-считаются-деньги).
-  *29 декабря 2026:* <!-- claim:rd-not-claimed -->не подписано ни одной лицензии на R&D и ни одного госконтракта, клинических и регуляторных утверждений нет<!-- /claim:rd-not-claimed -->;
-  контрактная разработка для внешних клиентов — отдельная линия, по ней есть [подписанные документы](CONTRACT_ENGINEERING.ru.md). «Канал 19» — название шоколада, никакой эффект не заявляется. Затратные цифры —
-  затратная база (репозитории $1,81 млн; вычисленное ядро активов $1,28 млн); $4–6 млн / $10–22 млн — модельные сценарии оценки, а не независимая оценка
-  и не рыночная цена.
-  Цели аутрича остаются целями, контакты — контактами, а пункт DARPA — это доступ к порталу подачи<!-- claim:rd-darpa-portal -->
-  заявок, а не награда. Подробные<!-- /claim:rd-darpa-portal -->
-  страницы написаны словами самого проекта, на 2 квартал 2026.
-- **Как читать цифры и результаты.** Выручка не публикуется, и ни одна сумма здесь не подтверждена банком. Патентов нет. Есть 7 заявок в 6 семействах, ни одна не выдана; их подали исследователи ASRP как физические лица. Нет подписанной лицензии на R&D, договора на продукт или госконтракта, грантов пока тоже нет. Внешние контакты — это контакты, а не партнёрства. Не заявлены ни эффект какого-либо продукта, ни клинический результат, ни точность прогнозов. Исследования независимо не воспроизведены. Меценатство — не доход. Цифры оценки — [внутренние модели](VALUATION_SUMMARY.ru.md), а не цена.
-- **Кто за этим стоит.** <!-- claim:s-mc-c13-readme -->Основатели: Денис Банченко, основатель и генеральный директор (CEO), и Валерия Овсянникова, основатель.<!-- /claim:s-mc-c13-readme --> CTO: Михаил Капустин.
-  [Команда](TEAM.ru.md).
+<img align="left" width="64" src="assets/sections/in-question-company-164.svg" alt=""> **Что это.**<br>ASRP — частная исследовательская группа на ранней стадии (Advanced Scientific Research Projects LLC, Флорида,<!-- claim:s-rd-kz-since-2017 -->
+с 2017 года; «ТОО ПНИР» в Казахстане — адрес для патентной переписки; бывшая компания в Великобритании ликвидирована в 2019 году<!-- /claim:s-rd-kz-since-2017 -->). Направления
+исследований нестандартные: действие гиперболического поля на плазму крови, семена и дрожжи;
+прогнозирование по данным снов и биосенсоров (GFS); реверс-инжиниринг UAP. Вокруг них группа развивает
+образование, сайт журнала, медиа и коммерцию как одну связанную систему. Этот репозиторий — единая точка
+входа для внешнего читателя.<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-globe-company-140.svg" alt=""> **Что есть сегодня.**<br>4 публичных сервиса в сети, 12 компонентов, которые проект относит к активной
+разработке, 3 в планах: это собственный список проекта на 2 квартал 2026. Стадии на 29 декабря 2026: [Насколько построена каждая часть](STATUS_TODAY.ru.md). Сами исследования ведутся в [Научном хабе ASRP](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/README.ru.md) — источнике истины по<!-- claim:s-rd-registry-14-studies -->
+исследованиям, публикациям и патентным заявкам: 14 исследований в 8 семействах, у 5 из них публичный<!-- /claim:s-rd-registry-14-studies -->
+репозиторий.<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-seal-company-164.svg" alt=""> **Чем это подтверждено.**<br>Проверено 21 декабря 2026: 5 публичных репозиториев исследований и 7
+публичных репозиториев с патентной документацией. Заявлено проектом, со ссылками, повторно не<!-- claim:s-rd-publications-11 -->
+проверялось: 11 публикаций и отчётов в Научном хабе<!-- /claim:s-rd-publications-11 --> (3 под собственным префиксом ASRP 10.66082), 7 патентных<!-- claim:s-rd-patents-7 -->
+заявок в 6 семействах (6 национальных в Казахстане, ни одна не выдана; заявка PCT по ASRP.art считается отозванной<!-- /claim:s-rd-patents-7 -->
+с мая 2026), <!-- claim:s-rd-copyrights-3 -->3 регистрации авторского права в США (произведения, не патенты), два юрлица с номерами в реестрах<!-- /claim:s-rd-copyrights-3 -->,
+поддержка сообщества ≈$165 тыс. от 22 названных меценатов (со слов владельца, не проверено; поимённый список даёт
+$164,1 тыс.; пожертвования, не выручка). Подтверждение и статус проверки по каждому пункту — в разделе
+[Подтверждения](#подтверждения).<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-coin-company-164.svg" alt=""> **Деньги и договоры сегодня.**<br>Признанная выручка не публикуется (расходы, маржа и денежный поток —
+тоже), подписанных контрактов B2B/B2G нет, клинических и регуляторных утверждений нет.
+Коммерческая
+проверка спроса — со слов владельца, не проверено: 10 кристаллов DAAT заказаны по прейскурантной цене $3,5 тыс. (3 из 10 ниже полной цены) по
+контрактам/предоплатам, отгрузка не произведена, и 60 плиток шоколада, облучённого 19-каналом, × €50
+заявлены как проданные — см. [Оценка → Заявленные продажи](VALUATION.ru.md#заявленные-продажи-раскрытие-владельца)
+и [как считаются деньги](FUNDING.ru.md#как-на-этих-страницах-считаются-деньги).
+*29 декабря 2026:* <!-- claim:rd-not-claimed -->не подписано ни одной лицензии на R&D и ни одного госконтракта, клинических и регуляторных утверждений нет<!-- /claim:rd-not-claimed -->;
+контрактная разработка для внешних клиентов — отдельная линия, по ней есть [подписанные документы](CONTRACT_ENGINEERING.ru.md). «Канал 19» — название шоколада, никакой эффект не заявляется. Затратные цифры —
+затратная база (репозитории $1,81 млн; вычисленное ядро активов $1,28 млн); $4–6 млн / $10–22 млн — модельные сценарии оценки, а не независимая оценка
+и не рыночная цена.
+Цели аутрича остаются целями, контакты — контактами, а пункт DARPA — это доступ к порталу подачи<!-- claim:rd-darpa-portal -->
+заявок, а не награда. Подробные<!-- /claim:rd-darpa-portal -->
+страницы написаны словами самого проекта, на 2 квартал 2026.<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-chart-company-164.svg" alt=""> **Как читать цифры и результаты.**<br>Выручка не публикуется, и ни одна сумма здесь не подтверждена банком. Патентов нет. Есть 7 заявок в 6 семействах, ни одна не выдана; их подали исследователи ASRP как физические лица. Нет подписанной лицензии на R&D, договора на продукт или госконтракта, грантов пока тоже нет. Внешние контакты — это контакты, а не партнёрства. Не заявлены ни эффект какого-либо продукта, ни клинический результат, ни точность прогнозов. Исследования независимо не воспроизведены. Меценатство — не доход. Цифры оценки — [внутренние модели](VALUATION_SUMMARY.ru.md), а не цена.<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-person-company.svg" alt=""> **Кто за этим стоит.**<br><!-- claim:s-mc-c13-readme -->Основатели: Денис Банченко, основатель и генеральный директор (CEO), и Валерия Овсянникова, основатель.<!-- /claim:s-mc-c13-readme --> CTO: Михаил Капустин.
+[Команда](TEAM.ru.md).<br clear="left">
 
 <picture><source media="(max-width: 600px)" srcset="assets/banner/hero-banner-mobile.ru.svg"><img src="assets/banner/hero-banner.ru.svg" width="100%" alt="Карта экосистемы ASRP: ночная обсерватория исследований у озера, из открытого купола поднимается луч. Над ней созвездиями горят проекты ASRP, среди них ASRP.science, школа Arcanum12th и GFS. Черта под именем показывает стадию: работает, построено, в разработке или в планах."></picture>
 
@@ -99,38 +108,72 @@
 **ЗАЯВЛЕНО** — взято из исходных документов, есть публичная ссылка, повторно не проверялось;
 **НЕ ПРОВЕРЕНО** — публичного подтверждения в этом репозитории нет.
 
-- Открытые репозитории исследований: [реверс-инжиниринг UAP](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study), [плазма крови](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study), [агроисследование](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study), [дрожжи](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study), [QTDSA](https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA) (публичный; проверено на GitHub 2026-12-21)<br>*Подтверждение:* публичные репозитории GitHub<br>*Статус проверки:* **ПРОВЕРЕНО**: публичные. Научные результаты внутри них здесь не рецензировались
-- 7 патентных заявок в 6 семействах (6 национальных в Казпатент, ни одна не выдана; заявка PCT по ASRP.art считается отозванной с 12.05.2026)<!-- /claim:s-rd-pct-withdrawn -->, <!-- claim:s-mc-c12-readme -->3 регистрации авторского права в США — произведения, не патенты (TXu002114560, TXu002116250, VAu001586295; см. [ASRP_Patents_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub))<!-- /claim:s-mc-c12-readme --><br>*Подтверждение:* номера заявок, совпадающие с [Научным хабом ASRP](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/patents/README.ru.md), и 7 публичных репозиториев с документацией в разделе [Исследования и ИС](RESEARCH_AND_IP.ru.md#портфель-исследований-и-патентов)<br>*Статус проверки:* Репозитории **ПРОВЕРЕНО**: публичные. Статус каждой заявки в реестре: **ЗАЯВЛЕНО**
-- 8 канонических публикаций на ResearchGate; <!-- claim:s-mc-c07-readme -->всего [Научный хаб ASRP](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/README.ru.md) перечисляет 11 публикаций и отчётов<!-- /claim:s-mc-c07-readme --><br>*Подтверждение:* записи ResearchGate и DOI в [whitepaper/README.ru.md](../whitepaper/README.ru.md)<br>*Статус проверки:* **ЗАЯВЛЕНО**. В списке 8 строк: 6 журнальных статей, 1 статья, изданная самим ASRP Science, и 1 технический отчёт. DOI на OSF открывается, второй DOI перенаправляет на сайт издателя; ResearchGate отклоняет автоматические запросы
-- Юридические лица: Florida LLC `L17000209665`; «ТОО ПНИР», БИН `240140033296` (адрес для патентной переписки)<br>*Подтверждение:* ссылки на реестры в разделе [Юридические лица](LEGAL_ENTITIES.ru.md)<br>*Статус проверки:* **ЗАЯВЛЕНО**. Ни одну ссылку на реестр не удалось открыть автоматически (SunBiz отклоняет автоматические запросы, одна казахстанская ссылка удалена, вторая не ответила); нужна ручная проверка
-- Интерактивный граф, 147 сущностей<br>*Подтверждение:* [`graph/asrp_kumu.json`](../graph/asrp_kumu.json), [онлайн-просмотр](https://asrp-graph.surge.sh/preview.html)<br>*Статус проверки:* **ПРОВЕРЕНО** подсчётом по файлу данных (147 сущностей, 246 связей)
-- Поддержка сообщества (пожертвования меценатов, не выручка): ≈$165 тыс. от 22 названных меценатов, со слов владельца, не проверено<br>*Подтверждение:* [asrp.tech/ru/patrons](https://asrp.tech/ru/patrons), список в разделе [Финансирование](FUNDING.ru.md)<br>*Статус проверки:* **ЗАЯВЛЕНО**. Перечисленные суммы дают $164,1 тыс. Исходник говорит о 7 уровнях, в его таблице их 6
-- Доступ к порталу подачи заявок DARPA BAA (16 сен. 2025), регистрация в Tesla Business Program (22 авг. 2025)<!-- /claim:s-rd-accreditation-dates --><br>*Подтверждение:* [Аккредитации](RESEARCH_AND_IP.ru.md#аккредитации-и-регистрации)<br>*Статус проверки:* **НЕ ПРОВЕРЕНО**. Пункт DARPA — это доступ для подачи заявок, а не награда по итогам конкурсного отбора
-- Внешние контакты: переговоры с Cortical Labs (последнее заявленное состояние: компания изучает исследование)<!-- /claim:tr-cortical-labs-negotiations -->, обмен сообщениями в LinkedIn с отдельными людьми из NSWC IHD и лаборатории Стэнфордского университета (ответа нет), <!-- claim:s-rd-doe-inferred-read -->предполагаемое первое прочтение репозитория UAP из сети Министерства энергетики США<!-- /claim:s-rd-doe-inferred-read --><br>*Подтверждение:* [Аутрич](OUTREACH.ru.md), [Кейсы](TRACK_RECORD.ru.md)<br>*Статус проверки:* **НЕ ПРОВЕРЕНО**. Ни один контрагент не подтверждал это публично; ни один из контактов не является партнёрством или контрактом
-- Охват каналов, например TikTok `@asrp.tech` — 6 014 подписчиков<br>*Подтверждение:* [Медиа и каналы](MEDIA_AND_CHANNELS.ru.md)<br>*Статус проверки:* **ЗАЯВЛЕНО** на 2 квартал 2026, повторно не измерялось
+<picture><source media="(max-width: 600px)" srcset="assets/sections/proof-key-mobile.ru.svg"><img src="assets/sections/proof-key.ru.svg" width="100%" alt="ПРОВЕРЕНО: есть подтверждение; ЗАЯВЛЕНО: есть публичная ссылка; НЕ ПРОВЕРЕНО: подтверждения здесь нет"></picture>
+
+<img align="left" width="44" src="assets/sections/in-check-proof-170.svg" alt=""> Открытые репозитории исследований: [реверс-инжиниринг UAP](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study), [плазма крови](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study), [агроисследование](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study), [дрожжи](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study), [QTDSA](https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA) (публичный; проверено на GitHub 2026-12-21)<br>*Подтверждение:* публичные репозитории GitHub<br>*Статус проверки:* **ПРОВЕРЕНО**: публичные. Научные результаты внутри них здесь не рецензировались<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-link-proof-240.svg" alt=""> 7 патентных заявок в 6 семействах (6 национальных в Казпатент, ни одна не выдана; заявка PCT по ASRP.art считается отозванной с 12.05.2026)<!-- /claim:s-rd-pct-withdrawn -->, <!-- claim:s-mc-c12-readme -->3 регистрации авторского права в США — произведения, не патенты (TXu002114560, TXu002116250, VAu001586295; см. [ASRP_Patents_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub))<!-- /claim:s-mc-c12-readme --><br>*Подтверждение:* номера заявок, совпадающие с [Научным хабом ASRP](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/patents/README.ru.md), и 7 публичных репозиториев с документацией в разделе [Исследования и ИС](RESEARCH_AND_IP.ru.md#портфель-исследований-и-патентов)<br>*Статус проверки:* Репозитории **ПРОВЕРЕНО**: публичные. Статус каждой заявки в реестре: **ЗАЯВЛЕНО**<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-link-proof-205.svg" alt=""> 8 канонических публикаций на ResearchGate; <!-- claim:s-mc-c07-readme -->всего [Научный хаб ASRP](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/README.ru.md) перечисляет 11 публикаций и отчётов<!-- /claim:s-mc-c07-readme --><br>*Подтверждение:* записи ResearchGate и DOI в [whitepaper/README.ru.md](../whitepaper/README.ru.md)<br>*Статус проверки:* **ЗАЯВЛЕНО**. В списке 8 строк: 6 журнальных статей, 1 статья, изданная самим ASRP Science, и 1 технический отчёт. DOI на OSF открывается, второй DOI перенаправляет на сайт издателя; ResearchGate отклоняет автоматические запросы<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-link-proof-205.svg" alt=""> Юридические лица: Florida LLC `L17000209665`; «ТОО ПНИР», БИН `240140033296` (адрес для патентной переписки)<br>*Подтверждение:* ссылки на реестры в разделе [Юридические лица](LEGAL_ENTITIES.ru.md)<br>*Статус проверки:* **ЗАЯВЛЕНО**. Ни одну ссылку на реестр не удалось открыть автоматически (SunBiz отклоняет автоматические запросы, одна казахстанская ссылка удалена, вторая не ответила); нужна ручная проверка<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-check-proof-100.svg" alt=""> Интерактивный граф, 147 сущностей<br>*Подтверждение:* [`graph/asrp_kumu.json`](../graph/asrp_kumu.json), [онлайн-просмотр](https://asrp-graph.surge.sh/preview.html)<br>*Статус проверки:* **ПРОВЕРЕНО** подсчётом по файлу данных (147 сущностей, 246 связей)<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-link-proof-170.svg" alt=""> Поддержка сообщества (пожертвования меценатов, не выручка): ≈$165 тыс. от 22 названных меценатов, со слов владельца, не проверено<br>*Подтверждение:* [asrp.tech/ru/patrons](https://asrp.tech/ru/patrons), список в разделе [Финансирование](FUNDING.ru.md)<br>*Статус проверки:* **ЗАЯВЛЕНО**. Перечисленные суммы дают $164,1 тыс. Исходник говорит о 7 уровнях, в его таблице их 6<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof-170.svg" alt=""> Доступ к порталу подачи заявок DARPA BAA (16 сен. 2025), регистрация в Tesla Business Program (22 авг. 2025)<!-- /claim:s-rd-accreditation-dates --><br>*Подтверждение:* [Аккредитации](RESEARCH_AND_IP.ru.md#аккредитации-и-регистрации)<br>*Статус проверки:* **НЕ ПРОВЕРЕНО**. Пункт DARPA — это доступ для подачи заявок, а не награда по итогам конкурсного отбора<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof-240.svg" alt=""> Внешние контакты: переговоры с Cortical Labs (последнее заявленное состояние: компания изучает исследование)<!-- /claim:tr-cortical-labs-negotiations -->, обмен сообщениями в LinkedIn с отдельными людьми из NSWC IHD и лаборатории Стэнфордского университета (ответа нет), <!-- claim:s-rd-doe-inferred-read -->предполагаемое первое прочтение репозитория UAP из сети Министерства энергетики США<!-- /claim:s-rd-doe-inferred-read --><br>*Подтверждение:* [Аутрич](OUTREACH.ru.md), [Кейсы](TRACK_RECORD.ru.md)<br>*Статус проверки:* **НЕ ПРОВЕРЕНО**. Ни один контрагент не подтверждал это публично; ни один из контактов не является партнёрством или контрактом<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-link-proof-100.svg" alt=""> Охват каналов, например TikTok `@asrp.tech` — 6 014 подписчиков<br>*Подтверждение:* [Медиа и каналы](MEDIA_AND_CHANNELS.ru.md)<br>*Статус проверки:* **ЗАЯВЛЕНО** на 2 квартал 2026, повторно не измерялось<br clear="left">
 
 ## Как читать подробные страницы
 
-- Подробные страницы написаны словами самого проекта, и местами они сильнее показанных доказательств; где именно, сказано в разделе «Статус подтверждений» в конце страницы.
-- Исследовательские гипотезы на них, включая биомедицинские, остаются рабочими гипотезами. Ни одна страница не делает регуляторных утверждений и утверждений о клинической эффективности.
-- Деньги считаются тремя раздельными видами: поддержка сообщества, коммерческая проверка и операционные результаты. См. [как считаются деньги](FUNDING.ru.md#как-на-этих-страницах-считаются-деньги) и [оценку коротко](VALUATION_SUMMARY.ru.md).
-- Каждое утверждение о цифрах, патентах, людях и деньгах сверено с фактом общей памяти на странице [Факты в памяти](MEMORY_FACTS.ru.md).
+<img align="left" width="64" src="assets/sections/in-doc2-company.svg" alt=""> Подробные страницы написаны словами самого проекта, и местами они сильнее показанных доказательств; где именно, сказано в разделе «Статус подтверждений» в конце страницы.<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-flask-company.svg" alt=""> Исследовательские гипотезы на них, включая биомедицинские, остаются рабочими гипотезами. Ни одна страница не делает регуляторных утверждений и утверждений о клинической эффективности.<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-coin-company.svg" alt=""> Деньги считаются тремя раздельными видами: поддержка сообщества, коммерческая проверка и операционные результаты. См. [как считаются деньги](FUNDING.ru.md#как-на-этих-страницах-считаются-деньги) и [оценку коротко](VALUATION_SUMMARY.ru.md).<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-link-company.svg" alt=""> Каждое утверждение о цифрах, патентах, людях и деньгах сверено с фактом общей памяти на странице [Факты в памяти](MEMORY_FACTS.ru.md).<br clear="left">
+
+<details><summary>Факты этой страницы и их источники</summary>
+
 <!-- memory-facts:start -->
 <!-- generated by tools/check_memory_sync.py --write; do not edit by hand -->
 **Факты в памяти.** Каждая цифра здесь ведёт к своему факту в общей памяти [ASRP_All_Memory](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory), со статусом и источником: [Меценаты: около $165 тыс. от 22 названных меценатов](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/patrons.md#patrons.c4-165k) · [Меценаты: публичный список даёт $164,1 тыс.](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/patrons.md#patrons.table-sums-164k) · [Исследования: 14 в реестре Научного хаба](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/research-hub.md#research-hub.registry-14-studies) · [Семейства исследований: 8](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/research-hub.md#research-hub.registry-8-families) · [Публичные исследования: 5 из 14](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/research-hub.md#research-hub.registry-5-public-studies) · [Публикации: 11 работ, 10 с DOI](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/research-hub.md#research-hub.registry-10-dois) · [Патентные заявки: 7 в 6 семействах (6 KZ + 1 PCT)](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/kazpatent.md#kazpatent.hub-7-applications-6-families) · [PCT/KZ2026/000010 считается отозванной с 12.05.2026](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/kazpatent.md#kazpatent.pct-deemed-withdrawn-2026-05-12) · [Ни один патент не выдан: это заявки, а не патенты](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/kazpatent.md#kazpatent.no-grant-documented) · [Авторское право США: 3 регистрации (произведения, не патенты)](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/us-copyrights.md#us-copyrights.hub-three-related) · [Денис Банченко: основатель и генеральный директор (CEO)](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/denis-banchenko.md#denis-banchenko.role-founder-ceo) · [Михаил Капустин: сооснователь, CTO](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/mykhailo-kapustin.md#mykhailo-kapustin.role-cto) · [Валерия Овсянникова: основатель, CBE](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp.md#asrp.team-cbe-cofounder) · [DAAT: 10 кристаллов по контрактам/предоплатам, не отгружены (со слов владельца, не проверено)](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/direct-sales-daat.md#direct-sales-daat.stated-10-units-prepaid) · [Шоколад: 60 плиток × €50 (со слов владельца, не проверено)](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.stated-chocolate-60-bars) · [Модель: затратная база репозиториев $1,81 млн (затраты, не рыночная стоимость)](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.model-repo-portfolio-1-81m) · [Модель: вычисленное ядро активов $1,28 млн (P50)](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.model-asset-core-1-28m). Все утверждения и как мы их формулируем: [Факты в памяти](MEMORY_FACTS.ru.md).
 <!-- memory-facts:end -->
 
+</details>
+
 Каждая подробная страница заканчивается своим разделом «Статус подтверждений», который делает то же самое
 для утверждений этой страницы.
 
 <!-- page-nav:start -->
-<!-- generated by tools/build_nav.py from docs/data/site_map.json; do not edit by hand -->
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+## Куда дальше
+
+Вы увидели, чем подтверждены слова. Дальше: что из этого уже построено. **[Что построено сегодня →](STATUS_TODAY.ru.md)**
+
+<a href="STATUS_TODAY.ru.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/go-status-today-mobile.ru.svg"><img src="assets/sections/go-status-today.ru.svg" width="100%" alt="Что построено сегодня"></picture></a>
+
+**Ещё за этой дверью**
+
+<a href="ASRP_IN_FIVE_MINUTES.ru.md"><img src="assets/sections/mini-asrp-in-five-minutes.ru.svg" width="148" alt="ASRP за пять минут"></a> <img src="assets/sections/here-at-a-glance.ru.svg" width="148" alt="Факты и подтверждения (вы здесь)"> <a href="STATUS_TODAY.ru.md"><img src="assets/sections/mini-status-today.ru.svg" width="148" alt="Что построено сегодня"></a> <a href="HOW_PROJECTS_CONNECT.ru.md"><img src="assets/sections/mini-how-projects-connect.ru.svg" width="148" alt="Как связаны проекты"></a> <a href="ECOSYSTEM.ru.md"><img src="assets/sections/mini-ecosystem.ru.svg" width="148" alt="Экосистема подробно"></a> <a href="ROADMAP.ru.md"><img src="assets/sections/mini-roadmap.ru.svg" width="148" alt="Дорожная карта"></a> <a href="TEAM.ru.md"><img src="assets/sections/mini-team.ru.svg" width="148" alt="Команда"></a> <a href="LEGAL_ENTITIES.ru.md"><img src="assets/sections/mini-legal-entities.ru.svg" width="148" alt="Юридические лица"></a> <a href="HISTORY_2026Q2.ru.md"><img src="assets/sections/mini-history-2026q2.ru.svg" width="148" alt="2 квартал 2026"></a>
+
+[ASRP за пять минут](ASRP_IN_FIVE_MINUTES.ru.md) · **Факты и подтверждения** · [Что построено сегодня](STATUS_TODAY.ru.md) · [Как связаны проекты](HOW_PROJECTS_CONNECT.ru.md) · [Экосистема подробно](ECOSYSTEM.ru.md) · [Дорожная карта](ROADMAP.ru.md) · [Команда](TEAM.ru.md) · [Юридические лица](LEGAL_ENTITIES.ru.md) · [2 квартал 2026](HISTORY_2026Q2.ru.md)
+
+**Вернуться к двери:** [Компания](sections/COMPANY.ru.md)
+
+<a href="sections/COMPANY.ru.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/gate-company-mobile.ru.svg"><img src="assets/sections/gate-company.ru.svg" width="100%" alt="Компания"></picture></a>
+
+**Все десять дверей:** [Компания](sections/COMPANY.ru.md) · [Исследования и патенты](sections/RESEARCH.ru.md) · [Медиа](sections/MEDIA_AND_JOURNAL.ru.md) · [Школа](sections/SCHOOL.ru.md) · [Экономика сознания](sections/GMS_AND_GFS.ru.md) · [Искусство, приборы, вещи](sections/ART_AND_GOODS.ru.md) · [Как мы зарабатываем](sections/HOW_ASRP_EARNS.ru.md) · [Партнёрам и меценатам](sections/PARTNERS_AND_PATRONS.ru.md) · [Технологии и ИИ](sections/TECHNOLOGY_AND_AI.ru.md) · [Память и хабы](sections/REPOSITORIES.ru.md)
+
+[Главная страница](../README.ru.md) · [Все страницы](README.ru.md)
 
 ---
-
-[← ASRP за пять минут](ASRP_IN_FIVE_MINUTES.ru.md) · [Компания](sections/COMPANY.ru.md) · [Как связаны проекты →](HOW_PROJECTS_CONNECT.ru.md)
-
-[↑ Главная](../README.ru.md) · [ASRP за пять минут](ASRP_IN_FIVE_MINUTES.ru.md) · [Все страницы](README.ru.md)
 
 **Последнее обновление:** 2026-12-30 · [↑ Наверх](#экосистема-asrp--коротко-и-с-подтверждениями) · [EN](AT_A_GLANCE.md) · [RU](AT_A_GLANCE.ru.md)
 

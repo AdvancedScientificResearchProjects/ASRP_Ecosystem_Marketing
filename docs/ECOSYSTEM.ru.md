@@ -1,21 +1,23 @@
 **[English](ECOSYSTEM.md) | Русский**
 
-[Экосистема ASRP](../README.ru.md) → [Компания](sections/COMPANY.ru.md) → **Экосистема**
-
-<!-- section-nav:start -->
-В этом разделе: [ASRP за пять минут](ASRP_IN_FIVE_MINUTES.ru.md) · [Факты и подтверждения](AT_A_GLANCE.ru.md) · [Как связаны проекты](HOW_PROJECTS_CONNECT.ru.md) · [Команда](TEAM.ru.md) · [Юридические лица](LEGAL_ENTITIES.ru.md) · [Что построено сегодня](STATUS_TODAY.ru.md) · [Дорожная карта](ROADMAP.ru.md) · **Экосистема подробно** · [2 квартал 2026](HISTORY_2026Q2.ru.md)
-
-<!-- section-nav:end -->
-
-<div align="center">
+[Экосистема ASRP](../README.ru.md) → [Компания](sections/COMPANY.ru.md) → **Карта экосистемы и статус компонентов**
 
 # Экосистема ASRP — Карта экосистемы и статус компонентов
 
-</div>
+<!-- section-nav:start -->
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-ecosystem-mobile.ru.svg"><img src="assets/sections/open-ecosystem.ru.svg" width="100%" alt="Дерево: корни — это исследования, на ветвях — школа, медиа, искусство, программы, сны и товары."></picture>
+
+*Дерево: корни — это исследования, на ветвях — школа, медиа, искусство, программы, сны и товары.*
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/facts-ecosystem-mobile.ru.svg"><img src="assets/sections/facts-ecosystem.ru.svg" width="100%" alt="Главное. Один аккаунт: зовётся ASRP ID; Сеть GMS: сны, прогнозы, права (план); 7 заявок: в 6 семействах; 14 исследований: в 8 семействах"></picture>
+
+**На этой странице:** [О проекте](#о-проекте) · [Карта экосистемы](#карта-экосистемы) · [Статус компонентов](#статус-компонентов) · [Статус подтверждений](#статус-подтверждений) · [Куда дальше](#куда-дальше)
+
+<!-- section-nav:end -->
 
 > Статусы и цифры на этой странице приведены на 2 квартал 2026, если не указана другая дата, и даны со слов проекта; независимо они не перепроверялись.<!-- /claim:eco-stance-stated-not-verified --> Строки с датой 29 декабря 2026 обновлены в этот день; строки без даты по-прежнему описывают 2 квартал 2026.
-
----
 
 ## О проекте
 
@@ -51,8 +53,6 @@
 - ⚙️ **R&D / Deep Tech** — Реверс UAP, исследования гиперболических полей, прогнозирование, нейроинтерфейсы, биомед, AI, экологический мониторинг ([EcoMonitor](PRODUCT_ECOMONITOR.ru.md)).
 - 🎨 **Технологии сознания** — ASRP.art, ASRP.drift (PlayOne), Global Mental System, ASRP.dance.
 - 💱 **Коммерция и Lifestyle** — ASRP.exchange, ASRP.fashion, Kapusta.money, Body Food System.
-
----
 
 ## Карта экосистемы
 
@@ -97,8 +97,6 @@
 *На 29 декабря 2026. Рисунок 2 квартала 2026 — в [истории](HISTORY_2026Q2.ru.md#02-money-flow).*
 
 > Полная цепочка от исследования к медиа и аудитории — в отдельной схеме [Частотная лестница контента](MEDIA_AND_CHANNELS.ru.md). Способы зарабатывать и их стадии — на странице [Как зарабатывает ASRP](MONEY_WHEEL.ru.md).
-
----
 
 ## Статус компонентов
 
@@ -196,46 +194,85 @@ Global Mental System (GMS): сеть людей и их состояний со�
 
 > 🔐 Часть материалов требует NDA.
 
----
-
 ## Статус подтверждений
 
 Проверено 17 ноября 2026. **ПРОВЕРЕНО** — подтверждено автоматическим запросом или файлом в этом репозитории; **ЗАЯВЛЕНО** — утверждение самого проекта с публичной ссылкой, по которой может пройти читатель, повторно не проверялось; **НЕ ПРОВЕРЕНО** — публичного подтверждения в этом репозитории нет.
 
-- **ЗАЯВЛЕНО** · Опубликованные адреса asrp.media, asrp.science, asrp.tech, Arcanum12th_BOT, Arcanum12th.education и YouTube @ASRPtech работают<br>*Подтверждение:* Перечисленные URL вернули HTTP 200 17.11.2026; это показывает, что страницы существуют, но не их содержание и не использование
-- **ЗАЯВЛЕНО** · Один аккаунт, ASRP ID, используется в СМИ, журнале, школе, боте и на арт-площадке (29 декабря 2026)<br>*Подтверждение:* описано на странице [Хребет: asrp.tech](TECH_BACKBONE.ru.md) по коду продуктов, который закрыт; по открытым источникам не проверялось
-- **ЗАЯВЛЕНО** · ASRP.science — самоиздаваемый научный журнал (рецензирование не задокументировано)<br>*Подтверждение:* Ссылка asrp.science вернула 200; процесс рецензирования, выпуски и редколлегия на странице не показаны
-- **НЕ ПРОВЕРЕНО** · Организация имеет доступ к порталу DARPA BAA (не награда) и регистрацию в Tesla Business Program<br>*Подтверждение:* Отсылка на страницу «Исследования и IP»; там вход в DARPA указан как предоставляемый под NDA, публичного документа нет
-- **ЗАЯВЛЕНО** · 7 патентных заявок в 6 семействах (6 национальных в Казпатент, ни одна не выдана; заявка PCT по ASRP.art считается отозванной с 12.05.2026), 3 регистрации авторского права в США (произведения, не патенты) и технический отчёт по ASRP.drift<br>*Подтверждение:* Числа как в Научном хабе ASRP; репозитории патентных заявок и страница asrp.drift (200) приведены на странице «Исследования и IP»; записи в реестрах не проверялись
-- **ПРОВЕРЕНО** · Для патентной заявки Inspira-X и авторского права Body Food System есть публичные репозитории<br>*Подтверждение:* Оба адреса GitHub вернули 200 17.11.2026
-- **ЗАЯВЛЕНО** · Сбор данных учеников (генетика, ЭЭГ, кожно-гальваническая реакция, вегетативные метрики) для публикаций, GFS и GMS — план, для него нужно отдельное согласие; сегодня ничего из этого не собирают<br>*Подтверждение:* заявление проекта, 30 декабря 2026 года
-- **ЗАЯВЛЕНО** · Рейтинг Kapusta (точность повышает статус, неточность снижает) — концепция проекта; в патентной заявке GFS описана только награда за данные и подтверждённые совпадения<br>*Подтверждение:* Текст заявки сверен с этой страницей 11.12.2026, рейтинга в нём нет; репозиторий патентной заявки GFS приведён на странице «Исследования и IP»
-- **ЗАЯВЛЕНО** · GMS — зонтичная сеть, GFS — её подпроект; сеть спроектирована, но не развёрнута<br>*Подтверждение:* статья DOI 10.33140/JIBF.03.01.03 и слова владельца от 29 декабря 2026 года
-- **НЕ ПРОВЕРЕНО** · Нарратив продукта GFS полностью публичен, исходный код закрыт<br>*Подтверждение:* Ссылка на репозиторий gfs-model не открывается публично (404); публичного подтверждения кода и причин закрытия нет
-- **НЕ ПРОВЕРЕНО** · Репозитории ASRP.art и DAAT Crystal Study существуют; исследование DAAT находится на стадии набора участников<br>*Подтверждение:* Оба репозитория не открываются публично (404); набор участников ничем не подтверждён
-- **НЕ ПРОВЕРЕНО** · Продукты раздела «Active Development» имеют рабочие прототипы, патентные заявки или активные пилоты<br>*Подтверждение:* Приведены только страницы проектов asrp.tech (200); документов о прототипах, пилотах или защите нет
-- **ЗАЯВЛЕНО** · Inspira-X — двухканальный пневмограф и ЭКГ, 22 дыхательные методики<br>*Подтверждение:* Страница проекта asrp.tech/ru/projects/inspira-x и репозиторий патентной заявки вернули 200; характеристики не перепроверялись
-- **ПРОВЕРЕНО** · Четыре репозитория исследований, которые продвигает эта страница, публичны: UAP Reverse Engineering, Blood Plasma, Agricultural, Yeast; <!-- claim:s-eco-four-repos-public -->Научный хаб ASRP насчитывает 5 публичных из 14<!-- /claim:s-eco-four-repos-public --> (пятое — [QTDSA](https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA))<br>*Подтверждение:* Все четыре адреса GitHub вернули 200 17.11.2026; число 5 — по хабу (21.12.2026)
-- **ЗАЯВЛЕНО** · Исследование плазмы крови: поисковый пилот, лучший результат наводящий, но неубедительный; агро-исследование: запланировано, результатов нет; исследование UAP: описательные результаты, не валидация<br>*Подтверждение:* Статусы по Научному хабу ASRP на 26.12.2026
-- **НЕ ПРОВЕРЕНО** · Исследование UAP публично, часть материалов под NDA<br>*Подтверждение:* Репозиторий существует (200); материалы под NDA по открытым источникам проверить нельзя
-- **ЗАЯВЛЕНО** · У исследования дрожжей есть проект на OSF; регистрация не подтверждена<br>*Подтверждение:* <!-- claim:s-eco-yeast-osf-link -->Ссылка osf.io/Jgt3h (на странице «Исследования и IP») вернула 200; это проект, а не регистрация<!-- /claim:s-eco-yeast-osf-link -->
-- **НЕ ПРОВЕРЕНО** · Предрегистрация исследований растений и икры рыбы в OSF планировалась на 22.04.2026<br>*Подтверждение:* Плановая дата раньше даты проверки; регистрации и ссылки на странице нет
-- **НЕ ПРОВЕРЕНО** · Домены для ASRPshop, поддомена /stock и краудфандинга Inspira-X приобретены, объём продуктов определён<br>*Подтверждение:* на странице нет
-- **НЕ ПРОВЕРЕНО** · Три фрагмента (каждый помечен ⚠️ на этой странице) помечены как расходящиеся в английском и русском исходниках<br>*Подтверждение:* Языковые версии различаются; см. отчёт по ссылке в пометках; расходящиеся формулировки не устранены
+<picture><source media="(max-width: 600px)" srcset="assets/sections/proof-key-mobile.ru.svg"><img src="assets/sections/proof-key.ru.svg" width="100%" alt="ПРОВЕРЕНО: есть подтверждение; ЗАЯВЛЕНО: есть публичная ссылка; НЕ ПРОВЕРЕНО: подтверждения здесь нет"></picture>
+
+<img align="left" width="44" src="assets/sections/in-link-proof-134.svg" alt=""> **ЗАЯВЛЕНО** · Опубликованные адреса asrp.media, asrp.science, asrp.tech, Arcanum12th_BOT, Arcanum12th.education и YouTube @ASRPtech работают<br>*Подтверждение:* Перечисленные URL вернули HTTP 200 17.11.2026; это показывает, что страницы существуют, но не их содержание и не использование<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-link-proof-134.svg" alt=""> **ЗАЯВЛЕНО** · Один аккаунт, ASRP ID, используется в СМИ, журнале, школе, боте и на арт-площадке (29 декабря 2026)<br>*Подтверждение:* описано на странице [Хребет: asrp.tech](TECH_BACKBONE.ru.md) по коду продуктов, который закрыт; по открытым источникам не проверялось<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-link-proof-134.svg" alt=""> **ЗАЯВЛЕНО** · ASRP.science — самоиздаваемый научный журнал (рецензирование не задокументировано)<br>*Подтверждение:* Ссылка asrp.science вернула 200; процесс рецензирования, выпуски и редколлегия на странице не показаны<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof-134.svg" alt=""> **НЕ ПРОВЕРЕНО** · Организация имеет доступ к порталу DARPA BAA (не награда) и регистрацию в Tesla Business Program<br>*Подтверждение:* Отсылка на страницу «Исследования и IP»; там вход в DARPA указан как предоставляемый под NDA, публичного документа нет<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-link-proof-240.svg" alt=""> **ЗАЯВЛЕНО** · 7 патентных заявок в 6 семействах (6 национальных в Казпатент, ни одна не выдана; заявка PCT по ASRP.art считается отозванной с 12.05.2026), 3 регистрации авторского права в США (произведения, не патенты) и технический отчёт по ASRP.drift<br>*Подтверждение:* Числа как в Научном хабе ASRP; репозитории патентных заявок и страница asrp.drift (200) приведены на странице «Исследования и IP»; записи в реестрах не проверялись<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-check-proof-100.svg" alt=""> **ПРОВЕРЕНО** · Для патентной заявки Inspira-X и авторского права Body Food System есть публичные репозитории<br>*Подтверждение:* Оба адреса GitHub вернули 200 17.11.2026<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-link-proof-134.svg" alt=""> **ЗАЯВЛЕНО** · Сбор данных учеников (генетика, ЭЭГ, кожно-гальваническая реакция, вегетативные метрики) для публикаций, GFS и GMS — план, для него нужно отдельное согласие; сегодня ничего из этого не собирают<br>*Подтверждение:* заявление проекта, 30 декабря 2026 года<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-link-proof-170.svg" alt=""> **ЗАЯВЛЕНО** · Рейтинг Kapusta (точность повышает статус, неточность снижает) — концепция проекта; в патентной заявке GFS описана только награда за данные и подтверждённые совпадения<br>*Подтверждение:* Текст заявки сверен с этой страницей 11.12.2026, рейтинга в нём нет; репозиторий патентной заявки GFS приведён на странице «Исследования и IP»<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-link-proof-134.svg" alt=""> **ЗАЯВЛЕНО** · GMS — зонтичная сеть, GFS — её подпроект; сеть спроектирована, но не развёрнута<br>*Подтверждение:* статья DOI 10.33140/JIBF.03.01.03 и слова владельца от 29 декабря 2026 года<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof-100.svg" alt=""> **НЕ ПРОВЕРЕНО** · Нарратив продукта GFS полностью публичен, исходный код закрыт<br>*Подтверждение:* Ссылка на репозиторий gfs-model не открывается публично (404); публичного подтверждения кода и причин закрытия нет<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof-134.svg" alt=""> **НЕ ПРОВЕРЕНО** · Репозитории ASRP.art и DAAT Crystal Study существуют; исследование DAAT находится на стадии набора участников<br>*Подтверждение:* Оба репозитория не открываются публично (404); набор участников ничем не подтверждён<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof-134.svg" alt=""> **НЕ ПРОВЕРЕНО** · Продукты раздела «Active Development» имеют рабочие прототипы, патентные заявки или активные пилоты<br>*Подтверждение:* Приведены только страницы проектов asrp.tech (200); документов о прототипах, пилотах или защите нет<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-link-proof-100.svg" alt=""> **ЗАЯВЛЕНО** · Inspira-X — двухканальный пневмограф и ЭКГ, 22 дыхательные методики<br>*Подтверждение:* Страница проекта asrp.tech/ru/projects/inspira-x и репозиторий патентной заявки вернули 200; характеристики не перепроверялись<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-check-proof-170.svg" alt=""> **ПРОВЕРЕНО** · Четыре репозитория исследований, которые продвигает эта страница, публичны: UAP Reverse Engineering, Blood Plasma, Agricultural, Yeast; <!-- claim:s-eco-four-repos-public -->Научный хаб ASRP насчитывает 5 публичных из 14<!-- /claim:s-eco-four-repos-public --> (пятое — [QTDSA](https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA))<br>*Подтверждение:* Все четыре адреса GitHub вернули 200 17.11.2026; число 5 — по хабу (21.12.2026)<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-link-proof-134.svg" alt=""> **ЗАЯВЛЕНО** · Исследование плазмы крови: поисковый пилот, лучший результат наводящий, но неубедительный; агро-исследование: запланировано, результатов нет; исследование UAP: описательные результаты, не валидация<br>*Подтверждение:* Статусы по Научному хабу ASRP на 26.12.2026<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof-100.svg" alt=""> **НЕ ПРОВЕРЕНО** · Исследование UAP публично, часть материалов под NDA<br>*Подтверждение:* Репозиторий существует (200); материалы под NDA по открытым источникам проверить нельзя<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-link-proof-100.svg" alt=""> **ЗАЯВЛЕНО** · У исследования дрожжей есть проект на OSF; регистрация не подтверждена<br>*Подтверждение:* <!-- claim:s-eco-yeast-osf-link -->Ссылка osf.io/Jgt3h (на странице «Исследования и IP») вернула 200; это проект, а не регистрация<!-- /claim:s-eco-yeast-osf-link --><br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof-134.svg" alt=""> **НЕ ПРОВЕРЕНО** · Предрегистрация исследований растений и икры рыбы в OSF планировалась на 22.04.2026<br>*Подтверждение:* Плановая дата раньше даты проверки; регистрации и ссылки на странице нет<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof-100.svg" alt=""> **НЕ ПРОВЕРЕНО** · Домены для ASRPshop, поддомена /stock и краудфандинга Inspira-X приобретены, объём продуктов определён<br>*Подтверждение:* на странице нет<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof-134.svg" alt=""> **НЕ ПРОВЕРЕНО** · Три фрагмента (каждый помечен ⚠️ на этой странице) помечены как расходящиеся в английском и русском исходниках<br>*Подтверждение:* Языковые версии различаются; см. отчёт по ссылке в пометках; расходящиеся формулировки не устранены<br clear="left">
+
+<details><summary>Факты этой страницы и их источники</summary>
 
 <!-- memory-facts:start -->
 <!-- generated by tools/check_memory_sync.py --write; do not edit by hand -->
 **Факты в памяти.** Каждая цифра здесь ведёт к своему факту в общей памяти [ASRP_All_Memory](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory), со статусом и источником: [Исследования: 14 в реестре Научного хаба](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/research-hub.md#research-hub.registry-14-studies) · [Семейства исследований: 8](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/research-hub.md#research-hub.registry-8-families) · [Публичные исследования: 5 из 14](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/research-hub.md#research-hub.registry-5-public-studies). Все утверждения и как мы их формулируем: [Факты в памяти](MEMORY_FACTS.ru.md).
 <!-- memory-facts:end -->
 
+</details>
+
 <!-- page-nav:start -->
-<!-- generated by tools/build_nav.py from docs/data/site_map.json; do not edit by hand -->
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+## Куда дальше
+
+Вы увидели все ветви. Дальше: в каком порядке они должны расти. **[Дорожная карта →](ROADMAP.ru.md)**
+
+<a href="ROADMAP.ru.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/go-roadmap-mobile.ru.svg"><img src="assets/sections/go-roadmap.ru.svg" width="100%" alt="Дорожная карта"></picture></a>
+
+**Ещё за этой дверью**
+
+<a href="ASRP_IN_FIVE_MINUTES.ru.md"><img src="assets/sections/mini-asrp-in-five-minutes.ru.svg" width="148" alt="ASRP за пять минут"></a> <a href="AT_A_GLANCE.ru.md"><img src="assets/sections/mini-at-a-glance.ru.svg" width="148" alt="Факты и подтверждения"></a> <a href="STATUS_TODAY.ru.md"><img src="assets/sections/mini-status-today.ru.svg" width="148" alt="Что построено сегодня"></a> <a href="HOW_PROJECTS_CONNECT.ru.md"><img src="assets/sections/mini-how-projects-connect.ru.svg" width="148" alt="Как связаны проекты"></a> <img src="assets/sections/here-ecosystem.ru.svg" width="148" alt="Экосистема подробно (вы здесь)"> <a href="ROADMAP.ru.md"><img src="assets/sections/mini-roadmap.ru.svg" width="148" alt="Дорожная карта"></a> <a href="TEAM.ru.md"><img src="assets/sections/mini-team.ru.svg" width="148" alt="Команда"></a> <a href="LEGAL_ENTITIES.ru.md"><img src="assets/sections/mini-legal-entities.ru.svg" width="148" alt="Юридические лица"></a> <a href="HISTORY_2026Q2.ru.md"><img src="assets/sections/mini-history-2026q2.ru.svg" width="148" alt="2 квартал 2026"></a>
+
+[ASRP за пять минут](ASRP_IN_FIVE_MINUTES.ru.md) · [Факты и подтверждения](AT_A_GLANCE.ru.md) · [Что построено сегодня](STATUS_TODAY.ru.md) · [Как связаны проекты](HOW_PROJECTS_CONNECT.ru.md) · **Экосистема подробно** · [Дорожная карта](ROADMAP.ru.md) · [Команда](TEAM.ru.md) · [Юридические лица](LEGAL_ENTITIES.ru.md) · [2 квартал 2026](HISTORY_2026Q2.ru.md)
+
+**Вернуться к двери:** [Компания](sections/COMPANY.ru.md)
+
+<a href="sections/COMPANY.ru.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/gate-company-mobile.ru.svg"><img src="assets/sections/gate-company.ru.svg" width="100%" alt="Компания"></picture></a>
+
+**Все десять дверей:** [Компания](sections/COMPANY.ru.md) · [Исследования и патенты](sections/RESEARCH.ru.md) · [Медиа](sections/MEDIA_AND_JOURNAL.ru.md) · [Школа](sections/SCHOOL.ru.md) · [Экономика сознания](sections/GMS_AND_GFS.ru.md) · [Искусство, приборы, вещи](sections/ART_AND_GOODS.ru.md) · [Как мы зарабатываем](sections/HOW_ASRP_EARNS.ru.md) · [Партнёрам и меценатам](sections/PARTNERS_AND_PATRONS.ru.md) · [Технологии и ИИ](sections/TECHNOLOGY_AND_AI.ru.md) · [Память и хабы](sections/REPOSITORIES.ru.md)
+
+[Главная страница](../README.ru.md) · [Все страницы](README.ru.md)
 
 ---
-
-[← Дорожная карта](ROADMAP.ru.md) · [Компания](sections/COMPANY.ru.md) · [Экосистема на 2 квартал 2026 года →](HISTORY_2026Q2.ru.md)
-
-[↑ Главная](../README.ru.md) · [ASRP за пять минут](ASRP_IN_FIVE_MINUTES.ru.md) · [Все страницы](README.ru.md)
 
 **Последнее обновление:** 2026-12-30 · [↑ Наверх](#экосистема-asrp--карта-экосистемы-и-статус-компонентов) · [EN](ECOSYSTEM.md) · [RU](ECOSYSTEM.ru.md)
 

@@ -2,20 +2,24 @@
 
 [Экосистема ASRP](../README.ru.md) → [Экономика сознания](sections/GMS_AND_GFS.ru.md) → **Global Forecasting System (GFS)**
 
+# Экосистема ASRP — Global Forecasting System (GFS)
+
 <!-- section-nav:start -->
-В этом разделе: [GMS](PRODUCT_GMS.ru.md) · **GFS** · [ASRP.exchange](PRODUCT_EXCHANGE.ru.md) · [«Капуста»](PRODUCT_KAPUSTA.ru.md) · [ASRP.drift](PRODUCT_DRIFT.ru.md) · [ASRP.dance](PRODUCT_DANCE.ru.md) · [Body Food System](PRODUCT_BODY_FOOD.ru.md)
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+**Стадия:** <img src="assets/sections/stage-5.ru.svg" height="24" align="absmiddle" alt="в разработке">
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-gfs-mobile.ru.svg"><img src="assets/sections/open-product-gfs.ru.svg" width="100%" alt="Запись сна и газета. Одинаковые маркеры соединены пунктиром, один остался без пары, между листами — знак вопроса."></picture>
+
+*Запись сна и газета. Одинаковые маркеры соединены пунктиром, один остался без пары, между листами — знак вопроса.*
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/facts-product-gfs-mobile.ru.svg"><img src="assets/sections/facts-product-gfs.ru.svg" width="100%" alt="Главное. Дневник снов: в боте школы (работает); API-ключи: тарифы и подписки (построено); Прогнозы: для компаний и людей (в разработке); Модель маркеров: места, люди, предметы (в разработке)"></picture>
+
+**На этой странице:** [Как GFS работает внутри Global Mental System](#как-gfs-работает-внутри-global-mental-system) · [Место в колесе денег](#место-в-колесе-денег) · [Как GFS будет зарабатывать](#как-gfs-будет-зарабатывать) · [Что построено сегодня](#что-построено-сегодня) · [Как работают сотрудники и клиенты](#как-работают-сотрудники-и-клиенты) · [Цифры](#цифры) · [Что осталось сделать](#что-осталось-сделать) · [Что говорить вне ASRP](#что-говорить-вне-asrp) · [Куда дальше](#куда-дальше)
 
 <!-- section-nav:end -->
 
-<div align="center">
-
-# Экосистема ASRP — Global Forecasting System (GFS)
-
-</div>
-
 > Статусы и цифры на этой странице приведены на 29 декабря 2026 года. Продаж GFS в записях нет, поэтому денежных сумм здесь нет.
-
----
 
 GFS (глобальная система прогнозирования) — одна из частей **[Global Mental System](PRODUCT_GMS.ru.md)** (GMS), сети, которую строит ASRP: люди, их состояния сознания и права на них. В этой сети GFS отвечает за прогнозы. Она задумана так, чтобы сравнивать сны с новостями, данными рынков и реальными событиями, а подтверждённые совпадения превращать в прогнозы, которые смогут купить компании, государства и люди. Подписка на сервис построена частично, выдача прогнозов в разработке, а GMS в целом — в планах.
 
@@ -31,14 +35,19 @@ Global Mental System (GMS): сеть людей и их состояний со�
 
 Это круг, который начинается с человека и к нему же возвращается:
 
-| Шаг | Что происходит | Стадия |
-|---|---|---|
-| **1. Человек** | учится запоминать сны и управлять ими; этому учит [школа](SCHOOL.ru.md#школа-внутри-global-mental-system) | работает |
-| **2. Бот** | человек записывает сон в дневник в боте школы | работает |
-| **3. [GMS](PRODUCT_GMS.ru.md)** | сон попадает в базу, его относят к категории и дают идентификатор; права сновидец оставляет себе, продаёт или даёт лицензию | план |
-| **4. GFS** | сны сравниваются с дневниками событий, новостями и данными рынков | в разработке |
-| **5. Биржа** | прогнозы и права предлагаются на [ASRP.exchange](PRODUCT_EXCHANGE.ru.md); прогноз можно купить и напрямую или через API | биржа: план; API-ключи: построено |
-| **6. Награда** | сновидец получает [«Капусту»](PRODUCT_KAPUSTA.ru.md), и больше — если сон подтвердило событие | баланс: построено; награда за совпадение: план |
+<sub>Шаг · Что происходит · Стадия</sub>
+
+<img align="left" width="64" src="assets/sections/in-person-gms.svg" alt=""> **1. Человек**<br>учится запоминать сны и управлять ими; этому учит [школа](SCHOOL.ru.md#школа-внутри-global-mental-system)<br>*Стадия:* <img src="assets/sections/stage-0.ru.svg" height="24" align="absmiddle" alt="работает"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-pencil-gms.svg" alt=""> **2. Бот**<br>человек записывает сон в дневник в боте школы<br>*Стадия:* <img src="assets/sections/stage-0.ru.svg" height="24" align="absmiddle" alt="работает"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-gms-gms-92.svg" alt=""> **3. [GMS](PRODUCT_GMS.ru.md)**<br>сон попадает в базу, его относят к категории и дают идентификатор; права сновидец оставляет себе, продаёт или даёт лицензию<br>*Стадия:* <img src="assets/sections/stage-6.ru.svg" height="24" align="absmiddle" alt="план"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-gfs-gms.svg" alt=""> **4. GFS**<br>сны сравниваются с дневниками событий, новостями и данными рынков<br>*Стадия:* <img src="assets/sections/stage-5.ru.svg" height="24" align="absmiddle" alt="в разработке"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-exchange-gms-92.svg" alt=""> **5. Биржа**<br>прогнозы и права предлагаются на [ASRP.exchange](PRODUCT_EXCHANGE.ru.md); прогноз можно купить и напрямую или через API<br>*Стадия:* биржа: <img src="assets/sections/stage-6.ru.svg" height="24" align="absmiddle" alt="план">; API-ключи: <img src="assets/sections/stage-1.ru.svg" height="24" align="absmiddle" alt="построено"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-kapusta-gms.svg" alt=""> **6. Награда**<br>сновидец получает [«Капусту»](PRODUCT_KAPUSTA.ru.md), и больше — если сон подтвердило событие<br>*Стадия:* баланс: <img src="assets/sections/stage-1.ru.svg" height="24" align="absmiddle" alt="построено">; награда за совпадение: <img src="assets/sections/stage-6.ru.svg" height="24" align="absmiddle" alt="план"><br clear="left">
 
 Сегодня «Капуста» — внутренний баланс, токен не выпускался. По замыслу она станет ещё и рейтингом: чем чаще сны человека совпадают с событиями, тем выше он стоит. Тот же путь, нарисованный замкнутым кругом, — это [контур 4](PRODUCT_LINES.ru.md#контур-4-от-снов-к-прогнозам).
 
@@ -52,19 +61,21 @@ Global Mental System (GMS): сеть людей и их состояний со�
 
 GFS должна приносить деньги снаружи: компания или государственный орган платит за прогнозы, и эти деньги идут на исследования. Путь продажи показан на странице [Как зарабатывает ASRP](MONEY_WHEEL.ru.md).
 
-| Линия | Что происходит | Стадия |
-|---|---|---|
-| Договоры с компаниями и государством → исследования | Покупатели платят за прогнозы GFS и лицензии | план |
+<sub>Линия · Что происходит · Стадия</sub>
+
+<img align="left" width="64" src="assets/sections/in-wheel-gms.svg" alt=""> **Договоры с компаниями и государством → исследования**<br>Покупатели платят за прогнозы GFS и лицензии<br>*Стадия:* <img src="assets/sections/stage-6.ru.svg" height="24" align="absmiddle" alt="план"><br clear="left">
 
 GFS — единственный из основных продуктов, который ещё не подключён к asrp.tech. Это [хребет](TECH_BACKBONE.ru.md) экосистемы: он даёт остальным продуктам один аккаунт и общую оплату.
 
 ## Как GFS будет зарабатывать
 
-| Механизм | Стадия | Что известно о суммах |
-|---|---|---|
-| Платные тарифы и подписки | в разработке: тарифы и подписки построены, приём оплаты не закончен | — |
-| Доступ для программ клиента по API-ключам | в разработке: ключи построены, выдача прогнозов не закончена | — |
-| Договоры с компаниями и государственными органами | план | Подписанных договоров в архиве нет |
+<sub>Механизм · Стадия · Что известно о суммах</sub>
+
+<img align="left" width="64" src="assets/sections/in-coin-gms.svg" alt=""> **Платные тарифы и подписки**<br><img src="assets/sections/stage-5.ru.svg" height="24" align="absmiddle" alt="в разработке">: тарифы и подписки построены, приём оплаты не закончен<br>*Что известно о суммах:* —<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-key-gms.svg" alt=""> **Доступ для программ клиента по API-ключам**<br><img src="assets/sections/stage-5.ru.svg" height="24" align="absmiddle" alt="в разработке">: ключи построены, выдача прогнозов не закончена<br>*Что известно о суммах:* —<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-rings-gms.svg" alt=""> **Договоры с компаниями и государственными органами**<br><img src="assets/sections/stage-6.ru.svg" height="24" align="absmiddle" alt="план"><br>*Что известно о суммах:* Подписанных договоров в архиве нет<br clear="left">
 
 ## Что построено сегодня
 
@@ -76,7 +87,7 @@ GFS — единственный из основных продуктов, ко�
 
 ### Откуда взялась идея
 
-GFS выросла из работы ASRP со снами. Путь идеи виден по пяти научным статьям: как вызывать осознанные сновидения (март 2023), «Рынок-Банченко» (август 2023), синхронизация сновидений (январь 2024), прогнозирование (июль 2024) и устройство [GMS и GFS](https://doi.org/10.33140/JIBF.03.01.03) (январь 2025). В интервью октября 2024 года GFS названа прямо. Записи собраны на странице [Что уже работает вместе](CHAINS.ru.md). Они показывают, как развивалась идея, но не доказывают, что прогнозы работают.
+GFS выросла из работы ASRP со снами. Путь идеи виден по пяти научным статьям: [как вызывать осознанные сновидения](https://doi.org/10.15761/JBN.1000134) (март 2023), [«Рынок-Банченко»](https://doi.org/10.55186/2413046X_2023_8_8_414) (август 2023), [синхронизация сновидений](https://doi.org/10.33140/IIMJ.02.01.06) (январь 2024), [прогнозирование](https://doi.org/10.33425/2690-8077.1119) (июль 2024) и устройство [GMS и GFS](https://doi.org/10.33140/JIBF.03.01.03) (январь 2025). В интервью октября 2024 года GFS названа прямо. Записи собраны на странице [Что уже работает вместе](CHAINS.ru.md). Они показывают, как развивалась идея, но не доказывают, что прогнозы работают.
 
 Патентную заявку на GFS подали исследователи как физические лица. Патент не выдан; подробнее — на странице [Исследования, патентные заявки и аккредитации](RESEARCH_AND_IP.ru.md).
 
@@ -90,30 +101,41 @@ GFS выросла из работы ASRP со снами. Путь идеи в�
 
 ## Как работают сотрудники и клиенты
 
-- **Веб-интерфейс.** Здесь клиент будет управлять тарифом, подпиской и API-ключами.
-- **API-ключи.** С ними программа клиента сможет запрашивать данные без веб-интерфейса.
-- **Авторские серверы с личным ключом.** Они работают у журнала, СМИ, школы и арт-площадки. У GFS такого сервера нет.
-- **Агенты.** Отдельный пакет [AION](AION_AND_AGENTS.ru.md) для GFS пока не назван.
+<img align="left" width="64" src="assets/sections/in-globe-gms.svg" alt=""> **Веб-интерфейс.**<br>Здесь клиент будет управлять тарифом, подпиской и API-ключами.<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-key-gms.svg" alt=""> **API-ключи.**<br>С ними программа клиента сможет запрашивать данные без веб-интерфейса.<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-code-gms.svg" alt=""> **Авторские серверы с личным ключом.**<br>Они работают у журнала, СМИ, школы и арт-площадки. У GFS такого сервера нет.<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-gear-gms.svg" alt=""> **Агенты.**<br>Отдельный пакет [AION](AION_AND_AGENTS.ru.md) для GFS пока не назван.<br clear="left">
 
 ## Цифры
 
-| Показатель | Значение | Дата |
-|---|---|---|
-| Интервью ASRP.media, где названа GFS | 1 | 6 октября 2024 |
-| Патентные заявки на GFS | 1, патент не выдан | подана в ноябре 2025 |
-| Опубликованная точность прогнозов | нет | 29 декабря 2026 |
-| Продажи в записях | нет | 29 декабря 2026 |
+<sub>Показатель · Значение · Дата</sub>
+
+<img align="left" width="32" src="assets/sections/in-chat-gms.svg" alt=""> **Интервью ASRP.media, где названа GFS**: 1; 6 октября 2024<br clear="left">
+
+<img align="left" width="32" src="assets/sections/in-seal-gms.svg" alt=""> **Патентные заявки на GFS**: 1, патент не выдан; подана в ноябре 2025<br clear="left">
+
+<img align="left" width="32" src="assets/sections/in-question-gms.svg" alt=""> **Опубликованная точность прогнозов**: нет; 29 декабря 2026<br clear="left">
+
+<img align="left" width="32" src="assets/sections/in-coin-gms.svg" alt=""> **Продажи в записях**: нет; 29 декабря 2026<br clear="left">
 
 ## Что осталось сделать
 
-| Звено | Что есть | Чего не хватает |
-|---|---|---|
-| Подключение к asrp.tech | Отдельный сайт со своими тарифами | Один аккаунт (ASRP ID) и общая оплата экосистемы |
-| Приём оплаты | Тарифы и подписки | Работающая оплата подписки |
-| Вход для снов | Дневник снов в боте школы | База [GMS](PRODUCT_GMS.ru.md) и ясное согласие на каждое использование сна |
-| Выдача прогнозов | Схема, модель маркеров в разработке и API-ключи | Регулярный прогноз, который получает клиент |
-| Доказательства | Публикации об идее | Открытый журнал прогнозов с датами: запись до события, совпадения и промахи считаются вместе; независимые записи о событиях, по плану — из [EcoMonitor](PRODUCT_ECOMONITOR.ru.md) |
-| Первый клиент | Описание для компаний и государства | Пилот с заранее согласованными критериями успеха |
+<sub>Звено · Что есть · Чего не хватает</sub>
+
+<img align="left" width="64" src="assets/sections/in-link-gms.svg" alt=""> **Подключение к asrp.tech**<br>Отдельный сайт со своими тарифами<br>*Чего не хватает:* Один аккаунт (ASRP ID) и общая оплата экосистемы<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-coin-gms.svg" alt=""> **Приём оплаты**<br>Тарифы и подписки<br>*Чего не хватает:* Работающая оплата подписки<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-pencil-gms.svg" alt=""> **Вход для снов**<br>Дневник снов в боте школы<br>*Чего не хватает:* База [GMS](PRODUCT_GMS.ru.md) и ясное согласие на каждое использование сна<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-chart-gms.svg" alt=""> **Выдача прогнозов**<br>Схема, модель маркеров в разработке и API-ключи<br>*Чего не хватает:* Регулярный прогноз, который получает клиент<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-page-gms-116.svg" alt=""> **Доказательства**<br>Публикации об идее<br>*Чего не хватает:* Открытый журнал прогнозов с датами: запись до события, совпадения и промахи считаются вместе; независимые записи о событиях, по плану — из [EcoMonitor](PRODUCT_ECOMONITOR.ru.md)<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-rings-gms.svg" alt=""> **Первый клиент**<br>Описание для компаний и государства<br>*Чего не хватает:* Пилот с заранее согласованными критериями успеха<br clear="left">
 
 Важнее всего журнал прогнозов: с ним покупатель сможет судить о GFS по результатам.
 
@@ -126,13 +148,29 @@ GFS выросла из работы ASRP со снами. Путь идеи в�
 - На более старой странице [Пути к деньгам: исследовательские направления](PATHS_TO_MONEY_RESEARCH.ru.md) упомянуты отдельные прогнозы; там же они отмечены как непроверенные. Их не цитируем.
 
 <!-- page-nav:start -->
-<!-- generated by tools/build_nav.py from docs/data/site_map.json; do not edit by hand -->
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+## Куда дальше
+
+Вы узнали, как сон сравнивают с новостями. Дальше: где автор сможет предложить свою запись. **[ASRP.exchange →](PRODUCT_EXCHANGE.ru.md)**
+
+<a href="PRODUCT_EXCHANGE.ru.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/go-product-exchange-mobile.ru.svg"><img src="assets/sections/go-product-exchange.ru.svg" width="100%" alt="ASRP.exchange"></picture></a>
+
+**Ещё за этой дверью**
+
+<a href="PRODUCT_GMS.ru.md"><img src="assets/sections/mini-product-gms.ru.svg" width="148" alt="GMS"></a> <img src="assets/sections/here-product-gfs.ru.svg" width="148" alt="GFS (вы здесь)"> <a href="PRODUCT_EXCHANGE.ru.md"><img src="assets/sections/mini-product-exchange.ru.svg" width="148" alt="ASRP.exchange"></a> <a href="PRODUCT_KAPUSTA.ru.md"><img src="assets/sections/mini-product-kapusta.ru.svg" width="148" alt="«Капуста»"></a> <a href="PRODUCT_DRIFT.ru.md"><img src="assets/sections/mini-product-drift.ru.svg" width="148" alt="ASRP.drift"></a> <a href="PRODUCT_DANCE.ru.md"><img src="assets/sections/mini-product-dance.ru.svg" width="148" alt="ASRP.dance"></a> <a href="PRODUCT_BODY_FOOD.ru.md"><img src="assets/sections/mini-product-body-food.ru.svg" width="148" alt="Body Food System"></a>
+
+[GMS](PRODUCT_GMS.ru.md) · **GFS** · [ASRP.exchange](PRODUCT_EXCHANGE.ru.md) · [«Капуста»](PRODUCT_KAPUSTA.ru.md) · [ASRP.drift](PRODUCT_DRIFT.ru.md) · [ASRP.dance](PRODUCT_DANCE.ru.md) · [Body Food System](PRODUCT_BODY_FOOD.ru.md)
+
+**Вернуться к двери:** [Экономика сознания](sections/GMS_AND_GFS.ru.md)
+
+<a href="sections/GMS_AND_GFS.ru.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/gate-gms-mobile.ru.svg"><img src="assets/sections/gate-gms.ru.svg" width="100%" alt="Экономика сознания"></picture></a>
+
+**Все десять дверей:** [Компания](sections/COMPANY.ru.md) · [Исследования и патенты](sections/RESEARCH.ru.md) · [Медиа](sections/MEDIA_AND_JOURNAL.ru.md) · [Школа](sections/SCHOOL.ru.md) · [Экономика сознания](sections/GMS_AND_GFS.ru.md) · [Искусство, приборы, вещи](sections/ART_AND_GOODS.ru.md) · [Как мы зарабатываем](sections/HOW_ASRP_EARNS.ru.md) · [Партнёрам и меценатам](sections/PARTNERS_AND_PATRONS.ru.md) · [Технологии и ИИ](sections/TECHNOLOGY_AND_AI.ru.md) · [Память и хабы](sections/REPOSITORIES.ru.md)
+
+[Главная страница](../README.ru.md) · [Все страницы](README.ru.md)
 
 ---
-
-[← Global Mental System (GMS)](PRODUCT_GMS.ru.md) · [Экономика сознания](sections/GMS_AND_GFS.ru.md) · [ASRP.exchange →](PRODUCT_EXCHANGE.ru.md)
-
-[↑ Главная](../README.ru.md) · [ASRP за пять минут](ASRP_IN_FIVE_MINUTES.ru.md) · [Все страницы](README.ru.md)
 
 **Последнее обновление:** 2026-12-30 · [↑ Наверх](#экосистема-asrp--global-forecasting-system-gfs) · [EN](PRODUCT_GFS.md) · [RU](PRODUCT_GFS.ru.md)
 

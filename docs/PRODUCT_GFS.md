@@ -2,20 +2,24 @@
 
 [ASRP ecosystem](../README.md) → [Consciousness economy](sections/GMS_AND_GFS.md) → **Global Forecasting System (GFS)**
 
+# ASRP Ecosystem — Global Forecasting System (GFS)
+
 <!-- section-nav:start -->
-In this section: [GMS](PRODUCT_GMS.md) · **GFS** · [ASRP.exchange](PRODUCT_EXCHANGE.md) · [Kapusta](PRODUCT_KAPUSTA.md) · [ASRP.drift](PRODUCT_DRIFT.md) · [ASRP.dance](PRODUCT_DANCE.md) · [Body Food System](PRODUCT_BODY_FOOD.md)
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+**Stage:** <img src="assets/sections/stage-2.en.svg" height="24" align="absmiddle" alt="in development">
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-gfs-mobile.en.svg"><img src="assets/sections/open-product-gfs.en.svg" width="100%" alt="A dream record and a newspaper. Matching markers are joined by dots, one has no pair, a question mark hangs between the sheets."></picture>
+
+*A dream record and a newspaper. Matching markers are joined by dots, one has no pair, a question mark hangs between the sheets.*
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/facts-product-gfs-mobile.en.svg"><img src="assets/sections/facts-product-gfs.en.svg" width="100%" alt="In short. Dream diary: in the school&#x27;s bot (running); API keys: plans, subscriptions (built); Forecasts: for firms and people (in development); Marker model: places, people, objects (in development)"></picture>
+
+**On this page:** [How it works inside the Global Mental System](#how-it-works-inside-the-global-mental-system) · [Where it sits in the money wheel](#where-it-sits-in-the-money-wheel) · [How it will earn](#how-it-will-earn) · [What is built today](#what-is-built-today) · [How staff and clients work](#how-staff-and-clients-work) · [Numbers](#numbers) · [What is left to do](#what-is-left-to-do) · [How to say it outside](#how-to-say-it-outside) · [Where next](#where-next)
 
 <!-- section-nav:end -->
 
-<div align="center">
-
-# ASRP Ecosystem — Global Forecasting System (GFS)
-
-</div>
-
 > Statuses and figures on this page are as of 29 December 2026. GFS has no recorded sales, so this page gives no money figures.
-
----
 
 GFS is one part of the **[Global Mental System](PRODUCT_GMS.md)** (GMS), the network ASRP is building: people, their states of mind and the rights to them. Inside that network GFS is the part that forecasts. It is designed to compare dreams with news, market data and real events, and to turn confirmed matches into forecasts that companies, states and people can buy. Its subscription service is partly built, the forecast flow is in development, and GMS as a whole is planned.
 
@@ -31,14 +35,19 @@ Global Mental System (GMS): a network of people and their states of mind. A map 
 
 The flow is a circle that begins and ends with a person:
 
-| Step | What happens | Stage |
-|---|---|---|
-| **1. Person** | learns to remember and shape dreams; the [school](SCHOOL.md#the-school-inside-the-global-mental-system) teaches this | running |
-| **2. Bot** | the person writes the dream into the diary in the school bot | running |
-| **3. [GMS](PRODUCT_GMS.md)** | the dream enters the database, is sorted and gets its own identifier; the dreamer keeps the rights, sells them or gives a licence | planned |
-| **4. GFS** | dreams are compared with event diaries, news and market data | in development |
-| **5. Exchange** | forecasts and rights are offered on [ASRP.exchange](PRODUCT_EXCHANGE.md); clients can also buy a forecast directly or through an API | exchange: planned; API keys: built |
-| **6. Reward** | the dreamer receives [Kapusta](PRODUCT_KAPUSTA.md), and more if an event confirms the dream | balance: built; reward for a match: planned |
+<sub>Step · What happens · Stage</sub>
+
+<img align="left" width="64" src="assets/sections/in-person-gms.svg" alt=""> **1. Person**<br>learns to remember and shape dreams; the [school](SCHOOL.md#the-school-inside-the-global-mental-system) teaches this<br>*Stage:* <img src="assets/sections/stage-0.en.svg" height="24" align="absmiddle" alt="running"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-pencil-gms.svg" alt=""> **2. Bot**<br>the person writes the dream into the diary in the school bot<br>*Stage:* <img src="assets/sections/stage-0.en.svg" height="24" align="absmiddle" alt="running"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-gms-gms-92.svg" alt=""> **3. [GMS](PRODUCT_GMS.md)**<br>the dream enters the database, is sorted and gets its own identifier; the dreamer keeps the rights, sells them or gives a licence<br>*Stage:* <img src="assets/sections/stage-3.en.svg" height="24" align="absmiddle" alt="planned"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-gfs-gms.svg" alt=""> **4. GFS**<br>dreams are compared with event diaries, news and market data<br>*Stage:* <img src="assets/sections/stage-2.en.svg" height="24" align="absmiddle" alt="in development"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-exchange-gms-92.svg" alt=""> **5. Exchange**<br>forecasts and rights are offered on [ASRP.exchange](PRODUCT_EXCHANGE.md); clients can also buy a forecast directly or through an API<br>*Stage:* exchange: <img src="assets/sections/stage-3.en.svg" height="24" align="absmiddle" alt="planned">; API keys: <img src="assets/sections/stage-1.en.svg" height="24" align="absmiddle" alt="built"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-kapusta-gms.svg" alt=""> **6. Reward**<br>the dreamer receives [Kapusta](PRODUCT_KAPUSTA.md), and more if an event confirms the dream<br>*Stage:* balance: <img src="assets/sections/stage-1.en.svg" height="24" align="absmiddle" alt="built">; reward for a match: <img src="assets/sections/stage-3.en.svg" height="24" align="absmiddle" alt="planned"><br clear="left">
 
 Kapusta is an internal balance today, and no token has been issued. In the plan it also becomes a rating: a contributor whose dreams match events more often stands higher. The same flow, drawn as a contour that closes on itself, is [contour 4](PRODUCT_LINES.md#contour-4-from-dreams-to-forecasts).
 
@@ -52,19 +61,21 @@ The model is in development, and its accuracy has not been published. The 2024 p
 
 GFS is meant to bring money in from outside: a company or a state body pays for forecasts, and the money funds research. The path of a sale is on [How ASRP earns](MONEY_WHEEL.md).
 
-| Line | What happens | Stage |
-|---|---|---|
-| Company and state contracts → research | Buyers pay for GFS forecasts and for licences | planned |
+<sub>Line · What happens · Stage</sub>
+
+<img align="left" width="64" src="assets/sections/in-wheel-gms.svg" alt=""> **Company and state contracts → research**<br>Buyers pay for GFS forecasts and for licences<br>*Stage:* <img src="assets/sections/stage-3.en.svg" height="24" align="absmiddle" alt="planned"><br clear="left">
 
 GFS is the only core product that is not yet connected to asrp.tech, the [backbone](TECH_BACKBONE.md) that gives the others one account and one payment system.
 
 ## How it will earn
 
-| Mechanism | Stage | What is known about amounts |
-|---|---|---|
-| Paid subscription plans | in development: plans and subscriptions are built, billing is not finished | — |
-| Access for a client's own software through API keys | in development: keys are built, the forecast flow is not finished | — |
-| Contracts with companies and state bodies | planned | No signed contract on file |
+<sub>Mechanism · Stage · What is known about amounts</sub>
+
+<img align="left" width="64" src="assets/sections/in-coin-gms.svg" alt=""> **Paid subscription plans**<br><img src="assets/sections/stage-2.en.svg" height="24" align="absmiddle" alt="in development">: plans and subscriptions are built, billing is not finished<br>*What is known about amounts:* —<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-key-gms.svg" alt=""> **Access for a client's own software through API keys**<br><img src="assets/sections/stage-2.en.svg" height="24" align="absmiddle" alt="in development">: keys are built, the forecast flow is not finished<br>*What is known about amounts:* —<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-rings-gms.svg" alt=""> **Contracts with companies and state bodies**<br><img src="assets/sections/stage-3.en.svg" height="24" align="absmiddle" alt="planned"><br>*What is known about amounts:* No signed contract on file<br clear="left">
 
 ## What is built today
 
@@ -76,7 +87,7 @@ Billing and the forecast flow, the part that would turn incoming data into a reg
 
 ### Where the idea comes from
 
-GFS grew out of ASRP's work on dreams. The idea can be followed through five papers: inducing lucid dreams (March 2023), the "Banchenko Market" (August 2023), dream synchronisation (January 2024), forecasting (July 2024) and the design of [GMS and GFS](https://doi.org/10.33140/JIBF.03.01.03) (January 2025). An interview in October 2024 names GFS. The records are on the page [What already works together](CHAINS.md). They show how the idea developed, not that the forecasts work.
+GFS grew out of ASRP's work on dreams. The idea can be followed through five papers: [inducing lucid dreams](https://doi.org/10.15761/JBN.1000134) (March 2023), the ["Banchenko Market"](https://doi.org/10.55186/2413046X_2023_8_8_414) (August 2023), [dream synchronisation](https://doi.org/10.33140/IIMJ.02.01.06) (January 2024), [forecasting](https://doi.org/10.33425/2690-8077.1119) (July 2024) and the design of [GMS and GFS](https://doi.org/10.33140/JIBF.03.01.03) (January 2025). An interview in October 2024 names GFS. The records are on the page [What already works together](CHAINS.md). They show how the idea developed, not that the forecasts work.
 
 A patent application for GFS has been filed by the researchers as individuals. It has not been granted; see [Research, patent applications and accreditations](RESEARCH_AND_IP.md).
 
@@ -90,30 +101,41 @@ A patent application for GFS has been filed by the researchers as individuals. I
 
 ## How staff and clients work
 
-- **Web interface.** It is where a client will manage a plan, a subscription and API keys.
-- **API keys.** They let a client's software request data without the web interface.
-- **Authors' personal-key servers.** These run for the journal, the media, the school and the art marketplace. GFS is not among them.
-- **Agents.** No separate GFS package for [AION](AION_AND_AGENTS.md) has been named yet.
+<img align="left" width="64" src="assets/sections/in-globe-gms.svg" alt=""> **Web interface.**<br>It is where a client will manage a plan, a subscription and API keys.<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-key-gms.svg" alt=""> **API keys.**<br>They let a client's software request data without the web interface.<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-code-gms.svg" alt=""> **Authors' personal-key servers.**<br>These run for the journal, the media, the school and the art marketplace. GFS is not among them.<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-gear-gms.svg" alt=""> **Agents.**<br>No separate GFS package for [AION](AION_AND_AGENTS.md) has been named yet.<br clear="left">
 
 ## Numbers
 
-| Figure | Value | Date |
-|---|---|---|
-| ASRP.media interview that names GFS | 1 | 6 October 2024 |
-| Patent applications for GFS | 1, not granted | filed November 2025 |
-| Published forecast accuracy | none | 29 December 2026 |
-| Recorded sales | none | 29 December 2026 |
+<sub>Figure · Value · Date</sub>
+
+<img align="left" width="32" src="assets/sections/in-chat-gms.svg" alt=""> **ASRP.media interview that names GFS**: 1; 6 October 2024<br clear="left">
+
+<img align="left" width="32" src="assets/sections/in-seal-gms.svg" alt=""> **Patent applications for GFS**: 1, not granted; filed November 2025<br clear="left">
+
+<img align="left" width="32" src="assets/sections/in-question-gms.svg" alt=""> **Published forecast accuracy**: none; 29 December 2026<br clear="left">
+
+<img align="left" width="32" src="assets/sections/in-coin-gms.svg" alt=""> **Recorded sales**: none; 29 December 2026<br clear="left">
 
 ## What is left to do
 
-| Link | What exists | What is missing |
-|---|---|---|
-| Connection to asrp.tech | A separate site with its own plans | One account (ASRP ID) and ecosystem payment |
-| Billing | Plans and subscriptions | Working charges for a subscription |
-| Entry of dreams | The dream diary in the school bot | The [GMS](PRODUCT_GMS.md) database, and a clear consent for each use of a dream |
-| Forecast flow | The design, the marker model in development and API keys | A regular forecast delivered to a client |
-| Evidence | Publications on the idea | A dated public log: forecasts recorded before the event, hits and misses counted together; an independent record of events, planned from [EcoMonitor](PRODUCT_ECOMONITOR.md) |
-| First client | A description for companies and state bodies | A pilot with agreed success criteria |
+<sub>Link · What exists · What is missing</sub>
+
+<img align="left" width="64" src="assets/sections/in-link-gms.svg" alt=""> **Connection to asrp.tech**<br>A separate site with its own plans<br>*What is missing:* One account (ASRP ID) and ecosystem payment<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-coin-gms.svg" alt=""> **Billing**<br>Plans and subscriptions<br>*What is missing:* Working charges for a subscription<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-pencil-gms.svg" alt=""> **Entry of dreams**<br>The dream diary in the school bot<br>*What is missing:* The [GMS](PRODUCT_GMS.md) database, and a clear consent for each use of a dream<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-chart-gms.svg" alt=""> **Forecast flow**<br>The design, the marker model in development and API keys<br>*What is missing:* A regular forecast delivered to a client<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-page-gms-92.svg" alt=""> **Evidence**<br>Publications on the idea<br>*What is missing:* A dated public log: forecasts recorded before the event, hits and misses counted together; an independent record of events, planned from [EcoMonitor](PRODUCT_ECOMONITOR.md)<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-rings-gms.svg" alt=""> **First client**<br>A description for companies and state bodies<br>*What is missing:* A pilot with agreed success criteria<br clear="left">
 
 The log matters most. With it, a buyer can judge GFS by results.
 
@@ -126,13 +148,29 @@ The log matters most. With it, a buyer can judge GFS by results.
 - The older page [Paths to money: research](PATHS_TO_MONEY_RESEARCH.md) mentions particular forecasts and itself marks them as not verified. Do not quote them.
 
 <!-- page-nav:start -->
-<!-- generated by tools/build_nav.py from docs/data/site_map.json; do not edit by hand -->
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+## Where next
+
+You have seen how a dream is set beside the news. Next: where an author could offer a record. **[ASRP.exchange →](PRODUCT_EXCHANGE.md)**
+
+<a href="PRODUCT_EXCHANGE.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/go-product-exchange-mobile.en.svg"><img src="assets/sections/go-product-exchange.en.svg" width="100%" alt="ASRP.exchange"></picture></a>
+
+**More behind this door**
+
+<a href="PRODUCT_GMS.md"><img src="assets/sections/mini-product-gms.en.svg" width="148" alt="GMS"></a> <img src="assets/sections/here-product-gfs.en.svg" width="148" alt="GFS (you are here)"> <a href="PRODUCT_EXCHANGE.md"><img src="assets/sections/mini-product-exchange.en.svg" width="148" alt="ASRP.exchange"></a> <a href="PRODUCT_KAPUSTA.md"><img src="assets/sections/mini-product-kapusta.en.svg" width="148" alt="Kapusta"></a> <a href="PRODUCT_DRIFT.md"><img src="assets/sections/mini-product-drift.en.svg" width="148" alt="ASRP.drift"></a> <a href="PRODUCT_DANCE.md"><img src="assets/sections/mini-product-dance.en.svg" width="148" alt="ASRP.dance"></a> <a href="PRODUCT_BODY_FOOD.md"><img src="assets/sections/mini-product-body-food.en.svg" width="148" alt="Body Food System"></a>
+
+[GMS](PRODUCT_GMS.md) · **GFS** · [ASRP.exchange](PRODUCT_EXCHANGE.md) · [Kapusta](PRODUCT_KAPUSTA.md) · [ASRP.drift](PRODUCT_DRIFT.md) · [ASRP.dance](PRODUCT_DANCE.md) · [Body Food System](PRODUCT_BODY_FOOD.md)
+
+**Back to the door:** [Consciousness economy](sections/GMS_AND_GFS.md)
+
+<a href="sections/GMS_AND_GFS.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/gate-gms-mobile.en.svg"><img src="assets/sections/gate-gms.en.svg" width="100%" alt="Consciousness economy"></picture></a>
+
+**All ten doors:** [Company](sections/COMPANY.md) · [Research and patents](sections/RESEARCH.md) · [Media](sections/MEDIA_AND_JOURNAL.md) · [School](sections/SCHOOL.md) · [Consciousness economy](sections/GMS_AND_GFS.md) · [Art, devices, objects](sections/ART_AND_GOODS.md) · [How ASRP earns](sections/HOW_ASRP_EARNS.md) · [For partners and patrons](sections/PARTNERS_AND_PATRONS.md) · [Technology and AI](sections/TECHNOLOGY_AND_AI.md) · [Memory and hubs](sections/REPOSITORIES.md)
+
+[Main page](../README.md) · [All pages](README.md)
 
 ---
-
-[← Global Mental System (GMS)](PRODUCT_GMS.md) · [Consciousness economy](sections/GMS_AND_GFS.md) · [ASRP.exchange →](PRODUCT_EXCHANGE.md)
-
-[↑ Main page](../README.md) · [ASRP in five minutes](ASRP_IN_FIVE_MINUTES.md) · [All pages](README.md)
 
 **Last updated:** 2026-12-30 · [↑ Back to top](#asrp-ecosystem--global-forecasting-system-gfs) · [EN](PRODUCT_GFS.md) · [RU](PRODUCT_GFS.ru.md)
 

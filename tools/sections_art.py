@@ -51,6 +51,15 @@ def stars(w, h, n, seed):
     r = random.Random(seed)
     return "".join(f"<circle cx='{r.randint(8,w-8)}' cy='{r.randint(6,h-6)}' r='{r.uniform(.5,1.2):.1f}' fill='#fff' opacity='{r.uniform(.15,.5):.2f}'/>" for _ in range(n))
 
+def small_png(p):
+    """The PNG twin at the size at which the page shows the picture, with a palette of at most 256 colours."""
+    from PIL import Image
+    q = p.with_suffix(".png"); subprocess.run(["rsvg-convert", str(p), "-o", str(q)], check=True)
+    if not q.exists(): return
+    im = Image.open(q).convert("RGBA"); rgb = im.convert("RGB"); al = im.getchannel("A")
+    o = rgb.quantize(255, dither=Image.Dither.NONE); o.putpalette((o.getpalette() + [0] * 768)[:768])
+    o.paste(255, mask=al.point(lambda a: 255 if a < 128 else 0)); o.save(q, compress_level=9, transparency=255)
+
 def save(name, w, h, title, body, rx=14, col=V, glow=(.8, .4)):
     s = (f"<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 {w} {h}' width='{w}' height='{h}' role='img'><title>{title}</title><defs>"
          "<linearGradient id='b' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#1b1547'/><stop offset='.55' stop-color='#0d1638'/><stop offset='1' stop-color='#0a2140'/></linearGradient>"
@@ -59,7 +68,7 @@ def save(name, w, h, title, body, rx=14, col=V, glow=(.8, .4)):
          f"<clipPath id='c'><rect x='1' y='1' width='{w-2}' height='{h-2}' rx='{rx}'/></clipPath></defs><g clip-path='url(#c)'><rect width='{w}' height='{h}' fill='url(#b)'/><rect width='{w}' height='{h}' fill='url(#g)'/>{body}</g>"
          f"<rect x='1' y='1' width='{w-2}' height='{h-2}' rx='{rx}' fill='none' stroke='{col}' stroke-opacity='.55' stroke-width='{1.5 if w < 800 else 3}'/></svg>\n")
     p = OUT / f"{name}.svg"; p.write_text(s, encoding="utf-8")
-    subprocess.run(["rsvg-convert", "-z", "2" if w < 800 else "1", str(p), "-o", str(p.with_suffix(".png"))], check=True)
+    small_png(p)
 
 def moon(x, y, r): return f"<circle cx='{x}' cy='{y}' r='{r*2.2}' fill='#fde68a' opacity='.08'/><circle cx='{x}' cy='{y}' r='{r}' fill='#fef3c7'/>"
 def sleeper(x, y):

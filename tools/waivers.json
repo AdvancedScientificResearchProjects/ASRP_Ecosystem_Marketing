@@ -511,6 +511,13 @@
     "5. **Исследования.** Доля платформы предназначена для исследований, а они дают"
    ],
    "reason": "docs/MONEY_WHEEL, step 5, says the same in full: the platform share is meant for research, and research gives new publications, courses and goods"
+  },
+  {
+   "check": "H9_december_ru_missing",
+   "matches": [
+    ": **Чего эта страница не утверждает.** Признанная выручка не публикуется (расходы, маржа и денежный поток"
+   ],
+   "reason": "The label was changed on 30 December 2026: docs/AT_A_GLANCE now says \"Деньги и договоры сегодня\"; every fact under it stays"
   }
  ]
 }

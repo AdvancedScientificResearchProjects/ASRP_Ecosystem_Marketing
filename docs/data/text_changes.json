@@ -2017,6 +2017,34 @@
    "is": "10 договоров или предоплат, со слов владельца, отгрузка впереди",
    "page": "docs/VALUATION",
    "reason": "valuation"
+  },
+  {
+   "lang": "en",
+   "was": "**What this page does not claim.** No recognised revenue is published (costs, margin and cash flow are not published either), no B2B/B2G contract is signed, no clinical or regulatory claims.",
+   "is": "**Money and contracts today.** The same sentence word for word; only the label changed",
+   "page": "docs/AT_A_GLANCE",
+   "reason": "nav"
+  },
+  {
+   "lang": "ru",
+   "was": "**Чего эта страница не утверждает.** Признанная выручка не публикуется (расходы, маржа и денежный поток — тоже), подписанных контрактов B2B/B2G нет, клинических и регуляторных утверждений нет.",
+   "is": "**Деньги и договоры сегодня.** Тот же текст слово в слово, изменён только заголовок пункта",
+   "page": "docs/AT_A_GLANCE",
+   "reason": "nav"
+  },
+  {
+   "lang": "en",
+   "was": "Owner ruling of 2026-12-19 (Founder); the team page and the Florida registry were not re-read",
+   "is": "As of 19 December 2026 (Founder); the team page and the Florida registry were not re-read",
+   "page": "docs/TEAM",
+   "reason": "team"
+  },
+  {
+   "lang": "ru",
+   "was": "Решение владельца от 19.12.2026 (основатель); страница команды и реестр Флориды повторно не читались",
+   "is": "Состав на 19 декабря 2026 года (основатель); страница команды и реестр Флориды повторно не читались",
+   "page": "docs/TEAM",
+   "reason": "team"
   }
  ]
 }
