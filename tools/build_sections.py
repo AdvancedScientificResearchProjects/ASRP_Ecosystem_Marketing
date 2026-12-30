@@ -128,7 +128,8 @@ def page(k, lang):
     d = P[k]; i = lang == "en"; f = d["file"]; o = []
     o += [f"**English | [Русский]({f}.ru.md)**" if i else f"**[English]({f}.md) | Русский**", f"[{'ASRP ecosystem' if i else 'Экосистема ASRP'}](../../README{'' if i else '.ru'}.md) → **{d['t'][i]}**", f"# {d['t'][i]}", d["lead"][i],
           pic("open-" + k, d["desc"][i], lang), f"*{d['desc'][i]}*"]
-    o += nav.contents([it[1 + i] for it in d["body"] if it[0] == "h"] + ["Where next" if i else "Куда дальше"], lang)
+    o += nav.contents([it[1 + i] for it in d["body"] if it[0] == "h"] + ["Where next" if i else "Куда дальше"], lang,
+                      [(q[i], q[2][i] if isinstance(q[2], tuple) else q[2]) for q in d.get("quick", [])])
     fl = False
     def flush():
         nonlocal fl

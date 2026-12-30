@@ -10,7 +10,13 @@ We build our work around artificial intelligence. We have our own AI agents: 915
 
 *On the left a cloud of dozens of linked dots, the AI agents. A finished draft goes from them to a person, who puts a green mark on it.*
 
-**On this page:** [How the work goes](#how-the-work-goes) · [Our own agents: 915 roles](#our-own-agents-915-roles) · [How we teach agents to work by our standards](#how-we-teach-agents-to-work-by-our-standards) · [Our own engineering environment: AION](#our-own-engineering-environment-aion) · [People learn to work with AI](#people-learn-to-work-with-ai) · [Shared memory](#shared-memory) · [One entrance for every project](#one-entrance-for-every-project) · [What technology gives the other projects](#what-technology-gives-the-other-projects) · [Software for others](#software-for-others) · [Where next](#where-next)
+**Straight to:** [agents](#our-own-agents-915-roles) · [AION](#our-own-engineering-environment-aion) · [shared memory](#shared-memory) · [engineering for others](#software-for-others)
+
+<details><summary>Contents of the section</summary>
+
+[How the work goes](#how-the-work-goes) · [Our own agents: 915 roles](#our-own-agents-915-roles) · [How we teach agents to work by our standards](#how-we-teach-agents-to-work-by-our-standards) · [Our own engineering environment: AION](#our-own-engineering-environment-aion) · [People learn to work with AI](#people-learn-to-work-with-ai) · [Shared memory](#shared-memory) · [One entrance for every project](#one-entrance-for-every-project) · [What technology gives the other projects](#what-technology-gives-the-other-projects) · [Software for others](#software-for-others) · [Where next](#where-next)
+
+</details>
 
 ## How the work goes
 

@@ -10,7 +10,13 @@ When a machine takes over routine thinking, what stays valuable is what a person
 
 *In the centre is a record with a number and its author's name. Two checks lead from it. On the left a device measures a person's state: this is in development, there are no data yet. On the right the result is compared with what happened: the rule is written, there is no series of checks yet. At the top right exchange is shown dotted; it is planned.*
 
-**On this page:** [Why we came up with it](#why-we-came-up-with-it) · [What we can record](#what-we-can-record) · [What the value of a mental object depends on](#what-the-value-of-a-mental-object-depends-on) · [How to check it: two ways](#how-to-check-it-two-ways) · [What it includes](#what-it-includes) · [How it will work](#how-it-will-work) · [What the buyer acquires](#what-the-buyer-acquires) · [An example: the road of one image](#an-example-the-road-of-one-image) · [What helps a person](#what-helps-a-person) · [What comes into the network and what goes out](#what-comes-into-the-network-and-what-goes-out) · [Where next](#where-next)
+**Straight to:** [what we record](#what-we-can-record) · [value](#what-the-value-of-a-mental-object-depends-on) · [checking](#how-to-check-it-two-ways) · [rights and exchange](#what-the-buyer-acquires)
+
+<details><summary>Contents of the section</summary>
+
+[Why we came up with it](#why-we-came-up-with-it) · [What we can record](#what-we-can-record) · [What the value of a mental object depends on](#what-the-value-of-a-mental-object-depends-on) · [How to check it: two ways](#how-to-check-it-two-ways) · [What it includes](#what-it-includes) · [How it will work](#how-it-will-work) · [What the buyer acquires](#what-the-buyer-acquires) · [An example: the road of one image](#an-example-the-road-of-one-image) · [What helps a person](#what-helps-a-person) · [What comes into the network and what goes out](#what-comes-into-the-network-and-what-goes-out) · [Where next](#where-next)
+
+</details>
 
 ## Why we came up with it
 

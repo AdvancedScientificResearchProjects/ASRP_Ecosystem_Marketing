@@ -10,7 +10,13 @@ Arcanum12th is ASRP's online school. Fourteen courses are on sale: microelectron
 
 *On the left a page of a dream diary and a table of observations: the method of our 2023 paper is taught on the course on lucid dreaming. On the right a chip and a signal with a marked fault: the engineering courses rest on practice, from drivers to fault injection. Both lines lead to a course.*
 
-**On this page:** [A student's road](#a-students-road) · [Why we have a school](#why-we-have-a-school) · [Six roads: where a course leads](#six-roads-where-a-course-leads) · [What is taught here](#what-is-taught-here) · [Professional development and taking part in ASRP projects](#professional-development-and-taking-part-in-asrp-projects) · [What the school takes and what it gives](#what-the-school-takes-and-what-it-gives) · [Try it for free](#try-it-for-free) · [Where next](#where-next)
+**Straight to:** [a student's road](#a-students-road) · [what is taught](#what-is-taught-here) · [after a course](#professional-development-and-taking-part-in-asrp-projects) · [try for free](#try-it-for-free)
+
+<details><summary>Contents of the section</summary>
+
+[A student's road](#a-students-road) · [Why we have a school](#why-we-have-a-school) · [Six roads: where a course leads](#six-roads-where-a-course-leads) · [What is taught here](#what-is-taught-here) · [Professional development and taking part in ASRP projects](#professional-development-and-taking-part-in-asrp-projects) · [What the school takes and what it gives](#what-the-school-takes-and-what-it-gives) · [Try it for free](#try-it-for-free) · [Where next](#where-next)
+
+</details>
 
 ## A student's road
 

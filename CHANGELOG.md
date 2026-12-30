@@ -6,6 +6,8 @@
 
 ## 2026-12-30 — two pictures on the main page, dream studies, pages for FBHFS and the biophotonic system
 
+- Contents of the six long sections: one line of direct links, “Straight to”, and the full list folded under “Contents of the
+  section”. The anchors are unchanged; picture descriptions are still not folded.
 - “Research and patents”: the block “The questions we are testing now” is removed as a repeat of the list of studies; the 14
   studies with their stages follow the six areas directly, and the four projects with a page of their own form “Related
   projects”. The old anchor is kept.

@@ -10,7 +10,13 @@ A painting, a crystal, a breathing device, a dance and clothes seem to have noth
 
 *A person wears a belt on the chest, and a screen shows the wave of their breath. The same wave, now dotted, appears in a painting with a blue crystal below it, and above a viewer's head next to a question mark. Measuring a state can be tried today; whether an object keeps it and another person feels it is still to be tested.*
 
-**On this page:** [One question, five roads](#one-question-five-roads) · [Painting: does it keep the artist's state](#painting-does-it-keep-the-artists-state) · [Crystal: does a thing remember how it was grown](#crystal-does-a-thing-remember-how-it-was-grown) · [Breath: do I breathe the way I think I do](#breath-do-i-breathe-the-way-i-think-i-do) · [Movement: what dance does to the brain](#movement-what-dance-does-to-the-brain) · [Clothes: can a fabric be alive](#clothes-can-a-fabric-be-alive) · [Devices every road needs](#devices-every-road-needs) · [One experiment where crystal, breath and brain meet](#one-experiment-where-crystal-breath-and-brain-meet) · [Objects for trying it yourself](#objects-for-trying-it-yourself) · [An example: from a study to a device](#an-example-from-a-study-to-a-device) · [What these projects take from others and what they give](#what-these-projects-take-from-others-and-what-they-give) · [What is on sale now](#what-is-on-sale-now) · [Where next](#where-next)
+**Straight to:** [five ways](#one-question-five-roads) · [devices](#devices-every-road-needs) · [things to try](#objects-for-trying-it-yourself) · [what is on sale](#what-is-on-sale-now)
+
+<details><summary>Contents of the section</summary>
+
+[One question, five roads](#one-question-five-roads) · [Painting: does it keep the artist's state](#painting-does-it-keep-the-artists-state) · [Crystal: does a thing remember how it was grown](#crystal-does-a-thing-remember-how-it-was-grown) · [Breath: do I breathe the way I think I do](#breath-do-i-breathe-the-way-i-think-i-do) · [Movement: what dance does to the brain](#movement-what-dance-does-to-the-brain) · [Clothes: can a fabric be alive](#clothes-can-a-fabric-be-alive) · [Devices every road needs](#devices-every-road-needs) · [One experiment where crystal, breath and brain meet](#one-experiment-where-crystal-breath-and-brain-meet) · [Objects for trying it yourself](#objects-for-trying-it-yourself) · [An example: from a study to a device](#an-example-from-a-study-to-a-device) · [What these projects take from others and what they give](#what-these-projects-take-from-others-and-what-they-give) · [What is on sale now](#what-is-on-sale-now) · [Where next](#where-next)
+
+</details>
 
 ## One question, five roads
 

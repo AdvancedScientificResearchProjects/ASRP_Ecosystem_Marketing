@@ -10,7 +10,13 @@ Doing the research is not enough; it has to be told, to each reader in their own
 
 *The same two breathing lines appear five times: in a paper with a table, in an interview, on a video screen, in a short post and in a student's task. The study is one, and it can be told in different ways. The picture shows the approach, not five finished pieces about one experiment.*
 
-**On this page:** [How one topic finds its reader](#how-one-topic-finds-its-reader) · [How ASRP.media began](#how-asrpmedia-began) · [Why one study takes five forms](#why-one-study-takes-five-forms) · [Where to read and watch](#where-to-read-and-watch) · [Each project has its own voice](#each-project-has-its-own-voice) · [A story leads further](#a-story-leads-further) · [A new reader: the AI assistant](#a-new-reader-the-ai-assistant) · [What others write](#what-others-write) · [What the media takes and what it gives](#what-the-media-takes-and-what-it-gives) · [If you want to write](#if-you-want-to-write) · [Where next](#where-next)
+**Straight to:** [interviews](#how-asrpmedia-began) · [the journal](../PRODUCT_JOURNAL.md) · [channels](#where-to-read-and-watch) · [for authors](#if-you-want-to-write)
+
+<details><summary>Contents of the section</summary>
+
+[How one topic finds its reader](#how-one-topic-finds-its-reader) · [How ASRP.media began](#how-asrpmedia-began) · [Why one study takes five forms](#why-one-study-takes-five-forms) · [Where to read and watch](#where-to-read-and-watch) · [Each project has its own voice](#each-project-has-its-own-voice) · [A story leads further](#a-story-leads-further) · [A new reader: the AI assistant](#a-new-reader-the-ai-assistant) · [What others write](#what-others-write) · [What the media takes and what it gives](#what-the-media-takes-and-what-it-gives) · [If you want to write](#if-you-want-to-write) · [Where next](#where-next)
+
+</details>
 
 ## How one topic finds its reader
 

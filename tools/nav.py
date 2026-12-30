@@ -1,5 +1,5 @@
 """Navigation shared by the section pages and the pages behind them: the tour, the block "Where next", its pictures. Used by build_sections.py and build_inner.py."""
-import json, re, html
+import json, re, html, sys
 import sections_art as A
 from sections_art import *
 from sections_text import P
@@ -77,8 +77,17 @@ def where_next(k, lang):
             "**All ten doors**" if i else "**Все десять дверей**", tiles(d, lang, "../"), names(d), ways(lang, "../")]
 def slug(t): return re.sub(r"[^\w\- ]", "", t.lower()).replace(" ", "-")
 def plain(t): return re.sub(r"\[([^\]]*)\]\([^)]*\)|[*`]", r"\1", re.sub(r"<!--.*?-->|<[^>]+>", "", t)).strip()
-def contents(heads, lang):
+def contents(heads, lang, quick=None):
+    """The contents of a page. With `quick` (label, heading of this page or an address) the reader gets one line of direct
+    links and the full list folded; a short page keeps the plain line."""
     if len(heads) <= 4: return []
-    return [("**On this page:** " if lang == "en" else "**На этой странице:** ") + " · ".join(f"[{plain(x)}](#{slug(plain(x))})" for x in heads)]
+    en = lang == "en"; full = " · ".join(f"[{plain(x)}](#{slug(plain(x))})" for x in heads)
+    if not quick or len(heads) <= 6: return [("**On this page:** " if en else "**На этой странице:** ") + full]
+    known = {plain(x) for x in heads}
+    for _, to in quick:
+        if not to.startswith(("#", "..", "http")) and to not in known: sys.exit(f"contents: the direct link points to a heading that is not on the page: {to}")
+    line = " · ".join(f"[{t}]({to if to.startswith(('#', '..', 'http')) else '#' + slug(to)})" for t, to in quick)
+    return [("**Straight to:** " if en else "**Сразу к делу:** ") + line,
+            f"<details><summary>{'Contents of the section' if en else 'Содержание раздела'}</summary>", full, "</details>"]
 def anchors(p):
     t = re.sub(r"<!--.*?-->", "", p.read_text(encoding="utf-8")); return {slug(plain(x)) for x in re.findall(r"^#+ (.+)$", t, re.M)} | set(re.findall(r'<a (?:name|id)="([^"]+)"', t))

@@ -6,13 +6,17 @@
 
 Research stands at the centre of ASRP. We conduct interdisciplinary research and develop technologies, models and systems that expand the limits of human perception. Our mission is to integrate scattered disciplines into a unified paradigm of the evolution of consciousness, matter, and the Universe.
 
-**Straight to the point:** [all 14 studies](#projects-and-their-stages) · [open data](#where-to-read-about-it) · [publications](../../whitepaper/README.md) · [patent applications](#patent-applications)
-
 <picture><source media="(max-width: 600px)" srcset="../assets/sections/open-research-mobile.en.svg"><img src="../assets/sections/open-research.en.svg" width="100%" alt="An open scientific journal. On the left is a question, on the right a chart: the dotted line shows what was expected, the dots show what was measured. There is no growth, the page carries a red cross, and it is open to everyone all the same. The chart is only an illustration."></picture>
 
 *An open scientific journal. On the left is a question, on the right a chart: the dotted line shows what was expected, the dots show what was measured. There is no growth, the page carries a red cross, and it is open to everyone all the same. The chart is only an illustration.*
 
-**On this page:** [Six areas of our scientific programme](#six-areas-of-our-scientific-programme) · [Projects and their stages](#projects-and-their-stages) · [Related projects](#related-projects) · [How we run a study](#how-we-run-a-study) · [Four methods of working with dreams](#four-methods-of-working-with-dreams) · [BCI (neural interface)](#bci-neural-interface) · [Who might use the results](#who-might-use-the-results) · [What we have published and what we are working on](#what-we-have-published-and-what-we-are-working-on) · [Where to read about it](#where-to-read-about-it) · [How results change what we build](#how-results-change-what-we-build) · [What research gives other projects and what it takes](#what-research-gives-other-projects-and-what-it-takes) · [Patent applications](#patent-applications) · [Where next](#where-next)
+**Straight to:** [all 14 studies](#projects-and-their-stages) · [open data](#where-to-read-about-it) · [publications](../../whitepaper/README.md) · [patent applications](#patent-applications)
+
+<details><summary>Contents of the section</summary>
+
+[Six areas of our scientific programme](#six-areas-of-our-scientific-programme) · [Projects and their stages](#projects-and-their-stages) · [Related projects](#related-projects) · [How we run a study](#how-we-run-a-study) · [Four methods of working with dreams](#four-methods-of-working-with-dreams) · [BCI (neural interface)](#bci-neural-interface) · [Who might use the results](#who-might-use-the-results) · [What we have published and what we are working on](#what-we-have-published-and-what-we-are-working-on) · [Where to read about it](#where-to-read-about-it) · [How results change what we build](#how-results-change-what-we-build) · [What research gives other projects and what it takes](#what-research-gives-other-projects-and-what-it-takes) · [Patent applications](#patent-applications) · [Where next](#where-next)
+
+</details>
 
 ## Six areas of our scientific programme
 
