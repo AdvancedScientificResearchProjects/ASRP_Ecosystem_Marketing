@@ -1820,7 +1820,7 @@
      },
      {
       "icon": "coin",
-      "stage": null,
+      "stage": "built",
       "ru": [
        "80 %",
        "внешнему автору",

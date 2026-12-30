@@ -46,7 +46,7 @@ The page [From a course to a product and a role](../PRODUCT_LINES.md) describes 
 
 ## Open materials and admission
 
-<picture><source media="(max-width: 600px)" srcset="../assets/sections/story-school-mobile.en.svg"><img src="../assets/sections/story-school.en.svg" width="100%" alt="A person comes from a lecture, an article, a study, a meeting or the school site, gets to know the programme, picks a course, studies, gets a diploma and goes on"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/sections/story-school-mobile.en.svg"><img src="../assets/sections/story-school.en.svg" width="100%" alt="Sources: lectures, articles, studies, meetings and programme pages. Then getting to know a programme, choosing a programme and a group, independent work, a mentor&#x27;s check of assignments, the school&#x27;s diploma, further study or selection for a project"></picture>
 
 Before admission one can get to know [lectures of the school](https://www.youtube.com/@Arcanum12th), [68 open texts of the school](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents) and ASRP's scientific publications on [ASRP.science](../PRODUCT_JOURNAL.md). The pages of [the programmes](https://arcanum12th.education/en/courses) carry short teaching videos, and in [the school's bot](https://t.me/Arcanum12th_BOT) one can keep a dream diary. We post announcements of open meetings and webinars in [the school's channels](../MEDIA_AND_CHANNELS.md).
 

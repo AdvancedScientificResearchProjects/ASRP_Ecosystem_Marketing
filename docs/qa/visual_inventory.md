@@ -579,10 +579,10 @@ Generated: `deterministic build (tools/gate0_inventory.py); see git log for the 
 | `docs/assets/sections/facts-outreach-mobile.ru.svg` | PASS | `0 0 358 240` | 7 | 0 | 15.0 | yes | no_svg_animation_tag |
 | `docs/assets/sections/facts-outreach.en.svg` | PASS | `0 0 766 164` | 7 | 0 | 15.0 | yes | no_svg_animation_tag |
 | `docs/assets/sections/facts-outreach.ru.svg` | PASS | `0 0 766 164` | 7 | 0 | 15.0 | yes | no_svg_animation_tag |
-| `docs/assets/sections/facts-page-school-mobile.en.svg` | PASS | `0 0 358 306` | 12 | 0 | 13.020000000000001 | yes | font_below_15px; no_svg_animation_tag |
-| `docs/assets/sections/facts-page-school-mobile.ru.svg` | PASS | `0 0 358 306` | 12 | 0 | 13.020000000000001 | yes | font_below_15px; no_svg_animation_tag |
-| `docs/assets/sections/facts-page-school.en.svg` | PASS | `0 0 766 192` | 12 | 0 | 13.020000000000001 | yes | font_below_15px; no_svg_animation_tag |
-| `docs/assets/sections/facts-page-school.ru.svg` | PASS | `0 0 766 192` | 12 | 0 | 13.020000000000001 | yes | font_below_15px; no_svg_animation_tag |
+| `docs/assets/sections/facts-page-school-mobile.en.svg` | PASS | `0 0 358 306` | 13 | 0 | 13.020000000000001 | yes | font_below_15px; no_svg_animation_tag |
+| `docs/assets/sections/facts-page-school-mobile.ru.svg` | PASS | `0 0 358 306` | 13 | 0 | 13.020000000000001 | yes | font_below_15px; no_svg_animation_tag |
+| `docs/assets/sections/facts-page-school.en.svg` | PASS | `0 0 766 192` | 13 | 0 | 13.020000000000001 | yes | font_below_15px; no_svg_animation_tag |
+| `docs/assets/sections/facts-page-school.ru.svg` | PASS | `0 0 766 192` | 13 | 0 | 13.020000000000001 | yes | font_below_15px; no_svg_animation_tag |
 | `docs/assets/sections/facts-partnerships-and-terms-mobile.en.svg` | PASS | `0 0 358 306` | 9 | 0 | 15.0 | yes | no_svg_animation_tag |
 | `docs/assets/sections/facts-partnerships-and-terms-mobile.ru.svg` | PASS | `0 0 358 306` | 9 | 0 | 15.0 | yes | no_svg_animation_tag |
 | `docs/assets/sections/facts-partnerships-and-terms.en.svg` | PASS | `0 0 766 164` | 9 | 0 | 15.0 | yes | no_svg_animation_tag |

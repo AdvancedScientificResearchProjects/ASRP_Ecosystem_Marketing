@@ -13,7 +13,7 @@
 
 *Six signs show what the school teaches: a microchip, a robot, code, a Tarot card, breathing and the moon of lucid dreams. Each has its own line to a diploma with a seal. There are 14 courses on sale: the picture shows the range of subjects, not the whole list, and so far four of them have a finished programme.*
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/facts-page-school-mobile.en.svg"><img src="assets/sections/facts-page-school.en.svg" width="100%" alt="In short. 14 courses: on sale (running); A diploma: and accreditation (running); 80%: to an outside author; 68 texts: free to read (running)"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/facts-page-school-mobile.en.svg"><img src="assets/sections/facts-page-school.en.svg" width="100%" alt="In short. 14 courses: on sale (running); A diploma: and accreditation (running); 80%: to an outside author (built); 68 texts: free to read (running)"></picture>
 
 **On this page:** [Three streams](#three-streams) · [All courses](#all-courses) · [Each course is a small wheel](#each-course-is-a-small-wheel) · [How a course runs](#how-a-course-runs) · [A graduate's professional development](#a-graduates-professional-development) · [How authors make courses](#how-authors-make-courses) · [What the school does not promise](#what-the-school-does-not-promise) · [Free school texts](#free-school-texts) · [What is left to do](#what-is-left-to-do) · [Where next](#where-next)
 

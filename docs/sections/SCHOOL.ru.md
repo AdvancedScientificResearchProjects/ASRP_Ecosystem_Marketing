@@ -46,7 +46,7 @@ Arcanum12th — образовательное направление ASRP. В �
 
 ## Открытые материалы и поступление
 
-<picture><source media="(max-width: 600px)" srcset="../assets/sections/story-school-mobile.ru.svg"><img src="../assets/sections/story-school.ru.svg" width="100%" alt="Человек приходит с лекции, из статьи, исследования, со встречи или с сайта школы, знакомится с программой, выбирает курс, учится, получает диплом и идёт дальше"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/sections/story-school-mobile.ru.svg"><img src="../assets/sections/story-school.ru.svg" width="100%" alt="Источники: лекции, статьи, исследования, встречи и страницы программ. Затем знакомство с программой, выбор программы и группы, самостоятельная работа, проверка заданий наставником, диплом школы, дальнейшее обучение или отбор в проект"></picture>
 
 До поступления можно познакомиться с [лекциями школы](https://www.youtube.com/@Arcanum12th), с [68 открытыми текстами школы](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents) и с научными публикациями ASRP в [ASRP.science](../PRODUCT_JOURNAL.ru.md). На страницах [программ](https://arcanum12th.education/ru/courses) есть короткие учебные видео, а в [боте школы](https://t.me/Arcanum12th_BOT) можно вести дневник снов. Анонсы открытых встреч и вебинаров мы размещаем в [каналах школы](../MEDIA_AND_CHANNELS.ru.md).
 
