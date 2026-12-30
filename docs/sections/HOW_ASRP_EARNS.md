@@ -26,6 +26,8 @@ The four ways to earn and every step of a sale. Each sum says how it is known, a
 **[What is sold and for how much](../WHAT_ASRP_SELLS.md)**<br>
 One list: courses, team training, software, art and objects, each with its stage and a price if one is set.<br clear="left">
 
+The founder described the same road as six stations: journal, media, school, operator, shop, ecosystem payment. The [picture of the flow](../MONEY_WHEEL.md#the-founders-flow-six-stations) shows where money comes in today and where it is only meant to appear.
+
 ## More than money goes round
 
 Knowledge moves together with money. A student keeps a dream diary and takes a course. With consent, those records become material for research. Papers, [GFS](../PRODUCT_GFS.md) forecasts and works for the [future market](../PRODUCT_EXCHANGE.md) grow out of them. And [Kapusta](../PRODUCT_KAPUSTA.md), the internal unit of the school and the market, is meant to reward those whose forecasts are more accurate. Of this circle the dream diary and the courses run today; the rest is being built.

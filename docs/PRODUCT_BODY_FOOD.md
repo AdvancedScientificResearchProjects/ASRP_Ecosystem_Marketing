@@ -9,9 +9,9 @@
 
 **Stage:** <img src="assets/sections/stage-3.en.svg" height="24" align="absmiddle" alt="planned">
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-body-food-mobile.en.svg"><img src="assets/sections/open-product-body-food.en.svg" width="100%" alt="A plate with a DNA spiral on it instead of food. The idea is that genetic data would help to choose what to eat."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-body-food-mobile.en.svg"><img src="assets/sections/open-product-body-food.en.svg" width="100%" alt="A menu, the make-up of a dish and a card with one person&#x27;s data are joined by dotted lines to a single plate. The idea is to choose a dish by looking at all of them together. The dotted lines mean that this is still an idea: there is no menu and no app yet."></picture>
 
-*A plate with a DNA spiral on it instead of food. The idea is that genetic data would help to choose what to eat.*
+*A menu, the make-up of a dish and a card with one person's data are joined by dotted lines to a single plate. The idea is to choose a dish by looking at all of them together. The dotted lines mean that this is still an idea: there is no menu and no app yet.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-product-body-food-mobile.en.svg"><img src="assets/sections/facts-product-body-food.en.svg" width="100%" alt="In short. US copyright: registered in 2018; Two courses: carry the name; A personal plan: from genetic data (planned)"></picture>
 

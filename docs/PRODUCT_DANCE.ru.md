@@ -9,9 +9,9 @@
 
 **Стадия:** <img src="assets/sections/stage-6.ru.svg" height="24" align="absmiddle" alt="план">
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-dance-mobile.ru.svg"><img src="assets/sections/open-product-dance.ru.svg" width="100%" alt="Кружащийся дервиш в белой юбке, рядом — нотный стан. Проект задуман, чтобы записывать такие движения."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-dance-mobile.ru.svg"><img src="assets/sections/open-product-dance.ru.svg" width="100%" alt="Слева человек делает простой знакомый шаг, справа сложное непривычное движение. У обоих датчики на голове и на ноге, под каждым место для записи, а между записями вопрос: будет ли разница? Датчики и линии пунктирные и условные, потому что такого опыта ещё не было."></picture>
 
-*Кружащийся дервиш в белой юбке, рядом — нотный стан. Проект задуман, чтобы записывать такие движения.*
+*Слева человек делает простой знакомый шаг, справа сложное непривычное движение. У обоих датчики на голове и на ноге, под каждым место для записи, а между записями вопрос: будет ли разница? Датчики и линии пунктирные и условные, потому что такого опыта ещё не было.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-product-dance-mobile.ru.svg"><img src="assets/sections/facts-product-dance.ru.svg" width="100%" alt="Главное. Три традиции: толтеки, Гурджиев, дервиши; Танцоры: запись под своим именем (план); Студии: лицензия на протокол (план)"></picture>
 

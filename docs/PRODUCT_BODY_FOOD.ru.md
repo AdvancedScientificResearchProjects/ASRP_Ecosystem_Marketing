@@ -9,9 +9,9 @@
 
 **Стадия:** <img src="assets/sections/stage-6.ru.svg" height="24" align="absmiddle" alt="план">
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-body-food-mobile.ru.svg"><img src="assets/sections/open-product-body-food.ru.svg" width="100%" alt="Тарелка, на которой вместо еды лежит спираль ДНК. По замыслу выбирать еду помогали бы генетические данные."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-body-food-mobile.ru.svg"><img src="assets/sections/open-product-body-food.ru.svg" width="100%" alt="Меню, состав блюда и карточка с данными человека соединены пунктиром с одной тарелкой. По замыслу блюдо выбирали бы, глядя на всё это сразу. Пунктир означает, что это пока идея: ни меню, ни приложения ещё нет."></picture>
 
-*Тарелка, на которой вместо еды лежит спираль ДНК. По замыслу выбирать еду помогали бы генетические данные.*
+*Меню, состав блюда и карточка с данными человека соединены пунктиром с одной тарелкой. По замыслу блюдо выбирали бы, глядя на всё это сразу. Пунктир означает, что это пока идея: ни меню, ни приложения ещё нет.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-product-body-food-mobile.ru.svg"><img src="assets/sections/facts-product-body-food.ru.svg" width="100%" alt="Главное. Авторское право: США, 2018 год; Два курса: с этим именем; Личный план: по генетическим данным (план)"></picture>
 

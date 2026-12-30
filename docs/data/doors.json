@@ -955,7 +955,7 @@
       "темп живых процессов?"
      ],
      "sub": "Гипотеза и три первых опыта",
-     "desc": "Сетка в форме седла: так выглядит гиперболическая поверхность. Рядом два одинаковых прибора, А и Б. Один из них макет: сравнение показало бы, есть ли разница.",
+     "desc": "Слева излучатель, справа пунктиром макет той же формы, который поля не создаёт. Между ними то, на чём проверяют гипотезу: капля плазмы крови на стекле, чашка с дрожжами и росток. Вместо ответа стоит вопрос: первые пробы эффекта не установили, а сравнение с таким макетом ещё впереди. Вид прибора условный.",
      "reason": "Вы увидели гипотезу о поле. Дальше: вопрос о свете, который излучает живая ткань."
     },
     "en": {
@@ -964,7 +964,7 @@
       "pace of living processes?"
      ],
      "sub": "A hypothesis and three first tests",
-     "desc": "A net in the shape of a saddle: this is what a hyperbolic surface looks like. Beside it are two identical devices, A and B. One of them is a dummy: comparing them would show whether there is a difference.",
+     "desc": "On the left is the emitter; on the right, dotted, a dummy of the same shape that creates no field. Between them is what the hypothesis is tested on: a drop of blood plasma on glass, a dish of yeast and a sprout. In place of an answer there is a question mark: the first trials have not established an effect, and the comparison with such a dummy is still ahead. The look of the device is only illustrative.",
      "reason": "You have seen the hypothesis about a field. Next: a question about the light of living tissue."
     },
     "facts": [
@@ -1393,7 +1393,7 @@
       "становится источником."
      ],
      "sub": "Собственное СМИ ASRP",
-     "desc": "Микрофон для интервью. Вокруг него четыре темы: сны, технологии, здоровье и наука.",
+     "desc": "Слева микрофон и вопрос журналиста: интервью вышло в 2023 году. Справа список источников научной статьи 2024 года, в нём это интервью стоит под номером 27. Ссылка показывает, откуда взята мысль, но не доказывает её.",
      "reason": "Вы узнали, как ASRP рассказывает о науке широкому читателю. Дальше: где выходят сами научные статьи."
     },
     "en": {
@@ -1402,7 +1402,7 @@
       "becomes a source."
      ],
      "sub": "ASRP's own media outlet",
-     "desc": "An interview microphone. Around it are four subjects: dreams, technology, health and science.",
+     "desc": "On the left are a microphone and a journalist's question: the interview came out in 2023. On the right is the reference list of a 2024 scientific paper, where this interview is number 27. The reference shows where a thought came from; it does not prove it.",
      "reason": "You have seen how ASRP tells a general reader about science. Next: where the scientific articles themselves come out."
     },
     "facts": [
@@ -1475,7 +1475,7 @@
       "и что предположили."
      ],
      "sub": "Три статьи журнала ASRP.science",
-     "desc": "Три почтовых ящика с номерами 001, 002 и 003, в каждом лежит статья. Так работает DOI: по нему статью находят всегда.",
+     "desc": "Три раскрытые статьи журнала. В 001 дыхание измерили до и после занятий, а пустые пунктирные клетки напоминают, что группы сравнения не было. 002 — эссе: в нём идеи и связи между ними, опыта нет. В 003 пунктиром показано, чего ждали, сплошным — что измерили; крестик означает, что одно из предсказаний не подтвердилось.",
      "reason": "Вы узнали, где статья получает свой адрес. Дальше: как она превращается в пост и видео."
     },
     "en": {
@@ -1484,7 +1484,7 @@
       "and what was assumed."
      ],
      "sub": "Three papers of ASRP.science",
-     "desc": "Three mailboxes numbered 001, 002 and 003, each with an article inside. This is how a DOI works: it always leads to the article.",
+     "desc": "Three open papers of the journal. In 001 breathing was measured before and after the training, and the empty dotted boxes are a reminder that there was no comparison group. 002 is an essay: it holds ideas and the links between them, with no experiment. In 003 the dotted bar is what was expected and the solid one is what was measured; the cross means that one of the predictions was not confirmed.",
      "reason": "You have seen where an article gets its address. Next: how it becomes a post and a video."
     },
     "facts": [
@@ -1709,7 +1709,7 @@
       "после каждого диплом."
      ],
      "sub": "От микросхем до осознанных снов",
-     "desc": "Раскрытый школьный рюкзак. Из него выглядывают карта Таро, микросхема, луна и гантель: инженерия, практика, сны и тело.",
+     "desc": "Шесть знаков показывают, чему учит школа: микросхема, робот, код, карта Таро, дыхание и луна осознанных снов. От каждого своя линия к диплому с печатью. Курсов в продаже 14, здесь показан разброс тем, а не весь список; полностью программа готова пока у четырёх.",
      "reason": "Вы увидели, чему здесь учат. Дальше: кем можно стать."
     },
     "en": {
@@ -1718,7 +1718,7 @@
       "a diploma after each."
      ],
      "sub": "From microchips to lucid dreams",
-     "desc": "An open school backpack. A Tarot card, a microchip, a moon and a dumbbell look out of it: engineering, practice, dreams and the body.",
+     "desc": "Six signs show what the school teaches: a microchip, a robot, code, a Tarot card, breathing and the moon of lucid dreams. Each has its own line to a diploma with a seal. There are 14 courses on sale: the picture shows the range of subjects, not the whole list, and so far four of them have a finished programme.",
      "reason": "You have seen what to learn. Next: who you can become."
     },
     "facts": [
@@ -1941,7 +1941,7 @@
       "есть автор и номер."
      ],
      "sub": "Так задумана Global Mental System",
-     "desc": "Каталожный шкаф снов: из открытого ящика выплывает кит с карточкой автора. Так задумана сеть GMS.",
+     "desc": "Запись сна о ките, к ней привязаны три бирки: автор, номер и ключ, то есть разрешение на использование. Сама запись сплошная, потому что дневник снов уже работает. Бирки пунктирные: сеть, которая будет их выдавать, пока в планах.",
      "reason": "Вы узнали, как задумана сеть. Дальше: как её часть, GFS, должна сравнивать сны с событиями."
     },
     "en": {
@@ -1950,7 +1950,7 @@
       "has an author and a number."
      ],
      "sub": "The Global Mental System as planned",
-     "desc": "A cabinet of dreams: a whale swims out of an open drawer with its author's card. This is how the GMS network is designed.",
+     "desc": "A record of a whale dream with three tags tied to it: the author, a number and a key, meaning permission to use it. The record itself is solid because the dream diary already works. The tags are dotted: the network that would issue them is still planned.",
      "reason": "You have seen how the network is designed. Next: how its part, GFS, is meant to compare dreams with events."
     },
     "facts": [
@@ -2417,7 +2417,7 @@
       "сложное движение?"
      ],
      "sub": "ASRP.dance: проект в планах",
-     "desc": "Кружащийся дервиш в белой юбке, рядом — нотный стан. Проект задуман, чтобы записывать такие движения.",
+     "desc": "Слева человек делает простой знакомый шаг, справа сложное непривычное движение. У обоих датчики на голове и на ноге, под каждым место для записи, а между записями вопрос: будет ли разница? Датчики и линии пунктирные и условные, потому что такого опыта ещё не было.",
      "reason": "Вы узнали, как можно записать движение. Дальше: что в этой экономике связано с едой."
     },
     "en": {
@@ -2426,7 +2426,7 @@
       "movement change in the brain?"
      ],
      "sub": "ASRP.dance: a planned project",
-     "desc": "A whirling dervish in a white skirt beside a musical staff. The project is meant to record movements like this one.",
+     "desc": "On the left a person takes a simple, familiar step; on the right, a complex, unfamiliar movement. Both have sensors on the head and on the leg, with a place for a record below, and between the records is a question: will there be a difference? The sensors and lines are dotted and only illustrative, because no such experiment has been done yet.",
      "reason": "You have seen how a movement can be written down. Next: where food comes into this economy."
     },
     "facts": [
@@ -2539,7 +2539,7 @@
       "под одного человека."
      ],
      "sub": "Идея персонального питания",
-     "desc": "Тарелка, на которой вместо еды лежит спираль ДНК. По замыслу выбирать еду помогали бы генетические данные.",
+     "desc": "Меню, состав блюда и карточка с данными человека соединены пунктиром с одной тарелкой. По замыслу блюдо выбирали бы, глядя на всё это сразу. Пунктир означает, что это пока идея: ни меню, ни приложения ещё нет.",
      "reason": "Вы прошли все страницы этой двери. Дальше: вещи, которые вырастают из таких идей."
     },
     "en": {
@@ -2548,7 +2548,7 @@
       "for one person."
      ],
      "sub": "An idea for personal nutrition",
-     "desc": "A plate with a DNA spiral on it instead of food. The idea is that genetic data would help to choose what to eat.",
+     "desc": "A menu, the make-up of a dish and a card with one person's data are joined by dotted lines to a single plate. The idea is to choose a dish by looking at all of them together. The dotted lines mean that this is still an idea: there is no menu and no app yet.",
      "reason": "You have read every page behind this door. Next: the objects that grow out of such ideas."
     },
     "facts": [

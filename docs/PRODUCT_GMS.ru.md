@@ -9,9 +9,9 @@
 
 **Стадия:** <img src="assets/sections/stage-6.ru.svg" height="24" align="absmiddle" alt="план">
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-gms-mobile.ru.svg"><img src="assets/sections/open-product-gms.ru.svg" width="100%" alt="Каталожный шкаф снов: из открытого ящика выплывает кит с карточкой автора. Так задумана сеть GMS."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-gms-mobile.ru.svg"><img src="assets/sections/open-product-gms.ru.svg" width="100%" alt="Запись сна о ките, к ней привязаны три бирки: автор, номер и ключ, то есть разрешение на использование. Сама запись сплошная, потому что дневник снов уже работает. Бирки пунктирные: сеть, которая будет их выдавать, пока в планах."></picture>
 
-*Каталожный шкаф снов: из открытого ящика выплывает кит с карточкой автора. Так задумана сеть GMS.*
+*Запись сна о ките, к ней привязаны три бирки: автор, номер и ключ, то есть разрешение на использование. Сама запись сплошная, потому что дневник снов уже работает. Бирки пунктирные: сеть, которая будет их выдавать, пока в планах.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-product-gms-mobile.ru.svg"><img src="assets/sections/facts-product-gms.ru.svg" width="100%" alt="Главное. Дневник снов: вход в сеть (работает); Сама сеть: база и права (план); Решает автор: оставить или передать (план); Пять статей: с 2023 по 2025 год"></picture>
 

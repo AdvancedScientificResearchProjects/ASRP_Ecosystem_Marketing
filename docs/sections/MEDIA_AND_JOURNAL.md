@@ -6,9 +6,9 @@
 
 Doing the research is not enough; it has to be told, to each reader in their own language. The journal speaks to specialists, ASRP.media to the general reader, videos and posts to someone with a minute to spare.
 
-<picture><source media="(max-width: 600px)" srcset="../assets/sections/open-media-mobile.en.svg"><img src="../assets/sections/open-media.en.svg" width="100%" alt="A sea at night and a lighthouse. Three signs float in its beam: a scientific paper, a news story and a video."></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/sections/open-media-mobile.en.svg"><img src="../assets/sections/open-media.en.svg" width="100%" alt="The same two breathing lines appear five times: in a paper with a table, in an interview, on a video screen, in a short post and in a student&#x27;s task. The study is one, and it can be told in different ways. The picture shows the approach, not five finished pieces about one experiment."></picture>
 
-*A sea at night and a lighthouse. Three signs float in its beam: a scientific paper, a news story and a video.*
+*The same two breathing lines appear five times: in a paper with a table, in an interview, on a video screen, in a short post and in a student's task. The study is one, and it can be told in different ways. The picture shows the approach, not five finished pieces about one experiment.*
 
 **On this page:** [How one topic finds its reader](#how-one-topic-finds-its-reader) · [How ASRP.media began](#how-asrpmedia-began) · [Why one study takes five forms](#why-one-study-takes-five-forms) · [Where to read and watch](#where-to-read-and-watch) · [Each project has its own voice](#each-project-has-its-own-voice) · [A story leads further](#a-story-leads-further) · [A new reader: the AI assistant](#a-new-reader-the-ai-assistant) · [What others write](#what-others-write) · [What the media takes and what it gives](#what-the-media-takes-and-what-it-gives) · [If you want to write](#if-you-want-to-write) · [Where next](#where-next)
 

@@ -9,9 +9,9 @@
 
 **Стадия:** <img src="assets/sections/stage-0.ru.svg" height="24" align="absmiddle" alt="работает">
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-media-mobile.ru.svg"><img src="assets/sections/open-product-media.ru.svg" width="100%" alt="Микрофон для интервью. Вокруг него четыре темы: сны, технологии, здоровье и наука."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-media-mobile.ru.svg"><img src="assets/sections/open-product-media.ru.svg" width="100%" alt="Слева микрофон и вопрос журналиста: интервью вышло в 2023 году. Справа список источников научной статьи 2024 года, в нём это интервью стоит под номером 27. Ссылка показывает, откуда взята мысль, но не доказывает её."></picture>
 
-*Микрофон для интервью. Вокруг него четыре темы: сны, технологии, здоровье и наука.*
+*Слева микрофон и вопрос журналиста: интервью вышло в 2023 году. Справа список источников научной статьи 2024 года, в нём это интервью стоит под номером 27. Ссылка показывает, откуда взята мысль, но не доказывает её.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-product-media-mobile.ru.svg"><img src="assets/sections/facts-product-media.ru.svg" width="100%" alt="Главное. Лицензия СМИ: Казахстан, 2024 год (работает); 18 интервью: и 9 статей в каталоге (работает); 20 материалов: об осознанных снах (работает); 29 инструментов: для автора и его ИИ (работает)"></picture>
 

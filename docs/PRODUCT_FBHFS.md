@@ -9,9 +9,9 @@
 
 **Stage:** <img src="assets/sections/stage-3.en.svg" height="24" align="absmiddle" alt="planned">
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-fbhfs-mobile.en.svg"><img src="assets/sections/open-product-fbhfs.en.svg" width="100%" alt="A net in the shape of a saddle: this is what a hyperbolic surface looks like. Beside it are two identical devices, A and B. One of them is a dummy: comparing them would show whether there is a difference."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-fbhfs-mobile.en.svg"><img src="assets/sections/open-product-fbhfs.en.svg" width="100%" alt="On the left is the emitter; on the right, dotted, a dummy of the same shape that creates no field. Between them is what the hypothesis is tested on: a drop of blood plasma on glass, a dish of yeast and a sprout. In place of an answer there is a question mark: the first trials have not established an effect, and the comparison with such a dummy is still ahead. The look of the device is only illustrative."></picture>
 
-*A net in the shape of a saddle: this is what a hyperbolic surface looks like. Beside it are two identical devices, A and B. One of them is a dummy: comparing them would show whether there is a difference.*
+*On the left is the emitter; on the right, dotted, a dummy of the same shape that creates no field. Between them is what the hypothesis is tested on: a drop of blood plasma on glass, a dish of yeast and a sprout. In place of an answer there is a question mark: the first trials have not established an effect, and the comparison with such a dummy is still ahead. The look of the device is only illustrative.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-product-fbhfs-mobile.en.svg"><img src="assets/sections/facts-product-fbhfs.en.svg" width="100%" alt="In short. 7 parts: in the system (planned); 990 images: yeast, 2026; 101 photographs: blood plasma, 2026; Application filed: 8 November 2025"></picture>
 

@@ -9,9 +9,9 @@
 
 **Стадия:** <img src="assets/sections/stage-0.ru.svg" height="24" align="absmiddle" alt="работает">
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-journal-mobile.ru.svg"><img src="assets/sections/open-product-journal.ru.svg" width="100%" alt="Три почтовых ящика с номерами 001, 002 и 003, в каждом лежит статья. Так работает DOI: по нему статью находят всегда."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-journal-mobile.ru.svg"><img src="assets/sections/open-product-journal.ru.svg" width="100%" alt="Три раскрытые статьи журнала. В 001 дыхание измерили до и после занятий, а пустые пунктирные клетки напоминают, что группы сравнения не было. 002 — эссе: в нём идеи и связи между ними, опыта нет. В 003 пунктиром показано, чего ждали, сплошным — что измерили; крестик означает, что одно из предсказаний не подтвердилось."></picture>
 
-*Три почтовых ящика с номерами 001, 002 и 003, в каждом лежит статья. Так работает DOI: по нему статью находят всегда.*
+*Три раскрытые статьи журнала. В 001 дыхание измерили до и после занятий, а пустые пунктирные клетки напоминают, что группы сравнения не было. 002 — эссе: в нём идеи и связи между ними, опыта нет. В 003 пунктиром показано, чего ждали, сплошным — что измерили; крестик означает, что одно из предсказаний не подтвердилось.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-product-journal-mobile.ru.svg"><img src="assets/sections/facts-product-journal.ru.svg" width="100%" alt="Главное. 3 статьи: у каждой свой DOI (работает); 15 языков: интерфейса сайта (работает); 10.66082: свой префикс DOI (работает); 38 инструментов: для автора и его ИИ (работает)"></picture>
 

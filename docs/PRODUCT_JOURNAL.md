@@ -9,9 +9,9 @@
 
 **Stage:** <img src="assets/sections/stage-0.en.svg" height="24" align="absmiddle" alt="running">
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-journal-mobile.en.svg"><img src="assets/sections/open-product-journal.en.svg" width="100%" alt="Three mailboxes numbered 001, 002 and 003, each with an article inside. This is how a DOI works: it always leads to the article."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-journal-mobile.en.svg"><img src="assets/sections/open-product-journal.en.svg" width="100%" alt="Three open papers of the journal. In 001 breathing was measured before and after the training, and the empty dotted boxes are a reminder that there was no comparison group. 002 is an essay: it holds ideas and the links between them, with no experiment. In 003 the dotted bar is what was expected and the solid one is what was measured; the cross means that one of the predictions was not confirmed."></picture>
 
-*Three mailboxes numbered 001, 002 and 003, each with an article inside. This is how a DOI works: it always leads to the article.*
+*Three open papers of the journal. In 001 breathing was measured before and after the training, and the empty dotted boxes are a reminder that there was no comparison group. 002 is an essay: it holds ideas and the links between them, with no experiment. In 003 the dotted bar is what was expected and the solid one is what was measured; the cross means that one of the predictions was not confirmed.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-product-journal-mobile.en.svg"><img src="assets/sections/facts-product-journal.en.svg" width="100%" alt="In short. 3 articles: each with its own DOI (running); 15 languages: of the site interface (running); 10.66082: ASRP&#x27;s own DOI prefix (running); 38 tools: for authors and their AI (running)"></picture>
 

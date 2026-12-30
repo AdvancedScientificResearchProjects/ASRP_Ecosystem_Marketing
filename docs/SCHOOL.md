@@ -9,9 +9,9 @@
 
 **Stage:** <img src="assets/sections/stage-0.en.svg" height="24" align="absmiddle" alt="running">
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-page-school-mobile.en.svg"><img src="assets/sections/open-page-school.en.svg" width="100%" alt="An open school backpack. A Tarot card, a microchip, a moon and a dumbbell look out of it: engineering, practice, dreams and the body."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-page-school-mobile.en.svg"><img src="assets/sections/open-page-school.en.svg" width="100%" alt="Six signs show what the school teaches: a microchip, a robot, code, a Tarot card, breathing and the moon of lucid dreams. Each has its own line to a diploma with a seal. There are 14 courses on sale: the picture shows the range of subjects, not the whole list, and so far four of them have a finished programme."></picture>
 
-*An open school backpack. A Tarot card, a microchip, a moon and a dumbbell look out of it: engineering, practice, dreams and the body.*
+*Six signs show what the school teaches: a microchip, a robot, code, a Tarot card, breathing and the moon of lucid dreams. Each has its own line to a diploma with a seal. There are 14 courses on sale: the picture shows the range of subjects, not the whole list, and so far four of them have a finished programme.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-page-school-mobile.en.svg"><img src="assets/sections/facts-page-school.en.svg" width="100%" alt="In short. 14 courses: on sale (running); A diploma: and accreditation (running); 80%: to the author; 68 texts: free to read (running)"></picture>
 

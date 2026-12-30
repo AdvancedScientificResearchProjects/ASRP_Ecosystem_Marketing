@@ -9,9 +9,9 @@
 
 **Стадия:** <img src="assets/sections/stage-0.ru.svg" height="24" align="absmiddle" alt="работает">
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-page-school-mobile.ru.svg"><img src="assets/sections/open-page-school.ru.svg" width="100%" alt="Раскрытый школьный рюкзак. Из него выглядывают карта Таро, микросхема, луна и гантель: инженерия, практика, сны и тело."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-page-school-mobile.ru.svg"><img src="assets/sections/open-page-school.ru.svg" width="100%" alt="Шесть знаков показывают, чему учит школа: микросхема, робот, код, карта Таро, дыхание и луна осознанных снов. От каждого своя линия к диплому с печатью. Курсов в продаже 14, здесь показан разброс тем, а не весь список; полностью программа готова пока у четырёх."></picture>
 
-*Раскрытый школьный рюкзак. Из него выглядывают карта Таро, микросхема, луна и гантель: инженерия, практика, сны и тело.*
+*Шесть знаков показывают, чему учит школа: микросхема, робот, код, карта Таро, дыхание и луна осознанных снов. От каждого своя линия к диплому с печатью. Курсов в продаже 14, здесь показан разброс тем, а не весь список; полностью программа готова пока у четырёх.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-page-school-mobile.ru.svg"><img src="assets/sections/facts-page-school.ru.svg" width="100%" alt="Главное. 14 курсов: в продаже (работает); Диплом: и аккредитация (работает); 80 %: автору курса; 68 текстов: читать бесплатно (работает)"></picture>
 

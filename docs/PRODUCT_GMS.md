@@ -9,9 +9,9 @@
 
 **Stage:** <img src="assets/sections/stage-3.en.svg" height="24" align="absmiddle" alt="planned">
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-gms-mobile.en.svg"><img src="assets/sections/open-product-gms.en.svg" width="100%" alt="A cabinet of dreams: a whale swims out of an open drawer with its author&#x27;s card. This is how the GMS network is designed."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-gms-mobile.en.svg"><img src="assets/sections/open-product-gms.en.svg" width="100%" alt="A record of a whale dream with three tags tied to it: the author, a number and a key, meaning permission to use it. The record itself is solid because the dream diary already works. The tags are dotted: the network that would issue them is still planned."></picture>
 
-*A cabinet of dreams: a whale swims out of an open drawer with its author's card. This is how the GMS network is designed.*
+*A record of a whale dream with three tags tied to it: the author, a number and a key, meaning permission to use it. The record itself is solid because the dream diary already works. The tags are dotted: the network that would issue them is still planned.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-product-gms-mobile.en.svg"><img src="assets/sections/facts-product-gms.en.svg" width="100%" alt="In short. Dream diary: the way in (running); The network: database and rights (planned); The author decides: to keep or pass on (planned); Five papers: from 2023 to 2025"></picture>
 
