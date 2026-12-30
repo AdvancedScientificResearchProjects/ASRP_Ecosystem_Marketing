@@ -45,11 +45,11 @@ In the [Research Hub](https://github.com/AdvancedScientificResearchProjects/ASRP
 
 <a href="https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-blood-plasma.md"><img align="left" width="84" src="../assets/sections/tile-st-plasma.svg" alt="The field and blood plasma"></a>
 **[The field and blood plasma](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-blood-plasma.md)**<br>
-Does the mode of the emitter change the clotting of plasma? The photographs of the samples were scored twice: with labels and blind. We compare the modes by the blind scores only. An action of the field is not confirmed. The data are available: [open repository](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study).<br clear="left">
+Does the mode of the emitter change the clotting of plasma? We assessed photographs of the samples twice, with and without labels. We did not measure clotting parameters. We compare the modes by the blind scores only. An action of the field is not confirmed. The data are available: [open repository](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study).<br clear="left">
 
 <a href="https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-saccharomyces.md"><img align="left" width="84" src="../assets/sections/tile-st-yeast.svg" alt="The field and yeast"></a>
 **[The field and yeast](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-saccharomyces.md)**<br>
-Does the field change the growth of yeast? In the pilot of April 2026 we compared cell density on the micrographs of three cycles. The difference between the modes did not repeat in all three: in the first cycle the order is reversed. The data are available: [open repository](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study).<br clear="left">
+Does the field change the growth of yeast? In the pilot of April 2026 we compared cell density on the micrographs of three cycles. In two cycles there are more cells under the mode CH17 than in the control, in the first one fewer. Division and fermentation were not measured from the images. The data are available: [open repository](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study).<br clear="left">
 
 <a href="https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-agricultural.md"><img align="left" width="84" src="../assets/sections/tile-st-plants.svg" alt="The field and crops"></a>
 **[The field and crops](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-agricultural.md)**<br>
@@ -71,7 +71,7 @@ The common theory for all the work on the field; the patent application KZ 2025/
 
 <a href="https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/uap-reverse-engineering.md"><img align="left" width="84" src="../assets/sections/tile-st-uap.svg" alt="UAP reverse engineering"></a>
 **[UAP reverse engineering](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/uap-reverse-engineering.md)**<br>
-What does a joint analysis of testimony, images, archives and laboratory data on one observation give? Eleven tracks, descriptive results, and every claim is a hypothesis. Materials: [open repository](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study). Our page: [the UAP study](../PRODUCT_UAP_STUDY.md).<br clear="left">
+What does a joint analysis of testimony, images, archives and laboratory data on one observation give? There are eleven tracks. We ran one session with three participants; for two of them the conditions of a blind experiment could not be kept. The results are descriptive. Materials: [open repository](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study). Our page: [the UAP study](../PRODUCT_UAP_STUDY.md).<br clear="left">
 
 **Quantum sensors**
 
@@ -93,7 +93,7 @@ Do the dream records of many people hold information about future events beyond 
 
 <a href="https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/gms.md"><img align="left" width="84" src="../assets/sections/tile-st-gms.svg" alt="The mental system GMS"></a>
 **[The mental system GMS](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/gms.md)**<br>
-Can a state of consciousness be recorded so that it can be recognised in a new recording? The repository is closed and the study is planned; only a conceptual paper is published. Our page: [GMS](../PRODUCT_GMS.md).<br clear="left">
+Can a state of consciousness be recorded so that it can be recognised in a new recording? We described the architecture of GMS and GFS in [a 2024 preprint](https://doi.org/10.31219/osf.io/yq5wt) and [a 2025 paper](https://doi.org/10.33140/JIBF.03.01.03); there are no experimental data yet. The repository is closed and the study is planned. Our page: [GMS](../PRODUCT_GMS.md).<br clear="left">
 
 **Breathing**
 

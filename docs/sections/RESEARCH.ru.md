@@ -45,11 +45,11 @@
 
 <a href="https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-blood-plasma.ru.md"><img align="left" width="84" src="../assets/sections/tile-st-plasma.svg" alt="Поле и плазма крови"></a>
 **[Поле и плазма крови](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-blood-plasma.ru.md)**<br>
-Меняет ли режим излучателя свёртывание плазмы? Фотографии образцов оценивались дважды: с подписями и вслепую. Режимы мы сравниваем только по слепым оценкам. Действие поля не подтверждено. Данные доступны: [открытый репозиторий](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study).<br clear="left">
+Меняет ли режим излучателя свёртывание плазмы? Мы оценивали вид образцов по фотографиям; параметры свёртывания не измеряли. Оценок было две: с подписями и вслепую. Режимы мы сравниваем только по слепым оценкам. Действие поля не подтверждено. Данные доступны: [открытый репозиторий](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study).<br clear="left">
 
 <a href="https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-saccharomyces.ru.md"><img align="left" width="84" src="../assets/sections/tile-st-yeast.svg" alt="Поле и дрожжи"></a>
 **[Поле и дрожжи](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-saccharomyces.ru.md)**<br>
-Меняет ли поле рост дрожжей? В пилоте апреля 2026 года мы сравнили плотность клеток на микрофотографиях трёх циклов. Различие между режимами не повторилось во всех трёх: в первом цикле порядок обратный. Данные доступны: [открытый репозиторий](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study).<br clear="left">
+Меняет ли поле рост дрожжей? В пилоте апреля 2026 года мы сравнили плотность клеток на микрофотографиях трёх циклов. В двух циклах клеток при режиме CH17 больше, чем в контроле, в первом — меньше. Деление и брожение по снимкам не измеряли. Данные доступны: [открытый репозиторий](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study).<br clear="left">
 
 <a href="https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-agricultural.ru.md"><img align="left" width="84" src="../assets/sections/tile-st-plants.svg" alt="Поле и сельскохозяйственные культуры"></a>
 **[Поле и сельскохозяйственные культуры](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-agricultural.ru.md)**<br>
@@ -71,7 +71,7 @@
 
 <a href="https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/uap-reverse-engineering.ru.md"><img align="left" width="84" src="../assets/sections/tile-st-uap.svg" alt="Обратная инженерия UAP"></a>
 **[Обратная инженерия UAP](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/uap-reverse-engineering.ru.md)**<br>
-Что даёт совместный разбор свидетельств, снимков, архивов и лабораторных данных об одном наблюдении? Одиннадцать направлений, результаты описательные, каждое утверждение — гипотеза. Материалы: [открытый репозиторий](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study). Наша страница: [исследование UAP](../PRODUCT_UAP_STUDY.ru.md).<br clear="left">
+Что даёт совместный разбор свидетельств, снимков, архивов и лабораторных данных об одном наблюдении? Направлений одиннадцать. Мы провели одну сессию с тремя участниками; для двоих не удалось соблюсти условия слепого эксперимента. Результаты описательные. Материалы: [открытый репозиторий](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study). Наша страница: [исследование UAP](../PRODUCT_UAP_STUDY.ru.md).<br clear="left">
 
 **Квантовые сенсоры**
 
@@ -93,7 +93,7 @@
 
 <a href="https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/gms.ru.md"><img align="left" width="84" src="../assets/sections/tile-st-gms.svg" alt="Ментальная система GMS"></a>
 **[Ментальная система GMS](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/gms.ru.md)**<br>
-Можно ли записать состояние сознания так, чтобы его удалось узнать на новой записи? Репозиторий закрыт, исследование запланировано; опубликована только концептуальная статья. Наша страница: [GMS](../PRODUCT_GMS.ru.md).<br clear="left">
+Можно ли записать состояние сознания так, чтобы его удалось узнать на новой записи? Архитектуру GMS и GFS мы описали в [препринте 2024 года](https://doi.org/10.31219/osf.io/yq5wt) и [статье 2025 года](https://doi.org/10.33140/JIBF.03.01.03); данных эксперимента пока нет. Репозиторий закрыт, исследование запланировано. Наша страница: [GMS](../PRODUCT_GMS.ru.md).<br clear="left">
 
 **Дыхание**
 

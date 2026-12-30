@@ -4,7 +4,7 @@
 
 # How ASRP earns
 
-Today we earn in two ways: we sell the school's own courses and carry out engineering orders. At the school one can enrol in a course or apply for the training of a team of three people or more. For two completed software orders there are signed documents on the accepted work. A reader can already support the author of an article, choosing the sum. Still in preparation are objects, sales by outside authors through our platform (80% is set for the author and 20% for the platform; built but not open) and payment for access, for example to forecasts (planned). The catalogue holds 38 items in all. We plan to direct part of the income to new research.
+We sell our own Arcanum12th courses and carry out engineering orders. For two projects the clients signed documents accepting the work. We plan to direct part of the income to new research.
 
 <picture><source media="(max-width: 600px)" srcset="../assets/sections/open-earn-mobile.en.svg"><img src="../assets/sections/open-earn.en.svg" width="100%" alt="On the left is a flask, today&#x27;s study. An arrow leads from it to a house with four windows. Two are lit: courses and software made to order. Two are still closed: sales of other authors&#x27; paintings and articles, and paid access. From the house dotted coins lead to the next flask, because paying for a new study out of income is still a plan."></picture>
 
@@ -33,7 +33,7 @@ The four kinds of deal and every step of a sale. Each sum says how it is known, 
 
 <a href="../WHAT_ASRP_SELLS.md"><img align="left" width="84" src="../assets/sections/tile-list.svg" alt="What is sold and for how much"></a>
 **[What is sold and for how much](../WHAT_ASRP_SELLS.md)**<br>
-One list: courses, team training, software, art and objects, each with its stage and a price if one is set.<br clear="left">
+The catalogue holds 38 items, including team training for three people or more and the option to support the author of an article; each line has its stage and a price if one is set.<br clear="left">
 
 The founder described the same road as six stations: journal, media, school, operator, shop, ecosystem payment. The [picture of the flow](../MONEY_WHEEL.md#the-road-of-money-as-the-founder-described-it-six-stations) shows where money comes in today and where it is only meant to appear.
 
@@ -48,8 +48,6 @@ Three examples of what is meant to return:
 - **Data.** A student keeps a dream diary and takes a course. The plan is that, with the student's consent, those records become material for research and for [GFS](../PRODUCT_GFS.md) forecasts, and that [Kapusta](../PRODUCT_KAPUSTA.md), the internal unit of the school and the market, rewards those whose forecasts are more accurate. An entry in the diary is not in itself consent.
 - **People.** The open [UAP study](../PRODUCT_UAP_STUDY.md) gives material for an engineering course; its graduates will be able to work on devices and orders. The course is in development.
 - **Money.** We plan to direct our share of sales to the next studies, and a published result helps to support a grant application. There are no grants yet.
-
-Of all this, the dream diary and the courses run today; the rest is being built.
 
 ## Eight circles and one person's road
 
