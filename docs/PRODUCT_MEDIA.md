@@ -15,7 +15,7 @@
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-product-media-mobile.en.svg"><img src="assets/sections/facts-product-media.en.svg" width="100%" alt="In short. Media licence: Kazakhstan, 2024 (running); 18 interviews: 9 articles in catalogue (running); 20 pieces: on lucid dreams (running); 29 tools: for authors and their AI (running)"></picture>
 
-**On this page:** [Why researchers need their own media](#why-researchers-need-their-own-media) · [Where it sits in the money wheel](#where-it-sits-in-the-money-wheel) · [How it earns](#how-it-earns) · [What is built today](#what-is-built-today) · [How authors and staff work](#how-authors-and-staff-work) · [Numbers](#numbers) · [What is left to do](#what-is-left-to-do) · [How to say it outside](#how-to-say-it-outside) · [Where next](#where-next)
+**On this page:** [Why researchers need their own media](#why-researchers-need-their-own-media) · [Where it sits in the money wheel](#where-it-sits-in-the-money-wheel) · [How it earns](#how-it-earns) · [What is built today](#what-is-built-today) · [How authors and staff work](#how-authors-and-staff-work) · [Numbers](#numbers) · [What is left to do](#what-is-left-to-do) · [What ASRP.media is and is not](#what-asrpmedia-is-and-is-not) · [Where next](#where-next)
 
 <!-- section-nav:end -->
 
@@ -117,11 +117,12 @@ The channels are described in [Media and channels](MEDIA_AND_CHANNELS.md).
 
 <img align="left" width="64" src="assets/sections/in-chat-media.svg" alt=""> **Advertising**<br>A banner block on articles<br>*What is missing:* A first recorded advertiser and a rate<br clear="left">
 
-## How to say it outside
+<a name="how-to-say-it-outside"></a>
+## What ASRP.media is and is not
 
-- "ASRP's own media outlet", not an independent publication.
+- It is our own media outlet, not an independent publication.
 - An interview gives the speaker's view; it does not prove a scientific claim.
-- Paid reading is built; do not say that it is running. Do not name revenue or an audience in the millions.
+- Paid reading is built but not yet open. We do not name revenue or an audience in the millions.
 - Agents draft, people publish.
 
 <!-- page-nav:start -->

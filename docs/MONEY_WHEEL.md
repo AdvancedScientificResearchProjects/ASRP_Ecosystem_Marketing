@@ -13,7 +13,7 @@
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-money-wheel-mobile.en.svg"><img src="assets/sections/facts-money-wheel.en.svg" width="100%" alt="In short. Buy from us: 14 courses, from $1,480 (running); Buy through us: 80% goes to the author (built); Order from us: contract engineering (running); Pay for access: this comes later (planned)"></picture>
 
-**On this page:** [The road of money as the founder described it: six stations](#the-road-of-money-as-the-founder-described-it-six-stations) · [The path of a sale: the money wheel](#the-path-of-a-sale-the-money-wheel) · [How to read the figure](#how-to-read-the-figure) · [The five steps of a sale](#the-five-steps-of-a-sale) · [Eight contours of the founder's model](#eight-contours-of-the-founders-model) · [Smaller loops between projects](#smaller-loops-between-projects) · [Inflows from outside](#inflows-from-outside) · [Operations and knowledge](#operations-and-knowledge) · [What is left to close the circle](#what-is-left-to-close-the-circle) · [How to say it outside ASRP](#how-to-say-it-outside-asrp) · [Where next](#where-next)
+**On this page:** [The road of money as the founder described it: six stations](#the-road-of-money-as-the-founder-described-it-six-stations) · [The path of a sale: the money wheel](#the-path-of-a-sale-the-money-wheel) · [How to read the figure](#how-to-read-the-figure) · [The five steps of a sale](#the-five-steps-of-a-sale) · [Eight contours of the founder's model](#eight-contours-of-the-founders-model) · [Smaller loops between projects](#smaller-loops-between-projects) · [Inflows from outside](#inflows-from-outside) · [Operations and knowledge](#operations-and-knowledge) · [What is left to close the circle](#what-is-left-to-close-the-circle) · [What the wheel does not show](#what-the-wheel-does-not-show) · [Where next](#where-next)
 
 <!-- section-nav:end -->
 
@@ -266,11 +266,12 @@ Both estimates are indicative and internal: they are not an appraisal, and neith
 
 <img align="left" width="64" src="assets/sections/in-coin-earn.svg" alt=""> **Payouts to authors**<br>The 80% and 20% shares are set; staff record the payouts<br>*What is missing:* Automatic payouts<br clear="left">
 
-## How to say it outside ASRP
+<a name="how-to-say-it-outside-asrp"></a>
+## What the wheel does not show
 
-- The wheel shows the path of a sale, not all the ways ASRP earns; it is not an income report.
-- The eight contours are the founder's model. Name the stage of a step together with the step.
-- Quote owner-stated amounts with the words "owner-stated, not verified".
+- The wheel shows the path of a sale, not all the ways we earn; it is not an income report.
+- The eight contours are the founder's model. Every step has its own stage, and we name it beside the step.
+- We give owner-stated amounts with the words "owner-stated, not verified".
 - Gifts from patrons are not revenue.
 - The AION and agents hierarchy estimates are internal model calculations.
 - The school presents its courses on practices and traditions as practice, not as a scientifically confirmed method; nothing here is medical advice.

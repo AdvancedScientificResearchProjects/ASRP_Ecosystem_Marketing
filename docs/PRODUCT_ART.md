@@ -15,7 +15,7 @@
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-product-art-mobile.en.svg"><img src="assets/sections/facts-product-art.en.svg" width="100%" alt="In short. 80%: goes to the author (built); Three experts: judge separately (built); A certificate: with a QR code (built); 49 tools: for authors and their AI (built)"></picture>
 
-**On this page:** [The idea behind the marketplace](#the-idea-behind-the-marketplace) · [The path of a sale](#the-path-of-a-sale) · [How it will earn](#how-it-will-earn) · [What is built today](#what-is-built-today) · [Its place in the Global Mental System](#its-place-in-the-global-mental-system) · [How authors and staff work](#how-authors-and-staff-work) · [Numbers](#numbers) · [What is left to do](#what-is-left-to-do) · [How to say it outside](#how-to-say-it-outside) · [Where next](#where-next)
+**On this page:** [The idea behind the marketplace](#the-idea-behind-the-marketplace) · [The path of a sale](#the-path-of-a-sale) · [How it will earn](#how-it-will-earn) · [What is built today](#what-is-built-today) · [Its place in the Global Mental System](#its-place-in-the-global-mental-system) · [How authors and staff work](#how-authors-and-staff-work) · [Numbers](#numbers) · [What is left to do](#what-is-left-to-do) · [What the experts check](#what-the-experts-check) · [Where next](#where-next)
 
 <!-- section-nav:end -->
 
@@ -161,9 +161,10 @@ Today's experts check rules and documents. They do not judge the state in which 
 
 <img align="left" width="64" src="assets/sections/in-gms-art.svg" alt=""> **Place in [GMS](PRODUCT_GMS.md)**<br>The marketplace and the assessment<br>*What is missing:* SPR measurements, the GMS record and the exchange<br clear="left">
 
-## How to say it outside
+<a name="how-to-say-it-outside"></a>
+## What the experts check
 
-- "Three experts checked the documents." Not "experts confirmed authenticity" or "experts valued the work".
+- Three experts check the documents of a work. They do not confirm authenticity and do not value the work.
 - The certificate describes an assessment. It does not promise that the price will rise.
 - The product plans also describe [measuring viewers' reactions to art](PATHS_TO_MONEY_PRODUCTS.md). That is a separate research idea and not part of today's assessment.
 

@@ -15,7 +15,7 @@
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-product-journal-mobile.en.svg"><img src="assets/sections/facts-product-journal.en.svg" width="100%" alt="In short. 3 articles: each with its own DOI (running); 15 languages: of the site interface (running); 10.66082: ASRP&#x27;s own DOI prefix (running); 38 tools: for authors and their AI (running)"></picture>
 
-**On this page:** [What a reader sees in the three papers](#what-a-reader-sees-in-the-three-papers) · [Where it sits in the money wheel](#where-it-sits-in-the-money-wheel) · [How it will earn](#how-it-will-earn) · [What is built today](#what-is-built-today) · [How authors and staff work](#how-authors-and-staff-work) · [Numbers](#numbers) · [What is left to do](#what-is-left-to-do) · [How to say it outside](#how-to-say-it-outside) · [Where next](#where-next)
+**On this page:** [What a reader sees in the three papers](#what-a-reader-sees-in-the-three-papers) · [Where it sits in the money wheel](#where-it-sits-in-the-money-wheel) · [How it will earn](#how-it-will-earn) · [What is built today](#what-is-built-today) · [How authors and staff work](#how-authors-and-staff-work) · [Numbers](#numbers) · [What is left to do](#what-is-left-to-do) · [What a publication in our journal means](#what-a-publication-in-our-journal-means) · [Where next](#where-next)
 
 <!-- section-nav:end -->
 
@@ -115,12 +115,13 @@ The other publications are listed in [Research, patent applications and accredit
 
 <img align="left" width="64" src="assets/sections/in-pencil-media.svg" alt=""> **More authors**<br>Accreditation, web panel and author server<br>*What is missing:* A steady flow of new articles<br clear="left">
 
-## How to say it outside
+<a name="how-to-say-it-outside"></a>
+## What a publication in our journal means
 
-- "ASRP's own scientific journal" or "ASRP's own imprint". Never "peer-reviewed": no external review is documented.
+- ASRP.science is our own scientific journal, ASRP's own imprint. We never say "peer-reviewed": no external review is documented.
 - A DOI identifies a work. It does not certify the result.
-- Quote a finding together with its limit: pilot, essay or preliminary.
-- If a fee for authors is introduced, name it openly and keep it apart from the editorial decision.
+- We give a finding together with its limit: pilot, essay or preliminary.
+- If a fee for authors is introduced, we will name it openly and keep it apart from the editorial decision.
 
 <!-- page-nav:start -->
 <!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->

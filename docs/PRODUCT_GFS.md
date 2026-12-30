@@ -15,7 +15,7 @@
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-product-gfs-mobile.en.svg"><img src="assets/sections/facts-product-gfs.en.svg" width="100%" alt="In short. Dream diary: in the school&#x27;s bot (running); API keys: plans, subscriptions (built); Forecasts: for firms and people (in development); Marker model: places, people, objects (in development)"></picture>
 
-**On this page:** [What question it asks](#what-question-it-asks) · [How it works inside the Global Mental System](#how-it-works-inside-the-global-mental-system) · [Where it sits in the money wheel](#where-it-sits-in-the-money-wheel) · [How it will earn](#how-it-will-earn) · [What is built today](#what-is-built-today) · [How staff and clients work](#how-staff-and-clients-work) · [Numbers](#numbers) · [What is left to do](#what-is-left-to-do) · [How to say it outside](#how-to-say-it-outside) · [Where next](#where-next)
+**On this page:** [What question it asks](#what-question-it-asks) · [How it works inside the Global Mental System](#how-it-works-inside-the-global-mental-system) · [Where it sits in the money wheel](#where-it-sits-in-the-money-wheel) · [How it will earn](#how-it-will-earn) · [What is built today](#what-is-built-today) · [How staff and clients work](#how-staff-and-clients-work) · [Numbers](#numbers) · [What is left to do](#what-is-left-to-do) · [What GFS can do today and what we do not promise](#what-gfs-can-do-today-and-what-we-do-not-promise) · [Where next](#where-next)
 
 <!-- section-nav:end -->
 
@@ -156,13 +156,14 @@ A patent application for GFS has been filed by the researchers as individuals. I
 
 The log matters most. With it, a buyer can judge GFS by results.
 
-## How to say it outside
+<a name="how-to-say-it-outside"></a>
+## What GFS can do today and what we do not promise
 
-- "A forecasting project, one part of the [Global Mental System](PRODUCT_GMS.md). Plans and API keys are built; the forecast flow is in development."
-- Do not name an accuracy, a hit rate or a "forecast that came true". No verified record exists yet.
-- Do not offer GFS as a basis for security, medical or investment decisions.
-- Say "patent application", never "patent".
-- The older page [Paths to money: research](PATHS_TO_MONEY_RESEARCH.md) mentions particular forecasts and itself marks them as not verified. Do not quote them.
+- GFS is a forecasting project, one part of the [Global Mental System](PRODUCT_GMS.md). Plans and API keys are built; the forecast flow is in development.
+- We do not name an accuracy, a hit rate or a "forecast that came true". No verified record exists yet.
+- We do not offer GFS as a basis for security, medical or investment decisions.
+- We say "patent application", never "patent".
+- The older page [Paths to money: research](PATHS_TO_MONEY_RESEARCH.md) mentions particular forecasts and itself marks them as not verified. We do not quote them.
 
 <!-- page-nav:start -->
 <!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
