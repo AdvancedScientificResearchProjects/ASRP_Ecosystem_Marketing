@@ -2370,6 +2370,160 @@
    "is": "Та же фраза от лица команды: вместо «проект» сказано «мы», «наши данные»",
    "page": "docs/TRACK_RECORD",
    "reason": "voice"
+  },
+  {
+   "lang": "en",
+   "was": "Данные графа: neurointerface sale already realised · ✅ realised",
+   "is": "one neurointerface sale reported by the owner in 2024, payout not verified · ⚠ owner-reported, not verified — Данные графа читают без страницы-рамки; статус не должен быть сильнее, чем на страницах: продажа известна со слов владельца, выплата не подтверждена",
+   "page": "graph/README",
+   "reason": "status"
+  },
+  {
+   "lang": "ru",
+   "was": "Данные графа: продажа нейроинтерфейса уже реализована · ✅ реализовано",
+   "is": "об одной продаже нейроинтерфейса владелец сообщил в 2024 году, выплата не подтверждена · ⚠ со слов владельца, не проверено — Данные графа читают без страницы-рамки; статус не должен быть сильнее, чем на страницах: продажа известна со слов владельца, выплата не подтверждена",
+   "page": "graph/README",
+   "reason": "status"
+  },
+  {
+   "lang": "en",
+   "was": "Данные графа: · ✅ realised (founder-disclosed pilots)",
+   "is": "· 🟡 orders, nothing shipped (owner-reported, not verified) — На странице graph/MONEY_FLOW те же продажи стоят как заказы без отгрузки, со слов владельца; «реализовано» этому противоречит",
+   "page": "graph/README",
+   "reason": "status"
+  },
+  {
+   "lang": "ru",
+   "was": "Данные графа: · ✅ реализовано (пилоты со слов основателя)",
+   "is": "· 🟡 заказы, отгрузки не было (со слов владельца, не проверено) — На странице graph/MONEY_FLOW те же продажи стоят как заказы без отгрузки, со слов владельца; «реализовано» этому противоречит",
+   "page": "graph/README",
+   "reason": "status"
+  },
+  {
+   "lang": "en",
+   "was": "Данные графа: C(\"pub-1\", \"pj-inspira\", \"validates\")",
+   "is": "C(\"pub-1\", \"pj-inspira\", \"describes\") — Исследование кристалла закрыто без опубликованных результатов, статья описывает прибор; слово validates обещало подтверждение, которого нет",
+   "page": "graph/README",
+   "reason": "status"
+  },
+  {
+   "lang": "en",
+   "was": "Данные графа: C(\"pj-daat-rs\", \"pj-daat\", \"validates\")",
+   "is": "C(\"pj-daat-rs\", \"pj-daat\", \"studies (closed, no results published)\") — Исследование кристалла закрыто без опубликованных результатов, статья описывает прибор; слово validates обещало подтверждение, которого нет",
+   "page": "graph/README",
+   "reason": "status"
+  },
+  {
+   "lang": "en",
+   "was": "Данные графа: C(\"pub-1\", \"pj-daat\", \"validates respiratory biosensor in DAAT stack\")",
+   "is": "C(\"pub-1\", \"pj-daat\", \"describes the breathing device planned for the DAAT set\") — Исследование кристалла закрыто без опубликованных результатов, статья описывает прибор; слово validates обещало подтверждение, которого нет",
+   "page": "graph/README",
+   "reason": "status"
+  },
+  {
+   "lang": "en",
+   "was": "Данные графа: C(\"or-nci\", \"pj-daat\", \"novel therapeutic technology submitted\")",
+   "is": "C(\"or-nci\", \"pj-daat\", \"named in a grant application (call cancelled)\") — Лечебного действия никто не проверял; пометка о терапии у связи убрана, гипотеза названа гипотезой",
+   "page": "graph/README",
+   "reason": "status"
+  },
+  {
+   "lang": "en",
+   "was": "Данные графа: C(\"th-temporal\", \"pj-daat\", \"underpins (cancer therapeutic)\")",
+   "is": "C(\"th-temporal\", \"pj-daat\", \"underpins (hypothesis only)\") — Лечебного действия никто не проверял; пометка о терапии у связи убрана, гипотеза названа гипотезой",
+   "page": "graph/README",
+   "reason": "status"
+  },
+  {
+   "lang": "en",
+   "was": "Данные графа: (\"fund-affiliate\",\"Affiliate / commission\", \"✅ realised\", \"Realised affiliate / commission income via",
+   "is": "(\"fund-affiliate\",\"Affiliate / commission\", \"⚠ owner-reported, not verified\", \"Affiliate / commission income as reported by the owner (payout not verified) via — Данные графа читают без страницы-рамки; статус не должен быть сильнее, чем на страницах: продажа известна со слов владельца, выплата не подтверждена",
+   "page": "graph/README",
+   "reason": "status"
+  },
+  {
+   "lang": "en",
+   "was": "Данные графа: (reader clicked, purchased, ASRP received commission)\")",
+   "is": "(by the owner's 2024 account a reader clicked and purchased, and ASRP received a commission)\") — Данные графа читают без страницы-рамки; статус не должен быть сильнее, чем на страницах: продажа известна со слов владельца, выплата не подтверждена",
+   "page": "graph/README",
+   "reason": "status"
+  },
+  {
+   "lang": "en",
+   "was": "Данные графа: (\"fund-direct\", \"Direct sales (DAAT crystals)\", \"✅ realised\", \"Realised direct B2C/B2B sales — DAAT crystals (premium tier) sold via",
+   "is": "(\"fund-direct\", \"Direct sales (DAAT crystals)\", \"🟡 orders, nothing shipped\", \"Direct B2C/B2B sales as reported by the owner, not verified: orders taken, nothing shipped — DAAT crystals (premium tier) offered via — На странице graph/MONEY_FLOW те же продажи стоят как заказы без отгрузки, со слов владельца; «реализовано» этому противоречит",
+   "page": "graph/README",
+   "reason": "status"
+  },
+  {
+   "lang": "en",
+   "was": "Данные графа: \"(founder-disclosed; institution and names not disclosed)\"),",
+   "is": "\"(founder-disclosed, not verified; institution and names not disclosed)\"), — На странице graph/MONEY_FLOW те же продажи стоят как заказы без отгрузки, со слов владельца; «реализовано» этому противоречит",
+   "page": "graph/README",
+   "reason": "status"
+  },
+  {
+   "lang": "ru",
+   "was": "Данные графа: \"Реализованный партнёрский / комиссионный доход через",
+   "is": "\"Партнёрский / комиссионный доход со слов владельца (выплата не подтверждена) через — Данные графа читают без страницы-рамки; статус не должен быть сильнее, чем на страницах: продажа известна со слов владельца, выплата не подтверждена",
+   "page": "graph/README",
+   "reason": "status"
+  },
+  {
+   "lang": "ru",
+   "was": "Данные графа: (читатель перешёл, купил, ASRP получила комиссию)",
+   "is": "(по сообщению владельца 2024 года, читатель перешёл и купил, ASRP получила комиссию) — Данные графа читают без страницы-рамки; статус не должен быть сильнее, чем на страницах: продажа известна со слов владельца, выплата не подтверждена",
+   "page": "graph/README",
+   "reason": "status"
+  },
+  {
+   "lang": "ru",
+   "was": "Данные графа: \"Реализованные прямые продажи B2C/B2B — DAAT-кристаллы (премиум-категория) через",
+   "is": "\"Прямые продажи B2C/B2B со слов владельца, не проверено: заказы приняты, отгрузки не было — DAAT-кристаллы (премиум-категория) через — На странице graph/MONEY_FLOW те же продажи стоят как заказы без отгрузки, со слов владельца; «реализовано» этому противоречит",
+   "page": "graph/README",
+   "reason": "status"
+  },
+  {
+   "lang": "ru",
+   "was": "Данные графа: (со слов основателя; название учреждения и имена не раскрываются)\"",
+   "is": "(со слов основателя, не проверено; название учреждения и имена не раскрываются)\" — На странице graph/MONEY_FLOW те же продажи стоят как заказы без отгрузки, со слов владельца; «реализовано» этому противоречит",
+   "page": "graph/README",
+   "reason": "status"
+  },
+  {
+   "lang": "en",
+   "was": "Данные графа: \"Primary pathogenic factor in UAP-adjacent oncology = temporal desynchronization \"",
+   "is": "\"Hypothesis of the April 2026 concept, no data and no clinical work: primary pathogenic factor in UAP-adjacent oncology = temporal desynchronization \" — Лечебного действия никто не проверял; пометка о терапии у связи убрана, гипотеза названа гипотезой",
+   "page": "graph/README",
+   "reason": "status"
+  },
+  {
+   "lang": "en",
+   "was": "Данные графа: of biological processes (NOT classical mutagenic damage); therapy = correction \"",
+   "is": "of biological processes (NOT classical mutagenic damage); the hypothesis proposes correction \" — Лечебного действия никто не проверял; пометка о терапии у связи убрана, гипотеза названа гипотезой",
+   "page": "graph/README",
+   "reason": "status"
+  },
+  {
+   "lang": "ru",
+   "was": "Данные графа: \"th-temporal\": \"Первичный патогенный фактор в UAP-смежной онкологии = темпоральная десинхронизация биологических процессов (НЕ классическое мутагенное повреждение); терапия = коррекция кинетики процессов, не цитотоксическое воздействие\"",
+   "is": "\"th-temporal\": \"Гипотеза апрельской концепции 2026 года, данных и клинической работы нет: первичный патогенный фактор в UAP-смежной онкологии = темпоральная десинхронизация биологических процессов (НЕ классическое мутагенное повреждение); гипотеза предлагает коррекцию кинетики процессов, не цитотоксическое воздействие\" — Лечебного действия никто не проверял; пометка о терапии у связи убрана, гипотеза названа гипотезой",
+   "page": "graph/README",
+   "reason": "status"
+  },
+  {
+   "lang": "en",
+   "was": "Данные графа: description=\"Founder broadcast post (views:288 · forwards:2) — named DAAT Crystal individual wearers from Forbes list (names not disclosed)\")",
+   "is": "description=\"Founder broadcast post (views:288 · forwards:2) — named DAAT Crystal individual wearers from Forbes list (names not disclosed; not verified, the post is not linked)\") — На странице TRACK_RECORD то же утверждение помечено «не проверено»; в данных графа пометки не было",
+   "page": "graph/README",
+   "reason": "status"
+  },
+  {
+   "lang": "ru",
+   "was": "Данные графа: \"ev-tg-forbes\": \"Broadcast-пост основателя (просмотры:288 · форварды:2) · названы индивидуальные носители DAAT Crystal из списка Forbes (имена не раскрыты)\"",
+   "is": "\"ev-tg-forbes\": \"Broadcast-пост основателя (просмотры:288 · форварды:2) · названы индивидуальные носители DAAT Crystal из списка Forbes (имена не раскрыты; не проверено, ссылки на пост нет)\" — На странице TRACK_RECORD то же утверждение помечено «не проверено»; в данных графа пометки не было",
+   "page": "graph/README",
+   "reason": "status"
   }
  ]
 }

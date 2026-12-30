@@ -195,8 +195,8 @@ PROJECT_REVENUE = {
         "Clinical research + sports science + defense augmentation programs pay for resonant neurointegration via institutional partnerships post-validation · 🟡 active-dev",
         "Клинические исследования + спортивная наука + оборонные программы усиления платят за резонансную нейроинтеграцию через институциональные партнёрства после валидации · 🟡 active-dev"),
     "pj-media": (
-        "Advertisers + Amazon affiliates pay via CPM/CPC banners + deep-links; neurointerface sale already realised · ✅ realised",
-        "Рекламодатели + Amazon-партнёрки платят через CPM/CPC-баннеры и deep-link; продажа нейроинтерфейса уже реализована · ✅ реализовано"),
+        "Advertisers + Amazon affiliates pay via CPM/CPC banners + deep-links; one neurointerface sale reported by the owner in 2024, payout not verified · ⚠ owner-reported, not verified",
+        "Рекламодатели + Amazon-партнёрки платят через CPM/CPC-баннеры и deep-link; об одной продаже нейроинтерфейса владелец сообщил в 2024 году, выплата не подтверждена · ⚠ со слов владельца, не проверено"),
     "pj-arc12": (
         "B2C learners pay $9–499 courses + $5–50/mo subs + $29–99 certs; 30–70% rev-share with authors · email + YouTube + bot upsell · 🟡 active-dev",
         "B2C-ученики платят $9–499 за курсы + $5–50/мес подписки + $29–99 сертификаты; 30–70% rev-share с авторами · email + YouTube + апсейл из бота · 🟡 active-dev"),
@@ -207,8 +207,8 @@ PROJECT_REVENUE = {
         "Premium fashion + wellness retail + medical textiles (anti-thrombosis) + space/defense R&D pay for living biocompatible textiles via designer pilots → bio-fabric licensing · 🟡 active-dev",
         "Премиум-fashion + wellness-ритейл + медтекстиль (антитромбоз) + космический/оборонный R&D платят за живые биосовместимые ткани через дизайнерские пилоты → лицензирование биотканей · 🟡 active-dev"),
     "pj-daat": (
-        "Premium B2C + B2B corporate-wellness pay for crystal+Inspira-X+neurointerface+ASRP.drift stack via asrp.tech / ASRPshop / Arcanum12th community · ✅ realised (founder-disclosed pilots)",
-        "Премиум B2C + корпоративный wellness платят за стек кристалл+Inspira-X+нейроинтерфейс+ASRP.drift через asrp.tech / ASRPshop / сообщество Arcanum12th · ✅ реализовано (пилоты со слов основателя)"),
+        "Premium B2C + B2B corporate-wellness pay for crystal+Inspira-X+neurointerface+ASRP.drift stack via asrp.tech / ASRPshop / Arcanum12th community · 🟡 orders, nothing shipped (owner-reported, not verified)",
+        "Премиум B2C + корпоративный wellness платят за стек кристалл+Inspira-X+нейроинтерфейс+ASRP.drift через asrp.tech / ASRPshop / сообщество Arcanum12th · 🟡 заказы, отгрузки не было (со слов владельца, не проверено)"),
     "pj-gms": (
         "End-users + content platforms + GMS-program enterprises pay tx fees on Kapusta.money + exchange commissions + Arcanum12th cert fees + premium subs · 🟡 active-dev",
         "Конечные пользователи + контент-платформы + корпорации с GMS-программами платят комиссии транзакций Kapusta.money + комиссии биржи + комиссии за сертификацию Arcanum12th + премиум-подписки · 🟡 active-dev"),
@@ -333,7 +333,7 @@ C("p-mk", "pub-4", "co-author")
 C("p-mk", "pub-6", "co-author (Kapustin Dream Match Search AI Model)")
 
 # Publications cover projects
-C("pub-1", "pj-inspira", "validates")
+C("pub-1", "pj-inspira", "describes")
 C("pub-2", "pj-drift",   "reviews")
 C("pub-3", "pj-gms",     "describes")
 C("pub-3", "pj-gfs",     "describes")
@@ -442,7 +442,7 @@ C("or-cortical", "pj-uap",      "secondary subject")
 C("or-stanford", "pj-plasma",   "subject of letter (with T₊/T₀/T₋ photo)")
 C("or-stanford", "pj-uap",      "scientific framing")
 C("or-doe",      "pj-uap",      "first-read event on the repo")
-C("or-nci",      "pj-daat",     "novel therapeutic technology submitted")
+C("or-nci",      "pj-daat",     "named in a grant application (call cancelled)")
 
 # ────────────────────────────────────────────────────────────────────────────
 # 9. External institutions / target organisations
@@ -517,16 +517,16 @@ funding = [
      "Research grants pipeline — UA/MD post-conflict soil-restoration grants for the agricultural "
      "study, royalty-model pilots with agri-holdings, foundation outbound (MJFF for "
      "neurodegenerative, cultured-meat foundations); structured as proposals → pilot → royalty"),
-    ("fund-affiliate","Affiliate / commission",          "✅ realised",
-     "Realised affiliate / commission income via the cross-promotion pattern — ASRP.media + "
+    ("fund-affiliate","Affiliate / commission",          "⚠ owner-reported, not verified",
+     "Affiliate / commission income as reported by the owner (payout not verified) via the cross-promotion pattern — ASRP.media + "
      "ASRP.science + Arcanum12th + YouTube banner placements; canonical worked example: "
-     "neurointerface affiliate sale through ASRP.media banner (reader clicked, purchased, "
-     "ASRP received commission)"),
-    ("fund-direct",   "Direct sales (DAAT crystals)",    "✅ realised",
-     "Realised direct B2C/B2B sales — DAAT crystals (premium tier) sold via asrp.tech + "
+     "neurointerface affiliate sale through ASRP.media banner (by the owner's 2024 account a reader clicked "
+     "and purchased, and ASRP received a commission)"),
+    ("fund-direct",   "Direct sales (DAAT crystals)",    "🟡 orders, nothing shipped",
+     "Direct B2C/B2B sales as reported by the owner, not verified: orders taken, nothing shipped — DAAT crystals (premium tier) offered via asrp.tech + "
      "(forthcoming) ASRPshop + Arcanum12th community; pilot signals: bank top-management "
      "cohort acquired the device, individual wearers include Forbes-list persons "
-     "(founder-disclosed; institution and names not disclosed)"),
+     "(founder-disclosed, not verified; institution and names not disclosed)"),
 ]
 for fid, label, status, desc in funding:
     E(fid, label, "funding-source", status=status, description=desc)
@@ -562,8 +562,8 @@ C("ev-ecp",    "pj-plasma", "produced data for")
 # ────────────────────────────────────────────────────────────────────────────
 theory = [
     ("th-temporal",  "Temporal-desynchronization hypothesis", "ASRP-internal",
-     "Primary pathogenic factor in UAP-adjacent oncology = temporal desynchronization "
-     "of biological processes (NOT classical mutagenic damage); therapy = correction "
+     "Hypothesis of the April 2026 concept, no data and no clinical work: primary pathogenic factor in UAP-adjacent oncology = temporal desynchronization "
+     "of biological processes (NOT classical mutagenic damage); the hypothesis proposes correction "
      "of process kinetics, not cytotoxic intervention"),
     ("th-3dt",       "Three-Dimensional Time framework", "external",
      "World Scientific · DOI 10.1142/S2424942425500045 · mathematical formalism extending "
@@ -579,7 +579,7 @@ for tid, label, scope, desc in theory:
     E(tid, label, "theory-anchor", scope=scope, description=desc)
 
 C("th-temporal", "pj-plasma", "underpins")
-C("th-temporal", "pj-daat",   "underpins (cancer therapeutic)")
+C("th-temporal", "pj-daat",   "underpins (hypothesis only)")
 C("th-3dt",      "th-temporal", "formal backbone for")
 C("th-3dt",      "th-channels", "formal backbone for")
 C("th-channels", "pj-plasma", "applied in")
@@ -729,7 +729,7 @@ C("or-mjff", "fund-grants",  "grant target",  direction="directed", moneyEdge=Tr
 # Public Telegram broadcast event (Forbes wearers)
 E("ev-tg-forbes", "Telegram broadcast 2026-04-20 — Forbes-list wearers", "event",
   date="2026-04-20",
-  description="Founder broadcast post (views:288 · forwards:2) — named DAAT Crystal individual wearers from Forbes list (names not disclosed)")
+  description="Founder broadcast post (views:288 · forwards:2) — named DAAT Crystal individual wearers from Forbes list (names not disclosed; not verified, the post is not linked)")
 C("ev-tg-forbes", "pj-daat",     "publicised B2C wearers of", direction="directed")
 C("ev-tg-forbes", "ch-tg-tech",  "broadcast via",             direction="directed")
 
@@ -757,7 +757,7 @@ C("fund-grants", "pj-agri", "potential funder",direction="directed", moneyEdge=T
 C("pj-inspira", "pj-drift", "module of")
 
 # DAAT product ↔ DAAT research validation
-C("pj-daat-rs", "pj-daat", "validates")
+C("pj-daat-rs", "pj-daat", "studies (closed, no results published)")
 
 # UAP funnel direct institutional engagement targets
 C("pj-uap", "inst-boeing", "DoD prime engagement target (~$40M reverse-engineering benchmark)")
@@ -768,7 +768,7 @@ C("pj-uap", "inst-doe",    "engagement target (institutional)")
 C("inst-stanford", "inst-va", "Gulf War Syndrome programme adjacency")
 
 # pub-1 (Inspira-X validation) → DAAT (where Inspira-X serves as biosensor)
-C("pub-1", "pj-daat", "validates respiratory biosensor in DAAT stack")
+C("pub-1", "pj-daat", "describes the breathing device planned for the DAAT set")
 
 # Missing co-authors (per whitepaper README author lists)
 C("p-ig", "pub-5", "co-author")
@@ -1209,15 +1209,15 @@ RU_DESCRIPTIONS = {
     "fund-crowd":     "Кампания краудфандинга Kickstarter-уровня готовится под Inspira-X (двухканальный пневмограф + ЭКГ); предлончевый донат-линк уже работает на asrp.tech/ru/donate/asrp; предзаказы финансируют производственный тираж",
     "fund-gov":       "Гражданские и оборонные тендеры в США и партнёрских юрисдикциях — подрядчики DoD (Boeing-класс), VA (программы Gulf War Syndrome), R&D уровня DARPA (портал BAA активен), NCI SBIR FY26 готов к повторной подаче после восстановления авторизации",
     "fund-grants":    "Пайплайн научных грантов — гранты UA/MD на восстановление почв после конфликта под агроисследование, роялти-пилоты с агрохолдингами, аутбаунд в фонды (MJFF по нейродегенеративным, фонды клеточного мяса); схема: заявка → пилот → роялти",
-    "fund-affiliate": "Реализованный партнёрский / комиссионный доход через паттерн кросс-промо — баннерные размещения в ASRP.media + ASRP.science + Arcanum12th + YouTube; канонический рабочий пример — партнёрская продажа нейроинтерфейса через баннер в ASRP.media (читатель перешёл, купил, ASRP получила комиссию)",
-    "fund-direct":    "Реализованные прямые продажи B2C/B2B — DAAT-кристаллы (премиум-категория) через asrp.tech + (готовится) ASRPshop + сообщество Arcanum12th; пилотные сигналы: топ-менеджмент банка приобрёл устройство, среди индивидуальных носителей — люди из списка Forbes (со слов основателя; название учреждения и имена не раскрываются)",
+    "fund-affiliate": "Партнёрский / комиссионный доход со слов владельца (выплата не подтверждена) через паттерн кросс-промо — баннерные размещения в ASRP.media + ASRP.science + Arcanum12th + YouTube; канонический рабочий пример — партнёрская продажа нейроинтерфейса через баннер в ASRP.media (по сообщению владельца 2024 года, читатель перешёл и купил, ASRP получила комиссию)",
+    "fund-direct":    "Прямые продажи B2C/B2B со слов владельца, не проверено: заказы приняты, отгрузки не было — DAAT-кристаллы (премиум-категория) через asrp.tech + (готовится) ASRPshop + сообщество Arcanum12th; пилотные сигналы: топ-менеджмент банка приобрёл устройство, среди индивидуальных носителей — люди из списка Forbes (со слов основателя, не проверено; название учреждения и имена не раскрываются)",
     # Events
     "ev-theta":  "GFS представлен на европейской конференции и хакатоне",
     "ev-astana": "GFS подан на питчинг; не прошёл отборочный этап",
     "ev-ecp":    "Внутренняя сессия, давшая датасет для последующего плазма-исследования",
-    "ev-tg-forbes": "Broadcast-пост основателя (просмотры:288 · форварды:2) · названы индивидуальные носители DAAT Crystal из списка Forbes (имена не раскрыты)",
+    "ev-tg-forbes": "Broadcast-пост основателя (просмотры:288 · форварды:2) · названы индивидуальные носители DAAT Crystal из списка Forbes (имена не раскрыты; не проверено, ссылки на пост нет)",
     # Theory anchors
-    "th-temporal": "Первичный патогенный фактор в UAP-смежной онкологии = темпоральная десинхронизация биологических процессов (НЕ классическое мутагенное повреждение); терапия = коррекция кинетики процессов, не цитотоксическое воздействие",
+    "th-temporal": "Гипотеза апрельской концепции 2026 года, данных и клинической работы нет: первичный патогенный фактор в UAP-смежной онкологии = темпоральная десинхронизация биологических процессов (НЕ классическое мутагенное повреждение); гипотеза предлагает коррекцию кинетики процессов, не цитотоксическое воздействие",
     "th-3dt":      "World Scientific · DOI 10.1142/S2424942425500045 · математический формализм, расширяющий физическое время с одной размерности до трёх; ASRP читает через него свою нотацию кинетики T₊/T₀/T₋ (собственная интерпретация, не проверено)",
     "th-channels": "Channel-19 = ускоренная кинетика (T₊, Δt > 0) · Channel-21 = замедленная кинетика (T₋, Δt < 0) · внутреннее обозначение; T-нотация — для внешней переписки (например, в письме в Стэнфорд)",
     "th-hyperbolic":"Внешняя статья, которую ASRP цитирует рядом с гипотезой «гиперболические поля × онкология» (связь не проверена)",
@@ -1245,6 +1245,11 @@ for el in elements:
 # Output
 # ────────────────────────────────────────────────────────────────────────────
 out = {
+    "about": {
+        "as_of": "Q2 2026",
+        "en": "Archive: the ASRP ecosystem as it was designed in the second quarter of 2026. Statuses, sums and buyers are the project's own statements of that time and were not independently verified. Hypotheses about health are not findings: no clinical work exists. The current picture is in docs/STATUS_TODAY.md and docs/MONEY_WHEEL.md of this repository.",
+        "ru": "Архив: экосистема ASRP, как она была задумана во втором квартале 2026 года. Статусы, суммы и покупатели приведены со слов проекта того времени и независимо не проверялись. Гипотезы о здоровье не являются результатами: клинической работы нет. Текущая картина — в docs/STATUS_TODAY.ru.md и docs/MONEY_WHEEL.ru.md этого репозитория.",
+    },
     "elements": elements,
     "connections": connections,
 }

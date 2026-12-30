@@ -101,7 +101,8 @@ def missing(changes, base=None):
                 used.add(listed[lang, k])
             else:
                 out.append((name, s))
-    return out, [c for i, c in enumerate(changes) if i not in used]
+    # entries about files outside README and docs/ (the graph data) have no base sentence to answer for
+    return out, [c for i, c in enumerate(changes) if i not in used and not c["page"].startswith("graph/")]
 
 
 def page(d):

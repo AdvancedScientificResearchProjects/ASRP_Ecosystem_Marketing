@@ -6,6 +6,11 @@
 
 ## 2026-12-30 — two pictures on the main page, dream studies, pages for FBHFS and the biophotonic system
 
+- The yeast experiment is retold from the study's own table: 990 images; cells counted on 398 fields of the second and third cycles, the share of area assessed on 972 fields, the blind model assessment on 920; the first cycle has no count. Corrected on ASRP in five minutes, the hyperbolic field page, the research section tile and the cover fact.
+- The UAP study: one experiment of our own, five archives, four analytical tracks and a literature catalogue (was "ten archives").
+- The map of links: ASRP.art, ASRP.science and ASRP.media carry "shared account" instead of "account and payment"; media → school reads "links to the school", the readers who followed were not counted. Four regional diagrams redrawn.
+- The interactive graph data (archive of Q2 2026): "realised" statuses replaced with "owner-reported, not verified", the word validates with describes and studies, the therapy note removed from a hypothesis; an archive note added to the data file and to the viewer. 147 nodes and 246 links kept; the corrections are listed in the text change log.
+
 - The DAAT crystal: two separate questions (the growth of crystals and a person’s response), the growing is attributed to the
   April concept, the “signature of the field” is called a supposed property, and the series is “being prepared for sale”.
 - ASRP.art, ASRP.exchange and GMS no longer open with the same paragraph: each page has an opening of its own; the exchange

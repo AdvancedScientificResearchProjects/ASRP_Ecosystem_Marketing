@@ -1,4 +1,9 @@
 {
+  "about": {
+    "as_of": "Q2 2026",
+    "en": "Archive: the ASRP ecosystem as it was designed in the second quarter of 2026. Statuses, sums and buyers are the project's own statements of that time and were not independently verified. Hypotheses about health are not findings: no clinical work exists. The current picture is in docs/STATUS_TODAY.md and docs/MONEY_WHEEL.md of this repository.",
+    "ru": "Архив: экосистема ASRP, как она была задумана во втором квартале 2026 года. Статусы, суммы и покупатели приведены со слов проекта того времени и независимо не проверялись. Гипотезы о здоровье не являются результатами: клинической работы нет. Текущая картина — в docs/STATUS_TODAY.ru.md и docs/MONEY_WHEEL.ru.md этого репозитория."
+  },
   "elements": [
     {
       "id": "le-us",
@@ -245,8 +250,8 @@
       "icon": "🚀",
       "status": "🟢 live",
       "description": "Official media + science-popularising content",
-      "revenueSummary": "Advertisers + Amazon affiliates pay via CPM/CPC banners + deep-links; neurointerface sale already realised · ✅ realised",
-      "revenueSummaryRu": "Рекламодатели + Amazon-партнёрки платят через CPM/CPC-баннеры и deep-link; продажа нейроинтерфейса уже реализована · ✅ реализовано",
+      "revenueSummary": "Advertisers + Amazon affiliates pay via CPM/CPC banners + deep-links; one neurointerface sale reported by the owner in 2024, payout not verified · ⚠ owner-reported, not verified",
+      "revenueSummaryRu": "Рекламодатели + Amazon-партнёрки платят через CPM/CPC-баннеры и deep-link; об одной продаже нейроинтерфейса владелец сообщил в 2024 году, выплата не подтверждена · ⚠ со слов владельца, не проверено",
       "labelRu": "ASRP.media — официальное СМИ",
       "descriptionRu": "Официальное СМИ + научпоп-контент",
       "tags": [
@@ -419,8 +424,8 @@
       "icon": "🚀",
       "status": "🟡 active-dev",
       "description": "Premium cognitive-enhancement device · crystal+Inspira-X+neurointerface",
-      "revenueSummary": "Premium B2C + B2B corporate-wellness pay for crystal+Inspira-X+neurointerface+ASRP.drift stack via asrp.tech / ASRPshop / Arcanum12th community · ✅ realised (founder-disclosed pilots)",
-      "revenueSummaryRu": "Премиум B2C + корпоративный wellness платят за стек кристалл+Inspira-X+нейроинтерфейс+ASRP.drift через asrp.tech / ASRPshop / сообщество Arcanum12th · ✅ реализовано (пилоты со слов основателя)",
+      "revenueSummary": "Premium B2C + B2B corporate-wellness pay for crystal+Inspira-X+neurointerface+ASRP.drift stack via asrp.tech / ASRPshop / Arcanum12th community · 🟡 orders, nothing shipped (owner-reported, not verified)",
+      "revenueSummaryRu": "Премиум B2C + корпоративный wellness платят за стек кристалл+Inspira-X+нейроинтерфейс+ASRP.drift через asrp.tech / ASRPshop / сообщество Arcanum12th · 🟡 заказы, отгрузки не было (со слов владельца, не проверено)",
       "labelRu": "DAAT Crystal — премиум-устройство когнитивного усиления",
       "descriptionRu": "Премиум-устройство когнитивного усиления · кристалл + Inspira-X + нейроинтерфейс",
       "tags": [
@@ -1435,10 +1440,10 @@
       "label": "Affiliate / commission",
       "type": "funding-source",
       "icon": "💰",
-      "status": "✅ realised",
-      "description": "Realised affiliate / commission income via the cross-promotion pattern — ASRP.media + ASRP.science + Arcanum12th + YouTube banner placements; canonical worked example: neurointerface affiliate sale through ASRP.media banner (reader clicked, purchased, ASRP received commission)",
+      "status": "⚠ owner-reported, not verified",
+      "description": "Affiliate / commission income as reported by the owner (payout not verified) via the cross-promotion pattern — ASRP.media + ASRP.science + Arcanum12th + YouTube banner placements; canonical worked example: neurointerface affiliate sale through ASRP.media banner (by the owner's 2024 account a reader clicked and purchased, and ASRP received a commission)",
       "labelRu": "Партнёрские комиссии",
-      "descriptionRu": "Реализованный партнёрский / комиссионный доход через паттерн кросс-промо — баннерные размещения в ASRP.media + ASRP.science + Arcanum12th + YouTube; канонический рабочий пример — партнёрская продажа нейроинтерфейса через баннер в ASRP.media (читатель перешёл, купил, ASRP получила комиссию)",
+      "descriptionRu": "Партнёрский / комиссионный доход со слов владельца (выплата не подтверждена) через паттерн кросс-промо — баннерные размещения в ASRP.media + ASRP.science + Arcanum12th + YouTube; канонический рабочий пример — партнёрская продажа нейроинтерфейса через баннер в ASRP.media (по сообщению владельца 2024 года, читатель перешёл и купил, ASRP получила комиссию)",
       "tags": [
         "funding-source"
       ]
@@ -1448,10 +1453,10 @@
       "label": "Direct sales (DAAT crystals)",
       "type": "funding-source",
       "icon": "💰",
-      "status": "✅ realised",
-      "description": "Realised direct B2C/B2B sales — DAAT crystals (premium tier) sold via asrp.tech + (forthcoming) ASRPshop + Arcanum12th community; pilot signals: bank top-management cohort acquired the device, individual wearers include Forbes-list persons (founder-disclosed; institution and names not disclosed)",
+      "status": "🟡 orders, nothing shipped",
+      "description": "Direct B2C/B2B sales as reported by the owner, not verified: orders taken, nothing shipped — DAAT crystals (premium tier) offered via asrp.tech + (forthcoming) ASRPshop + Arcanum12th community; pilot signals: bank top-management cohort acquired the device, individual wearers include Forbes-list persons (founder-disclosed, not verified; institution and names not disclosed)",
       "labelRu": "Прямые продажи (DAAT-кристаллы)",
-      "descriptionRu": "Реализованные прямые продажи B2C/B2B — DAAT-кристаллы (премиум-категория) через asrp.tech + (готовится) ASRPshop + сообщество Arcanum12th; пилотные сигналы: топ-менеджмент банка приобрёл устройство, среди индивидуальных носителей — люди из списка Forbes (со слов основателя; название учреждения и имена не раскрываются)",
+      "descriptionRu": "Прямые продажи B2C/B2B со слов владельца, не проверено: заказы приняты, отгрузки не было — DAAT-кристаллы (премиум-категория) через asrp.tech + (готовится) ASRPshop + сообщество Arcanum12th; пилотные сигналы: топ-менеджмент банка приобрёл устройство, среди индивидуальных носителей — люди из списка Forbes (со слов основателя, не проверено; название учреждения и имена не раскрываются)",
       "tags": [
         "funding-source"
       ]
@@ -1501,9 +1506,9 @@
       "type": "theory-anchor",
       "icon": "💡",
       "scope": "ASRP-internal",
-      "description": "Primary pathogenic factor in UAP-adjacent oncology = temporal desynchronization of biological processes (NOT classical mutagenic damage); therapy = correction of process kinetics, not cytotoxic intervention",
+      "description": "Hypothesis of the April 2026 concept, no data and no clinical work: primary pathogenic factor in UAP-adjacent oncology = temporal desynchronization of biological processes (NOT classical mutagenic damage); the hypothesis proposes correction of process kinetics, not cytotoxic intervention",
       "labelRu": "Гипотеза темпоральной десинхронизации",
-      "descriptionRu": "Первичный патогенный фактор в UAP-смежной онкологии = темпоральная десинхронизация биологических процессов (НЕ классическое мутагенное повреждение); терапия = коррекция кинетики процессов, не цитотоксическое воздействие",
+      "descriptionRu": "Гипотеза апрельской концепции 2026 года, данных и клинической работы нет: первичный патогенный фактор в UAP-смежной онкологии = темпоральная десинхронизация биологических процессов (НЕ классическое мутагенное повреждение); гипотеза предлагает коррекцию кинетики процессов, не цитотоксическое воздействие",
       "tags": [
         "theory-anchor"
       ]
@@ -1851,9 +1856,9 @@
       "type": "event",
       "icon": "📅",
       "date": "2026-04-20",
-      "description": "Founder broadcast post (views:288 · forwards:2) — named DAAT Crystal individual wearers from Forbes list (names not disclosed)",
+      "description": "Founder broadcast post (views:288 · forwards:2) — named DAAT Crystal individual wearers from Forbes list (names not disclosed; not verified, the post is not linked)",
       "labelRu": "Telegram-broadcast 20.04.2026 — носители DAAT из Forbes",
-      "descriptionRu": "Broadcast-пост основателя (просмотры:288 · форварды:2) · названы индивидуальные носители DAAT Crystal из списка Forbes (имена не раскрыты)",
+      "descriptionRu": "Broadcast-пост основателя (просмотры:288 · форварды:2) · названы индивидуальные носители DAAT Crystal из списка Forbes (имена не раскрыты; не проверено, ссылки на пост нет)",
       "tags": [
         "event"
       ]
@@ -2371,7 +2376,7 @@
     {
       "from": "pub-1",
       "to": "pj-inspira",
-      "type": "validates",
+      "type": "describes",
       "direction": "directed"
     },
     {
@@ -2608,7 +2613,7 @@
     {
       "from": "or-nci",
       "to": "pj-daat",
-      "type": "novel therapeutic technology submitted",
+      "type": "named in a grant application (call cancelled)",
       "direction": "directed"
     },
     {
@@ -2759,7 +2764,7 @@
     {
       "from": "th-temporal",
       "to": "pj-daat",
-      "type": "underpins (cancer therapeutic)",
+      "type": "underpins (hypothesis only)",
       "direction": "directed"
     },
     {
@@ -3078,7 +3083,7 @@
     {
       "from": "pj-daat-rs",
       "to": "pj-daat",
-      "type": "validates",
+      "type": "studies (closed, no results published)",
       "direction": "directed"
     },
     {
@@ -3108,7 +3113,7 @@
     {
       "from": "pub-1",
       "to": "pj-daat",
-      "type": "validates respiratory biosensor in DAAT stack",
+      "type": "describes the breathing device planned for the DAAT set",
       "direction": "directed"
     },
     {

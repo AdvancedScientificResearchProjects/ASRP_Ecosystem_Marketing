@@ -1368,8 +1368,8 @@
    "stage": "on",
    "main": false,
    "short": {
-    "en": "account and payment",
-    "ru": "аккаунт и оплата"
+    "en": "shared account",
+    "ru": "общий аккаунт"
    },
    "en": "ASRP.art uses the same account; its payment is built and not switched on yet.",
    "ru": "ASRP.art работает с тем же аккаунтом; оплата построена, но пока не включена.",
@@ -1606,8 +1606,8 @@
    "stage": "on",
    "main": false,
    "short": {
-    "en": "account and payment",
-    "ru": "аккаунт и оплата"
+    "en": "shared account",
+    "ru": "общий аккаунт"
    },
    "en": "ASRP.science uses the common ASRP account.",
    "ru": "ASRP.science работает с общим аккаунтом ASRP.",
@@ -1620,11 +1620,11 @@
    "stage": "on",
    "main": true,
    "short": {
-    "en": "readers join",
-    "ru": "приводит читателей"
+    "en": "links to the school",
+    "ru": "ссылки в школу"
    },
-   "en": "Articles bring readers to the school.",
-   "ru": "Статьи приводят читателей в школу.",
+   "en": "Articles link to the school; the readers who followed were not counted.",
+   "ru": "Из статей можно перейти в школу; переходы читателей не подсчитаны.",
    "n": 84
   },
   {
@@ -1662,8 +1662,8 @@
    "stage": "on",
    "main": false,
    "short": {
-    "en": "account and payment",
-    "ru": "аккаунт и оплата"
+    "en": "shared account",
+    "ru": "общий аккаунт"
    },
    "en": "ASRP.media uses the common ASRP account.",
    "ru": "ASRP.media работает с общим аккаунтом ASRP.",

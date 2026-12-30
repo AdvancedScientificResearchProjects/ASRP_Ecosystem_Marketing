@@ -184,7 +184,7 @@ The other numbers in the picture: [Research](#research): 16, 17, 18; [School](#s
 |---|---|
 | 82. [ASRP.science](PRODUCT_JOURNAL.md) → [ASRP.media](PRODUCT_MEDIA.md) | The media is to retell journal articles in plain words; none has been retold yet.<br>*Stage:* planned or being built |
 | 83. ASRP.science → [asrp.tech](TECH_BACKBONE.md) | ASRP.science uses the common ASRP account.<br>*Stage:* **exists today** |
-| 84. ASRP.media → [Arcanum12th](SCHOOL.md) | Articles bring readers to the school.<br>*Stage:* **exists today** |
+| 84. ASRP.media → [Arcanum12th](SCHOOL.md) | Articles link to the school; the readers who followed were not counted.<br>*Stage:* **exists today** |
 | 85. ASRP.media → [bot with a dream diary](SCHOOL.md) | Articles invite readers to the bot with the dream diary.<br>*Stage:* **exists today** |
 | 86. ASRP.media → [shop](GOODS_AND_CROWDFUNDING.md) | Banners in articles are to lead to goods of the shop.<br>*Stage:* planned or being built |
 | 87. ASRP.media → asrp.tech | ASRP.media uses the common ASRP account.<br>*Stage:* **exists today** |

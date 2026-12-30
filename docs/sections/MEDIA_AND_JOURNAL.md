@@ -80,7 +80,7 @@ The [press archive](https://github.com/AdvancedScientificResearchProjects/ASRP_A
 
 **Exists today**
 
-- **Story → school.** ASRP.media stories bring readers to the [school](../SCHOOL.md) and to the dream diary bot.
+- **Story → school.** Some ASRP.media stories invite the reader to the [school](../SCHOOL.md) and to the dream diary bot; how many readers followed was not counted.
 - **Agents → newsroom.** [AI agents](../AION_AND_AGENTS.md) prepare drafts, people publish.
 - **Research → journal.** We publish our [studies](../RESEARCH_AND_IP.md) in ASRP.science.
 
