@@ -139,15 +139,15 @@
 
 ## Куда дальше
 
-Вы узнали, через какие компании работает ASRP. Дальше: как всё выглядело полгода назад. **[2 квартал 2026 →](HISTORY_2026Q2.ru.md)**
+Вы узнали, через какие компании работает ASRP. Дальше: квартальные отчёты, записи о том, как всё выглядело раньше. **[Квартальные отчёты →](QUARTERLY_REPORTS.ru.md)**
 
-<a href="HISTORY_2026Q2.ru.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/go-history-2026q2-mobile.ru.svg"><img src="assets/sections/go-history-2026q2.ru.svg" width="100%" alt="2 квартал 2026"></picture></a>
+<a href="QUARTERLY_REPORTS.ru.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/go-quarterly-reports-mobile.ru.svg"><img src="assets/sections/go-quarterly-reports.ru.svg" width="100%" alt="Квартальные отчёты"></picture></a>
 
 **Ещё за этой дверью**
 
-<a href="ASRP_IN_FIVE_MINUTES.ru.md"><img src="assets/sections/mini-asrp-in-five-minutes.ru.svg" width="148" alt="ASRP за пять минут"></a> <a href="AT_A_GLANCE.ru.md"><img src="assets/sections/mini-at-a-glance.ru.svg" width="148" alt="Факты и подтверждения"></a> <a href="STATUS_TODAY.ru.md"><img src="assets/sections/mini-status-today.ru.svg" width="148" alt="Что построено сегодня"></a> <a href="HOW_PROJECTS_CONNECT.ru.md"><img src="assets/sections/mini-how-projects-connect.ru.svg" width="148" alt="Как связаны проекты"></a> <a href="ECOSYSTEM.ru.md"><img src="assets/sections/mini-ecosystem.ru.svg" width="148" alt="Экосистема подробно"></a> <a href="ROADMAP.ru.md"><img src="assets/sections/mini-roadmap.ru.svg" width="148" alt="Дорожная карта"></a> <a href="TEAM.ru.md"><img src="assets/sections/mini-team.ru.svg" width="148" alt="Команда"></a> <img src="assets/sections/here-legal-entities.ru.svg" width="148" alt="Юридические лица (вы здесь)"> <a href="HISTORY_2026Q2.ru.md"><img src="assets/sections/mini-history-2026q2.ru.svg" width="148" alt="2 квартал 2026"></a>
+<a href="ASRP_IN_FIVE_MINUTES.ru.md"><img src="assets/sections/mini-asrp-in-five-minutes.ru.svg" width="148" alt="ASRP за пять минут"></a> <a href="AT_A_GLANCE.ru.md"><img src="assets/sections/mini-at-a-glance.ru.svg" width="148" alt="Факты и подтверждения"></a> <a href="STATUS_TODAY.ru.md"><img src="assets/sections/mini-status-today.ru.svg" width="148" alt="Что построено сегодня"></a> <a href="HOW_PROJECTS_CONNECT.ru.md"><img src="assets/sections/mini-how-projects-connect.ru.svg" width="148" alt="Как связаны проекты"></a> <a href="ECOSYSTEM.ru.md"><img src="assets/sections/mini-ecosystem.ru.svg" width="148" alt="Экосистема подробно"></a> <a href="ROADMAP.ru.md"><img src="assets/sections/mini-roadmap.ru.svg" width="148" alt="Дорожная карта"></a> <a href="TEAM.ru.md"><img src="assets/sections/mini-team.ru.svg" width="148" alt="Команда"></a> <img src="assets/sections/here-legal-entities.ru.svg" width="148" alt="Юридические лица (вы здесь)"> <a href="QUARTERLY_REPORTS.ru.md"><img src="assets/sections/mini-quarterly-reports.ru.svg" width="148" alt="Квартальные отчёты"></a> <a href="HISTORY_2026Q2.ru.md"><img src="assets/sections/mini-history-2026q2.ru.svg" width="148" alt="Q2 2026"></a>
 
-[ASRP за пять минут](ASRP_IN_FIVE_MINUTES.ru.md) · [Факты и подтверждения](AT_A_GLANCE.ru.md) · [Что построено сегодня](STATUS_TODAY.ru.md) · [Как связаны проекты](HOW_PROJECTS_CONNECT.ru.md) · [Экосистема подробно](ECOSYSTEM.ru.md) · [Дорожная карта](ROADMAP.ru.md) · [Команда](TEAM.ru.md) · **Юридические лица** · [2 квартал 2026](HISTORY_2026Q2.ru.md)
+[ASRP за пять минут](ASRP_IN_FIVE_MINUTES.ru.md) · [Факты и подтверждения](AT_A_GLANCE.ru.md) · [Что построено сегодня](STATUS_TODAY.ru.md) · [Как связаны проекты](HOW_PROJECTS_CONNECT.ru.md) · [Экосистема подробно](ECOSYSTEM.ru.md) · [Дорожная карта](ROADMAP.ru.md) · [Команда](TEAM.ru.md) · **Юридические лица** · [Квартальные отчёты](QUARTERLY_REPORTS.ru.md) · [Q2 2026](HISTORY_2026Q2.ru.md)
 
 **Вернуться к двери:** [Об ASRP](sections/COMPANY.ru.md)
 

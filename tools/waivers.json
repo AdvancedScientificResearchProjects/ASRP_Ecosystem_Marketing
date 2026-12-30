@@ -523,6 +523,19 @@
    "check": "H9_december_ru_missing",
    "match": "Главная мысль простыми словами.** Искусственный интеллект забирает рутинную умственную работу",
    "reason": "Our own December paragraph on docs/ECOSYSTEM.ru.md was rewritten on 30 December 2026 after the owner's ruling that research, not the school, is the centre: it now says that ASRP studies where new ideas and images come from, teaches people to notice and record them, and wants to secure them for the author. The stages named (school and dream-diary bot work; recording of rights and the exchange are planned) are kept. The old wording remains in archive/README_2026-12-30_pre-hub.ru.md."
+  },
+  {
+   "check": "H9_december_ru_missing",
+   "matches": [
+    "[Экосистема на 2 квартал 2026 года]** история: девять рисунков 2 квартала 2026",
+    "На 29 декабря 2026. Рисунок 2 квартала 2026 — в [истории]."
+   ],
+   "reason": "On 30 December 2026 the owner asked for a section \"Quarterly reports\" and for the format Q2 2026 in both languages. The former page keeps its address and anchors (docs/HISTORY_2026Q2) and is now titled \"Q2 2026: an archive review of nine figures\"; the caption under each current figure now reads \"The Q2 2026 figure is in the quarterly report\" and leads to the same anchor. No fact is removed."
+  },
+  {
+   "check": "H9_december_en_missing",
+   "match": "[The ecosystem as of Q2 2026]** history: the nine Q2 2026 figures",
+   "reason": "On 30 December 2026 the owner asked for a section \"Quarterly reports\" and for the format Q2 2026 in both languages. The former page keeps its address and anchors (docs/HISTORY_2026Q2) and is now titled \"Q2 2026: an archive review of nine figures\"; the caption under each current figure now reads \"The Q2 2026 figure is in the quarterly report\" and leads to the same anchor. No fact is removed."
   }
  ]
 }

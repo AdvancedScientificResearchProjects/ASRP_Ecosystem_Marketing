@@ -51,7 +51,17 @@ def sc_album(c):
     P_ = (line("M12 44l14-16 14 8 20-24", "#5b4bd0", 4), "".join(f"<rect x='{12+i*13}' y='{40-h}' width='9' height='{h}' fill='#0ea5e9'/>" for i, h in enumerate((12, 24, 18, 30))), "<circle cx='36' cy='28' r='17' fill='#f472b6'/><path d='M36 28V11a17 17 0 0 1 16 23z' fill='#7c3aed'/>", line("M14 16h20v24h24M34 28h24", "#16a34a", 4))
     for i, (x, y, r) in enumerate(((14, 44, -5), (112, 58, 3), (210, 54, -3), (306, 40, 5))):
         g += f"<g transform='translate({x} {y}) rotate({r} 40 0)'><rect width='84' height='96' rx='3' fill='#f8fafc'/><rect x='6' y='6' width='72' height='58' fill='#e8eef8'/><g transform='translate(6 6)'>{P_[i]}</g><path d='M16 80h52' stroke='#94a3b8' stroke-width='4' stroke-linecap='round'/><rect x='37' y='-9' width='10' height='20' rx='3' fill='#fbbf24'/></g>"
-    return g + GROUND + "<rect x='132' y='182' width='136' height='34' rx='8' fill='#121e34' stroke='#fbbf24' stroke-width='2'/>" + T(200, 205, L("2 квартал 2026", "Q2 2026"), 16.500, "#fde68a", 700, "middle")
+    return g + GROUND + "<rect x='132' y='182' width='136' height='34' rx='8' fill='#121e34' stroke='#fbbf24' stroke-width='2'/>" + T(200, 205, "Q2 2026", 16.500, "#fde68a", 700, "middle")
+def sc_quarters(c):
+    """Four sheets of one year: the quarter that has a report is a written sheet, the others are dotted outlines."""
+    g = ""
+    for i, q in enumerate(("Q1", "Q2", "Q3", "Q4")):
+        x = 12 + i * 98
+        if q == "Q2":
+            g += f"<rect x='{x}' y='36' width='84' height='122' rx='6' fill='#e8eef8' stroke='#fbbf24' stroke-width='3'/>" + line(f"M{x+14} 98h56M{x+14} 114h56M{x+14} 130h36", "#94a3b8", 4) + T(x + 42, 78, q, 26, "#0b1220", 700, "middle")
+        else:
+            g += f"<rect x='{x}' y='36' width='84' height='122' rx='6' fill='#18284a' fill-opacity='.5' stroke='#94a3b8' stroke-width='2.400' stroke-dasharray='1.5 7' stroke-linecap='round'/>" + T(x + 42, 78, q, 26, "#a5b4ce", 700, "middle")
+    return g + GROUND + "<rect x='150' y='182' width='100' height='34' rx='8' fill='#121e34' stroke='#fbbf24' stroke-width='2'/>" + T(200, 205, "2026", 16.500, "#fde68a", 700, "middle")
 def sc_markers(c):
     """One time line: the note comes first, then the event, then the news; hits and misses are both counted. No such log exists yet, so it is dotted."""
     g = line("M4 176H388M378 166l11 10-11 10", "#a5b4ce", 3.6) + "".join(f"<circle cx='{x}' cy='176' r='7' fill='{k}' stroke='#0b1220' stroke-width='2'/>" for x, k in ((62, "#818cf8"), (200, "#fbbf24"), (334, "#38bdf8")))

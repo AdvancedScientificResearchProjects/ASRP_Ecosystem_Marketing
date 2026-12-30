@@ -6,6 +6,8 @@
 
 ## 2026-12-30 — two pictures on the main page, dream studies, pages for FBHFS and the biophotonic system
 
+- “About ASRP” has “Quarterly reports”: an index of records of how the ecosystem looked at the end of a quarter. The first record
+  is “Q2 2026: an archive review of nine figures” (the former page about the second quarter; its address and anchors are kept).
 - New icons on the doors of the main page: gold ingots on “How ASRP earns”; the journal beside the media outlet on “Media”.
 - The research page tells how AI scores of photographs are checked: the place of a sample in the picture and the experiment with a
   mirrored photograph of radish trays. The fourth contour says how a likeness between a dream and the news differs from a forecast.

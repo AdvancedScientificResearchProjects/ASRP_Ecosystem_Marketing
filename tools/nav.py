@@ -20,7 +20,7 @@ TOUR = {"company": ("Вы познакомились с людьми. Дальш
 ORDER = list(TOUR)
 def after(k): return ORDER[(ORDER.index(k) + 1) % len(ORDER)]
 # Pages behind each door, in reading order: page -> icon. A page belongs to one door.
-KIDS = {"company": {"ASRP_IN_FIVE_MINUTES": "~clock", "AT_A_GLANCE": "~eye", "TEAM": "~person", "LEGAL_ENTITIES": "~seal", "STATUS_TODAY": "~check", "ROADMAP": "~map", "ECOSYSTEM": "~graph", "HISTORY_2026Q2": "~shelf"},
+KIDS = {"company": {"ASRP_IN_FIVE_MINUTES": "~clock", "AT_A_GLANCE": "~eye", "TEAM": "~person", "LEGAL_ENTITIES": "~seal", "STATUS_TODAY": "~check", "ROADMAP": "~map", "ECOSYSTEM": "~graph", "QUARTERLY_REPORTS": "~shelf", "HISTORY_2026Q2": "~clock"},
  "gms": {"PRODUCT_GMS": "gms", "PRODUCT_GFS": "gfs", "PRODUCT_EXCHANGE": "exchange", "PRODUCT_KAPUSTA": "kapusta", "PRODUCT_DRIFT": "drift", "PRODUCT_DANCE": "dance", "PRODUCT_BODY_FOOD": "bfs"}}
 PICON = {"SCHOOL": "education", "ROLES": "education", **{f"PRODUCT_{a}": b for a, b in dict(GMS="gms", GFS="gfs", EXCHANGE="exchange", KAPUSTA="kapusta", DRIFT="drift", DANCE="dance", BODY_FOOD="bfs", ART="art", FASHION="fashion", INSPIRA_X="inspira", DAAT_CRYSTAL="daat", ECOMONITOR="eco", FBHFS="fbhfs", BIOPHOTONIC="biophotonic", UAP_STUDY="uap", JOURNAL="science", MEDIA="media").items()}}
 SHORT = {p["page"].removeprefix("docs/"): (p["short_ru"], p["short_en"]) for s in SMAP["sections"] for p in s["pages"]}

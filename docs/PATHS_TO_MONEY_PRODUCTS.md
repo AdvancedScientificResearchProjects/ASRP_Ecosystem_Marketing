@@ -109,7 +109,7 @@ The path from a banner to a sale, and the path of the tag that has to prove wher
 
 </details>
 
-*As of 29 December 2026. The Q2 2026 figure is in the [history](HISTORY_2026Q2.md#11-cross-promo).*
+*As of 29 December 2026. The Q2 2026 figure is in the [quarterly report](HISTORY_2026Q2.md#11-cross-promo).*
 
 - 🟢 **Internal banner** — our own product (direct sale, 100% revenue). Examples:<br>*29 December 2026:* a sale goes through the ecosystem payment, 80% to the author or seller, 20% to the platform.
   - ASRP.science article on [Inspira-X](PRODUCT_INSPIRA_X.md) → banner → purchase via ASRPshop.
@@ -192,7 +192,7 @@ Two separate parts. The product promises nothing about the mind or health; the s
 
 </details>
 
-*As of 29 December 2026. The Q2 2026 figure is in the [history](HISTORY_2026Q2.md#08-cognitive-stack).*
+*As of 29 December 2026. The Q2 2026 figure is in the [quarterly report](HISTORY_2026Q2.md#08-cognitive-stack).*
 
 <picture><source media="(max-width: 600px)" srcset="assets/diagrams/09-daat-loop-2026q4-mobile.en.svg"><img src="assets/diagrams/09-daat-loop-2026q4.en.svg" width="100%" alt="DAAT crystal: from the workshop to the buyer, 29 December 2026"></picture>
 
@@ -202,7 +202,7 @@ The way of the DAAT crystal as a product (contour 1), with the school course, ac
 
 </details>
 
-*As of 29 December 2026. The Q2 2026 figure is in the [history](HISTORY_2026Q2.md#09-daat-loop).*
+*As of 29 December 2026. The Q2 2026 figure is in the [quarterly report](HISTORY_2026Q2.md#09-daat-loop).*
 
 ## GMS → Banchenko-Market
 

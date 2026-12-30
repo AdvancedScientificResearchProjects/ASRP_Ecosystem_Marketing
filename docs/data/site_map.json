@@ -134,13 +134,22 @@
      "short_ru": "Экосистема подробно"
     },
     {
+     "page": "docs/QUARTERLY_REPORTS",
+     "en": "Quarterly reports",
+     "ru": "Квартальные отчёты",
+     "desc_en": "index of the reports: how the ecosystem looked at the end of a quarter; the current stages are on “What is built today”",
+     "desc_ru": "указатель отчётов: как экосистема выглядела в конце квартала; текущие стадии — на странице «Что построено сегодня»",
+     "short_en": "Quarterly reports",
+     "short_ru": "Квартальные отчёты"
+    },
+    {
      "page": "docs/HISTORY_2026Q2",
-     "en": "The ecosystem as of Q2 2026",
-     "ru": "Экосистема на 2 квартал 2026 года",
-     "desc_en": "history: the nine Q2 2026 figures, what changed since, links to the current ones",
-     "desc_ru": "история: девять рисунков 2 квартала 2026, что изменилось с тех пор, ссылки на текущие",
+     "en": "Q2 2026: an archive review of nine figures",
+     "ru": "Q2 2026: архивный обзор девяти схем",
+     "desc_en": "archive, not the current state: the nine Q2 2026 figures, what changed since, links to the current ones",
+     "desc_ru": "архив, не текущее состояние: девять схем Q2 2026, что изменилось с тех пор, ссылки на текущие",
      "short_en": "Q2 2026",
-     "short_ru": "2 квартал 2026"
+     "short_ru": "Q2 2026"
     }
    ]
   },

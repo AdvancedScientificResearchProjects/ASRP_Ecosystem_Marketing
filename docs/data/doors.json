@@ -632,7 +632,7 @@
     "icon": "~seal",
     "scene": "lands",
     "stage": null,
-    "next": "HISTORY_2026Q2",
+    "next": "QUARTERLY_REPORTS",
     "ru": {
      "head": [
       "Две компании,",
@@ -640,7 +640,7 @@
      ],
      "sub": "США с 2017, Казахстан с 2024",
      "desc": "Слева — пальма Флориды, справа — юрта в казахской степи. Между ними — регистрационные листы двух компаний.",
-     "reason": "Вы узнали, через какие компании работает ASRP. Дальше: как всё выглядело полгода назад."
+     "reason": "Вы узнали, через какие компании работает ASRP. Дальше: квартальные отчёты, записи о том, как всё выглядело раньше."
     },
     "en": {
      "head": [
@@ -649,7 +649,7 @@
      ],
      "sub": "USA since 2017, Kazakhstan since 2024",
      "desc": "A Florida palm on the left, a yurt in the Kazakh steppe on the right. Between them, the registration papers of the two companies.",
-     "reason": "You know the companies ASRP works through. Next: how everything looked half a year ago."
+     "reason": "You know the companies ASRP works through. Next: the quarterly reports, records of how things looked earlier."
     },
     "facts": [
      {
@@ -710,6 +710,74 @@
      }
     ]
    },
+   "QUARTERLY_REPORTS": {
+    "icon": "~shelf",
+    "scene": "quarters",
+    "stage": null,
+    "next": "HISTORY_2026Q2",
+    "ru": {
+     "head": [
+      "Как экосистема выглядела",
+      "в конце квартала."
+     ],
+     "sub": "Квартальные отчёты: первый за Q2 2026",
+     "desc": "Четыре листа одного года: Q1, Q2, Q3 и Q4. Лист Q2 исписан, это единственный отчёт; три других пока обведены пунктиром.",
+     "reason": "Вы знаете, где лежат отчёты. Дальше: первый из них, Q2 2026."
+    },
+    "en": {
+     "head": [
+      "How the ecosystem looked",
+      "at the end of a quarter."
+     ],
+     "sub": "Quarterly reports: the first is Q2 2026",
+     "desc": "Four sheets of one year: Q1, Q2, Q3 and Q4. The Q2 sheet is written on, it is the only report; the other three are dotted outlines so far.",
+     "reason": "You know where the reports are. Next: the first of them, Q2 2026."
+    },
+    "facts": [
+     {
+      "icon": "doc2",
+      "stage": null,
+      "ru": [
+       "1 отчёт",
+       "Q2 2026",
+       "Первый отчёт: Q2 2026"
+      ],
+      "en": [
+       "1 report",
+       "Q2 2026",
+       "The first report: Q2 2026"
+      ]
+     },
+     {
+      "icon": "chart",
+      "stage": null,
+      "ru": [
+       "9 схем",
+       "в архивном обзоре",
+       "девяти схем"
+      ],
+      "en": [
+       "9 figures",
+       "in the archive review",
+       "nine figures"
+      ]
+     },
+     {
+      "icon": "check",
+      "stage": null,
+      "ru": [
+       "Сегодня",
+       "на отдельной странице",
+       "Что построено сегодня"
+      ],
+      "en": [
+       "Today",
+       "on its own page",
+       "What is built today"
+      ]
+     }
+    ]
+   },
    "HISTORY_2026Q2": {
     "icon": "~shelf",
     "scene": "album",
@@ -717,19 +785,19 @@
     "next": "door:research",
     "ru": {
      "head": [
-      "Как всё выглядело",
-      "полгода назад."
+      "Q2 2026: архивный обзор",
+      "девяти схем."
      ],
-     "sub": "Девять рисунков 2 квартала 2026",
-     "desc": "Старые снимки на верёвке с подписью «2 квартал 2026». Под каждым рисунком страницы сказано, что изменилось с тех пор.",
+     "sub": "Запись того времени, не текущее состояние",
+     "desc": "Старые снимки на верёвке с подписью «Q2 2026». Под каждым рисунком страницы сказано, что изменилось с тех пор.",
      "reason": "Вы прошли все страницы о компании. Дальше: какие вопросы она исследует."
     },
     "en": {
      "head": [
-      "How it all looked",
-      "half a year ago."
+      "Q2 2026: an archive review",
+      "of nine figures."
      ],
-     "sub": "Nine figures of Q2 2026",
+     "sub": "A record of that time, not the current state",
      "desc": "Old snapshots on a line, marked Q2 2026. Under each figure the page says what has changed since.",
      "reason": "You have read every page about the company. Next: the questions it studies."
     },
@@ -752,7 +820,7 @@
       "icon": "clock",
       "stage": null,
       "ru": [
-       "2 квартал 2026",
+       "Q2 2026",
        "запись того времени",
        "запись, а не текущее состояние"
       ],

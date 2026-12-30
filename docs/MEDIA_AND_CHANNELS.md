@@ -31,7 +31,7 @@ A ladder of four steps and the reader's way from the media to a course. As of 29
 
 </details>
 
-*As of 29 December 2026. The Q2 2026 figure is in the [history](HISTORY_2026Q2.md#07-frequency-ladder).*
+*As of 29 December 2026. The Q2 2026 figure is in the [quarterly report](HISTORY_2026Q2.md#07-frequency-ladder).*
 
 - Journal builds credibility.
 - Media translates for general audience.

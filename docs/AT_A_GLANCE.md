@@ -85,7 +85,7 @@ Four parts in a circle: research, publications and audience, points of sale, eco
 
 </details>
 
-*As of 29 December 2026. The Q2 2026 figure is in the [history](HISTORY_2026Q2.md#ecosystem-flow).*
+*As of 29 December 2026. The Q2 2026 figure is in the [quarterly report](HISTORY_2026Q2.md#ecosystem-flow).*
 
 *How the pieces fit, as the project describes its own model.* Each item carries its stage in words. Solid
 arrows already run: a study becomes a publication, a publication brings readers, a reader signs up once and buys a
@@ -153,9 +153,9 @@ You have seen what backs the words. Next: how much of it is already built. **[Wh
 
 **More behind this door**
 
-<a href="ASRP_IN_FIVE_MINUTES.md"><img src="assets/sections/mini-asrp-in-five-minutes.en.svg" width="148" alt="ASRP in five minutes"></a> <img src="assets/sections/here-at-a-glance.en.svg" width="148" alt="Facts and proof (you are here)"> <a href="STATUS_TODAY.md"><img src="assets/sections/mini-status-today.en.svg" width="148" alt="What is built today"></a> <a href="HOW_PROJECTS_CONNECT.md"><img src="assets/sections/mini-how-projects-connect.en.svg" width="148" alt="How projects connect"></a> <a href="ECOSYSTEM.md"><img src="assets/sections/mini-ecosystem.en.svg" width="148" alt="Ecosystem in detail"></a> <a href="ROADMAP.md"><img src="assets/sections/mini-roadmap.en.svg" width="148" alt="Roadmap"></a> <a href="TEAM.md"><img src="assets/sections/mini-team.en.svg" width="148" alt="Team"></a> <a href="LEGAL_ENTITIES.md"><img src="assets/sections/mini-legal-entities.en.svg" width="148" alt="Legal entities"></a> <a href="HISTORY_2026Q2.md"><img src="assets/sections/mini-history-2026q2.en.svg" width="148" alt="Q2 2026"></a>
+<a href="ASRP_IN_FIVE_MINUTES.md"><img src="assets/sections/mini-asrp-in-five-minutes.en.svg" width="148" alt="ASRP in five minutes"></a> <img src="assets/sections/here-at-a-glance.en.svg" width="148" alt="Facts and proof (you are here)"> <a href="STATUS_TODAY.md"><img src="assets/sections/mini-status-today.en.svg" width="148" alt="What is built today"></a> <a href="HOW_PROJECTS_CONNECT.md"><img src="assets/sections/mini-how-projects-connect.en.svg" width="148" alt="How projects connect"></a> <a href="ECOSYSTEM.md"><img src="assets/sections/mini-ecosystem.en.svg" width="148" alt="Ecosystem in detail"></a> <a href="ROADMAP.md"><img src="assets/sections/mini-roadmap.en.svg" width="148" alt="Roadmap"></a> <a href="TEAM.md"><img src="assets/sections/mini-team.en.svg" width="148" alt="Team"></a> <a href="LEGAL_ENTITIES.md"><img src="assets/sections/mini-legal-entities.en.svg" width="148" alt="Legal entities"></a> <a href="QUARTERLY_REPORTS.md"><img src="assets/sections/mini-quarterly-reports.en.svg" width="148" alt="Quarterly reports"></a> <a href="HISTORY_2026Q2.md"><img src="assets/sections/mini-history-2026q2.en.svg" width="148" alt="Q2 2026"></a>
 
-[ASRP in five minutes](ASRP_IN_FIVE_MINUTES.md) · **Facts and proof** · [What is built today](STATUS_TODAY.md) · [How projects connect](HOW_PROJECTS_CONNECT.md) · [Ecosystem in detail](ECOSYSTEM.md) · [Roadmap](ROADMAP.md) · [Team](TEAM.md) · [Legal entities](LEGAL_ENTITIES.md) · [Q2 2026](HISTORY_2026Q2.md)
+[ASRP in five minutes](ASRP_IN_FIVE_MINUTES.md) · **Facts and proof** · [What is built today](STATUS_TODAY.md) · [How projects connect](HOW_PROJECTS_CONNECT.md) · [Ecosystem in detail](ECOSYSTEM.md) · [Roadmap](ROADMAP.md) · [Team](TEAM.md) · [Legal entities](LEGAL_ENTITIES.md) · [Quarterly reports](QUARTERLY_REPORTS.md) · [Q2 2026](HISTORY_2026Q2.md)
 
 **Back to the door:** [About ASRP](sections/COMPANY.md)
 

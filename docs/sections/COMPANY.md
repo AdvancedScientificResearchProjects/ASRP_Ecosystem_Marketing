@@ -76,9 +76,9 @@ The company was registered in Florida in 2017. In 2020 came the lectures that gr
 **[Roadmap](../ROADMAP.md)** · planned<br>
 Five phases, from testing hypotheses to demanding markets. This is the plan as written in the second quarter of 2026.<br clear="left">
 
-<a href="../HISTORY_2026Q2.md"><img align="left" width="84" src="../assets/sections/tile-history.svg" alt="How it looked in spring 2026"></a>
-**[How it looked in spring 2026](../HISTORY_2026Q2.md)**<br>
-Nine figures from the second quarter are kept unchanged, and under each one it says what is different now.<br clear="left">
+<a href="../QUARTERLY_REPORTS.md"><img align="left" width="84" src="../assets/sections/tile-reports.svg" alt="Quarterly reports"></a>
+**[Quarterly reports](../QUARTERLY_REPORTS.md)**<br>
+Records of how the ecosystem looked at the end of a quarter; they are not rewritten. The first report: [Q2 2026, an archive review of nine figures](../HISTORY_2026Q2.md). Under each figure it says what is different now.<br clear="left">
 
 ## Where next
 

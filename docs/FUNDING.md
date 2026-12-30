@@ -76,7 +76,7 @@ Seven sources of money and what each is meant for: research, launches of goods o
 
 </details>
 
-*As of 29 December 2026. The Q2 2026 figure is in the [history](HISTORY_2026Q2.md#06-funding-stack).*
+*As of 29 December 2026. The Q2 2026 figure is in the [quarterly report](HISTORY_2026Q2.md#06-funding-stack).*
 
 ### Current patrons
 

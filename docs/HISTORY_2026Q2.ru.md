@@ -1,17 +1,17 @@
 **[English](HISTORY_2026Q2.md) | Русский**
 
-[Экосистема ASRP](../README.ru.md) → [Об ASRP](sections/COMPANY.ru.md) → **Экосистема на 2 квартал 2026 года**
+[Экосистема ASRP](../README.ru.md) → [Об ASRP](sections/COMPANY.ru.md) → **Q2 2026: архивный обзор девяти схем**
 
-# Экосистема ASRP — Экосистема на 2 квартал 2026 года
+# Экосистема ASRP — Q2 2026: архивный обзор девяти схем
 
 <!-- section-nav:start -->
 <!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-history-2026q2-mobile.ru.svg"><img src="assets/sections/open-history-2026q2.ru.svg" width="100%" alt="Старые снимки на верёвке с подписью «2 квартал 2026». Под каждым рисунком страницы сказано, что изменилось с тех пор."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-history-2026q2-mobile.ru.svg"><img src="assets/sections/open-history-2026q2.ru.svg" width="100%" alt="Старые снимки на верёвке с подписью «Q2 2026». Под каждым рисунком страницы сказано, что изменилось с тех пор."></picture>
 
-*Старые снимки на верёвке с подписью «2 квартал 2026». Под каждым рисунком страницы сказано, что изменилось с тех пор.*
+*Старые снимки на верёвке с подписью «Q2 2026». Под каждым рисунком страницы сказано, что изменилось с тех пор.*
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/facts-history-2026q2-mobile.ru.svg"><img src="assets/sections/facts-history-2026q2.ru.svg" width="100%" alt="Главное. 9 рисунков: без изменений; 2 квартал 2026: запись того времени; Что теперь: ссылка у рисунка"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/facts-history-2026q2-mobile.ru.svg"><img src="assets/sections/facts-history-2026q2.ru.svg" width="100%" alt="Главное. 9 рисунков: без изменений; Q2 2026: запись того времени; Что теперь: ссылка у рисунка"></picture>
 
 **На этой странице:** [Как части питают друг друга](#как-части-питают-друг-друга) · [Статус компонентов](#статус-компонентов) · [Таксономия: основные кластеры](#таксономия-основные-кластеры) · [Поток денег: кто за что платит](#поток-денег-кто-за-что-платит) · [Стек финансирования](#стек-финансирования) · [Частотная лестница](#частотная-лестница) · [Кросс-промо](#кросс-промо) · [Стек DAAT: план 2 квартала](#стек-daat-план-2-квартала) · [Измерительная петля DAAT: план 2 квартала](#измерительная-петля-daat-план-2-квартала) · [Куда дальше](#куда-дальше)
 
@@ -173,9 +173,9 @@
 
 **Ещё за этой дверью**
 
-<a href="ASRP_IN_FIVE_MINUTES.ru.md"><img src="assets/sections/mini-asrp-in-five-minutes.ru.svg" width="148" alt="ASRP за пять минут"></a> <a href="AT_A_GLANCE.ru.md"><img src="assets/sections/mini-at-a-glance.ru.svg" width="148" alt="Факты и подтверждения"></a> <a href="STATUS_TODAY.ru.md"><img src="assets/sections/mini-status-today.ru.svg" width="148" alt="Что построено сегодня"></a> <a href="HOW_PROJECTS_CONNECT.ru.md"><img src="assets/sections/mini-how-projects-connect.ru.svg" width="148" alt="Как связаны проекты"></a> <a href="ECOSYSTEM.ru.md"><img src="assets/sections/mini-ecosystem.ru.svg" width="148" alt="Экосистема подробно"></a> <a href="ROADMAP.ru.md"><img src="assets/sections/mini-roadmap.ru.svg" width="148" alt="Дорожная карта"></a> <a href="TEAM.ru.md"><img src="assets/sections/mini-team.ru.svg" width="148" alt="Команда"></a> <a href="LEGAL_ENTITIES.ru.md"><img src="assets/sections/mini-legal-entities.ru.svg" width="148" alt="Юридические лица"></a> <img src="assets/sections/here-history-2026q2.ru.svg" width="148" alt="2 квартал 2026 (вы здесь)">
+<a href="ASRP_IN_FIVE_MINUTES.ru.md"><img src="assets/sections/mini-asrp-in-five-minutes.ru.svg" width="148" alt="ASRP за пять минут"></a> <a href="AT_A_GLANCE.ru.md"><img src="assets/sections/mini-at-a-glance.ru.svg" width="148" alt="Факты и подтверждения"></a> <a href="STATUS_TODAY.ru.md"><img src="assets/sections/mini-status-today.ru.svg" width="148" alt="Что построено сегодня"></a> <a href="HOW_PROJECTS_CONNECT.ru.md"><img src="assets/sections/mini-how-projects-connect.ru.svg" width="148" alt="Как связаны проекты"></a> <a href="ECOSYSTEM.ru.md"><img src="assets/sections/mini-ecosystem.ru.svg" width="148" alt="Экосистема подробно"></a> <a href="ROADMAP.ru.md"><img src="assets/sections/mini-roadmap.ru.svg" width="148" alt="Дорожная карта"></a> <a href="TEAM.ru.md"><img src="assets/sections/mini-team.ru.svg" width="148" alt="Команда"></a> <a href="LEGAL_ENTITIES.ru.md"><img src="assets/sections/mini-legal-entities.ru.svg" width="148" alt="Юридические лица"></a> <a href="QUARTERLY_REPORTS.ru.md"><img src="assets/sections/mini-quarterly-reports.ru.svg" width="148" alt="Квартальные отчёты"></a> <img src="assets/sections/here-history-2026q2.ru.svg" width="148" alt="Q2 2026 (вы здесь)">
 
-[ASRP за пять минут](ASRP_IN_FIVE_MINUTES.ru.md) · [Факты и подтверждения](AT_A_GLANCE.ru.md) · [Что построено сегодня](STATUS_TODAY.ru.md) · [Как связаны проекты](HOW_PROJECTS_CONNECT.ru.md) · [Экосистема подробно](ECOSYSTEM.ru.md) · [Дорожная карта](ROADMAP.ru.md) · [Команда](TEAM.ru.md) · [Юридические лица](LEGAL_ENTITIES.ru.md) · **2 квартал 2026**
+[ASRP за пять минут](ASRP_IN_FIVE_MINUTES.ru.md) · [Факты и подтверждения](AT_A_GLANCE.ru.md) · [Что построено сегодня](STATUS_TODAY.ru.md) · [Как связаны проекты](HOW_PROJECTS_CONNECT.ru.md) · [Экосистема подробно](ECOSYSTEM.ru.md) · [Дорожная карта](ROADMAP.ru.md) · [Команда](TEAM.ru.md) · [Юридические лица](LEGAL_ENTITIES.ru.md) · [Квартальные отчёты](QUARTERLY_REPORTS.ru.md) · **Q2 2026**
 
 **Вернуться к двери:** [Об ASRP](sections/COMPANY.ru.md)
 
@@ -185,7 +185,7 @@
 
 ---
 
-**Последнее обновление:** 2026-12-30 · [↑ Наверх](#экосистема-asrp--экосистема-на-2-квартал-2026-года) · [EN](HISTORY_2026Q2.md) · [RU](HISTORY_2026Q2.ru.md)
+**Последнее обновление:** 2026-12-30 · [↑ Наверх](#экосистема-asrp--q2-2026-архивный-обзор-девяти-схем) · [EN](HISTORY_2026Q2.md) · [RU](HISTORY_2026Q2.ru.md)
 
 **Поддержать:** если эта работа для вас ценна — [asrp.tech/ru/patrons](https://asrp.tech/ru/patrons)
 

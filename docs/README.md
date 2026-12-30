@@ -33,7 +33,8 @@ Every page of this repository, in the same sections and the same order as on the
 - **[How far each part is built](STATUS_TODAY.md)**: all projects on one map, the four stages and what each stage word means
 - **[Roadmap](ROADMAP.md)**: five-phase product and R&D rollout
 - **[Ecosystem](ECOSYSTEM.md)**: strategic thesis, six clusters, taxonomy / data-flow / money-flow diagrams, status of every component; Global Mental System, long-term vision
-- **[The ecosystem as of Q2 2026](HISTORY_2026Q2.md)**: history: the nine Q2 2026 figures, what changed since, links to the current ones
+- **[Quarterly reports](QUARTERLY_REPORTS.md)**: index of the reports: how the ecosystem looked at the end of a quarter; the current stages are on “What is built today”
+- **[Q2 2026: an archive review of nine figures](HISTORY_2026Q2.md)**: archive, not the current state: the nine Q2 2026 figures, what changed since, links to the current ones
 
 <a name="research"></a>
 ## Research and patents

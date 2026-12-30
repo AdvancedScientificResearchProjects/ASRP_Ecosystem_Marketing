@@ -17,7 +17,7 @@
 
 <!-- section-nav:end -->
 
-> Statuses and figures on this page are as of 2026-Q2 unless a date is given, and are stated by the project; they have not been independently re-verified.<!-- /claim:eco-stance-stated-not-verified --> Lines dated 29 December 2026 were updated on that day; undated lines still describe Q2 2026.
+> Statuses and figures on this page are as of 2026-Q2 unless a date is given, and are stated by the project; they have not been independently re-verified.<!-- /claim:eco-stance-stated-not-verified --> Lines dated 29 December 2026 were updated on that day; undated lines still describe Q2 2026. How the ecosystem looked at the end of a quarter is recorded in the [quarterly reports](QUARTERLY_REPORTS.md).
 
 ## About
 
@@ -70,7 +70,7 @@ One account (ASRP ID) and one payment on top; three clusters are connected to th
 
 </details>
 
-*As of 29 December 2026. The Q2 2026 figure is in the [history](HISTORY_2026Q2.md#01-taxonomy).*
+*As of 29 December 2026. The Q2 2026 figure is in the [quarterly report](HISTORY_2026Q2.md#01-taxonomy).*
 
 > **Proposed data flow.** The diagram describes possible uses of students’ genetic, physiological and medical data. Actual collection and transfers are unverified. Until data flows, purposes, grounds for processing, participant ages and recipients have been reviewed, this proposal recommends neither new collection nor secondary use, including commercial reuse. The clusters are not isolated silos — Edu → R&D → Content & Media → Commerce is designed as a single data-and-revenue pipeline (no recognised revenue published).
 
@@ -94,7 +94,7 @@ Who pays ASRP, for what, and where the money goes. As of 29 December 2026. Cards
 
 </details>
 
-*As of 29 December 2026. The Q2 2026 figure is in the [history](HISTORY_2026Q2.md#02-money-flow).*
+*As of 29 December 2026. The Q2 2026 figure is in the [quarterly report](HISTORY_2026Q2.md#02-money-flow).*
 
 > The full flow chain from research to media and audience lives in the separate [Frequency Ladder](MEDIA_AND_CHANNELS.md) diagram. The ways to earn, with their stages, are on [How ASRP earns](MONEY_WHEEL.md).
 
@@ -260,9 +260,9 @@ You have seen every branch. Next: the order in which they are meant to grow. **[
 
 **More behind this door**
 
-<a href="ASRP_IN_FIVE_MINUTES.md"><img src="assets/sections/mini-asrp-in-five-minutes.en.svg" width="148" alt="ASRP in five minutes"></a> <a href="AT_A_GLANCE.md"><img src="assets/sections/mini-at-a-glance.en.svg" width="148" alt="Facts and proof"></a> <a href="STATUS_TODAY.md"><img src="assets/sections/mini-status-today.en.svg" width="148" alt="What is built today"></a> <a href="HOW_PROJECTS_CONNECT.md"><img src="assets/sections/mini-how-projects-connect.en.svg" width="148" alt="How projects connect"></a> <img src="assets/sections/here-ecosystem.en.svg" width="148" alt="Ecosystem in detail (you are here)"> <a href="ROADMAP.md"><img src="assets/sections/mini-roadmap.en.svg" width="148" alt="Roadmap"></a> <a href="TEAM.md"><img src="assets/sections/mini-team.en.svg" width="148" alt="Team"></a> <a href="LEGAL_ENTITIES.md"><img src="assets/sections/mini-legal-entities.en.svg" width="148" alt="Legal entities"></a> <a href="HISTORY_2026Q2.md"><img src="assets/sections/mini-history-2026q2.en.svg" width="148" alt="Q2 2026"></a>
+<a href="ASRP_IN_FIVE_MINUTES.md"><img src="assets/sections/mini-asrp-in-five-minutes.en.svg" width="148" alt="ASRP in five minutes"></a> <a href="AT_A_GLANCE.md"><img src="assets/sections/mini-at-a-glance.en.svg" width="148" alt="Facts and proof"></a> <a href="STATUS_TODAY.md"><img src="assets/sections/mini-status-today.en.svg" width="148" alt="What is built today"></a> <a href="HOW_PROJECTS_CONNECT.md"><img src="assets/sections/mini-how-projects-connect.en.svg" width="148" alt="How projects connect"></a> <img src="assets/sections/here-ecosystem.en.svg" width="148" alt="Ecosystem in detail (you are here)"> <a href="ROADMAP.md"><img src="assets/sections/mini-roadmap.en.svg" width="148" alt="Roadmap"></a> <a href="TEAM.md"><img src="assets/sections/mini-team.en.svg" width="148" alt="Team"></a> <a href="LEGAL_ENTITIES.md"><img src="assets/sections/mini-legal-entities.en.svg" width="148" alt="Legal entities"></a> <a href="QUARTERLY_REPORTS.md"><img src="assets/sections/mini-quarterly-reports.en.svg" width="148" alt="Quarterly reports"></a> <a href="HISTORY_2026Q2.md"><img src="assets/sections/mini-history-2026q2.en.svg" width="148" alt="Q2 2026"></a>
 
-[ASRP in five minutes](ASRP_IN_FIVE_MINUTES.md) · [Facts and proof](AT_A_GLANCE.md) · [What is built today](STATUS_TODAY.md) · [How projects connect](HOW_PROJECTS_CONNECT.md) · **Ecosystem in detail** · [Roadmap](ROADMAP.md) · [Team](TEAM.md) · [Legal entities](LEGAL_ENTITIES.md) · [Q2 2026](HISTORY_2026Q2.md)
+[ASRP in five minutes](ASRP_IN_FIVE_MINUTES.md) · [Facts and proof](AT_A_GLANCE.md) · [What is built today](STATUS_TODAY.md) · [How projects connect](HOW_PROJECTS_CONNECT.md) · **Ecosystem in detail** · [Roadmap](ROADMAP.md) · [Team](TEAM.md) · [Legal entities](LEGAL_ENTITIES.md) · [Quarterly reports](QUARTERLY_REPORTS.md) · [Q2 2026](HISTORY_2026Q2.md)
 
 **Back to the door:** [About ASRP](sections/COMPANY.md)
 

@@ -1,8 +1,8 @@
 **English | [Русский](HISTORY_2026Q2.ru.md)**
 
-[ASRP ecosystem](../README.md) → [About ASRP](sections/COMPANY.md) → **The ecosystem as of Q2 2026**
+[ASRP ecosystem](../README.md) → [About ASRP](sections/COMPANY.md) → **Q2 2026: an archive review of nine figures**
 
-# ASRP Ecosystem — The ecosystem as of Q2 2026
+# ASRP Ecosystem — Q2 2026: an archive review of nine figures
 
 <!-- section-nav:start -->
 <!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
@@ -172,9 +172,9 @@ You have read every page about the company. Next: the questions it studies. **[R
 
 **More behind this door**
 
-<a href="ASRP_IN_FIVE_MINUTES.md"><img src="assets/sections/mini-asrp-in-five-minutes.en.svg" width="148" alt="ASRP in five minutes"></a> <a href="AT_A_GLANCE.md"><img src="assets/sections/mini-at-a-glance.en.svg" width="148" alt="Facts and proof"></a> <a href="STATUS_TODAY.md"><img src="assets/sections/mini-status-today.en.svg" width="148" alt="What is built today"></a> <a href="HOW_PROJECTS_CONNECT.md"><img src="assets/sections/mini-how-projects-connect.en.svg" width="148" alt="How projects connect"></a> <a href="ECOSYSTEM.md"><img src="assets/sections/mini-ecosystem.en.svg" width="148" alt="Ecosystem in detail"></a> <a href="ROADMAP.md"><img src="assets/sections/mini-roadmap.en.svg" width="148" alt="Roadmap"></a> <a href="TEAM.md"><img src="assets/sections/mini-team.en.svg" width="148" alt="Team"></a> <a href="LEGAL_ENTITIES.md"><img src="assets/sections/mini-legal-entities.en.svg" width="148" alt="Legal entities"></a> <img src="assets/sections/here-history-2026q2.en.svg" width="148" alt="Q2 2026 (you are here)">
+<a href="ASRP_IN_FIVE_MINUTES.md"><img src="assets/sections/mini-asrp-in-five-minutes.en.svg" width="148" alt="ASRP in five minutes"></a> <a href="AT_A_GLANCE.md"><img src="assets/sections/mini-at-a-glance.en.svg" width="148" alt="Facts and proof"></a> <a href="STATUS_TODAY.md"><img src="assets/sections/mini-status-today.en.svg" width="148" alt="What is built today"></a> <a href="HOW_PROJECTS_CONNECT.md"><img src="assets/sections/mini-how-projects-connect.en.svg" width="148" alt="How projects connect"></a> <a href="ECOSYSTEM.md"><img src="assets/sections/mini-ecosystem.en.svg" width="148" alt="Ecosystem in detail"></a> <a href="ROADMAP.md"><img src="assets/sections/mini-roadmap.en.svg" width="148" alt="Roadmap"></a> <a href="TEAM.md"><img src="assets/sections/mini-team.en.svg" width="148" alt="Team"></a> <a href="LEGAL_ENTITIES.md"><img src="assets/sections/mini-legal-entities.en.svg" width="148" alt="Legal entities"></a> <a href="QUARTERLY_REPORTS.md"><img src="assets/sections/mini-quarterly-reports.en.svg" width="148" alt="Quarterly reports"></a> <img src="assets/sections/here-history-2026q2.en.svg" width="148" alt="Q2 2026 (you are here)">
 
-[ASRP in five minutes](ASRP_IN_FIVE_MINUTES.md) · [Facts and proof](AT_A_GLANCE.md) · [What is built today](STATUS_TODAY.md) · [How projects connect](HOW_PROJECTS_CONNECT.md) · [Ecosystem in detail](ECOSYSTEM.md) · [Roadmap](ROADMAP.md) · [Team](TEAM.md) · [Legal entities](LEGAL_ENTITIES.md) · **Q2 2026**
+[ASRP in five minutes](ASRP_IN_FIVE_MINUTES.md) · [Facts and proof](AT_A_GLANCE.md) · [What is built today](STATUS_TODAY.md) · [How projects connect](HOW_PROJECTS_CONNECT.md) · [Ecosystem in detail](ECOSYSTEM.md) · [Roadmap](ROADMAP.md) · [Team](TEAM.md) · [Legal entities](LEGAL_ENTITIES.md) · [Quarterly reports](QUARTERLY_REPORTS.md) · **Q2 2026**
 
 **Back to the door:** [About ASRP](sections/COMPANY.md)
 
@@ -184,7 +184,7 @@ You have read every page about the company. Next: the questions it studies. **[R
 
 ---
 
-**Last updated:** 2026-12-30 · [↑ Back to top](#asrp-ecosystem--the-ecosystem-as-of-q2-2026) · [EN](HISTORY_2026Q2.md) · [RU](HISTORY_2026Q2.ru.md)
+**Last updated:** 2026-12-30 · [↑ Back to top](#asrp-ecosystem--q2-2026-an-archive-review-of-nine-figures) · [EN](HISTORY_2026Q2.md) · [RU](HISTORY_2026Q2.ru.md)
 
 **Support:** if this work is valuable to you — [asrp.tech/en/patrons](https://asrp.tech/en/patrons)
 

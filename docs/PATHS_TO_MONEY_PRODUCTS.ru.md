@@ -109,7 +109,7 @@
 
 </details>
 
-*На 29 декабря 2026. Рисунок 2 квартала 2026 — в [истории](HISTORY_2026Q2.ru.md#11-cross-promo).*
+*На 29 декабря 2026. Рисунок Q2 2026 — в [квартальном отчёте](HISTORY_2026Q2.ru.md#11-cross-promo).*
 
 - 🟢 **Внутренний баннер** — собственный продукт (прямая продажа, 100% выручки). Примеры:<br>*29 декабря 2026:* продажа идёт через общую оплату экосистемы: 80% автору или продавцу, 20% платформе.
   - Статья в ASRP.science про [Inspira-X](PRODUCT_INSPIRA_X.ru.md) → баннер → покупка через ASRPshop.
@@ -192,7 +192,7 @@
 
 </details>
 
-*На 29 декабря 2026. Рисунок 2 квартала 2026 — в [истории](HISTORY_2026Q2.ru.md#08-cognitive-stack).*
+*На 29 декабря 2026. Рисунок Q2 2026 — в [квартальном отчёте](HISTORY_2026Q2.ru.md#08-cognitive-stack).*
 
 <picture><source media="(max-width: 600px)" srcset="assets/diagrams/09-daat-loop-2026q4-mobile.ru.svg"><img src="assets/diagrams/09-daat-loop-2026q4.ru.svg" width="100%" alt="Кристалл DAAT: от мастерской до покупателя, 29 декабря 2026"></picture>
 
@@ -202,7 +202,7 @@
 
 </details>
 
-*На 29 декабря 2026. Рисунок 2 квартала 2026 — в [истории](HISTORY_2026Q2.ru.md#09-daat-loop).*
+*На 29 декабря 2026. Рисунок Q2 2026 — в [квартальном отчёте](HISTORY_2026Q2.ru.md#09-daat-loop).*
 
 ## GMS → Banchenko-Market
 
