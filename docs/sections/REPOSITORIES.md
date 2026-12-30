@@ -99,19 +99,19 @@ A map of ASRP as of the second quarter of 2026: 147 nodes and 246 links you can 
 
 ## How this archive is kept
 
-Came by an old link? The page [Where the old sections went](../OLD_README_LINKS.md) gives the new address. The [agents' review of the repositories](../RECOMMENDATIONS.md) shows what needs fixing in 17 of them and in what order. And to rebuild this repository yourself, open [For maintainers](../MAINTAINERS.md).
+Came by an old link? The page [Where the old sections went](../OLD_README_LINKS.md) gives the new address. The [agents' review of the repositories](../RECOMMENDATIONS.md) shows what needs fixing in 17 of them and in what order. The [founder's specification of 1 December 2026](../MONEY_ENGINE_TZ.md), from which the money diagrams were drawn, is kept here too. And to rebuild this repository yourself, open [For maintainers](../MAINTAINERS.md).
 
 ## Where next
 
-You have seen where the records are kept. Next: the people behind them. The circle closes. **[Company →](COMPANY.md)**
+You have seen where the records are kept. Next: the people behind them. The circle closes. **[About ASRP →](COMPANY.md)**
 
-<a href="COMPANY.md"><picture><source media="(max-width: 600px)" srcset="../assets/sections/gate-company-mobile.en.svg"><img src="../assets/sections/gate-company.en.svg" width="100%" alt="Company"></picture></a>
+<a href="COMPANY.md"><picture><source media="(max-width: 600px)" srcset="../assets/sections/gate-company-mobile.en.svg"><img src="../assets/sections/gate-company.en.svg" width="100%" alt="About ASRP"></picture></a>
 
 **All ten doors**
 
-<a href="COMPANY.md"><img src="../assets/sections/mini-company.en.svg" width="148" alt="Company"></a> <a href="RESEARCH.md"><img src="../assets/sections/mini-research.en.svg" width="148" alt="Research and patents"></a> <a href="MEDIA_AND_JOURNAL.md"><img src="../assets/sections/mini-media.en.svg" width="148" alt="Media"></a> <a href="SCHOOL.md"><img src="../assets/sections/mini-school.en.svg" width="148" alt="School"></a> <a href="GMS_AND_GFS.md"><img src="../assets/sections/mini-gms.en.svg" width="148" alt="Consciousness economy"></a> <a href="ART_AND_GOODS.md"><img src="../assets/sections/mini-art.en.svg" width="148" alt="Art, devices, objects"></a> <a href="HOW_ASRP_EARNS.md"><img src="../assets/sections/mini-earn.en.svg" width="148" alt="How ASRP earns"></a> <a href="PARTNERS_AND_PATRONS.md"><img src="../assets/sections/mini-partners.en.svg" width="148" alt="For partners and patrons"></a> <a href="TECHNOLOGY_AND_AI.md"><img src="../assets/sections/mini-tech.en.svg" width="148" alt="Technology and AI"></a> <img src="../assets/sections/here-repos.en.svg" width="148" alt="Memory and hubs (you are here)">
+<a href="COMPANY.md"><img src="../assets/sections/mini-company.en.svg" width="148" alt="About ASRP"></a> <a href="RESEARCH.md"><img src="../assets/sections/mini-research.en.svg" width="148" alt="Research and patents"></a> <a href="MEDIA_AND_JOURNAL.md"><img src="../assets/sections/mini-media.en.svg" width="148" alt="Media"></a> <a href="SCHOOL.md"><img src="../assets/sections/mini-school.en.svg" width="148" alt="School"></a> <a href="GMS_AND_GFS.md"><img src="../assets/sections/mini-gms.en.svg" width="148" alt="Consciousness economy"></a> <a href="ART_AND_GOODS.md"><img src="../assets/sections/mini-art.en.svg" width="148" alt="Art, devices, objects"></a> <a href="HOW_ASRP_EARNS.md"><img src="../assets/sections/mini-earn.en.svg" width="148" alt="How ASRP earns"></a> <a href="PARTNERS_AND_PATRONS.md"><img src="../assets/sections/mini-partners.en.svg" width="148" alt="For partners and patrons"></a> <a href="TECHNOLOGY_AND_AI.md"><img src="../assets/sections/mini-tech.en.svg" width="148" alt="Technology and AI"></a> <img src="../assets/sections/here-repos.en.svg" width="148" alt="Memory and hubs (you are here)">
 
-[Company](COMPANY.md) · [Research and patents](RESEARCH.md) · [Media](MEDIA_AND_JOURNAL.md) · [School](SCHOOL.md) · [Consciousness economy](GMS_AND_GFS.md) · [Art, devices, objects](ART_AND_GOODS.md) · [How ASRP earns](HOW_ASRP_EARNS.md) · [For partners and patrons](PARTNERS_AND_PATRONS.md) · [Technology and AI](TECHNOLOGY_AND_AI.md) · **Memory and hubs**
+[About ASRP](COMPANY.md) · [Research and patents](RESEARCH.md) · [Media](MEDIA_AND_JOURNAL.md) · [School](SCHOOL.md) · [Consciousness economy](GMS_AND_GFS.md) · [Art, devices, objects](ART_AND_GOODS.md) · [How ASRP earns](HOW_ASRP_EARNS.md) · [For partners and patrons](PARTNERS_AND_PATRONS.md) · [Technology and AI](TECHNOLOGY_AND_AI.md) · **Memory and hubs**
 
 [Main page](../../README.md) · [All pages](../README.md)
 

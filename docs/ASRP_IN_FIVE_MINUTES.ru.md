@@ -1,6 +1,6 @@
 **[English](ASRP_IN_FIVE_MINUTES.md) | Русский**
 
-[Экосистема ASRP](../README.ru.md) → [Компания](sections/COMPANY.ru.md) → **ASRP за пять минут**
+[Экосистема ASRP](../README.ru.md) → [Об ASRP](sections/COMPANY.ru.md) → **ASRP за пять минут**
 
 # Экосистема ASRP — ASRP за пять минут
 
@@ -150,11 +150,11 @@ ASRP (Advanced Scientific Research Projects) — частная исследов
 
 **ASRP за пять минут** · [Факты и подтверждения](AT_A_GLANCE.ru.md) · [Что построено сегодня](STATUS_TODAY.ru.md) · [Как связаны проекты](HOW_PROJECTS_CONNECT.ru.md) · [Экосистема подробно](ECOSYSTEM.ru.md) · [Дорожная карта](ROADMAP.ru.md) · [Команда](TEAM.ru.md) · [Юридические лица](LEGAL_ENTITIES.ru.md) · [2 квартал 2026](HISTORY_2026Q2.ru.md)
 
-**Вернуться к двери:** [Компания](sections/COMPANY.ru.md)
+**Вернуться к двери:** [Об ASRP](sections/COMPANY.ru.md)
 
-<a href="sections/COMPANY.ru.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/gate-company-mobile.ru.svg"><img src="assets/sections/gate-company.ru.svg" width="100%" alt="Компания"></picture></a>
+<a href="sections/COMPANY.ru.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/gate-company-mobile.ru.svg"><img src="assets/sections/gate-company.ru.svg" width="100%" alt="Об ASRP"></picture></a>
 
-**Все десять дверей:** [Компания](sections/COMPANY.ru.md) · [Исследования и патенты](sections/RESEARCH.ru.md) · [Медиа](sections/MEDIA_AND_JOURNAL.ru.md) · [Школа](sections/SCHOOL.ru.md) · [Экономика сознания](sections/GMS_AND_GFS.ru.md) · [Искусство, приборы, вещи](sections/ART_AND_GOODS.ru.md) · [Как мы зарабатываем](sections/HOW_ASRP_EARNS.ru.md) · [Партнёрам и меценатам](sections/PARTNERS_AND_PATRONS.ru.md) · [Технологии и ИИ](sections/TECHNOLOGY_AND_AI.ru.md) · [Память и хабы](sections/REPOSITORIES.ru.md)
+**Все десять дверей:** [Об ASRP](sections/COMPANY.ru.md) · [Исследования и патенты](sections/RESEARCH.ru.md) · [Медиа](sections/MEDIA_AND_JOURNAL.ru.md) · [Школа](sections/SCHOOL.ru.md) · [Экономика сознания](sections/GMS_AND_GFS.ru.md) · [Искусство, приборы, вещи](sections/ART_AND_GOODS.ru.md) · [Как мы зарабатываем](sections/HOW_ASRP_EARNS.ru.md) · [Партнёрам и меценатам](sections/PARTNERS_AND_PATRONS.ru.md) · [Технологии и ИИ](sections/TECHNOLOGY_AND_AI.ru.md) · [Память и хабы](sections/REPOSITORIES.ru.md)
 
 [Главная страница](../README.ru.md) · [Все страницы](README.ru.md)
 

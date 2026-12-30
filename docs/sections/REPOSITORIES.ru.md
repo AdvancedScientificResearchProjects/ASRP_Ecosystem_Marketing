@@ -99,19 +99,19 @@
 
 ## Как мы ведём этот архив
 
-Пришли по старой ссылке? Страница [«Куда переехали старые разделы»](../OLD_README_LINKS.ru.md) подскажет новый адрес. [Проверка репозиториев агентами](../RECOMMENDATIONS.ru.md) показывает, что в 17 репозиториях стоит починить и в каком порядке. А если хотите пересобрать этот репозиторий сами, откройте [«Для сопровождающих»](../MAINTAINERS.ru.md).
+Пришли по старой ссылке? Страница [«Куда переехали старые разделы»](../OLD_README_LINKS.ru.md) подскажет новый адрес. [Проверка репозиториев агентами](../RECOMMENDATIONS.ru.md) показывает, что в 17 репозиториях стоит починить и в каком порядке. Здесь же хранится [задание основателя от 1 декабря 2026 года](../MONEY_ENGINE_TZ.ru.md), по которому нарисованы схемы денег. А если хотите пересобрать этот репозиторий сами, откройте [«Для сопровождающих»](../MAINTAINERS.ru.md).
 
 ## Куда дальше
 
-Вы узнали, где лежат записи. Дальше: люди, которые за ними стоят. Круг замкнулся. **[Компания →](COMPANY.ru.md)**
+Вы узнали, где лежат записи. Дальше: люди, которые за ними стоят. Круг замкнулся. **[Об ASRP →](COMPANY.ru.md)**
 
-<a href="COMPANY.ru.md"><picture><source media="(max-width: 600px)" srcset="../assets/sections/gate-company-mobile.ru.svg"><img src="../assets/sections/gate-company.ru.svg" width="100%" alt="Компания"></picture></a>
+<a href="COMPANY.ru.md"><picture><source media="(max-width: 600px)" srcset="../assets/sections/gate-company-mobile.ru.svg"><img src="../assets/sections/gate-company.ru.svg" width="100%" alt="Об ASRP"></picture></a>
 
 **Все десять дверей**
 
-<a href="COMPANY.ru.md"><img src="../assets/sections/mini-company.ru.svg" width="148" alt="Компания"></a> <a href="RESEARCH.ru.md"><img src="../assets/sections/mini-research.ru.svg" width="148" alt="Исследования и патенты"></a> <a href="MEDIA_AND_JOURNAL.ru.md"><img src="../assets/sections/mini-media.ru.svg" width="148" alt="Медиа"></a> <a href="SCHOOL.ru.md"><img src="../assets/sections/mini-school.ru.svg" width="148" alt="Школа"></a> <a href="GMS_AND_GFS.ru.md"><img src="../assets/sections/mini-gms.ru.svg" width="148" alt="Экономика сознания"></a> <a href="ART_AND_GOODS.ru.md"><img src="../assets/sections/mini-art.ru.svg" width="148" alt="Искусство, приборы, вещи"></a> <a href="HOW_ASRP_EARNS.ru.md"><img src="../assets/sections/mini-earn.ru.svg" width="148" alt="Как мы зарабатываем"></a> <a href="PARTNERS_AND_PATRONS.ru.md"><img src="../assets/sections/mini-partners.ru.svg" width="148" alt="Партнёрам и меценатам"></a> <a href="TECHNOLOGY_AND_AI.ru.md"><img src="../assets/sections/mini-tech.ru.svg" width="148" alt="Технологии и ИИ"></a> <img src="../assets/sections/here-repos.ru.svg" width="148" alt="Память и хабы (вы здесь)">
+<a href="COMPANY.ru.md"><img src="../assets/sections/mini-company.ru.svg" width="148" alt="Об ASRP"></a> <a href="RESEARCH.ru.md"><img src="../assets/sections/mini-research.ru.svg" width="148" alt="Исследования и патенты"></a> <a href="MEDIA_AND_JOURNAL.ru.md"><img src="../assets/sections/mini-media.ru.svg" width="148" alt="Медиа"></a> <a href="SCHOOL.ru.md"><img src="../assets/sections/mini-school.ru.svg" width="148" alt="Школа"></a> <a href="GMS_AND_GFS.ru.md"><img src="../assets/sections/mini-gms.ru.svg" width="148" alt="Экономика сознания"></a> <a href="ART_AND_GOODS.ru.md"><img src="../assets/sections/mini-art.ru.svg" width="148" alt="Искусство, приборы, вещи"></a> <a href="HOW_ASRP_EARNS.ru.md"><img src="../assets/sections/mini-earn.ru.svg" width="148" alt="Как мы зарабатываем"></a> <a href="PARTNERS_AND_PATRONS.ru.md"><img src="../assets/sections/mini-partners.ru.svg" width="148" alt="Партнёрам и меценатам"></a> <a href="TECHNOLOGY_AND_AI.ru.md"><img src="../assets/sections/mini-tech.ru.svg" width="148" alt="Технологии и ИИ"></a> <img src="../assets/sections/here-repos.ru.svg" width="148" alt="Память и хабы (вы здесь)">
 
-[Компания](COMPANY.ru.md) · [Исследования и патенты](RESEARCH.ru.md) · [Медиа](MEDIA_AND_JOURNAL.ru.md) · [Школа](SCHOOL.ru.md) · [Экономика сознания](GMS_AND_GFS.ru.md) · [Искусство, приборы, вещи](ART_AND_GOODS.ru.md) · [Как мы зарабатываем](HOW_ASRP_EARNS.ru.md) · [Партнёрам и меценатам](PARTNERS_AND_PATRONS.ru.md) · [Технологии и ИИ](TECHNOLOGY_AND_AI.ru.md) · **Память и хабы**
+[Об ASRP](COMPANY.ru.md) · [Исследования и патенты](RESEARCH.ru.md) · [Медиа](MEDIA_AND_JOURNAL.ru.md) · [Школа](SCHOOL.ru.md) · [Экономика сознания](GMS_AND_GFS.ru.md) · [Искусство, приборы, вещи](ART_AND_GOODS.ru.md) · [Как мы зарабатываем](HOW_ASRP_EARNS.ru.md) · [Партнёрам и меценатам](PARTNERS_AND_PATRONS.ru.md) · [Технологии и ИИ](TECHNOLOGY_AND_AI.ru.md) · **Память и хабы**
 
 [Главная страница](../../README.ru.md) · [Все страницы](../README.ru.md)
 

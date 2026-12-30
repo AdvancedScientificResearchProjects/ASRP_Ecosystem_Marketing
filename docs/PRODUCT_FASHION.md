@@ -71,19 +71,21 @@ A project page and a hypothesis. ASRP links the fabrics to the patent applicatio
 
 ## Where next
 
-You have seen everything behind this door. Next: how these things and the rest bring in money. **[How ASRP earns →](sections/HOW_ASRP_EARNS.md)**
+You have seen the clothing. Next: the idea of food chosen for one person. **[Body Food System →](PRODUCT_BODY_FOOD.md)**
 
-<a href="sections/HOW_ASRP_EARNS.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/gate-earn-mobile.en.svg"><img src="assets/sections/gate-earn.en.svg" width="100%" alt="How ASRP earns"></picture></a>
+<a href="PRODUCT_BODY_FOOD.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/go-product-body-food-mobile.en.svg"><img src="assets/sections/go-product-body-food.en.svg" width="100%" alt="Body Food System"></picture></a>
 
 **More behind this door**
 
-<a href="WHAT_ASRP_SELLS.md"><img src="assets/sections/mini-what-asrp-sells.en.svg" width="148" alt="Everything on sale and in the plans"></a> <a href="PRODUCT_ART.md"><img src="assets/sections/mini-product-art.en.svg" width="148" alt="ASRP.art"></a> <a href="GOODS_AND_CROWDFUNDING.md"><img src="assets/sections/mini-goods-and-crowdfunding.en.svg" width="148" alt="Goods and launch dates"></a> <a href="PRODUCT_DAAT_CRYSTAL.md"><img src="assets/sections/mini-product-daat-crystal.en.svg" width="148" alt="DAAT crystal"></a> <a href="PRODUCT_INSPIRA_X.md"><img src="assets/sections/mini-product-inspira-x.en.svg" width="148" alt="Inspira-X"></a> <img src="assets/sections/here-product-fashion.en.svg" width="148" alt="ASRP.fashion (you are here)">
+<a href="PRODUCT_ART.md"><img src="assets/sections/mini-product-art.en.svg" width="148" alt="ASRP.art"></a> <a href="GOODS_AND_CROWDFUNDING.md"><img src="assets/sections/mini-goods-and-crowdfunding.en.svg" width="148" alt="Goods and launch dates"></a> <a href="PRODUCT_DAAT_CRYSTAL.md"><img src="assets/sections/mini-product-daat-crystal.en.svg" width="148" alt="DAAT crystal"></a> <a href="PRODUCT_INSPIRA_X.md"><img src="assets/sections/mini-product-inspira-x.en.svg" width="148" alt="Inspira-X"></a> <a href="PRODUCT_DANCE.md"><img src="assets/sections/mini-product-dance.en.svg" width="148" alt="ASRP.dance"></a> <img src="assets/sections/here-product-fashion.en.svg" width="148" alt="ASRP.fashion (you are here)"> <a href="PRODUCT_BODY_FOOD.md"><img src="assets/sections/mini-product-body-food.en.svg" width="148" alt="Body Food System"></a>
 
-[Everything on sale and in the plans](WHAT_ASRP_SELLS.md) · [ASRP.art](PRODUCT_ART.md) · [Goods and launch dates](GOODS_AND_CROWDFUNDING.md) · [DAAT crystal](PRODUCT_DAAT_CRYSTAL.md) · [Inspira-X](PRODUCT_INSPIRA_X.md) · **ASRP.fashion**
+[ASRP.art](PRODUCT_ART.md) · [Goods and launch dates](GOODS_AND_CROWDFUNDING.md) · [DAAT crystal](PRODUCT_DAAT_CRYSTAL.md) · [Inspira-X](PRODUCT_INSPIRA_X.md) · [ASRP.dance](PRODUCT_DANCE.md) · **ASRP.fashion** · [Body Food System](PRODUCT_BODY_FOOD.md)
 
 **Back to the door:** [Art, devices, objects](sections/ART_AND_GOODS.md)
 
-**All ten doors:** [Company](sections/COMPANY.md) · [Research and patents](sections/RESEARCH.md) · [Media](sections/MEDIA_AND_JOURNAL.md) · [School](sections/SCHOOL.md) · [Consciousness economy](sections/GMS_AND_GFS.md) · [Art, devices, objects](sections/ART_AND_GOODS.md) · [How ASRP earns](sections/HOW_ASRP_EARNS.md) · [For partners and patrons](sections/PARTNERS_AND_PATRONS.md) · [Technology and AI](sections/TECHNOLOGY_AND_AI.md) · [Memory and hubs](sections/REPOSITORIES.md)
+<a href="sections/ART_AND_GOODS.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/gate-art-mobile.en.svg"><img src="assets/sections/gate-art.en.svg" width="100%" alt="Art, devices, objects"></picture></a>
+
+**All ten doors:** [About ASRP](sections/COMPANY.md) · [Research and patents](sections/RESEARCH.md) · [Media](sections/MEDIA_AND_JOURNAL.md) · [School](sections/SCHOOL.md) · [Consciousness economy](sections/GMS_AND_GFS.md) · [Art, devices, objects](sections/ART_AND_GOODS.md) · [How ASRP earns](sections/HOW_ASRP_EARNS.md) · [For partners and patrons](sections/PARTNERS_AND_PATRONS.md) · [Technology and AI](sections/TECHNOLOGY_AND_AI.md) · [Memory and hubs](sections/REPOSITORIES.md)
 
 [Main page](../README.md) · [All pages](README.md)
 

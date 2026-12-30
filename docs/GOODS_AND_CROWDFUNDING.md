@@ -202,15 +202,15 @@ You have seen the launch calendar. Next: the object that opens it in January. **
 
 **More behind this door**
 
-<a href="WHAT_ASRP_SELLS.md"><img src="assets/sections/mini-what-asrp-sells.en.svg" width="148" alt="Everything on sale and in the plans"></a> <a href="PRODUCT_ART.md"><img src="assets/sections/mini-product-art.en.svg" width="148" alt="ASRP.art"></a> <img src="assets/sections/here-goods-and-crowdfunding.en.svg" width="148" alt="Goods and launch dates (you are here)"> <a href="PRODUCT_DAAT_CRYSTAL.md"><img src="assets/sections/mini-product-daat-crystal.en.svg" width="148" alt="DAAT crystal"></a> <a href="PRODUCT_INSPIRA_X.md"><img src="assets/sections/mini-product-inspira-x.en.svg" width="148" alt="Inspira-X"></a> <a href="PRODUCT_FASHION.md"><img src="assets/sections/mini-product-fashion.en.svg" width="148" alt="ASRP.fashion"></a>
+<a href="PRODUCT_ART.md"><img src="assets/sections/mini-product-art.en.svg" width="148" alt="ASRP.art"></a> <img src="assets/sections/here-goods-and-crowdfunding.en.svg" width="148" alt="Goods and launch dates (you are here)"> <a href="PRODUCT_DAAT_CRYSTAL.md"><img src="assets/sections/mini-product-daat-crystal.en.svg" width="148" alt="DAAT crystal"></a> <a href="PRODUCT_INSPIRA_X.md"><img src="assets/sections/mini-product-inspira-x.en.svg" width="148" alt="Inspira-X"></a> <a href="PRODUCT_DANCE.md"><img src="assets/sections/mini-product-dance.en.svg" width="148" alt="ASRP.dance"></a> <a href="PRODUCT_FASHION.md"><img src="assets/sections/mini-product-fashion.en.svg" width="148" alt="ASRP.fashion"></a> <a href="PRODUCT_BODY_FOOD.md"><img src="assets/sections/mini-product-body-food.en.svg" width="148" alt="Body Food System"></a>
 
-[Everything on sale and in the plans](WHAT_ASRP_SELLS.md) · [ASRP.art](PRODUCT_ART.md) · **Goods and launch dates** · [DAAT crystal](PRODUCT_DAAT_CRYSTAL.md) · [Inspira-X](PRODUCT_INSPIRA_X.md) · [ASRP.fashion](PRODUCT_FASHION.md)
+[ASRP.art](PRODUCT_ART.md) · **Goods and launch dates** · [DAAT crystal](PRODUCT_DAAT_CRYSTAL.md) · [Inspira-X](PRODUCT_INSPIRA_X.md) · [ASRP.dance](PRODUCT_DANCE.md) · [ASRP.fashion](PRODUCT_FASHION.md) · [Body Food System](PRODUCT_BODY_FOOD.md)
 
 **Back to the door:** [Art, devices, objects](sections/ART_AND_GOODS.md)
 
 <a href="sections/ART_AND_GOODS.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/gate-art-mobile.en.svg"><img src="assets/sections/gate-art.en.svg" width="100%" alt="Art, devices, objects"></picture></a>
 
-**All ten doors:** [Company](sections/COMPANY.md) · [Research and patents](sections/RESEARCH.md) · [Media](sections/MEDIA_AND_JOURNAL.md) · [School](sections/SCHOOL.md) · [Consciousness economy](sections/GMS_AND_GFS.md) · [Art, devices, objects](sections/ART_AND_GOODS.md) · [How ASRP earns](sections/HOW_ASRP_EARNS.md) · [For partners and patrons](sections/PARTNERS_AND_PATRONS.md) · [Technology and AI](sections/TECHNOLOGY_AND_AI.md) · [Memory and hubs](sections/REPOSITORIES.md)
+**All ten doors:** [About ASRP](sections/COMPANY.md) · [Research and patents](sections/RESEARCH.md) · [Media](sections/MEDIA_AND_JOURNAL.md) · [School](sections/SCHOOL.md) · [Consciousness economy](sections/GMS_AND_GFS.md) · [Art, devices, objects](sections/ART_AND_GOODS.md) · [How ASRP earns](sections/HOW_ASRP_EARNS.md) · [For partners and patrons](sections/PARTNERS_AND_PATRONS.md) · [Technology and AI](sections/TECHNOLOGY_AND_AI.md) · [Memory and hubs](sections/REPOSITORIES.md)
 
 [Main page](../README.md) · [All pages](README.md)
 

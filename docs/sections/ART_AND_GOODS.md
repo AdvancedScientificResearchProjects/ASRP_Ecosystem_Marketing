@@ -66,6 +66,10 @@ The fabric we wear is no longer alive. ASRP.fashion wants to grow one that lives
 **[ASRP.fashion](../PRODUCT_FASHION.md)** · planned<br>
 Three lines are planned: for dance, for sleep and for every day. There is no first sample of the fabric yet.<br clear="left">
 
+<a href="../PRODUCT_BODY_FOOD.md"><img align="left" width="84" src="../assets/sections/tile-food.svg" alt="Body Food System"></a>
+**[Body Food System](../PRODUCT_BODY_FOOD.md)** · planned<br>
+The idea of food chosen for one person. Today it is a text under registered copyright and a name in the titles of two courses; there is no menu and no app.<br clear="left">
+
 ## Devices every road needs
 
 <a href="../HOW_PROJECTS_CONNECT.md#devices-teams-and-nature"><img align="left" width="84" src="../assets/sections/tile-neuro.svg" alt="Neurointerface"></a>
@@ -127,9 +131,9 @@ You have seen the art, the devices and the objects. Next: how they and everythin
 
 **All ten doors**
 
-<a href="COMPANY.md"><img src="../assets/sections/mini-company.en.svg" width="148" alt="Company"></a> <a href="RESEARCH.md"><img src="../assets/sections/mini-research.en.svg" width="148" alt="Research and patents"></a> <a href="MEDIA_AND_JOURNAL.md"><img src="../assets/sections/mini-media.en.svg" width="148" alt="Media"></a> <a href="SCHOOL.md"><img src="../assets/sections/mini-school.en.svg" width="148" alt="School"></a> <a href="GMS_AND_GFS.md"><img src="../assets/sections/mini-gms.en.svg" width="148" alt="Consciousness economy"></a> <img src="../assets/sections/here-art.en.svg" width="148" alt="Art, devices, objects (you are here)"> <a href="HOW_ASRP_EARNS.md"><img src="../assets/sections/mini-earn.en.svg" width="148" alt="How ASRP earns"></a> <a href="PARTNERS_AND_PATRONS.md"><img src="../assets/sections/mini-partners.en.svg" width="148" alt="For partners and patrons"></a> <a href="TECHNOLOGY_AND_AI.md"><img src="../assets/sections/mini-tech.en.svg" width="148" alt="Technology and AI"></a> <a href="REPOSITORIES.md"><img src="../assets/sections/mini-repos.en.svg" width="148" alt="Memory and hubs"></a>
+<a href="COMPANY.md"><img src="../assets/sections/mini-company.en.svg" width="148" alt="About ASRP"></a> <a href="RESEARCH.md"><img src="../assets/sections/mini-research.en.svg" width="148" alt="Research and patents"></a> <a href="MEDIA_AND_JOURNAL.md"><img src="../assets/sections/mini-media.en.svg" width="148" alt="Media"></a> <a href="SCHOOL.md"><img src="../assets/sections/mini-school.en.svg" width="148" alt="School"></a> <a href="GMS_AND_GFS.md"><img src="../assets/sections/mini-gms.en.svg" width="148" alt="Consciousness economy"></a> <img src="../assets/sections/here-art.en.svg" width="148" alt="Art, devices, objects (you are here)"> <a href="HOW_ASRP_EARNS.md"><img src="../assets/sections/mini-earn.en.svg" width="148" alt="How ASRP earns"></a> <a href="PARTNERS_AND_PATRONS.md"><img src="../assets/sections/mini-partners.en.svg" width="148" alt="For partners and patrons"></a> <a href="TECHNOLOGY_AND_AI.md"><img src="../assets/sections/mini-tech.en.svg" width="148" alt="Technology and AI"></a> <a href="REPOSITORIES.md"><img src="../assets/sections/mini-repos.en.svg" width="148" alt="Memory and hubs"></a>
 
-[Company](COMPANY.md) · [Research and patents](RESEARCH.md) · [Media](MEDIA_AND_JOURNAL.md) · [School](SCHOOL.md) · [Consciousness economy](GMS_AND_GFS.md) · **Art, devices, objects** · [How ASRP earns](HOW_ASRP_EARNS.md) · [For partners and patrons](PARTNERS_AND_PATRONS.md) · [Technology and AI](TECHNOLOGY_AND_AI.md) · [Memory and hubs](REPOSITORIES.md)
+[About ASRP](COMPANY.md) · [Research and patents](RESEARCH.md) · [Media](MEDIA_AND_JOURNAL.md) · [School](SCHOOL.md) · [Consciousness economy](GMS_AND_GFS.md) · **Art, devices, objects** · [How ASRP earns](HOW_ASRP_EARNS.md) · [For partners and patrons](PARTNERS_AND_PATRONS.md) · [Technology and AI](TECHNOLOGY_AND_AI.md) · [Memory and hubs](REPOSITORIES.md)
 
 [Main page](../../README.md) · [All pages](../README.md)
 

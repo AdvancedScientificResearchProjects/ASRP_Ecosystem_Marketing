@@ -1,6 +1,6 @@
 **English | [Русский](WHAT_ASRP_SELLS.ru.md)**
 
-[ASRP ecosystem](../README.md) → [Art, devices, objects](sections/ART_AND_GOODS.md) → **Everything ASRP sells**
+[ASRP ecosystem](../README.md) → [How ASRP earns](sections/HOW_ASRP_EARNS.md) → **Everything ASRP sells**
 
 # ASRP Ecosystem — Everything ASRP sells
 
@@ -115,21 +115,21 @@ More: [goods in detail and the launch calendar](GOODS_AND_CROWDFUNDING.md) · [e
 
 ## Where next
 
-You have seen the whole list. Next: the marketplace where a painting has a passport. **[ASRP.art →](PRODUCT_ART.md)**
+You have seen the whole list. Next: the eight circles money is meant to travel. **[Eight contours →](PRODUCT_LINES.md)**
 
-<a href="PRODUCT_ART.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/go-product-art-mobile.en.svg"><img src="assets/sections/go-product-art.en.svg" width="100%" alt="ASRP.art"></picture></a>
+<a href="PRODUCT_LINES.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/go-product-lines-mobile.en.svg"><img src="assets/sections/go-product-lines.en.svg" width="100%" alt="Eight contours"></picture></a>
 
 **More behind this door**
 
-<img src="assets/sections/here-what-asrp-sells.en.svg" width="148" alt="Everything on sale and in the plans (you are here)"> <a href="PRODUCT_ART.md"><img src="assets/sections/mini-product-art.en.svg" width="148" alt="ASRP.art"></a> <a href="GOODS_AND_CROWDFUNDING.md"><img src="assets/sections/mini-goods-and-crowdfunding.en.svg" width="148" alt="Goods and launch dates"></a> <a href="PRODUCT_DAAT_CRYSTAL.md"><img src="assets/sections/mini-product-daat-crystal.en.svg" width="148" alt="DAAT crystal"></a> <a href="PRODUCT_INSPIRA_X.md"><img src="assets/sections/mini-product-inspira-x.en.svg" width="148" alt="Inspira-X"></a> <a href="PRODUCT_FASHION.md"><img src="assets/sections/mini-product-fashion.en.svg" width="148" alt="ASRP.fashion"></a>
+<a href="MONEY_WHEEL.md"><img src="assets/sections/mini-money-wheel.en.svg" width="148" alt="Ways to earn"></a> <img src="assets/sections/here-what-asrp-sells.en.svg" width="148" alt="Everything on sale and in the plans (you are here)"> <a href="PRODUCT_LINES.md"><img src="assets/sections/mini-product-lines.en.svg" width="148" alt="Eight contours"></a> <a href="CHAINS.md"><img src="assets/sections/mini-chains.en.svg" width="148" alt="What already works together"></a> <a href="PATHS_TO_MONEY_PRODUCTS.md"><img src="assets/sections/mini-paths-to-money-products.en.svg" width="148" alt="Money from products"></a> <a href="PATHS_TO_MONEY_RESEARCH.md"><img src="assets/sections/mini-paths-to-money-research.en.svg" width="148" alt="Money from research"></a>
 
-**Everything on sale and in the plans** · [ASRP.art](PRODUCT_ART.md) · [Goods and launch dates](GOODS_AND_CROWDFUNDING.md) · [DAAT crystal](PRODUCT_DAAT_CRYSTAL.md) · [Inspira-X](PRODUCT_INSPIRA_X.md) · [ASRP.fashion](PRODUCT_FASHION.md)
+[Ways to earn](MONEY_WHEEL.md) · **Everything on sale and in the plans** · [Eight contours](PRODUCT_LINES.md) · [What already works together](CHAINS.md) · [Money from products](PATHS_TO_MONEY_PRODUCTS.md) · [Money from research](PATHS_TO_MONEY_RESEARCH.md)
 
-**Back to the door:** [Art, devices, objects](sections/ART_AND_GOODS.md)
+**Back to the door:** [How ASRP earns](sections/HOW_ASRP_EARNS.md)
 
-<a href="sections/ART_AND_GOODS.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/gate-art-mobile.en.svg"><img src="assets/sections/gate-art.en.svg" width="100%" alt="Art, devices, objects"></picture></a>
+<a href="sections/HOW_ASRP_EARNS.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/gate-earn-mobile.en.svg"><img src="assets/sections/gate-earn.en.svg" width="100%" alt="How ASRP earns"></picture></a>
 
-**All ten doors:** [Company](sections/COMPANY.md) · [Research and patents](sections/RESEARCH.md) · [Media](sections/MEDIA_AND_JOURNAL.md) · [School](sections/SCHOOL.md) · [Consciousness economy](sections/GMS_AND_GFS.md) · [Art, devices, objects](sections/ART_AND_GOODS.md) · [How ASRP earns](sections/HOW_ASRP_EARNS.md) · [For partners and patrons](sections/PARTNERS_AND_PATRONS.md) · [Technology and AI](sections/TECHNOLOGY_AND_AI.md) · [Memory and hubs](sections/REPOSITORIES.md)
+**All ten doors:** [About ASRP](sections/COMPANY.md) · [Research and patents](sections/RESEARCH.md) · [Media](sections/MEDIA_AND_JOURNAL.md) · [School](sections/SCHOOL.md) · [Consciousness economy](sections/GMS_AND_GFS.md) · [Art, devices, objects](sections/ART_AND_GOODS.md) · [How ASRP earns](sections/HOW_ASRP_EARNS.md) · [For partners and patrons](sections/PARTNERS_AND_PATRONS.md) · [Technology and AI](sections/TECHNOLOGY_AND_AI.md) · [Memory and hubs](sections/REPOSITORIES.md)
 
 [Main page](../README.md) · [All pages](README.md)
 

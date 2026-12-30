@@ -42,9 +42,7 @@ ASRP продаёт или готовит к продаже 38 позиций: �
 **[Что уже работает вместе](../CHAINS.ru.md)**<br>
 Семь цепочек, где одно действительно привело к другому. Видно, какие шаги записаны и какого звена не хватает.<br clear="left">
 
-<a href="../MONEY_ENGINE_TZ.ru.md"><img align="left" width="84" src="../assets/sections/tile-engine.svg" alt="Генератор денег: замысел основателя"></a>
-**[Генератор денег: замысел основателя](../MONEY_ENGINE_TZ.ru.md)**<br>
-Техническое задание Дениса Банченко от 1 декабря 2026 года. По нему сделана [интерактивная модель](https://advancedscientificresearchprojects.github.io/ASRP_Ecosystem_Marketing/): откройте её и проследите путь денег сами.<br clear="left">
+Схемы этого раздела нарисованы по [заданию Дениса Банченко от 1 декабря 2026 года](../MONEY_ENGINE_TZ.ru.md). По нему сделана и [интерактивная модель](https://advancedscientificresearchprojects.github.io/ASRP_Ecosystem_Marketing/): откройте её и проследите путь денег сами.
 
 ## Пять этапов плана
 
@@ -70,9 +68,9 @@ ASRP продаёт или готовит к продаже 38 позиций: �
 
 **Все десять дверей**
 
-<a href="COMPANY.ru.md"><img src="../assets/sections/mini-company.ru.svg" width="148" alt="Компания"></a> <a href="RESEARCH.ru.md"><img src="../assets/sections/mini-research.ru.svg" width="148" alt="Исследования и патенты"></a> <a href="MEDIA_AND_JOURNAL.ru.md"><img src="../assets/sections/mini-media.ru.svg" width="148" alt="Медиа"></a> <a href="SCHOOL.ru.md"><img src="../assets/sections/mini-school.ru.svg" width="148" alt="Школа"></a> <a href="GMS_AND_GFS.ru.md"><img src="../assets/sections/mini-gms.ru.svg" width="148" alt="Экономика сознания"></a> <a href="ART_AND_GOODS.ru.md"><img src="../assets/sections/mini-art.ru.svg" width="148" alt="Искусство, приборы, вещи"></a> <img src="../assets/sections/here-earn.ru.svg" width="148" alt="Как мы зарабатываем (вы здесь)"> <a href="PARTNERS_AND_PATRONS.ru.md"><img src="../assets/sections/mini-partners.ru.svg" width="148" alt="Партнёрам и меценатам"></a> <a href="TECHNOLOGY_AND_AI.ru.md"><img src="../assets/sections/mini-tech.ru.svg" width="148" alt="Технологии и ИИ"></a> <a href="REPOSITORIES.ru.md"><img src="../assets/sections/mini-repos.ru.svg" width="148" alt="Память и хабы"></a>
+<a href="COMPANY.ru.md"><img src="../assets/sections/mini-company.ru.svg" width="148" alt="Об ASRP"></a> <a href="RESEARCH.ru.md"><img src="../assets/sections/mini-research.ru.svg" width="148" alt="Исследования и патенты"></a> <a href="MEDIA_AND_JOURNAL.ru.md"><img src="../assets/sections/mini-media.ru.svg" width="148" alt="Медиа"></a> <a href="SCHOOL.ru.md"><img src="../assets/sections/mini-school.ru.svg" width="148" alt="Школа"></a> <a href="GMS_AND_GFS.ru.md"><img src="../assets/sections/mini-gms.ru.svg" width="148" alt="Экономика сознания"></a> <a href="ART_AND_GOODS.ru.md"><img src="../assets/sections/mini-art.ru.svg" width="148" alt="Искусство, приборы, вещи"></a> <img src="../assets/sections/here-earn.ru.svg" width="148" alt="Как мы зарабатываем (вы здесь)"> <a href="PARTNERS_AND_PATRONS.ru.md"><img src="../assets/sections/mini-partners.ru.svg" width="148" alt="Партнёрам и меценатам"></a> <a href="TECHNOLOGY_AND_AI.ru.md"><img src="../assets/sections/mini-tech.ru.svg" width="148" alt="Технологии и ИИ"></a> <a href="REPOSITORIES.ru.md"><img src="../assets/sections/mini-repos.ru.svg" width="148" alt="Память и хабы"></a>
 
-[Компания](COMPANY.ru.md) · [Исследования и патенты](RESEARCH.ru.md) · [Медиа](MEDIA_AND_JOURNAL.ru.md) · [Школа](SCHOOL.ru.md) · [Экономика сознания](GMS_AND_GFS.ru.md) · [Искусство, приборы, вещи](ART_AND_GOODS.ru.md) · **Как мы зарабатываем** · [Партнёрам и меценатам](PARTNERS_AND_PATRONS.ru.md) · [Технологии и ИИ](TECHNOLOGY_AND_AI.ru.md) · [Память и хабы](REPOSITORIES.ru.md)
+[Об ASRP](COMPANY.ru.md) · [Исследования и патенты](RESEARCH.ru.md) · [Медиа](MEDIA_AND_JOURNAL.ru.md) · [Школа](SCHOOL.ru.md) · [Экономика сознания](GMS_AND_GFS.ru.md) · [Искусство, приборы, вещи](ART_AND_GOODS.ru.md) · **Как мы зарабатываем** · [Партнёрам и меценатам](PARTNERS_AND_PATRONS.ru.md) · [Технологии и ИИ](TECHNOLOGY_AND_AI.ru.md) · [Память и хабы](REPOSITORIES.ru.md)
 
 [Главная страница](../../README.ru.md) · [Все страницы](../README.ru.md)
 

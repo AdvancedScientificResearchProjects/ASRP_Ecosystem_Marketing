@@ -119,15 +119,15 @@
 
 **Ещё за этой дверью**
 
-<a href="WHAT_ASRP_SELLS.ru.md"><img src="assets/sections/mini-what-asrp-sells.ru.svg" width="148" alt="Всё, что в продаже и в планах"></a> <a href="PRODUCT_ART.ru.md"><img src="assets/sections/mini-product-art.ru.svg" width="148" alt="ASRP.art"></a> <a href="GOODS_AND_CROWDFUNDING.ru.md"><img src="assets/sections/mini-goods-and-crowdfunding.ru.svg" width="148" alt="Товары и даты запуска"></a> <img src="assets/sections/here-product-daat-crystal.ru.svg" width="148" alt="Кристалл DAAT (вы здесь)"> <a href="PRODUCT_INSPIRA_X.ru.md"><img src="assets/sections/mini-product-inspira-x.ru.svg" width="148" alt="Inspira-X"></a> <a href="PRODUCT_FASHION.ru.md"><img src="assets/sections/mini-product-fashion.ru.svg" width="148" alt="ASRP.fashion"></a>
+<a href="PRODUCT_ART.ru.md"><img src="assets/sections/mini-product-art.ru.svg" width="148" alt="ASRP.art"></a> <a href="GOODS_AND_CROWDFUNDING.ru.md"><img src="assets/sections/mini-goods-and-crowdfunding.ru.svg" width="148" alt="Товары и даты запуска"></a> <img src="assets/sections/here-product-daat-crystal.ru.svg" width="148" alt="Кристалл DAAT (вы здесь)"> <a href="PRODUCT_INSPIRA_X.ru.md"><img src="assets/sections/mini-product-inspira-x.ru.svg" width="148" alt="Inspira-X"></a> <a href="PRODUCT_DANCE.ru.md"><img src="assets/sections/mini-product-dance.ru.svg" width="148" alt="ASRP.dance"></a> <a href="PRODUCT_FASHION.ru.md"><img src="assets/sections/mini-product-fashion.ru.svg" width="148" alt="ASRP.fashion"></a> <a href="PRODUCT_BODY_FOOD.ru.md"><img src="assets/sections/mini-product-body-food.ru.svg" width="148" alt="Body Food System"></a>
 
-[Всё, что в продаже и в планах](WHAT_ASRP_SELLS.ru.md) · [ASRP.art](PRODUCT_ART.ru.md) · [Товары и даты запуска](GOODS_AND_CROWDFUNDING.ru.md) · **Кристалл DAAT** · [Inspira-X](PRODUCT_INSPIRA_X.ru.md) · [ASRP.fashion](PRODUCT_FASHION.ru.md)
+[ASRP.art](PRODUCT_ART.ru.md) · [Товары и даты запуска](GOODS_AND_CROWDFUNDING.ru.md) · **Кристалл DAAT** · [Inspira-X](PRODUCT_INSPIRA_X.ru.md) · [ASRP.dance](PRODUCT_DANCE.ru.md) · [ASRP.fashion](PRODUCT_FASHION.ru.md) · [Body Food System](PRODUCT_BODY_FOOD.ru.md)
 
 **Вернуться к двери:** [Искусство, приборы, вещи](sections/ART_AND_GOODS.ru.md)
 
 <a href="sections/ART_AND_GOODS.ru.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/gate-art-mobile.ru.svg"><img src="assets/sections/gate-art.ru.svg" width="100%" alt="Искусство, приборы, вещи"></picture></a>
 
-**Все десять дверей:** [Компания](sections/COMPANY.ru.md) · [Исследования и патенты](sections/RESEARCH.ru.md) · [Медиа](sections/MEDIA_AND_JOURNAL.ru.md) · [Школа](sections/SCHOOL.ru.md) · [Экономика сознания](sections/GMS_AND_GFS.ru.md) · [Искусство, приборы, вещи](sections/ART_AND_GOODS.ru.md) · [Как мы зарабатываем](sections/HOW_ASRP_EARNS.ru.md) · [Партнёрам и меценатам](sections/PARTNERS_AND_PATRONS.ru.md) · [Технологии и ИИ](sections/TECHNOLOGY_AND_AI.ru.md) · [Память и хабы](sections/REPOSITORIES.ru.md)
+**Все десять дверей:** [Об ASRP](sections/COMPANY.ru.md) · [Исследования и патенты](sections/RESEARCH.ru.md) · [Медиа](sections/MEDIA_AND_JOURNAL.ru.md) · [Школа](sections/SCHOOL.ru.md) · [Экономика сознания](sections/GMS_AND_GFS.ru.md) · [Искусство, приборы, вещи](sections/ART_AND_GOODS.ru.md) · [Как мы зарабатываем](sections/HOW_ASRP_EARNS.ru.md) · [Партнёрам и меценатам](sections/PARTNERS_AND_PATRONS.ru.md) · [Технологии и ИИ](sections/TECHNOLOGY_AND_AI.ru.md) · [Память и хабы](sections/REPOSITORIES.ru.md)
 
 [Главная страница](../README.ru.md) · [Все страницы](README.ru.md)
 

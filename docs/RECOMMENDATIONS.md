@@ -144,21 +144,21 @@ and the review corps approved the list. The measurements behind every number liv
 
 ## Where next
 
-You have seen what the agents advise. The next page describes how it is all put together and kept up to date. **[For maintainers →](MAINTAINERS.md)**
+You have seen what the agents advise. Next: the founder's task from which the money scheme was drawn. **[Founder's specification →](MONEY_ENGINE_TZ.md)**
 
-<a href="MAINTAINERS.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/go-maintainers-mobile.en.svg"><img src="assets/sections/go-maintainers.en.svg" width="100%" alt="For maintainers"></picture></a>
+<a href="MONEY_ENGINE_TZ.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/go-money-engine-tz-mobile.en.svg"><img src="assets/sections/go-money-engine-tz.en.svg" width="100%" alt="Founder&#x27;s specification"></picture></a>
 
 **More behind this door**
 
-<a href="WHERE_THINGS_ARE.md"><img src="assets/sections/mini-where-things-are.en.svg" width="148" alt="Every public repository"></a> <a href="../graph/README.md"><img src="assets/sections/mini-graph-readme.en.svg" width="148" alt="Interactive graph"></a> <a href="MEMORY_FACTS.md"><img src="assets/sections/mini-memory-facts.en.svg" width="148" alt="Figures and their sources"></a> <a href="OLD_README_LINKS.md"><img src="assets/sections/mini-old-readme-links.en.svg" width="148" alt="Old links"></a> <img src="assets/sections/here-recommendations.en.svg" width="148" alt="Repository review (you are here)"> <a href="MAINTAINERS.md"><img src="assets/sections/mini-maintainers.en.svg" width="148" alt="For maintainers"></a> <a href="KNOWLEDGE_LAYER.md"><img src="assets/sections/mini-knowledge-layer.en.svg" width="148" alt="Open knowledge for AI"></a>
+<a href="WHERE_THINGS_ARE.md"><img src="assets/sections/mini-where-things-are.en.svg" width="148" alt="Every public repository"></a> <a href="../graph/README.md"><img src="assets/sections/mini-graph-readme.en.svg" width="148" alt="Interactive graph"></a> <a href="MEMORY_FACTS.md"><img src="assets/sections/mini-memory-facts.en.svg" width="148" alt="Figures and their sources"></a> <a href="OLD_README_LINKS.md"><img src="assets/sections/mini-old-readme-links.en.svg" width="148" alt="Old links"></a> <img src="assets/sections/here-recommendations.en.svg" width="148" alt="Repository review (you are here)"> <a href="MONEY_ENGINE_TZ.md"><img src="assets/sections/mini-money-engine-tz.en.svg" width="148" alt="Founder&#x27;s specification"></a> <a href="MAINTAINERS.md"><img src="assets/sections/mini-maintainers.en.svg" width="148" alt="For maintainers"></a> <a href="KNOWLEDGE_LAYER.md"><img src="assets/sections/mini-knowledge-layer.en.svg" width="148" alt="Open knowledge for AI"></a>
 
-[Every public repository](WHERE_THINGS_ARE.md) · [Interactive graph](../graph/README.md) · [Figures and their sources](MEMORY_FACTS.md) · [Old links](OLD_README_LINKS.md) · **Repository review** · [For maintainers](MAINTAINERS.md) · [Open knowledge for AI](KNOWLEDGE_LAYER.md)
+[Every public repository](WHERE_THINGS_ARE.md) · [Interactive graph](../graph/README.md) · [Figures and their sources](MEMORY_FACTS.md) · [Old links](OLD_README_LINKS.md) · **Repository review** · [Founder's specification](MONEY_ENGINE_TZ.md) · [For maintainers](MAINTAINERS.md) · [Open knowledge for AI](KNOWLEDGE_LAYER.md)
 
 **Back to the door:** [Memory and hubs](sections/REPOSITORIES.md)
 
 <a href="sections/REPOSITORIES.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/gate-repos-mobile.en.svg"><img src="assets/sections/gate-repos.en.svg" width="100%" alt="Memory and hubs"></picture></a>
 
-**All ten doors:** [Company](sections/COMPANY.md) · [Research and patents](sections/RESEARCH.md) · [Media](sections/MEDIA_AND_JOURNAL.md) · [School](sections/SCHOOL.md) · [Consciousness economy](sections/GMS_AND_GFS.md) · [Art, devices, objects](sections/ART_AND_GOODS.md) · [How ASRP earns](sections/HOW_ASRP_EARNS.md) · [For partners and patrons](sections/PARTNERS_AND_PATRONS.md) · [Technology and AI](sections/TECHNOLOGY_AND_AI.md) · [Memory and hubs](sections/REPOSITORIES.md)
+**All ten doors:** [About ASRP](sections/COMPANY.md) · [Research and patents](sections/RESEARCH.md) · [Media](sections/MEDIA_AND_JOURNAL.md) · [School](sections/SCHOOL.md) · [Consciousness economy](sections/GMS_AND_GFS.md) · [Art, devices, objects](sections/ART_AND_GOODS.md) · [How ASRP earns](sections/HOW_ASRP_EARNS.md) · [For partners and patrons](sections/PARTNERS_AND_PATRONS.md) · [Technology and AI](sections/TECHNOLOGY_AND_AI.md) · [Memory and hubs](sections/REPOSITORIES.md)
 
 [Main page](../README.md) · [All pages](README.md)
 

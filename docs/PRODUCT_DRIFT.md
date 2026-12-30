@@ -87,21 +87,19 @@ These works describe methods. They do not show that a team performs better.
 
 ## Where next
 
-You have seen how a team is meant to learn one rhythm. Next: how a movement itself can be written down. **[ASRP.dance →](PRODUCT_DANCE.md)**
+You have read every page behind this door. Next: the objects that grow out of such ideas. **[Art, devices, objects →](sections/ART_AND_GOODS.md)**
 
-<a href="PRODUCT_DANCE.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/go-product-dance-mobile.en.svg"><img src="assets/sections/go-product-dance.en.svg" width="100%" alt="ASRP.dance"></picture></a>
+<a href="sections/ART_AND_GOODS.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/gate-art-mobile.en.svg"><img src="assets/sections/gate-art.en.svg" width="100%" alt="Art, devices, objects"></picture></a>
 
 **More behind this door**
 
-<a href="PRODUCT_GMS.md"><img src="assets/sections/mini-product-gms.en.svg" width="148" alt="GMS"></a> <a href="PRODUCT_GFS.md"><img src="assets/sections/mini-product-gfs.en.svg" width="148" alt="GFS"></a> <a href="PRODUCT_EXCHANGE.md"><img src="assets/sections/mini-product-exchange.en.svg" width="148" alt="ASRP.exchange"></a> <a href="PRODUCT_KAPUSTA.md"><img src="assets/sections/mini-product-kapusta.en.svg" width="148" alt="Kapusta"></a> <img src="assets/sections/here-product-drift.en.svg" width="148" alt="ASRP.drift (you are here)"> <a href="PRODUCT_DANCE.md"><img src="assets/sections/mini-product-dance.en.svg" width="148" alt="ASRP.dance"></a> <a href="PRODUCT_BODY_FOOD.md"><img src="assets/sections/mini-product-body-food.en.svg" width="148" alt="Body Food System"></a>
+<a href="PRODUCT_GMS.md"><img src="assets/sections/mini-product-gms.en.svg" width="148" alt="GMS"></a> <a href="PRODUCT_GFS.md"><img src="assets/sections/mini-product-gfs.en.svg" width="148" alt="GFS"></a> <a href="PRODUCT_EXCHANGE.md"><img src="assets/sections/mini-product-exchange.en.svg" width="148" alt="ASRP.exchange"></a> <a href="PRODUCT_KAPUSTA.md"><img src="assets/sections/mini-product-kapusta.en.svg" width="148" alt="Kapusta"></a> <img src="assets/sections/here-product-drift.en.svg" width="148" alt="ASRP.drift (you are here)">
 
-[GMS](PRODUCT_GMS.md) · [GFS](PRODUCT_GFS.md) · [ASRP.exchange](PRODUCT_EXCHANGE.md) · [Kapusta](PRODUCT_KAPUSTA.md) · **ASRP.drift** · [ASRP.dance](PRODUCT_DANCE.md) · [Body Food System](PRODUCT_BODY_FOOD.md)
+[GMS](PRODUCT_GMS.md) · [GFS](PRODUCT_GFS.md) · [ASRP.exchange](PRODUCT_EXCHANGE.md) · [Kapusta](PRODUCT_KAPUSTA.md) · **ASRP.drift**
 
 **Back to the door:** [Consciousness economy](sections/GMS_AND_GFS.md)
 
-<a href="sections/GMS_AND_GFS.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/gate-gms-mobile.en.svg"><img src="assets/sections/gate-gms.en.svg" width="100%" alt="Consciousness economy"></picture></a>
-
-**All ten doors:** [Company](sections/COMPANY.md) · [Research and patents](sections/RESEARCH.md) · [Media](sections/MEDIA_AND_JOURNAL.md) · [School](sections/SCHOOL.md) · [Consciousness economy](sections/GMS_AND_GFS.md) · [Art, devices, objects](sections/ART_AND_GOODS.md) · [How ASRP earns](sections/HOW_ASRP_EARNS.md) · [For partners and patrons](sections/PARTNERS_AND_PATRONS.md) · [Technology and AI](sections/TECHNOLOGY_AND_AI.md) · [Memory and hubs](sections/REPOSITORIES.md)
+**All ten doors:** [About ASRP](sections/COMPANY.md) · [Research and patents](sections/RESEARCH.md) · [Media](sections/MEDIA_AND_JOURNAL.md) · [School](sections/SCHOOL.md) · [Consciousness economy](sections/GMS_AND_GFS.md) · [Art, devices, objects](sections/ART_AND_GOODS.md) · [How ASRP earns](sections/HOW_ASRP_EARNS.md) · [For partners and patrons](sections/PARTNERS_AND_PATRONS.md) · [Technology and AI](sections/TECHNOLOGY_AND_AI.md) · [Memory and hubs](sections/REPOSITORIES.md)
 
 [Main page](../README.md) · [All pages](README.md)
 

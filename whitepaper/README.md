@@ -216,7 +216,7 @@ You have seen what is published. Next: one of the boldest hypotheses. **[Hyperbo
 
 <a href="../docs/sections/RESEARCH.md"><picture><source media="(max-width: 600px)" srcset="../docs/assets/sections/gate-research-mobile.en.svg"><img src="../docs/assets/sections/gate-research.en.svg" width="100%" alt="Research and patents"></picture></a>
 
-**All ten doors:** [Company](../docs/sections/COMPANY.md) · [Research and patents](../docs/sections/RESEARCH.md) · [Media](../docs/sections/MEDIA_AND_JOURNAL.md) · [School](../docs/sections/SCHOOL.md) · [Consciousness economy](../docs/sections/GMS_AND_GFS.md) · [Art, devices, objects](../docs/sections/ART_AND_GOODS.md) · [How ASRP earns](../docs/sections/HOW_ASRP_EARNS.md) · [For partners and patrons](../docs/sections/PARTNERS_AND_PATRONS.md) · [Technology and AI](../docs/sections/TECHNOLOGY_AND_AI.md) · [Memory and hubs](../docs/sections/REPOSITORIES.md)
+**All ten doors:** [About ASRP](../docs/sections/COMPANY.md) · [Research and patents](../docs/sections/RESEARCH.md) · [Media](../docs/sections/MEDIA_AND_JOURNAL.md) · [School](../docs/sections/SCHOOL.md) · [Consciousness economy](../docs/sections/GMS_AND_GFS.md) · [Art, devices, objects](../docs/sections/ART_AND_GOODS.md) · [How ASRP earns](../docs/sections/HOW_ASRP_EARNS.md) · [For partners and patrons](../docs/sections/PARTNERS_AND_PATRONS.md) · [Technology and AI](../docs/sections/TECHNOLOGY_AND_AI.md) · [Memory and hubs](../docs/sections/REPOSITORIES.md)
 
 [Main page](../README.md) · [All pages](../docs/README.md)
 

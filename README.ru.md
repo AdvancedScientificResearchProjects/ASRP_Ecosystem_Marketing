@@ -35,7 +35,7 @@
 
 ## Что внутри
 
-<a href="docs/sections/COMPANY.ru.md"><img src="docs/assets/cards/company.ru.svg" width="376" alt="Компания"></a>
+<a href="docs/sections/COMPANY.ru.md"><img src="docs/assets/cards/company.ru.svg" width="376" alt="Об ASRP"></a>
 <a href="docs/sections/RESEARCH.ru.md"><img src="docs/assets/cards/research.ru.svg" width="376" alt="Исследования и патенты"></a>
 <a href="docs/sections/MEDIA_AND_JOURNAL.ru.md"><img src="docs/assets/cards/media.ru.svg" width="376" alt="Медиа"></a>
 <a href="docs/sections/SCHOOL.ru.md"><img src="docs/assets/cards/school.ru.svg" width="376" alt="Школа"></a>

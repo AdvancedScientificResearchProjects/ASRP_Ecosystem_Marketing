@@ -216,7 +216,7 @@ PDF не хранятся в этом репозитории<!-- /claim:wp-pdfs-
 
 <a href="../docs/sections/RESEARCH.ru.md"><picture><source media="(max-width: 600px)" srcset="../docs/assets/sections/gate-research-mobile.ru.svg"><img src="../docs/assets/sections/gate-research.ru.svg" width="100%" alt="Исследования и патенты"></picture></a>
 
-**Все десять дверей:** [Компания](../docs/sections/COMPANY.ru.md) · [Исследования и патенты](../docs/sections/RESEARCH.ru.md) · [Медиа](../docs/sections/MEDIA_AND_JOURNAL.ru.md) · [Школа](../docs/sections/SCHOOL.ru.md) · [Экономика сознания](../docs/sections/GMS_AND_GFS.ru.md) · [Искусство, приборы, вещи](../docs/sections/ART_AND_GOODS.ru.md) · [Как мы зарабатываем](../docs/sections/HOW_ASRP_EARNS.ru.md) · [Партнёрам и меценатам](../docs/sections/PARTNERS_AND_PATRONS.ru.md) · [Технологии и ИИ](../docs/sections/TECHNOLOGY_AND_AI.ru.md) · [Память и хабы](../docs/sections/REPOSITORIES.ru.md)
+**Все десять дверей:** [Об ASRP](../docs/sections/COMPANY.ru.md) · [Исследования и патенты](../docs/sections/RESEARCH.ru.md) · [Медиа](../docs/sections/MEDIA_AND_JOURNAL.ru.md) · [Школа](../docs/sections/SCHOOL.ru.md) · [Экономика сознания](../docs/sections/GMS_AND_GFS.ru.md) · [Искусство, приборы, вещи](../docs/sections/ART_AND_GOODS.ru.md) · [Как мы зарабатываем](../docs/sections/HOW_ASRP_EARNS.ru.md) · [Партнёрам и меценатам](../docs/sections/PARTNERS_AND_PATRONS.ru.md) · [Технологии и ИИ](../docs/sections/TECHNOLOGY_AND_AI.ru.md) · [Память и хабы](../docs/sections/REPOSITORIES.ru.md)
 
 [Главная страница](../README.ru.md) · [Все страницы](../docs/README.ru.md)
 

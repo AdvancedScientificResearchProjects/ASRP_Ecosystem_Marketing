@@ -42,9 +42,7 @@ ASRP's founder described eight circles that money can follow: the crystal, the j
 **[What already works together](../CHAINS.md)**<br>
 Seven chains where one thing really led to another. You can see which steps are recorded and which link is missing.<br clear="left">
 
-<a href="../MONEY_ENGINE_TZ.md"><img align="left" width="84" src="../assets/sections/tile-engine.svg" alt="The money engine: the founder&#x27;s design"></a>
-**[The money engine: the founder's design](../MONEY_ENGINE_TZ.md)**<br>
-Denis Banchenko's specification of 1 December 2026. An [interactive model](https://advancedscientificresearchprojects.github.io/ASRP_Ecosystem_Marketing/) was made from it: open it and follow the money yourself.<br clear="left">
+The diagrams of this section were drawn from [Denis Banchenko's specification of 1 December 2026](../MONEY_ENGINE_TZ.md). An [interactive model](https://advancedscientificresearchprojects.github.io/ASRP_Ecosystem_Marketing/) was made from it too: open it and follow the money yourself.
 
 ## The five phases of the plan
 
@@ -70,9 +68,9 @@ You have seen where the money comes from. Next: how to join in. **[For partners 
 
 **All ten doors**
 
-<a href="COMPANY.md"><img src="../assets/sections/mini-company.en.svg" width="148" alt="Company"></a> <a href="RESEARCH.md"><img src="../assets/sections/mini-research.en.svg" width="148" alt="Research and patents"></a> <a href="MEDIA_AND_JOURNAL.md"><img src="../assets/sections/mini-media.en.svg" width="148" alt="Media"></a> <a href="SCHOOL.md"><img src="../assets/sections/mini-school.en.svg" width="148" alt="School"></a> <a href="GMS_AND_GFS.md"><img src="../assets/sections/mini-gms.en.svg" width="148" alt="Consciousness economy"></a> <a href="ART_AND_GOODS.md"><img src="../assets/sections/mini-art.en.svg" width="148" alt="Art, devices, objects"></a> <img src="../assets/sections/here-earn.en.svg" width="148" alt="How ASRP earns (you are here)"> <a href="PARTNERS_AND_PATRONS.md"><img src="../assets/sections/mini-partners.en.svg" width="148" alt="For partners and patrons"></a> <a href="TECHNOLOGY_AND_AI.md"><img src="../assets/sections/mini-tech.en.svg" width="148" alt="Technology and AI"></a> <a href="REPOSITORIES.md"><img src="../assets/sections/mini-repos.en.svg" width="148" alt="Memory and hubs"></a>
+<a href="COMPANY.md"><img src="../assets/sections/mini-company.en.svg" width="148" alt="About ASRP"></a> <a href="RESEARCH.md"><img src="../assets/sections/mini-research.en.svg" width="148" alt="Research and patents"></a> <a href="MEDIA_AND_JOURNAL.md"><img src="../assets/sections/mini-media.en.svg" width="148" alt="Media"></a> <a href="SCHOOL.md"><img src="../assets/sections/mini-school.en.svg" width="148" alt="School"></a> <a href="GMS_AND_GFS.md"><img src="../assets/sections/mini-gms.en.svg" width="148" alt="Consciousness economy"></a> <a href="ART_AND_GOODS.md"><img src="../assets/sections/mini-art.en.svg" width="148" alt="Art, devices, objects"></a> <img src="../assets/sections/here-earn.en.svg" width="148" alt="How ASRP earns (you are here)"> <a href="PARTNERS_AND_PATRONS.md"><img src="../assets/sections/mini-partners.en.svg" width="148" alt="For partners and patrons"></a> <a href="TECHNOLOGY_AND_AI.md"><img src="../assets/sections/mini-tech.en.svg" width="148" alt="Technology and AI"></a> <a href="REPOSITORIES.md"><img src="../assets/sections/mini-repos.en.svg" width="148" alt="Memory and hubs"></a>
 
-[Company](COMPANY.md) · [Research and patents](RESEARCH.md) · [Media](MEDIA_AND_JOURNAL.md) · [School](SCHOOL.md) · [Consciousness economy](GMS_AND_GFS.md) · [Art, devices, objects](ART_AND_GOODS.md) · **How ASRP earns** · [For partners and patrons](PARTNERS_AND_PATRONS.md) · [Technology and AI](TECHNOLOGY_AND_AI.md) · [Memory and hubs](REPOSITORIES.md)
+[About ASRP](COMPANY.md) · [Research and patents](RESEARCH.md) · [Media](MEDIA_AND_JOURNAL.md) · [School](SCHOOL.md) · [Consciousness economy](GMS_AND_GFS.md) · [Art, devices, objects](ART_AND_GOODS.md) · **How ASRP earns** · [For partners and patrons](PARTNERS_AND_PATRONS.md) · [Technology and AI](TECHNOLOGY_AND_AI.md) · [Memory and hubs](REPOSITORIES.md)
 
 [Main page](../../README.md) · [All pages](../README.md)
 

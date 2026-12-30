@@ -160,19 +160,19 @@ AION — внутренняя система управления ASRP, иера
 
 ## Куда дальше
 
-Это последняя страница за десятью дверями. С первой двери можно начать знакомство с людьми и историей компании. **[Компания →](sections/COMPANY.ru.md)**
+Это последняя страница за десятью дверями. С первой двери можно начать знакомство с людьми и историей компании. **[Об ASRP →](sections/COMPANY.ru.md)**
 
-<a href="sections/COMPANY.ru.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/gate-company-mobile.ru.svg"><img src="assets/sections/gate-company.ru.svg" width="100%" alt="Компания"></picture></a>
+<a href="sections/COMPANY.ru.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/gate-company-mobile.ru.svg"><img src="assets/sections/gate-company.ru.svg" width="100%" alt="Об ASRP"></picture></a>
 
 **Ещё за этой дверью**
 
-<a href="WHERE_THINGS_ARE.ru.md"><img src="assets/sections/mini-where-things-are.ru.svg" width="148" alt="Все открытые репозитории"></a> <a href="../graph/README.ru.md"><img src="assets/sections/mini-graph-readme.ru.svg" width="148" alt="Интерактивный граф"></a> <a href="MEMORY_FACTS.ru.md"><img src="assets/sections/mini-memory-facts.ru.svg" width="148" alt="Цифры и их источники"></a> <a href="OLD_README_LINKS.ru.md"><img src="assets/sections/mini-old-readme-links.ru.svg" width="148" alt="Старые ссылки"></a> <a href="RECOMMENDATIONS.ru.md"><img src="assets/sections/mini-recommendations.ru.svg" width="148" alt="Проверка репозиториев"></a> <a href="MAINTAINERS.ru.md"><img src="assets/sections/mini-maintainers.ru.svg" width="148" alt="Для сопровождающих"></a> <img src="assets/sections/here-knowledge-layer.ru.svg" width="148" alt="Открытые знания для ИИ (вы здесь)">
+<a href="WHERE_THINGS_ARE.ru.md"><img src="assets/sections/mini-where-things-are.ru.svg" width="148" alt="Все открытые репозитории"></a> <a href="../graph/README.ru.md"><img src="assets/sections/mini-graph-readme.ru.svg" width="148" alt="Интерактивный граф"></a> <a href="MEMORY_FACTS.ru.md"><img src="assets/sections/mini-memory-facts.ru.svg" width="148" alt="Цифры и их источники"></a> <a href="OLD_README_LINKS.ru.md"><img src="assets/sections/mini-old-readme-links.ru.svg" width="148" alt="Старые ссылки"></a> <a href="RECOMMENDATIONS.ru.md"><img src="assets/sections/mini-recommendations.ru.svg" width="148" alt="Проверка репозиториев"></a> <a href="MONEY_ENGINE_TZ.ru.md"><img src="assets/sections/mini-money-engine-tz.ru.svg" width="148" alt="Техзадание основателя"></a> <a href="MAINTAINERS.ru.md"><img src="assets/sections/mini-maintainers.ru.svg" width="148" alt="Для сопровождающих"></a> <img src="assets/sections/here-knowledge-layer.ru.svg" width="148" alt="Открытые знания для ИИ (вы здесь)">
 
-[Все открытые репозитории](WHERE_THINGS_ARE.ru.md) · [Интерактивный граф](../graph/README.ru.md) · [Цифры и их источники](MEMORY_FACTS.ru.md) · [Старые ссылки](OLD_README_LINKS.ru.md) · [Проверка репозиториев](RECOMMENDATIONS.ru.md) · [Для сопровождающих](MAINTAINERS.ru.md) · **Открытые знания для ИИ**
+[Все открытые репозитории](WHERE_THINGS_ARE.ru.md) · [Интерактивный граф](../graph/README.ru.md) · [Цифры и их источники](MEMORY_FACTS.ru.md) · [Старые ссылки](OLD_README_LINKS.ru.md) · [Проверка репозиториев](RECOMMENDATIONS.ru.md) · [Техзадание основателя](MONEY_ENGINE_TZ.ru.md) · [Для сопровождающих](MAINTAINERS.ru.md) · **Открытые знания для ИИ**
 
 **Вернуться к двери:** [Память и хабы](sections/REPOSITORIES.ru.md)
 
-**Все десять дверей:** [Компания](sections/COMPANY.ru.md) · [Исследования и патенты](sections/RESEARCH.ru.md) · [Медиа](sections/MEDIA_AND_JOURNAL.ru.md) · [Школа](sections/SCHOOL.ru.md) · [Экономика сознания](sections/GMS_AND_GFS.ru.md) · [Искусство, приборы, вещи](sections/ART_AND_GOODS.ru.md) · [Как мы зарабатываем](sections/HOW_ASRP_EARNS.ru.md) · [Партнёрам и меценатам](sections/PARTNERS_AND_PATRONS.ru.md) · [Технологии и ИИ](sections/TECHNOLOGY_AND_AI.ru.md) · [Память и хабы](sections/REPOSITORIES.ru.md)
+**Все десять дверей:** [Об ASRP](sections/COMPANY.ru.md) · [Исследования и патенты](sections/RESEARCH.ru.md) · [Медиа](sections/MEDIA_AND_JOURNAL.ru.md) · [Школа](sections/SCHOOL.ru.md) · [Экономика сознания](sections/GMS_AND_GFS.ru.md) · [Искусство, приборы, вещи](sections/ART_AND_GOODS.ru.md) · [Как мы зарабатываем](sections/HOW_ASRP_EARNS.ru.md) · [Партнёрам и меценатам](sections/PARTNERS_AND_PATRONS.ru.md) · [Технологии и ИИ](sections/TECHNOLOGY_AND_AI.ru.md) · [Память и хабы](sections/REPOSITORIES.ru.md)
 
 [Главная страница](../README.ru.md) · [Все страницы](README.ru.md)
 

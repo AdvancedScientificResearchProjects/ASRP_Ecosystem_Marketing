@@ -1,6 +1,6 @@
 **English | [Русский](AT_A_GLANCE.ru.md)**
 
-[ASRP ecosystem](../README.md) → [Company](sections/COMPANY.md) → **At a glance and proof points**
+[ASRP ecosystem](../README.md) → [About ASRP](sections/COMPANY.md) → **At a glance and proof points**
 
 # ASRP Ecosystem — At a glance and proof points
 
@@ -157,11 +157,11 @@ You have seen what backs the words. Next: how much of it is already built. **[Wh
 
 [ASRP in five minutes](ASRP_IN_FIVE_MINUTES.md) · **Facts and proof** · [What is built today](STATUS_TODAY.md) · [How projects connect](HOW_PROJECTS_CONNECT.md) · [Ecosystem in detail](ECOSYSTEM.md) · [Roadmap](ROADMAP.md) · [Team](TEAM.md) · [Legal entities](LEGAL_ENTITIES.md) · [Q2 2026](HISTORY_2026Q2.md)
 
-**Back to the door:** [Company](sections/COMPANY.md)
+**Back to the door:** [About ASRP](sections/COMPANY.md)
 
-<a href="sections/COMPANY.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/gate-company-mobile.en.svg"><img src="assets/sections/gate-company.en.svg" width="100%" alt="Company"></picture></a>
+<a href="sections/COMPANY.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/gate-company-mobile.en.svg"><img src="assets/sections/gate-company.en.svg" width="100%" alt="About ASRP"></picture></a>
 
-**All ten doors:** [Company](sections/COMPANY.md) · [Research and patents](sections/RESEARCH.md) · [Media](sections/MEDIA_AND_JOURNAL.md) · [School](sections/SCHOOL.md) · [Consciousness economy](sections/GMS_AND_GFS.md) · [Art, devices, objects](sections/ART_AND_GOODS.md) · [How ASRP earns](sections/HOW_ASRP_EARNS.md) · [For partners and patrons](sections/PARTNERS_AND_PATRONS.md) · [Technology and AI](sections/TECHNOLOGY_AND_AI.md) · [Memory and hubs](sections/REPOSITORIES.md)
+**All ten doors:** [About ASRP](sections/COMPANY.md) · [Research and patents](sections/RESEARCH.md) · [Media](sections/MEDIA_AND_JOURNAL.md) · [School](sections/SCHOOL.md) · [Consciousness economy](sections/GMS_AND_GFS.md) · [Art, devices, objects](sections/ART_AND_GOODS.md) · [How ASRP earns](sections/HOW_ASRP_EARNS.md) · [For partners and patrons](sections/PARTNERS_AND_PATRONS.md) · [Technology and AI](sections/TECHNOLOGY_AND_AI.md) · [Memory and hubs](sections/REPOSITORIES.md)
 
 [Main page](../README.md) · [All pages](README.md)
 

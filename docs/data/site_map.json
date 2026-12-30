@@ -21,12 +21,12 @@
    "id": "company",
    "file": "docs/sections/COMPANY",
    "icon": "team",
-   "en": "Company",
-   "ru": "Компания",
-   "line_en": "ASRP in five minutes, people, legal entities, what is built, the plan of work",
-   "line_ru": "ASRP за пять минут, люди, юридические лица, что построено, план работ",
-   "intro_en": "Who stands behind ASRP and what is planned next. ASRP is an early-stage private research group.",
-   "intro_ru": "Кто стоит за ASRP и что дальше по плану. ASRP — частная исследовательская группа на ранней стадии.",
+   "en": "About ASRP",
+   "ru": "Об ASRP",
+   "line_en": "ASRP in five minutes, every project on one map, people, legal entities, the plan of work",
+   "line_ru": "ASRP за пять минут, все проекты на одной карте, люди, юридические лица, план работ",
+   "intro_en": "What ASRP is as a whole, who stands behind it and what is planned next. ASRP is an early-stage private research group.",
+   "intro_ru": "Что такое ASRP целиком, кто за ней стоит и что дальше по плану. ASRP — частная исследовательская группа на ранней стадии.",
    "card": [
     "docs/TEAM",
     "docs/LEGAL_ENTITIES",
@@ -571,24 +571,6 @@
      "desc_ru": "будущая платформа, которая помогает команде научиться действовать слаженно, и узел сигналов GMS",
      "short_en": "ASRP.drift",
      "short_ru": "ASRP.drift"
-    },
-    {
-     "page": "docs/PRODUCT_DANCE",
-     "en": "ASRP.dance",
-     "ru": "ASRP.dance",
-     "desc_en": "a planned project about complex and ritual movement: how to record, check and teach it under its author's name",
-     "desc_ru": "будущий проект о сложных и ритуальных движениях: как их записать, проверить и преподавать под именем автора",
-     "short_en": "ASRP.dance",
-     "short_ru": "ASRP.dance"
-    },
-    {
-     "page": "docs/PRODUCT_BODY_FOOD",
-     "en": "Body Food System",
-     "ru": "Body Food System",
-     "desc_en": "an idea for personal nutrition: today a US copyright registration and a name in two courses, no product yet",
-     "desc_ru": "идея персонального питания: сегодня это авторское право, зарегистрированное в США, и имя в названиях двух курсов, продукта пока нет",
-     "short_en": "Body Food System",
-     "short_ru": "Body Food System"
     }
    ]
   },
@@ -636,15 +618,6 @@
    "legacy_ru": [],
    "pages": [
     {
-     "page": "docs/WHAT_ASRP_SELLS",
-     "en": "Everything ASRP sells",
-     "ru": "Всё, что продаёт ASRP",
-     "desc_en": "the complete list, one row per item: price, stage today, date and the page about it; what is on sale now comes first",
-     "desc_ru": "полный список, по строке на позицию: цена, стадия сегодня, дата и страница о ней; сначала то, что в продаже уже сейчас",
-     "short_en": "Everything on sale and in the plans",
-     "short_ru": "Всё, что в продаже и в планах"
-    },
-    {
      "page": "docs/PRODUCT_ART",
      "en": "ASRP.art",
      "ru": "ASRP.art",
@@ -681,6 +654,15 @@
      "short_ru": "Inspira-X"
     },
     {
+     "page": "docs/PRODUCT_DANCE",
+     "en": "ASRP.dance",
+     "ru": "ASRP.dance",
+     "desc_en": "a planned project about complex and ritual movement: how to record, check and teach it under its author's name",
+     "desc_ru": "будущий проект о сложных и ритуальных движениях: как их записать, проверить и преподавать под именем автора",
+     "short_en": "ASRP.dance",
+     "short_ru": "ASRP.dance"
+    },
+    {
      "page": "docs/PRODUCT_FASHION",
      "en": "ASRP.fashion",
      "ru": "ASRP.fashion",
@@ -688,6 +670,15 @@
      "desc_ru": "будущий проект одежды: живые ткани, выращенные из растений, бактерий и грибов",
      "short_en": "ASRP.fashion",
      "short_ru": "ASRP.fashion"
+    },
+    {
+     "page": "docs/PRODUCT_BODY_FOOD",
+     "en": "Body Food System",
+     "ru": "Body Food System",
+     "desc_en": "an idea for personal nutrition: today a US copyright registration and a name in two courses, no product yet",
+     "desc_ru": "идея персонального питания: сегодня это авторское право, зарегистрированное в США, и имя в названиях двух курсов, продукта пока нет",
+     "short_en": "Body Food System",
+     "short_ru": "Body Food System"
     }
    ]
   },
@@ -750,6 +741,15 @@
      "short_ru": "Способы зарабатывать"
     },
     {
+     "page": "docs/WHAT_ASRP_SELLS",
+     "en": "Everything ASRP sells",
+     "ru": "Всё, что продаёт ASRP",
+     "desc_en": "the complete list, one row per item: price, stage today, date and the page about it; what is on sale now comes first",
+     "desc_ru": "полный список, по строке на позицию: цена, стадия сегодня, дата и страница о ней; сначала то, что в продаже уже сейчас",
+     "short_en": "Everything on sale and in the plans",
+     "short_ru": "Всё, что в продаже и в планах"
+    },
+    {
      "page": "docs/PRODUCT_LINES",
      "en": "From a course to a product and a role",
      "ru": "От курса до товара и роли",
@@ -784,15 +784,6 @@
      "desc_ru": "реверс-инжиниринг UAP, плазма крови и гиперболический биомед, агроисследование, прогнозирование GFS",
      "short_en": "Money from research",
      "short_ru": "Деньги от исследований"
-    },
-    {
-     "page": "docs/MONEY_ENGINE_TZ",
-     "en": "The founder's specification of the money engine",
-     "ru": "Техническое задание основателя: генератор денег",
-     "desc_en": "the specification of 1 December 2026 with the eight contours; the [interactive money engine](https://advancedscientificresearchprojects.github.io/ASRP_Ecosystem_Marketing/) is an evidence-linked WebGL graph: school, consent, neurodata, publications, media, products, graduates, UAP, temporal engineering, grants, contracts and separate financial statuses",
-     "desc_ru": "техническое задание от 1 декабря 2026 года с восемью контурами; [интерактивный генератор денег](https://advancedscientificresearchprojects.github.io/ASRP_Ecosystem_Marketing/) — доказательный WebGL-граф: школа, согласия, нейроданные, публикации, медиа, продукты, выпускники, UAP, темпоральная инженерия, гранты, контракты и отдельные финансовые статусы",
-     "short_en": "Founder's specification",
-     "short_ru": "Техзадание основателя"
     }
    ],
    "block": "contours"
@@ -1114,6 +1105,15 @@
      "desc_ru": "находки по каждому репо, правки и их влияние на оценку (17 репо, приоритеты)",
      "short_en": "Repository review",
      "short_ru": "Проверка репозиториев"
+    },
+    {
+     "page": "docs/MONEY_ENGINE_TZ",
+     "en": "The founder's specification of the money engine",
+     "ru": "Техническое задание основателя: генератор денег",
+     "desc_en": "the specification of 1 December 2026 with the eight contours; the [interactive money engine](https://advancedscientificresearchprojects.github.io/ASRP_Ecosystem_Marketing/) is an evidence-linked WebGL graph: school, consent, neurodata, publications, media, products, graduates, UAP, temporal engineering, grants, contracts and separate financial statuses",
+     "desc_ru": "техническое задание от 1 декабря 2026 года с восемью контурами; [интерактивный генератор денег](https://advancedscientificresearchprojects.github.io/ASRP_Ecosystem_Marketing/) — доказательный WebGL-граф: школа, согласия, нейроданные, публикации, медиа, продукты, выпускники, UAP, темпоральная инженерия, гранты, контракты и отдельные финансовые статусы",
+     "short_en": "Founder's specification",
+     "short_ru": "Техзадание основателя"
     },
     {
      "page": "docs/MAINTAINERS",

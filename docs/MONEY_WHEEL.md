@@ -280,21 +280,21 @@ Both estimates are indicative and internal: they are not an appraisal, and neith
 
 ## Where next
 
-You have seen where money comes from. Next: the eight circles it is meant to travel. **[Eight contours →](PRODUCT_LINES.md)**
+You have seen where money comes from. Next: the full list of what is sold. **[Everything on sale and in the plans →](WHAT_ASRP_SELLS.md)**
 
-<a href="PRODUCT_LINES.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/go-product-lines-mobile.en.svg"><img src="assets/sections/go-product-lines.en.svg" width="100%" alt="Eight contours"></picture></a>
+<a href="WHAT_ASRP_SELLS.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/go-what-asrp-sells-mobile.en.svg"><img src="assets/sections/go-what-asrp-sells.en.svg" width="100%" alt="Everything on sale and in the plans"></picture></a>
 
 **More behind this door**
 
-<img src="assets/sections/here-money-wheel.en.svg" width="148" alt="Ways to earn (you are here)"> <a href="PRODUCT_LINES.md"><img src="assets/sections/mini-product-lines.en.svg" width="148" alt="Eight contours"></a> <a href="CHAINS.md"><img src="assets/sections/mini-chains.en.svg" width="148" alt="What already works together"></a> <a href="PATHS_TO_MONEY_PRODUCTS.md"><img src="assets/sections/mini-paths-to-money-products.en.svg" width="148" alt="Money from products"></a> <a href="PATHS_TO_MONEY_RESEARCH.md"><img src="assets/sections/mini-paths-to-money-research.en.svg" width="148" alt="Money from research"></a> <a href="MONEY_ENGINE_TZ.md"><img src="assets/sections/mini-money-engine-tz.en.svg" width="148" alt="Founder&#x27;s specification"></a>
+<img src="assets/sections/here-money-wheel.en.svg" width="148" alt="Ways to earn (you are here)"> <a href="WHAT_ASRP_SELLS.md"><img src="assets/sections/mini-what-asrp-sells.en.svg" width="148" alt="Everything on sale and in the plans"></a> <a href="PRODUCT_LINES.md"><img src="assets/sections/mini-product-lines.en.svg" width="148" alt="Eight contours"></a> <a href="CHAINS.md"><img src="assets/sections/mini-chains.en.svg" width="148" alt="What already works together"></a> <a href="PATHS_TO_MONEY_PRODUCTS.md"><img src="assets/sections/mini-paths-to-money-products.en.svg" width="148" alt="Money from products"></a> <a href="PATHS_TO_MONEY_RESEARCH.md"><img src="assets/sections/mini-paths-to-money-research.en.svg" width="148" alt="Money from research"></a>
 
-**Ways to earn** · [Eight contours](PRODUCT_LINES.md) · [What already works together](CHAINS.md) · [Money from products](PATHS_TO_MONEY_PRODUCTS.md) · [Money from research](PATHS_TO_MONEY_RESEARCH.md) · [Founder's specification](MONEY_ENGINE_TZ.md)
+**Ways to earn** · [Everything on sale and in the plans](WHAT_ASRP_SELLS.md) · [Eight contours](PRODUCT_LINES.md) · [What already works together](CHAINS.md) · [Money from products](PATHS_TO_MONEY_PRODUCTS.md) · [Money from research](PATHS_TO_MONEY_RESEARCH.md)
 
 **Back to the door:** [How ASRP earns](sections/HOW_ASRP_EARNS.md)
 
 <a href="sections/HOW_ASRP_EARNS.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/gate-earn-mobile.en.svg"><img src="assets/sections/gate-earn.en.svg" width="100%" alt="How ASRP earns"></picture></a>
 
-**All ten doors:** [Company](sections/COMPANY.md) · [Research and patents](sections/RESEARCH.md) · [Media](sections/MEDIA_AND_JOURNAL.md) · [School](sections/SCHOOL.md) · [Consciousness economy](sections/GMS_AND_GFS.md) · [Art, devices, objects](sections/ART_AND_GOODS.md) · [How ASRP earns](sections/HOW_ASRP_EARNS.md) · [For partners and patrons](sections/PARTNERS_AND_PATRONS.md) · [Technology and AI](sections/TECHNOLOGY_AND_AI.md) · [Memory and hubs](sections/REPOSITORIES.md)
+**All ten doors:** [About ASRP](sections/COMPANY.md) · [Research and patents](sections/RESEARCH.md) · [Media](sections/MEDIA_AND_JOURNAL.md) · [School](sections/SCHOOL.md) · [Consciousness economy](sections/GMS_AND_GFS.md) · [Art, devices, objects](sections/ART_AND_GOODS.md) · [How ASRP earns](sections/HOW_ASRP_EARNS.md) · [For partners and patrons](sections/PARTNERS_AND_PATRONS.md) · [Technology and AI](sections/TECHNOLOGY_AND_AI.md) · [Memory and hubs](sections/REPOSITORIES.md)
 
 [Main page](../README.md) · [All pages](README.md)
 

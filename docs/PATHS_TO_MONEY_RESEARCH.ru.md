@@ -194,21 +194,19 @@
 
 ## Куда дальше
 
-Вы увидели пути исследований. Дальше: с какого чертежа всё началось. **[Техзадание основателя →](MONEY_ENGINE_TZ.ru.md)**
+Вы увидели пути исследований. Дальше: как присоединиться к этой работе. **[Партнёрам и меценатам →](sections/PARTNERS_AND_PATRONS.ru.md)**
 
-<a href="MONEY_ENGINE_TZ.ru.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/go-money-engine-tz-mobile.ru.svg"><img src="assets/sections/go-money-engine-tz.ru.svg" width="100%" alt="Техзадание основателя"></picture></a>
+<a href="sections/PARTNERS_AND_PATRONS.ru.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/gate-partners-mobile.ru.svg"><img src="assets/sections/gate-partners.ru.svg" width="100%" alt="Партнёрам и меценатам"></picture></a>
 
 **Ещё за этой дверью**
 
-<a href="MONEY_WHEEL.ru.md"><img src="assets/sections/mini-money-wheel.ru.svg" width="148" alt="Способы зарабатывать"></a> <a href="PRODUCT_LINES.ru.md"><img src="assets/sections/mini-product-lines.ru.svg" width="148" alt="Восемь контуров"></a> <a href="CHAINS.ru.md"><img src="assets/sections/mini-chains.ru.svg" width="148" alt="Что уже работает вместе"></a> <a href="PATHS_TO_MONEY_PRODUCTS.ru.md"><img src="assets/sections/mini-paths-to-money-products.ru.svg" width="148" alt="Деньги от продуктов"></a> <img src="assets/sections/here-paths-to-money-research.ru.svg" width="148" alt="Деньги от исследований (вы здесь)"> <a href="MONEY_ENGINE_TZ.ru.md"><img src="assets/sections/mini-money-engine-tz.ru.svg" width="148" alt="Техзадание основателя"></a>
+<a href="MONEY_WHEEL.ru.md"><img src="assets/sections/mini-money-wheel.ru.svg" width="148" alt="Способы зарабатывать"></a> <a href="WHAT_ASRP_SELLS.ru.md"><img src="assets/sections/mini-what-asrp-sells.ru.svg" width="148" alt="Всё, что в продаже и в планах"></a> <a href="PRODUCT_LINES.ru.md"><img src="assets/sections/mini-product-lines.ru.svg" width="148" alt="Восемь контуров"></a> <a href="CHAINS.ru.md"><img src="assets/sections/mini-chains.ru.svg" width="148" alt="Что уже работает вместе"></a> <a href="PATHS_TO_MONEY_PRODUCTS.ru.md"><img src="assets/sections/mini-paths-to-money-products.ru.svg" width="148" alt="Деньги от продуктов"></a> <img src="assets/sections/here-paths-to-money-research.ru.svg" width="148" alt="Деньги от исследований (вы здесь)">
 
-[Способы зарабатывать](MONEY_WHEEL.ru.md) · [Восемь контуров](PRODUCT_LINES.ru.md) · [Что уже работает вместе](CHAINS.ru.md) · [Деньги от продуктов](PATHS_TO_MONEY_PRODUCTS.ru.md) · **Деньги от исследований** · [Техзадание основателя](MONEY_ENGINE_TZ.ru.md)
+[Способы зарабатывать](MONEY_WHEEL.ru.md) · [Всё, что в продаже и в планах](WHAT_ASRP_SELLS.ru.md) · [Восемь контуров](PRODUCT_LINES.ru.md) · [Что уже работает вместе](CHAINS.ru.md) · [Деньги от продуктов](PATHS_TO_MONEY_PRODUCTS.ru.md) · **Деньги от исследований**
 
 **Вернуться к двери:** [Как мы зарабатываем](sections/HOW_ASRP_EARNS.ru.md)
 
-<a href="sections/HOW_ASRP_EARNS.ru.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/gate-earn-mobile.ru.svg"><img src="assets/sections/gate-earn.ru.svg" width="100%" alt="Как мы зарабатываем"></picture></a>
-
-**Все десять дверей:** [Компания](sections/COMPANY.ru.md) · [Исследования и патенты](sections/RESEARCH.ru.md) · [Медиа](sections/MEDIA_AND_JOURNAL.ru.md) · [Школа](sections/SCHOOL.ru.md) · [Экономика сознания](sections/GMS_AND_GFS.ru.md) · [Искусство, приборы, вещи](sections/ART_AND_GOODS.ru.md) · [Как мы зарабатываем](sections/HOW_ASRP_EARNS.ru.md) · [Партнёрам и меценатам](sections/PARTNERS_AND_PATRONS.ru.md) · [Технологии и ИИ](sections/TECHNOLOGY_AND_AI.ru.md) · [Память и хабы](sections/REPOSITORIES.ru.md)
+**Все десять дверей:** [Об ASRP](sections/COMPANY.ru.md) · [Исследования и патенты](sections/RESEARCH.ru.md) · [Медиа](sections/MEDIA_AND_JOURNAL.ru.md) · [Школа](sections/SCHOOL.ru.md) · [Экономика сознания](sections/GMS_AND_GFS.ru.md) · [Искусство, приборы, вещи](sections/ART_AND_GOODS.ru.md) · [Как мы зарабатываем](sections/HOW_ASRP_EARNS.ru.md) · [Партнёрам и меценатам](sections/PARTNERS_AND_PATRONS.ru.md) · [Технологии и ИИ](sections/TECHNOLOGY_AND_AI.ru.md) · [Память и хабы](sections/REPOSITORIES.ru.md)
 
 [Главная страница](../README.ru.md) · [Все страницы](README.ru.md)
 

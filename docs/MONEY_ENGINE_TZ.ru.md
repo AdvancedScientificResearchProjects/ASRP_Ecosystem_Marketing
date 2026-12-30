@@ -1,6 +1,6 @@
 **[English](MONEY_ENGINE_TZ.md) | Русский**
 
-[Экосистема ASRP](../README.ru.md) → [Как мы зарабатываем](sections/HOW_ASRP_EARNS.ru.md) → **ТЗ: Схема генерации денег экосистемы ASRP**
+[Экосистема ASRP](../README.ru.md) → [Память и хабы](sections/REPOSITORIES.ru.md) → **ТЗ: Схема генерации денег экосистемы ASRP**
 
 # ТЗ: Схема генерации денег экосистемы ASRP
 
@@ -342,19 +342,21 @@ ASRP.media / YouTube / TikTok
 
 ## Куда дальше
 
-Вы увидели замысел основателя. Дальше: как к нему присоединиться. **[Партнёрам и меценатам →](sections/PARTNERS_AND_PATRONS.ru.md)**
+Вы увидели задание основателя. Как всё это собирается и обновляется, описано на следующей странице. **[Для сопровождающих →](MAINTAINERS.ru.md)**
 
-<a href="sections/PARTNERS_AND_PATRONS.ru.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/gate-partners-mobile.ru.svg"><img src="assets/sections/gate-partners.ru.svg" width="100%" alt="Партнёрам и меценатам"></picture></a>
+<a href="MAINTAINERS.ru.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/go-maintainers-mobile.ru.svg"><img src="assets/sections/go-maintainers.ru.svg" width="100%" alt="Для сопровождающих"></picture></a>
 
 **Ещё за этой дверью**
 
-<a href="MONEY_WHEEL.ru.md"><img src="assets/sections/mini-money-wheel.ru.svg" width="148" alt="Способы зарабатывать"></a> <a href="PRODUCT_LINES.ru.md"><img src="assets/sections/mini-product-lines.ru.svg" width="148" alt="Восемь контуров"></a> <a href="CHAINS.ru.md"><img src="assets/sections/mini-chains.ru.svg" width="148" alt="Что уже работает вместе"></a> <a href="PATHS_TO_MONEY_PRODUCTS.ru.md"><img src="assets/sections/mini-paths-to-money-products.ru.svg" width="148" alt="Деньги от продуктов"></a> <a href="PATHS_TO_MONEY_RESEARCH.ru.md"><img src="assets/sections/mini-paths-to-money-research.ru.svg" width="148" alt="Деньги от исследований"></a> <img src="assets/sections/here-money-engine-tz.ru.svg" width="148" alt="Техзадание основателя (вы здесь)">
+<a href="WHERE_THINGS_ARE.ru.md"><img src="assets/sections/mini-where-things-are.ru.svg" width="148" alt="Все открытые репозитории"></a> <a href="../graph/README.ru.md"><img src="assets/sections/mini-graph-readme.ru.svg" width="148" alt="Интерактивный граф"></a> <a href="MEMORY_FACTS.ru.md"><img src="assets/sections/mini-memory-facts.ru.svg" width="148" alt="Цифры и их источники"></a> <a href="OLD_README_LINKS.ru.md"><img src="assets/sections/mini-old-readme-links.ru.svg" width="148" alt="Старые ссылки"></a> <a href="RECOMMENDATIONS.ru.md"><img src="assets/sections/mini-recommendations.ru.svg" width="148" alt="Проверка репозиториев"></a> <img src="assets/sections/here-money-engine-tz.ru.svg" width="148" alt="Техзадание основателя (вы здесь)"> <a href="MAINTAINERS.ru.md"><img src="assets/sections/mini-maintainers.ru.svg" width="148" alt="Для сопровождающих"></a> <a href="KNOWLEDGE_LAYER.ru.md"><img src="assets/sections/mini-knowledge-layer.ru.svg" width="148" alt="Открытые знания для ИИ"></a>
 
-[Способы зарабатывать](MONEY_WHEEL.ru.md) · [Восемь контуров](PRODUCT_LINES.ru.md) · [Что уже работает вместе](CHAINS.ru.md) · [Деньги от продуктов](PATHS_TO_MONEY_PRODUCTS.ru.md) · [Деньги от исследований](PATHS_TO_MONEY_RESEARCH.ru.md) · **Техзадание основателя**
+[Все открытые репозитории](WHERE_THINGS_ARE.ru.md) · [Интерактивный граф](../graph/README.ru.md) · [Цифры и их источники](MEMORY_FACTS.ru.md) · [Старые ссылки](OLD_README_LINKS.ru.md) · [Проверка репозиториев](RECOMMENDATIONS.ru.md) · **Техзадание основателя** · [Для сопровождающих](MAINTAINERS.ru.md) · [Открытые знания для ИИ](KNOWLEDGE_LAYER.ru.md)
 
-**Вернуться к двери:** [Как мы зарабатываем](sections/HOW_ASRP_EARNS.ru.md)
+**Вернуться к двери:** [Память и хабы](sections/REPOSITORIES.ru.md)
 
-**Все десять дверей:** [Компания](sections/COMPANY.ru.md) · [Исследования и патенты](sections/RESEARCH.ru.md) · [Медиа](sections/MEDIA_AND_JOURNAL.ru.md) · [Школа](sections/SCHOOL.ru.md) · [Экономика сознания](sections/GMS_AND_GFS.ru.md) · [Искусство, приборы, вещи](sections/ART_AND_GOODS.ru.md) · [Как мы зарабатываем](sections/HOW_ASRP_EARNS.ru.md) · [Партнёрам и меценатам](sections/PARTNERS_AND_PATRONS.ru.md) · [Технологии и ИИ](sections/TECHNOLOGY_AND_AI.ru.md) · [Память и хабы](sections/REPOSITORIES.ru.md)
+<a href="sections/REPOSITORIES.ru.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/gate-repos-mobile.ru.svg"><img src="assets/sections/gate-repos.ru.svg" width="100%" alt="Память и хабы"></picture></a>
+
+**Все десять дверей:** [Об ASRP](sections/COMPANY.ru.md) · [Исследования и патенты](sections/RESEARCH.ru.md) · [Медиа](sections/MEDIA_AND_JOURNAL.ru.md) · [Школа](sections/SCHOOL.ru.md) · [Экономика сознания](sections/GMS_AND_GFS.ru.md) · [Искусство, приборы, вещи](sections/ART_AND_GOODS.ru.md) · [Как мы зарабатываем](sections/HOW_ASRP_EARNS.ru.md) · [Партнёрам и меценатам](sections/PARTNERS_AND_PATRONS.ru.md) · [Технологии и ИИ](sections/TECHNOLOGY_AND_AI.ru.md) · [Память и хабы](sections/REPOSITORIES.ru.md)
 
 [Главная страница](../README.ru.md) · [Все страницы](README.ru.md)
 

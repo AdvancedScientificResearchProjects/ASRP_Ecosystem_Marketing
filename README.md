@@ -38,7 +38,7 @@ As AI and robotics progressively displace mid-skill labour (accounting, law, tra
 
 ## What is inside
 
-<a href="docs/sections/COMPANY.md"><img src="docs/assets/cards/company.en.svg" width="376" alt="The company"></a>
+<a href="docs/sections/COMPANY.md"><img src="docs/assets/cards/company.en.svg" width="376" alt="About ASRP"></a>
 <a href="docs/sections/RESEARCH.md"><img src="docs/assets/cards/research.en.svg" width="376" alt="Research and patents"></a>
 <a href="docs/sections/MEDIA_AND_JOURNAL.md"><img src="docs/assets/cards/media.en.svg" width="376" alt="Media"></a>
 <a href="docs/sections/SCHOOL.md"><img src="docs/assets/cards/school.en.svg" width="376" alt="The school"></a>

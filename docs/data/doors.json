@@ -2328,7 +2328,7 @@
     "icon": "drift",
     "scene": "boat",
     "stage": "plan",
-    "next": "PRODUCT_DANCE",
+    "next": "door:art",
     "ru": {
      "head": [
       "Можно ли измерить",
@@ -2336,7 +2336,7 @@
      ],
      "sub": "ASRP.drift, она же PlayOne",
      "desc": "Лодка с четырьмя гребцами, над ней — четыре волны одного ритма. Платформа задумана, чтобы команды учились действовать слаженно.",
-     "reason": "Вы узнали, как команда должна учиться общему ритму. Дальше: как можно записать само движение."
+     "reason": "Вы прошли все страницы этой двери. Дальше: вещи, которые вырастают из таких идей."
     },
     "en": {
      "head": [
@@ -2345,7 +2345,7 @@
      ],
      "sub": "ASRP.drift, also called PlayOne",
      "desc": "A boat with four rowers and four waves of one rhythm above it. The platform is meant to help teams learn to act in step.",
-     "reason": "You have seen how a team is meant to learn one rhythm. Next: how a movement itself can be written down."
+     "reason": "You have read every page behind this door. Next: the objects that grow out of such ideas."
     },
     "facts": [
      {
@@ -2405,281 +2405,9 @@
       ]
      }
     ]
-   },
-   "PRODUCT_DANCE": {
-    "icon": "dance",
-    "scene": "spin",
-    "stage": "plan",
-    "next": "PRODUCT_BODY_FOOD",
-    "ru": {
-     "head": [
-      "Меняет ли сложное",
-      "движение сигналы мозга?"
-     ],
-     "sub": "ASRP.dance: проект в планах",
-     "desc": "Слева человек стоит в привычной позе, справа делает сложное непривычное движение. У обоих датчики на голове и на ноге, под каждым место для записи, а между записями вопрос: будет ли разница? Датчики и линии пунктирные и условные, потому что такого опыта ещё не было.",
-     "reason": "Вы узнали, как можно записать движение. Дальше: что в этой экономике связано с едой."
-    },
-    "en": {
-     "head": [
-      "Does complex movement",
-      "change brain signals?"
-     ],
-     "sub": "ASRP.dance: a planned project",
-     "desc": "On the left a person stands in a familiar pose; on the right, another makes a complex, unfamiliar movement. Both have sensors on the head and on the leg, with a place for a record below, and between the records is a question: will there be a difference? The sensors and lines are dotted and only illustrative, because no such experiment has been done yet.",
-     "reason": "You have seen how a movement can be written down. Next: where food comes into this economy."
-    },
-    "facts": [
-     {
-      "icon": "star",
-      "stage": null,
-      "ru": [
-       "Три традиции",
-       "толтеки, Гурджиев, дервиши",
-       "пасах толтеков, движениях Гурджиева, танцах дервишей"
-      ],
-      "en": [
-       "Three traditions",
-       "Toltec, Gurdjieff, dervish",
-       "Toltec passes, Gurdjieff movements, dervish dances"
-      ]
-     },
-     {
-      "icon": "person",
-      "stage": "plan",
-      "ru": [
-       "Танцоры",
-       "запись под своим именем",
-       "чтобы движение было записано с их именем"
-      ],
-      "en": [
-       "Dancers",
-       "a record in their name",
-       "who want their movement recorded with their name on it"
-      ]
-     },
-     {
-      "icon": "key",
-      "stage": "plan",
-      "ru": [
-       "Студии",
-       "лицензия на протокол",
-       "получить лицензию на проверенный протокол"
-      ],
-      "en": [
-       "Studios",
-       "a licence for a protocol",
-       "could license a checked protocol"
-      ]
-     }
-    ],
-    "strip": {
-     "ru": "Четыре шага, все в планах",
-     "en": "Four steps, all planned",
-     "items": [
-      [
-       "pencil",
-       "plan",
-       [
-        "1. Запись",
-        "человек и движение"
-       ],
-       [
-        "1. Record",
-        "a person, a movement"
-       ]
-      ],
-      [
-       "wave",
-       "plan",
-       [
-        "2. Повтор",
-        "танцоры и датчики"
-       ],
-       [
-        "2. Repeat",
-        "dancers and sensors"
-       ]
-      ],
-      [
-       "cap",
-       "plan",
-       [
-        "3. Сертификат",
-        "выдаёт школа"
-       ],
-       [
-        "3. Certificate",
-        "from the school"
-       ]
-      ],
-      [
-       "key",
-       "plan",
-       [
-        "4. Лицензия",
-        "даёт автор"
-       ],
-       [
-        "4. Licence",
-        "from the author"
-       ]
-      ]
-     ]
-    }
-   },
-   "PRODUCT_BODY_FOOD": {
-    "icon": "bfs",
-    "scene": "plate",
-    "stage": "plan",
-    "next": "door:art",
-    "ru": {
-     "head": [
-      "Еда, подобранная",
-      "под одного человека."
-     ],
-     "sub": "Идея персонального питания",
-     "desc": "Меню, состав блюда и карточка с данными человека соединены пунктиром с одной тарелкой. По замыслу блюдо выбирали бы, глядя на всё это сразу. Пунктир означает, что это пока идея: ни меню, ни приложения ещё нет.",
-     "reason": "Вы прошли все страницы этой двери. Дальше: вещи, которые вырастают из таких идей."
-    },
-    "en": {
-     "head": [
-      "Food chosen",
-      "for one person."
-     ],
-     "sub": "An idea for personal nutrition",
-     "desc": "A menu, the make-up of a dish and a card with one person's data are joined by dotted lines to a single plate. The idea is to choose a dish by looking at all of them together. The dotted lines mean that this is still an idea: there is no menu and no app yet.",
-     "reason": "You have read every page behind this door. Next: the objects that grow out of such ideas."
-    },
-    "facts": [
-     {
-      "icon": "seal",
-      "stage": null,
-      "ru": [
-       "Авторское право",
-       "США, 2018 год",
-       "зарегистрированное в 2018 году"
-      ],
-      "en": [
-       "US copyright",
-       "registered in 2018",
-       "registered in 2018"
-      ]
-     },
-     {
-      "icon": "cap",
-      "stage": null,
-      "ru": [
-       "Два курса",
-       "с этим именем",
-       "Имя стоит в названиях двух работающих курсов"
-      ],
-      "en": [
-       "Two courses",
-       "carry the name",
-       "The name stands in the titles of two running courses"
-      ]
-     },
-     {
-      "icon": "person",
-      "stage": "plan",
-      "ru": [
-       "Личный план",
-       "по генетическим данным",
-       "выбирать еду помогали бы генетические данные человека"
-      ],
-      "en": [
-       "A personal plan",
-       "from genetic data",
-       "a person's genetic data would help to choose their food"
-      ]
-     }
-    ]
    }
   },
   "art": {
-   "WHAT_ASRP_SELLS": {
-    "icon": "~cart",
-    "scene": "receipt",
-    "stage": null,
-    "next": "PRODUCT_ART",
-    "ru": {
-     "head": [
-      "Весь каталог ASRP",
-      "в одном списке."
-     ],
-     "sub": "У каждой строки своя стадия",
-     "desc": "Длинный чек. На нём курсы, разработка, искусство, вещи и книги, а цвет точки показывает стадию каждой строки.",
-     "reason": "Вы увидели весь список. Дальше: площадка, где у картины есть паспорт."
-    },
-    "en": {
-     "head": [
-      "The whole ASRP",
-      "catalogue in one list."
-     ],
-     "sub": "Every line shows its stage",
-     "desc": "A long receipt. It lists courses, engineering, art, goods and books, and the colour of the dot shows the stage of each line.",
-     "reason": "You have seen the whole list. Next: the marketplace where a painting has a passport."
-    },
-    "facts": [
-     {
-      "icon": "cap",
-      "stage": "works",
-      "ru": [
-       "14 курсов",
-       "от 1 480 долларов",
-       "14 курсов, от 1 480 до 9 990 долларов"
-      ],
-      "en": [
-       "14 courses",
-       "from USD 1,480",
-       "14 courses, USD 1,480 to 9,990"
-      ]
-     },
-     {
-      "icon": "rings",
-      "stage": "works",
-      "ru": [
-       "Обучение команды",
-       "от трёх человек",
-       "Обучение команды от трёх человек"
-      ],
-      "en": [
-       "Team courses",
-       "for three or more",
-       "Courses for a team of three or more"
-      ]
-     },
-     {
-      "icon": "wrench",
-      "stage": "works",
-      "ru": [
-       "Разработка",
-       "по договору",
-       "Разработка по договору"
-      ],
-      "en": [
-       "Engineering",
-       "by contract",
-       "Engineering by contract"
-      ]
-     },
-     {
-      "icon": "medal",
-      "stage": "dev",
-      "ru": [
-       "3 500 долларов",
-       "номерной кристалл",
-       "3 500 долларов, номерной предмет искусства"
-      ],
-      "en": [
-       "USD 3,500",
-       "a numbered crystal",
-       "USD 3,500"
-      ]
-     }
-    ]
-   },
    "PRODUCT_ART": {
     "icon": "art",
     "scene": "gallery",
@@ -3008,7 +2736,7 @@
     "icon": "inspira",
     "scene": "belts",
     "stage": "dev",
-    "next": "PRODUCT_FASHION",
+    "next": "PRODUCT_DANCE",
     "ru": {
      "head": [
       "Увидеть, как дышишь",
@@ -3016,7 +2744,7 @@
      ],
      "sub": "Два пояса: грудь и живот на одном экране",
      "desc": "Манекен с двумя поясами и датчиком. На экране рядом три линии: одна от сердца, две от дыхания.",
-     "reason": "Вы увидели прибор для дыхания. Дальше: одежда, которую ASRP хочет вырастить."
+     "reason": "Вы увидели прибор для дыхания. Дальше: как можно записать само движение."
     },
     "en": {
      "head": [
@@ -3025,7 +2753,7 @@
      ],
      "sub": "Two belts: chest and belly on one screen",
      "desc": "A mannequin with two belts and a sensor. The screen beside it shows three lines: one from the heart and two from the breathing.",
-     "reason": "You have seen a breathing device. Next: clothing that ASRP wants to grow."
+     "reason": "You have seen a breathing device. Next: how a movement itself can be written down."
     },
     "facts": [
      {
@@ -3086,11 +2814,133 @@
      }
     ]
    },
+   "PRODUCT_DANCE": {
+    "icon": "dance",
+    "scene": "spin",
+    "stage": "plan",
+    "next": "PRODUCT_FASHION",
+    "ru": {
+     "head": [
+      "Меняет ли сложное",
+      "движение сигналы мозга?"
+     ],
+     "sub": "ASRP.dance: проект в планах",
+     "desc": "Слева человек стоит в привычной позе, справа делает сложное непривычное движение. У обоих датчики на голове и на ноге, под каждым место для записи, а между записями вопрос: будет ли разница? Датчики и линии пунктирные и условные, потому что такого опыта ещё не было.",
+     "reason": "Вы узнали, как можно записать движение. Дальше: одежда, которую ASRP хочет вырастить."
+    },
+    "en": {
+     "head": [
+      "Does complex movement",
+      "change brain signals?"
+     ],
+     "sub": "ASRP.dance: a planned project",
+     "desc": "On the left a person stands in a familiar pose; on the right, another makes a complex, unfamiliar movement. Both have sensors on the head and on the leg, with a place for a record below, and between the records is a question: will there be a difference? The sensors and lines are dotted and only illustrative, because no such experiment has been done yet.",
+     "reason": "You have seen how a movement can be written down. Next: clothing that ASRP wants to grow."
+    },
+    "facts": [
+     {
+      "icon": "star",
+      "stage": null,
+      "ru": [
+       "Три традиции",
+       "толтеки, Гурджиев, дервиши",
+       "пасах толтеков, движениях Гурджиева, танцах дервишей"
+      ],
+      "en": [
+       "Three traditions",
+       "Toltec, Gurdjieff, dervish",
+       "Toltec passes, Gurdjieff movements, dervish dances"
+      ]
+     },
+     {
+      "icon": "person",
+      "stage": "plan",
+      "ru": [
+       "Танцоры",
+       "запись под своим именем",
+       "чтобы движение было записано с их именем"
+      ],
+      "en": [
+       "Dancers",
+       "a record in their name",
+       "who want their movement recorded with their name on it"
+      ]
+     },
+     {
+      "icon": "key",
+      "stage": "plan",
+      "ru": [
+       "Студии",
+       "лицензия на протокол",
+       "получить лицензию на проверенный протокол"
+      ],
+      "en": [
+       "Studios",
+       "a licence for a protocol",
+       "could license a checked protocol"
+      ]
+     }
+    ],
+    "strip": {
+     "ru": "Четыре шага, все в планах",
+     "en": "Four steps, all planned",
+     "items": [
+      [
+       "pencil",
+       "plan",
+       [
+        "1. Запись",
+        "человек и движение"
+       ],
+       [
+        "1. Record",
+        "a person, a movement"
+       ]
+      ],
+      [
+       "wave",
+       "plan",
+       [
+        "2. Повтор",
+        "танцоры и датчики"
+       ],
+       [
+        "2. Repeat",
+        "dancers and sensors"
+       ]
+      ],
+      [
+       "cap",
+       "plan",
+       [
+        "3. Сертификат",
+        "выдаёт школа"
+       ],
+       [
+        "3. Certificate",
+        "from the school"
+       ]
+      ],
+      [
+       "key",
+       "plan",
+       [
+        "4. Лицензия",
+        "даёт автор"
+       ],
+       [
+        "4. Licence",
+        "from the author"
+       ]
+      ]
+     ]
+    }
+   },
    "PRODUCT_FASHION": {
     "icon": "fashion",
     "scene": "sprout",
     "stage": "plan",
-    "next": "door:earn",
+    "next": "PRODUCT_BODY_FOOD",
     "ru": {
      "head": [
       "Одежда, которую",
@@ -3098,7 +2948,7 @@
      ],
      "sub": "Из растений, бактерий и грибов",
      "desc": "Футболка растёт из цветочного горшка. Рядом грибы и бактерии: из них и из растений ASRP хочет получать ткань.",
-     "reason": "Вы увидели все вещи за этой дверью. Дальше: как они и всё остальное приносят деньги."
+     "reason": "Вы увидели одежду. Дальше: идея питания, подобранного под одного человека."
     },
     "en": {
      "head": [
@@ -3107,7 +2957,7 @@
      ],
      "sub": "From plants, bacteria and fungi",
      "desc": "A T-shirt grows from a flowerpot. Mushrooms and bacteria are beside it: ASRP wants to make fabric from them and from plants.",
-     "reason": "You have seen everything behind this door. Next: how these things and the rest bring in money."
+     "reason": "You have seen the clothing. Next: the idea of food chosen for one person."
     },
     "facts": [
      {
@@ -3167,6 +3017,74 @@
       ]
      }
     ]
+   },
+   "PRODUCT_BODY_FOOD": {
+    "icon": "bfs",
+    "scene": "plate",
+    "stage": "plan",
+    "next": "door:earn",
+    "ru": {
+     "head": [
+      "Еда, подобранная",
+      "под одного человека."
+     ],
+     "sub": "Идея персонального питания",
+     "desc": "Меню, состав блюда и карточка с данными человека соединены пунктиром с одной тарелкой. По замыслу блюдо выбирали бы, глядя на всё это сразу. Пунктир означает, что это пока идея: ни меню, ни приложения ещё нет.",
+     "reason": "Вы увидели все вещи за этой дверью. Дальше: как они и всё остальное приносят деньги."
+    },
+    "en": {
+     "head": [
+      "Food chosen",
+      "for one person."
+     ],
+     "sub": "An idea for personal nutrition",
+     "desc": "A menu, the make-up of a dish and a card with one person's data are joined by dotted lines to a single plate. The idea is to choose a dish by looking at all of them together. The dotted lines mean that this is still an idea: there is no menu and no app yet.",
+     "reason": "You have seen everything behind this door. Next: how these things and the rest bring in money."
+    },
+    "facts": [
+     {
+      "icon": "seal",
+      "stage": null,
+      "ru": [
+       "Авторское право",
+       "США, 2018 год",
+       "зарегистрированное в 2018 году"
+      ],
+      "en": [
+       "US copyright",
+       "registered in 2018",
+       "registered in 2018"
+      ]
+     },
+     {
+      "icon": "cap",
+      "stage": null,
+      "ru": [
+       "Два курса",
+       "с этим именем",
+       "Имя стоит в названиях двух работающих курсов"
+      ],
+      "en": [
+       "Two courses",
+       "carry the name",
+       "The name stands in the titles of two running courses"
+      ]
+     },
+     {
+      "icon": "person",
+      "stage": "plan",
+      "ru": [
+       "Личный план",
+       "по генетическим данным",
+       "выбирать еду помогали бы генетические данные человека"
+      ],
+      "en": [
+       "A personal plan",
+       "from genetic data",
+       "a person's genetic data would help to choose their food"
+      ]
+     }
+    ]
    }
   },
   "earn": {
@@ -3174,7 +3092,7 @@
     "icon": "~wheel",
     "scene": "taps",
     "stage": null,
-    "next": "PRODUCT_LINES",
+    "next": "WHAT_ASRP_SELLS",
     "ru": {
      "head": [
       "38 позиций,",
@@ -3182,7 +3100,7 @@
      ],
      "sub": "Два вида уже открыты",
      "desc": "Четыре крана над бочкой: четыре вида сделки. Из двух уже капает: это курсы школы и заказы на разработку. Продажа чужих работ и платный доступ пока закрыты.",
-     "reason": "Вы увидели, откуда приходят деньги. Дальше: восемь кругов, по которым они должны ходить."
+     "reason": "Вы увидели, откуда приходят деньги. Дальше: полный список того, что продаётся."
     },
     "en": {
      "head": [
@@ -3191,7 +3109,7 @@
      ],
      "sub": "Two kinds are already open",
      "desc": "Four taps above a barrel: four kinds of deal. Two are running: school courses and engineering orders. Sales of other authors' work and paid access are still closed.",
-     "reason": "You have seen where money comes from. Next: the eight circles it is meant to travel."
+     "reason": "You have seen where money comes from. Next: the full list of what is sold."
     },
     "facts": [
      {
@@ -3248,6 +3166,88 @@
        "Pay for access",
        "this comes later",
        "later, pay for access"
+      ]
+     }
+    ]
+   },
+   "WHAT_ASRP_SELLS": {
+    "icon": "~cart",
+    "scene": "receipt",
+    "stage": null,
+    "next": "PRODUCT_LINES",
+    "ru": {
+     "head": [
+      "Весь каталог ASRP",
+      "в одном списке."
+     ],
+     "sub": "У каждой строки своя стадия",
+     "desc": "Длинный чек. На нём курсы, разработка, искусство, вещи и книги, а цвет точки показывает стадию каждой строки.",
+     "reason": "Вы увидели весь список. Дальше: восемь кругов, по которым должны ходить деньги."
+    },
+    "en": {
+     "head": [
+      "The whole ASRP",
+      "catalogue in one list."
+     ],
+     "sub": "Every line shows its stage",
+     "desc": "A long receipt. It lists courses, engineering, art, goods and books, and the colour of the dot shows the stage of each line.",
+     "reason": "You have seen the whole list. Next: the eight circles money is meant to travel."
+    },
+    "facts": [
+     {
+      "icon": "cap",
+      "stage": "works",
+      "ru": [
+       "14 курсов",
+       "от 1 480 долларов",
+       "14 курсов, от 1 480 до 9 990 долларов"
+      ],
+      "en": [
+       "14 courses",
+       "from USD 1,480",
+       "14 courses, USD 1,480 to 9,990"
+      ]
+     },
+     {
+      "icon": "rings",
+      "stage": "works",
+      "ru": [
+       "Обучение команды",
+       "от трёх человек",
+       "Обучение команды от трёх человек"
+      ],
+      "en": [
+       "Team courses",
+       "for three or more",
+       "Courses for a team of three or more"
+      ]
+     },
+     {
+      "icon": "wrench",
+      "stage": "works",
+      "ru": [
+       "Разработка",
+       "по договору",
+       "Разработка по договору"
+      ],
+      "en": [
+       "Engineering",
+       "by contract",
+       "Engineering by contract"
+      ]
+     },
+     {
+      "icon": "medal",
+      "stage": "dev",
+      "ru": [
+       "3 500 долларов",
+       "номерной кристалл",
+       "3 500 долларов, номерной предмет искусства"
+      ],
+      "en": [
+       "USD 3,500",
+       "a numbered crystal",
+       "USD 3,500"
       ]
      }
     ]
@@ -3502,7 +3502,7 @@
     "icon": "~flask",
     "scene": "rails",
     "stage": null,
-    "next": "MONEY_ENGINE_TZ",
+    "next": "door:partners",
     "ru": {
      "head": [
       "Четыре пути",
@@ -3510,7 +3510,7 @@
      ],
      "sub": "От исследования к заказчику",
      "desc": "Станция-лаборатория, от неё расходятся четыре пути: UAP, плазма крови, сельское хозяйство и прогнозы. Вагончик только отправился.",
-     "reason": "Вы увидели пути исследований. Дальше: с какого чертежа всё началось."
+     "reason": "Вы увидели пути исследований. Дальше: как присоединиться к этой работе."
     },
     "en": {
      "head": [
@@ -3519,7 +3519,7 @@
      ],
      "sub": "From a study to a client",
      "desc": "A laboratory station with four tracks leading out of it: UAP, blood plasma, agriculture and forecasts. The carriage has only just set off.",
-     "reason": "You have seen the paths of the research. Next: the drawing it all started from."
+     "reason": "You have seen the paths of the research. Next: how to join this work."
     },
     "facts": [
      {
@@ -3576,74 +3576,6 @@
        "GFS forecasts",
        "in the making",
        "in development"
-      ]
-     }
-    ]
-   },
-   "MONEY_ENGINE_TZ": {
-    "icon": "~pencil",
-    "scene": "blueprint",
-    "stage": null,
-    "next": "door:partners",
-    "ru": {
-     "head": [
-      "Задание основателя:",
-      "восемь контуров денег."
-     ],
-     "sub": "Техзадание от 1 декабря 2026",
-     "desc": "Синий чертёж с циркулем и карандашом. На нём восемь пронумерованных кругов, а в центре знак монеты.",
-     "reason": "Вы увидели замысел основателя. Дальше: как к нему присоединиться."
-    },
-    "en": {
-     "head": [
-      "The founder's brief:",
-      "eight money circuits."
-     ],
-     "sub": "Task of 1 December 2026",
-     "desc": "A blueprint with a pair of compasses and a pencil. It shows eight numbered circles with a coin sign in the middle.",
-     "reason": "You have seen the founder's design. Next: how to join in."
-    },
-    "facts": [
-     {
-      "icon": "rings",
-      "stage": null,
-      "ru": [
-       "8 контуров",
-       "это модель",
-       "восьми замкнутым контурам"
-      ],
-      "en": [
-       "8 contours",
-       "this is a model",
-       "eight closed loops"
-      ]
-     },
-     {
-      "icon": "person",
-      "stage": null,
-      "ru": [
-       "Денис Банченко",
-       "автор задания",
-       "Денис Банченко (CEO)"
-      ],
-      "en": [
-       "Denis Banchenko",
-       "wrote the brief",
-       "Denis Banchenko (Founder & CEO)"
-      ]
-     },
-     {
-      "icon": "clock",
-      "stage": null,
-      "ru": [
-       "1 декабря 2026",
-       "дата задания",
-       "2026-12-01"
-      ],
-      "en": [
-       "1 December 2026",
-       "date of the brief",
-       "2026-12-01"
       ]
      }
     ]
@@ -4750,7 +4682,7 @@
     "icon": "~eye",
     "scene": "torch",
     "stage": null,
-    "next": "MAINTAINERS",
+    "next": "MONEY_ENGINE_TZ",
     "ru": {
      "head": [
       "Что ИИ-агенты нашли",
@@ -4758,7 +4690,7 @@
      ],
      "sub": "17 архивов, 14 советов",
      "desc": "Робот светит фонариком на ящики с архивами ASRP. Четыре полны, один ещё пуст: такие места ИИ-агенты и искали. ИИ-агент — это программа, которой поручена одна роль, например проверять файлы.",
-     "reason": "Вы увидели, что советуют агенты. Как всё это собирается и обновляется, описано на следующей странице."
+     "reason": "Вы увидели, что советуют агенты. Дальше: задание основателя, по которому нарисована схема денег."
     },
     "en": {
      "head": [
@@ -4767,7 +4699,7 @@
      ],
      "sub": "17 archives, 14 suggestions",
      "desc": "A robot shines a torch on boxes with ASRP's archives. Four are full and one is still empty: places like that are what the AI agents were looking for. An AI agent is a program given one role, such as checking files.",
-     "reason": "You have seen what the agents advise. The next page describes how it is all put together and kept up to date."
+     "reason": "You have seen what the agents advise. Next: the founder's task from which the money scheme was drawn."
     },
     "facts": [
      {
@@ -4810,6 +4742,74 @@
        "3 levels",
        "from urgent to minor",
        "🟢 low"
+      ]
+     }
+    ]
+   },
+   "MONEY_ENGINE_TZ": {
+    "icon": "~pencil",
+    "scene": "blueprint",
+    "stage": null,
+    "next": "MAINTAINERS",
+    "ru": {
+     "head": [
+      "Задание основателя:",
+      "восемь контуров денег."
+     ],
+     "sub": "Техзадание от 1 декабря 2026",
+     "desc": "Синий чертёж с циркулем и карандашом. На нём восемь пронумерованных кругов, а в центре знак монеты.",
+     "reason": "Вы увидели задание основателя. Как всё это собирается и обновляется, описано на следующей странице."
+    },
+    "en": {
+     "head": [
+      "The founder's brief:",
+      "eight money circuits."
+     ],
+     "sub": "Task of 1 December 2026",
+     "desc": "A blueprint with a pair of compasses and a pencil. It shows eight numbered circles with a coin sign in the middle.",
+     "reason": "You have seen the founder's task. The next page describes how it is all put together and kept up to date."
+    },
+    "facts": [
+     {
+      "icon": "rings",
+      "stage": null,
+      "ru": [
+       "8 контуров",
+       "это модель",
+       "восьми замкнутым контурам"
+      ],
+      "en": [
+       "8 contours",
+       "this is a model",
+       "eight closed loops"
+      ]
+     },
+     {
+      "icon": "person",
+      "stage": null,
+      "ru": [
+       "Денис Банченко",
+       "автор задания",
+       "Денис Банченко (CEO)"
+      ],
+      "en": [
+       "Denis Banchenko",
+       "wrote the brief",
+       "Denis Banchenko (Founder & CEO)"
+      ]
+     },
+     {
+      "icon": "clock",
+      "stage": null,
+      "ru": [
+       "1 декабря 2026",
+       "дата задания",
+       "2026-12-01"
+      ],
+      "en": [
+       "1 December 2026",
+       "date of the brief",
+       "2026-12-01"
       ]
      }
     ]
