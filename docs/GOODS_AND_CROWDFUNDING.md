@@ -15,7 +15,7 @@
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-goods-and-crowdfunding-mobile.en.svg"><img src="assets/sections/facts-goods-and-crowdfunding.en.svg" width="100%" alt="In short. DAAT crystal: campaign prepared (in development); Inspira-X: a working unit exists (in development); Tarot cards: study cards are ready (in development); 138 files: of audio programs (in development)"></picture>
 
-**On this page:** [Where goods sit among the ways of earning](#where-goods-sit-among-the-ways-of-earning) · [Goods catalogue](#goods-catalogue) · [2027 launch calendar](#2027-launch-calendar) · [What each product grows from](#what-each-product-grows-from) · [Orders the owner reports](#orders-the-owner-reports) · [Crowdfunding: the launch route](#crowdfunding-the-launch-route) · [How a product page connects to payment](#how-a-product-page-connects-to-payment) · [From a banner to a product](#from-a-banner-to-a-product) · [Kapusta, the internal currency](#kapusta-the-internal-currency) · [What may be said about each product](#what-may-be-said-about-each-product) · [What is left to do](#what-is-left-to-do) · [Where next](#where-next)
+**On this page:** [Where goods sit among the ways of earning](#where-goods-sit-among-the-ways-of-earning) · [Goods catalogue](#goods-catalogue) · [2027 launch calendar](#2027-launch-calendar) · [What each product grows from](#what-each-product-grows-from) · [Orders the owner reports](#orders-the-owner-reports) · [Crowdfunding: the launch route](#crowdfunding-the-launch-route) · [How a product page connects to payment](#how-a-product-page-connects-to-payment) · [From a banner to a product](#from-a-banner-to-a-product) · [Kapusta, the internal currency](#kapusta-the-internal-currency) · [What we say about each product and what we do not promise](#what-we-say-about-each-product-and-what-we-do-not-promise) · [What is left to do](#what-is-left-to-do) · [Where next](#where-next)
 
 <!-- section-nav:end -->
 
@@ -149,23 +149,24 @@ A reader of an article on sleep could see a banner for the dream diary, and a st
 
 [Kapusta](PRODUCT_KAPUSTA.md) is a user balance inside the ecosystem: a bot reward adds to it, and it can be spent on dream interpretation and comic generation. Spending it on subscriptions is in development. No token has been issued.
 
-## What may be said about each product
+<a name="what-may-be-said-about-each-product"></a>
+## What we say about each product and what we do not promise
 
-These limits travel with the goods to every campaign page, shop card and banner.
+This is how we describe the goods on every campaign page, shop card and banner.
 
-<sub>Goods · How to describe them · What not to claim</sub>
+<sub>Goods · How we describe them · What we do not claim</sub>
 
-<img align="left" width="64" src="assets/sections/in-daat-art-116.svg" alt=""> **DAAT crystal**<br>a numbered crystal, an object of art; the patent application KZ 2025/1095.1 (filed, not granted) is for the field system and does not name the crystal<br>*What not to claim:* cognitive or therapeutic effects; a granted patent<br clear="left">
+<img align="left" width="64" src="assets/sections/in-daat-art-116.svg" alt=""> **DAAT crystal**<br>a numbered crystal, an object of art; the patent application KZ 2025/1095.1 (filed, not granted) is for the field system and does not name the crystal<br>*What we do not claim:* cognitive or therapeutic effects; a granted patent<br clear="left">
 
-<img align="left" width="64" src="assets/sections/in-inspira-art.svg" alt=""> **Inspira-X**<br>a wellness trainer<br>*What not to claim:* that it is a medical device<br clear="left">
+<img align="left" width="64" src="assets/sections/in-inspira-art.svg" alt=""> **Inspira-X**<br>a wellness trainer<br>*What we do not claim:* that it is a medical device<br clear="left">
 
-<img align="left" width="64" src="assets/sections/in-plate-art.svg" alt=""> **Chocolate, honey, water**<br>food and drink; "Channel 19" is a name from ASRP's own scheme<br>*What not to claim:* any effect or health benefit<br clear="left">
+<img align="left" width="64" src="assets/sections/in-plate-art.svg" alt=""> **Chocolate, honey, water**<br>food and drink; "Channel 19" is a name from ASRP's own scheme<br>*What we do not claim:* any effect or health benefit<br clear="left">
 
-<img align="left" width="64" src="assets/sections/in-wave-art.svg" alt=""> **Emitter audio programs**<br>audio files<br>*What not to claim:* healing<br clear="left">
+<img align="left" width="64" src="assets/sections/in-wave-art.svg" alt=""> **Emitter audio programs**<br>audio files<br>*What we do not claim:* healing<br clear="left">
 
-<img align="left" width="64" src="assets/sections/in-star-art.svg" alt=""> **Tarot study cards and deck**<br>cards for a practice and tradition<br>*What not to claim:* predictions<br clear="left">
+<img align="left" width="64" src="assets/sections/in-star-art.svg" alt=""> **Tarot study cards and deck**<br>cards for a practice and tradition<br>*What we do not claim:* predictions<br clear="left">
 
-<img align="left" width="64" src="assets/sections/in-fashion-art.svg" alt=""> **Garments**<br>clothing<br>*What not to claim:* therapeutic properties<br clear="left">
+<img align="left" width="64" src="assets/sections/in-fashion-art.svg" alt=""> **Garments**<br>clothing<br>*What we do not claim:* therapeutic properties<br clear="left">
 
 ## What is left to do
 

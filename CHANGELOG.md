@@ -8,7 +8,7 @@
 
 - The blocks “How to say it outside” on five pages are rewritten as answers to a reader in the first person: “What the experts
   check”, “What the wheel does not show”, “What GFS can do today and what we do not promise” and others. Every limit is kept,
-  and the earlier anchors still work.
+  and the earlier anchors still work. The same is done on the pages of the contours and the goods.
 - The research section has a new block, “How results change what we build”: three examples with numbers from the papers and a
   note on what has already changed and what is still a plan. The dream count is worded as in the paper: dreams in which the
   group or one of its members appeared; on the ASRP.drift page the project's question is separated from the dream observation. On the maps the link from
