@@ -2098,9 +2098,9 @@ Generated: `deterministic build (tools/gate0_inventory.py); see git log for the 
 | `docs/assets/sections/open-video.en.svg` | PASS | `0 0 766 262` | 3 | 0 | 20.0 | yes | no_svg_animation_tag |
 | `docs/assets/sections/open-video.ru.svg` | PASS | `0 0 766 262` | 3 | 0 | 20.0 | yes | no_svg_animation_tag |
 | `docs/assets/sections/open-what-asrp-sells-mobile.en.svg` | PASS | `0 0 358 318` | 3 | 0 | 18.0 | yes | no_svg_animation_tag |
-| `docs/assets/sections/open-what-asrp-sells-mobile.ru.svg` | PASS | `0 0 358 318` | 3 | 0 | 18.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/open-what-asrp-sells-mobile.ru.svg` | PASS | `0 0 358 318` | 3 | 0 | 17.3 | yes | no_svg_animation_tag |
 | `docs/assets/sections/open-what-asrp-sells.en.svg` | PASS | `0 0 766 262` | 3 | 0 | 20.0 | yes | no_svg_animation_tag |
-| `docs/assets/sections/open-what-asrp-sells.ru.svg` | PASS | `0 0 766 262` | 3 | 0 | 20.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/open-what-asrp-sells.ru.svg` | PASS | `0 0 766 262` | 3 | 0 | 16.1 | yes | no_svg_animation_tag |
 | `docs/assets/sections/open-where-things-are-mobile.en.svg` | PASS | `0 0 358 318` | 3 | 0 | 18.0 | yes | no_svg_animation_tag |
 | `docs/assets/sections/open-where-things-are-mobile.ru.svg` | PASS | `0 0 358 318` | 3 | 0 | 18.0 | yes | no_svg_animation_tag |
 | `docs/assets/sections/open-where-things-are.en.svg` | PASS | `0 0 766 262` | 3 | 0 | 20.0 | yes | no_svg_animation_tag |

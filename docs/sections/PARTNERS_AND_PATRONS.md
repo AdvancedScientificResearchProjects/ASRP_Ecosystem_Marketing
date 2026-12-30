@@ -12,7 +12,7 @@ We want to stay independent: we sell no shares and count on seven different sour
 
 *A river between two shores: ASRP's observatory on one, a city on the other. A bridge is being built from both sides; a gap remains in the middle with a star above it, and two people reach for it.*
 
-**On this page:** [What we offer and whom we seek](#what-we-offer-and-whom-we-seek) · [How a conversation begins](#how-a-conversation-begins) · [A patron: support the research](#a-patron-support-the-research) · [Seven sources of money](#seven-sources-of-money) · [An investor: understand the picture](#an-investor-understand-the-picture) · [Where next](#where-next)
+**On this page:** [What we offer and whom we seek](#what-we-offer-and-whom-we-seek) · [How a conversation begins](#how-a-conversation-begins) · [A patron: support the research](#a-patron-support-the-research) · [Seven sources of money](#seven-sources-of-money) · [Funding and bringing technologies into use](#funding-and-bringing-technologies-into-use) · [Where next](#where-next)
 
 <picture><source media="(max-width: 600px)" srcset="../assets/sections/story-partners-mobile.en.svg"><img src="../assets/sections/story-partners.en.svg" width="100%" alt="Three ways: a partner starts with a pilot, a patron with support, an investor with questions"></picture>
 
@@ -44,7 +44,7 @@ Nine cases from practice, both good and bad. One is a public grant application t
 
 ## A patron: support the research
 
-A patron gives money to science and buys nothing: no share, no product. The tradition is old: our site recalls the Medici, Carnegie and Rockefeller, whose money supported artists and opened libraries. Contributions go to laboratories, open tools, journal submissions and these pages.
+Patrons' contributions go to laboratories, open tools, journal submissions and these pages. This is a donation: a patron receives no share in the company and no product for it. The tradition is old: our site recalls the Medici, Carnegie and Rockefeller, whose money supported artists and opened libraries.
 
 Patron tiers run from 100 dollars to 100 thousand. A patron is promised a name on the site and in publications, invitations to closed meetings with the team, personal reports on what the contribution paid for, and contact with other patrons. You can [choose a tier](https://asrp.tech/en/patrons) or [give once](https://asrp.tech/en/donate/asrp).
 
@@ -66,9 +66,11 @@ Course sales and contract engineering are not in this list: they are income alre
 **[Funding and patrons](../FUNDING.md)**<br>
 Each of the seven sources in detail, the names of those who have already helped, and the rules by which these pages count money.<br clear="left">
 
-## An investor: understand the picture
+<a name="an-investor-understand-the-picture"></a>
 
-These pages are not an offer to invest. They show which markets we study, whom we want to talk to and how we estimate our own value.
+## Funding and bringing technologies into use
+
+We are looking for funding for pilot projects and for partners with whom we can move from trials to use. Models of cooperation without a transfer of shares are described on [our site](https://asrp.tech/en/investors); the page [Funding sources](../FUNDING.md) shows which sources of money we have today. These pages are not an offer and promise no return. Below are materials for an assessment: which markets we study, whom we want to talk to and how we estimate our own value.
 
 <a href="../MARKET_ANALYSIS.md"><img align="left" width="84" src="../assets/sections/tile-market.svg" alt="Market analysis"></a>
 **[Market analysis](../MARKET_ANALYSIS.md)**<br>

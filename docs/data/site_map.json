@@ -705,8 +705,8 @@
     "docs/PRODUCT_LINES",
     "docs/CHAINS",
     {
-     "en": "Everything ASRP sells",
-     "ru": "Всё, что продаёт ASRP",
+     "en": "ASRP products and services",
+     "ru": "Продукты и услуги ASRP",
      "url_en": "/docs/WHAT_ASRP_SELLS.md",
      "url_ru": "/docs/WHAT_ASRP_SELLS.ru.md"
     }
@@ -750,8 +750,8 @@
     },
     {
      "page": "docs/WHAT_ASRP_SELLS",
-     "en": "Everything ASRP sells",
-     "ru": "Всё, что продаёт ASRP",
+     "en": "ASRP products and services",
+     "ru": "Продукты и услуги ASRP",
      "desc_en": "the complete list, one row per item: price, stage today, date and the page about it; what is on sale now comes first",
      "desc_ru": "полный список, по строке на позицию: цена, стадия сегодня, дата и страница о ней; сначала то, что в продаже уже сейчас",
      "short_en": "Everything on sale and in the plans",

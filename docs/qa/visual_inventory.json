@@ -16787,7 +16787,7 @@
     {
       "path": "docs/assets/sections/facts-what-asrp-sells-mobile.en.svg",
       "format": "SVG",
-      "bytes": 7362,
+      "bytes": 7339,
       "xml_valid": true,
       "width": "358",
       "height": "306",
@@ -16812,7 +16812,7 @@
     {
       "path": "docs/assets/sections/facts-what-asrp-sells-mobile.ru.svg",
       "format": "SVG",
-      "bytes": 7598,
+      "bytes": 7559,
       "xml_valid": true,
       "width": "358",
       "height": "306",
@@ -16837,7 +16837,7 @@
     {
       "path": "docs/assets/sections/facts-what-asrp-sells.en.svg",
       "format": "SVG",
-      "bytes": 7353,
+      "bytes": 7330,
       "xml_valid": true,
       "width": "766",
       "height": "192",
@@ -16862,7 +16862,7 @@
     {
       "path": "docs/assets/sections/facts-what-asrp-sells.ru.svg",
       "format": "SVG",
-      "bytes": 7585,
+      "bytes": 7550,
       "xml_valid": true,
       "width": "766",
       "height": "192",
@@ -53759,7 +53759,7 @@
     {
       "path": "docs/assets/sections/open-what-asrp-sells-mobile.en.svg",
       "format": "SVG",
-      "bytes": 6951,
+      "bytes": 6993,
       "xml_valid": true,
       "width": "358",
       "height": "318",
@@ -53783,7 +53783,7 @@
     {
       "path": "docs/assets/sections/open-what-asrp-sells-mobile.ru.svg",
       "format": "SVG",
-      "bytes": 7037,
+      "bytes": 7115,
       "xml_valid": true,
       "width": "358",
       "height": "318",
@@ -53793,7 +53793,7 @@
       "rect_count": 7,
       "animation_count": 0,
       "animateMotion_count": 0,
-      "min_font_size": 18.0,
+      "min_font_size": 17.3,
       "png_twin": "docs/assets/sections/open-what-asrp-sells-mobile.ru.png",
       "png_twin_missing": false,
       "language": "ru",
@@ -53807,7 +53807,7 @@
     {
       "path": "docs/assets/sections/open-what-asrp-sells.en.svg",
       "format": "SVG",
-      "bytes": 7557,
+      "bytes": 7595,
       "xml_valid": true,
       "width": "766",
       "height": "262",
@@ -53831,7 +53831,7 @@
     {
       "path": "docs/assets/sections/open-what-asrp-sells.ru.svg",
       "format": "SVG",
-      "bytes": 7643,
+      "bytes": 7717,
       "xml_valid": true,
       "width": "766",
       "height": "262",
@@ -53841,7 +53841,7 @@
       "rect_count": 7,
       "animation_count": 0,
       "animateMotion_count": 0,
-      "min_font_size": 20.0,
+      "min_font_size": 16.1,
       "png_twin": "docs/assets/sections/open-what-asrp-sells.ru.png",
       "png_twin_missing": false,
       "language": "ru",

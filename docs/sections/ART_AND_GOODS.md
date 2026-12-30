@@ -127,8 +127,8 @@ Look at **[Inspira-X](../PRODUCT_INSPIRA_X.md)**. We studied breathing: 77 peopl
 
 ## What is on sale now
 
-<a href="../WHAT_ASRP_SELLS.md"><img align="left" width="84" src="../assets/sections/tile-sells.svg" alt="Everything ASRP sells"></a>
-**[Everything ASRP sells](../WHAT_ASRP_SELLS.md)**<br>
+<a href="../WHAT_ASRP_SELLS.md"><img align="left" width="84" src="../assets/sections/tile-sells.svg" alt="ASRP products and services"></a>
+**[ASRP products and services](../WHAT_ASRP_SELLS.md)**<br>
 The school's courses are on sale today; team training and software are done on request. The shop for devices and objects is still being built. Everything else is in the same list with its stage and plan.<br clear="left">
 
 ## Where next

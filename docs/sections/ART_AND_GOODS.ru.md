@@ -127,8 +127,8 @@
 
 ## Что уже продаётся
 
-<a href="../WHAT_ASRP_SELLS.ru.md"><img align="left" width="84" src="../assets/sections/tile-sells.svg" alt="Всё, что продаёт ASRP"></a>
-**[Всё, что продаёт ASRP](../WHAT_ASRP_SELLS.ru.md)**<br>
+<a href="../WHAT_ASRP_SELLS.ru.md"><img align="left" width="84" src="../assets/sections/tile-sells.svg" alt="Продукты и услуги ASRP"></a>
+**[Продукты и услуги ASRP](../WHAT_ASRP_SELLS.ru.md)**<br>
 Сегодня продаются курсы школы, а обучение команды и разработку делают по заявке. Магазин приборов и вещей ещё строится. Остальное стоит в том же списке со стадией и планом.<br clear="left">
 
 ## Куда дальше

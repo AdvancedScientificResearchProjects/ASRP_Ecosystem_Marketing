@@ -269,7 +269,11 @@ class Hub:
     def sells_page(self, lang: str) -> str:
         """docs/WHAT_ASRP_SELLS: what can be bought today first, then every item in its group."""
         t, order = HUB_T[lang], list(STAGE)
-        out = [t["note"], "", HUB_NOTE, "", t["lead"], "",
+        n = {k: sum(1 for _, _, st in self.items() if st == k) for k in STAGE}
+        count = (f"Всего позиций: {sum(n.values())}. Работает — {n['on']}, построено — {n['built']}, в разработке — {n['dev']}, в планах — {n['plan']}." if lang == "ru" else
+                 f"Items in all: {sum(n.values())}. Running: {n['on']}, built: {n['built']}, in development: {n['dev']}, planned: {n['plan']}.")
+        if n["vision"]: sys.exit("docs/WHAT_ASRP_SELLS: an item is a long-term vision; the count line does not name that stage")
+        out = [t["note"], "", HUB_NOTE, "", t["lead"], "", count, "",
                "## " + t["first"], ""]
         out += [f"- **{self.link(x, lang, 'docs/')}**: {self.fill(x['price_' + lang], lang)}" for _, x, _ in self.items() if x.get("sale")] + [""]
         for g in self.d["sells"]:
@@ -356,7 +360,7 @@ def llms_txt(meta: dict, eco: dict) -> str:
     out += ["", "## Read first",
             f"- [README]({base}/README.md): the main page: what ASRP is, the strategic thesis, one menu, all projects, contacts (Russian: [README.ru.md]({base}/README.ru.md))",
             f"- [ASRP in five minutes]({base}/docs/ASRP_IN_FIVE_MINUTES.md): the idea in plain words",
-            f"- [Everything ASRP sells]({base}/docs/WHAT_ASRP_SELLS.md): every item with price, stage and date",
+            f"- [ASRP products and services]({base}/docs/WHAT_ASRP_SELLS.md): every item with price, stage and date",
             f"- [At a glance and proof points]({base}/docs/AT_A_GLANCE.md): what exists, the evidence for each statement, what is not claimed",
             f"- [How ASRP earns]({base}/docs/MONEY_WHEEL.md): four kinds of deal, support for research, the path of a sale, and the stage of each link",
             f"- [From a course to a product and a role]({base}/docs/PRODUCT_LINES.md): the eight contours and the roads of one person, step by step",

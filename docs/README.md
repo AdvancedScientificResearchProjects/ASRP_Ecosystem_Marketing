@@ -105,7 +105,7 @@ Every page of this repository, in the same sections and the same order as on the
 <br clear="left">
 
 - **[How ASRP earns, in detail](MONEY_WHEEL.md)**: the ways to earn, the path of a sale in five steps (the money wheel), the eight contours, money from outside, what is still missing
-- **[Everything ASRP sells](WHAT_ASRP_SELLS.md)**: the complete list, one row per item: price, stage today, date and the page about it; what is on sale now comes first
+- **[ASRP products and services](WHAT_ASRP_SELLS.md)**: the complete list, one row per item: price, stage today, date and the page about it; what is on sale now comes first
 - **[From a course to a product and a role](PRODUCT_LINES.md)**: the eight contours step by step, six roads of one person, the map of the Global Mental System
 - **[What already works together: documented chains](CHAINS.md)**: seven chains step by step: what is documented and what each still needs; each step is tied to a fact in the shared memory
 - **[Paths to money: products](PATHS_TO_MONEY_PRODUCTS.md)**: ASRP.art, ASRP.drift, ASRP.media, Arcanum12th, cross-promotion, ASRP.dance, ASRP.fashion, DAAT Crystals, GMS

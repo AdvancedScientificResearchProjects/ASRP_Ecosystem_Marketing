@@ -3245,77 +3245,77 @@
     "next": "PRODUCT_LINES",
     "ru": {
      "head": [
-      "Весь каталог ASRP",
-      "в одном списке."
+      "Продукты и услуги ASRP",
+      "по стадиям готовности."
      ],
-     "sub": "У каждой строки своя стадия",
+     "sub": "Все 38 позиций, у каждой своя стадия",
      "desc": "Длинный чек. На нём курсы, разработка, искусство, вещи и книги, а цвет точки показывает стадию каждой строки.",
      "reason": "Вы увидели весь список. Дальше: восемь кругов, по которым должны ходить деньги."
     },
     "en": {
      "head": [
-      "The whole ASRP",
-      "catalogue in one list."
+      "ASRP products and services",
+      "by stage of readiness."
      ],
-     "sub": "Every line shows its stage",
+     "sub": "All 38 items, each with its stage",
      "desc": "A long receipt. It lists courses, engineering, art, goods and books, and the colour of the dot shows the stage of each line.",
      "reason": "You have seen the whole list. Next: the eight circles money is meant to travel."
     },
     "facts": [
      {
-      "icon": "cap",
+      "icon": "cart",
       "stage": "works",
       "ru": [
-       "14 курсов",
-       "от 1 480 долларов",
-       "14 курсов, от 1 480 до 9 990 долларов"
+       "4 позиции",
+       "доступны сегодня",
+       "Работает — 4"
       ],
       "en": [
-       "14 courses",
-       "from USD 1,480",
-       "14 courses, USD 1,480 to 9,990"
+       "4 items",
+       "available today",
+       "Running: 4"
       ]
      },
      {
-      "icon": "rings",
-      "stage": "works",
+      "icon": "key",
+      "stage": "built",
       "ru": [
-       "Обучение команды",
-       "от трёх человек",
-       "Обучение команды от трёх человек"
+       "3 позиции",
+       "включит владелец",
+       "построено — 3"
       ],
       "en": [
-       "Team courses",
-       "for three or more",
-       "Courses for a team of three or more"
+       "3 items",
+       "the owner switches on",
+       "built: 3"
       ]
      },
      {
       "icon": "wrench",
-      "stage": "works",
+      "stage": "dev",
       "ru": [
-       "Разработка",
-       "по договору",
-       "Разработка по договору"
+       "11 позиций",
+       "делаются",
+       "в разработке — 11"
       ],
       "en": [
-       "Engineering",
-       "by contract",
-       "Engineering by contract"
+       "11 items",
+       "being made",
+       "in development: 11"
       ]
      },
      {
-      "icon": "medal",
-      "stage": "dev",
+      "icon": "map",
+      "stage": "plan",
       "ru": [
-       "3 500 долларов",
-       "номерной кристалл",
-       "3 500 долларов, номерной предмет искусства"
+       "20 позиций",
+       "решение принято",
+       "в планах — 20"
       ],
       "en": [
-       "USD 3,500",
-       "a numbered crystal",
-       "USD 3,500"
+       "20 items",
+       "decided on",
+       "planned: 20"
       ]
      }
     ]

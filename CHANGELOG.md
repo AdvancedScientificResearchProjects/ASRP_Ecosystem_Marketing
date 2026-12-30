@@ -6,6 +6,10 @@
 
 ## 2026-12-30 — two pictures on the main page, dream studies, pages for FBHFS and the biophotonic system
 
+- The sales page is called “ASRP products and services”. Its cover shows all 38 items by stage (running, built, in
+  development, planned) instead of four chosen ones; the count line is written by the builder from the data.
+- “Partners and patrons”: the block “An investor: understand the picture” is now “Funding and bringing technologies into use”
+  and opens with what we are looking for; the patrons block opens with what the contributions pay for. The old anchor is kept.
 - “Research and patents”: instead of the general scheme “learns, repeats, opens, publishes”, the block “How we test hypotheses
   and publish results” gives the actual road of three studies by their documents: yeast (the dates of the repository records),
   blood plasma (what was registered and what was measured), GMS and GFS (the preprint and the article). The April 2026 text is
