@@ -300,6 +300,28 @@
 
 </details>
 
+## Короткая оговорка на главной
+
+**Почему.** На главной остались три коротких пункта. Полный текст оговорки целиком стоит на странице «Партнёрство и условия».
+
+**Русские страницы**
+
+| Было | Стало |
+|---|---|
+| Этот репозиторий — **точка входа в экосистему ASRP**, а не реестр, архив прессы или оферта: записи об исследованиях ведутся в Научном хабе ASRP, патентные записи — в ASRP Patents Hub, а эта страница даёт на них ссылки. | Полный текст оговорки на этой странице<br>*[PARTNERSHIPS AND TERMS](../PARTNERSHIPS_AND_TERMS.ru.md)* |
+| Исследовательские гипотезы на подробных страницах, включая биомедицинские, остаются рабочими гипотезами, и эта страница не делает регуляторных утверждений и утверждений о клинической эффективности. | Полный текст оговорки на этой странице<br>*[PARTNERSHIPS AND TERMS](../PARTNERSHIPS_AND_TERMS.ru.md)* |
+| Подробные страницы написаны словами самого проекта, и местами они сильнее показанных доказательств; где именно, сказано в разделе «Статус подтверждений» в конце каждой страницы. | Полный текст оговорки на этой странице<br>*[PARTNERSHIPS AND TERMS](../PARTNERSHIPS_AND_TERMS.ru.md)* |
+| Полный текст примечаний — в разделе Партнёрство и условия. | Полный текст оговорки на этой странице<br>*[PARTNERSHIPS AND TERMS](../PARTNERSHIPS_AND_TERMS.ru.md)* |
+
+**Английские страницы**
+
+| Было | Стало |
+|---|---|
+| This repository is the **entry point to the ASRP ecosystem**, not a registry, press archive or offer: research records live in the ASRP Research Hub, patent records in the ASRP Patents Hub, and this page links them. | The full disclaimer is on this page<br>*[PARTNERSHIPS AND TERMS](../PARTNERSHIPS_AND_TERMS.ru.md)* |
+| Research hypotheses described in the detail pages, including biomedical ones, are working hypotheses, and this page makes no regulatory or clinical-efficacy claim. | The full disclaimer is on this page<br>*[PARTNERSHIPS AND TERMS](../PARTNERSHIPS_AND_TERMS.ru.md)* |
+| The detail pages carry the project's own wording, which in places is stronger than the evidence shown; the "Evidence status" section at the end of each page says where. | The full disclaimer is on this page<br>*[PARTNERSHIPS AND TERMS](../PARTNERSHIPS_AND_TERMS.ru.md)* |
+| The full notes are in Partnerships and terms. | The full disclaimer is on this page<br>*[PARTNERSHIPS AND TERMS](../PARTNERSHIPS_AND_TERMS.ru.md)* |
+
 ## Подписи, оглавления и указатели
 
 **Почему.** Главная страница стала короткой, а разделы переехали на свои страницы. Сами тексты разделов целы; изменились подписи вроде «раздел ниже» и описания страниц в списке.

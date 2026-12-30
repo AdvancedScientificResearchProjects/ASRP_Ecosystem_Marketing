@@ -96,15 +96,11 @@ Proprietary, all rights reserved: see [LICENSE](LICENSE), which lists the except
 <!-- legacy-anchors --><a name="️-important-notes--важные-примечания"></a>
 ## Disclaimer
 
-This repository is the **entry point to the ASRP ecosystem**, not a registry, press archive or offer: research records live in the [ASRP Research Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub), patent records in the [ASRP Patents Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub), and this page links them.
+- This is not a public offer.
+- Some materials are available after signing an NDA.
+- Hypotheses remain hypotheses until research confirms them.
 
-This repository describes an early-stage ecosystem. It is not a public offer; use of the intellectual
-property requires written permission. Research hypotheses described in the detail pages, including
-biomedical ones, are working hypotheses, and this page makes no regulatory or clinical-efficacy claim. The
-detail pages carry the project's own wording, which in places is stronger than the evidence shown; the
-"Evidence status" section at the end of each page says where. Some defense-facing
-materials require an NDA. The full notes are in
-[Partnerships and terms](docs/PARTNERSHIPS_AND_TERMS.md#important-notes).
+Full text: [disclaimer](docs/PARTNERSHIPS_AND_TERMS.md#disclaimer) and [important notes](docs/PARTNERSHIPS_AND_TERMS.md#important-notes).
 
 **English | [Русский](README.ru.md).** Every page exists in two language versions: `*.md` (English) and
 `*.ru.md` (Russian); graphics as `*.en.svg` / `*.ru.svg`. Languages are not mixed in the body text.
