@@ -1,7 +1,7 @@
 """Scenes of the pages behind the doors, one per page, each in a box 400 x 236. Used by build_inner.py; the name stands in docs/data/doors.json."""
 from sections_art import *
 from sections_art import sc_catalogue, sc_desks, sc_proof
-G.update({"moon": "M31 8a17 17 0 1 0 9 24A14 14 0 0 1 31 8z", "brush": "M39 7L22 25M39 7l3 3-17 18M22 25q-7 0-8 7-1 6-6 7 14 4 18-6 1-4-1-5z", "star": "M24 6l5 12 13 1-10 8 3 13-11-7-11 7 3-13-10-8 13-1z", "in": "M41 24H17M26 14L16 24l10 10M8 9v30", "out": "M7 24h24M22 14l10 10-10 10M40 9v30",
+G.update({"gem": "M14 8h20l8 11-18 22L6 19zM6 19h36M18 19l6 22 6-22-6-11z", "moon": "M31 8a17 17 0 1 0 9 24A14 14 0 0 1 31 8z", "brush": "M39 7L22 25M39 7l3 3-17 18M22 25q-7 0-8 7-1 6-6 7 14 4 18-6 1-4-1-5z", "star": "M24 6l5 12 13 1-10 8 3 13-11-7-11 7 3-13-10-8 13-1z", "in": "M41 24H17M26 14L16 24l10 10M8 9v30", "out": "M7 24h24M22 14l10 10-10 10M40 9v30",
           "leaf": "M9 40Q8 12 40 8q2 30-24 28M9 40Q18 26 30 18", "drop": "M24 6q14 17 14 24a14 14 0 0 1-28 0Q10 23 24 6z", "tent": "M6 40L24 9l18 31zM24 9v0M18 40l6-13 6 13", "wave": "M5 26q5-14 10 0t10 0 10 0 8-3", "plate": "M24 9a15 15 0 1 0 .1 0M24 17a7 7 0 1 0 .1 0"})
 GROUND = "<rect x='-400' y='226' width='1000' height='30' fill='#1a1445'/>"
 def med(x, y, ic, col, r=20, dash=""): return f"<circle cx='{x}' cy='{y}' r='{r}' fill='#141b4a' stroke='{col}' stroke-width='2.4' stroke-dasharray='{dash}'/>" + li(ic, x, y, r * 1.25, "#fff", 2.2)
@@ -212,3 +212,153 @@ def sc_sprout(c):
     g += "".join(line(f"M{x} 186q{d} 14 0 28", "#a16207", 3.4) for x, d in ((170, -8), (186, 7), (200, -6), (214, 8), (230, -7))) + "<path d='M146 208h108l-10 24h-88z' fill='#b45309'/><rect x='140' y='200' width='120' height='12' rx='4' fill='#d97706'/>"
     for x, y, k in ((66, 226, 1), (98, 226, .65), (322, 226, .8)): g += f"<g transform='translate({x} {y}) scale({k})'><path d='M-8 0q4-26-2-44h20q-6 18-2 44z' fill='#f8f4e6'/><path d='M-34-42q4-36 38-36t36 36z' fill='#fb7185'/><circle cx='-10' cy='-56' r='5' fill='#fff'/><circle cx='16' cy='-62' r='6' fill='#fff'/></g>"
     return g + "".join(f"<g transform='translate({x} {y}) rotate({q})'><rect x='-13' y='-6' width='26' height='12' rx='6' fill='#22d3ee' opacity='.85'/><path d='M13 0q8-6 14 0t12 0' fill='none' stroke='#22d3ee' stroke-width='2'/></g>" for x, y, q in ((344, 66, 20), (318, 116, -30), (366, 130, 10), (52, 76, -20), (72, 122, 24)))
+
+def sc_journey(c):
+    g = GROUND + "<path d='M176 64h48v52l46 88q8 18-12 18H142q-20 0-12-18l46-88z' fill='#141b4a' stroke='#34d399' stroke-width='4' stroke-linejoin='round'/><path d='M157 152h86l25 50q5 12-10 12H142q-15 0-10-12z' fill='#0f7a5c'/><circle cx='176' cy='184' r='7' fill='#6ee7b7'/><circle cx='214' cy='172' r='5' fill='#6ee7b7'/><circle cx='226' cy='196' r='8' fill='#6ee7b7'/>" + line("M168 64h64", "#34d399", 7)
+    g += "<circle cx='58' cy='66' r='32' fill='#fde68a' opacity='.16'/>" + T(58, 84, "?", 54, "#fde68a", 700, "middle") + line("M92 58Q150 20 194 50", "#fde68a", 3.4) + line("M184 40l11 11-15 4", "#fde68a", 3.4)
+    for x, y, ic, col in ((276, 40, "page", "#38bdf8"), (340, 66, "cap", "#fbbf24"), (366, 124, "brush", "#f472b6"), (346, 184, "wrench", "#22d3ee")): g += line(f"M226 90Q{(x+226)//2} {y+10} {x-20} {y+4}", col, 2.6, o=.75) + med(x, y, ic, col, 23)
+    return g + dots("M130 212Q40 214 54 112", "#c7d5ee", 3.4) + line("M46 122l8-12 10 10", "#c7d5ee", 3)
+def sc_taps(c):
+    g = GROUND + line("M10 40H390", "#94a3c8", 12)
+    for j, (x, ic, col, on) in enumerate(((62, "cap", "#34d399", 1), (154, "brush", "#94a3b8", 0), (246, "wrench", "#38bdf8", 1), (338, "key", "#94a3b8", 0))):
+        g += f"<path d='M{x-11} 40h22v20h26q8 0 8 8v16h-18v-8h-38z' fill='#c7d5ee' transform='translate(-12 0)'/>" + med(x, 32, ic, col, 21, "" if on else "3 6")
+        if on: g += line(f"M{x+16} 90V150", col, 7, o=.85) + f"<circle cx='{x+16}' cy='112' r='8' fill='#facc15' stroke='#a16207' stroke-width='2'/><circle cx='{x+16}' cy='140' r='8' fill='#facc15' stroke='#a16207' stroke-width='2'/>"
+        else: g += dots(f"M{x+16} 92V146", "#94a3b8", 3)
+    g += "<path d='M50 156h300l-20 70H70z' fill='#8a5a34'/><path d='M54 170h292M62 198h276' stroke='#5f3c20' stroke-width='6'/><ellipse cx='200' cy='156' rx='150' ry='13' fill='#2a1a0e'/>" + "".join(f"<ellipse cx='{x}' cy='{y}' rx='11' ry='5' fill='#facc15' stroke='#a16207' stroke-width='1.500'/>" for x, y in ((74, 158), (96, 162), (118, 158), (242, 162), (264, 158), (286, 161))) + "<ellipse cx='200' cy='156' rx='150' ry='13' fill='none' stroke='#a0673f' stroke-width='5'/>"
+    return g + li("flask", 200, 190, 36, "#fff7d6", 3)
+def sc_octopus(c):
+    g = "<path d='M-400 206q200-20 400-6t600-4v60H-400z' fill='#3b2f63'/>"
+    P_ = ((40, 52, "medal", "#38bdf8"), (106, 26, "page", "#34d399"), (294, 26, "moon", "#a78bfa"), (360, 52, "eye", "#22d3ee"), (34, 134, "flag", "#fb923c"), (366, 134, "bulb", "#facc15"), (92, 196, "plate", "#f472b6"), (308, 196, "doc2", "#94a3b8"))
+    B_ = ((176, 112), (184, 96), (216, 96), (224, 112), (172, 126), (228, 126), (182, 138), (218, 138))
+    for (x, y, ic, col), (a, b) in zip(P_, B_): g += line(f"M{a} {b}C{(a*2+x)//3} {b+34} {(a+2*x)//3} {y+(34 if y<150 else -28)} {x} {y}", "#db2777", 13)
+    g += "<path d='M152 104q-4-68 48-70 52 2 48 70 0 24-14 42h-68q-14-18-14-42z' fill='#ec4899'/><circle cx='182' cy='98' r='12' fill='#fff'/><circle cx='218' cy='98' r='12' fill='#fff'/><circle cx='185' cy='100' r='6' fill='#0b1430'/><circle cx='215' cy='100' r='6' fill='#0b1430'/>" + line("M188 122q12 10 24 0", "#831843", 4) + "<circle cx='176' cy='58' r='6' fill='#f9a8d4'/><circle cx='192' cy='48' r='4' fill='#f9a8d4'/>"
+    return g + "".join(med(x, y, ic, col, 21) for x, y, ic, col in P_)
+def sc_garland(c):
+    g = "<path d='M-20 226V120h52v106zM368 226V96h60v130z' fill='#24306f'/><path d='M-26 122l32-26 32 26zM360 98l38-30 36 30z' fill='#475a94'/>" + GROUND + line("M20 40Q200 150 384 34", "#94a3c8", 3)
+    for j, (ic, col) in enumerate((("moon", "#a78bfa"), ("cart", "#fb923c"), ("wave", "#34d399"), ("eye", "#22d3ee"), ("heart", "#f472b6"), ("medal", "#38bdf8"), ("star", "#facc15"))):
+        t = .07 + j * .143; x = (1-t)**2*20 + 2*t*(1-t)*200 + t*t*384; y = (1-t)**2*40 + 2*t*(1-t)*150 + t*t*34
+        g += f"<circle cx='{x:.0f}' cy='{y+42:.0f}' r='36' fill='{col}' opacity='.16'/>" + line(f"M{x:.0f} {y:.0f}v18", "#94a3c8", 3) + f"<rect x='{x-9:.0f}' y='{y+13:.0f}' width='18' height='7' rx='2' fill='#fde68a'/><rect x='{x-20:.0f}' y='{y+20:.0f}' width='40' height='46' rx='15' fill='{col}'/>" + li(ic, round(x), round(y + 43), 25, "#0b1430", 3.4) + f"<rect x='{x-9:.0f}' y='{y+66:.0f}' width='18' height='6' rx='2' fill='#fde68a'/>"
+    return g
+def sc_departures(c):
+    g = GROUND + line("M96 14V-10M304 14V-10", "#94a3c8", 5) + "<rect x='30' y='14' width='340' height='176' rx='10' fill='#0b1430' stroke='#94a3c8' stroke-width='5'/><rect x='30' y='14' width='340' height='30' rx='8' fill='#facc15'/>" + "<path d='M52 29l22-4 8-9 5 1-3 11 12-1 4-5 4 1-2 12-46 2z' fill='#0b1430'/>" + line("M124 29h96M300 29h48", "#0b1430", 5)
+    for j, (ic, col, a, b) in enumerate((("cap", "#34d399", 84, 40), ("brush", "#38bdf8", 66, 56), ("medal", "#fbbf24", 92, 34), ("play", "#34d399", 58, 60), ("moon", "#94a3b8", 78, 44))):
+        y = 60 + 28 * j; g += li(ic, 56, y, 20, "#fff", 3) + "".join(f"<rect x='{x}' y='{y-9}' width='12' height='18' rx='2' fill='#24306f'/>" for x in range(82, 82 + a + 34, 15)) + "".join(f"<rect x='{x}' y='{y-9}' width='12' height='18' rx='2' fill='#24306f'/>" for x in range(222, 222 + b + 28, 15)) + f"<circle cx='346' cy='{y}' r='8' fill='{col}'/>"
+    return g + "<path d='M66 226v-22q0-8 8-8h24q8 0 8 8v22z' fill='#7c3aed'/>" + line("M78 196v-14h16v14", "#c4b5fd", 4) + "<path d='M132 226v-14q0-6 6-6h30q6 0 6 6v14z' fill='#0ea5e9'/>" + line("M146 206v-8h14v8", "#7dd3fc", 4)
+def sc_rails(c):
+    g = "<rect x='-400' y='0' width='1000' height='250' fill='#14532d' opacity='.35'/>"
+    for d, col, ic, y in (("M92 122C170 122 190 34 330 34", "#22d3ee", "eye", 34), ("M92 122C170 122 200 92 330 92", "#ef4a6b", "drop", 92), ("M92 122C170 122 200 150 330 150", "#4ade80", "leaf", 150), ("M92 122C170 122 190 208 330 208", "#a78bfa", "chart", 208)):
+        g += f"<path d='{d}' fill='none' stroke='#8a5a34' stroke-width='17' stroke-dasharray='4 8'/><path d='{d}' fill='none' stroke='#c7d5ee' stroke-width='11'/><path d='{d}' fill='none' stroke='#1b3b3b' stroke-width='6'/>" + med(346, y, ic, col, 23)
+    g += "<rect x='24' y='86' width='74' height='80' rx='6' fill='#475a94'/><path d='M14 88l47-34 47 34z' fill='#34d399'/><rect x='34' y='136' width='20' height='30' fill='#fde68a'/>" + li("flask", 61, 110, 34, "#fff", 3)
+    return g + "<g transform='translate(168 88) rotate(-22)'><rect x='-20' y='-15' width='46' height='24' rx='6' fill='#facc15'/><rect x='6' y='-10' width='13' height='10' rx='2' fill='#0b1430'/><circle cx='-9' cy='11' r='5' fill='#0b1430'/><circle cx='15' cy='11' r='5' fill='#0b1430'/></g>"
+def sc_blueprint(c):
+    g = GROUND + "<g transform='rotate(-3 200 120)'><rect x='34' y='22' width='320' height='186' rx='5' fill='#1d4ed8'/>" + "".join(f"<path d='M{x} 22v186' stroke='#60a5fa' stroke-width='.8' opacity='.5'/>" for x in range(54, 350, 20)) + "".join(f"<path d='M34 {y}h320' stroke='#60a5fa' stroke-width='.8' opacity='.5'/>" for y in range(42, 206, 20))
+    for k in range(8):
+        a = k * math.pi / 4; x, y = 176 + 74 * math.cos(a), 115 + 62 * math.sin(a); g += f"<circle cx='{x:.0f}' cy='{y:.0f}' r='20' fill='none' stroke='#fff' stroke-width='2.4'/>" + T(round(x), round(y + 6), str((k + 2) % 8 + 1), 16, "#fff", 700, "middle") + line(f"M{176+26*math.cos(a):.0f} {115+24*math.sin(a):.0f}L{176+52*math.cos(a):.0f} {115+41*math.sin(a):.0f}", "#bfdbfe", 2)
+    g += "<circle cx='176' cy='115' r='22' fill='none' stroke='#fff' stroke-width='3'/>" + li("coin", 176, 115, 28, "#fff", 2.6) + line("M282 172h54M282 184h54M282 196h34", "#bfdbfe", 2.4) + "</g>"
+    g += "<circle cx='330' cy='38' r='8' fill='#facc15'/>" + line("M328 44L298 132M332 44L366 128", "#e8edf7", 6) + line("M298 132l-4 14", "#facc15", 4) + line("M366 128l5 14", "#94a3c8", 3) + line("M314 88q18 10 36 0", "#facc15", 4)
+    return g + "<g transform='translate(48 206) rotate(-9)'><path d='M0 0h92v11H0z' fill='#fb923c'/><path d='M92 0l17 5.500-17 5.500z' fill='#fde68a'/><rect x='-11' width='12' height='11' rx='3' fill='#f472b6'/></g>"
+def sc_puzzle(c):
+    piece = lambda x, y, col, q=0: f"<g transform='translate({x} {y}) rotate({q})'><path d='M0 0h32q-8-20 10-20t10 20h32v32q20-8 20 10t-20 10v32H0V52q20 8 20-10T0 32z' fill='{col}' stroke='#0b1430' stroke-width='2'/></g>"
+    g = GROUND + piece(42, 40, "#fb923c") + piece(126, 40, "#38bdf8") + piece(42, 124, "#34d399") + piece(126, 124, "#a78bfa")
+    g += "".join(li(ic, x, y, 32, "#0b1430", 3.2) for ic, x, y in (("cap", 92, 86), ("flask", 176, 86), ("coin", 92, 170), ("play", 176, 170)))
+    g += "<g opacity='.95'>" + piece(274, 58, "#facc15", 14) + li("flag", 310, 114, 32, "#0b1430", 3.2) + "</g>" + dots("M268 130Q250 124 238 110", "#fde68a", 3.4)
+    return g
+def sc_streams(c):
+    g = "<path d='M-400 160L-60 60 40 96 120 22 196 80 270 14 356 88 460 40 700 150v100H-400z' fill='#24306f'/><path d='M120 22l-22 21 14 6 12-9 14 12 12-7zM270 14l-26 22 16 6 12-10 12 12 16-8z' fill='#e8edf7'/><path d='M-400 176q300-24 600-10t400-6v90H-400z' fill='#14532d'/>"
+    S_ = ((44, 92, "heart", "#38bdf8", 1), (96, 62, "chat", "#94a3b8", 0), (148, 44, "rocket", "#94a3b8", 0), (200, 82, "flag", "#94a3b8", 0), (252, 40, "doc2", "#94a3b8", 0), (304, 50, "seal", "#94a3b8", 0), (356, 92, "chart", "#94a3b8", 0))
+    for x, y, ic, col, on in S_: d = f"M{x} {y+18}C{x} {y+70} {200+(x-200)*.75:.0f} 150 {200+(x-200)*.55:.0f} 196"; g += line(d, "#38bdf8", 11) if on else dots(d, "#7dd3fc", 5)
+    g += "<ellipse cx='200' cy='206' rx='142' ry='24' fill='#0ea5e9'/>" + line("M116 204q12-6 24 0t24 0M232 212q12-6 24 0t24 0", "#bae6fd", 2.6)
+    return g + "".join(med(x, y, ic, "#fb923c" if on else col, 19, "" if on else "3 5") for x, y, ic, col, on in S_) + med(200, 200, "flask", "#34d399", 21)
+def sc_board(c):
+    g = "<rect x='24' y='10' width='352' height='218' rx='8' fill='#8a5a34'/><rect x='34' y='20' width='332' height='198' rx='4' fill='#c98c5a'/>"
+    X_ = [(60 + 112 * (k % 3), 32 + 62 * (k // 3), (-4, 3, -2, 4, -3, 2, -2, 4, -4)[k]) for k in range(9)]
+    g += line("M88 50L196 42 308 54 200 108 92 112 200 170 310 172", "#ef4a6b", 2, o=.9)
+    for k, (x, y, q) in enumerate(X_):
+        ic, col = (("eye", "#0f766e"), ("drop", "#be123c"), ("chart", "#6d28d9"), ("leaf", "#15803d"), ("shelf", "#475569"), ("chat", "#0369a1"), ("medal", "#1d4ed8"), ("cart", "#b45309"), ("doc2", "#334155"))[k]
+        g += f"<g transform='rotate({q} {x+30} {y+26})'><rect x='{x}' y='{y}' width='62' height='52' rx='2' fill='#f8f4e6'/><rect x='{x+5}' y='{y+5}' width='52' height='34' fill='{col}'/>" + li(ic, x + 31, y + 22, 24, "#fff", 3) + f"<circle cx='{x+31}' cy='{y+1}' r='4.500' fill='#facc15'/><path d='M{x+12} {y+45}h38' stroke='#94a3b8' stroke-width='2.600'/></g>"
+    return g
+def sc_bottles(c):
+    g = moon(344, 40, 17)
+    for y, col, o in ((126, "#1d4ed8", .55), (152, "#0369a1", .8), (184, "#0c4a6e", 1)): g += f"<path d='M-400 {y}" + "".join(f"q25-14 50 0t50 0" for _ in range(10)) + f"V260H-400z' fill='{col}' opacity='{o}'/>"
+    for x, y, q, k, ic in ((66, 116, -18, .8, "anchor"), (180, 146, 14, 1.15, "chat"), (314, 134, -12, .9, "cap")):
+        g += f"<g transform='translate({x} {y}) rotate({q}) scale({k})'><path d='M-44-20h62q10 0 14 10h20v20H32q-4 10-14 10h-62q-10 0-10-10v-20q0-10 10-10z' fill='#a7f3d0' fill-opacity='.38' stroke='#d1fae5' stroke-width='3'/><rect x='50' y='-12' width='12' height='24' rx='3' fill='#c98c5a'/><rect x='-40' y='-12' width='54' height='24' rx='4' fill='#fff7d6'/><path d='M-32-4h38M-32 4h26' stroke='#94a3b8' stroke-width='3'/><circle cx='4' cy='5' r='5' fill='#ef4a6b'/></g>"
+    return g + "".join(line(f"M{x} {y}q10-6 20 0t20 0", "#bae6fd", 2.6, o=.8) for x, y in ((20, 172), (120, 206), (232, 186), (330, 210)))
+def sc_compass(c):
+    g = "<circle cx='200' cy='118' r='106' fill='#141b4a' stroke='#fbbf24' stroke-width='6'/><circle cx='200' cy='118' r='58' fill='#0b1430' stroke='#475a94' stroke-width='2.4'/>"
+    for k, (ic, col) in enumerate((("plate", "#f472b6"), ("leaf", "#4ade80"), ("wave", "#2dd4bf"), ("flask", "#38bdf8"), ("bulb", "#facc15"), ("drop", "#22d3ee"), ("flag", "#94a3b8"), ("heart", "#ef4a6b"), ("box", "#fb923c"))):
+        a = -math.pi / 2 + k * 2 * math.pi / 9; g += med(round(200 + 82 * math.cos(a)), round(118 + 82 * math.sin(a)), ic, col, 18)
+    return g + "<g transform='rotate(38 200 118)'><path d='M200 66l13 52h-26z' fill='#ef4a6b'/><path d='M200 170l13-52h-26z' fill='#e8edf7'/></g><circle cx='200' cy='118' r='7' fill='#fbbf24'/>"
+def sc_lenses(c):
+    g = GROUND + "<rect x='60' y='190' width='280' height='26' rx='6' fill='#8a5a34'/>"
+    for x, y, ic, col in ((62, 92, "box", "#fb923c"), (154, 70, "flask", "#34d399"), (246, 92, "chart", "#a78bfa"), (338, 70, "cart", "#facc15")):
+        g += line(f"M{x} {y+40}V194", "#94a3c8", 8) + f"<circle cx='{x}' cy='{y}' r='38' fill='{col}' fill-opacity='.2' stroke='{col}' stroke-width='6'/>" + li(ic, x, y, 42, "#fff", 2.4) + line(f"M{x-24} {y-12}q6-14 18-17", "#fff", 3.4, o=.7)
+    return g
+def sc_maquette(c):
+    g = "<rect x='-400' y='196' width='1000' height='60' fill='#5f3c20'/><rect x='38' y='172' width='324' height='26' rx='4' fill='#c98c5a'/><rect x='50' y='164' width='300' height='10' fill='#e8d3b0'/>"
+    for x, w, h, ic in ((66, 52, 58, "cap"), (128, 46, 96, "code"), (184, 58, 74, "flask"), (252, 42, 112, "gear"), (304, 38, 48, "page")):
+        g += f"<path d='M{x} 164v-{h}h{w}v{h}z' fill='#f8f4e6'/><path d='M{x} {164-h}l12-12h{w}l-12 12z' fill='#fff'/><path d='M{x+w} 164v-{h}l12-12v{h+12}z' fill='#cdbf9f'/>" + li(ic, x + w / 2, 164 - h / 2, min(w, h) * .55, "#8a7a58", 3)
+    g += "<g transform='translate(30 206)'><rect width='220' height='20' rx='3' fill='#fbbf24'/>" + "".join(f"<path d='M{x} 0v{10 if (x-8) % 40 else 15}' stroke='#5f3c20' stroke-width='2'/>" for x in range(8, 216, 10)) + "</g>"
+    g += line("M44 164V34M34 34h20M34 164h20", "#facc15", 3) + line("M37 42l7-8 7 8M37 156l7 8 7-8", "#facc15", 3)
+    return g + "<g transform='translate(276 214) rotate(-7)'><path d='M0 0h84v9H0z' fill='#38bdf8'/><path d='M84 0l14 4.500-14 4.500z' fill='#fde68a'/></g>"
+def sc_onekey(c):
+    g = GROUND
+    for x, h, ic, col in ((196, 96, "cap", "#34d399"), (248, 128, "play", "#fb923c"), (300, 108, "page", "#38bdf8"), (352, 136, "brush", "#f472b6")):
+        g += f"<rect x='{x-22}' y='{226-h}' width='44' height='{h}' rx='5' fill='#24306f'/><path d='M{x-27} {228-h}L{x} {204-h}l27 24z' fill='{col}'/>" + li(ic, x, 250 - h, 26, "#fff", 3) + f"<path d='M{x-13} 226v-34q0-13 13-13t13 13v34z' fill='{col}'/><circle cx='{x}' cy='200' r='4.500' fill='#0b1430'/><path d='M{x-2.5} 200h5l2 13h-9z' fill='#0b1430'/>"
+    g += "<g transform='rotate(-16 90 128)'><circle cx='52' cy='128' r='36' fill='none' stroke='#fbbf24' stroke-width='15'/><path d='M88 121h86v15H88zM140 134h12v22h-12zM160 134h14v28h-14z' fill='#fbbf24'/></g>" + li("person", 52, 139, 32, "#fff", 3)
+    return g
+def sc_vase(c):
+    g = "<path d='M-400 206H600v50H-400z' fill='#5f3c20'/><path d='M-400 206H600' stroke='#8a5a34' stroke-width='6'/>"
+    out = "M170 40h60l-8 26q54 26 54 76 0 40-44 62h-64q-44-22-44-62 0-50 54-76z"
+    g += f"<path d='{out}' fill='#22d3ee' fill-opacity='.1' stroke='#a5f3fc' stroke-width='3' stroke-dasharray='5 7'/>"
+    g += "<path d='M168 204q-44-22-44-62 0-16 6-30l42 20 12 40-8 32z' fill='#c2703d'/><path d='M176 204l10-34 40-10 12 40-6 4z' fill='#d98a50'/><path d='M132 108q12-28 46-42l16 26-20 38z' fill='#d98a50'/><path d='M170 132l12 40 44-12' fill='none' stroke='#fbbf24' stroke-width='4'/><path d='M132 110l42 20 20-38' fill='none' stroke='#fbbf24' stroke-width='4'/><path d='M136 158q12 8 26 8M148 96l24-12' stroke='#5b2f16' stroke-width='4' fill='none' stroke-linecap='round'/>"
+    for x, y, q, p in ((306, 176, 14, "M0 0l34-10 8 30-26 8z"), (346, 104, -20, "M0 0l28 4-6 30-26-8z"), (300, 66, 24, "M0 0l30-8 4 24-26 6z"), (44, 184, -8, "M0 0l32-12 6 26-28 6z")): g += f"<path transform='translate({x} {y}) rotate({q})' d='{p}' fill='#c2703d' stroke='#f0b080' stroke-width='2'/>"
+    g += dots("M300 80Q270 78 240 84", "#a5f3fc", 3) + dots("M344 118Q300 116 262 128", "#a5f3fc", 3) + med(66, 60, "page", "#94a3b8", 20) + med(66, 122, "eye", "#22d3ee", 20)
+    return g
+def sc_telephone(c):
+    g = GROUND + "<path d='M58 206q-4-66 34-86h76q38 20 34 86z' fill='#0ea5e9'/><circle cx='130' cy='164' r='34' fill='#0b1430'/><circle cx='130' cy='164' r='11' fill='#e8edf7'/>"
+    for k in range(9): a = math.radians(-210 + k * 32); g += f"<circle cx='{130+23*math.cos(a):.1f}' cy='{164+23*math.sin(a):.1f}' r='4.500' fill='#7dd3fc'/>"
+    g += "<path d='M46 106q-6-34 26-36 14 0 16 16h84q2-16 16-16 32 2 26 36-4 10-20 10-18 0-20-14H86q-2 14-20 14-16 0-20-10z' fill='#0369a1'/>" + "<path d='M202 190q22 10 24-8t20-8' fill='none' stroke='#7dd3fc' stroke-width='5' stroke-linecap='round'/>"
+    g += "<rect x='246' y='84' width='126' height='88' rx='7' fill='#94a3c8'/><rect x='253' y='91' width='112' height='74' rx='3' fill='#0b1430'/><path d='M234 206l12-32h126l12 32z' fill='#c7d5ee'/>" + li("code", 309, 118, 40, "#22d3ee", 3) + line("M276 148h36M320 148h22", "#475a94", 4)
+    return g + med(270, 42, "check", "#34d399", 21) + med(340, 42, "check", "#34d399", 21)
+def sc_signpost(c):
+    g = "<path d='M-400 206q300-30 600-10t400-4v60H-400z' fill='#14532d'/>" + moon(48, 48, 15) + "<path d='M192 226V22h16v204z' fill='#8a5a34'/><path d='M190 22l10-12 10 12z' fill='#a0673f'/>"
+    for y, r, col, ic, w in ((30, 1, "#34d399", "flask", 128), (64, 0, "#818cf8", "seal", 136), (98, 1, "#fb923c", "play", 112), (132, 0, "#fbbf24", "shelf", 124), (166, 1, "#22d3ee", "code", 134)):
+        d = f"M180 {y}h{w}l18 14-18 14h-{w}z" if r else f"M220 {y}h-{w}l-18 14 18 14h{w}z"; x = 180 + w - 14 if r else 220 - w + 14
+        g += f"<path d='{d}' fill='{col}'/>" + li(ic, x, y + 14, 22, "#0b1430", 3.6) + (line(f"M194 {y+14}h{w-52}", "#0b1430", 5, o=.55) if r else line(f"M206 {y+14}h-{w-52}", "#0b1430", 5, o=.55))
+    return g
+def sc_cobweb(c):
+    g = "<path d='M-10-10L110 236M410-10L292 236M-10 70L410 176M-10 190L410 44M200-10V236' stroke='#64748b' stroke-width='2' fill='none'/>"
+    for r in (32, 62, 94):
+        pts = [(200 + 1.5 * r * math.cos(a), 118 + r * math.sin(a)) for a in [math.radians(x) for x in (14.2, 64, 90, 116, 160.8, 194.2, 244, 270, 296, 340.8)]]
+        g += "<path d='M" + "".join(f"{x:.0f} {y:.0f}Q{(x+x2)/2*.9+20:.0f} {(y+y2)/2*.9+11.8:.0f} " for (x, y), (x2, y2) in zip(pts, pts[1:] + pts[:1])) + f"{pts[0][0]:.0f} {pts[0][1]:.0f}' fill='none' stroke='#cbd5e1' stroke-width='2'/>"
+    for x, y, ic, col in ((108, 86, "person", "#f472b6"), (290, 82, "flask", "#34d399"), (292, 158, "page", "#38bdf8"), (112, 156, "globe", "#fbbf24"), (200, 40, "play", "#fb923c"), (200, 202, "flag", "#a78bfa")): g += med(x, y, ic, col, 20)
+    return g + "<path d='M184 112q-18-12-26-4M184 120q-18 0-24 10M216 112q18-12 26-4M216 120q18 0 24 10' stroke='#e8edf7' stroke-width='3' fill='none' stroke-linecap='round'/><ellipse cx='200' cy='120' rx='19' ry='17' fill='#e8edf7'/><circle cx='194' cy='116' r='3.500' fill='#0b1430'/><circle cx='206' cy='116' r='3.500' fill='#0b1430'/>" + line("M193 125q7 5 14 0", "#0b1430", 2.4)
+def sc_balloons(c):
+    g = GROUND
+    for x, y, col, s, ic in ((58, 70, "#38bdf8", "14", "flask"), (142, 50, "#f472b6", "11", "page"), (228, 74, "#34d399", "7", "seal"), (322, 52, "#fbbf24", "5", "code")):
+        g += line(f"M{x} {y+40}Q{x+9} {y+80} {x} 190", "#cbd5e1", 2.4) + f"<ellipse cx='{x}' cy='{y}' rx='34' ry='40' fill='{col}'/><path d='M{x-6} {y+46}l6-8 6 8z' fill='{col}'/>" + line(f"M{x-20} {y-12}q3-14 14-18", "#fff", 4, o=.6) + T(x, y + 11, s, 30, "#0b1430", 700, "middle") + f"<path d='M{x-28} 226l5-34q1-6 8-6h30q7 0 8 6l5 34z' fill='#64748b'/>" + li(ic, x, 207, 25, "#fff", 3)
+    return g
+def sc_van(c):
+    g = GROUND + line("M-400 224H600", "#94a3c8", 3) + "<g transform='translate(-34 0)'><rect x='118' y='74' width='158' height='124' rx='6' fill='#0d9488'/><path d='M276 110h46q8 0 12 8l22 38v42h-80z' fill='#14b8a6'/><path d='M290 122h28l16 30h-44z' fill='#bae6fd'/><rect x='118' y='178' width='238' height='14' fill='#0f766e'/>"
+    for x in (164, 312): g += f"<circle cx='{x}' cy='200' r='22' fill='#0b1430' stroke='#94a3c8' stroke-width='6'/><circle cx='{x}' cy='200' r='6' fill='#94a3c8'/>"
+    g += li("page", 197, 122, 62, "#ccfbf1", 2.6) + "".join(line(f"M{x} {y}h{w}", "#5eead4", 4, o=.6) for x, y, w in ((76, 100, 26), (62, 122, 40), (84, 144, 18)))
+    return g + "</g><rect x='2' y='176' width='46' height='42' fill='#c98c5a'/><path d='M2 190h46M25 176v14' stroke='#8a5a34' stroke-width='3'/>" + "<g transform='translate(-16 0)'><path d='M378 226v-74' stroke='#8a5a34' stroke-width='6'/><path d='M352 126h40l16 14-16 14h-40z' fill='#fbbf24'/>" + li("door", 372, 140, 20, "#0b1430", 3.6) + "</g>"
+def sc_torch(c):
+    g = "<path d='M120 104L420 34V214z' fill='#fde68a' opacity='.16'/>" + GROUND
+    g += "<path d='M66 60V40' stroke='#94a3c8' stroke-width='5'/><circle cx='66' cy='36' r='7' fill='#22d3ee'/><rect x='30' y='58' width='72' height='56' rx='14' fill='#c7d5ee'/><rect x='40' y='70' width='52' height='26' rx='11' fill='#0b1430'/><circle cx='55' cy='83' r='6' fill='#22d3ee'/><circle cx='78' cy='83' r='6' fill='#22d3ee'/><rect x='38' y='120' width='56' height='66' rx='12' fill='#94a3c8'/><path d='M50 186v36M82 186v36' stroke='#64748b' stroke-width='13'/><path d='M90 136q18 4 26-16' stroke='#64748b' stroke-width='11' fill='none' stroke-linecap='round'/><rect x='106' y='94' width='28' height='17' rx='4' fill='#fbbf24' transform='rotate(-4 120 102)'/>"
+    for x, y, ic, col, on in ((196, 170, "code", "#38bdf8", 1), (258, 170, "gear", "#a78bfa", 1), (320, 170, "clock", "#94a3b8", 0), (228, 112, "cap", "#34d399", 1), (290, 112, "play", "#fb923c", 1)):
+        g += (f"<rect x='{x}' y='{y}' width='54' height='54' rx='6' fill='{col}'/>" + li(ic, x + 27, y + 28, 32, "#0b1430", 3.2)) if on else (f"<rect x='{x}' y='{y}' width='54' height='54' rx='6' fill='#0b1430' stroke='#fde68a' stroke-width='3' stroke-dasharray='5 6'/>" + li(ic, x + 27, y + 28, 30, "#fde68a", 2.6))
+    return g
+def sc_clockwork(c):
+    def cog(x, y, r, n, col):
+        return "".join(f"<rect x='{x-r*.16:.1f}' y='{y-r-r*.17:.1f}' width='{r*.32:.1f}' height='{r*.4:.1f}' rx='2' fill='{col}' transform='rotate({k*360/n:.1f} {x} {y})'/>" for k in range(n)) + f"<circle cx='{x}' cy='{y}' r='{r}' fill='{col}'/><circle cx='{x}' cy='{y}' r='{r*.62:.0f}' fill='#0b1430'/>"
+    g = "<g transform='translate(-24 0)'><rect x='34' y='12' width='332' height='206' rx='26' fill='#24306f' stroke='#fbbf24' stroke-width='7'/>"
+    for x, y, r, n, col, ic in ((118, 88, 48, 12, "#2dd4bf", "page"), (214, 132, 44, 11, "#fbbf24", "code"), (300, 78, 40, 10, "#f472b6", "globe"), (96, 180, 21, 8, "#94a3b8", ""), (310, 176, 24, 8, "#818cf8", "")): g += cog(x, y, r, n, col) + (li(ic, x, y, r * .75, "#fff", 3) if ic else "")
+    return g + "<path d='M366 108h20v14h-20z' fill='#94a3c8'/><path d='M386 92q26 0 26 23t-26 23z' fill='#fbbf24'/></g>"
+def sc_honeycomb(c):
+    hexa = lambda x, y, r: "M" + "L".join(f"{x+r*math.cos(math.radians(60*k-30)):.1f} {y+r*math.sin(math.radians(60*k-30)):.1f}" for k in range(6)) + "z"
+    g = ""
+    I = (("shelf", 134, 58), ("flask", 192, 58), ("seal", 250, 58), ("page", 105, 108), ("play", 163, 108), ("doc2", 221, 108), ("cap", 279, 108), ("pencil", 163, 158), ("code", 221, 158))
+    for k, (ic, x, y) in enumerate(I): g += f"<path d='{hexa(x, y + 8, 31)}' fill='{'#f59e0b' if k % 2 else '#fbbf24'}' stroke='#92400e' stroke-width='3'/>" + li(ic, x, y + 8, 30, "#451a03", 3.2)
+    g += "<path d='M221 196q-3 12 0 20 6-8 0-20z' fill='#fbbf24'/>" + dots("M368 196Q300 214 268 184", "#fde68a", 3)
+    return g + "<g transform='translate(344 58)'><ellipse cx='-8' cy='-20' rx='11' ry='19' fill='#bae6fd' opacity='.85' transform='rotate(-24 -8 -20)'/><ellipse cx='12' cy='-20' rx='11' ry='19' fill='#bae6fd' opacity='.85' transform='rotate(18 12 -20)'/><ellipse rx='28' ry='18' fill='#fbbf24'/><path d='M-6-17v34M7-17v34' stroke='#451a03' stroke-width='7'/><circle cx='-26' cy='-2' r='13' fill='#c7d5ee'/><circle cx='-30' cy='-3' r='4' fill='#0e7490'/><path d='M-30-14l-7-11' stroke='#c7d5ee' stroke-width='3'/><circle cx='-38' cy='-27' r='3.500' fill='#22d3ee'/></g>"

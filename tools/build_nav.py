@@ -145,6 +145,14 @@ def managed(path):
     return stem in SECTION and stem not in MAP["frozen"] and stem not in FRAMED
 
 
+def keep_frame(path, text):
+    """For a generator of a whole page: its new text, set into the frame that tools/build_doors.py keeps in that page."""
+    page = open(os.path.join(ROOT, path), encoding="utf-8").read()
+    if page.count(M_END) != 1 or page.count(P_START) != 1:
+        sys.exit(path + ": the frame of tools/build_doors.py is missing")
+    return page.split(M_END)[0] + "\n\n".join([M_END, text.split("</div>\n", 1)[1].strip(), P_START]) + page.split(P_START)[1]
+
+
 def apply(path, text):
     """The page text with its breadcrumb and footer (idempotent)."""
     if not managed(path):

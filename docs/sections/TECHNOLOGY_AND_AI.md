@@ -4,33 +4,62 @@
 
 # Technology and AI
 
-A small team runs many projects at once. Two things help: a shared base with one account and one payment for all, and AI agents that take on the rough work. People keep the last word.
+ASRP builds its work around artificial intelligence. It has its own AI agents: 915 roles, from neuroscience to journalism. Its own program for working with them, AION. Its own shared memory, from which the agents take facts. The team is three people, and they always have the last word.
 
 <picture><source media="(max-width: 600px)" srcset="../assets/sections/open-tech-mobile.en.svg"><img src="../assets/sections/open-tech.en.svg" width="100%" alt="On the left a cloud of dozens of linked dots, the AI agents. A finished draft goes from them to a person, who puts a green mark on it."></picture>
 
 *On the left a cloud of dozens of linked dots, the AI agents. A finished draft goes from them to a person, who puts a green mark on it.*
 
-**On this page:** [One entrance for every project](#one-entrance-for-every-project) · [How the AI agents work](#how-the-ai-agents-work) · [What it is linked with](#what-it-is-linked-with) · [Software for others](#software-for-others) · [Where next](#where-next)
+**On this page:** [How the work goes](#how-the-work-goes) · [Our own agents: 915 roles](#our-own-agents-915-roles) · [Our own engineering environment: AION](#our-own-engineering-environment-aion) · [People learn to work with AI](#people-learn-to-work-with-ai) · [Shared memory](#shared-memory) · [One entrance for every project](#one-entrance-for-every-project) · [What technology gives the other projects](#what-technology-gives-the-other-projects) · [Software for others](#software-for-others) · [Where next](#where-next)
 
-## One entrance for every project
+## How the work goes
 
-<picture><source media="(max-width: 600px)" srcset="../assets/sections/story-tech-mobile.en.svg"><img src="../assets/sections/story-tech.en.svg" width="100%" alt="One account, a purchase, a shared payment, access"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/sections/story-tech-work-mobile.en.svg"><img src="../assets/sections/story-tech-work.en.svg" width="100%" alt="A task, a specialist agent, a reviewing agent, a person&#x27;s decision"></picture>
 
-A reader signs up once and enters the school, the journal, the media outlet and the art marketplace under one name. A shared service, asrp.tech, stands behind this. Projects need no accounts or tills of their own, so a new one can start selling sooner.
+An AI agent is a program built on a language model and given one profession: a statistician, an editor, a sensor engineer. A person sets a task, the system finds the agent with the right profession, and that agent prepares a draft. Then another agent, whose job is to find errors, looks at the work. A person decides. Every run leaves a record: who did it, who checked it and what came out.
 
-<a href="../TECH_BACKBONE.md"><img align="left" width="84" src="../assets/sections/tile-backbone.svg" alt="asrp.tech, the backbone"></a>
-**[asrp.tech, the backbone](../TECH_BACKBONE.md)** · running<br>
-Who has signed in, whether the author is accredited, what is paid for: asrp.tech answers these. What a person may do next is up to each product.<br clear="left">
+An example: in the [ASRP.media](../PRODUCT_MEDIA.md) newsroom 30 agents prepare drafts of articles, and every publication passes through two different people. No agent can publish anything on its own.
 
-## How the AI agents work
+## Our own agents: 915 roles
 
-ASRP's hierarchy has 915 AI agents, each with a role described in writing. In the ASRP.media newsroom, for example, 30 agents prepare drafts, but every publication passes through two different people. No agent can publish anything on its own.
+The roles form a hierarchy, like departments in an institute: medicine, neuroscience, physics, electronics, biology, statistics, law, design, journalism. Each role has a written description: what the agent can do, which tools it uses and to whom it hands the work. If the right specialist is missing, the system says so, and a new role is described. 866 of the 915 roles have passed self-checking.
+
+## Our own engineering environment: AION
+
+The team needs strong help from AI. But it does not want to hand its work to someone else's service unprotected, and it does not want to take a model at its word. So ASRP writes its own program, AION. It gives one window for different models and for all the agents, and a few rules:
+
+- **Your own computer first.** Some models run right on it, with no internet.
+- **To the cloud only through a filter.** Before sending, names, e-mail addresses and numbers are replaced with stand-in words and put back in the answer.
+- **A person confirms an action.** An agent may write a file or run a command only after consent.
+- **The checker is not the maker.** Work counts as unfinished until someone else accepts it.
 
 <a href="../AION_AND_AGENTS.md"><img align="left" width="84" src="../assets/sections/tile-aion.svg" alt="AION and the agents hierarchy"></a>
 **[AION and the agents hierarchy](../AION_AND_AGENTS.md)** · in development<br>
-AION is being built for especially complex technology: gather documents and images, compare hypotheses, calculate a design, have it checked. Today it is an internal prototype; the full cycle is only described so far.<br clear="left">
+Today AION is an internal prototype. The aim is larger: to carry projects of especially complex technology from gathering documents to calculation and review. The same page has the hierarchy's figures and what is still to be done.<br clear="left">
 
-## What it is linked with
+AION is fitted to a kind of work with packages. Two are ready: IT, for repositories and plans, and Course, which compares a course with its version on the school's site. Packages for the newsroom and for course authors are planned in the same way.
+
+## People learn to work with AI
+
+Everyone at ASRP works this way: a task goes to an agent, and a result is accepted only with a record of its review. Staff and contractors are taught this. For everyone else the [Arcanum12th school](../SCHOOL.md) has the course AI Agents.
+
+## Shared memory
+
+An agent must not invent facts about the company. So ASRP keeps an open memory: more than a thousand statements, each with its source and status. Its own agents read it, and so do outside AI assistants when asked about ASRP. More: [Memory and hubs](REPOSITORIES.md).
+
+## One entrance for every project
+
+<picture><source media="(max-width: 600px)" srcset="../assets/sections/story-tech-mobile.en.svg"><img src="../assets/sections/story-tech.en.svg" width="100%" alt="One account, choosing a paper, a course or a painting, a shared payment, access"></picture>
+
+A reader signs up once and enters the school, the journal, the media outlet and the art marketplace under one name. A shared service, asrp.tech, stands behind this. Projects need no accounts or tills of their own, so a new one can start selling sooner.
+
+<a href="../TECH_BACKBONE.md"><img align="left" width="84" src="../assets/sections/tile-backbone.svg" alt="asrp.tech: shared account and payment"></a>
+**[asrp.tech: shared account and payment](../TECH_BACKBONE.md)** · running<br>
+Who has signed in, whether the author is accredited, what is paid for: asrp.tech answers these. What a person may do next is up to each product.<br clear="left">
+
+## What technology gives the other projects
+
+<picture><source media="(max-width: 600px)" srcset="../assets/sections/story-links-tech-mobile.en.svg"><img src="../assets/sections/story-links-tech.en.svg" width="100%" alt="Technology already gives four platforms one account, the school a check of a course against the site, the newsroom agents&#x27; drafts, and itself takes facts from the open memory. Planned: AION picks an agent for a task, and part of the income from orders goes to research"></picture>
 
 **Exists today**
 
@@ -50,8 +79,6 @@ AION is being built for especially complex technology: gather documents and imag
 <a href="../CONTRACT_ENGINEERING.md"><img align="left" width="84" src="../assets/sections/tile-contract.svg" alt="Contract engineering"></a>
 **[Contract engineering](../CONTRACT_ENGINEERING.md)** · running<br>
 ASRP's engineers also write software for outside clients: telephony, voice AI, platforms for office work. Two examples, clients not named, are in the [open portfolio](https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public).<br clear="left">
-
-How AI assistants learn about ASRP is told in the section [Memory and hubs](REPOSITORIES.md).
 
 ## Where next
 

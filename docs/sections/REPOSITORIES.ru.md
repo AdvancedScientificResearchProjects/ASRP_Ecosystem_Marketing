@@ -4,33 +4,90 @@
 
 # Память и хабы
 
-ASRP хранит знания о себе открыто, и на это две причины. Человек может дойти от любого утверждения до его источника. А ИИ-ассистент, которого спросят об ASRP, может опереться на те же записи и ответить связно.
+Знания ASRP были разбросаны примерно по 165 репозиториям, сайтам и журналам. Теперь главное собрано в девяти открытых хабах, и у каждого утверждения указан источник. Это нужно человеку, который хочет проверить. И это нужно ИИ-ассистентам: их всё чаще спрашивают об ASRP вместо поисковика.
 
-<picture><source media="(max-width: 600px)" srcset="../assets/sections/open-repos-mobile.ru.svg"><img src="../assets/sections/open-repos.ru.svg" width="100%" alt="Полка с девятью светящимися книгами, по одной на каждый открытый хаб. Слева человек читает книгу, справа ИИ-ассистент отвечает на вопрос «Что за ASRP?»."></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/sections/open-repos-mobile.ru.svg"><img src="../assets/sections/open-repos.ru.svg" width="100%" alt="Полка с девятью светящимися книгами, по одной на каждый открытый хаб. Слева человек читает книгу, справа ИИ-ассистент отвечает на вопрос «Что такое ASRP?»."></picture>
 
-*Полка с девятью светящимися книгами, по одной на каждый открытый хаб. Слева человек читает книгу, справа ИИ-ассистент отвечает на вопрос «Что за ASRP?».*
+*Полка с девятью светящимися книгами, по одной на каждый открытый хаб. Слева человек читает книгу, справа ИИ-ассистент отвечает на вопрос «Что такое ASRP?».*
 
-## Что происходит с одной цифрой
+**На этой странице:** [Что происходит с одним утверждением](#что-происходит-с-одним-утверждением) · [Зачем это ИИ-ассистентам](#зачем-это-ии-ассистентам) · [Девять хабов](#девять-хабов) · [Найти нужное](#найти-нужное) · [Как мы ведём этот архив](#как-мы-ведём-этот-архив) · [Куда дальше](#куда-дальше)
+
+## Что происходит с одним утверждением
 
 <picture><source media="(max-width: 600px)" srcset="../assets/sections/story-repos-mobile.ru.svg"><img src="../assets/sections/story-repos.ru.svg" width="100%" alt="Утверждение получает источник, затем статус, затем попадает в ответ человеку или ИИ"></picture>
 
-В памяти ASRP каждое утверждение записано один раз. Рядом стоят источник, дата и статус: задокументировано, заявлено, открыто или опровергнуто. Если цифра изменилась, её исправляют в одном месте. Те же записи читают ИИ-ассистенты, для них есть короткая карта [`llms.txt`](../../llms.txt). Такая подготовка знаний для ответов ИИ называется GEO.
+Возьмём фразу «исследователи ASRP подали семь патентных заявок». В памяти она записана один раз. Рядом стоят документ, из которого это известно, дата и статус. Статусов четыре:
 
-<a href="../KNOWLEDGE_LAYER.ru.md"><img align="left" width="84" src="../assets/sections/tile-layer.svg" alt="Слой знаний и GEO"></a>
-**[Слой знаний и GEO](../KNOWLEDGE_LAYER.ru.md)** · работает<br>
-Зачем построены хабы, как хранится факт и что из этого читают машины. С этой страницы удобно начать.<br clear="left">
+- **Задокументировано:** так написано в документе. Таких записей 462.
+- **Заявлено:** так говорит сама ASRP, документа пока нет. Их 698.
+- **Открыто:** вопрос не решён. Их 88.
+- **Опровергнуто:** документ говорит обратное, рядом стоит исправление. Их 26.
+
+Если цифра изменилась, её правят в одном месте, а страницы собираются из записей заново.
 
 <a href="../MEMORY_FACTS.ru.md"><img align="left" width="84" src="../assets/sections/tile-facts.svg" alt="Факты в памяти"></a>
 **[Факты в памяти](../MEMORY_FACTS.ru.md)**<br>
 Цифры, патентные заявки, роли и суммы с этих страниц, и рядом с каждой её запись в памяти: статус, источник и формулировка.<br clear="left">
 
+## Зачем это ИИ-ассистентам
+
+Раньше человек искал компанию в поисковике и сам читал её сайт. Теперь он часто спрашивает ИИ-ассистента, например ChatGPT или Claude: «Чем занимается ASRP?» Ассистент отвечает по тому, что нашёл в открытом доступе. Найдёт обрывки и старые цифры, ответит с ошибками.
+
+Поэтому ASRP готовит свои знания так, чтобы машина могла их найти, понять и верно пересказать. Каждый факт записан отдельной строкой с источником. В начале лежит короткий путеводитель для ассистента, файл [`llms.txt`](../../llms.txt): в нём сказано, что это за компания и где что искать. Такая подготовка называется GEO, оптимизация для ИИ-поиска. Это то же, что давно делают для поисковиков, только читатель теперь ассистент.
+
+Проверяют это тоже на ИИ. Перед последним выпуском памяти три модели ответили по ней на 24 вопроса об ASRP, и все 72 ответа признаны верными; оценивала их тоже модель. Те же записи читают собственные [ИИ-агенты ASRP](TECHNOLOGY_AND_AI.ru.md).
+
+<a href="../KNOWLEDGE_LAYER.ru.md"><img align="left" width="84" src="../assets/sections/tile-layer.svg" alt="Слой знаний и GEO"></a>
+**[Слой знаний и GEO](../KNOWLEDGE_LAYER.ru.md)** · работает<br>
+Подробно: как хранится факт, какие файлы читают машины и чем память помогает продажам и агентам.<br clear="left">
+
 ## Девять хабов
 
-**Чтобы проверить.** [ASRP_All_Memory](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory) — память компании: кто, что, когда и откуда это известно. [ASRP_Research_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub) показывает, какие исследования идут и на какой они стадии. [ASRP_Patents_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub) хранит номера и даты патентных заявок, патентов пока не выдано.
+Хаб — это открытая папка на GitHub, где собрано всё по одной теме. Открыть её может любой.
 
-**Чтобы читать.** В [ASRP_ASRP.science_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents) лежат статьи журнала, в [ASRP_ASRP.media_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents) интервью и статьи СМИ. [ASRP_ASRP.press_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents) собрал то, что об ASRP писала пресса, а [ASRP_Arcanum12th_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents) — 68 бесплатных текстов школы.
+**Чтобы проверить**
 
-**Чтобы выбрать.** [ASRP_Courses_Catalog](https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog) рассказывает, чему учит каждый курс и кому он подойдёт. [asrp-portfolio-public](https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public) показывает две программы, сделанные для внешних клиентов.
+<a href="https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory"><img align="left" width="84" src="../assets/sections/tile-hub-memory.svg" alt="ASRP_All_Memory: память компании"></a>
+**[ASRP_All_Memory: память компании](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory)** · работает<br>
+Кто, что, когда и откуда это известно: 1 274 факта о людях, проектах и работах ASRP и связи между ними. С неё начинают и люди, и ИИ.<br clear="left">
+
+<a href="https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub"><img align="left" width="84" src="../assets/sections/tile-hub-research.svg" alt="ASRP_Research_Hub: исследования"></a>
+**[ASRP_Research_Hub: исследования](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub)** · работает<br>
+Какие исследования идут и на какой они стадии: 14 исследований, пять из них открыты, 11 публикаций и отчётов.<br clear="left">
+
+<a href="https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub"><img align="left" width="84" src="../assets/sections/tile-hub-patents.svg" alt="ASRP_Patents_Hub: патентные заявки"></a>
+**[ASRP_Patents_Hub: патентные заявки](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub)** · работает<br>
+Номера и даты семи заявок, которые исследователи подали от своего имени. Патентов пока не выдано.<br clear="left">
+
+**Чтобы читать**
+
+<a href="https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents"><img align="left" width="84" src="../assets/sections/tile-hub-science.svg" alt="ASRP_ASRP.science_Documents: статьи журнала"></a>
+**[ASRP_ASRP.science_Documents: статьи журнала](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents)** · работает<br>
+Три статьи собственного журнала ASRP, у каждой есть DOI.<br clear="left">
+
+<a href="https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"><img align="left" width="84" src="../assets/sections/tile-hub-media.svg" alt="ASRP_ASRP.media_Documents: материалы СМИ"></a>
+**[ASRP_ASRP.media_Documents: материалы СМИ](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents)** · работает<br>
+29 материалов ASRP.media: 18 интервью, девять статей и два исследовательских материала.<br clear="left">
+
+<a href="https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents"><img align="left" width="84" src="../assets/sections/tile-hub-press.svg" alt="ASRP_ASRP.press_Documents: что писала пресса"></a>
+**[ASRP_ASRP.press_Documents: что писала пресса](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents)** · работает<br>
+61 публикация с 29 сайтов за 2021–2026 годы. Больше половины, 36, написали другие издания.<br clear="left">
+
+<a href="https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"><img align="left" width="84" src="../assets/sections/tile-hub-school.svg" alt="ASRP_Arcanum12th_Documents: тексты школы"></a>
+**[ASRP_Arcanum12th_Documents: тексты школы](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents)** · работает<br>
+68 бесплатных текстов школы Arcanum12th, 46 из них на русском и английском.<br clear="left">
+
+**Чтобы выбрать**
+
+<a href="https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog"><img align="left" width="84" src="../assets/sections/tile-hub-courses.svg" alt="ASRP_Courses_Catalog: каталог курсов"></a>
+**[ASRP_Courses_Catalog: каталог курсов](https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog)** · работает<br>
+Чему учит каждый курс и кому он подойдёт: 15 курсов, 14 из них в продаже.<br clear="left">
+
+<a href="https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public"><img align="left" width="84" src="../assets/sections/tile-hub-portfolio.svg" alt="asrp-portfolio-public: программы для клиентов"></a>
+**[asrp-portfolio-public: программы для клиентов](https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public)** · работает<br>
+Два примера программ, сделанных для внешних клиентов. Имена клиентов не названы.<br clear="left">
+
+## Найти нужное
 
 <a href="../WHERE_THINGS_ARE.ru.md"><img align="left" width="84" src="../assets/sections/tile-where.svg" alt="Где что лежит"></a>
 **[Где что лежит](../WHERE_THINGS_ARE.ru.md)**<br>

@@ -145,7 +145,7 @@ def facts_page(lang, claims, facts, source, pattern):
               "are not shown; that every claim is on its pages and each page links to its fact; that this page "
               "is current. Test: `tests/test_memory_sync.py`."]
     import build_nav
-    return build_nav.apply("docs/MEMORY_FACTS%s.md" % (".ru" if ru else ""), "\n".join(L) + "\n")
+    return build_nav.keep_frame("docs/MEMORY_FACTS%s.md" % (".ru" if ru else ""), "\n".join(L) + "\n")
 
 
 def run(root=ROOT, write=False, claims_override=None):

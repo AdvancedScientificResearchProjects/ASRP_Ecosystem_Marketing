@@ -7,9 +7,9 @@
 <!-- section-nav:start -->
 <!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-team-mobile.ru.svg"><img src="assets/sections/open-team.ru.svg" width="100%" alt="Три рабочих места: карта маршрута, колба с ростком, ноутбук с кодом. Это знаки работы, а не портреты."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-team-mobile.ru.svg"><img src="assets/sections/open-team.ru.svg" width="100%" alt="Три рабочих места: карта маршрута, колба с ростком, ноутбук с кодом."></picture>
 
-*Три рабочих места: карта маршрута, колба с ростком, ноутбук с кодом. Это знаки работы, а не портреты.*
+*Три рабочих места: карта маршрута, колба с ростком, ноутбук с кодом.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-team-mobile.ru.svg"><img src="assets/sections/facts-team.ru.svg" width="100%" alt="Главное. Денис Банченко: основатель, CEO; Валерия Овсянникова: основатель, CBE; Михаил Капустин: сооснователь, CTO"></picture>
 
@@ -31,11 +31,11 @@
 
 <sub>Должность · Имя · Примечания</sub>
 
-<img align="left" width="64" src="assets/sections/in-flask-company-92.svg" alt=""> <!-- claim:s-team-founder-cbe -->**Основатель, CBE**<br>Валерия Овсянникова<!-- /claim:s-team-founder-cbe --><br>Главный биомедицинский инженер — авторство и воспроизведение протоколов (плазма/агро/дрожжи)<br clear="left">
+<img align="left" width="110" src="assets/team/valeria-ovseannicova.png" alt="Валерия Овсянникова"> <!-- claim:s-team-founder-cbe -->**Основатель, CBE**<br>Валерия Овсянникова<!-- /claim:s-team-founder-cbe --><br>Главный биомедицинский инженер — авторство и воспроизведение протоколов (плазма/агро/дрожжи)<br clear="left">
 
-<img align="left" width="64" src="assets/sections/in-code-company.svg" alt=""> **CTO, сооснователь**<br>Михаил Капустин<br>Технический директор<br clear="left">
+<img align="left" width="110" src="assets/team/mykhailo-kapustin.png" alt="Михаил Капустин"> **CTO, сооснователь**<br>Михаил Капустин<br>Технический директор<br clear="left">
 
-<img align="left" width="64" src="assets/sections/in-bulb-company.svg" alt=""> <!-- claim:s-team-founder-ceo -->**Основатель и генеральный директор (CEO)**<br>Денис Банченко<!-- /claim:s-team-founder-ceo --><br>Основатель, стратегия<br clear="left">
+<img align="left" width="110" src="assets/team/denis-banchenko.png" alt="Денис Банченко"> <!-- claim:s-team-founder-ceo -->**Основатель и генеральный директор (CEO)**<br>Денис Банченко<!-- /claim:s-team-founder-ceo --><br>Основатель, стратегия<br clear="left">
 
 ## Статус подтверждений
 

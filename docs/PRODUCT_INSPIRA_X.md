@@ -15,13 +15,37 @@
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-product-inspira-x-mobile.en.svg"><img src="assets/sections/facts-product-inspira-x.en.svg" width="100%" alt="In short. 22 methods: guided by the device (in development); A working unit: already exists (in development); 77 people: in the study; 13 April 2027: campaign start (planned)"></picture>
 
-**On this page:** [Who it is for](#who-it-is-for) · [Where it stands](#where-it-stands) · [How it will earn](#how-it-will-earn) · [What it takes and gives](#what-it-takes-and-gives) · [What stands behind it](#what-stands-behind-it) · [What is left to do](#what-is-left-to-do) · [Where next](#where-next)
+**On this page:** [What problem it solves](#what-problem-it-solves) · [What the first trial showed](#what-the-first-trial-showed) · [Who it is for](#who-it-is-for) · [Where it stands](#where-it-stands) · [How it will earn](#how-it-will-earn) · [What it takes and gives](#what-it-takes-and-gives) · [What stands behind it](#what-stands-behind-it) · [What is left to do](#what-is-left-to-do) · [Where next](#where-next)
 
 <!-- section-nav:end -->
 
 > Statuses on this page are as of 29 December 2026. Inspira-X is in development. The price is not set, and the launch date is a plan.
 
 [Inspira-X](https://asrp.tech/ru/projects/inspira-x) is a breathing trainer. Two belts follow the breathing, an ECG sensor follows the heart, and the device guides a person through 22 breathing methods. It is a wellness trainer, not a medical device.
+
+## What problem it solves
+
+You cannot order your heart to beat more calmly, but you can slow your breathing. That is why almost all practices start with breathing, and the lucid dream method does too. The difficulty is that a person feels their own breathing poorly. They think they are breathing with the belly, while in fact the chest is working.
+
+Inspira-X shows this on a screen. One belt goes on the chest, the other on the belly, and the person sees two lines: how the rib cage moves and how the belly moves. The feeling "I think it is working" is replaced by a picture that lets a person correct themselves at once. This approach is called biofeedback. The full name of the device is long: Intelligent Neural Specialized Programmatic Instrument for Respiratory Analysis — eXtended Functionality.
+
+## What the first trial showed
+
+77 people trained for four weeks, almost every day, for 10–20 minutes. There were three modes:
+
+- breathing with the belly while looking at the screen;
+- breathing slowly at a set pace;
+- breathing by count: inhale, hold and exhale in the patterns 4-4-4-4 and 4-7-8.
+
+Breathing rate, pulse, blood oxygen, exhaled volume and self-assessment were measured before and after. According to the [article](https://doi.org/10.66082/asrp-2026-001), by the end the participants were breathing less often: on average 12.5 breaths a minute instead of 16.6.
+
+What the trial did not show:
+
+- there was no group doing the same exercises without the device. It is not known why the breathing rate changed: because of the belts, the exercises themselves or the daily attention to oneself;
+- the article contains no records from the device itself; the indicators were taken with other instruments;
+- some of the percentages in the tables are calculated inconsistently; this has to be corrected when the trial is repeated.
+
+The device's program guides a person through 22 methods, while the trial tested only three modes. So the article describes a pilot trial, not a proof. The next one should compare training with the device and without it, and show the device's own records.
 
 ## Who it is for
 
@@ -47,7 +71,7 @@ The campaign is meant to pay for the first batch. After that the shop sells the 
 
 <img align="left" width="64" src="assets/sections/in-in-art-116.svg" alt=""> **Takes:**<br>an audience from two courses on a related subject, Breathing Practices and [Lucid Dreams](PRODUCT_LINES.md#lucid-dreams-from-a-paper-to-a-course-and-a-device). The courses are running. Inspira-X is planned as the device of the Breathing Practices course, and graduates of the engineering courses are to work on it (planned).<br clear="left">
 
-<img align="left" width="64" src="assets/sections/in-out-art.svg" alt=""> **Gives:**<br>a product to [contour 2](PRODUCT_LINES.md#contour-2-from-the-journal-to-a-product-and-back) and [contour 7](PRODUCT_LINES.md#contour-7-chocolate-and-goods-for-sleep) (in development), and breathing signals to [ASRP.drift](PRODUCT_DRIFT.md) (planned).<br clear="left">
+<img align="left" width="64" src="assets/sections/in-out-art.svg" alt=""> **Gives:**<br>a product to [contour 2](PRODUCT_LINES.md#contour-2-from-the-journal-to-a-product-and-back) and [contour 7](PRODUCT_LINES.md#contour-7-chocolate-and-goods-for-sleep) (in development), and breathing signals to [ASRP.drift](PRODUCT_DRIFT.md) (planned). In the planned [experiment with the DAAT crystal](PRODUCT_DAAT_CRYSTAL.md#how-it-is-to-be-tested) Inspira-X is to record the breathing and the heart, to tell an action of the crystal from simple calming down (planned).<br clear="left">
 
 ## What stands behind it
 

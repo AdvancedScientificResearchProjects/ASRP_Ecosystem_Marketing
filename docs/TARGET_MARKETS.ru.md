@@ -1,21 +1,21 @@
 **[English](TARGET_MARKETS.md) | Русский**
 
-[Экосистема ASRP](../README.ru.md) → [Партнёрам и меценатам](sections/PARTNERS_AND_PATRONS.ru.md) → **Целевые рынки**
-
-<!-- section-nav:start -->
-В этом разделе: [Условия партнёрства](PARTNERSHIPS_AND_TERMS.ru.md) · [Финансирование и меценаты](FUNDING.ru.md) · [Примеры работ](TRACK_RECORD.ru.md) · [Внешние контакты](OUTREACH.ru.md) · **Целевые рынки** · [Анализ по 30 рынкам](MARKET_ANALYSIS.ru.md) · [Оценка коротко](VALUATION_SUMMARY.ru.md) · [Модель оценки](VALUATION.ru.md)
-
-<!-- section-nav:end -->
-
-<div align="center">
+[Экосистема ASRP](../README.ru.md) → [Партнёрам и меценатам](sections/PARTNERS_AND_PATRONS.ru.md) → **Целевые рынки и цели аутрича**
 
 # Экосистема ASRP — Целевые рынки и цели аутрича
 
-</div>
+<!-- section-nav:start -->
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-target-markets-mobile.ru.svg"><img src="assets/sections/open-target-markets.ru.svg" width="100%" alt="Компас, а на его круге девять знаков: еда, поля, водоросли, лекарства, вычисления, напитки, оборона, спорт и личное питание."></picture>
+
+*Компас, а на его круге девять знаков: еда, поля, водоросли, лекарства, вычисления, напитки, оборона, спорт и личное питание.*
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/facts-target-markets-mobile.ru.svg"><img src="assets/sections/facts-target-markets.ru.svg" width="100%" alt="Главное. 9 направлений: от еды до спорта; Компании: со ссылками на сайты; Цифры рынков: с источниками"></picture>
+
+<!-- section-nav:end -->
 
 > Статусы и цифры на этой странице приведены на 2 квартал 2026, если не указана другая дата, и даны со слов проекта; независимо они не перепроверялись.
-
----
 
 ## Целевые рынки и аутрич
 
@@ -116,32 +116,56 @@ BFS объединяет генетику + микробиом + модуляц�
 
 > Потенциальный флагман: **«adaptive nutrition + cognitive modulation system»** — BFS + gut-brain axis в духе Cortical Labs / Koniku + функциональные напитки типа Nestlé Health Science (концепция; ни одна из этих компаний не партнёр). Объединяет три потока выручки (B2C-питание, B2B-микробиом, B2B-лицензирование когнитивных технологий — *при условии клинической валидации*).
 
----
-
 ## Статус подтверждений
 
 Проверено 17 ноября 2026. **ПРОВЕРЕНО** — подтверждено автоматическим запросом или файлом в этом репозитории; **ЗАЯВЛЕНО** — утверждение самого проекта с публичной ссылкой, по которой может пройти читатель, повторно не проверялось; **НЕ ПРОВЕРЕНО** — публичного подтверждения в этом репозитории нет.
 
-| Утверждение на этой странице / Статус | Подтверждение |
-|---|---|
-| Названные компании — цели обращений (ссылки на их сайты даны)<br>**ПРОВЕРЕНО** | Из сайтов компаний upsidefoods.com, chr-hansen.com и mycotechnology.​com не ответили (000), cropscience.​bayer.com ответил 403 (блокировка ботов), остальные ответили 200. Это подтверждает существование сайтов, но не контакт |
-| Чешский партнёр (пицца-мясо): «контакт установлен» (вход через существующую связь)<br>**НЕ ПРОВЕРЕНО** | на странице нет; компания не названа |
-| Cortical Labs: переговоры, соглашения нет (исследование плазмы крови, входящий контакт в LinkedIn)<br>**НЕ ПРОВЕРЕНО** | на странице нет; corticallabs.​com ответил 200 (подтверждено только существование сайта); контрагент переговоры публично не подтверждал |
-| Напитки для лечения ЖКТ: «начальное пересечение партнёров» с Nestlé Health Science и Danone<br>**НЕ ПРОВЕРЕНО** | на странице нет; контакт или соглашение не задокументи­рованы |
-| Военное заживление ран: доступ к порталу заявок DARPA BAA «уже активен»<br>**НЕ ПРОВЕРЕНО** | на странице нет; записи о портале в репозитории нет |
-| Статус целей у третьих сторон: UPSIDE Foods одобрена FDA; GOOD Meat — первое одобрение в Сингапуре, затем в США; Meatly одобрена в Великобритании; Promyc переименована после реорганизации 2024 года<br>**НЕ ПРОВЕРЕНО** | Даны ссылки только на главные страницы компаний, источников регулятора или реестра нет; не проверялось |
-| Аргумент для питча: модуляция биологического отклика сокращает время удвоения и снижает стоимость среды на кг<br>**НЕ ПРОВЕРЕНО** | на странице нет; данных и исследования по ссылке нет |
-| Спортивное питание: лучшее усвоение белка, ускоренное восстановление, оптимизированный обмен веществ<br>**НЕ ПРОВЕРЕНО** | на странице нет; исследования по ссылке нет |
-| BFS объединяет генетику, микробиом и модуляцию биологического отклика в адаптивный слой питания<br>**НЕ ПРОВЕРЕНО** | на странице нет; страница называет флагманский продукт «потенциальным» и «при условии клинической валидации» |
+<picture><source media="(max-width: 600px)" srcset="assets/sections/proof-key-mobile.ru.svg"><img src="assets/sections/proof-key.ru.svg" width="100%" alt="ПРОВЕРЕНО: есть подтверждение; ЗАЯВЛЕНО: есть публичная ссылка; НЕ ПРОВЕРЕНО: подтверждения здесь нет"></picture>
+
+<sub>Утверждение на этой странице / Статус · Подтверждение</sub>
+
+<img align="left" width="44" src="assets/sections/in-check-proof-170.svg" alt=""> Названные компании — цели обращений (ссылки на их сайты даны) · **ПРОВЕРЕНО**<br>Из сайтов компаний upsidefoods.com, chr-hansen.com и mycotechnology.​com не ответили (000), cropscience.​bayer.com ответил 403 (блокировка ботов), остальные ответили 200. Это подтверждает существование сайтов, но не контакт<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof-100.svg" alt=""> Чешский партнёр (пицца-мясо): «контакт установлен» (вход через существующую связь) · **НЕ ПРОВЕРЕНО**<br>на странице нет; компания не названа<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof-134.svg" alt=""> Cortical Labs: переговоры, соглашения нет (исследование плазмы крови, входящий контакт в LinkedIn) · **НЕ ПРОВЕРЕНО**<br>на странице нет; corticallabs.​com ответил 200 (подтверждено только существование сайта); контрагент переговоры публично не подтверждал<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof-100.svg" alt=""> Напитки для лечения ЖКТ: «начальное пересечение партнёров» с Nestlé Health Science и Danone · **НЕ ПРОВЕРЕНО**<br>на странице нет; контакт или соглашение не задокументи­рованы<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof-100.svg" alt=""> Военное заживление ран: доступ к порталу заявок DARPA BAA «уже активен» · **НЕ ПРОВЕРЕНО**<br>на странице нет; записи о портале в репозитории нет<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof-170.svg" alt=""> Статус целей у третьих сторон: UPSIDE Foods одобрена FDA; GOOD Meat — первое одобрение в Сингапуре, затем в США; Meatly одобрена в Великобритании; Promyc переименована после реорганизации 2024 года · **НЕ ПРОВЕРЕНО**<br>Даны ссылки только на главные страницы компаний, источников регулятора или реестра нет; не проверялось<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof-100.svg" alt=""> Аргумент для питча: модуляция биологического отклика сокращает время удвоения и снижает стоимость среды на кг · **НЕ ПРОВЕРЕНО**<br>на странице нет; данных и исследования по ссылке нет<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof-100.svg" alt=""> Спортивное питание: лучшее усвоение белка, ускоренное восстановление, оптимизированный обмен веществ · **НЕ ПРОВЕРЕНО**<br>на странице нет; исследования по ссылке нет<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof-134.svg" alt=""> BFS объединяет генетику, микробиом и модуляцию биологического отклика в адаптивный слой питания · **НЕ ПРОВЕРЕНО**<br>на странице нет; страница называет флагманский продукт «потенциальным» и «при условии клинической валидации»<br clear="left">
 
 <!-- page-nav:start -->
-<!-- generated by tools/build_nav.py from docs/data/site_map.json; do not edit by hand -->
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+## Куда дальше
+
+Вы увидели, куда ASRP смотрит. Дальше: как считают, чего всё это может стоить. **[Оценка коротко →](VALUATION_SUMMARY.ru.md)**
+
+<a href="VALUATION_SUMMARY.ru.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/go-valuation-summary-mobile.ru.svg"><img src="assets/sections/go-valuation-summary.ru.svg" width="100%" alt="Оценка коротко"></picture></a>
+
+**Ещё за этой дверью**
+
+<a href="PARTNERSHIPS_AND_TERMS.ru.md"><img src="assets/sections/mini-partnerships-and-terms.ru.svg" width="148" alt="Условия партнёрства"></a> <a href="FUNDING.ru.md"><img src="assets/sections/mini-funding.ru.svg" width="148" alt="Финансирование и меценаты"></a> <a href="TRACK_RECORD.ru.md"><img src="assets/sections/mini-track-record.ru.svg" width="148" alt="Примеры работ"></a> <a href="OUTREACH.ru.md"><img src="assets/sections/mini-outreach.ru.svg" width="148" alt="Внешние контакты"></a> <img src="assets/sections/here-target-markets.ru.svg" width="148" alt="Целевые рынки (вы здесь)"> <a href="MARKET_ANALYSIS.ru.md"><img src="assets/sections/mini-market-analysis.ru.svg" width="148" alt="Анализ по 30 рынкам"></a> <a href="VALUATION_SUMMARY.ru.md"><img src="assets/sections/mini-valuation-summary.ru.svg" width="148" alt="Оценка коротко"></a> <a href="VALUATION.ru.md"><img src="assets/sections/mini-valuation.ru.svg" width="148" alt="Модель оценки"></a>
+
+[Условия партнёрства](PARTNERSHIPS_AND_TERMS.ru.md) · [Финансирование и меценаты](FUNDING.ru.md) · [Примеры работ](TRACK_RECORD.ru.md) · [Внешние контакты](OUTREACH.ru.md) · **Целевые рынки** · [Анализ по 30 рынкам](MARKET_ANALYSIS.ru.md) · [Оценка коротко](VALUATION_SUMMARY.ru.md) · [Модель оценки](VALUATION.ru.md)
+
+**Вернуться к двери:** [Партнёрам и меценатам](sections/PARTNERS_AND_PATRONS.ru.md)
+
+<a href="sections/PARTNERS_AND_PATRONS.ru.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/gate-partners-mobile.ru.svg"><img src="assets/sections/gate-partners.ru.svg" width="100%" alt="Партнёрам и меценатам"></picture></a>
+
+**Все десять дверей:** [Компания](sections/COMPANY.ru.md) · [Исследования и патенты](sections/RESEARCH.ru.md) · [Медиа](sections/MEDIA_AND_JOURNAL.ru.md) · [Школа](sections/SCHOOL.ru.md) · [Экономика сознания](sections/GMS_AND_GFS.ru.md) · [Искусство, приборы, вещи](sections/ART_AND_GOODS.ru.md) · [Как мы зарабатываем](sections/HOW_ASRP_EARNS.ru.md) · [Партнёрам и меценатам](sections/PARTNERS_AND_PATRONS.ru.md) · [Технологии и ИИ](sections/TECHNOLOGY_AND_AI.ru.md) · [Память и хабы](sections/REPOSITORIES.ru.md)
+
+[Главная страница](../README.ru.md) · [Все страницы](README.ru.md)
 
 ---
-
-[← Внешние контакты](OUTREACH.ru.md) · [Партнёрам и меценатам](sections/PARTNERS_AND_PATRONS.ru.md) · [Анализ рынков →](MARKET_ANALYSIS.ru.md)
-
-[↑ Главная](../README.ru.md) · [ASRP за пять минут](ASRP_IN_FIVE_MINUTES.ru.md) · [Все страницы](README.ru.md)
 
 **Последнее обновление:** 2026-12-30 · [↑ Наверх](#экосистема-asrp--целевые-рынки-и-цели-аутрича) · [EN](TARGET_MARKETS.md) · [RU](TARGET_MARKETS.ru.md)
 

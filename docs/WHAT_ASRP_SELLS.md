@@ -104,7 +104,7 @@
 
 ## What is not a sale
 
-- **Gifts of patrons** and **grants** are not sales; grants have been applied for, none received ([Funding](FUNDING.md)).
+- **Patronage** and **grants** are not sales; grants have been applied for, none received ([Funding](FUNDING.md)).
 - **Global Mental System, Kapusta, AION with the agents and ASRP ID** earn nothing themselves: they carry the other projects.
 - Offers to investors are not goods and are not listed here.
 

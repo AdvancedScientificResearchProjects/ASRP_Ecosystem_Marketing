@@ -2,20 +2,22 @@
 
 [Экосистема ASRP](../README.ru.md) → [Технологии и ИИ](sections/TECHNOLOGY_AND_AI.ru.md) → **Хребет: asrp.tech**
 
+# Экосистема ASRP — Хребет: asrp.tech
+
 <!-- section-nav:start -->
-В этом разделе: **Один аккаунт и оплата** · [AION и 915 агентов](AION_AND_AGENTS.ru.md) · [Разработка на заказ](CONTRACT_ENGINEERING.ru.md)
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-tech-backbone-mobile.ru.svg"><img src="assets/sections/open-tech-backbone.ru.svg" width="100%" alt="Большой ключ и четыре дома: школа, новостной сайт, журнал и арт-площадка ASRP. Ключ — это аккаунт на пятом сайте, asrp.tech: человек регистрируется один раз и входит с ним на каждый из них."></picture>
+
+*Большой ключ и четыре дома: школа, новостной сайт, журнал и арт-площадка ASRP. Ключ — это аккаунт на пятом сайте, asrp.tech: человек регистрируется один раз и входит с ним на каждый из них.*
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/facts-tech-backbone-mobile.ru.svg"><img src="assets/sections/facts-tech-backbone.ru.svg" width="100%" alt="Главное. ASRP ID: один вход на пять сайтов (работает); 5 продуктов: уже работают вместе (работает); Общая оплата: через Stripe или PayPal (построено); 80 % — автору: 20 % — платформе (построено)"></picture>
+
+**На этой странице:** [Одно правило](#одно-правило) · [Один аккаунт: ASRP ID](#один-аккаунт-asrp-id) · [Аккредитация: одна заявка на все продукты](#аккредитация-одна-заявка-на-все-продукты) · [Общая оплата экосистемы по шагам](#общая-оплата-экосистемы-по-шагам) · [Как подключается новый продукт](#как-подключается-новый-продукт) · [Баннеры, распродажи и купоны](#баннеры-распродажи-и-купоны) · [Страницы поддержки авторов](#страницы-поддержки-авторов) · [Связанные материалы](#связанные-материалы) · [UTM: откуда приходят люди](#utm-откуда-приходят-люди) · [Что осталось сделать](#что-осталось-сделать) · [Куда дальше](#куда-дальше)
 
 <!-- section-nav:end -->
 
-<div align="center">
-
-# Экосистема ASRP — Хребет: asrp.tech
-
-</div>
-
 > Статусы и цифры на этой странице приведены на 29 декабря 2026 года. Из денежных цифр здесь только постоянные доли 80 и 20 % и одна опубликованная цена курса; о том, что курсы продавались, известно со слов владельца, не проверено.
-
----
 
 [asrp.tech](https://asrp.tech) — общая служба, на которой держатся все подключённые продукты ASRP: она знает, кто перед ней, кто из авторов аккредитован, что продаётся и что уже оплачено. Благодаря ей школе, СМИ, журналу и арт-площадке не нужны собственные аккаунты и собственная оплата, а новый продукт может начать продажи, не создавая всё это заново.
 
@@ -48,16 +50,17 @@ Telegram-бот школы — часть той же экосистемы. По
 
 Читателю аккредитация не нужна, а автору без неё нельзя публиковаться. Заявку он подаёт на сайте asrp.tech и выбирает вид работы:
 
-| Продукт | Виды аккредитации |
-|---|---|
-| Школа | курс, консультация |
-| Журнал | научная публикация |
-| СМИ | новость, интервью |
-| ASRP.art | автор, эксперт |
+<sub>Продукт · Виды аккредитации</sub>
+
+<img align="left" width="64" src="assets/sections/in-cap-tech.svg" alt=""> **Школа**<br>курс, консультация<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-page-tech.svg" alt=""> **Журнал**<br>научная публикация<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-play-tech.svg" alt=""> **СМИ**<br>новость, интервью<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-brush-tech.svg" alt=""> **ASRP.art**<br>автор, эксперт<br clear="left">
 
 Автора, подтверждённого в одном продукте, принимают и все остальные: проверенному автору курса не нужна новая заявка, чтобы писать для СМИ. Эксперт ASRP.art — отдельный случай: ему нужен номер диплома школы, а серийные номера дипломов в планах.
-
-Перед отправкой заявки автор подтверждает адрес электронной почты.
 
 ## Общая оплата экосистемы по шагам
 
@@ -71,12 +74,15 @@ Telegram-бот школы — часть той же экосистемы. По
 
 Каждый продукт узнаёт об оплате так, как ему удобнее:
 
-| Продукт | Как узнаёт |
-|---|---|
-| Школа | asrp.tech присылает ей подписанное сообщение |
-| СМИ | Спрашивает у asrp.tech, к чему у читателя есть доступ |
-| Журнал | Спрашивает о доступе и вдобавок получает подписанные сообщения |
-| ASRP.art | Проверяет состояние заказа, пока он не будет оплачен |
+<sub>Продукт · Как узнаёт</sub>
+
+<img align="left" width="64" src="assets/sections/in-cap-tech.svg" alt=""> **Школа**<br>asrp.tech присылает ей подписанное сообщение<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-play-tech.svg" alt=""> **СМИ**<br>Спрашивает у asrp.tech, к чему у читателя есть доступ<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-page-tech.svg" alt=""> **Журнал**<br>Спрашивает о доступе и вдобавок получает подписанные сообщения<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-brush-tech.svg" alt=""> **ASRP.art**<br>Проверяет состояние заказа, пока он не будет оплачен<br clear="left">
 
 ### Кому сколько
 
@@ -94,8 +100,9 @@ Telegram-бот школы — часть той же экосистемы. По
 
 Все акции ведутся в одном месте — в asrp.tech:
 
-- **Баннеры** показываются на сайтах школы, журнала и ASRP.art. СМИ выводит их в собственном блоке на страницах статей.
-- **Распродажи и купоны** — это скидки, которые применяются при оплате. Купоны построены для школы и СМИ; в журнале они тоже построены, их включает решение владельца; ASRP.art купоны пока не принимает.
+<img align="left" width="64" src="assets/sections/in-flag-tech.svg" alt=""> **Баннеры**<br>показываются на сайтах школы, журнала и ASRP.art. СМИ выводит их в собственном блоке на страницах статей.<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-cart-tech-92.svg" alt=""> **Распродажи и купоны**<br>— это скидки, которые применяются при оплате. Купоны построены для школы и СМИ; в журнале они тоже построены, но ещё не включены; ASRP.art купоны пока не принимает.<br clear="left">
 
 Так читатель статьи находит курс, а ученик школы — товар.
 
@@ -111,39 +118,66 @@ Telegram-бот школы — часть той же экосистемы. По
 
 UTM-метки — короткие пометки в ссылке, по которым видно, откуда пришёл человек: с какого сайта, по какому типу ссылки, из какой кампании. У экосистемы своя система таких меток.
 
-| Что записывается | Куда доходит | Стадия |
-|---|---|---|
-| Метки ссылки, по которой пришёл посетитель | Браузер посетителя — на сайтах asrp.tech, СМИ, школы и магазина и в панелях авторов | работает |
-| Первые и последние источник, канал и кампания | Запись о человеке при регистрации | работает |
-| Метки и переходы на страницах поддержки | Отчёты по источникам, каналам и кампаниям | работает |
-| Поведение на страницах школы с первым и последним источником | Записи посещений | работает; отчёты в разработке |
-| Статистика страниц курсов | Служба данных для отчётов | построено |
-| Метки на карточках связанных материалов школы и журнала | Сама ссылка, метка ставится автоматически | построено |
-| Метки в ссылках баннеров | Сама ссылка, метка ставится автоматически | в разработке |
-| Источник, из которого пришёл покупатель | Заказ | в разработке |
+<sub>Что записывается · Куда доходит · Стадия</sub>
+
+<img align="left" width="64" src="assets/sections/in-globe-tech-92.svg" alt=""> **Метки ссылки, по которой пришёл посетитель**<br>Браузер посетителя — на сайтах asrp.tech, СМИ, школы и магазина и в панелях авторов<br>*Стадия:* <img src="assets/sections/stage-0.ru.svg" height="24" align="absmiddle" alt="работает"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-person-tech.svg" alt=""> **Первые и последние источник, канал и кампания**<br>Запись о человеке при регистрации<br>*Стадия:* <img src="assets/sections/stage-0.ru.svg" height="24" align="absmiddle" alt="работает"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-heart-tech.svg" alt=""> **Метки и переходы на страницах поддержки**<br>Отчёты по источникам, каналам и кампаниям<br>*Стадия:* <img src="assets/sections/stage-0.ru.svg" height="24" align="absmiddle" alt="работает"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-cap-tech.svg" alt=""> **Поведение на страницах школы с первым и последним источником**<br>Записи посещений<br>*Стадия:* <img src="assets/sections/stage-0.ru.svg" height="24" align="absmiddle" alt="работает">; отчёты <img src="assets/sections/stage-5.ru.svg" height="24" align="absmiddle" alt="в разработке"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-chart-tech.svg" alt=""> **Статистика страниц курсов**<br>Служба данных для отчётов<br>*Стадия:* <img src="assets/sections/stage-1.ru.svg" height="24" align="absmiddle" alt="построено"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-link-tech.svg" alt=""> **Метки на карточках связанных материалов школы и журнала**<br>Сама ссылка, метка ставится автоматически<br>*Стадия:* <img src="assets/sections/stage-1.ru.svg" height="24" align="absmiddle" alt="построено"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-flag-tech.svg" alt=""> **Метки в ссылках баннеров**<br>Сама ссылка, метка ставится автоматически<br>*Стадия:* <img src="assets/sections/stage-5.ru.svg" height="24" align="absmiddle" alt="в разработке"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-cart-tech.svg" alt=""> **Источник, из которого пришёл покупатель**<br>Заказ<br>*Стадия:* <img src="assets/sections/stage-5.ru.svg" height="24" align="absmiddle" alt="в разработке"><br clear="left">
 
 Для колеса денег важнее всего две последние строки. Когда они будут готовы, экосистема сможет посчитать, какие продажи пришли через баннер и какая доля причитается СМИ, которое его показало.
 
 ## Что осталось сделать
 
-| Звено | Что есть | Что осталось |
-|---|---|---|
-| Аккредитация новых авторов | Заявка, проверка, один статус для всех продуктов | Довести подачу заявок для новых авторов — в разработке |
-| Доля от продаж по баннеру | Баннеры; источник известен при регистрации | Ставить метки в ссылки баннеров и передавать источник в заказ — в разработке |
-| Физические товары | Регистрация товара, заказ, оплата; доставка через DHL (со слов владельца, не проверено) | Адрес, доставка, склад и возвраты внутри общей оплаты — в разработке |
-| Выплаты авторам | Доли 80 и 20 %, журнал доходов, выплаты записывают сотрудники | Автоматические выплаты — план |
-| GFS | Собственные тарифы, подписки и API-ключи | Подключить к одному аккаунту и общей оплате |
+<sub>Звено · Что есть · Что осталось</sub>
+
+<img align="left" width="64" src="assets/sections/in-pencil-tech.svg" alt=""> **Аккредитация новых авторов**<br>Заявка, проверка, один статус для всех продуктов<br>*Что осталось:* Довести подачу заявок для новых авторов — в разработке<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-flag-tech-92.svg" alt=""> **Доля от продаж по баннеру**<br>Баннеры; источник известен при регистрации<br>*Что осталось:* Ставить метки в ссылки баннеров и передавать источник в заказ — в разработке<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-box-tech-116.svg" alt=""> **Физические товары**<br>Регистрация товара, заказ, оплата; доставка через DHL (со слов владельца, не проверено)<br>*Что осталось:* Адрес, доставка, склад и возвраты внутри общей оплаты — в разработке<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-coin-tech.svg" alt=""> **Выплаты авторам**<br>Доли 80 и 20 %, журнал доходов, выплаты записывают сотрудники<br>*Что осталось:* Автоматические выплаты — план<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-gfs-tech.svg" alt=""> **GFS**<br>Собственные тарифы, подписки и API-ключи<br>*Что осталось:* Подключить к одному аккаунту и общей оплате<br clear="left">
 
 Остальные части круга описаны на странице [Колесо денег](MONEY_WHEEL.ru.md), а примеры его задокументированных шагов — на странице [Что уже работает вместе](CHAINS.ru.md).
 
 <!-- page-nav:start -->
-<!-- generated by tools/build_nav.py from docs/data/site_map.json; do not edit by hand -->
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+## Куда дальше
+
+Сайты ASRP соединяет общий аккаунт. А команде, которая их строит, помогает собственная программа, AION: о ней следующая страница. **[AION и 915 агентов →](AION_AND_AGENTS.ru.md)**
+
+<a href="AION_AND_AGENTS.ru.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/go-aion-and-agents-mobile.ru.svg"><img src="assets/sections/go-aion-and-agents.ru.svg" width="100%" alt="AION и 915 агентов"></picture></a>
+
+**Ещё за этой дверью**
+
+<img src="assets/sections/here-tech-backbone.ru.svg" width="148" alt="Один аккаунт и оплата (вы здесь)"> <a href="AION_AND_AGENTS.ru.md"><img src="assets/sections/mini-aion-and-agents.ru.svg" width="148" alt="AION и 915 агентов"></a> <a href="CONTRACT_ENGINEERING.ru.md"><img src="assets/sections/mini-contract-engineering.ru.svg" width="148" alt="Разработка на заказ"></a>
+
+**Один аккаунт и оплата** · [AION и 915 агентов](AION_AND_AGENTS.ru.md) · [Разработка на заказ](CONTRACT_ENGINEERING.ru.md)
+
+**Вернуться к двери:** [Технологии и ИИ](sections/TECHNOLOGY_AND_AI.ru.md)
+
+<a href="sections/TECHNOLOGY_AND_AI.ru.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/gate-tech-mobile.ru.svg"><img src="assets/sections/gate-tech.ru.svg" width="100%" alt="Технологии и ИИ"></picture></a>
+
+**Все десять дверей:** [Компания](sections/COMPANY.ru.md) · [Исследования и патенты](sections/RESEARCH.ru.md) · [Медиа](sections/MEDIA_AND_JOURNAL.ru.md) · [Школа](sections/SCHOOL.ru.md) · [Экономика сознания](sections/GMS_AND_GFS.ru.md) · [Искусство, приборы, вещи](sections/ART_AND_GOODS.ru.md) · [Как мы зарабатываем](sections/HOW_ASRP_EARNS.ru.md) · [Партнёрам и меценатам](sections/PARTNERS_AND_PATRONS.ru.md) · [Технологии и ИИ](sections/TECHNOLOGY_AND_AI.ru.md) · [Память и хабы](sections/REPOSITORIES.ru.md)
+
+[Главная страница](../README.ru.md) · [Все страницы](README.ru.md)
 
 ---
-
-[Технологии и ИИ](sections/TECHNOLOGY_AND_AI.ru.md) · [AION и иерархия агентов →](AION_AND_AGENTS.ru.md)
-
-[↑ Главная](../README.ru.md) · [ASRP за пять минут](ASRP_IN_FIVE_MINUTES.ru.md) · [Все страницы](README.ru.md)
 
 **Последнее обновление:** 2026-12-30 · [↑ Наверх](#экосистема-asrp--хребет-asrptech) · [EN](TECH_BACKBONE.md) · [RU](TECH_BACKBONE.ru.md)
 

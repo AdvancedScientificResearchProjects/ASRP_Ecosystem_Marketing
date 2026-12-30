@@ -5,21 +5,82 @@ import sections_art as A
 from sections_art import *
 from sections_text import P
 import os
-import nav
+import nav, inner_art
 from nav import slug, anchors
 SEC = ROOT / "docs/sections"; DATE = "2026-12-30"
 
 def openings(k, d, lang):
     A.LANG[0] = lang; i = lang == "en"; a, b = d["head"][i]; sub = d["sub"][i]; col = d["col"]; ti = f"{a} {b} {sub}"
     if k == "gms":
-        big = stars(766, 190, 60, 3) + moon(700, 48, 17) + city(0, 766, 262, 30, 74, 5) + whale(392, 26, 1.3) + "<rect x='0' y='246' width='766' height='18' fill='#1a1445'/>" + sleeper(548, 174)
-        small = stars(358, 210, 40, 3) + city(0, 358, 300, 24, 62, 5) + whale(28, 116, 1.02) + "<rect x='0' y='284' width='358' height='16' fill='#1a1445'/>" + sleeper(168, 212); hm = 300
+        bub = lambda B: "".join(f"<circle cx='{x}' cy='{y}' r='{r}' fill='#141b4a' fill-opacity='.92' stroke='{c}' stroke-width='2'/>" + (li(ic, x, y, r * 1.1, "#fff", 2.2) if ic in A.G else glyph(ic, x, y, r * 1.1, "#fff")[0]) for x, y, r, ic, c in B)
+        big_b = ((716, 104, 21, "brush", "#f472b6"), (738, 160, 17, "star", "#fbbf24"), (676, 138, 19, "wave", "#67e8f9"), (404, 208, 21, "chart", "#34d399"), (466, 194, 19, "bulb", "#a78bfa"))
+        small_b = ((300, 138, 19, "brush", "#f472b6"), (334, 184, 16, "star", "#fbbf24"), (290, 186, 17, "wave", "#67e8f9"), (40, 246, 19, "chart", "#34d399"), (96, 240, 17, "bulb", "#a78bfa"))
+        big = stars(766, 190, 60, 3) + moon(700, 48, 17) + city(0, 766, 262, 30, 74, 5) + whale(392, 26, 1.3) + "<rect x='0' y='246' width='766' height='18' fill='#1a1445'/>" + sleeper(548, 174) + bub(big_b)
+        small = stars(358, 210, 40, 3) + city(0, 358, 300, 24, 62, 5) + whale(28, 116, 1.02) + "<rect x='0' y='284' width='358' height='16' fill='#1a1445'/>" + sleeper(168, 212) + bub(small_b); hm = 300
     else:
         s = getattr(A, "sc_" + k)(col); big = stars(766, 150, 46, k) + f"<g transform='translate(356 14)'>{s}</g>"; hm = 318
         small = stars(358, 200, 36, k) + f"<g transform='translate(14 114) scale(.85)'>{s}</g>"
     fs = min(34, 34 * 322 / (max(HV.getlength(a), HV.getlength(b)) / 140 * 34 * 1.09)); fm = min(27, 27 * 316 / (max(HV.getlength(a), HV.getlength(b)) / 140 * 27 * 1.09))
     save(f"open-{k}.{lang}", 766, 262, ti, big + T(32, 74, a, round(fs, 1), w=700) + T(32, 114, b, round(fs, 1), w=700) + T(32, 158, sub, 20, "#dbe4f7"), col=col)
     save(f"open-{k}-mobile.{lang}", 358, hm, ti, small + T(20, 42, a, round(fm, 1), w=700) + T(20, 74, b, round(fm, 1), w=700) + T(20, 104, sub, 18, "#dbe4f7"), col=col)
+
+def fan(it, col, lang):
+    """One study, several possible results: a question and a study on the left, the results fan out on the right."""
+    _, name, d, st = it; A.LANG[0] = lang; i = lang == "en"; tx = lambda x: x[2 if i else 1]; q, f, *res = st; n = len(res)
+    dot = f"fill='none' stroke='{col}' stroke-width='2.5' stroke-dasharray='1 6' stroke-linecap='round'"
+    node = lambda x, y, r, ic: f"<circle cx='{x}' cy='{y}' r='{r}' fill='#141b4a' stroke='{col}' stroke-width='2'/>" + li(ic, x, y, r * 1.15, "#fff", 2.2)
+    H = 56 * n + 24; m = H / 2 - 14; g = stars(766, H, 30, name) + f"<path d='M124 {m}H206' {dot}/>"
+    for j, x in enumerate(res):
+        y = 40 + 56 * j; g += f"<path d='M284 {m}C350 {m} 340 {y} 404 {y}' {dot}/>" + node(434, y, 23, x[0]) + T(470, y - 3, tx(x)[0], 17, w=700) + T(470, y + 17, tx(x)[1], 15, SUB)
+    for x0, x in ((86, q), (246, f)): g += node(x0, m, 34, x[0]) + T(x0, m + 58, tx(x)[0], 17, w=700, a="middle") + T(x0, m + 79, tx(x)[1], 15, SUB, a="middle")
+    save(f"story-{name}.{lang}", 766, H, d[i], g, col=col, glow=(.3, .5))
+    hh = 150 + 60 * n; g = stars(358, hh, 26, name) + f"<path d='M42 66V84M42 134V{150 + 60 * (n - 1) + 24}' {dot}/>"
+    for y, x in ((38, q), (108, f)): g += node(42, y, 25, x[0]) + T(80, y - 4, tx(x)[0], 17, w=700) + T(80, y + 17, tx(x)[1], 15, SUB)
+    for j, x in enumerate(res):
+        y = 174 + 60 * j; g += f"<path d='M42 {y}H66' {dot}/>" + node(92, y, 21, x[0]) + T(124, y - 3, tx(x)[0], 16.5, w=700) + T(124, y + 16, tx(x)[1], 14.5, SUB)
+    save(f"story-{name}-mobile.{lang}", 358, hh, d[i], g, col=col, glow=(.1, .3))
+
+def road(it, col, lang):
+    """Several entrances on the left meet in one point; a column of steps goes on from there."""
+    _, name, d, (ins, hub, outs) = it; A.LANG[0] = lang; i = lang == "en"; tx = lambda x: x[2 if i else 1]
+    dot = f"fill='none' stroke='{col}' stroke-width='2.5' stroke-dasharray='1 6' stroke-linecap='round'"
+    node = lambda x, y, r, ic, c="#141b4a": f"<circle cx='{x}' cy='{y}' r='{r}' fill='{c}' stroke='{col}' stroke-width='2'/>" + li(ic, x, y, r * 1.15, "#fff", 2.2)
+    two = lambda x, y, t: T(x, y - 3, t[0], 16.5, w=700) + T(x, y + 16, t[1], 14.5, SUB)
+    H = 58 * max(len(ins), len(outs)) + 20; m = H / 2 - 12; g = stars(766, H, 34, name)
+    for n, x in enumerate(ins):
+        y = 38 + 58 * n + (H - 20 - 58 * len(ins)) / 2; g += f"<path d='M252 {y:.0f}C300 {y:.0f} 290 {m} 326 {m}' {dot}/>" + node(36, round(y), 21, x[0]) + two(68, round(y), tx(x))
+    g += node(362, m, 33, hub[0], "#4a3a10") + "".join(T(362, m + 54 + 19 * n, t, 16, w=700, a="middle") for n, t in enumerate(tx(hub)))
+    y0 = 38 + (H - 20 - 58 * len(outs)) / 2; g += f"<path d='M398 {m}C450 {m} 424 {y0:.0f} 470 {y0:.0f}M496 {y0+22:.0f}V{y0+58*(len(outs)-1)-22:.0f}' {dot}/>"
+    for n, x in enumerate(outs): g += node(496, round(y0 + 58 * n), 21, x[0]) + two(530, round(y0 + 58 * n), tx(x))
+    save(f"story-{name}.{lang}", 766, H, d[i], g, col=col, glow=(.47, .5))
+    r = 56; hh = r * (len(ins) + len(outs) + 1) + 34; hy = r * len(ins) + 44; g = stars(358, hh, 34, name) + f"<path d='M20 34V{hy}' {dot}/><path d='M42 {hy+26}V{hh-46}' {dot}/>"
+    for n, x in enumerate(ins): y = 34 + r * n; g += f"<path d='M20 {y}H40' {dot}/>" + node(62, y, 20, x[0]) + two(94, y, tx(x))
+    g += node(42, hy, 26, hub[0], "#4a3a10") + T(80, hy + 5, " ".join(tx(hub)), 17, w=700)
+    for n, x in enumerate(outs): y = hy + 8 + r * (n + 1); g += node(42, y, 20, x[0]) + two(80, y, tx(x))
+    save(f"story-{name}-mobile.{lang}", 358, hh, d[i], g, col=col, glow=(.2, .5))
+
+def links(it, col, lang):
+    """What a section takes from other projects (left) and what it gives them (right). A solid line works today, a dotted one is being built or planned."""
+    _, name, d, (ins, hub, outs) = it; A.LANG[0] = lang; i = lang == "en"; tx = lambda x: x[2 if i else 1]
+    ln = lambda st: f"fill='none' stroke='{'#34d399' if st else col}' stroke-width='2.5' stroke-linecap='round'" + ("" if st else " stroke-dasharray='1 6'")
+    node = lambda x, y, r, ic, c="#141b4a", st=0: f"<circle cx='{x}' cy='{y}' r='{r}' fill='{c}' stroke='{'#34d399' if st else col}' stroke-width='2'/>" + li(ic, x, y, r * 1.15, "#fff", 2.2)
+    two = lambda x, y, t: T(x, y - 3, t[0], 16.5, w=700) + T(x, y + 16, t[1], 14.5, SUB)
+    cap = (("Получает", "Отдаёт"), ("Takes", "Gives"))[i]; leg = (("уже работает", "строится или в планах"), ("works today", "being built or planned"))[i]
+    n = max(len(ins), len(outs)); H = 58 * n + 96; m = 44 + 58 * n / 2; g = stars(766, H, 34, name)
+    g += T(36, 30, cap[0], 15, SUB, w=700) + T(496, 30, cap[1], 15, SUB, w=700)
+    for k, x in enumerate(ins):
+        y = round(44 + 29 + 58 * k + (58 * n - 58 * len(ins)) / 2); g += f"<path d='M262 {y}C306 {y} 290 {m:.0f} 328 {m:.0f}' {ln(x[3])}/>" + node(36, y, 21, x[0], st=x[3]) + two(68, y, tx(x))
+    for k, x in enumerate(outs):
+        y = round(44 + 29 + 58 * k + (58 * n - 58 * len(outs)) / 2); g += f"<path d='M396 {m:.0f}C440 {m:.0f} 430 {y} 472 {y}' {ln(x[3])}/>" + node(496, y, 21, x[0], st=x[3]) + two(530, y, tx(x))
+    g += node(362, round(m), 33, hub[0], "#4a3a10") + "".join(T(362, m + 54 + 19 * k, t, 16, w=700, a="middle") for k, t in enumerate(tx(hub)))
+    y = H - 20; g += f"<path d='M36 {y-5}H76' {ln(1)}/>" + T(86, y, leg[0], 14.5, SUB) + f"<path d='M250 {y-5}H290' {ln(0)}/>" + T(300, y, leg[1], 14.5, SUB)
+    save(f"story-{name}.{lang}", 766, H, d[i], g, col=col, glow=(.47, .5))
+    r = 56; hy = 62 + r * len(ins); hh = hy + 78 + r * len(outs) + 62; g = stars(358, hh, 34, name) + T(20, 28, cap[0], 15, SUB, w=700)
+    for k, x in enumerate(ins): y = 62 + r * k; g += f"<path d='M42 {y+22}V{y+r-22 if k < len(ins)-1 else hy-28}' {ln(x[3])}/>" + node(42, y, 20, x[0], st=x[3]) + two(76, y, tx(x))
+    g += node(42, hy, 26, hub[0], "#4a3a10") + T(82, hy + 5, " ".join(tx(hub)), 17, w=700) + T(20, hy + 54, cap[1], 15, SUB, w=700)
+    for k, x in enumerate(outs): y = hy + 88 + r * k; g += (f"<path d='M42 {y+22}V{y+r-22}' {ln(outs[k+1][3])}/>" if k < len(outs) - 1 else "") + node(42, y, 20, x[0], st=x[3]) + two(76, y, tx(x))
+    y = hh - 40; g += f"<path d='M20 {y-5}H50' {ln(1)}/>" + T(58, y, leg[0], 14, SUB) + f"<path d='M20 {y+17}H50' {ln(0)}/>" + T(58, y + 22, leg[1], 14, SUB)
+    save(f"story-{name}-mobile.{lang}", 358, hh, d[i], g, col=col, glow=(.2, .5))
 
 def story(it, col, lang):
     _, name, d, st = it; A.LANG[0] = lang; i = lang == "en"; n = len(st); linked = name != "partners"
@@ -83,7 +144,7 @@ def page(k, lang):
         flush()
         if it[0] == "h": o.append("## " + it[1 + i])
         elif it[0] == "p": o.append(md(it[1 + i], lang))
-        elif it[0] == "story": o.append(pic("story-" + it[1], it[2][i], lang))
+        elif it[0] in ("story", "fan", "road", "links"): o.append(pic("story-" + it[1], it[2][i], lang))
         elif it[0] == "step":
             st = next(s for s in S if s[0] == it[1]); h = dict(zip([s[0] for s in S], ["SCHOOL", "PRODUCT_GMS", "PRODUCT_GFS", "PRODUCT_EXCHANGE", "PRODUCT_KAPUSTA"]))[it[1]]
             o += [pic("step-" + it[1], f"{st[2][i]}. {st[3][i]} {st[4][i]}", lang, url(h, lang)), md(it[3][i], lang)]
@@ -132,7 +193,7 @@ if "--text" not in sys.argv:
             openings(k, d, lang)
             if k == "gms": steps(lang)
             for it in d["body"]:
-                if it[0] == "story": story(it, d["col"], lang)
+                if it[0] in ("story", "fan", "road", "links"): globals()[it[0]](it, d["col"], lang)
         for it in d["body"]:
             if it[0] == "e": tile("tile-" + it[1], it[2], {"p-art": "#f472b6", "p-dance": "#f472b6", "p-drift": "#38bdf8", "p-food": "#34d399"}.get(it[1], d["col"]))
     for lang in ("ru", "en"): nav.doors(lang)

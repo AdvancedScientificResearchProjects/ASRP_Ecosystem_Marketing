@@ -15,13 +15,45 @@
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-product-daat-crystal-mobile.en.svg"><img src="assets/sections/facts-product-daat-crystal.en.svg" width="100%" alt="In short. 32 numbers: in the whole series (in development); USD 3,500: list price; Since 2020: one line of crystals; 12 January 2027: campaign start (planned)"></picture>
 
-**On this page:** [Who it is for](#who-it-is-for) · [One line since 2020](#one-line-since-2020) · [Where it stands](#where-it-stands) · [How it will earn](#how-it-will-earn) · [What it takes and gives](#what-it-takes-and-gives) · [What stands behind it](#what-stands-behind-it) · [What is left to do](#what-is-left-to-do) · [Where next](#where-next)
+**On this page:** [What question it asks](#what-question-it-asks) · [How it is to be tested](#how-it-is-to-be-tested) · [Who it is for](#who-it-is-for) · [One line since 2020](#one-line-since-2020) · [Where it stands](#where-it-stands) · [How it will earn](#how-it-will-earn) · [What it takes and gives](#what-it-takes-and-gives) · [What stands behind it](#what-stands-behind-it) · [What is left to do](#what-is-left-to-do) · [Where next](#where-next)
 
 <!-- section-nav:end -->
 
 > Statuses on this page are as of 29 December 2026. The price is published; orders are owner-stated and not verified; launch dates are plans.
 
 The DAAT crystal is a disc of copper sulphate, grown by ASRP and sold as an object of art. The series has 32 pieces, each with its own number. The list price is USD 3,500. No effect on thinking or health is claimed.
+
+Behind the crystal stands a research question: does a substance remember the conditions in which it was grown, and can a person notice this? There is no answer yet.
+
+## What question it asks
+
+**2020: the school's teaching.** Denis Banchenko wrote to students about things made for a definite purpose. The thought was this: an object made in a special way can act on a person, and this action can be registered. The same text says that only a trained person can tell such an object from an ordinary one. That was when the first crystal was grown and two auctions were held: "DAAT, or the Artificial Sefira" and "DAAT Crystal Ver. 2.0". The name comes from Kabbalah: Daat means "knowledge". This is a [text of the school](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/market-of-magical-forms-objects-and-technologies/content.en.md), not a scientific finding.
+
+**2025: what physics knows.** An [article of the Artifacts course](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.en.md) gathered what can be checked about crystals. Some of them give an electric charge under pressure. Quartz keeps a rhythm so exactly that clocks run by it, and laboratories use a quartz plate as a very sensitive balance. The article named four ways in which a crystal could influence the body: an electric charge from pressure, a match of rhythms, a change in the very faint glow of tissues, and the response of the nervous system to touch. It also noted itself that there are no reliable measurements, and that talk of "hyperbolic fields" remains a hypothesis for now.
+
+**2026: the hypothesis of Ovseannicova and Banchenko** ([part one](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p/content.en.md), [part two](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2/content.en.md)). It holds two thoughts. The first: what matters in a crystal is its form, not its substance. In the authors' view it radiates nothing, but its strict lattice can "remember" a certain order and maintain it around itself. The second: whether a person notices this depends on their training. From this comes their assumption: different people will respond differently, and such a difference should be treated as data, not as noise.
+
+Today's design grew out of these two thoughts. The crystal is grown for about a month from copper sulphate next to an emitter of a [hyperbolic field](PRODUCT_FBHFS.md); in the founders' design, it keeps the "signature" of that field. And each crystal is to be checked by a trained person, a certified operator.
+
+## How it is to be tested
+
+In spring 2026 the founders described the crystal as part of a set of instruments: "crystal + Inspira-X neurobreathing + neurointerface + ASRP.drift AI". The plan of the experiment is this:
+
+- a person does a task on memory and attention with the DAAT crystal and with its double, without knowing which of the two is in front of them. In April the plan was simpler, tests before and after, but the second time a person will do better simply because they know the task;
+- [Inspira-X](PRODUCT_INSPIRA_X.md) records the breathing and the heart, the neurointerface records brain signals, and a sensor records the electrical response of the skin;
+- the [ASRP.drift](PRODUCT_DRIFT.md) program is to bring the records together.
+
+All the records are needed at once. Otherwise it is impossible to tell what happened: a person could have done better simply because they calmed their breathing.
+
+Other people's experiments teach caution. In a [2025 study](https://doi.org/10.1017/S1092852925100515) 138 people wore rose quartz or a glass copy of it for two weeks. Anxiety fell only in those who believed in the power of stones, and equally with the real stone and with the glass. Quartz and copper sulphate are different substances, but the lesson applies to both: the double has to be grown with the emitter switched off, and the person must not know which of the two is in their hands.
+
+And even this will show only whether people's responses differ. Whether anything has changed in the crystal itself will have to be measured separately, without a person. What exactly the emitter creates also remains to be established: see the [page about the hyperbolic field](PRODUCT_FBHFS.md).
+
+The check of a crystal by an operator before sale is a different matter. It is a future service, and until its rules are described it does not confirm any properties of the crystal.
+
+There is also an internal objection. ASRP's 2026 [combined report on the field](https://doi.org/10.66082/asrp-2026-003) itself notes that the "shape effect" has no scientific confirmation and does not serve as proof. The hypothesis about the crystal will have to answer this too.
+
+Today there is a sample of Inspira-X. The neurointerface, the joint set-up and the study itself are planned; there are no results.
 
 ## Who it is for
 

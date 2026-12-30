@@ -5,14 +5,14 @@ from sections_art import *
 from sections_text import P
 SMAP = json.loads((REPO / "docs/data/site_map.json").read_text(encoding="utf-8"))
 ICONS = dict(research="science", school="education", gms="gms", art="daat", media="media", tech="asrp", earn="~wheel", partners="~rings", company="~person", repos="~shelf")
-SUBS = dict(research=("Вопросы, опыты, статьи", "Questions, tests, papers"), school=("Курсы и роли", "Courses and roles"), gms=("Сны, прогнозы, права", "Dreams, forecasts, rights"), art=("От картины до кристалла", "From paintings to a crystal"), media=("Где читать и смотреть", "Where to read and watch"), tech=("Один аккаунт, ИИ, AION", "One account, AI, AION"), earn=("Откуда приходят деньги", "Where the money comes from"), partners=("Проект, дар, вопросы", "A project, a gift, questions"), company=("Люди, документы, планы", "People, papers, plans"), repos=("Девять открытых хабов", "Nine open hubs"))
+SUBS = dict(research=("Вопросы, опыты, статьи", "Questions, tests, papers"), school=("Курсы и роли", "Courses and roles"), gms=("Сны, картины, идеи", "Dreams, art, ideas"), art=("От картины до кристалла", "From paintings to a crystal"), media=("Где читать и смотреть", "Where to read and watch"), tech=("Один аккаунт, ИИ, AION", "One account, AI, AION"), earn=("Откуда приходят деньги", "Where the money comes from"), partners=("Проект, дар, вопросы", "A project, a gift, questions"), company=("Люди, документы, планы", "People, papers, plans"), repos=("Девять открытых хабов", "Nine open hubs"))
 # The tour: every door recommends the next one, the last returns to the first. The sentence stands on the page named by the key.
 TOUR = {"company": ("Вы познакомились с людьми. Дальше: какие вопросы они исследуют.", "You have met the people. Next: the questions they study."),
  "research": ("Вы узнали, как рождается статья. Дальше: кто о ней рассказывает.", "You have seen how a paper is born. Next: who tells the world about it."),
  "media": ("Вы узнали, где об этом читают и смотрят. Дальше: где этому учат.", "You have seen where people read and watch. Next: where they learn."),
- "school": ("Вы узнали, чему здесь учат. Дальше: что можно сделать со сном, который вы запомнили.", "You have seen what is taught here. Next: what can be done with a dream you remember."),
- "gms": ("Вы прошли путь одного сна. Дальше: какие вещи рождаются из таких идей.", "You have followed one dream. Next: the objects that grow out of such ideas."),
- "art": ("Вы увидели вещи. Дальше: как они и всё остальное приносят деньги.", "You have seen the objects. Next: how they and everything else bring in money."),
+ "school": ("Вы узнали, чему здесь учат. Дальше: как у снов, картин и идей появятся автор и цена.", "You have seen what is taught here. Next: how dreams, paintings and ideas can get an author and a price."),
+ "gms": ("Вы узнали, как работа ума получает автора. Дальше: как такие идеи становятся картинами и приборами.", "You have seen how work of the mind gets an author. Next: how such ideas become paintings and devices."),
+ "art": ("Вы узнали об искусстве, приборах и вещах. Дальше: как они и всё остальное приносят деньги.", "You have seen the art, the devices and the objects. Next: how they and everything else bring in money."),
  "earn": ("Вы узнали, откуда приходят деньги. Дальше: как к этому присоединиться.", "You have seen where the money comes from. Next: how to join in."),
  "partners": ("Вы узнали, с чего начать вместе. Дальше: на какой технике всё это держится.", "You have seen how to start together. Next: the technology underneath."),
  "tech": ("Вы узнали, как люди работают вместе с ИИ. Дальше: где лежат знания, которые они читают.", "You have seen how people work with AI. Next: where the knowledge they read is kept."),

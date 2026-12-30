@@ -4,21 +4,37 @@
 
 # For partners and patrons
 
-People come to ASRP in different ways: with a project, with a gift, with questions about money and markets. Each has a first step here. Co-operation works without a transfer of shares; write to `info@asrp.tech`.
+ASRP wants to stay independent: it sells no shares, and seven different sources pay for the work, from patrons to advertising. This page says what ASRP offers to each person who comes, whom it is looking for and how a conversation begins. Write to `info@asrp.tech`.
 
 <picture><source media="(max-width: 600px)" srcset="../assets/sections/open-partners-mobile.en.svg"><img src="../assets/sections/open-partners.en.svg" width="100%" alt="A river between two shores: ASRP&#x27;s observatory on one, a city on the other. A bridge is being built from both sides; a gap remains in the middle with a star above it, and two people reach for it."></picture>
 
 *A river between two shores: ASRP's observatory on one, a city on the other. A bridge is being built from both sides; a gap remains in the middle with a star above it, and two people reach for it.*
 
-<picture><source media="(max-width: 600px)" srcset="../assets/sections/story-partners-mobile.en.svg"><img src="../assets/sections/story-partners.en.svg" width="100%" alt="Three ways: a partner starts with a pilot, a patron with a gift, an investor with questions"></picture>
+**On this page:** [What ASRP offers and whom it seeks](#what-asrp-offers-and-whom-it-seeks) · [How a conversation begins](#how-a-conversation-begins) · [A patron: support the research](#a-patron-support-the-research) · [Seven sources of money](#seven-sources-of-money) · [An investor: understand the picture](#an-investor-understand-the-picture) · [Where next](#where-next)
 
-## A partner: do something together
+<picture><source media="(max-width: 600px)" srcset="../assets/sections/story-partners-mobile.en.svg"><img src="../assets/sections/story-partners.en.svg" width="100%" alt="Three ways: a partner starts with a pilot, a patron with support, an investor with questions"></picture>
 
-An expert brings knowledge, and ASRP gives the course a platform and promotion. A laboratory takes on a hypothesis, and a negative answer is welcome too. A company starts with a pilot or [orders software](../CONTRACT_ENGINEERING.md). A newsroom suggests a shared topic.
+## What ASRP offers and whom it seeks
+
+- **To a course author.** The school's platform, readers and promotion; the author receives 80% of every sale. We look for experts with rare knowledge.
+- **To a scientist.** A journal with DOIs and open repositories with data that let an experiment be repeated. We look for strong papers, reviewers and laboratories ready to test our results. "Not confirmed" is an answer we need too.
+- **To a company.** A pilot, that is one small joint test. For example, ASRP studies whether the hyperbolic field changes the growth of seeds, yeast and algae; those who grow them can test it on their own material. ASRP also [writes software to order](../CONTRACT_ENGINEERING.md).
+- **To a newsroom or a blogger.** Topics, interviews and material no one else has. We look for readers and joint issues.
+- **To a public body or a foundation.** Research to order and [GFS](../PRODUCT_GFS.md) forecasts once the system runs. We look for grants, orders and access to laboratories.
 
 <a href="../PARTNERSHIPS_AND_TERMS.md"><img align="left" width="84" src="../assets/sections/tile-terms.svg" alt="Partnerships and terms"></a>
 **[Partnerships and terms](../PARTNERSHIPS_AND_TERMS.md)**<br>
-What ASRP offers and whom it is looking for: course authors, scientists, business, media, public bodies. Contacts and the licence are there too.<br clear="left">
+The same offer-and-seek table with its caveats, contacts, six working rules and the licence.<br clear="left">
+
+## How a conversation begins
+
+<picture><source media="(max-width: 600px)" srcset="../assets/sections/story-partners-talk-mobile.en.svg"><img src="../assets/sections/story-partners-talk.en.svg" width="100%" alt="An open repository, a publication, a post, a reply, a conversation"></picture>
+
+ASRP does not wait to be found. It puts data and method into an open repository, publishes a paper and talks about it when the topic is in the air. Most often on LinkedIn, where one can see who works where. Then it answers whoever replied. Three conversations with laboratories and companies began this way. No agreements have come of them yet.
+
+<a href="../OUTREACH.md"><img align="left" width="84" src="../assets/sections/tile-outreach.svg" alt="Outreach"></a>
+**[Outreach](../OUTREACH.md)**<br>
+Every step of this road and the log of replies: who answered, when and where the conversation stopped.<br clear="left">
 
 <a href="../TRACK_RECORD.md"><img align="left" width="84" src="../assets/sections/tile-track.svg" alt="Track record"></a>
 **[Track record](../TRACK_RECORD.md)**<br>
@@ -26,11 +42,27 @@ Nine cases from practice, both good and bad. One is a public grant application t
 
 ## A patron: support the research
 
-Gifts pay for laboratories, open tools and these pages. You can choose one of seven [patron tiers](https://asrp.tech/en/patrons) or [give once](https://asrp.tech/en/donate/asrp). A gift buys no share and is not counted as the company's income.
+A patron gives money to science and buys nothing: no share, no product. The tradition is old: ASRP's site recalls the Medici, Carnegie and Rockefeller, whose money supported artists and opened libraries. Contributions go to laboratories, open tools, journal submissions and these pages.
+
+Patron tiers run from 100 dollars to 100 thousand. A patron is promised a name on the site and in publications, invitations to closed meetings with the team, personal reports on what the contribution paid for, and contact with other patrons. You can [choose a tier](https://asrp.tech/en/patrons) or [give once](https://asrp.tech/en/donate/asrp).
+
+## Seven sources of money
+
+The funding page says: "ASRP deliberately diversifies funding across 7 streams — this is how we survived 3+ years of research-heavy work and stay independent." Put simply: if one source dries up, the work does not stop, and no single party decides what is studied.
+
+- **Patrons.** Running: about 165 thousand dollars (the owner's figure, not verified).
+- **Advertising and affiliate links** in ASRP.media. Stated as running; sums are not published.
+- **Research grants.** Applications are being prepared; no grant yet.
+- **Technology licences.** Talks are under way; no agreements.
+- **Crowdfunding.** Planned: the [first campaign](../GOODS_AND_CROWDFUNDING.md) is set for 12 January 2027.
+- **Public contracts.** A goal.
+- **Investors without a transfer of shares.** The terms are described on ASRP's site.
+
+Course sales and contract engineering are not in this list: they are income already, covered in [How ASRP earns](HOW_ASRP_EARNS.md).
 
 <a href="../FUNDING.md"><img align="left" width="84" src="../assets/sections/tile-funding.svg" alt="Funding and patrons"></a>
 **[Funding and patrons](../FUNDING.md)**<br>
-The seven sources that make up the funding, and the names of those who have already helped. Patrons have given about 165 thousand dollars (the owner's figure, not verified).<br clear="left">
+Each of the seven sources in detail, the names of those who have already helped, and the rules by which these pages count money.<br clear="left">
 
 ## An investor: understand the picture
 
@@ -42,11 +74,7 @@ Thirty markets in figures, each with a source, a date and a quotation. The argum
 
 <a href="../TARGET_MARKETS.md"><img align="left" width="84" src="../assets/sections/tile-targets.svg" alt="Target markets"></a>
 **[Target markets](../TARGET_MARKETS.md)**<br>
-Companies ASRP intends to approach, by industry: from cultured meat to seeds and microalgae. They are targets, not partners.<br clear="left">
-
-<a href="../OUTREACH.md"><img align="left" width="84" src="../assets/sections/tile-outreach.svg" alt="Outreach"></a>
-**[Outreach](../OUTREACH.md)**<br>
-How open research turns into a conversation: a publication, a post, a reply, a correspondence. And the log of replies so far.<br clear="left">
+Eight industries, from cultured meat to seeds and sports nutrition. For each it says exactly what ASRP wants to offer and which companies it intends to approach. They are targets, not partners.<br clear="left">
 
 <a href="../VALUATION_SUMMARY.md"><img align="left" width="84" src="../assets/sections/tile-valuation.svg" alt="Valuation in short"></a>
 **[Valuation in short](../VALUATION_SUMMARY.md)**<br>

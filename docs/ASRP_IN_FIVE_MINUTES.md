@@ -7,95 +7,120 @@
 <!-- section-nav:start -->
 <!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-asrp-in-five-minutes-mobile.en.svg"><img src="assets/sections/open-asrp-in-five-minutes.en.svg" width="100%" alt="A cup of tea with four signs above it: a flask for research, a graduate&#x27;s cap, a moon for dreams and a coin. This page is about them."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-asrp-in-five-minutes-mobile.en.svg"><img src="assets/sections/open-asrp-in-five-minutes.en.svg" width="100%" alt="A question goes into the flask of research. An article, a course, a painting, a device and a map come out, and a dotted line leads back to the next question."></picture>
 
-*A cup of tea with four signs above it: a flask for research, a graduate's cap, a moon for dreams and a coin. This page is about them.*
+*A question goes into the flask of research. An article, a course, a painting, a device and a map come out, and a dotted line leads back to the next question.*
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/facts-asrp-in-five-minutes-mobile.en.svg"><img src="assets/sections/facts-asrp-in-five-minutes.en.svg" width="100%" alt="In short. Research: is the centre; 14 courses: at the Arcanum12th school (running); Dream diary: in the school&#x27;s bot (running); 8 contours: by Denis Banchenko"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/facts-asrp-in-five-minutes-mobile.en.svg"><img src="assets/sections/facts-asrp-in-five-minutes.en.svg" width="100%" alt="In short. Research: 11 papers and reports (running); School: 14 courses, a diploma (running); Art and things: paintings, devices (in development); Economy of mind: an author and a price (planned)"></picture>
 
-**On this page:** [The idea](#the-idea) · [Research is the centre](#research-is-the-centre) · [The school: a reader becomes a participant](#the-school-a-reader-becomes-a-participant) · [How ASRP earns](#how-asrp-earns) · [Eight contours of the founder's model](#eight-contours-of-the-founders-model) · [The umbrella: Global Mental System](#the-umbrella-global-mental-system) · [Where the ideas come from](#where-the-ideas-come-from) · [Where things stand](#where-things-stand) · [Choose your path](#choose-your-path) · [Where next](#where-next)
+**On this page:** [Who we are](#who-we-are) · [Why now](#why-now) · [How it all connects](#how-it-all-connects) · [Two examples](#two-examples) · [What ASRP does](#what-asrp-does) · [What the research has shown so far](#what-the-research-has-shown-so-far) · [How ASRP earns](#how-asrp-earns) · [Who stands behind it](#who-stands-behind-it) · [Choose your path](#choose-your-path) · [Where next](#where-next)
 
 <!-- section-nav:end -->
 
-> For a reader who has never heard of ASRP. Stages and figures are as of 29 December 2026. **Running** works now; **built** is done in code and switched on by the owner's decision; **in development** is being made; **planned** is decided but not started; **long-term vision** is a direction without a date.
+> A story for those who hear about ASRP for the first time. Each project carries its stage as of 30 December 2026: **works**, **built** (made but not open yet), **in development** or **planned**.
 
-## The idea
+## Who we are
 
-Machines are taking over the routine work of the mind. Value moves to what stays human: attention, insight, dreams, creative states. ASRP is a private research group that builds a place for this. It trains people to reach such states and helps them record what they find. Later, the author is to decide: keep such a record, sell it or license it (planned).
+ASRP (Advanced Scientific Research Projects) is a private research group. We study what people notice but cannot explain yet. Why does a person sometimes understand in a dream that they are asleep? What changes in a person when they control their breathing? Do fields of a special shape influence living cells? What do people see in the sky when they speak of unidentified phenomena?
 
-## Research is the centre
+From the research we make things that others can use: courses, devices, paintings and programs.
 
-Everything starts with ASRP's own studies, and money is meant to return to them (planned). One account and one shared payment connect the projects. The school, the media, the journal, art and goods stand around the research.
+## Why now
 
-## The school: a reader becomes a participant
+A computer already translates texts, keeps accounts and prepares documents. The better it does this, the less such work costs. We believe that something else will become more valuable: new questions, ideas and images that are born in people themselves.
 
-Arcanum12th is an online school with 14 courses on sale, from USD 1,480 to USD 9,990 (running). You pass a course, ASRP accredits you and issues a diploma. Accreditation opens the way to a role. Authors are published today. The role of art expert is built. The certified operator and the engineer are planned. Each role has its own stage, and most are still planned. More: [the school](SCHOOL.md), [roles](ROLES.md).
+For now they are treated carelessly. A dream is forgotten by lunchtime, a guess stays unwritten, and later it is hard to show whose it is. ASRP teaches people to notice such things, helps to write them down and wants to secure them for the author, so that the author can keep them, sell them or license them.
+
+## How it all connects
+
+Research stands in the centre. It gives knowledge. The journal publishes it, the media tells about the same subjects in ordinary language, the school teaches the method to those who want to try it themselves. Devices help to practise and to measure, and the future market is to give a person's work an author's name and a price. Part of the income is to pay for the next study.
+
+<picture><source media="(max-width: 600px)" srcset="assets/links/links-ring-mobile.en.svg"><img src="assets/links/links-ring.en.svg" width="100%" alt="The eight areas of ASRP and the links between them: research in the centre, each area with the number of its links"></picture>
+
+*The eight areas of ASRP and 92 links between projects. 20 of them already work today; a green line means that there is at least one such link between the areas.*
+
+A detailed map: [how the projects connect](HOW_PROJECTS_CONNECT.md). How each project is to benefit the others is described by the [model of eight contours](PRODUCT_LINES.md); its author is Denis Banchenko.
+
+## Two examples
+
+**From breathing to a device**
+
+1. **The question.** How does breathing change a person's state?
+2. **The observation.** A person feels their own breathing poorly: they think they are breathing with the belly, while the chest is working. So a belt was put on the chest and another on the belly, and both lines were shown on a screen. 77 people trained like this for four weeks, and the results came out as an [article](https://doi.org/10.66082/asrp-2026-001). *Published.*
+3. **The limitation.** There was no group doing the same exercises without the device. So it is not known why the breathing rate changed: because of the belts, the exercises themselves or the daily attention to oneself. The next experiment has to separate these.
+4. **The device.** Today the team has a working sample of the [Inspira-X](PRODUCT_INSPIRA_X.md) trainer: two belts, a heart sensor and a program that guides a person through 22 methods. The sample is ready, and the fundraising for the first batch is set for 13 April 2027. *In development.*
+
+The Breathing Practices course runs alongside: Inspira-X is planned as its device.
+
+**From a dream to a painting**
+
+1. **The dream.** An artist learns to remember dreams on the Lucid Dreams course and in the morning writes what she saw into the diary in the school's bot. *Works.*
+2. **The painting.** She paints a picture from the dream and submits it to [ASRP.art](PRODUCT_ART.md) together with a passport. Three experts independently check how the work is documented and whether the rules are followed. *Built.* Later ASRP wants to find out something else: whether the reaction to one painting repeats in different viewers, and whether it is worth writing about this in its passport. *Planned.*
+3. **The decision.** The artist will keep the painting, sell it or license it. The calculation of shares is already built: the author will receive 80% of a sale. Payment and the transfer of rights are still closed. *In development.*
+
+## What ASRP does
+
+<img align="left" width="64" src="assets/sections/in-flask-company.svg" alt=""> **[Research](sections/RESEARCH.md)** · works<br>Dreams, breathing, the hypothesis of the hyperbolic field, unidentified phenomena (UAP). 11 publications and reports are out, 7 patent applications are filed.<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-cap-company.svg" alt=""> **[Arcanum12th school](sections/SCHOOL.md)** · works<br>14 courses from USD 1,480 to USD 9,990: microelectronics and robotics, lucid dreams and Tarot, breathing and training. After a course the school issues a diploma.<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-media-company.svg" alt=""> **[Journal and media](sections/MEDIA_AND_JOURNAL.md)** · works<br>ASRP.science publishes our own research, ASRP.media tells about science, dreams and technology in plain language.<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-brush-company.svg" alt=""> **[Art](PRODUCT_ART.md)** · built<br>ASRP.art, a marketplace where a painting will be sold together with a passport and an assessment certificate. A research idea stands behind it: to measure what a work evokes in the viewer.<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-cart-company.svg" alt=""> **[Devices and objects](sections/ART_AND_GOODS.md)** · in development<br>The Inspira-X breathing trainer shows a person how they really breathe. The DAAT crystal is presented as a numbered object of art (a series of 32), its fundraising is set for 12 January 2027, and an experiment is planned: does the crystal remember the field in which it grew? There are also study Tarot cards and an electronics kit.<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-moon-company.svg" alt=""> **[Consciousness economy](sections/GMS_AND_GFS.md)** · planned<br>The Global Mental System, a network in which a dream, an idea or a painting will have a record, an author and a price. The exchange, ASRP.exchange, will help to sell the right to such a record. The GFS service is already in development: it is to check whether forecasts can be made from records of dreams. A forecast is written down before the event, and both hits and misses are counted.<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-map-company.svg" alt=""> **[Nature](PRODUCT_ECOMONITOR.md)** · in development<br>EcoMonitor will show air and water measurements, satellite images and residents' reports on one map. A demo version opens in the browser.<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-code-company.svg" alt=""> **[Technology](sections/TECHNOLOGY_AND_AI.md)** · works<br>We build our work around AI: the registry holds 915 AI agents of our own, each with its task described. They prepare drafts and check one another; people decide. To work with them we are writing our own program, AION. Facts about the company are kept in an [open memory](sections/REPOSITORIES.md), and there is one login for all projects.<br clear="left">
+
+<picture><source media="(max-width: 600px)" srcset="assets/links/all-projects-mobile.en.svg"><img src="assets/links/all-projects.en.svg" width="100%" alt="All ASRP projects in eight areas, the stage of each shown by colour"></picture>
+
+*The colour of the dot is the stage: green works, blue is built, a violet outline is in development, a dotted line is planned. As of 30 December 2026.*
+
+Three more projects are planned: [ASRP.dance](PRODUCT_DANCE.md) (how the signals of the brain and the muscles differ in a complex unfamiliar movement), [ASRP.fashion](PRODUCT_FASHION.md) (clothes made of living textiles) and [ASRP.drift](PRODUCT_DRIFT.md) (whether one can measure how well a team is tuned to one another).
+
+## What the research has shown so far
+
+- **Dreams.** Eight people kept dream diaries; the [paper](https://doi.org/10.33140/IIMJ.02.01.06) counts 366 records. Then the group began to watch and discuss one series together, and the participants began to appear in each other's dreams more often: in 55 dreams of 202 against 21 of 164. Lucid dreams did not become more frequent: 48 against the earlier 62. This is an observation. One of the explanations is simple: in the second month the group recorded more dreams altogether. A comparison group will help to check whether the change is linked to the exercise. A separate work on forecasts from dreams found no significant link.
+- **Breathing.** The pilot with 77 participants is published and became the basis of Inspira-X.
+- **The hyperbolic field.** This is our hypothesis: a device of a special shape can influence living things. In the first experiments with yeast and blood plasma no effect has been established. We published the [report](https://doi.org/10.66082/asrp-2026-003) together with what was not confirmed.
+
+[All studies and papers](RESEARCH_AND_IP.md)
 
 <a name="one-mechanism-for-every-project"></a>
 ## How ASRP earns
 
-People buy from ASRP, buy through ASRP, order from ASRP and, later, pay for access. Courses and engineering by contract can be bought today. When someone else's work is sold through the shared payment, 80% goes to the author and 20% to ASRP; ASRP's own courses are not split this way. The path of such a sale is called the money wheel. Part of the income is meant to pay for new research (planned). Gifts and grants are support, not income. More: [How ASRP earns](MONEY_WHEEL.md).
+Today you can buy a course from us, or order training for a team or the development of a program. Next, sales of art, crystals and devices will open, and later paid access to services. When someone else's work is sold through us, the author receives 80% and ASRP 20%. Patrons support the research separately.
+
+Part of the income is to fund the next studies (planned).
 
 <!-- money-picture:start -->
 <!-- generated by tools/ecosystem_pictures.py from docs/data/hub.json; do not edit by hand -->
 
-<picture><source media="(max-width: 600px)" srcset="assets/diagrams/26-how-asrp-earns-mobile.en.svg"><img src="assets/diagrams/26-how-asrp-earns.en.svg" width="100%" alt="How ASRP earns, four ways: people buy from us and order from us today; buying through us is built for art and paid reading and planned for the rest; paid access is in development or planned. Courses, team training and engineering can be bought or ordered now. Gifts are shown apart: they support research and are not income. The share of income for research is a dotted line, because it is planned."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/26-how-asrp-earns-mobile.en.svg"><img src="assets/diagrams/26-how-asrp-earns.en.svg" width="100%" alt="How ASRP earns, four ways: people buy from us and order from us today; buying through us is built for art and paid reading and planned for the rest; paid access is in development or planned. Courses, team training and engineering can be bought or ordered now. Patronage is shown apart: it supports research and is not income. The share of income for research is a dotted line, because it is planned."></picture>
 
 <details><summary>Figure description</summary>
 
-Four ways to earn: Bought from us (a course or a thing): school courses (running), DAAT crystal (in development), Inspira-X (in development), shop (in development); Ordered from us (work or a system): team training (running), engineering (running), EcoMonitor (in development), ASRP.drift (planned), certification (planned); Bought through us (others' work, our share): ASRP.art (built), paid reading (built), advertising, referrals (planned), ASRP.exchange (planned); Access (subscription, licence): GFS (in development), Body Food System (planned), ASRP.dance (planned). Support: gifts of patrons (running), grants (planned). A share of the income is meant for research; no such payment is made today (planned).
+Four ways to earn: Bought from us (a course or a thing): school courses (running), DAAT crystal (in development), Inspira-X (in development), shop (in development); Ordered from us (work or a system): team training (running), engineering (running), EcoMonitor (in development), ASRP.drift (planned), certification (planned); Bought through us (others' work, our share): ASRP.art (built), paid reading (built), advertising, referrals (planned), ASRP.exchange (planned); Access (subscription, licence): GFS (in development), Body Food System (planned), ASRP.dance (planned). Support: patronage (running), grants (planned). A share of the income is meant for research; no such payment is made today (planned).
 
 </details>
 
 <!-- money-picture:end -->
 
-## Eight contours of the founder's model
+More: [how we earn](MONEY_WHEEL.md).
 
-Beside the money wheel there are eight contours, designed by Denis Banchenko, Founder & CEO. Each is a closed loop with its own source of value: it starts with something of value, turns, and is meant to come back to its start stronger. None is fully closed yet.
+## Who stands behind it
 
-<sub>Contour · In one sentence · stage today</sub>
+<img align="left" width="110" src="assets/team/denis-banchenko.png" alt="Denis Banchenko"> **Denis Banchenko**<br>Founder and Chief Executive Officer. Responsible for strategy, author of the model of eight contours.<br clear="left">
 
-<a href="PRODUCT_LINES.md#contour-1-the-daat-crystal"><img align="left" width="64" src="assets/sections/in-daat-company.svg" alt=""></a> **[1. DAAT crystal](PRODUCT_LINES.md#contour-1-the-daat-crystal)**<br>A buyer of a numbered crystal studies and may later check the next crystals.<br>*Stage today:* crystal <img src="assets/sections/stage-2.en.svg" height="24" align="absmiddle" alt="in development">, checking <img src="assets/sections/stage-3.en.svg" height="24" align="absmiddle" alt="planned"><br clear="left">
+<img align="left" width="110" src="assets/team/valeria-ovseannicova.png" alt="Valeria Ovseannicova"> **Valeria Ovseannicova**<br>Founder, Chief Biomedical Engineer. Develops and reproduces the protocols of the experiments with blood plasma, plants and yeast.<br clear="left">
 
-<a href="PRODUCT_LINES.md#contour-2-from-the-journal-to-a-product-and-back"><img align="left" width="64" src="assets/sections/in-science-company.svg" alt=""></a> **[2. Journal](PRODUCT_LINES.md#contour-2-from-the-journal-to-a-product-and-back)**<br>One study becomes an article, a news story, a course and a product.<br>*Stage today:* journal and courses <img src="assets/sections/stage-0.en.svg" height="24" align="absmiddle" alt="running">, news <img src="assets/sections/stage-3.en.svg" height="24" align="absmiddle" alt="planned"><br clear="left">
+<img align="left" width="110" src="assets/team/mykhailo-kapustin.png" alt="Mykhailo Kapustin"> **Mykhailo Kapustin**<br>Co-founder and Chief Technology Officer.<br clear="left">
 
-<a href="PRODUCT_LINES.md#contour-3-banners-and-partners"><img align="left" width="64" src="assets/sections/in-media-company.svg" alt=""></a> **[3. Banners](PRODUCT_LINES.md#contour-3-banners-and-partners)**<br>An article recommends a useful thing, and the media earns a share of the sale.<br>*Stage today:* banners <img src="assets/sections/stage-0.en.svg" height="24" align="absmiddle" alt="running">, the share in development<br clear="left">
-
-<a href="PRODUCT_LINES.md#contour-4-from-dreams-to-forecasts"><img align="left" width="64" src="assets/sections/in-moon-company.svg" alt=""></a> **[4. Dreams](PRODUCT_LINES.md#contour-4-from-dreams-to-forecasts)**<br>People write down dreams, and a system looks for matches with real events.<br>*Stage today:* diary <img src="assets/sections/stage-0.en.svg" height="24" align="absmiddle" alt="running">, forecasts <img src="assets/sections/stage-2.en.svg" height="24" align="absmiddle" alt="in development"><br clear="left">
-
-<a href="PRODUCT_LINES.md#contour-5-from-the-uap-study-to-engineers"><img align="left" width="64" src="assets/sections/in-uap-company.svg" alt=""></a> **[5. UAP](PRODUCT_LINES.md#contour-5-from-the-uap-study-to-engineers)**<br>An open study of anomalous phenomena becomes training for engineers.<br>*Stage today:* study <img src="assets/sections/stage-0.en.svg" height="24" align="absmiddle" alt="running">, course <img src="assets/sections/stage-2.en.svg" height="24" align="absmiddle" alt="in development"><br clear="left">
-
-<a href="PRODUCT_LINES.md#contour-6-the-economy-of-states-of-mind"><img align="left" width="64" src="assets/sections/in-gms-company.svg" alt=""></a> **[6. Economy of states of mind](PRODUCT_LINES.md#contour-6-the-economy-of-states-of-mind)**<br>Authors exchange dreams, insights and art, and a fee pays for science.<br>*Stage today:* long-term vision; exchange <img src="assets/sections/stage-3.en.svg" height="24" align="absmiddle" alt="planned"><br clear="left">
-
-<a href="PRODUCT_LINES.md#contour-7-chocolate-and-goods-for-sleep"><img align="left" width="64" src="assets/sections/in-cart-company.svg" alt=""></a> **[7. Goods for sleep](PRODUCT_LINES.md#contour-7-chocolate-and-goods-for-sleep)**<br>People who read about dreams buy a diary, chocolate or a breathing trainer.<br>*Stage today:* goods and shop <img src="assets/sections/stage-2.en.svg" height="24" align="absmiddle" alt="in development"><br clear="left">
-
-<a href="PRODUCT_LINES.md#contour-8-grants-and-funds"><img align="left" width="64" src="assets/sections/in-coin-company.svg" alt=""></a> **[8. Grants](PRODUCT_LINES.md#contour-8-grants-and-funds)**<br>Open research earns trust, and trust can bring a grant.<br>*Stage today:* applications filed, no grant yet<br clear="left">
-
-## The umbrella: Global Mental System
-
-Many of these projects are meant to join one network, the [Global Mental System](PRODUCT_GMS.md). A person brings a dream or another state of mind, the network stores it, the author decides whether to keep it, sell it or license it, and an exchange helps with that. The dream diary in the school's bot is running. The network itself is planned.
-
-## Where the ideas come from
-
-Research grows from two roots. The first is **dreams**: five papers published between 2023 and 2025: [lucid dreams](https://doi.org/10.15761/JBN.1000134), [a market of dreams](https://doi.org/10.55186/2413046X_2023_8_8_414), [dream synchronisation](https://doi.org/10.33140/IIMJ.02.01.06), [forecasting from dreams](https://doi.org/10.33425/2690-8077.1119), [the GMS and GFS network](https://doi.org/10.33140/JIBF.03.01.03). The second is the **hyperbolic field**, ASRP's own hypothesis, studied in small pilots. Beside them stands an open [study of UAP](PRODUCT_UAP_STUDY.md), unidentified anomalous phenomena. No effect of any product is confirmed. The studies, papers and courses are matched on the [research page](RESEARCH_AND_IP.md#from-a-study-to-a-product-and-a-course).
-
-## Where things stand
-
-**Works today**
-
-- the school, its bot with a dream diary, ASRP.media and the journal ASRP.science: running;
-- one account: running; the shared payment and the art marketplace ASRP.art: built.
-
-**Being made**
-
-- the shop, the [DAAT crystal](PRODUCT_DAAT_CRYSTAL.md) and the [Inspira-X](PRODUCT_INSPIRA_X.md) breathing trainer: in development;
-- forecasts of the [Global Forecasting System](PRODUCT_GFS.md) and the UAP course: in development;
-- [ASRP EcoMonitor](PRODUCT_ECOMONITOR.md), environmental monitoring on one map: in development, a demo works in the browser;
-- diploma numbers, the role of certified operator and [ASRP.exchange](PRODUCT_EXCHANGE.md): planned.
-
-**Long-term vision** (not a product, not a forecast, not an offer)
-
-- an open economy in which a state of mind has an author and a value, and its market pays for basic science.
+ASRP LLC has been operating in Florida since 2017, the Kazakhstan company ТОО ПНИР since 2024. [Team](TEAM.md) · [company documents](LEGAL_ENTITIES.md)
 
 ## Choose your path
 
@@ -114,7 +139,7 @@ Research grows from two roots. The first is **dreams**: five papers published be
 
 ## Where next
 
-You know the essentials now. Next: what backs these words. **[Facts and proof →](AT_A_GLANCE.md)**
+You know what ASRP does. Next: what backs these words. **[Facts and proof →](AT_A_GLANCE.md)**
 
 <a href="AT_A_GLANCE.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/go-at-a-glance-mobile.en.svg"><img src="assets/sections/go-at-a-glance.en.svg" width="100%" alt="Facts and proof"></picture></a>
 

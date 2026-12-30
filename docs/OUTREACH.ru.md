@@ -1,21 +1,21 @@
 **[English](OUTREACH.md) | Русский**
 
-[Экосистема ASRP](../README.ru.md) → [Партнёрам и меценатам](sections/PARTNERS_AND_PATRONS.ru.md) → **Внешние контакты**
-
-<!-- section-nav:start -->
-В этом разделе: [Условия партнёрства](PARTNERSHIPS_AND_TERMS.ru.md) · [Финансирование и меценаты](FUNDING.ru.md) · [Примеры работ](TRACK_RECORD.ru.md) · **Внешние контакты** · [Целевые рынки](TARGET_MARKETS.ru.md) · [Анализ по 30 рынкам](MARKET_ANALYSIS.ru.md) · [Оценка коротко](VALUATION_SUMMARY.ru.md) · [Модель оценки](VALUATION.ru.md)
-
-<!-- section-nav:end -->
-
-<div align="center">
+[Экосистема ASRP](../README.ru.md) → [Партнёрам и меценатам](sections/PARTNERS_AND_PATRONS.ru.md) → **Динамика аутрича**
 
 # Экосистема ASRP — Динамика аутрича
 
-</div>
+<!-- section-nav:start -->
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-outreach-mobile.ru.svg"><img src="assets/sections/open-outreach.ru.svg" width="100%" alt="Ночное море и три бутылки с письмами: так исследование отправляется к тем, кто может ответить."></picture>
+
+*Ночное море и три бутылки с письмами: так исследование отправляется к тем, кто может ответить.*
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/facts-outreach-mobile.ru.svg"><img src="assets/sections/facts-outreach.ru.svg" width="100%" alt="Главное. 3 случая: разобраны по шагам; Открытые данные: репозиторий до письма; Частные лица: имена не названы"></picture>
+
+<!-- section-nav:end -->
 
 > Статусы и цифры на этой странице приведены на 2 квартал 2026, если не указана другая дата, и даны со слов проекта; независимо они не перепроверялись.
-
----
 
 ## Динамика аутрича
 
@@ -75,35 +75,64 @@
 
 > **Методика.** Каждая запись фиксирует публично наблюдаемый сигнал (комментарий, реакция, взаимодействие, входящее сообщение). Активные конвейеры аутрича (MJFF, компании клеточного мяса и т.д.) без пока публичной реакции — трекаются внутри и переносятся сюда при появлении публичного сигнала.
 
----
-
 ## Статус подтверждений
 
 Проверено 17 ноября 2026. **ПРОВЕРЕНО** — подтверждено автоматическим запросом или файлом в этом репозитории; **ЗАЯВЛЕНО** — утверждение самого проекта с публичной ссылкой, по которой может пройти читатель, повторно не проверялось; **НЕ ПРОВЕРЕНО** — публичного подтверждения в этом репозитории нет.
 
-- **ЗАЯВЛЕНО** · Существует публичный пост в LinkedIn автора, указывающего местом работы NSWC IHD, о кластере из 11 случаев смертей и исчезновений учёных<br>*Подтверждение:* URL поста вернул 200 17.11.2026 (ссылка здесь не публикуется ради приватности); доказывает только существование поста
-- **НЕ ПРОВЕРЕНО** · Автор работает в NSWC Indian Head Division<br>*Подтверждение:* на странице нет, кроме профиля самого автора
-- **НЕ ПРОВЕРЕНО** · Данные о NSWC IHD: около 1900 федеральных сотрудников, крупнейшая лаборатория Минобороны по энергетическим материалам, бюджет порядка $1 млрд<br>*Подтверждение:* на странице нет; «публичные бюджетные раскрытия Минобороны» не приведены
-- **НЕ ПРОВЕРЕНО** · Сотрудник NSWC IHD взаимодействовал с ASRP на уровне комментария в ветке поста (страница помечает это как предварительное)<br>*Подтверждение:* URL поста вернул 200, что не показывает, кто комментировал; основание — слова основателя коллеге «посмотри комментарии»
-- **НЕ ПРОВЕРЕНО** · ASRP направил ссылки на репозитории UAP и Blood Plasma; обратная связь получена<br>*Подтверждение:* на странице нет; нет текста комментария, скриншота или ответа
-- **НЕ ПРОВЕРЕНО** · Cortical Labs — известная компания в сфере биовычислений в Мельбурне с платформой DishBrain<br>*Подтверждение:* на странице нет («публично находится»); ссылки нет
-- **ПРОВЕРЕНО** · <!-- claim:s-out-plasma-repo-public -->Репозиторий Hyperbolic_Field_BloodPlasma_Study публичный<!-- /claim:s-out-plasma-repo-public --><br>*Подтверждение:* URL GitHub вернул 200 17.11.2026
-- **НЕ ПРОВЕРЕНО** · Cortical Labs вступила в контакт после волны в LinkedIn: идёт двусторонняя переписка, переговоры без соглашения (2026-Q2)<br>*Подтверждение:* на странице нет; частная переписка, заявления Cortical Labs нет
-- **НЕ ПРОВЕРЕНО** · Руководитель лаборатории Стэнфорда коротко ответил на сообщение CEO в LinkedIn 4 февраля 2026 и направил ASRP в офис лаборатории<br>*Подтверждение:* на странице нет; частные сообщения LinkedIn не публикуются
-- **НЕ ПРОВЕРЕНО** · В тот же день отправлены письмо в офис лаборатории и фото трёх пробирок плазменно-фибринового сгустка (T0, T+, T-); эффект, который они иллюстрируют, не доказан и независимо не воспроизведён<br>*Подтверждение:* на странице нет; письма и фото в этом репозитории нет
-- **НЕ ПРОВЕРЕНО** · Ответа от офиса лаборатории не зафиксировано (2026-Q2)<br>*Подтверждение:* на странице нет
-- **НЕ ПРОВЕРЕНО** · Гипотеза ASRP (временная десинхронизация) и трек NCI SBIR FY26 были изложены офису лаборатории<br>*Подтверждение:* на странице нет; утверждения про NCI оценены на странице TRACK_RECORD
-- **НЕ ПРОВЕРЕНО** · Основатель провёл переговоры с инвесторами и инвестфондами (список источников ожидается, по заявлению основателя от 22.04.2026)<br>*Подтверждение:* на странице нет; в журнале инвесторов нет записей
-- **НЕ ПРОВЕРЕНО** · Идут активные обращения к MJFF и компаниям культивируемого мяса, отслеживаются внутри<br>*Подтверждение:* на странице нет; внутренний учёт не публичен
+<picture><source media="(max-width: 600px)" srcset="assets/sections/proof-key-mobile.ru.svg"><img src="assets/sections/proof-key.ru.svg" width="100%" alt="ПРОВЕРЕНО: есть подтверждение; ЗАЯВЛЕНО: есть публичная ссылка; НЕ ПРОВЕРЕНО: подтверждения здесь нет"></picture>
+
+<img align="left" width="44" src="assets/sections/in-link-proof-134.svg" alt=""> **ЗАЯВЛЕНО** · Существует публичный пост в LinkedIn автора, указывающего местом работы NSWC IHD, о кластере из 11 случаев смертей и исчезновений учёных<br>*Подтверждение:* URL поста вернул 200 17.11.2026 (ссылка здесь не публикуется ради приватности); доказывает только существование поста<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof.svg" alt=""> **НЕ ПРОВЕРЕНО** · Автор работает в NSWC Indian Head Division<br>*Подтверждение:* на странице нет, кроме профиля самого автора<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof-170.svg" alt=""> **НЕ ПРОВЕРЕНО** · Данные о NSWC IHD: около 1900 федеральных сотрудников, крупнейшая лаборатория Минобороны по энергетическим материалам, бюджет порядка $1 млрд<br>*Подтверждение:* на странице нет; «публичные бюджетные раскрытия Минобороны» не приведены<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof-134.svg" alt=""> **НЕ ПРОВЕРЕНО** · Сотрудник NSWC IHD взаимодействовал с ASRP на уровне комментария в ветке поста (страница помечает это как предварительное)<br>*Подтверждение:* URL поста вернул 200, что не показывает, кто комментировал; основание — слова основателя коллеге «посмотри комментарии»<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof-134.svg" alt=""> **НЕ ПРОВЕРЕНО** · ASRP направил ссылки на репозитории UAP и Blood Plasma; обратная связь получена<br>*Подтверждение:* на странице нет; нет текста комментария, скриншота или ответа<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof-100.svg" alt=""> **НЕ ПРОВЕРЕНО** · Cortical Labs — известная компания в сфере биовычислений в Мельбурне с платформой DishBrain<br>*Подтверждение:* на странице нет («публично находится»); ссылки нет<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-check-proof.svg" alt=""> **ПРОВЕРЕНО** · <!-- claim:s-out-plasma-repo-public -->Репозиторий Hyperbolic_Field_BloodPlasma_Study публичный<!-- /claim:s-out-plasma-repo-public --><br>*Подтверждение:* URL GitHub вернул 200 17.11.2026<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof-134.svg" alt=""> **НЕ ПРОВЕРЕНО** · Cortical Labs вступила в контакт после волны в LinkedIn: идёт двусторонняя переписка, переговоры без соглашения (2026-Q2)<br>*Подтверждение:* на странице нет; частная переписка, заявления Cortical Labs нет<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof-100.svg" alt=""> **НЕ ПРОВЕРЕНО** · Руководитель лаборатории Стэнфорда коротко ответил на сообщение CEO в LinkedIn 4 февраля 2026 и направил ASRP в офис лаборатории<br>*Подтверждение:* на странице нет; частные сообщения LinkedIn не публикуются<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof-134.svg" alt=""> **НЕ ПРОВЕРЕНО** · В тот же день отправлены письмо в офис лаборатории и фото трёх пробирок плазменно-фибринового сгустка (T0, T+, T-); эффект, который они иллюстрируют, не доказан и независимо не воспроизведён<br>*Подтверждение:* на странице нет; письма и фото в этом репозитории нет<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof.svg" alt=""> **НЕ ПРОВЕРЕНО** · Ответа от офиса лаборатории не зафиксировано (2026-Q2)<br>*Подтверждение:* на странице нет<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof-134.svg" alt=""> **НЕ ПРОВЕРЕНО** · Гипотеза ASRP (временная десинхронизация) и трек NCI SBIR FY26 были изложены офису лаборатории<br>*Подтверждение:* на странице нет; утверждения про NCI оценены на странице TRACK_RECORD<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof-100.svg" alt=""> **НЕ ПРОВЕРЕНО** · Основатель провёл переговоры с инвесторами и инвестфондами (список источников ожидается, по заявлению основателя от 22.04.2026)<br>*Подтверждение:* на странице нет; в журнале инвесторов нет записей<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof-100.svg" alt=""> **НЕ ПРОВЕРЕНО** · Идут активные обращения к MJFF и компаниям культивируемого мяса, отслеживаются внутри<br>*Подтверждение:* на странице нет; внутренний учёт не публичен<br clear="left">
 
 <!-- page-nav:start -->
-<!-- generated by tools/build_nav.py from docs/data/site_map.json; do not edit by hand -->
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+## Куда дальше
+
+Вы увидели, как начинается разговор. Дальше: с кем ASRP хочет поговорить ещё. **[Целевые рынки →](TARGET_MARKETS.ru.md)**
+
+<a href="TARGET_MARKETS.ru.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/go-target-markets-mobile.ru.svg"><img src="assets/sections/go-target-markets.ru.svg" width="100%" alt="Целевые рынки"></picture></a>
+
+**Ещё за этой дверью**
+
+<a href="PARTNERSHIPS_AND_TERMS.ru.md"><img src="assets/sections/mini-partnerships-and-terms.ru.svg" width="148" alt="Условия партнёрства"></a> <a href="FUNDING.ru.md"><img src="assets/sections/mini-funding.ru.svg" width="148" alt="Финансирование и меценаты"></a> <a href="TRACK_RECORD.ru.md"><img src="assets/sections/mini-track-record.ru.svg" width="148" alt="Примеры работ"></a> <img src="assets/sections/here-outreach.ru.svg" width="148" alt="Внешние контакты (вы здесь)"> <a href="TARGET_MARKETS.ru.md"><img src="assets/sections/mini-target-markets.ru.svg" width="148" alt="Целевые рынки"></a> <a href="MARKET_ANALYSIS.ru.md"><img src="assets/sections/mini-market-analysis.ru.svg" width="148" alt="Анализ по 30 рынкам"></a> <a href="VALUATION_SUMMARY.ru.md"><img src="assets/sections/mini-valuation-summary.ru.svg" width="148" alt="Оценка коротко"></a> <a href="VALUATION.ru.md"><img src="assets/sections/mini-valuation.ru.svg" width="148" alt="Модель оценки"></a>
+
+[Условия партнёрства](PARTNERSHIPS_AND_TERMS.ru.md) · [Финансирование и меценаты](FUNDING.ru.md) · [Примеры работ](TRACK_RECORD.ru.md) · **Внешние контакты** · [Целевые рынки](TARGET_MARKETS.ru.md) · [Анализ по 30 рынкам](MARKET_ANALYSIS.ru.md) · [Оценка коротко](VALUATION_SUMMARY.ru.md) · [Модель оценки](VALUATION.ru.md)
+
+**Вернуться к двери:** [Партнёрам и меценатам](sections/PARTNERS_AND_PATRONS.ru.md)
+
+<a href="sections/PARTNERS_AND_PATRONS.ru.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/gate-partners-mobile.ru.svg"><img src="assets/sections/gate-partners.ru.svg" width="100%" alt="Партнёрам и меценатам"></picture></a>
+
+**Все десять дверей:** [Компания](sections/COMPANY.ru.md) · [Исследования и патенты](sections/RESEARCH.ru.md) · [Медиа](sections/MEDIA_AND_JOURNAL.ru.md) · [Школа](sections/SCHOOL.ru.md) · [Экономика сознания](sections/GMS_AND_GFS.ru.md) · [Искусство, приборы, вещи](sections/ART_AND_GOODS.ru.md) · [Как мы зарабатываем](sections/HOW_ASRP_EARNS.ru.md) · [Партнёрам и меценатам](sections/PARTNERS_AND_PATRONS.ru.md) · [Технологии и ИИ](sections/TECHNOLOGY_AND_AI.ru.md) · [Память и хабы](sections/REPOSITORIES.ru.md)
+
+[Главная страница](../README.ru.md) · [Все страницы](README.ru.md)
 
 ---
-
-[← Примеры работ](TRACK_RECORD.ru.md) · [Партнёрам и меценатам](sections/PARTNERS_AND_PATRONS.ru.md) · [Целевые рынки →](TARGET_MARKETS.ru.md)
-
-[↑ Главная](../README.ru.md) · [ASRP за пять минут](ASRP_IN_FIVE_MINUTES.ru.md) · [Все страницы](README.ru.md)
 
 **Последнее обновление:** 2026-12-30 · [↑ Наверх](#экосистема-asrp--динамика-аутрича) · [EN](OUTREACH.md) · [RU](OUTREACH.ru.md)
 

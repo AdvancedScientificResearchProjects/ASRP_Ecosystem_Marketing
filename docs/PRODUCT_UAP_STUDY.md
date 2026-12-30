@@ -15,13 +15,34 @@
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-product-uap-study-mobile.en.svg"><img src="assets/sections/facts-product-uap-study.en.svg" width="100%" alt="In short. 11 tracks: in one hub (running); Open to all: a public hub (running); An experiment: a group session; A course: for engineers (in development)"></picture>
 
-**On this page:** [Who it is for](#who-it-is-for) · [Where it stands](#where-it-stands) · [How it will earn](#how-it-will-earn) · [What it takes and gives](#what-it-takes-and-gives) · [What stands behind it](#what-stands-behind-it) · [What is left to do](#what-is-left-to-do) · [Where next](#where-next)
+**On this page:** [What question it asks](#what-question-it-asks) · [Who it is for](#who-it-is-for) · [Where it stands](#where-it-stands) · [How it will earn](#how-it-will-earn) · [What it takes and gives](#what-it-takes-and-gives) · [What stands behind it](#what-stands-behind-it) · [What is left to do](#what-is-left-to-do) · [Where next](#where-next)
 
 <!-- section-nav:end -->
 
 > Statuses on this page are as of 29 December 2026. The study is running and its results are descriptive. No contract is signed, and no partner is claimed.
 
-UAP stands for unidentified anomalous phenomena. ASRP studies them in the open: the [UAP Reverse Engineering study](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study) is a public hub that anyone can read. It treats every claim as a hypothesis. The origin of the object it examines is not established.
+UAP stands for unidentified anomalous phenomena. ASRP studies them in the open: the [UAP Reverse Engineering study](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study) is a public hub that anyone can read. It treats any claim about the nature of the object as a hypothesis. The origin of the object it examines is not established.
+
+## What question it asks
+
+**The question:** what can honestly be learned about a strange object if nobody is taken at their word? The study puts together three kinds of information: people's accounts, machine analysis of images, and archives. Then it looks at which claims stand up to checking.
+
+**There is one experiment of its own.** The object of the study is a small find that looks like a fossil sea urchin.
+
+- **Accounts.** Three participants in one shared session described the object without seeing it. Of ten features, six matched exactly, two partly, two did not match. The report itself says that this proves nothing: for two of the three the "blind" condition was broken, and nobody calculated how many matches simple guessing gives. Three people in one session are not three independent repeats.
+- **Images.** A program that compares images scored the object the same way as five real fossils: 0.89, with the fossils ranging from 0.44 to 0.99. By appearance alone the object cannot be told from a fossil. The number 0.89 is a similarity score from one program, not a probability of origin. The test does not say what the object is.
+
+**The other ten tracks** are archives and analysis of other people's material: interview recordings, declassified documents (222 cards), the history of element 115. The task here is different: to separate what a source confirms from retellings. For example, the archive of declassified documents turned out to hold exact copies of the same files: the number of documents is easy to mistake for the number of independent pieces of evidence. The database also records the conclusion of the 2023 NASA group: there are no grounds to treat UAP reports as traces of an extraterrestrial source, and analysis is hampered by poor sensor calibration and a lack of repeated measurements.
+
+**The study checks itself too.** [ASRP's shared memory](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory) marked three phrases from the study's own text as wrong and explained why: about the lifetime of superheavy elements, about who is credited with the discovery of element 115, and about a "prediction" of this element in 1989.
+
+**What would give an answer.** Three steps, none of them done yet:
+
+1. a laboratory analysis of the object: composition, structure, a check for radiation;
+2. a repeat of the session in which each participant works separately and blind;
+3. a calculation of how many matches come up by chance.
+
+The passport of the study is in the [Research Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/uap-reverse-engineering.md).
 
 ## Who it is for
 
@@ -43,7 +64,7 @@ In the control test the AI could not tell the object from fossils by its appeara
 
 ## How it will earn
 
-The study itself is free to read. A course for engineers comes next (in development, no price). Further on, the founder's target is a team that can take reverse-engineering contracts (planned). Patrons support ASRP's research with **gifts**, which are not revenue; no gift is recorded for this study separately.
+The study itself is free to read. A course for engineers comes next (in development, no price). Further on, the founder's target is a team that can take reverse-engineering contracts (planned). Patrons support ASRP's research with money. This is **patronage**, not revenue; no patronage funds are recorded for this study separately.
 
 ## What it takes and gives
 
@@ -54,6 +75,8 @@ The study itself is free to read. A course for engineers comes next (in developm
 <img align="left" width="64" src="assets/sections/in-eye-research.svg" alt=""> **Shares a subject**<br>with the Extrasensory Perception course: attention and perception. The study does not confirm what the course teaches.<br clear="left">
 
 <img align="left" width="64" src="assets/sections/in-eco-research-92.svg" alt=""> **Is to compare notes with**<br>[ASRP EcoMonitor](PRODUCT_ECOMONITOR.md), the environmental monitoring project: reports of unusual sightings beside weather, lightning and flight records (planned, not built). Such a check looks for ordinary explanations first.<br clear="left">
+
+The study also serves as an example for [AION](AION_AND_AGENTS.md): on it, ASRP's working environment learns to separate testimony from measurements and to compare explanations. The full cycle has not been tried yet.
 
 It passes no data to [GFS](PRODUCT_GFS.md) or the [Global Mental System](PRODUCT_GMS.md). They meet only in ASRP's [long-term vision](ECOSYSTEM.md#long-term-vision).
 

@@ -1,31 +1,37 @@
 **[English](PARTNERSHIPS_AND_TERMS.md) | Русский**
 
-[Экосистема ASRP](../README.ru.md) → [Партнёрам и меценатам](sections/PARTNERS_AND_PATRONS.ru.md) → **Партнёрство и условия**
-
-<!-- section-nav:start -->
-В этом разделе: **Условия партнёрства** · [Финансирование и меценаты](FUNDING.ru.md) · [Примеры работ](TRACK_RECORD.ru.md) · [Внешние контакты](OUTREACH.ru.md) · [Целевые рынки](TARGET_MARKETS.ru.md) · [Анализ по 30 рынкам](MARKET_ANALYSIS.ru.md) · [Оценка коротко](VALUATION_SUMMARY.ru.md) · [Модель оценки](VALUATION.ru.md)
-
-<!-- section-nav:end -->
-
-<div align="center">
+[Экосистема ASRP](../README.ru.md) → [Партнёрам и меценатам](sections/PARTNERS_AND_PATRONS.ru.md) → **Партнёрство, контакты и условия**
 
 # Экосистема ASRP — Партнёрство, контакты и условия
 
-</div>
+<!-- section-nav:start -->
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-partnerships-and-terms-mobile.ru.svg"><img src="assets/sections/open-partnerships-and-terms.ru.svg" width="100%" alt="Пазл из пяти деталей: курсы, наука, бизнес, медиа и государство. Одна ещё ждёт своего места, и она подходит к остальным."></picture>
+
+*Пазл из пяти деталей: курсы, наука, бизнес, медиа и государство. Одна ещё ждёт своего места, и она подходит к остальным.*
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/facts-partnerships-and-terms-mobile.ru.svg"><img src="assets/sections/facts-partnerships-and-terms.ru.svg" width="100%" alt="Главное. Авторам курсов: аудитория, платформа; Учёным: журнал и DOI; Бизнесу: пилотные проекты; Медиа: эксклюзивные темы"></picture>
+
+**На этой странице:** [Партнёрство и контакты](#партнёрство-и-контакты) · [Важные примечания](#важные-примечания) · [Лицензия](#лицензия) · [Статус подтверждений](#статус-подтверждений) · [Куда дальше](#куда-дальше)
+
+<!-- section-nav:end -->
 
 > Статусы и цифры на этой странице приведены на 2 квартал 2026, если не указана другая дата, и даны со слов проекта; независимо они не перепроверялись.
 
----
-
 ## Партнёрство и контакты
 
-| Тип партнёрства | Предлагаем · Ищем |
-|---|---|
-| 🎓 Авторы курсов | *Предлагаем:* Аудитория, платформа, продвижение<br>*Ищем:* Эксперты с уникальным знанием |
-| 🔬 Учёные | <!-- claim:s-part-journal-peer-review -->*Предлагаем:* Самоиздаваемый журнал (рецензирование не задокументировано), регистрация DOI под собственным префиксом Crossref (это не индексация)<!-- /claim:s-part-journal-peer-review --><br>*Ищем:* Качественные работы, рецензенты |
-| 💼 Бизнес и инвесторы | *Предлагаем:* Пилотные проекты. <!-- claim:s-part-7-patent-apps -->Существуют 7 патентных заявок (патенты не выданы); они поданы самими изобретателями<!-- /claim:s-part-7-patent-apps -->, а заявители и полномочия на распоряжение каждой заявкой устанавливаются по документам этой заявки<br>*Ищем:* Партнёров по внедрению, масштаб |
-| 📢 Медиа и инфлюенсеры | *Предлагаем:* Эксклюзивный контент, темы<br>*Ищем:* Охват, продвижение, кросс-коллабы |
-| 🏛️ Госсектор и оборонка | *Предлагаем:* Реверс, прогнозирование, биомед<br>*Ищем:* Контракты, гранты, доступ к объектам |
+<sub>Тип партнёрства · Предлагаем · Ищем</sub>
+
+<img align="left" width="64" src="assets/sections/in-cap-partners.svg" alt=""> **🎓 Авторы курсов**<br>*Предлагаем:* Аудитория, платформа, продвижение<br>*Ищем:* Эксперты с уникальным знанием<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-flask-partners-92.svg" alt=""> **🔬 Учёные**<br><!-- claim:s-part-journal-peer-review -->*Предлагаем:* Самоиздаваемый журнал (рецензирование не задокументировано), регистрация DOI под собственным префиксом Crossref (это не индексация)<!-- /claim:s-part-journal-peer-review --><br>*Ищем:* Качественные работы, рецензенты<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-box-partners-116.svg" alt=""> **💼 Бизнес и инвесторы**<br>*Предлагаем:* Пилотные проекты. <!-- claim:s-part-7-patent-apps -->Существуют 7 патентных заявок (патенты не выданы); они поданы самими изобретателями<!-- /claim:s-part-7-patent-apps -->, а заявители и полномочия на распоряжение каждой заявкой устанавливаются по документам этой заявки<br>*Ищем:* Партнёров по внедрению, масштаб<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-play-partners.svg" alt=""> **📢 Медиа и инфлюенсеры**<br>*Предлагаем:* Эксклюзивный контент, темы<br>*Ищем:* Охват, продвижение, кросс-коллабы<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-flag-partners.svg" alt=""> **🏛️ Госсектор и оборонка**<br>*Предлагаем:* Реверс, прогнозирование, биомед<br>*Ищем:* Контракты, гранты, доступ к объектам<br clear="left">
 
 **Контакты:**
 - 🌐 Сайт: [asrp.tech](https://asrp.tech)
@@ -35,8 +41,6 @@
 - 📍 Юрлица: **ASRP LLC** (US / Florida, операционная) + ТОО «Перспективные Научно-Исследовательские Разработки», Komarova St. 37/56, Baikonur, 468320, Kazakhstan (адрес для патентной переписки). <!-- claim:s-part-uk-dissolved -->Бывшая британская компания ликвидирована в 2019 году.<!-- /claim:s-part-uk-dissolved --> См. раздел [«Юр. лица — UBO-оговорка»](LEGAL_ENTITIES.ru.md) — примечание о бенефициарном владении.
 - 💝 Меценатам: <https://asrp.tech/ru/patrons> · <https://asrp.tech/en/patrons>
 - 💼 Инвесторам: <https://asrp.tech/ru/investors> · <https://asrp.tech/en/investors> (модели сотрудничества без передачи долей; не оферта, доходность не обещается)
-
----
 
 ## Важные примечания
 
@@ -55,8 +59,6 @@
 
 Каждая страница существует в двух языковых версиях: `*.md` (английская) и `*.ru.md` (русская); графика — `*.en.svg` / `*.ru.svg`. Языки в тексте не смешиваются.
 
----
-
 ## Лицензия
 
 © 2023–2026 ASRP LLC + ТОО «Перспективные Научно-Исследовательские Разработки». Все права защищены.
@@ -66,32 +68,58 @@
 > 💡 **Как внести вклад:**
 > Чтобы предложить улучшения, создать курс или стать партнёром — напишите через [asrp.tech/contacts](https://asrp.tech/contacts) (ссылка недоступна, проверено 2026-12-24) или через Telegram-бот.
 
----
-
 ## Статус подтверждений
 
 Проверено 17 ноября 2026. **ПРОВЕРЕНО** — подтверждено автоматическим запросом или файлом в этом репозитории; **ЗАЯВЛЕНО** — утверждение самого проекта с публичной ссылкой, по которой может пройти читатель, повторно не проверялось; **НЕ ПРОВЕРЕНО** — публичного подтверждения в этом репозитории нет.
 
-- **НЕ ПРОВЕРЕНО** · ASRP может предложить самоиздаваемый журнал (рецензирование не задокументировано) с регистрацией DOI под собственным префиксом Crossref (это не индексация), технологии из патентных заявок (патенты не выданы), пилотные проекты, реверс-инжиниринг, прогнозирование и биомедицину<br>*Подтверждение:* на странице нет (таблица предложений без ссылок)
-- **ПРОВЕРЕНО** · Сайт asrp.tech существует<br>*Подтверждение:* URL ответил 200 17.11.2026
-- **ПРОВЕРЕНО** · Организация GitHub AdvancedScientificResearchProjects публична<br>*Подтверждение:* URL ответил 200 17.11.2026
-- **ПРОВЕРЕНО** · Telegram-бот @Arcanum12th_BOT существует<br>*Подтверждение:* t.me/Arcanum12th_BOT ответил 200 (страница есть; ответы бота не проверялись)
-- **НЕ ПРОВЕРЕНО** · Контактный email info@asrp.tech принимает письма<br>*Подтверждение:* на странице нет; ящик не проверялся
-- **НЕ ПРОВЕРЕНО** · Контактный маршрут asrp.tech/contacts (в блоке «Как внести вклад»)<br>*Подтверждение:* URL ответил 404 17.11.2026; других маршрутов на странице только email и Telegram-бот
-- **ЗАЯВЛЕНО** · ASRP LLC (США / Флорида) действует<br>*Подтверждение:* Ссылка на реестр есть в LEGAL_ENTITIES.md, не на этой странице; search.sunbiz.org ответил 403 на автоматический запрос (блокировка ботов), не проверено
-- **НЕ ПРОВЕРЕНО** · ТОО «Перспективные Научно-Исследовательские Разработки» (Байконур, Казахстан) существует и служит адресом для патентной переписки<br>*Подтверждение:* Ссылки на реестры в LEGAL_ENTITIES.md недоступны: kyc.kz ответил 410, infostats.co не ответил (000); записи о патентах на странице нет
-- **ЗАЯВЛЕНО** · Бывшая британская компания ликвидирована в 2019 году<br>*Подтверждение:* [Companies House, № 11022831](https://find-and-update.company-information.service.gov.uk/company/11022831): ликвидирована 26 марта 2019
-- **НЕ ПРОВЕРЕНО** · Практики: двойное подтверждение подписки, обработка персональных данных по GDPR / 152-ФЗ, уровень NDA для оборонных материалов<br>*Подтверждение:* на странице нет; документа о политике или процессе нет
-- **ЗАЯВЛЕНО** · Все кампании идут через asrp.tech или arcanum12th.education<br>*Подтверждение:* Оба URL ответили 200 17.11.2026 (существуют); практика маршрутизации не проверялась
+<picture><source media="(max-width: 600px)" srcset="assets/sections/proof-key-mobile.ru.svg"><img src="assets/sections/proof-key.ru.svg" width="100%" alt="ПРОВЕРЕНО: есть подтверждение; ЗАЯВЛЕНО: есть публичная ссылка; НЕ ПРОВЕРЕНО: подтверждения здесь нет"></picture>
+
+<img align="left" width="44" src="assets/sections/in-question-proof-170.svg" alt=""> **НЕ ПРОВЕРЕНО** · ASRP может предложить самоиздаваемый журнал (рецензирование не задокументировано) с регистрацией DOI под собственным префиксом Crossref (это не индексация), технологии из патентных заявок (патенты не выданы), пилотные проекты, реверс-инжиниринг, прогнозирование и биомедицину<br>*Подтверждение:* на странице нет (таблица предложений без ссылок)<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-check-proof.svg" alt=""> **ПРОВЕРЕНО** · Сайт asrp.tech существует<br>*Подтверждение:* URL ответил 200 17.11.2026<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-check-proof.svg" alt=""> **ПРОВЕРЕНО** · Организация GitHub AdvancedScientificResearchProjects публична<br>*Подтверждение:* URL ответил 200 17.11.2026<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-check-proof-100.svg" alt=""> **ПРОВЕРЕНО** · Telegram-бот @Arcanum12th_BOT существует<br>*Подтверждение:* t.me/Arcanum12th_BOT ответил 200 (страница есть; ответы бота не проверялись)<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof.svg" alt=""> **НЕ ПРОВЕРЕНО** · Контактный email info@asrp.tech принимает письма<br>*Подтверждение:* на странице нет; ящик не проверялся<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof-134.svg" alt=""> **НЕ ПРОВЕРЕНО** · Контактный маршрут asrp.tech/contacts (в блоке «Как внести вклад»)<br>*Подтверждение:* URL ответил 404 17.11.2026; других маршрутов на странице только email и Telegram-бот<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-link-proof-134.svg" alt=""> **ЗАЯВЛЕНО** · ASRP LLC (США / Флорида) действует<br>*Подтверждение:* Ссылка на реестр есть в LEGAL_ENTITIES.md, не на этой странице; search.sunbiz.org ответил 403 на автоматический запрос (блокировка ботов), не проверено<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof-170.svg" alt=""> **НЕ ПРОВЕРЕНО** · ТОО «Перспективные Научно-Исследовательские Разработки» (Байконур, Казахстан) существует и служит адресом для патентной переписки<br>*Подтверждение:* Ссылки на реестры в LEGAL_ENTITIES.md недоступны: kyc.kz ответил 410, infostats.co не ответил (000); записи о патентах на странице нет<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-link-proof.svg" alt=""> **ЗАЯВЛЕНО** · Бывшая британская компания ликвидирована в 2019 году<br>*Подтверждение:* [Companies House, № 11022831](https://find-and-update.company-information.service.gov.uk/company/11022831): ликвидирована 26 марта 2019<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof-100.svg" alt=""> **НЕ ПРОВЕРЕНО** · Практики: двойное подтверждение подписки, обработка персональных данных по GDPR / 152-ФЗ, уровень NDA для оборонных материалов<br>*Подтверждение:* на странице нет; документа о политике или процессе нет<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-link-proof-100.svg" alt=""> **ЗАЯВЛЕНО** · Все кампании идут через asrp.tech или arcanum12th.education<br>*Подтверждение:* Оба URL ответили 200 17.11.2026 (существуют); практика маршрутизации не проверялась<br clear="left">
 
 <!-- page-nav:start -->
-<!-- generated by tools/build_nav.py from docs/data/site_map.json; do not edit by hand -->
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+## Куда дальше
+
+Вы узнали, что ASRP предлагает и что ищет. Дальше: на что она живёт. **[Финансирование и меценаты →](FUNDING.ru.md)**
+
+<a href="FUNDING.ru.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/go-funding-mobile.ru.svg"><img src="assets/sections/go-funding.ru.svg" width="100%" alt="Финансирование и меценаты"></picture></a>
+
+**Ещё за этой дверью**
+
+<img src="assets/sections/here-partnerships-and-terms.ru.svg" width="148" alt="Условия партнёрства (вы здесь)"> <a href="FUNDING.ru.md"><img src="assets/sections/mini-funding.ru.svg" width="148" alt="Финансирование и меценаты"></a> <a href="TRACK_RECORD.ru.md"><img src="assets/sections/mini-track-record.ru.svg" width="148" alt="Примеры работ"></a> <a href="OUTREACH.ru.md"><img src="assets/sections/mini-outreach.ru.svg" width="148" alt="Внешние контакты"></a> <a href="TARGET_MARKETS.ru.md"><img src="assets/sections/mini-target-markets.ru.svg" width="148" alt="Целевые рынки"></a> <a href="MARKET_ANALYSIS.ru.md"><img src="assets/sections/mini-market-analysis.ru.svg" width="148" alt="Анализ по 30 рынкам"></a> <a href="VALUATION_SUMMARY.ru.md"><img src="assets/sections/mini-valuation-summary.ru.svg" width="148" alt="Оценка коротко"></a> <a href="VALUATION.ru.md"><img src="assets/sections/mini-valuation.ru.svg" width="148" alt="Модель оценки"></a>
+
+**Условия партнёрства** · [Финансирование и меценаты](FUNDING.ru.md) · [Примеры работ](TRACK_RECORD.ru.md) · [Внешние контакты](OUTREACH.ru.md) · [Целевые рынки](TARGET_MARKETS.ru.md) · [Анализ по 30 рынкам](MARKET_ANALYSIS.ru.md) · [Оценка коротко](VALUATION_SUMMARY.ru.md) · [Модель оценки](VALUATION.ru.md)
+
+**Вернуться к двери:** [Партнёрам и меценатам](sections/PARTNERS_AND_PATRONS.ru.md)
+
+<a href="sections/PARTNERS_AND_PATRONS.ru.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/gate-partners-mobile.ru.svg"><img src="assets/sections/gate-partners.ru.svg" width="100%" alt="Партнёрам и меценатам"></picture></a>
+
+**Все десять дверей:** [Компания](sections/COMPANY.ru.md) · [Исследования и патенты](sections/RESEARCH.ru.md) · [Медиа](sections/MEDIA_AND_JOURNAL.ru.md) · [Школа](sections/SCHOOL.ru.md) · [Экономика сознания](sections/GMS_AND_GFS.ru.md) · [Искусство, приборы, вещи](sections/ART_AND_GOODS.ru.md) · [Как мы зарабатываем](sections/HOW_ASRP_EARNS.ru.md) · [Партнёрам и меценатам](sections/PARTNERS_AND_PATRONS.ru.md) · [Технологии и ИИ](sections/TECHNOLOGY_AND_AI.ru.md) · [Память и хабы](sections/REPOSITORIES.ru.md)
+
+[Главная страница](../README.ru.md) · [Все страницы](README.ru.md)
 
 ---
-
-[Партнёрам и меценатам](sections/PARTNERS_AND_PATRONS.ru.md) · [Финансирование и меценаты →](FUNDING.ru.md)
-
-[↑ Главная](../README.ru.md) · [ASRP за пять минут](ASRP_IN_FIVE_MINUTES.ru.md) · [Все страницы](README.ru.md)
 
 **Последнее обновление:** 2026-12-30 · [↑ Наверх](#экосистема-asrp--партнёрство-контакты-и-условия) · [EN](PARTNERSHIPS_AND_TERMS.md) · [RU](PARTNERSHIPS_AND_TERMS.ru.md)
 

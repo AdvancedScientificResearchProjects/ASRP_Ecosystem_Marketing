@@ -2,20 +2,22 @@
 
 [ASRP ecosystem](../README.md) → [How ASRP earns](sections/HOW_ASRP_EARNS.md) → **What already works together: documented chains**
 
+# ASRP Ecosystem — What already works together: documented chains
+
 <!-- section-nav:start -->
-In this section: [Ways to earn](MONEY_WHEEL.md) · [Eight contours](PRODUCT_LINES.md) · **What already works together** · [Money from products](PATHS_TO_MONEY_PRODUCTS.md) · [Money from research](PATHS_TO_MONEY_RESEARCH.md) · [Founder's specification](MONEY_ENGINE_TZ.md)
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-chains-mobile.en.svg"><img src="assets/sections/open-chains.en.svg" width="100%" alt="A garland of seven lanterns. Each one stands for a chain: dreams, the dream market, the hyperbolic field, UAP, Inspira-X, crystals and Tarot."></picture>
+
+*A garland of seven lanterns. Each one stands for a chain: dreams, the dream market, the hyperbolic field, UAP, Inspira-X, crystals and Tarot.*
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/facts-chains-mobile.en.svg"><img src="assets/sections/facts-chains.en.svg" width="100%" alt="In short. 7 chains: step by step; 20 pieces: on dreams, 2023 (running); USD 3,740: the dream course (running); Open memory: by fact number (running)"></picture>
+
+**On this page:** [How to read the chains](#how-to-read-the-chains) · [A. Dreams: from a paper to a course](#a-dreams-from-a-paper-to-a-course) · [B. The dream economy: from an idea to a forecasting system](#b-the-dream-economy-from-an-idea-to-a-forecasting-system) · [C. The hyperbolic field: from an interview to a journal article](#c-the-hyperbolic-field-from-an-interview-to-a-journal-article) · [D. UAP: from texts to a study and a course](#d-uap-from-texts-to-a-study-and-a-course) · [E. Inspira-X: from a pilot to a device](#e-inspira-x-from-a-pilot-to-a-device) · [F. Crystals: one line since 2020](#f-crystals-one-line-since-2020) · [G. Tarot: from a book to a course and a name on a chocolate bar](#g-tarot-from-a-book-to-a-course-and-a-name-on-a-chocolate-bar) · [The next link: from the journal to the media](#the-next-link-from-the-journal-to-the-media) · [Summary](#summary) · [Where next](#where-next)
 
 <!-- section-nav:end -->
 
-<div align="center">
-
-# ASRP Ecosystem — What already works together: documented chains
-
-</div>
-
 > Statuses and figures on this page are as of 29 December 2026. The only amounts here are published prices; that courses have been sold is owner-stated, not verified.
-
----
 
 Some links between the projects already work, and there are records of it: a paper came out, the media wrote about the subject, articles pointed readers to the bot, and a course went on sale. This page follows seven such chains step by step and says what each one still needs. Where the chains are meant to lead, once every link is in place, is drawn as eight contours in [From a course to a product and a role](PRODUCT_LINES.md).
 
@@ -125,26 +127,48 @@ This is the first task for the newsroom of agents: agents draft a plain-language
 
 ## Summary
 
-| Chain | Steps documented | Next step |
-|---|---|---|
-| **A. Dreams** | paper → media → bot → course on sale | Sales recorded by path and a share back to research |
-| **B. Dream economy** | press → four papers, 2023–2025 → design of [GMS](PRODUCT_GMS.md) and GFS → patent application | The GMS database, the forecast flow, a product on sale |
-| **C. Hyperbolic field** | interview → pilots → article 003 → DAAT crystal in development | A media story; delivery of crystals |
-| **D. UAP** | texts of 2021 → interviews → study → course in development | A journal article; course launch |
-| **E. [Inspira-X](PRODUCT_INSPIRA_X.md)** | pilot → article 001 → patent application → product in development | A media story; course links; first sale |
-| **F. Crystals** | school lecture and auctions of 2020 → hypothesis texts → study → reported orders | Protocol and first results; the campaign |
-| **G. Tarot** | book of 2018 → school texts → article 002 → course on sale | Cards in June 2027; numbered diplomas |
+<sub>Chain · Steps documented · Next step</sub>
+
+<img align="left" width="64" src="assets/sections/in-moon-earn.svg" alt=""> **A. Dreams**<br>paper → media → bot → course on sale<br>*Next step:* Sales recorded by path and a share back to research<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-exchange-earn-92.svg" alt=""> **B. Dream economy**<br>press → four papers, 2023–2025 → design of [GMS](PRODUCT_GMS.md) and GFS → patent application<br>*Next step:* The GMS database, the forecast flow, a product on sale<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-wave-earn.svg" alt=""> **C. Hyperbolic field**<br>interview → pilots → article 003 → DAAT crystal in development<br>*Next step:* A media story; delivery of crystals<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-uap-earn.svg" alt=""> **D. UAP**<br>texts of 2021 → interviews → study → course in development<br>*Next step:* A journal article; course launch<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-inspira-earn.svg" alt=""> **E. [Inspira-X](PRODUCT_INSPIRA_X.md)**<br>pilot → article 001 → patent application → product in development<br>*Next step:* A media story; course links; first sale<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-daat-earn-92.svg" alt=""> **F. Crystals**<br>school lecture and auctions of 2020 → hypothesis texts → study → reported orders<br>*Next step:* Protocol and first results; the campaign<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-star-earn.svg" alt=""> **G. Tarot**<br>book of 2018 → school texts → article 002 → course on sale<br>*Next step:* Cards in June 2027; numbered diplomas<br clear="left">
 
 More on the points of sale: [Arcanum12th school](SCHOOL.md) and [Goods and crowdfunding](GOODS_AND_CROWDFUNDING.md). How the facts are kept: [The knowledge layer and GEO](KNOWLEDGE_LAYER.md).
 
 <!-- page-nav:start -->
-<!-- generated by tools/build_nav.py from docs/data/site_map.json; do not edit by hand -->
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+## Where next
+
+You have seen what is already linked. Next: how each product is meant to reach its buyer. **[Money from products →](PATHS_TO_MONEY_PRODUCTS.md)**
+
+<a href="PATHS_TO_MONEY_PRODUCTS.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/go-paths-to-money-products-mobile.en.svg"><img src="assets/sections/go-paths-to-money-products.en.svg" width="100%" alt="Money from products"></picture></a>
+
+**More behind this door**
+
+<a href="MONEY_WHEEL.md"><img src="assets/sections/mini-money-wheel.en.svg" width="148" alt="Ways to earn"></a> <a href="PRODUCT_LINES.md"><img src="assets/sections/mini-product-lines.en.svg" width="148" alt="Eight contours"></a> <img src="assets/sections/here-chains.en.svg" width="148" alt="What already works together (you are here)"> <a href="PATHS_TO_MONEY_PRODUCTS.md"><img src="assets/sections/mini-paths-to-money-products.en.svg" width="148" alt="Money from products"></a> <a href="PATHS_TO_MONEY_RESEARCH.md"><img src="assets/sections/mini-paths-to-money-research.en.svg" width="148" alt="Money from research"></a> <a href="MONEY_ENGINE_TZ.md"><img src="assets/sections/mini-money-engine-tz.en.svg" width="148" alt="Founder&#x27;s specification"></a>
+
+[Ways to earn](MONEY_WHEEL.md) · [Eight contours](PRODUCT_LINES.md) · **What already works together** · [Money from products](PATHS_TO_MONEY_PRODUCTS.md) · [Money from research](PATHS_TO_MONEY_RESEARCH.md) · [Founder's specification](MONEY_ENGINE_TZ.md)
+
+**Back to the door:** [How ASRP earns](sections/HOW_ASRP_EARNS.md)
+
+<a href="sections/HOW_ASRP_EARNS.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/gate-earn-mobile.en.svg"><img src="assets/sections/gate-earn.en.svg" width="100%" alt="How ASRP earns"></picture></a>
+
+**All ten doors:** [Company](sections/COMPANY.md) · [Research and patents](sections/RESEARCH.md) · [Media](sections/MEDIA_AND_JOURNAL.md) · [School](sections/SCHOOL.md) · [Consciousness economy](sections/GMS_AND_GFS.md) · [Art, devices, objects](sections/ART_AND_GOODS.md) · [How ASRP earns](sections/HOW_ASRP_EARNS.md) · [For partners and patrons](sections/PARTNERS_AND_PATRONS.md) · [Technology and AI](sections/TECHNOLOGY_AND_AI.md) · [Memory and hubs](sections/REPOSITORIES.md)
+
+[Main page](../README.md) · [All pages](README.md)
 
 ---
-
-[← From a course to a product and a role](PRODUCT_LINES.md) · [How ASRP earns](sections/HOW_ASRP_EARNS.md) · [Paths to money: products →](PATHS_TO_MONEY_PRODUCTS.md)
-
-[↑ Main page](../README.md) · [ASRP in five minutes](ASRP_IN_FIVE_MINUTES.md) · [All pages](README.md)
 
 **Last updated:** 2026-12-30 · [↑ Back to top](#asrp-ecosystem--what-already-works-together-documented-chains) · [EN](CHAINS.md) · [RU](CHAINS.ru.md)
 

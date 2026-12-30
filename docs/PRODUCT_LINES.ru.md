@@ -2,22 +2,24 @@
 
 [Экосистема ASRP](../README.ru.md) → [Как мы зарабатываем](sections/HOW_ASRP_EARNS.ru.md) → **От курса до товара и роли**
 
+# Экосистема ASRP — От курса до товара и роли
+
 <!-- section-nav:start -->
-В этом разделе: [Способы зарабатывать](MONEY_WHEEL.ru.md) · **Восемь контуров** · [Что уже работает вместе](CHAINS.ru.md) · [Деньги от продуктов](PATHS_TO_MONEY_PRODUCTS.ru.md) · [Деньги от исследований](PATHS_TO_MONEY_RESEARCH.ru.md) · [Техзадание основателя](MONEY_ENGINE_TZ.ru.md)
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-lines-mobile.ru.svg"><img src="assets/sections/open-product-lines.ru.svg" width="100%" alt="Осьминог держит восемь знаков, по одному на контур: кристалл, журнал, баннеры, сны, UAP, экономика сознания, шоколад и гранты."></picture>
+
+*Осьминог держит восемь знаков, по одному на контур: кристалл, журнал, баннеры, сны, UAP, экономика сознания, шоколад и гранты.*
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/facts-product-lines-mobile.ru.svg"><img src="assets/sections/facts-product-lines.ru.svg" width="100%" alt="Главное. 8 контуров: модель основателя; 6 дорог: для одного человека; Диплом: после любого курса (работает); 80 %: автору с продажи (построено)"></picture>
+
+**На этой странице:** [Как читать рисунки](#как-читать-рисунки) · [Часть 1. Восемь контуров](#часть-1-восемь-контуров) · [Часть 2. Дорога одного человека](#часть-2-дорога-одного-человека) · [Карта Global Mental System](#карта-global-mental-system) · [Все контуры в одной таблице](#все-контуры-в-одной-таблице) · [Как говорить об этом вне ASRP](#как-говорить-об-этом-вне-asrp) · [Куда дальше](#куда-дальше)
 
 <!-- section-nav:end -->
 
-<div align="center">
-
-# Экосистема ASRP — От курса до товара и роли
-
-</div>
-
 > Статусы и цифры на этой странице приведены на 29 декабря 2026 года. Цены опубликованы или названы владельцем; ни одна сумма не подтверждена банком.
 
----
-
-Главная мысль ASRP: искусственный интеллект забирает рутинную умственную работу, и ценность переходит к состояниям сознания человека — вниманию, озарению, снам. Для них ASRP строит школу, инструменты и площадку обмена. Эта страница показывает, как одно ведёт к другому: курс — к диплому, диплом — к роли, исследование — к товару.
+ASRP изучает необычное и делает из исследований курсы, приборы, картины и программы. Эта страница показывает, как одно ведёт к другому: курс — к диплому, диплом — к роли, исследование — к товару.
 
 [Как зарабатывает ASRP](MONEY_WHEEL.ru.md) показывает четыре способа заработка. Здесь — дороги отдельных продуктов:
 
@@ -30,13 +32,17 @@
 
 Контуры показывают замысел основателя целиком, вместе с тем, чего ещё нет. Стадия рядом с каждым шагом говорит, насколько он готов.
 
-| Стадия | Линия · что значит |
-|---|---|
-| **Работает** | сплошная<br>*Что значит:* Действует сейчас |
-| **Построено** | двойная<br>*Что значит:* Сделано в коде, включается решением владельца |
-| **В разработке** | длинный штрих<br>*Что значит:* Делается, ещё не готово |
-| **План** | точки<br>*Что значит:* Решено делать, но ещё не строится |
-| **Долгосрочное видение** | редкие белые точки со звездой<br>*Что значит:* Направление без плана и даты |
+<sub>Стадия · Линия · что значит</sub>
+
+<img align="left" width="64" src="assets/sections/in-check-earn.svg" alt=""> **Работает**<br>сплошная<br>*Что значит:* Действует сейчас<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-box-earn.svg" alt=""> **Построено**<br>двойная<br>*Что значит:* Сделано в коде, включается решением владельца<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-gear-earn.svg" alt=""> **В разработке**<br>длинный штрих<br>*Что значит:* Делается, ещё не готово<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-clock-earn.svg" alt=""> **План**<br>точки<br>*Что значит:* Решено делать, но ещё не строится<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-eye-earn.svg" alt=""> **Долгосрочное видение**<br>редкие белые точки со звездой<br>*Что значит:* Направление без плана и даты<br clear="left">
 
 - У шага и у связи после него стадии могут быть разными. Курс уже продаётся, а путь от курса к роли может быть только в планах.
 - Фигуры движутся только по линиям «работает» и «построено». Круг — человек, золотой круг — деньги, квадрат — вещь или материал, ромб — право или роль.
@@ -71,12 +77,15 @@
 
 **Где берутся деньги**
 
-| Платёж | Цена · кто получает · стадия |
-|---|---|
-| Продажа кристалла | 3 500 долларов, опубликованная цена<br>*Кто получает:* 80 % автору или продавцу, 20 % платформе<br>*Стадия:* в разработке |
-| Курс в школе | от 3 374 до 3 420 долларов, опубликованная цена<br>*Кто получает:* 80 % автору или продавцу, 20 % платформе<br>*Стадия:* работает |
-| Экзамен на сертификат | не установлена<br>*Кто получает:* не установлено<br>*Стадия:* план |
-| Выплата: проверки и доля оператора | не установлена<br>*Кто получает:* сертифицированный оператор; размер не установлен<br>*Стадия:* план |
+<sub>Платёж · Цена · кто получает · стадия</sub>
+
+<img align="left" width="64" src="assets/sections/in-daat-earn-92.svg" alt=""> **Продажа кристалла**<br>3 500 долларов, опубликованная цена<br>*Кто получает:* 80 % автору или продавцу, 20 % платформе<br>*Стадия:* <img src="assets/sections/stage-5.ru.svg" height="24" align="absmiddle" alt="в разработке"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-cap-earn-92.svg" alt=""> **Курс в школе**<br>от 3 374 до 3 420 долларов, опубликованная цена<br>*Кто получает:* 80 % автору или продавцу, 20 % платформе<br>*Стадия:* <img src="assets/sections/stage-0.ru.svg" height="24" align="absmiddle" alt="работает"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-seal-earn-92.svg" alt=""> **Экзамен на сертификат**<br>не установлена<br>*Кто получает:* не установлено<br>*Стадия:* <img src="assets/sections/stage-6.ru.svg" height="24" align="absmiddle" alt="план"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-coin-earn-92.svg" alt=""> **Выплата: проверки и доля оператора**<br>не установлена<br>*Кто получает:* сертифицированный оператор; размер не установлен<br>*Стадия:* <img src="assets/sections/stage-6.ru.svg" height="24" align="absmiddle" alt="план"><br clear="left">
 
 **Что осталось сделать**
 
@@ -88,7 +97,7 @@
 
 ### Контур 2. От журнала к товару и обратно
 
-Одно исследование становится статьёй, новостью, курсом и товаром. Каждый из них приводит людей к остальным.
+Одно исследование становится статьёй, новостью, курсом и товаром. Каждый из них приводит людей к остальным. Журнал и курсы работают, пересказ в СМИ в планах.
 
 <picture><source media="(max-width: 600px)" srcset="assets/diagrams/20-line-contour-2-journal-mobile.ru.svg"><img src="assets/diagrams/20-line-contour-2-journal.ru.svg" width="100%" alt="Контур 2. От журнала к товару и обратно"></picture>
 
@@ -109,13 +118,17 @@
 
 **Где берутся деньги**
 
-| Платёж | Цена · кто получает · стадия |
-|---|---|
-| Плата автора за публикацию | не установлена<br>*Кто получает:* журнал; размер не установлен<br>*Стадия:* план |
-| Платное чтение | своя у каждой работы или доступа<br>*Кто получает:* 80 % автору или продавцу, 20 % платформе<br>*Стадия:* построено |
-| Реклама и баннеры в СМИ | не установлена<br>*Кто получает:* СМИ; рекламодателей в записях нет<br>*Стадия:* в разработке |
-| Курс | от 1 480 до 9 990 долларов, опубликованная цена<br>*Кто получает:* 80 % автору или продавцу, 20 % платформе<br>*Стадия:* работает |
-| Товар | не установлена<br>*Кто получает:* 80 % автору или продавцу, 20 % платформе<br>*Стадия:* в разработке |
+<sub>Платёж · Цена · кто получает · стадия</sub>
+
+<img align="left" width="64" src="assets/sections/in-pencil-earn-92.svg" alt=""> **Плата автора за публикацию**<br>не установлена<br>*Кто получает:* журнал; размер не установлен<br>*Стадия:* <img src="assets/sections/stage-6.ru.svg" height="24" align="absmiddle" alt="план"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-key-earn-92.svg" alt=""> **Платное чтение**<br>своя у каждой работы или доступа<br>*Кто получает:* 80 % автору или продавцу, 20 % платформе<br>*Стадия:* <img src="assets/sections/stage-1.ru.svg" height="24" align="absmiddle" alt="построено"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-flag-earn-92.svg" alt=""> **Реклама и баннеры в СМИ**<br>не установлена<br>*Кто получает:* СМИ; рекламодателей в записях нет<br>*Стадия:* <img src="assets/sections/stage-5.ru.svg" height="24" align="absmiddle" alt="в разработке"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-cap-earn-92.svg" alt=""> **Курс**<br>от 1 480 до 9 990 долларов, опубликованная цена<br>*Кто получает:* 80 % автору или продавцу, 20 % платформе<br>*Стадия:* <img src="assets/sections/stage-0.ru.svg" height="24" align="absmiddle" alt="работает"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-cart-earn-92.svg" alt=""> **Товар**<br>не установлена<br>*Кто получает:* 80 % автору или продавцу, 20 % платформе<br>*Стадия:* <img src="assets/sections/stage-5.ru.svg" height="24" align="absmiddle" alt="в разработке"><br clear="left">
 
 **Что осталось сделать**
 
@@ -150,11 +163,13 @@ UTM-метка на рисунке — это пометка в ссылке: п
 
 **Где берутся деньги**
 
-| Платёж | Цена · кто получает · стадия |
-|---|---|
-| Товары в магазине | не установлена<br>*Кто получает:* 80 % автору или продавцу, 20 % платформе<br>*Стадия:* в разработке |
-| Доля СМИ с продажи | не установлена<br>*Кто получает:* СМИ; размер не установлен<br>*Стадия:* в разработке |
-| Комиссия партнёра и реклама | не установлена<br>*Кто получает:* СМИ; таких доходов в записях нет<br>*Стадия:* план |
+<sub>Платёж · Цена · кто получает · стадия</sub>
+
+<img align="left" width="64" src="assets/sections/in-cart-earn-92.svg" alt=""> **Товары в магазине**<br>не установлена<br>*Кто получает:* 80 % автору или продавцу, 20 % платформе<br>*Стадия:* <img src="assets/sections/stage-5.ru.svg" height="24" align="absmiddle" alt="в разработке"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-chart-earn-92.svg" alt=""> **Доля СМИ с продажи**<br>не установлена<br>*Кто получает:* СМИ; размер не установлен<br>*Стадия:* <img src="assets/sections/stage-5.ru.svg" height="24" align="absmiddle" alt="в разработке"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-flag-earn-92.svg" alt=""> **Комиссия партнёра и реклама**<br>не установлена<br>*Кто получает:* СМИ; таких доходов в записях нет<br>*Стадия:* <img src="assets/sections/stage-6.ru.svg" height="24" align="absmiddle" alt="план"><br clear="left">
 
 **Что осталось сделать**
 
@@ -188,11 +203,13 @@ UTM-метка на рисунке — это пометка в ссылке: п
 
 **Где берутся деньги**
 
-| Платёж | Цена · кто получает · стадия |
-|---|---|
-| Прогнозы для государств, компаний и людей | не установлена<br>*Кто получает:* не установлено<br>*Стадия:* план |
-| Подписка GFS | не установлена<br>*Кто получает:* не установлено: GFS ещё не подключена к общей оплате<br>*Стадия:* в разработке |
-| Комиссия биржи | не установлена<br>*Кто получает:* не установлено<br>*Стадия:* план |
+<sub>Платёж · Цена · кто получает · стадия</sub>
+
+<img align="left" width="64" src="assets/sections/in-gfs-earn-92.svg" alt=""> **Прогнозы для государств, компаний и людей**<br>не установлена<br>*Кто получает:* не установлено<br>*Стадия:* <img src="assets/sections/stage-6.ru.svg" height="24" align="absmiddle" alt="план"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-key-earn-92.svg" alt=""> **Подписка GFS**<br>не установлена<br>*Кто получает:* не установлено: GFS ещё не подключена к общей оплате<br>*Стадия:* <img src="assets/sections/stage-5.ru.svg" height="24" align="absmiddle" alt="в разработке"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-exchange-earn-92.svg" alt=""> **Комиссия биржи**<br>не установлена<br>*Кто получает:* не установлено<br>*Стадия:* <img src="assets/sections/stage-6.ru.svg" height="24" align="absmiddle" alt="план"><br clear="left">
 
 **Что осталось сделать**
 
@@ -225,11 +242,13 @@ ASRP открыто изучает неопознанные аномальные
 
 **Где берутся деньги**
 
-| Платёж | Цена · кто получает · стадия |
-|---|---|
-| Курс для инженеров | не установлена<br>*Кто получает:* 80 % автору или продавцу, 20 % платформе<br>*Стадия:* в разработке |
-| Экзамен на сертификат | не установлена<br>*Кто получает:* не установлено<br>*Стадия:* план |
-| Контракты и исследовательские гранты | не установлена<br>*Кто получает:* ASRP; ничего не подписано и не получено<br>*Стадия:* план |
+<sub>Платёж · Цена · кто получает · стадия</sub>
+
+<img align="left" width="64" src="assets/sections/in-cap-earn-92.svg" alt=""> **Курс для инженеров**<br>не установлена<br>*Кто получает:* 80 % автору или продавцу, 20 % платформе<br>*Стадия:* <img src="assets/sections/stage-5.ru.svg" height="24" align="absmiddle" alt="в разработке"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-seal-earn-92.svg" alt=""> **Экзамен на сертификат**<br>не установлена<br>*Кто получает:* не установлено<br>*Стадия:* <img src="assets/sections/stage-6.ru.svg" height="24" align="absmiddle" alt="план"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-doc2-earn-92.svg" alt=""> **Контракты и исследовательские гранты**<br>не установлена<br>*Кто получает:* ASRP; ничего не подписано и не получено<br>*Стадия:* <img src="assets/sections/stage-6.ru.svg" height="24" align="absmiddle" alt="план"><br clear="left">
 
 **Что осталось сделать**
 
@@ -264,11 +283,13 @@ ASRP открыто изучает неопознанные аномальные
 
 **Где берутся деньги**
 
-| Платёж | Цена · кто получает · стадия |
-|---|---|
-| Комиссия с каждой сделки | не установлена<br>*Кто получает:* не установлено<br>*Стадия:* план |
-| Продажа токенов | не установлена<br>*Кто получает:* не установлено; токен не выпускался<br>*Стадия:* долгосрочное видение |
-| Токены публикаций и фан-токены | не установлена<br>*Кто получает:* не установлено<br>*Стадия:* долгосрочное видение |
+<sub>Платёж · Цена · кто получает · стадия</sub>
+
+<img align="left" width="64" src="assets/sections/in-exchange-earn-92.svg" alt=""> **Комиссия с каждой сделки**<br>не установлена<br>*Кто получает:* не установлено<br>*Стадия:* <img src="assets/sections/stage-6.ru.svg" height="24" align="absmiddle" alt="план"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-kapusta-earn-92.svg" alt=""> **Продажа токенов**<br>не установлена<br>*Кто получает:* не установлено; токен не выпускался<br>*Стадия:* долгосрочное видение<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-page-earn-92.svg" alt=""> **Токены публикаций и фан-токены**<br>не установлена<br>*Кто получает:* не установлено<br>*Стадия:* долгосрочное видение<br clear="left">
 
 **Что осталось сделать**
 
@@ -303,11 +324,13 @@ ASRP открыто изучает неопознанные аномальные
 
 **Где берутся деньги**
 
-| Платёж | Цена · кто получает · стадия |
-|---|---|
-| Шоколад | 50 евро, со слов владельца, не проверено<br>*Кто получает:* 80 % автору или продавцу, 20 % платформе<br>*Стадия:* в разработке |
-| [Inspira-X](PRODUCT_INSPIRA_X.ru.md) и другие товары | не установлена<br>*Кто получает:* 80 % автору или продавцу, 20 % платформе<br>*Стадия:* в разработке |
-| Комиссия партнёра | не установлена<br>*Кто получает:* СМИ; размер не установлен<br>*Стадия:* план |
+<sub>Платёж · Цена · кто получает · стадия</sub>
+
+<img align="left" width="64" src="assets/sections/in-plate-earn-92.svg" alt=""> **Шоколад**<br>50 евро, со слов владельца, не проверено<br>*Кто получает:* 80 % автору или продавцу, 20 % платформе<br>*Стадия:* <img src="assets/sections/stage-5.ru.svg" height="24" align="absmiddle" alt="в разработке"><br clear="left">
+
+<a href="PRODUCT_INSPIRA_X.ru.md"><img align="left" width="64" src="assets/sections/in-inspira-earn-92.svg" alt=""></a> **[Inspira-X](PRODUCT_INSPIRA_X.ru.md) и другие товары**<br>не установлена<br>*Кто получает:* 80 % автору или продавцу, 20 % платформе<br>*Стадия:* <img src="assets/sections/stage-5.ru.svg" height="24" align="absmiddle" alt="в разработке"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-chart-earn-92.svg" alt=""> **Комиссия партнёра**<br>не установлена<br>*Кто получает:* СМИ; размер не установлен<br>*Стадия:* <img src="assets/sections/stage-6.ru.svg" height="24" align="absmiddle" alt="план"><br clear="left">
 
 **Что осталось сделать**
 
@@ -342,9 +365,9 @@ ASRP открыто изучает неопознанные аномальные
 
 **Где берутся деньги**
 
-| Платёж | Цена · кто получает · стадия |
-|---|---|
-| Исследовательский грант | не установлена<br>*Кто получает:* исследования; пока ни одного<br>*Стадия:* план |
+<sub>Платёж · Цена · кто получает · стадия</sub>
+
+<img align="left" width="64" src="assets/sections/in-doc2-earn-92.svg" alt=""> **Исследовательский грант**<br>не установлена<br>*Кто получает:* исследования; пока ни одного<br>*Стадия:* <img src="assets/sections/stage-6.ru.svg" height="24" align="absmiddle" alt="план"><br clear="left">
 
 **Что осталось сделать**
 
@@ -386,10 +409,11 @@ ASRP открыто изучает неопознанные аномальные
 
 **Где берутся деньги**
 
-| Платёж | Цена · кто получает · стадия |
-|---|---|
-| Ученик платит за курс | 1 480 долларов, опубликованная цена<br>*Кто получает:* 80 % автору курса; 20 % платформе<br>*Стадия:* работает |
-| Покупатель платит за карты | не установлена<br>*Кто получает:* 80 % продавцу; 20 % платформе<br>*Стадия:* в разработке |
+<sub>Платёж · Цена · кто получает · стадия</sub>
+
+<img align="left" width="64" src="assets/sections/in-cap-earn-92.svg" alt=""> **Ученик платит за курс**<br>1 480 долларов, опубликованная цена<br>*Кто получает:* 80 % автору курса; 20 % платформе<br>*Стадия:* <img src="assets/sections/stage-0.ru.svg" height="24" align="absmiddle" alt="работает"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-star-earn-92.svg" alt=""> **Покупатель платит за карты**<br>не установлена<br>*Кто получает:* 80 % продавцу; 20 % платформе<br>*Стадия:* <img src="assets/sections/stage-5.ru.svg" height="24" align="absmiddle" alt="в разработке"><br clear="left">
 
 **Что осталось сделать**
 
@@ -426,16 +450,16 @@ ASRP открыто изучает неопознанные аномальные
 
 **Где берутся деньги**
 
-| Платёж | Цена · кто получает · стадия |
-|---|---|
-| Ученик платит за курс | от 1 480 до 9 990 долларов, опубликованная цена<br>*Кто получает:* 80 % автору курса; 20 % платформе<br>*Стадия:* работает |
-| Покупатель платит за работу | своя у каждой работы или доступа<br>*Кто получает:* 80 % автору работы; 20 % платформе; Оплата эксперту: не установлена<br>*Стадия:* построено |
+<sub>Платёж · Цена · кто получает · стадия</sub>
+
+<img align="left" width="64" src="assets/sections/in-cap-earn-92.svg" alt=""> **Ученик платит за курс**<br>от 1 480 до 9 990 долларов, опубликованная цена<br>*Кто получает:* 80 % автору курса; 20 % платформе<br>*Стадия:* <img src="assets/sections/stage-0.ru.svg" height="24" align="absmiddle" alt="работает"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-brush-earn-116.svg" alt=""> **Покупатель платит за работу**<br>своя у каждой работы или доступа<br>*Кто получает:* 80 % автору работы; 20 % платформе; Оплата эксперту: не установлена<br>*Стадия:* <img src="assets/sections/stage-1.ru.svg" height="24" align="absmiddle" alt="построено"><br clear="left">
 
 **Что осталось сделать**
 
 - назвать курсы, которые готовят эксперта;
 - дать дипломам серийные номера: их спрашивает форма заявки;
-- доделать письма, которые подтверждают заявку;
 - установить оплату эксперту.
 
 Подробнее: [ASRP.art](PRODUCT_ART.ru.md), [Роли](ROLES.ru.md).
@@ -465,10 +489,11 @@ ASRP открыто изучает неопознанные аномальные
 
 **Где берутся деньги**
 
-| Платёж | Цена · кто получает · стадия |
-|---|---|
-| Ученик платит за курс | от 3 374 до 3 420 долларов, опубликованная цена<br>*Кто получает:* 80 % автору курса; 20 % платформе<br>*Стадия:* работает |
-| Покупатель платит за кристалл | 3 500 долларов, опубликованная цена<br>*Кто получает:* 80 % продавцу; 20 % платформе; Доля оператора: не установлена<br>*Стадия:* в разработке |
+<sub>Платёж · Цена · кто получает · стадия</sub>
+
+<img align="left" width="64" src="assets/sections/in-cap-earn-92.svg" alt=""> **Ученик платит за курс**<br>от 3 374 до 3 420 долларов, опубликованная цена<br>*Кто получает:* 80 % автору курса; 20 % платформе<br>*Стадия:* <img src="assets/sections/stage-0.ru.svg" height="24" align="absmiddle" alt="работает"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-daat-earn-116.svg" alt=""> **Покупатель платит за кристалл**<br>3 500 долларов, опубликованная цена<br>*Кто получает:* 80 % продавцу; 20 % платформе; Доля оператора: не установлена<br>*Стадия:* <img src="assets/sections/stage-5.ru.svg" height="24" align="absmiddle" alt="в разработке"><br clear="left">
 
 **Что осталось сделать**
 
@@ -503,10 +528,11 @@ ASRP открыто изучает неопознанные аномальные
 
 **Где берутся деньги**
 
-| Платёж | Цена · кто получает · стадия |
-|---|---|
-| Ученик платит за курс | 3 740 долларов, опубликованная цена<br>*Кто получает:* 80 % автору: 2 992 доллара; 20 % платформе: 748 долларов<br>*Стадия:* работает |
-| Покупатель платит за дневник или прибор | не установлена<br>*Кто получает:* 80 % продавцу; 20 % платформе<br>*Стадия:* в разработке |
+<sub>Платёж · Цена · кто получает · стадия</sub>
+
+<img align="left" width="64" src="assets/sections/in-cap-earn-92.svg" alt=""> **Ученик платит за курс**<br>3 740 долларов, опубликованная цена<br>*Кто получает:* 80 % автору: 2 992 доллара; 20 % платформе: 748 долларов<br>*Стадия:* <img src="assets/sections/stage-0.ru.svg" height="24" align="absmiddle" alt="работает"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-moon-earn-92.svg" alt=""> **Покупатель платит за дневник или прибор**<br>не установлена<br>*Кто получает:* 80 % продавцу; 20 % платформе<br>*Стадия:* <img src="assets/sections/stage-5.ru.svg" height="24" align="absmiddle" alt="в разработке"><br clear="left">
 
 **Что осталось сделать**
 
@@ -539,14 +565,14 @@ ASRP открыто изучает неопознанные аномальные
 
 **Где берутся деньги**
 
-| Платёж | Цена · кто получает · стадия |
-|---|---|
-| Читатель платит за доступ или курс | своя у каждой работы или доступа<br>*Кто получает:* 80 % автору; 20 % платформе<br>*Стадия:* построено |
-| Читатель поддерживает автора | любая сумма<br>*Кто получает:* Автору; деление не записано<br>*Стадия:* работает |
+<sub>Платёж · Цена · кто получает · стадия</sub>
+
+<img align="left" width="64" src="assets/sections/in-key-earn-92.svg" alt=""> **Читатель платит за доступ или курс**<br>своя у каждой работы или доступа<br>*Кто получает:* 80 % автору; 20 % платформе<br>*Стадия:* <img src="assets/sections/stage-1.ru.svg" height="24" align="absmiddle" alt="построено"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-heart-earn-92.svg" alt=""> **Читатель поддерживает автора**<br>любая сумма<br>*Кто получает:* Автору; деление не записано<br>*Стадия:* <img src="assets/sections/stage-0.ru.svg" height="24" align="absmiddle" alt="работает"><br clear="left">
 
 **Что осталось сделать**
 
-- доделать письма, которые подтверждают заявку;
 - сделать выплаты автоматическими;
 - записать, как делятся деньги поддержки.
 
@@ -574,10 +600,11 @@ ASRP открыто изучает неопознанные аномальные
 
 **Где берутся деньги**
 
-| Платёж | Цена · кто получает · стадия |
-|---|---|
-| Ученик платит за курс | 3 000 долларов, опубликованная цена<br>*Кто получает:* 80 % автору: 2 400 долларов; 20 % платформе: 600 долларов<br>*Стадия:* работает |
-| Покупатель платит за набор | не установлена<br>*Кто получает:* 80 % продавцу; 20 % платформе<br>*Стадия:* план |
+<sub>Платёж · Цена · кто получает · стадия</sub>
+
+<img align="left" width="64" src="assets/sections/in-cap-earn-92.svg" alt=""> **Ученик платит за курс**<br>3 000 долларов, опубликованная цена<br>*Кто получает:* 80 % автору: 2 400 долларов; 20 % платформе: 600 долларов<br>*Стадия:* <img src="assets/sections/stage-0.ru.svg" height="24" align="absmiddle" alt="работает"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-code-earn-92.svg" alt=""> **Покупатель платит за набор**<br>не установлена<br>*Кто получает:* 80 % продавцу; 20 % платформе<br>*Стадия:* <img src="assets/sections/stage-6.ru.svg" height="24" align="absmiddle" alt="план"><br clear="left">
 
 **Что осталось сделать**
 
@@ -591,19 +618,29 @@ ASRP открыто изучает неопознанные аномальные
 
 Правило одно для всех дорог: человек проходит курс, ASRP аккредитует его и выдаёт диплом. Диплом — это вход, а дальше у каждой роли свои правила. Все дороги нарисованы на одной картинке на [странице школы](SCHOOL.ru.md#кем-становится-выпускник); что делает и что получает человек в каждой роли — на [странице ролей](ROLES.ru.md).
 
-| Роль | Что делает человек · стадия дороги |
-|---|---|
-| **Автор** | Публикует статьи, художественные работы и собственные курсы, получает 80 % с каждой продажи<br>*Стадия дороги:* в разработке: публикация работает, приём новых заявок в разработке |
-| **Преподаватель или наставник** | Помогает ученикам с домашними заданиями, читает лекции, ведёт группу<br>*Стадия дороги:* план: программы пока нет |
-| **Исследователь и соавтор** | Готовит исследование вместе с ASRP и подписывает статью<br>*Стадия дороги:* план: дороги из школы пока нет; журнал работает |
-| **Эксперт ASRP.art** | Оценивает художественные работы вместе с двумя другими экспертами<br>*Стадия дороги:* в разработке: роль построена, приём заявок в разработке |
-| **Сертифицированный оператор** | Сертифицирует [кристаллы DAAT](PRODUCT_DAAT_CRYSTAL.ru.md) за долю с продажи<br>*Стадия дороги:* план |
-| **Сновидец** | Отдаёт сны в [Global Mental System](PRODUCT_GMS.ru.md) и получает награду, если сон подтвердило событие<br>*Стадия дороги:* план; дневник снов работает |
-| **Инженер UAP** | Работает в проектах ASRP по реверс-инжинирингу<br>*Стадия дороги:* план; курс в разработке |
-| **Участник исследования** | Соглашается на использование обезличенных данных и платит за курс меньше, с 18 лет<br>*Стадия дороги:* построено |
-| **Держатель танцевального протокола** | Сертифицирует движение через школу и передаёт его по лицензии через [ASRP.dance](PRODUCT_DANCE.ru.md)<br>*Стадия дороги:* план |
-| **Участник слаженной команды** | Тренируется вместе с командой на платформе [ASRP.drift](PRODUCT_DRIFT.ru.md)<br>*Стадия дороги:* план |
-| **Специалист Global Mental System** | Помогает разбирать и оценивать состояния сознания<br>*Стадия дороги:* план |
+<sub>Роль · Что делает человек · стадия дороги</sub>
+
+<img align="left" width="64" src="assets/sections/in-pencil-earn-116.svg" alt=""> **Автор**<br>Публикует статьи, художественные работы и собственные курсы, получает 80 % с каждой продажи<br>*Стадия дороги:* <img src="assets/sections/stage-5.ru.svg" height="24" align="absmiddle" alt="в разработке">: публикация <img src="assets/sections/stage-0.ru.svg" height="24" align="absmiddle" alt="работает">, приём новых заявок <img src="assets/sections/stage-5.ru.svg" height="24" align="absmiddle" alt="в разработке"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-cap-earn.svg" alt=""> **Преподаватель или наставник**<br>Помогает ученикам с домашними заданиями, читает лекции, ведёт группу<br>*Стадия дороги:* <img src="assets/sections/stage-6.ru.svg" height="24" align="absmiddle" alt="план">: программы пока нет<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-flask-earn.svg" alt=""> **Исследователь и соавтор**<br>Готовит исследование вместе с ASRP и подписывает статью<br>*Стадия дороги:* <img src="assets/sections/stage-6.ru.svg" height="24" align="absmiddle" alt="план">: дороги из школы пока нет; журнал <img src="assets/sections/stage-0.ru.svg" height="24" align="absmiddle" alt="работает"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-brush-earn-92.svg" alt=""> **Эксперт ASRP.art**<br>Оценивает художественные работы вместе с двумя другими экспертами<br>*Стадия дороги:* <img src="assets/sections/stage-5.ru.svg" height="24" align="absmiddle" alt="в разработке">: роль <img src="assets/sections/stage-4.ru.svg" height="24" align="absmiddle" alt="построена">, приём заявок <img src="assets/sections/stage-5.ru.svg" height="24" align="absmiddle" alt="в разработке"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-daat-earn.svg" alt=""> **Сертифицированный оператор**<br>Сертифицирует [кристаллы DAAT](PRODUCT_DAAT_CRYSTAL.ru.md) за долю с продажи<br>*Стадия дороги:* <img src="assets/sections/stage-6.ru.svg" height="24" align="absmiddle" alt="план"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-moon-earn-92.svg" alt=""> **Сновидец**<br>Отдаёт сны в [Global Mental System](PRODUCT_GMS.ru.md) и получает награду, если сон подтвердило событие<br>*Стадия дороги:* <img src="assets/sections/stage-6.ru.svg" height="24" align="absmiddle" alt="план">; дневник снов <img src="assets/sections/stage-0.ru.svg" height="24" align="absmiddle" alt="работает"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-uap-earn.svg" alt=""> **Инженер UAP**<br>Работает в проектах ASRP по реверс-инжинирингу<br>*Стадия дороги:* <img src="assets/sections/stage-6.ru.svg" height="24" align="absmiddle" alt="план">; курс <img src="assets/sections/stage-5.ru.svg" height="24" align="absmiddle" alt="в разработке"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-person-earn-92.svg" alt=""> **Участник исследования**<br>Соглашается на использование обезличенных данных и платит за курс меньше, с 18 лет<br>*Стадия дороги:* <img src="assets/sections/stage-1.ru.svg" height="24" align="absmiddle" alt="построено"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-dance-earn-92.svg" alt=""> **Держатель танцевального протокола**<br>Сертифицирует движение через школу и передаёт его по лицензии через [ASRP.dance](PRODUCT_DANCE.ru.md)<br>*Стадия дороги:* <img src="assets/sections/stage-6.ru.svg" height="24" align="absmiddle" alt="план"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-drift-earn.svg" alt=""> **Участник слаженной команды**<br>Тренируется вместе с командой на платформе [ASRP.drift](PRODUCT_DRIFT.ru.md)<br>*Стадия дороги:* <img src="assets/sections/stage-6.ru.svg" height="24" align="absmiddle" alt="план"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-gms-earn.svg" alt=""> **Специалист Global Mental System**<br>Помогает разбирать и оценивать состояния сознания<br>*Стадия дороги:* <img src="assets/sections/stage-6.ru.svg" height="24" align="absmiddle" alt="план"><br clear="left">
 
 ## Карта Global Mental System
 
@@ -699,13 +736,29 @@ Global Mental System (GMS): сеть людей и их состояний со�
 - Даты запусков — это планы, они могут сдвинуться.
 
 <!-- page-nav:start -->
-<!-- generated by tools/build_nav.py from docs/data/site_map.json; do not edit by hand -->
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+## Куда дальше
+
+Вы увидели замысел целиком. Дальше: какие его части уже работают вместе. **[Что уже работает вместе →](CHAINS.ru.md)**
+
+<a href="CHAINS.ru.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/go-chains-mobile.ru.svg"><img src="assets/sections/go-chains.ru.svg" width="100%" alt="Что уже работает вместе"></picture></a>
+
+**Ещё за этой дверью**
+
+<a href="MONEY_WHEEL.ru.md"><img src="assets/sections/mini-money-wheel.ru.svg" width="148" alt="Способы зарабатывать"></a> <img src="assets/sections/here-product-lines.ru.svg" width="148" alt="Восемь контуров (вы здесь)"> <a href="CHAINS.ru.md"><img src="assets/sections/mini-chains.ru.svg" width="148" alt="Что уже работает вместе"></a> <a href="PATHS_TO_MONEY_PRODUCTS.ru.md"><img src="assets/sections/mini-paths-to-money-products.ru.svg" width="148" alt="Деньги от продуктов"></a> <a href="PATHS_TO_MONEY_RESEARCH.ru.md"><img src="assets/sections/mini-paths-to-money-research.ru.svg" width="148" alt="Деньги от исследований"></a> <a href="MONEY_ENGINE_TZ.ru.md"><img src="assets/sections/mini-money-engine-tz.ru.svg" width="148" alt="Техзадание основателя"></a>
+
+[Способы зарабатывать](MONEY_WHEEL.ru.md) · **Восемь контуров** · [Что уже работает вместе](CHAINS.ru.md) · [Деньги от продуктов](PATHS_TO_MONEY_PRODUCTS.ru.md) · [Деньги от исследований](PATHS_TO_MONEY_RESEARCH.ru.md) · [Техзадание основателя](MONEY_ENGINE_TZ.ru.md)
+
+**Вернуться к двери:** [Как мы зарабатываем](sections/HOW_ASRP_EARNS.ru.md)
+
+<a href="sections/HOW_ASRP_EARNS.ru.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/gate-earn-mobile.ru.svg"><img src="assets/sections/gate-earn.ru.svg" width="100%" alt="Как мы зарабатываем"></picture></a>
+
+**Все десять дверей:** [Компания](sections/COMPANY.ru.md) · [Исследования и патенты](sections/RESEARCH.ru.md) · [Медиа](sections/MEDIA_AND_JOURNAL.ru.md) · [Школа](sections/SCHOOL.ru.md) · [Экономика сознания](sections/GMS_AND_GFS.ru.md) · [Искусство, приборы, вещи](sections/ART_AND_GOODS.ru.md) · [Как мы зарабатываем](sections/HOW_ASRP_EARNS.ru.md) · [Партнёрам и меценатам](sections/PARTNERS_AND_PATRONS.ru.md) · [Технологии и ИИ](sections/TECHNOLOGY_AND_AI.ru.md) · [Память и хабы](sections/REPOSITORIES.ru.md)
+
+[Главная страница](../README.ru.md) · [Все страницы](README.ru.md)
 
 ---
-
-[← Как зарабатывает ASRP: подробно](MONEY_WHEEL.ru.md) · [Как мы зарабатываем](sections/HOW_ASRP_EARNS.ru.md) · [Что уже работает вместе: задокументированные цепочки →](CHAINS.ru.md)
-
-[↑ Главная](../README.ru.md) · [ASRP за пять минут](ASRP_IN_FIVE_MINUTES.ru.md) · [Все страницы](README.ru.md)
 
 **Последнее обновление:** 2026-12-30 · [↑ Наверх](#экосистема-asrp--от-курса-до-товара-и-роли) · [EN](PRODUCT_LINES.md) · [RU](PRODUCT_LINES.ru.md)
 

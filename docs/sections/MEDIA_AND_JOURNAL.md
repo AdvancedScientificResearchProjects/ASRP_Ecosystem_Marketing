@@ -10,13 +10,29 @@ Doing the research is not enough; it has to be told, to each reader in their own
 
 *A sea at night and a lighthouse. Three signs float in its beam: a scientific paper, a news story and a video.*
 
-**On this page:** [How one topic finds its reader](#how-one-topic-finds-its-reader) · [Where to read and watch](#where-to-read-and-watch) · [What others write](#what-others-write) · [What it is linked with](#what-it-is-linked-with) · [If you want to write](#if-you-want-to-write) · [Where next](#where-next)
+**On this page:** [How one topic finds its reader](#how-one-topic-finds-its-reader) · [How ASRP.media began](#how-asrpmedia-began) · [Why one study takes five forms](#why-one-study-takes-five-forms) · [Where to read and watch](#where-to-read-and-watch) · [Each project has its own voice](#each-project-has-its-own-voice) · [A story leads further](#a-story-leads-further) · [A new reader: the AI assistant](#a-new-reader-the-ai-assistant) · [What others write](#what-others-write) · [What the media takes and what it gives](#what-the-media-takes-and-what-it-gives) · [If you want to write](#if-you-want-to-write) · [Where next](#where-next)
 
 ## How one topic finds its reader
 
 <picture><source media="(max-width: 600px)" srcset="../assets/sections/story-media-mobile.en.svg"><img src="../assets/sections/story-media.en.svg" width="100%" alt="A scientific paper, media stories, the school&#x27;s bot, a course"></picture>
 
-This is what happened with lucid dreams. In 2023 [a scientific paper](https://doi.org/10.15761/JBN.1000134) described the method, and the same year ASRP.media published 20 stories about dreams. Some of them invite the reader into the school's bot, and from there the road leads to the course. How many people went all the way is not recorded yet; the steps are set out on the page [What already works together](../CHAINS.md).
+This is what happened with lucid dreams. In 2023 [a scientific paper](https://doi.org/10.15761/JBN.1000134) described the method, and the same year ASRP.media published 20 stories about dreams. Some of them invite the reader into the school's bot, and from there the road leads to the course. How many people went all the way is not recorded yet; the steps are set out on the page [What already works together](../CHAINS.md). Not every topic leads to a course. ASRP placed the data of the blood-plasma experiment in an open repository, and telling about it on LinkedIn in spring 2026 led to conversations with laboratories. The [combined paper on the hyperbolic field](https://doi.org/10.66082/asrp-2026-003) came out in the journal later, in July.
+
+## How ASRP.media began
+
+ASRP.media began in March 2023 with questions to scientists: its first pieces were interviews with researchers of sleep and dreams. Those conversations became a source for ASRP. A [2023 paper](https://doi.org/10.55186/2413046X_2023_8_8_414) cites five of these interviews, and the [2024 forecasting paper](https://doi.org/10.33425/2690-8077.1119) cites ten ASRP.media pieces. The media does more than tell about research: it gathers knowledge for it.
+
+Guests are also asked about ASRP's own hypotheses, and the answer is printed as given. In a [2025 interview on hyperbolic fields](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/main/documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md) a physicist was asked whether the future can be seen in a dream. He answered: "I find it difficult to answer. According to the equations it is possible, but as a fact, experiments need to be conducted." The site holds 31 pieces today; the latest came out in December 2025.
+
+## Why one study takes five forms
+
+Each form has its own job:
+
+- **A journal paper** gives trust: it has a DOI and can be cited.
+- **An ASRP.media story** puts it into everyday language.
+- **A long video** gives depth: a lecture, an interview with the author.
+- **A short video and a post** give reach: people who never heard of the topic will see them.
+- **The bot and the school** turn interest into practice: a person starts a dream diary or takes a course.
 
 ## Where to read and watch
 
@@ -30,7 +46,21 @@ A journal ASRP publishes itself. Three papers with a DOI are out: on the [Inspir
 
 <a href="../MEDIA_AND_CHANNELS.md"><img align="left" width="84" src="../assets/sections/tile-channels.svg" alt="Channels and topics"></a>
 **[Channels and topics](../MEDIA_AND_CHANNELS.md)**<br>
-YouTube, Telegram, short video, LinkedIn: where ASRP has channels and how one study becomes a lecture, a post and a clip. A journalist will find topics to discuss here.<br clear="left">
+Every channel with its address: YouTube, Telegram, TikTok, LinkedIn and others. Also the production scheme and the topics the press has already covered.<br clear="left">
+
+## Each project has its own voice
+
+ASRP's channels are designed as one system. The school, the journal, the media outlet, art and fashion have pages of their own on different platforms. One source item, say a recording of an experiment or a shoot, is meant to become about 11 publications on 10 platforms: seven videos and four texts. Programs are to assemble them, while long videos and LinkedIn posts are prepared by people. This is the target design; reach has not been measured yet.
+
+LinkedIn stands apart: specialists read it, and the first [conversations with laboratories and companies](PARTNERS_AND_PATRONS.md) came from there.
+
+## A story leads further
+
+Every story, video and course is meant to have a place for a link to ASRP's own product or a partner's. A story on breathing leads to Inspira-X, a course on dreams to the crystal. One such case has happened: a reader followed a banner and bought a neurointerface from another seller, and ASRP received a commission (the owner's account, not verified).
+
+## A new reader: the AI assistant
+
+More and more often people ask about a company not in a search engine but from an AI assistant. It answers from what it finds in open sources. So ASRP keeps an open memory of facts with sources: [Memory and hubs](REPOSITORIES.md).
 
 A [new film](../VIDEO.md) on how it all fits together and how ASRP earns is being made.
 
@@ -38,7 +68,9 @@ A [new film](../VIDEO.md) on how it all fits together and how ASRP earns is bein
 
 The [press archive](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents) keeps 61 publications from 29 sites, 2021–2026. More than half of them, 36, come from other outlets.
 
-## What it is linked with
+## What the media takes and what it gives
+
+<picture><source media="(max-width: 600px)" srcset="../assets/sections/story-links-media-mobile.en.svg"><img src="../assets/sections/story-links-media.en.svg" width="100%" alt="The journal already takes papers from research, the newsroom takes drafts from AI agents, and readers come to the school and to the dream-diary bot. Planned: banners lead to the goods, and ASRP.media retells the journal&#x27;s papers"></picture>
 
 **Exists today**
 

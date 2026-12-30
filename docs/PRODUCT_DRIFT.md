@@ -15,13 +15,27 @@
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-product-drift-mobile.en.svg"><img src="assets/sections/facts-product-drift.en.svg" width="100%" alt="In short. 1. Stress: calm down before work (planned); 2. Shared dreams: diaries on one theme (planned); 3. Forecast: AI reads the signals (planned); 366 dreams: in the 2024 paper"></picture>
 
-**On this page:** [Who it is for](#who-it-is-for) · [How it is meant to work](#how-it-is-meant-to-work) · [How it will earn](#how-it-will-earn) · [What it takes and gives](#what-it-takes-and-gives) · [What stands behind it](#what-stands-behind-it) · [What is left to do](#what-is-left-to-do) · [Where next](#where-next)
+**On this page:** [What question it asks](#what-question-it-asks) · [Who it is for](#who-it-is-for) · [How it is meant to work](#how-it-is-meant-to-work) · [How it will earn](#how-it-will-earn) · [What it takes and gives](#what-it-takes-and-gives) · [What stands behind it](#what-stands-behind-it) · [What is left to do](#what-is-left-to-do) · [Where next](#where-next)
 
 <!-- section-nav:end -->
 
 > Statuses on this page are as of 29 December 2026. ASRP.drift is planned. It has no sales and no price.
 
 [ASRP.drift](https://asrp.tech/ru/projects/asrp.drift), also called PlayOne, is a planned platform that helps a team learn to work in step. It is also meant to be the signal hub of the [Global Mental System](PRODUCT_GMS.md): the place where sensor signals are collected and passed to other systems.
+
+## What question it asks
+
+The question grew out of one observation. In 2023 eight people from one group kept dream diaries for almost three months. In the middle of this period they began to watch one series at a set time and to discuss it after each episode. The researchers compared the dreams of the 30 days before this and the 30 days after ([2024 paper](https://doi.org/10.33140/IIMJ.02.01.06)).
+
+- The images that the researchers marked as shared markers became more frequent: doors, halls, a labyrinth, books.
+- The participants began to appear in each other's dreams more often: in 55 dreams out of 202 against 21 out of 164. This includes one participant's dream about another; it does not mean that two people saw the same dream.
+- A shared image appeared that was not in the series. Shortly before the start one participant had a vivid experience connected with a train. After that four people dreamed of a train, seven times; before that it was in one dream of one person. The authors call such a shared image a "tag-meme".
+
+The authors themselves also name a simple explanation: people got used to keeping a diary and began to write down more, 202 dreams against 164. There was no comparison group. Lucid dreams did not become more frequent: 48 against 62.
+
+This leads to the question of ASRP.drift: can one measure how well a group is "tuned" to one another, and is this linked to how it does a shared task? The observation about dreams does not answer it. A separate experiment is needed: to record a team's breathing and brain signals and compare them with the result of a shared task.
+
+The platform has a second role too. It is to collect records from several people at once. Other projects need this as well: for example, to compare viewers' reactions to one painting on [ASRP.art](PRODUCT_ART.md) or to bring together the records in the [experiment with the crystal](PRODUCT_DAAT_CRYSTAL.md#how-it-is-to-be-tested).
 
 ## Who it is for
 

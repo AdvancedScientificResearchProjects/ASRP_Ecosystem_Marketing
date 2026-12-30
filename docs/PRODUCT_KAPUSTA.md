@@ -15,13 +15,25 @@
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-product-kapusta-mobile.en.svg"><img src="assets/sections/facts-product-kapusta.en.svg" width="100%" alt="In short. Balance: for activity in the bot (built); Subscriptions: paid from the balance (in development); Reward: for a contribution (planned); Rating: for accuracy (planned)"></picture>
 
-**On this page:** [Who it is for](#who-it-is-for) · [Layers and their stages](#layers-and-their-stages) · [How it earns](#how-it-earns) · [What it takes and gives](#what-it-takes-and-gives) · [What stands behind it](#what-stands-behind-it) · [Where it may lead](#where-it-may-lead) · [What is left to do](#what-is-left-to-do) · [Where next](#where-next)
+**On this page:** [What question is behind it and where the name comes from](#what-question-is-behind-it-and-where-the-name-comes-from) · [Who it is for](#who-it-is-for) · [Layers and their stages](#layers-and-their-stages) · [How it earns](#how-it-earns) · [What it takes and gives](#what-it-takes-and-gives) · [What stands behind it](#what-stands-behind-it) · [Where it may lead](#where-it-may-lead) · [What is left to do](#what-is-left-to-do) · [Where next](#where-next)
 
 <!-- section-nav:end -->
 
 > Statuses on this page are as of 29 December 2026. No Kapusta token has been issued. This page is not an offer to buy anything.
 
 [Kapusta](https://asrp.tech/ru/projects/kapusta.money) is the internal balance of the ASRP ecosystem. Today a person earns it for activity in the school bot and spends it there. It is planned to grow into the reward and the rating of the [Global Mental System](PRODUCT_GMS.md).
+
+## What question is behind it and where the name comes from
+
+**The question.** How do you thank a person for a contribution that cannot be weighed: for a recorded dream, an idea, an exact observation? It is too early to pay in money, because nobody knows yet how much it is worth. Kapusta makes it possible to start keeping count before a price appears.
+
+**Today** it is a simple counter: a person wrote a dream into the diary of the school bot and received a unit. It can be spent in the same place.
+
+**The name** was proposed by Denis Banchenko; this is described in the [2025 paper](https://doi.org/10.33140/JIBF.03.01.03). It has three meanings. "Kapusta" is the Russian word for cabbage, and in everyday Russian it also means money. It is a nod to the surname of ASRP's Chief Technology Officer, Mykhailo Kapustin. And a head of cabbage is made of leaves that are taken off one after another, like layers of consciousness.
+
+**What the paper had in mind was wider.** The authors described Kapusta as a cryptocurrency on a blockchain that a quantum computer could not break. This is not being built today: no token has been issued, and there is no decision about one.
+
+**The main unsolved point.** The rule "more for a dream confirmed by an event" can be introduced only after [GFS](PRODUCT_GFS.md#what-question-it-asks) starts to record forecasts before events. Otherwise people will be rewarded for matches found after the fact. And the rating has to show the number of all attempts next to the hits, otherwise the first place will go to whoever simply wrote down the most.
 
 ## Who it is for
 

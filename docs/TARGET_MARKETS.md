@@ -1,21 +1,21 @@
 **English | [Русский](TARGET_MARKETS.ru.md)**
 
-[ASRP ecosystem](../README.md) → [For partners and patrons](sections/PARTNERS_AND_PATRONS.md) → **Target markets**
-
-<!-- section-nav:start -->
-In this section: [Partnership terms](PARTNERSHIPS_AND_TERMS.md) · [Funding and patrons](FUNDING.md) · [Track record](TRACK_RECORD.md) · [Outside contacts](OUTREACH.md) · **Target markets** · [Analysis of 30 markets](MARKET_ANALYSIS.md) · [Valuation in short](VALUATION_SUMMARY.md) · [Valuation model](VALUATION.md)
-
-<!-- section-nav:end -->
-
-<div align="center">
+[ASRP ecosystem](../README.md) → [For partners and patrons](sections/PARTNERS_AND_PATRONS.md) → **Target Markets and Outreach Targets**
 
 # ASRP Ecosystem — Target Markets and Outreach Targets
 
-</div>
+<!-- section-nav:start -->
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-target-markets-mobile.en.svg"><img src="assets/sections/open-target-markets.en.svg" width="100%" alt="A compass with nine signs around it: food, fields, algae, medicine, computing, drinks, defence, sport and personal nutrition."></picture>
+
+*A compass with nine signs around it: food, fields, algae, medicine, computing, drinks, defence, sport and personal nutrition.*
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/facts-target-markets-mobile.en.svg"><img src="assets/sections/facts-target-markets.en.svg" width="100%" alt="In short. 9 directions: from food to sport; Companies: with links to their sites; Market figures: with sources"></picture>
+
+<!-- section-nav:end -->
 
 > Statuses and figures on this page are as of 2026-Q2 unless a date is given, and are stated by the project; they have not been independently re-verified.
-
----
 
 ## Target Markets & Outreach
 
@@ -116,32 +116,56 @@ BFS stacks genetics + microbiome + biological-response modulation into an adapti
 
 > Potential flagship product: **«adaptive nutrition + cognitive modulation system»** — BFS + a Cortical Labs / Koniku gut-brain axis + Nestlé Health Science-type functional drinks (a concept; none of these companies is a partner). Combines three revenue streams (B2C nutrition, B2B microbiome tech, B2B cognitive-enhancement licensing — *subject to clinical validation*).
 
----
-
 ## Evidence status
 
 Checked on 17 November 2026. **VERIFIED** = confirmed by an automated request or by a file in this repository; **STATED** = the project's own statement with a public link a reader can follow, not re-checked; **NOT VERIFIED** = no public evidence in this repository.
 
-| Statement on this page / Status | Evidence |
-|---|---|
-| The named companies are outreach targets (their websites are linked)<br>**VERIFIED** | Of the linked company websites, upsidefoods.com, chr-hansen.com and mycotechnology.com gave no response (000) and cropscience.bayer.com returned 403 (bot blocking); the rest returned 200. This shows the sites exist, nothing about contact |
-| Czech pizza-meat partner: "contacted" (entry via existing relationship)<br>**NOT VERIFIED** | none on this page; company unnamed |
-| Cortical Labs: talks, no agreement (Blood Plasma Study, LinkedIn inbound)<br>**NOT VERIFIED** | none on this page; corticallabs.com returned 200 (site exists only); the counterparty has not confirmed any negotiation publicly |
-| Gut-healing beverages: "initial partner overlap" with Nestlé Health Science and Danone<br>**NOT VERIFIED** | none on this page; no contact or agreement is documented |
-| Military wound healing: DARPA BAA proposal-portal access "already active"<br>**NOT VERIFIED** | none on this page; no portal record in this repository |
-| Third-party status of targets: UPSIDE Foods FDA-cleared; GOOD Meat first approval Singapore then USA; Meatly UK-approved; Promyc rebranded after a 2024 reorganisation<br>**NOT VERIFIED** | Only company home pages are linked, no regulator or registry source; not checked |
-| Pitch KPI: biological response modulation gives shorter doubling time and lower media cost per kg<br>**NOT VERIFIED** | none on this page; no data or study linked |
-| Sports nutrition: improved protein absorption, accelerated recovery, optimized metabolism<br>**NOT VERIFIED** | none on this page; no study linked |
-| BFS stacks genetics, microbiome and biological-response modulation into an adaptive nutrition layer<br>**NOT VERIFIED** | none on this page; the page marks the flagship product as "potential" and "subject to clinical validation" |
+<picture><source media="(max-width: 600px)" srcset="assets/sections/proof-key-mobile.en.svg"><img src="assets/sections/proof-key.en.svg" width="100%" alt="VERIFIED: evidence was found; STATED: there is a public link; NOT VERIFIED: no evidence here"></picture>
+
+<sub>Statement on this page / Status · Evidence</sub>
+
+<img align="left" width="44" src="assets/sections/in-check-proof-205.svg" alt=""> The named companies are outreach targets (their websites are linked) · **VERIFIED**<br>Of the linked company websites, upsidefoods.com, chr-hansen.com and mycotechnology.com gave no response (000) and cropscience.bayer.com returned 403 (bot blocking); the rest returned 200. This shows the sites exist, nothing about contact<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof-100.svg" alt=""> Czech pizza-meat partner: "contacted" (entry via existing relationship) · **NOT VERIFIED**<br>none on this page; company unnamed<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof-134.svg" alt=""> Cortical Labs: talks, no agreement (Blood Plasma Study, LinkedIn inbound) · **NOT VERIFIED**<br>none on this page; corticallabs.com returned 200 (site exists only); the counterparty has not confirmed any negotiation publicly<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof-100.svg" alt=""> Gut-healing beverages: "initial partner overlap" with Nestlé Health Science and Danone · **NOT VERIFIED**<br>none on this page; no contact or agreement is documented<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof-100.svg" alt=""> Military wound healing: DARPA BAA proposal-portal access "already active" · **NOT VERIFIED**<br>none on this page; no portal record in this repository<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof-170.svg" alt=""> Third-party status of targets: UPSIDE Foods FDA-cleared; GOOD Meat first approval Singapore then USA; Meatly UK-approved; Promyc rebranded after a 2024 reorganisation · **NOT VERIFIED**<br>Only company home pages are linked, no regulator or registry source; not checked<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof-100.svg" alt=""> Pitch KPI: biological response modulation gives shorter doubling time and lower media cost per kg · **NOT VERIFIED**<br>none on this page; no data or study linked<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof-100.svg" alt=""> Sports nutrition: improved protein absorption, accelerated recovery, optimized metabolism · **NOT VERIFIED**<br>none on this page; no study linked<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof-134.svg" alt=""> BFS stacks genetics, microbiome and biological-response modulation into an adaptive nutrition layer · **NOT VERIFIED**<br>none on this page; the page marks the flagship product as "potential" and "subject to clinical validation"<br clear="left">
 
 <!-- page-nav:start -->
-<!-- generated by tools/build_nav.py from docs/data/site_map.json; do not edit by hand -->
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+## Where next
+
+You have seen where ASRP is looking. Next: how people work out what all this may be worth. **[Valuation in short →](VALUATION_SUMMARY.md)**
+
+<a href="VALUATION_SUMMARY.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/go-valuation-summary-mobile.en.svg"><img src="assets/sections/go-valuation-summary.en.svg" width="100%" alt="Valuation in short"></picture></a>
+
+**More behind this door**
+
+<a href="PARTNERSHIPS_AND_TERMS.md"><img src="assets/sections/mini-partnerships-and-terms.en.svg" width="148" alt="Partnership terms"></a> <a href="FUNDING.md"><img src="assets/sections/mini-funding.en.svg" width="148" alt="Funding and patrons"></a> <a href="TRACK_RECORD.md"><img src="assets/sections/mini-track-record.en.svg" width="148" alt="Track record"></a> <a href="OUTREACH.md"><img src="assets/sections/mini-outreach.en.svg" width="148" alt="Outside contacts"></a> <img src="assets/sections/here-target-markets.en.svg" width="148" alt="Target markets (you are here)"> <a href="MARKET_ANALYSIS.md"><img src="assets/sections/mini-market-analysis.en.svg" width="148" alt="Analysis of 30 markets"></a> <a href="VALUATION_SUMMARY.md"><img src="assets/sections/mini-valuation-summary.en.svg" width="148" alt="Valuation in short"></a> <a href="VALUATION.md"><img src="assets/sections/mini-valuation.en.svg" width="148" alt="Valuation model"></a>
+
+[Partnership terms](PARTNERSHIPS_AND_TERMS.md) · [Funding and patrons](FUNDING.md) · [Track record](TRACK_RECORD.md) · [Outside contacts](OUTREACH.md) · **Target markets** · [Analysis of 30 markets](MARKET_ANALYSIS.md) · [Valuation in short](VALUATION_SUMMARY.md) · [Valuation model](VALUATION.md)
+
+**Back to the door:** [For partners and patrons](sections/PARTNERS_AND_PATRONS.md)
+
+<a href="sections/PARTNERS_AND_PATRONS.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/gate-partners-mobile.en.svg"><img src="assets/sections/gate-partners.en.svg" width="100%" alt="For partners and patrons"></picture></a>
+
+**All ten doors:** [Company](sections/COMPANY.md) · [Research and patents](sections/RESEARCH.md) · [Media](sections/MEDIA_AND_JOURNAL.md) · [School](sections/SCHOOL.md) · [Consciousness economy](sections/GMS_AND_GFS.md) · [Art, devices, objects](sections/ART_AND_GOODS.md) · [How ASRP earns](sections/HOW_ASRP_EARNS.md) · [For partners and patrons](sections/PARTNERS_AND_PATRONS.md) · [Technology and AI](sections/TECHNOLOGY_AND_AI.md) · [Memory and hubs](sections/REPOSITORIES.md)
+
+[Main page](../README.md) · [All pages](README.md)
 
 ---
-
-[← Outreach](OUTREACH.md) · [For partners and patrons](sections/PARTNERS_AND_PATRONS.md) · [Market analysis →](MARKET_ANALYSIS.md)
-
-[↑ Main page](../README.md) · [ASRP in five minutes](ASRP_IN_FIVE_MINUTES.md) · [All pages](README.md)
 
 **Last updated:** 2026-12-30 · [↑ Back to top](#asrp-ecosystem--target-markets-and-outreach-targets) · [EN](TARGET_MARKETS.md) · [RU](TARGET_MARKETS.ru.md)
 

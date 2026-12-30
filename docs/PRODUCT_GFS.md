@@ -15,13 +15,30 @@
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-product-gfs-mobile.en.svg"><img src="assets/sections/facts-product-gfs.en.svg" width="100%" alt="In short. Dream diary: in the school&#x27;s bot (running); API keys: plans, subscriptions (built); Forecasts: for firms and people (in development); Marker model: places, people, objects (in development)"></picture>
 
-**On this page:** [How it works inside the Global Mental System](#how-it-works-inside-the-global-mental-system) · [Where it sits in the money wheel](#where-it-sits-in-the-money-wheel) · [How it will earn](#how-it-will-earn) · [What is built today](#what-is-built-today) · [How staff and clients work](#how-staff-and-clients-work) · [Numbers](#numbers) · [What is left to do](#what-is-left-to-do) · [How to say it outside](#how-to-say-it-outside) · [Where next](#where-next)
+**On this page:** [What question it asks](#what-question-it-asks) · [How it works inside the Global Mental System](#how-it-works-inside-the-global-mental-system) · [Where it sits in the money wheel](#where-it-sits-in-the-money-wheel) · [How it will earn](#how-it-will-earn) · [What is built today](#what-is-built-today) · [How staff and clients work](#how-staff-and-clients-work) · [Numbers](#numbers) · [What is left to do](#what-is-left-to-do) · [How to say it outside](#how-to-say-it-outside) · [Where next](#where-next)
 
 <!-- section-nav:end -->
 
 > Statuses and figures on this page are as of 29 December 2026. GFS has no recorded sales, so this page gives no money figures.
 
-GFS is one part of the **[Global Mental System](PRODUCT_GMS.md)** (GMS), the network ASRP is building: people, their states of mind and the rights to them. Inside that network GFS is the part that forecasts. It is designed to compare dreams with news, market data and real events, and to turn confirmed matches into forecasts that companies, states and people can buy. Its subscription service is partly built, the forecast flow is in development, and GMS as a whole is planned.
+GFS is one part of the **[Global Mental System](PRODUCT_GMS.md)** (GMS), the network ASRP is building: people, their states of mind and the rights to them. Inside that network GFS is the part that forecasts. It is designed to compare dreams with news, market data and real events, and to check whether such records can yield forecasts that companies, states and people could buy. Only what was written down before the event counts as a forecast. Its subscription service is partly built, the forecast flow is in development, and GMS as a whole is planned.
+
+## What question it asks
+
+**The founders' observation.** In an [ASRP.media interview in October 2024](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/main/documents/you-have-match/content.en.md) Denis Banchenko told how it all began. While going through the dreams of group members, the researchers, in his words, noticed this: a person can "know" about their own decision before they make it consciously, and this can be seen in their dreams. The interview does not say how often this happens. This leads to the question of GFS: if the dreams of many people are collected, can one notice in them something that has not happened yet?
+
+**What has been checked.** The [2024 paper](https://doi.org/10.33425/2690-8077.1119) examined 158 dreams. Most turned out to be about the present (86) and the recent past (34), and the authors assigned only 16 to a supposed future. This is the number of dreams with that label; the paper does not report how many of them came true by a rule set in advance. This count does not say where the other 22 dreams were placed. The link with outside factors was tested statistically, and none of the five factors gave a significant result. The paper does not show that dreams help to predict events better than doing without them. The authors themselves write why matches are deceptive: people notice and remember them, and forget the predictions that did not come true.
+
+**What follows from this.** A match found after the event proves nothing. An honest check looks like this:
+
+1. the forecast is written down before the event, with a date;
+2. a time limit is given, and the condition for counting a hit;
+3. after the time limit the record is checked against an independent source;
+4. both hits and misses are counted.
+
+There is also a simple control check: shuffle the dates of the dreams at random. If just as many similar "dream and event" pairs remain, the correct date adds nothing.
+
+GFS does not have such a forecast log yet; it has still to be started. Until then GFS remains a hypothesis with a partly built service.
 
 ## How it works inside the Global Mental System
 
@@ -53,7 +70,7 @@ Kapusta is an internal balance today, and no token has been issued. In the plan 
 
 ### The marker model
 
-A dream and a news story cannot be compared word for word. The method described in the [2024 forecasting paper](https://doi.org/10.33425/2690-8077.1119) works in two steps. First, an algorithm takes markers out of each text: places, people, objects, companies. Then a matching model compares the markers of a dream with those of real events and gives an index of similarity. A strong match becomes a forecast case for a person to look at.
+A dream and a news story cannot be compared word for word. The method described in the [2024 forecasting paper](https://doi.org/10.33425/2690-8077.1119) works in two steps. First, an algorithm takes markers out of each text: places, people, objects, companies. Then a matching model compares the markers of a dream with those of real events and gives an index of similarity. A researcher looks at a strong match. If the news is already out, this is only a similarity of texts; a record becomes a forecast when it is made before the event.
 
 The model is in development, and its accuracy has not been published. The 2024 paper found no statistically significant result.
 
@@ -97,7 +114,7 @@ A patent application for GFS has been filed by the researchers as individuals. I
 
 ### Where it may lead
 
-> **Long-term vision. Not a product, not a forecast, not an offer.** In ASRP's long-term vision, forecasting and UAP research (the study of unidentified anomalous phenomena) meet in one question: contact with other civilisations. GFS would carry the long-range forecast, and the hyperbolic field is the hypothesised carrier. Today the two share no data and no product, and this is an idea without results.
+> **Long-term vision. Not a product, not a forecast, not an offer.** In ASRP's long-term vision, forecasting and the [UAP study](PRODUCT_UAP_STUDY.md) (unidentified anomalous phenomena) meet in one question: contact with other civilisations. GFS would carry the long-range forecast, and the hyperbolic field is the hypothesised carrier. Today the two share no data and no product, and this is an idea without results.
 
 ## How staff and clients work
 
@@ -141,7 +158,7 @@ The log matters most. With it, a buyer can judge GFS by results.
 
 ## How to say it outside
 
-- "A forecasting project, one part of the Global Mental System. Plans and API keys are built; the forecast flow is in development."
+- "A forecasting project, one part of the [Global Mental System](PRODUCT_GMS.md). Plans and API keys are built; the forecast flow is in development."
 - Do not name an accuracy, a hit rate or a "forecast that came true". No verified record exists yet.
 - Do not offer GFS as a basis for security, medical or investment decisions.
 - Say "patent application", never "patent".

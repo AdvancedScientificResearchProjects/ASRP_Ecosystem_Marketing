@@ -15,7 +15,7 @@
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-product-fbhfs-mobile.en.svg"><img src="assets/sections/facts-product-fbhfs.en.svg" width="100%" alt="In short. 7 parts: in the system (planned); 990 images: yeast, 2026; 101 photographs: blood plasma, 2026; Application filed: 8 November 2025"></picture>
 
-**On this page:** [What the application describes](#what-the-application-describes) · [What has been tried](#what-has-been-tried) · [What we do not know](#what-we-do-not-know) · [What would settle it](#what-would-settle-it) · [How it will earn](#how-it-will-earn) · [Patent status](#patent-status) · [Please note](#please-note) · [Work with us](#work-with-us) · [What the channel numbers mean](#what-the-channel-numbers-mean) · [What stands behind it](#what-stands-behind-it) · [Where next](#where-next)
+**On this page:** [What exactly is being tested](#what-exactly-is-being-tested) · [What the application describes](#what-the-application-describes) · [What has been tried](#what-has-been-tried) · [What we do not know](#what-we-do-not-know) · [What would settle it](#what-would-settle-it) · [How it will earn](#how-it-will-earn) · [Patent status](#patent-status) · [Please note](#please-note) · [Work with us](#work-with-us) · [What the channel numbers mean](#what-the-channel-numbers-mean) · [What stands behind it](#what-stands-behind-it) · [Where next](#where-next)
 
 <!-- section-nav:end -->
 
@@ -24,6 +24,23 @@
 **A bold hypothesis and the way to test it.**
 
 Some mathematicians describe space and time with a geometry in which distance works differently from the one we learn at school. It is called hyperbolic. ASRP asks whether a device built around that geometry could create a field that influences living matter. This is a hypothesis. Such a field is not part of established physics, and nobody has yet shown that it exists.
+
+## What exactly is being tested
+
+**One hypothesis for three experiments.** The field changes not the sample itself but the pace of what happens in it. The authors call this chrono-regulation and add at once that they mean the speed of processes in the sample, not time as such. The emitter has programmes, called channels. The developer labelled channel 19 as "acceleration" and channel 21 as "slowing down".
+
+**Why three different objects.** If the hypothesis is right, the same direction should repeat where there is little in common: blood plasma clots, yeast grows, seeds sprout. Plasma was chosen first because clotting has a clear scale, from a transparent liquid to a dense clot, and it can be seen in a photograph.
+
+**How the images were read.** So that a person would not fit the answer, language models assessed the photographs, and the channels were renamed A, B and C in advance. Along the way something instructive was found: when the models saw the real labels, their answers changed. On the same images one model chose the channel 19 sample in 8 cases out of 15 when blind, and not once when it saw the labels. The label was suggesting the result. So from then on only blind assessments count.
+
+**What came out.** In plasma, one model out of several named the channel 19 sample as the most clotted more often than the others. The authors themselves write that this result does not hold once corrected for the number of checks. In yeast, in two cycles out of three, there were more cells in the field of view with channel 17 than in the control: 205 against 112 on average. In the first cycle the order of the channels was different. The original expectation concerned channel 19, and it was not confirmed; the difference was found for channel 17, about which nothing had been assumed in advance. For plants there are photographs, preliminary records of harvest mass and a comparison of leaf images, but the full planned comparison did not take place.
+
+**The report's own conclusion:** "This is not proof but a signal that calls for a larger sample, unified imaging protocols, an independent reference and a completed RCT design". An RCT here is an experiment in which samples are assigned to groups at random. The [report](https://doi.org/10.66082/asrp-2026-003) lists nine limitations. The two main ones:
+
+- shifts this large exceed by orders of magnitude what known physics allows for weak fields, and this gap is not explained;
+- the design of the emitter is closed, so an outside group cannot repeat the experiment from the published data. The authors call this the main limitation.
+
+**Where the idea comes from.** Hyperbolic fields first appear in ASRP's texts in the [2024 forecasting paper](https://doi.org/10.33425/2690-8077.1119): there the brain is tentatively called an antenna of such a field. So the line about the field has been linked from the very start with the line about dreams. This is the authors' assumption; there have been no experiments on it.
 
 ## What the application describes
 
@@ -39,7 +56,7 @@ ASRP has run early pilots with a laboratory emitter.
 
 <img align="left" width="64" src="assets/sections/in-yeast-research.svg" alt=""> **Yeast, 2026.**<br>Three cycles, 990 images. One setting showed more cells in two cycles, but the first cycle did not agree. The effect is not yet reproducible.<br clear="left">
 
-<img align="left" width="64" src="assets/sections/in-plants-research.svg" alt=""> **Plants.**<br>A large seed trial is designed, including simulated Moon and Mars soil. It has no results yet.<br clear="left">
+<img align="left" width="64" src="assets/sections/in-plants-research.svg" alt=""> **Plants.**<br>A large trial with seeds is designed, including on simulated Moon and Mars soil; it has not been carried out. There are preliminary observations: photographs, harvest mass, leaf images. They are part of the combined report.<br clear="left">
 
 ## What we do not know
 

@@ -1,21 +1,21 @@
 **English | [Русский](OUTREACH.ru.md)**
 
-[ASRP ecosystem](../README.md) → [For partners and patrons](sections/PARTNERS_AND_PATRONS.md) → **Outreach**
-
-<!-- section-nav:start -->
-In this section: [Partnership terms](PARTNERSHIPS_AND_TERMS.md) · [Funding and patrons](FUNDING.md) · [Track record](TRACK_RECORD.md) · **Outside contacts** · [Target markets](TARGET_MARKETS.md) · [Analysis of 30 markets](MARKET_ANALYSIS.md) · [Valuation in short](VALUATION_SUMMARY.md) · [Valuation model](VALUATION.md)
-
-<!-- section-nav:end -->
-
-<div align="center">
+[ASRP ecosystem](../README.md) → [For partners and patrons](sections/PARTNERS_AND_PATRONS.md) → **Outreach Dynamics**
 
 # ASRP Ecosystem — Outreach Dynamics
 
-</div>
+<!-- section-nav:start -->
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-outreach-mobile.en.svg"><img src="assets/sections/open-outreach.en.svg" width="100%" alt="A night sea and three bottles with letters inside: this is how a study is sent to those who may answer."></picture>
+
+*A night sea and three bottles with letters inside: this is how a study is sent to those who may answer.*
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/facts-outreach-mobile.en.svg"><img src="assets/sections/facts-outreach.en.svg" width="100%" alt="In short. 3 cases: step by step; Open data: a repository first; Private people: are not named"></picture>
+
+<!-- section-nav:end -->
 
 > Statuses and figures on this page are as of 2026-Q2 unless a date is given, and are stated by the project; they have not been independently re-verified.
-
----
 
 ## Outreach Dynamics
 
@@ -75,35 +75,64 @@ Eight-step funnel in two rows; status per step. 1 Reverse engineering (research 
 
 > **Methodology.** Each entry captures an observable public signal (a comment, like, engagement, or documented inbound). Active outreach pipelines (MJFF, cultured-meat companies, etc.) with no public reaction yet are tracked internally and promoted here when a public signal appears.
 
----
-
 ## Evidence status
 
 Checked on 17 November 2026. **VERIFIED** = confirmed by an automated request or by a file in this repository; **STATED** = the project's own statement with a public link a reader can follow, not re-checked; **NOT VERIFIED** = no public evidence in this repository.
 
-- **STATED** · A public LinkedIn post by an individual who lists NSWC IHD as employer, on an 11-case cluster of deaths and disappearances of scientists, exists<br>*Evidence:* the post URL returned 200 on 2026-11-17 (link withheld here for privacy); proves the post exists only
-- **NOT VERIFIED** · The author works at NSWC Indian Head Division<br>*Evidence:* none on this page beyond the author's own profile
-- **NOT VERIFIED** · NSWC IHD facts: about 1,900 federal employees, largest DoD energetics laboratory, budget in the ~$1 B range<br>*Evidence:* none on this page; "public DoD budget disclosures" are not linked
-- **NOT VERIFIED** · The NSWC IHD actor interacted with ASRP at comment level in the post thread (page marks this provisional)<br>*Evidence:* the post URL returned 200, which does not show who commented; the basis is the founder telling a colleague to "look at the comments"
-- **NOT VERIFIED** · ASRP supplied the UAP and Blood Plasma repository references; feedback was received<br>*Evidence:* none on this page; no comment text, screenshot or reply
-- **NOT VERIFIED** · Cortical Labs is an established biocomputing company in Melbourne with the DishBrain platform<br>*Evidence:* none on this page ("publicly discoverable"); no link
-- **VERIFIED** · <!-- claim:s-out-plasma-repo-public -->Hyperbolic_Field_BloodPlasma_Study repository is public<!-- /claim:s-out-plasma-repo-public --><br>*Evidence:* GitHub URL returned 200 on 2026-11-17
-- **NOT VERIFIED** · Cortical Labs engaged after the LinkedIn wave: two-way messaging, talks with no agreement (2026-Q2)<br>*Evidence:* none on this page; private correspondence, no statement by Cortical Labs
-- **NOT VERIFIED** · A Stanford principal investigator replied briefly to the CEO's LinkedIn message on 4 Feb 2026 and referred ASRP to the lab office<br>*Evidence:* none on this page; private LinkedIn messages, not published
-- **NOT VERIFIED** · A same-day letter to the lab office and a photo of three plasma-fibrin tubes (T0, T+, T-) were sent; the effect they illustrate is neither proven nor independently reproduced<br>*Evidence:* none on this page; letter and photo are not in this repository
-- **NOT VERIFIED** · No response from the lab office is recorded (2026-Q2)<br>*Evidence:* none on this page
-- **NOT VERIFIED** · The ASRP pathogenic hypothesis (temporal desynchronization) and NCI SBIR FY26 track were presented to the lab office<br>*Evidence:* none on this page; the NCI claims are assessed on TRACK_RECORD
-- **NOT VERIFIED** · Founder held negotiations with investors and investment funds (source list pending, per founder statement of 2026-04-22)<br>*Evidence:* none on this page; the investor log has no entries
-- **NOT VERIFIED** · Active outreach pipelines exist with MJFF and cultured-meat companies, tracked internally<br>*Evidence:* none on this page; internal tracking is not public
+<picture><source media="(max-width: 600px)" srcset="assets/sections/proof-key-mobile.en.svg"><img src="assets/sections/proof-key.en.svg" width="100%" alt="VERIFIED: evidence was found; STATED: there is a public link; NOT VERIFIED: no evidence here"></picture>
+
+<img align="left" width="44" src="assets/sections/in-link-proof-170.svg" alt=""> **STATED** · A public LinkedIn post by an individual who lists NSWC IHD as employer, on an 11-case cluster of deaths and disappearances of scientists, exists<br>*Evidence:* the post URL returned 200 on 2026-11-17 (link withheld here for privacy); proves the post exists only<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof.svg" alt=""> **NOT VERIFIED** · The author works at NSWC Indian Head Division<br>*Evidence:* none on this page beyond the author's own profile<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof-134.svg" alt=""> **NOT VERIFIED** · NSWC IHD facts: about 1,900 federal employees, largest DoD energetics laboratory, budget in the ~$1 B range<br>*Evidence:* none on this page; "public DoD budget disclosures" are not linked<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof-134.svg" alt=""> **NOT VERIFIED** · The NSWC IHD actor interacted with ASRP at comment level in the post thread (page marks this provisional)<br>*Evidence:* the post URL returned 200, which does not show who commented; the basis is the founder telling a colleague to "look at the comments"<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof-100.svg" alt=""> **NOT VERIFIED** · ASRP supplied the UAP and Blood Plasma repository references; feedback was received<br>*Evidence:* none on this page; no comment text, screenshot or reply<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof-100.svg" alt=""> **NOT VERIFIED** · Cortical Labs is an established biocomputing company in Melbourne with the DishBrain platform<br>*Evidence:* none on this page ("publicly discoverable"); no link<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-check-proof.svg" alt=""> **VERIFIED** · <!-- claim:s-out-plasma-repo-public -->Hyperbolic_Field_BloodPlasma_Study repository is public<!-- /claim:s-out-plasma-repo-public --><br>*Evidence:* GitHub URL returned 200 on 2026-11-17<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof-134.svg" alt=""> **NOT VERIFIED** · Cortical Labs engaged after the LinkedIn wave: two-way messaging, talks with no agreement (2026-Q2)<br>*Evidence:* none on this page; private correspondence, no statement by Cortical Labs<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof-100.svg" alt=""> **NOT VERIFIED** · A Stanford principal investigator replied briefly to the CEO's LinkedIn message on 4 Feb 2026 and referred ASRP to the lab office<br>*Evidence:* none on this page; private LinkedIn messages, not published<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof-134.svg" alt=""> **NOT VERIFIED** · A same-day letter to the lab office and a photo of three plasma-fibrin tubes (T0, T+, T-) were sent; the effect they illustrate is neither proven nor independently reproduced<br>*Evidence:* none on this page; letter and photo are not in this repository<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof.svg" alt=""> **NOT VERIFIED** · No response from the lab office is recorded (2026-Q2)<br>*Evidence:* none on this page<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof-100.svg" alt=""> **NOT VERIFIED** · The ASRP pathogenic hypothesis (temporal desynchronization) and NCI SBIR FY26 track were presented to the lab office<br>*Evidence:* none on this page; the NCI claims are assessed on TRACK_RECORD<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof-100.svg" alt=""> **NOT VERIFIED** · Founder held negotiations with investors and investment funds (source list pending, per founder statement of 2026-04-22)<br>*Evidence:* none on this page; the investor log has no entries<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof-100.svg" alt=""> **NOT VERIFIED** · Active outreach pipelines exist with MJFF and cultured-meat companies, tracked internally<br>*Evidence:* none on this page; internal tracking is not public<br clear="left">
 
 <!-- page-nav:start -->
-<!-- generated by tools/build_nav.py from docs/data/site_map.json; do not edit by hand -->
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+## Where next
+
+You have seen how a conversation starts. Next: who else ASRP wants to talk to. **[Target markets →](TARGET_MARKETS.md)**
+
+<a href="TARGET_MARKETS.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/go-target-markets-mobile.en.svg"><img src="assets/sections/go-target-markets.en.svg" width="100%" alt="Target markets"></picture></a>
+
+**More behind this door**
+
+<a href="PARTNERSHIPS_AND_TERMS.md"><img src="assets/sections/mini-partnerships-and-terms.en.svg" width="148" alt="Partnership terms"></a> <a href="FUNDING.md"><img src="assets/sections/mini-funding.en.svg" width="148" alt="Funding and patrons"></a> <a href="TRACK_RECORD.md"><img src="assets/sections/mini-track-record.en.svg" width="148" alt="Track record"></a> <img src="assets/sections/here-outreach.en.svg" width="148" alt="Outside contacts (you are here)"> <a href="TARGET_MARKETS.md"><img src="assets/sections/mini-target-markets.en.svg" width="148" alt="Target markets"></a> <a href="MARKET_ANALYSIS.md"><img src="assets/sections/mini-market-analysis.en.svg" width="148" alt="Analysis of 30 markets"></a> <a href="VALUATION_SUMMARY.md"><img src="assets/sections/mini-valuation-summary.en.svg" width="148" alt="Valuation in short"></a> <a href="VALUATION.md"><img src="assets/sections/mini-valuation.en.svg" width="148" alt="Valuation model"></a>
+
+[Partnership terms](PARTNERSHIPS_AND_TERMS.md) · [Funding and patrons](FUNDING.md) · [Track record](TRACK_RECORD.md) · **Outside contacts** · [Target markets](TARGET_MARKETS.md) · [Analysis of 30 markets](MARKET_ANALYSIS.md) · [Valuation in short](VALUATION_SUMMARY.md) · [Valuation model](VALUATION.md)
+
+**Back to the door:** [For partners and patrons](sections/PARTNERS_AND_PATRONS.md)
+
+<a href="sections/PARTNERS_AND_PATRONS.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/gate-partners-mobile.en.svg"><img src="assets/sections/gate-partners.en.svg" width="100%" alt="For partners and patrons"></picture></a>
+
+**All ten doors:** [Company](sections/COMPANY.md) · [Research and patents](sections/RESEARCH.md) · [Media](sections/MEDIA_AND_JOURNAL.md) · [School](sections/SCHOOL.md) · [Consciousness economy](sections/GMS_AND_GFS.md) · [Art, devices, objects](sections/ART_AND_GOODS.md) · [How ASRP earns](sections/HOW_ASRP_EARNS.md) · [For partners and patrons](sections/PARTNERS_AND_PATRONS.md) · [Technology and AI](sections/TECHNOLOGY_AND_AI.md) · [Memory and hubs](sections/REPOSITORIES.md)
+
+[Main page](../README.md) · [All pages](README.md)
 
 ---
-
-[← Track record](TRACK_RECORD.md) · [For partners and patrons](sections/PARTNERS_AND_PATRONS.md) · [Target markets →](TARGET_MARKETS.md)
-
-[↑ Main page](../README.md) · [ASRP in five minutes](ASRP_IN_FIVE_MINUTES.md) · [All pages](README.md)
 
 **Last updated:** 2026-12-30 · [↑ Back to top](#asrp-ecosystem--outreach-dynamics) · [EN](OUTREACH.md) · [RU](OUTREACH.ru.md)
 

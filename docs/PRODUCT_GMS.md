@@ -15,17 +15,17 @@
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-product-gms-mobile.en.svg"><img src="assets/sections/facts-product-gms.en.svg" width="100%" alt="In short. Dream diary: the way in (running); The network: database and rights (planned); The author decides: to keep or pass on (planned); Five papers: from 2023 to 2025"></picture>
 
-**On this page:** [How it works: four parts and a reward](#how-it-works-four-parts-and-a-reward) · [Who belongs to the network](#who-belongs-to-the-network) · [How it is meant to earn](#how-it-is-meant-to-earn) · [What stands behind it](#what-stands-behind-it) · [Where it may lead](#where-it-may-lead) · [What is left to build](#what-is-left-to-build) · [Where next](#where-next)
+**On this page:** [What question it asks](#what-question-it-asks) · [How it works: four parts and a reward](#how-it-works-four-parts-and-a-reward) · [Who belongs to the network](#who-belongs-to-the-network) · [How it is meant to earn](#how-it-is-meant-to-earn) · [What stands behind it](#what-stands-behind-it) · [Where it may lead](#where-it-may-lead) · [What is left to build](#what-is-left-to-build) · [Where next](#where-next)
 
 <!-- section-nav:end -->
 
 > Statuses on this page are as of 29 December 2026. The Global Mental System is planned as a network; some of its members already work. It has no sales, so this page gives no money figures.
 
-**The idea behind it.** What a person brings back from a special state of consciousness, for example a painting from a lucid dream, should have value: the author decides: keep it, sell it or license it. This is ASRP's plan.
+**The idea behind it.** What a person brings back from a special state of consciousness, for example a painting from a lucid dream, should have value, and the author decides: keep it, sell it or license it. This is ASRP's plan.
 
 The **Global Mental System** (GMS) is the umbrella ASRP is building: a worldwide network of people, their states of mind and the rights to them. A state of mind here can be a dream, an insight, an artwork born from a dream, or a movement. The [paper of January 2025](https://doi.org/10.33140/JIBF.03.01.03) calls it a global network with subprojects that "include the Global Forecasting System and others". So GMS is the whole, and [GFS](PRODUCT_GFS.md) is one part of it.
 
-The reason for building it is simple. As machines take over routine mental work, value moves to states that machines do not have. Such states need a place where they can be recorded, where their author is known, and where the rights can be passed on.
+Why it is needed is easy to explain. A person dreamed of a picture or had an idea. A dream can already be written down in the diary of the school bot. Something else is missing: a link between the record, its author and what the author has allowed to be done with it. The network is to provide exactly this, and later the transfer of rights too.
 
 <picture><source media="(max-width: 600px)" srcset="assets/diagrams/20-line-frontier-mobile.en.svg"><img src="assets/diagrams/20-line-frontier.en.svg" width="100%" alt="The Global Mental System map: the school, GFS and UAP"></picture>
 
@@ -34,6 +34,20 @@ The reason for building it is simple. As machines take over routine mental work,
 Global Mental System (GMS): a network of people and their states of mind. A map with the GMS database in the middle: GFS: Global Forecasting System (a subproject of GMS: compares dreams with events and news; subscriptions are built, the forecast flow is in development, no accuracy is claimed; in development); Arcanum12th school (trains people: courses on lucid dreams and extrasensory perception, a bot with a dream diary; accredits graduates and issues a diploma; running); UAP study (11 tracks, one experiment of its own: a single group session of perception with descriptive matches only, and an AI control test; the origin of the object is not established; running); Person (a dreamer, an artist, a forecaster; running); Entry: dream diary in the school bot (collection for forecasts is stated by the project, not verified; an event diary and a neurointerface are planned; running); GMS database (a dream or an image is sorted and gets its own identifier; planned); Rights of the author (keep it, sell it in full or give a licence; planned); ASRP.exchange (dreams, forecasts, art, Tarot readings; not built; planned); Reward in Kapusta (more for a dream confirmed by an event; today Kapusta is an internal balance, no token is issued; planned); ASRP.art (accredited experts assess art; the site is built, its place in GMS is planned; built); ASRP.dance (a study of complex movement; the school would certify its protocols; planned). Links: Person → Entry: dream diary in the school bot: writes down a dream (running); Entry: dream diary in the school bot → GMS database: the dream gets its own number (planned); GMS database → GFS: Global Forecasting System: dreams (planned); GFS: Global Forecasting System → GMS database: forecast cases (planned); GMS database → Rights of the author: the author decides (planned); Rights of the author → ASRP.exchange: a right or a licence (planned); ASRP.exchange → Reward in Kapusta: the buyer pays (planned); Reward in Kapusta → Person: the author is rewarded (planned); Arcanum12th school → Entry: dream diary in the school bot: teaches and runs the bot (running); Arcanum12th school → GFS: Global Forecasting System: trained dreamers (planned); Arcanum12th school → UAP study: a shared subject: perception (running); UAP study → Arcanum12th school: the study becomes a course (in development). Long-term vision. Not a product, not a forecast, not an offer. GFS ↔ UAP, GFS carries the long-range forecast; UAP and GFS meet in ASRP’s long-term vision: GFS carries the long-range forecast, and the hyperbolic field is the hypothesised carrier. It is what ASRP is building, not a result. Today the UAP study and GFS meet only in the school. The common thread: a trained person as the sensor. This is ASRP's design idea, not a proven fact: Dreams → a forecast (GFS: in development, no accuracy is claimed); Perception → an object (UAP study: one session held, no conclusion); Assessment → a crystal or an artwork (artwork: built; crystal: planned). Also on the frontier: ASRP.drift (synchronising a team; planned as a hub that passes signals to four systems: GFS, ASRP.art, Inspira-X and the field system; planned); ASRP.fashion (living textiles from the same field idea; lines for dance and, with the school, for lucid dreaming; no prototype is documented; planned); Body Food System (personal nutrition; named in the titles of two school courses, no product yet; planned). How the GFS idea grew: dated publications. They show the order, not that forecasts work: 2023: inducing lucid dreams (paper) → 2023: Banchenko-Market (paper on funding research) → 2024: dream synchronisation (paper) → 2024: forecasting (paper; cites the three before it) → January 2025: GMS and GFS (article, DOI 10.33140/JIBF.03.01.03) → November 2025: patent application (filed; no patent is granted) → GFS site (subscriptions are built, forecasts are not delivered yet; in development). As of 2026-12-29.
 
 </details>
+
+## What question it asks
+
+**The authors' argument.** The [2025 paper](https://doi.org/10.33140/JIBF.03.01.03) starts not with dreams but with the labour market. Programs and robots are taking over calculation, translation and standard decisions. What is left to a person? The authors answer: what is born in a dream, in an insight, in artistic work. They call the technologies for such work "right-hemisphere" technologies.
+
+**The question.** Can such a result be given a record, an author and a price, as a song or an invention has?
+
+**What remains theory in the paper.** Three things, and it is important not to confuse them with what is built:
+
+- the transfer of a state from one person to another through a neurointerface. This is a distant horizon;
+- the quantum nature of consciousness. This is a hypothesis the authors rely on, not a result of ASRP;
+- the valuation of a dream by its "predictive power". It depends on [GFS](PRODUCT_GFS.md#what-question-it-asks), where hits and misses have not been counted yet.
+
+**What can be checked already now.** The main thing needs neither a blockchain nor a neurointerface. One real deal is enough: someone buys the right to a record, for example to a drawing from a dream or to the description of an idea. There has been no such deal yet.
 
 ## How it works: four parts and a reward
 
@@ -49,7 +63,7 @@ Global Mental System (GMS): a network of people and their states of mind. A map 
 
 <img align="left" width="64" src="assets/sections/in-kapusta-gms.svg" alt=""> **Reward**<br>The author receives [Kapusta](PRODUCT_KAPUSTA.md), and more for a dream confirmed by an event.<br>*Stage:* internal balance: <img src="assets/sections/stage-1.en.svg" height="24" align="absmiddle" alt="built">; this reward: <img src="assets/sections/stage-3.en.svg" height="24" align="absmiddle" alt="planned"><br clear="left">
 
-GFS works between the database and the exchange. It is to compare dreams with event diaries, news and market data, and to offer the matches as forecasts. No accuracy is claimed. All the steps are in [contour 4](PRODUCT_LINES.md#contour-4-from-dreams-to-forecasts).
+GFS works between the database and the exchange. It is to compare dreams with event diaries, news and market data, and to offer buyers the forecasts written down before the event. A match found after the news does not count as a forecast. No accuracy is claimed. All the steps are in [contour 4](PRODUCT_LINES.md#contour-4-from-dreams-to-forecasts).
 
 ## Who belongs to the network
 

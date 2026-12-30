@@ -15,7 +15,8 @@ from nav import *
 import inner_art
 sys.path.append(str(REPO / "tools"))
 import market_nav
-DOORS = json.loads((ROOT / "docs/data/doors.json").read_text(encoding="utf-8"))["doors"]
+_ALL = json.loads((ROOT / "docs/data/doors.json").read_text(encoding="utf-8")); DOORS = _ALL["doors"]
+NEAR = _ALL["neighbours"]      # pages with a navigation of their own that the list of a door still shows
 DATA = {pg: dict(d, door=k) for k, v in DOORS.items() for pg, d in v.items()}
 FINAL = OUT; TMP = pathlib.Path(tempfile.mkdtemp())
 OWN = ("in-", "stage-", "strip-", "facts-", "go-", "proof-key", "here-", "mini-", "open-")
@@ -27,6 +28,11 @@ KEY = {"ru": (("check", "ПРОВЕРЕНО", "есть подтверждени
 W = {"ru": dict(root="Экосистема ASRP", main="Главное", stage="Стадия", next="Куда дальше", go="Дальше", also="Ещё за этой дверью", back="Вернуться к двери", all="Все десять дверей", home="Главная страница", pages="Все страницы", twin="**[English]({0}.md) | Русский**"),
      "en": dict(root="ASRP ecosystem", main="In short", stage="Stage", next="Where next", go="Next", also="More behind this door", back="Back to the door", all="All ten doors", home="Main page", pages="All pages", twin="**English | [Русский]({0}.ru.md)**")}
 esc = html.escape
+def kin(k):
+    """The pages of a door in reading order, with their signs; a neighbour stands after the page it names."""
+    o = []
+    for pg, d in DOORS[k].items(): o += [(pg, d["icon"])] + [(q, n["icon"]) for q, n in NEAR.items() if n["door"] == k and n["after"] == pg]
+    return o
 def low(pg):
     s = pg.lower().replace("_", "-").replace("/", "-"); return "page-" + s if s in ORDER else s   # the page SCHOOL is not the door "school"
 
@@ -79,6 +85,7 @@ def draw(texts):
                 for here in (0, 1): mini(f"{'here' if here else 'mini'}-{s}.{X}", d["icon"], SHORT[pg][i], col, here, X)
                 nx = d["next"]
                 if nx[:5] != "door:": go("go-" + low(nx), SHORT[nx][i], DATA[nx]["icon"], P[DATA[nx]["door"]]["col"], X)
+        for q, d in NEAR.items(): mini(f"mini-{low(q)}.{X}", d["icon"], SHORT[q][i], P[d["door"]]["col"], 0, X)
         strip("proof-key", [(a, None, b, c) for a, b, c in KEY[X]], P["company"]["col"], X, "", False, [PROOF[x[0]] for x in KEY[X]])
         for j, w in enumerate(WORDS[X]): badge(f"stage-{j}.{X}", w, X)
     for n in set(re.findall(r"assets/sections/(in-[\w\-]+)\.svg", "".join(texts))): sign(n)
@@ -104,7 +111,7 @@ def split(t):
     m = re.search(r"^# (.+)$", t, re.M); return m[1], t[m.end():].strip()
 def page(pg, X, text):
     d = DATA[pg]; t = d[X]; f = file(pg, X); k = d["door"]; i = X == "en"; w = W[X]; s = low(pg); a = rel(f, "docs") + "/"; a = "" if a == "./" else a
-    title, body = split(text); short = lambda q: SHORT[q][i]; kids = DOORS[k]; ST_ = {v: n for n, v in reversed(WORDS[X].items())}
+    title, body = split(text); short = lambda q: SHORT[q][i]; kids = [q for q, _ in kin(k)]; ST_ = {v: n for n, v in reversed(WORDS[X].items())}
     facts = "; ".join(f"{x[X][0]}: {x[X][1]}" + (f" ({ST_[x['stage']]})" if x["stage"] else "") for x in d["facts"])
     heads = [x for x in re.findall(r"^## (.+)$", re.sub(r"^```.*?^```", "", body, flags=re.S | re.M), re.M)] + [w["next"]]
     top = ([f"**{w['stage']}:** " + f'<img src="{a}assets/sections/stage-{list(WORDS[X]).index(ST_[d["stage"]])}.{X}.svg" height="24" align="absmiddle" alt="{ST_[d["stage"]]}">'] if d["stage"] else []) + [picture("open-" + s, t["desc"], X, a), f"*{t['desc']}*", picture("facts-" + s, f"{w['main']}. {facts}", X, a), *contents(heads, X)]
@@ -115,13 +122,13 @@ def page(pg, X, text):
     else: foot += [f"**{w['back']}:** [{dn}]({du})"]
     foot += [f"**{w['all']}:** " + " · ".join(f"[{P[x]['t'][i]}]({door(x, X, f)})" for x in ORDER), f"[{w['home']}]({rel(f, 'README' + ext(X) + '.md')}) · [{w['pages']}]({rel(f, 'docs/README' + ext(X) + '.md')})", "---",
              *[x for x in market_nav.ending(str(f.relative_to(ROOT)), "#" + slug(plain(title))) if x]]
-    return "\n\n".join([w["twin"].format(f.name.removesuffix(".ru.md").removesuffix(".md")), f"[{w['root']}]({rel(f, 'README' + ext(X) + '.md')}) → [{dn}]({du}) → **{plain(title).split(' — ', 1)[-1]}**", f"# {title}", block("section-nav", top), body, block("page-nav", foot)]) + "\n"
+    return "\n\n".join([w["twin"].format(f.name.removesuffix(".ru.md").removesuffix(".md")), f"[{w['root']}]({rel(f, 'README' + ext(X) + '.md')}) → [{dn}]({du}) → **{re.sub(r'^(Экосистема ASRP|ASRP Ecosystem) — ', '', plain(title))}**", f"# {title}", block("section-nav", top), body, block("page-nav", foot)]) + "\n"
 
 def flat(t): return re.sub(r"\s+", " ", re.sub(r'<img [^>]*alt="([^"]*)"[^>]*>', r"\1", re.sub(r"<!--.*?-->", "", t, flags=re.S)))
 def problems(pg, X, t):
     f = file(pg, X); say = []; body = flat(split(t)[1]); d = DATA[pg]
     say += [f"the fact is not on the page any more: {x[X][2]}" for x in d["facts"] if flat(x[X][2]) not in body]
-    text = set(re.findall(r"(?<!!)\[[^\]]+\]\(([^)]+)\)", t)); frame = {door(q, X, f) for q in ORDER} | {link_to(q, X, f) for q in DOORS[d["door"]] if q != pg}
+    text = set(re.findall(r"(?<!!)\[[^\]]+\]\(([^)]+)\)", t)); frame = {door(q, X, f) for q in ORDER} | {link_to(q, X, f) for q, _ in kin(d["door"]) if q != pg}
     say += [f"no way to {u}" for u in frame - text] + [f"only a picture leads to {u}" for u in re.findall(r'<a href="([^"]+)"', t) if u not in text]
     say += ["a picture has no description" for x in re.findall(r"<img [^>]*>", t) if "alt=" not in x]
     for u in text | {y for x in re.findall(r'(?:src|srcset|href)="([^"]+)"', t) for y in [x.split(" ")[0]]}:

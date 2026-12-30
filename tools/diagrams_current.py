@@ -343,7 +343,7 @@ def money_nodes(f):
     vals, more = amount_rows("L28", lang)
     f.node("contracts", mw.name("contracts", lang), more, vals, st("L28"))
     vals, more = amount_rows("L27", lang)
-    f.node("patrons", L("Gifts, not revenue", "Меценатство, не выручка"), more, vals, st("L27"))
+    f.node("patrons", L("Patronage, not revenue", "Меценатство, не выручка"), more, vals, st("L27"))
     f.jnode("grants")
     f.jnode("b2b", title=L("Forecasts and licences", "Прогнозы и лицензии"),
             body=[L("GFS forecasting, licensing; no contract signed", "прогнозы GFS, лицензии; договоров пока нет")])

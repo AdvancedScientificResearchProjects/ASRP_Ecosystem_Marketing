@@ -4,33 +4,90 @@
 
 # Memory and hubs
 
-ASRP keeps its knowledge about itself in the open, for two reasons. A person can walk from any statement to its source. And an AI assistant asked about ASRP can lean on the same records and give a coherent answer.
+ASRP's knowledge used to be scattered over about 165 repositories, sites and journals. Now the essentials are gathered in nine open hubs, and every statement names its source. A person who wants to check needs this. So do AI assistants, which are asked about ASRP more and more often instead of a search engine.
 
 <picture><source media="(max-width: 600px)" srcset="../assets/sections/open-repos-mobile.en.svg"><img src="../assets/sections/open-repos.en.svg" width="100%" alt="A shelf with nine glowing books, one for each open hub. On the left a person reads a book; on the right an AI assistant answers the question &#x27;What is ASRP?&#x27;"></picture>
 
 *A shelf with nine glowing books, one for each open hub. On the left a person reads a book; on the right an AI assistant answers the question 'What is ASRP?'*
 
-## What happens to one number
+**On this page:** [What happens to one statement](#what-happens-to-one-statement) · [Why AI assistants need this](#why-ai-assistants-need-this) · [The nine hubs](#the-nine-hubs) · [Find what you need](#find-what-you-need) · [How this archive is kept](#how-this-archive-is-kept) · [Where next](#where-next)
+
+## What happens to one statement
 
 <picture><source media="(max-width: 600px)" srcset="../assets/sections/story-repos-mobile.en.svg"><img src="../assets/sections/story-repos.en.svg" width="100%" alt="A statement gets a source, then a status, then goes into an answer to a person or an AI"></picture>
 
-In ASRP's memory every statement is written once. Beside it stand a source, a date and a status: documented, stated, open or refuted. When a number changes, it is corrected in one place. AI assistants read the same records and have a short map of their own, [`llms.txt`](../../llms.txt). Preparing knowledge for AI answers in this way is called GEO.
+Take the sentence "ASRP's researchers have filed seven patent applications". The memory holds it once. Beside it stand the document it comes from, a date and a status. There are four statuses:
 
-<a href="../KNOWLEDGE_LAYER.md"><img align="left" width="84" src="../assets/sections/tile-layer.svg" alt="The knowledge layer and GEO"></a>
-**[The knowledge layer and GEO](../KNOWLEDGE_LAYER.md)** · running<br>
-Why the hubs were built, how a fact is kept and what machines read. A good page to start with.<br clear="left">
+- **Documented:** a document says so. There are 462 such records.
+- **Stated:** ASRP itself says so, with no document yet. 698 of them.
+- **Open:** the question is not settled. 88 of them.
+- **Refuted:** a document says the opposite, and a correction stands beside it. 26 of them.
+
+When a number changes, it is corrected in one place, and the pages are rebuilt from the records.
 
 <a href="../MEMORY_FACTS.md"><img align="left" width="84" src="../assets/sections/tile-facts.svg" alt="Memory facts"></a>
 **[Memory facts](../MEMORY_FACTS.md)**<br>
 The figures, patent applications, roles and sums from these pages, each beside its record in the memory: status, source and wording.<br clear="left">
 
+## Why AI assistants need this
+
+People used to look a company up in a search engine and read its site themselves. Now they often ask an AI assistant, such as ChatGPT or Claude: "What does ASRP do?" The assistant answers from what it finds in the open. If it finds scraps and old figures, it answers with mistakes.
+
+So ASRP prepares its knowledge in a way that lets a machine find it, understand it and retell it correctly. Every fact is written as a separate line with its source. At the front lies a short guide for the assistant, the file [`llms.txt`](../../llms.txt): it says what the company is and where to look for what. This preparation is called GEO, optimisation for AI search. It is what has long been done for search engines, except that the reader is now an assistant.
+
+This is tested on AI as well. Before the latest release of the memory three models answered 24 questions about ASRP from it, and all 72 answers were judged correct; the judge was a model too. ASRP's own [AI agents](TECHNOLOGY_AND_AI.md) read the same records.
+
+<a href="../KNOWLEDGE_LAYER.md"><img align="left" width="84" src="../assets/sections/tile-layer.svg" alt="The knowledge layer and GEO"></a>
+**[The knowledge layer and GEO](../KNOWLEDGE_LAYER.md)** · running<br>
+In detail: how a fact is kept, which files machines read and how the memory helps sales and the agents.<br clear="left">
+
 ## The nine hubs
 
-**To check.** [ASRP_All_Memory](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory) is the company's memory: who, what, when and how it is known. [ASRP_Research_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub) shows which studies are under way and at what stage. [ASRP_Patents_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub) keeps the numbers and dates of the patent applications; no patent has been granted yet.
+A hub is an open folder on GitHub that gathers everything on one subject. Anyone can open it.
 
-**To read.** [ASRP_ASRP.science_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents) holds the journal's papers, [ASRP_ASRP.media_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents) the media outlet's interviews and articles. [ASRP_ASRP.press_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents) collects what the press wrote about ASRP, and [ASRP_Arcanum12th_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents) offers 68 free texts of the school.
+**To check**
 
-**To choose.** [ASRP_Courses_Catalog](https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog) says what each course teaches and whom it suits. [asrp-portfolio-public](https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public) shows two software projects built for outside clients.
+<a href="https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory"><img align="left" width="84" src="../assets/sections/tile-hub-memory.svg" alt="ASRP_All_Memory: the company&#x27;s memory"></a>
+**[ASRP_All_Memory: the company's memory](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory)** · running<br>
+Who, what, when and how it is known: 1,274 facts about ASRP's people, projects and works, and the links between them. People and AI both start here.<br clear="left">
+
+<a href="https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub"><img align="left" width="84" src="../assets/sections/tile-hub-research.svg" alt="ASRP_Research_Hub: research"></a>
+**[ASRP_Research_Hub: research](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub)** · running<br>
+Which studies are under way and at what stage: 14 studies, five of them open, 11 publications and reports.<br clear="left">
+
+<a href="https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub"><img align="left" width="84" src="../assets/sections/tile-hub-patents.svg" alt="ASRP_Patents_Hub: patent applications"></a>
+**[ASRP_Patents_Hub: patent applications](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub)** · running<br>
+Numbers and dates of the seven applications the researchers filed in their own names. No patent has been granted yet.<br clear="left">
+
+**To read**
+
+<a href="https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents"><img align="left" width="84" src="../assets/sections/tile-hub-science.svg" alt="ASRP_ASRP.science_Documents: the journal&#x27;s papers"></a>
+**[ASRP_ASRP.science_Documents: the journal's papers](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents)** · running<br>
+Three papers of ASRP's own journal, each with a DOI.<br clear="left">
+
+<a href="https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"><img align="left" width="84" src="../assets/sections/tile-hub-media.svg" alt="ASRP_ASRP.media_Documents: media stories"></a>
+**[ASRP_ASRP.media_Documents: media stories](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents)** · running<br>
+29 items from ASRP.media: 18 interviews, nine articles and two research pieces.<br clear="left">
+
+<a href="https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents"><img align="left" width="84" src="../assets/sections/tile-hub-press.svg" alt="ASRP_ASRP.press_Documents: what the press wrote"></a>
+**[ASRP_ASRP.press_Documents: what the press wrote](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents)** · running<br>
+61 publications from 29 sites, 2021–2026. More than half, 36, come from other outlets.<br clear="left">
+
+<a href="https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"><img align="left" width="84" src="../assets/sections/tile-hub-school.svg" alt="ASRP_Arcanum12th_Documents: the school&#x27;s texts"></a>
+**[ASRP_Arcanum12th_Documents: the school's texts](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents)** · running<br>
+68 free texts of the Arcanum12th school, 46 of them in Russian and English.<br clear="left">
+
+**To choose**
+
+<a href="https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog"><img align="left" width="84" src="../assets/sections/tile-hub-courses.svg" alt="ASRP_Courses_Catalog: the course catalogue"></a>
+**[ASRP_Courses_Catalog: the course catalogue](https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog)** · running<br>
+What each course teaches and whom it suits: 15 courses, 14 of them on sale.<br clear="left">
+
+<a href="https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public"><img align="left" width="84" src="../assets/sections/tile-hub-portfolio.svg" alt="asrp-portfolio-public: software for clients"></a>
+**[asrp-portfolio-public: software for clients](https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public)** · running<br>
+Two examples of software built for outside clients. The clients are not named.<br clear="left">
+
+## Find what you need
 
 <a href="../WHERE_THINGS_ARE.md"><img align="left" width="84" src="../assets/sections/tile-where.svg" alt="Where things are"></a>
 **[Where things are](../WHERE_THINGS_ARE.md)**<br>

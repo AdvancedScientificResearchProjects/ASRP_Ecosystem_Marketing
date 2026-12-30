@@ -518,6 +518,11 @@
     ": **Чего эта страница не утверждает.** Признанная выручка не публикуется (расходы, маржа и денежный поток"
    ],
    "reason": "The label was changed on 30 December 2026: docs/AT_A_GLANCE now says \"Деньги и договоры сегодня\"; every fact under it stays"
+  },
+  {
+   "check": "H9_december_ru_missing",
+   "match": "Главная мысль простыми словами.** Искусственный интеллект забирает рутинную умственную работу",
+   "reason": "Our own December paragraph on docs/ECOSYSTEM.ru.md was rewritten on 30 December 2026 after the owner's ruling that research, not the school, is the centre: it now says that ASRP studies where new ideas and images come from, teaches people to notice and record them, and wants to secure them for the author. The stages named (school and dream-diary bot work; recording of rights and the exchange are planned) are kept. The old wording remains in archive/README_2026-12-30_pre-hub.ru.md."
   }
  ]
 }

@@ -1,12 +1,21 @@
 **English | [Русский](VALUATION.ru.md)**
 
-[← ASRP Ecosystem](../README.md)
-
-<div align="center">
+[ASRP ecosystem](../README.md) → [For partners and patrons](sections/PARTNERS_AND_PATRONS.md) → **Potential Valuation & Funding Forecast — v2**
 
 # Potential Valuation & Funding Forecast — v2
 
-</div>
+<!-- section-nav:start -->
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-valuation-mobile.en.svg"><img src="assets/sections/open-valuation.en.svg" width="100%" alt="A white model of a town on a table, with a ruler and a pencil. It is for measuring and counting; it is not the town itself."></picture>
+
+*A white model of a town on a table, with a ruler and a pencil. It is for measuring and counting; it is not the town itself.*
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/facts-valuation-mobile.en.svg"><img src="assets/sections/facts-valuation.en.svg" width="100%" alt="In short. A model: potential, not a price; 4 lenses: four different questions; Data: open, in files; Sources: listed at the end"></picture>
+
+**On this page:** [Headline — what the ecosystem may be worth](#headline--what-the-ecosystem-may-be-worth) · [Money engine — 8 contours of revenue generation](#money-engine--8-contours-of-revenue-generation) · [Scope, standard of value and how to read the ranges](#scope-standard-of-value-and-how-to-read-the-ranges) · [How this valuation was produced](#how-this-valuation-was-produced) · [Methodologies applied](#methodologies-applied) · [Subsystem valuation map](#subsystem-valuation-map) · [Measured repository-by-repository valuation](#measured-repository-by-repository-valuation) · [Web properties (asrp.tech, asrp.science, asrp.media, arcanum12th.education)](#web-properties-asrptech-asrpscience-asrpmedia-arcanum12theducation) · [Aggregate scenarios](#aggregate-scenarios) · [Potential annual revenue (model, not statements)](#potential-annual-revenue-model-not-statements) · [Funding participation forecast — tenders, DARPA, Tesla, foundations](#funding-participation-forecast--tenders-darpa-tesla-foundations) · [Consciousness Economy — Banchenko Market, Kapusta & banner affiliate model](#consciousness-economy--banchenko-market-kapusta--banner-affiliate-model) · [ASRP.shop store potential (year-1 scenarios)](#asrpshop-store-potential-year-1-scenarios) · [Tenders and contract pipeline](#tenders-and-contract-pipeline) · [Crowdfunding forecast (Inspira-X)](#crowdfunding-forecast-inspira-x) · [ASRP.science journal valuation (dedicated view)](#asrpscience-journal-valuation-dedicated-view) · [Validation uplift scenarios (hyperbolic medicine / medicine of time)](#validation-uplift-scenarios-hyperbolic-medicine--medicine-of-time) · [Value growth path (modelled uplift ladder)](#value-growth-path-modelled-uplift-ladder) · [Frontier options outside the range](#frontier-options-outside-the-range) · [Evidence status](#evidence-status) · [Mandatory caveats](#mandatory-caveats) · [Machine-readable data (for AI analysis)](#machine-readable-data-for-ai-analysis) · [Sources](#sources) · [Where next](#where-next)
+
+<!-- section-nav:end -->
 
 ## Headline — what the ecosystem may be worth
 
@@ -545,3 +554,32 @@ An agent recommendations sweep (per-repository findings) lives in
 
 Full evidence tables per statement: [Funding](FUNDING.md) · [Research and IP](RESEARCH_AND_IP.md) ·
 [Legal entities](LEGAL_ENTITIES.md).
+
+<!-- page-nav:start -->
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+## Where next
+
+You have seen how the potential is counted. Next: the technology underneath. **[Technology and AI →](sections/TECHNOLOGY_AND_AI.md)**
+
+<a href="sections/TECHNOLOGY_AND_AI.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/gate-tech-mobile.en.svg"><img src="assets/sections/gate-tech.en.svg" width="100%" alt="Technology and AI"></picture></a>
+
+**More behind this door**
+
+<a href="PARTNERSHIPS_AND_TERMS.md"><img src="assets/sections/mini-partnerships-and-terms.en.svg" width="148" alt="Partnership terms"></a> <a href="FUNDING.md"><img src="assets/sections/mini-funding.en.svg" width="148" alt="Funding and patrons"></a> <a href="TRACK_RECORD.md"><img src="assets/sections/mini-track-record.en.svg" width="148" alt="Track record"></a> <a href="OUTREACH.md"><img src="assets/sections/mini-outreach.en.svg" width="148" alt="Outside contacts"></a> <a href="TARGET_MARKETS.md"><img src="assets/sections/mini-target-markets.en.svg" width="148" alt="Target markets"></a> <a href="MARKET_ANALYSIS.md"><img src="assets/sections/mini-market-analysis.en.svg" width="148" alt="Analysis of 30 markets"></a> <a href="VALUATION_SUMMARY.md"><img src="assets/sections/mini-valuation-summary.en.svg" width="148" alt="Valuation in short"></a> <img src="assets/sections/here-valuation.en.svg" width="148" alt="Valuation model (you are here)">
+
+[Partnership terms](PARTNERSHIPS_AND_TERMS.md) · [Funding and patrons](FUNDING.md) · [Track record](TRACK_RECORD.md) · [Outside contacts](OUTREACH.md) · [Target markets](TARGET_MARKETS.md) · [Analysis of 30 markets](MARKET_ANALYSIS.md) · [Valuation in short](VALUATION_SUMMARY.md) · **Valuation model**
+
+**Back to the door:** [For partners and patrons](sections/PARTNERS_AND_PATRONS.md)
+
+**All ten doors:** [Company](sections/COMPANY.md) · [Research and patents](sections/RESEARCH.md) · [Media](sections/MEDIA_AND_JOURNAL.md) · [School](sections/SCHOOL.md) · [Consciousness economy](sections/GMS_AND_GFS.md) · [Art, devices, objects](sections/ART_AND_GOODS.md) · [How ASRP earns](sections/HOW_ASRP_EARNS.md) · [For partners and patrons](sections/PARTNERS_AND_PATRONS.md) · [Technology and AI](sections/TECHNOLOGY_AND_AI.md) · [Memory and hubs](sections/REPOSITORIES.md)
+
+[Main page](../README.md) · [All pages](README.md)
+
+---
+
+**Last updated:** 2026-12-30 · [↑ Back to top](#potential-valuation--funding-forecast--v2) · [EN](VALUATION.md) · [RU](VALUATION.ru.md)
+
+**Support:** if this work is valuable to you — [asrp.tech/en/patrons](https://asrp.tech/en/patrons)
+
+<!-- page-nav:end -->

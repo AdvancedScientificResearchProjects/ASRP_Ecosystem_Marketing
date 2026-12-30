@@ -2,20 +2,22 @@
 
 [Экосистема ASRP](../README.ru.md) → [Память и хабы](sections/REPOSITORIES.ru.md) → **Для сопровождающих**
 
+# Экосистема ASRP — Для сопровождающих
+
 <!-- section-nav:start -->
-В этом разделе: [Все открытые репозитории](WHERE_THINGS_ARE.ru.md) · [Интерактивный граф](../graph/README.ru.md) · [Цифры и их источники](MEMORY_FACTS.ru.md) · [Старые ссылки](OLD_README_LINKS.ru.md) · [Проверка репозиториев](RECOMMENDATIONS.ru.md) · **Для сопровождающих** · [Открытые знания для ИИ](KNOWLEDGE_LAYER.ru.md)
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-maintainers-mobile.ru.svg"><img src="assets/sections/open-maintainers.ru.svg" width="100%" alt="Открытый часовой механизм: шестерёнки обозначают тексты, программы и готовые страницы. Меняется текст или цифра — программы заново собирают страницы, где они стоят. Чтобы читать об ASRP, эта страница не нужна."></picture>
+
+*Открытый часовой механизм: шестерёнки обозначают тексты, программы и готовые страницы. Меняется текст или цифра — программы заново собирают страницы, где они стоят. Чтобы читать об ASRP, эта страница не нужна.*
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/facts-maintainers-mobile.ru.svg"><img src="assets/sections/facts-maintainers.ru.svg" width="100%" alt="Главное. Карта папок: что где лежит; Программы: собирают страницы; Проверки: ищут потери и ошибки"></picture>
+
+**На этой странице:** [Структура репозитория](#структура-репозитория) · [Как устроена главная страница](#как-устроена-главная-страница) · [Пересборка и проверка](#пересборка-и-проверка) · [Прежние значки](#прежние-значки) · [Куда дальше](#куда-дальше)
 
 <!-- section-nav:end -->
 
-<div align="center">
-
-# Экосистема ASRP — Для сопровождающих
-
-</div>
-
 > Как устроен репозиторий и как пересобрать его генерируемые части. Чтобы читать об ASRP, эта страница не нужна.
-
----
 
 ## Структура репозитория
 
@@ -112,14 +114,21 @@ ASRP_Ecosystem_Marketing/
 
 `README.md` и `README.ru.md` — короткая витрина. Длинный текст живёт на подробной странице, а витрина на него ссылается. Тест `tests/test_hub.py` не проходит, если главная вышла за рамки: размер, один большой рисунок (обложка) и одно место под рисунок экосистемы, никаких свёрнутых блоков, а двери, таблица для читателей и ключевые факты стоят в первых 15 000 знаков.
 
-| Часть | Данные → инструмент |
-|---|---|
-| Что продаёт ASRP (коротко и [полный список](WHAT_ASRP_SELLS.ru.md)), стадии, восемь контуров | `docs/​data/​hub.json`; стадии и цены берутся из `money_​wheel.json` и `product_​lines.json`<br>→ `tools/​build_​ecosystem.py` |
-| Репозитории; `llms.txt`; JSON-LD | `metadata.yaml`<br>→ `tools/​build_​ecosystem.py` |
-| Двери, таблица для читателей, [все страницы](README.ru.md), страницы разделов в `docs/​sections/`, путь к странице, меню раздела, «назад» и «дальше» | `docs/​data/​site_​map.json`<br>→ `tools/​build_​nav.py` |
-| Факты памяти | `docs/​data/​memory_​claims.json`<br>→ `tools/​check_​memory_​sync.py --write` |
-| Телефонные варианты, ширина и описания рисунков | файлы SVG<br>→ `tools/​mobile_​pictures.py` |
-| [Куда переехали старые разделы](OLD_README_LINKS.ru.md) | архивные главные страницы<br>→ `tools/​build_​legacy_​map.py` |
+<sub>Часть · Данные → инструмент</sub>
+
+<img align="left" width="64" src="assets/sections/in-cart-repos-92.svg" alt=""> **Что продаёт ASRP (коротко и [полный список](WHAT_ASRP_SELLS.ru.md)), стадии, восемь контуров**<br>`docs/​data/​hub.json`; стадии и цены берутся из `money_​wheel.json` и `product_​lines.json`<br>→ `tools/​build_​ecosystem.py`<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-shelf-repos.svg" alt=""> **Репозитории; `llms.txt`; JSON-LD**<br>`metadata.yaml`<br>→ `tools/​build_​ecosystem.py`<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-door-repos-92.svg" alt=""> **Двери, таблица для читателей, [все страницы](README.ru.md), страницы разделов в `docs/​sections/`, путь к странице, меню раздела, «назад» и «дальше»**<br>`docs/​data/​site_​map.json`<br>→ `tools/​build_​nav.py`<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-page-repos.svg" alt=""> **Рамка страниц за дверями: рисунок сверху, «Главное», «Куда дальше»**<br>`docs/​data/​doors.json`<br>→ `tools/​build_​doors.py`<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-check-repos.svg" alt=""> **Факты памяти**<br>`docs/​data/​memory_​claims.json`<br>→ `tools/​check_​memory_​sync.py --write`<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-eye-repos.svg" alt=""> **Телефонные варианты, ширина и описания рисунков**<br>файлы SVG<br>→ `tools/​mobile_​pictures.py`<br clear="left">
+
+<a href="OLD_README_LINKS.ru.md"><img align="left" width="64" src="assets/sections/in-out-repos.svg" alt=""></a> **[Куда переехали старые разделы](OLD_README_LINKS.ru.md)**<br>архивные главные страницы<br>→ `tools/​build_​legacy_​map.py`<br clear="left">
 
 Новой странице нужны обе языковые версии и одна запись в `docs/data/site_map.json`; затем запустите `tools/build_nav.py`. Новой позиции в продаже нужна одна запись в `sells` файла `docs/data/hub.json`; если её нет в любом из двух списков, тесты не проходят.
 
@@ -163,13 +172,29 @@ ASRP_Ecosystem_Marketing/
 ```
 
 <!-- page-nav:start -->
-<!-- generated by tools/build_nav.py from docs/data/site_map.json; do not edit by hand -->
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+## Куда дальше
+
+Вы увидели, как устроены эти страницы. А зачем ASRP открывает свои записи всем, рассказывает последняя страница за этой дверью. **[Открытые знания для ИИ →](KNOWLEDGE_LAYER.ru.md)**
+
+<a href="KNOWLEDGE_LAYER.ru.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/go-knowledge-layer-mobile.ru.svg"><img src="assets/sections/go-knowledge-layer.ru.svg" width="100%" alt="Открытые знания для ИИ"></picture></a>
+
+**Ещё за этой дверью**
+
+<a href="WHERE_THINGS_ARE.ru.md"><img src="assets/sections/mini-where-things-are.ru.svg" width="148" alt="Все открытые репозитории"></a> <a href="../graph/README.ru.md"><img src="assets/sections/mini-graph-readme.ru.svg" width="148" alt="Интерактивный граф"></a> <a href="MEMORY_FACTS.ru.md"><img src="assets/sections/mini-memory-facts.ru.svg" width="148" alt="Цифры и их источники"></a> <a href="OLD_README_LINKS.ru.md"><img src="assets/sections/mini-old-readme-links.ru.svg" width="148" alt="Старые ссылки"></a> <a href="RECOMMENDATIONS.ru.md"><img src="assets/sections/mini-recommendations.ru.svg" width="148" alt="Проверка репозиториев"></a> <img src="assets/sections/here-maintainers.ru.svg" width="148" alt="Для сопровождающих (вы здесь)"> <a href="KNOWLEDGE_LAYER.ru.md"><img src="assets/sections/mini-knowledge-layer.ru.svg" width="148" alt="Открытые знания для ИИ"></a>
+
+[Все открытые репозитории](WHERE_THINGS_ARE.ru.md) · [Интерактивный граф](../graph/README.ru.md) · [Цифры и их источники](MEMORY_FACTS.ru.md) · [Старые ссылки](OLD_README_LINKS.ru.md) · [Проверка репозиториев](RECOMMENDATIONS.ru.md) · **Для сопровождающих** · [Открытые знания для ИИ](KNOWLEDGE_LAYER.ru.md)
+
+**Вернуться к двери:** [Память и хабы](sections/REPOSITORIES.ru.md)
+
+<a href="sections/REPOSITORIES.ru.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/gate-repos-mobile.ru.svg"><img src="assets/sections/gate-repos.ru.svg" width="100%" alt="Память и хабы"></picture></a>
+
+**Все десять дверей:** [Компания](sections/COMPANY.ru.md) · [Исследования и патенты](sections/RESEARCH.ru.md) · [Медиа](sections/MEDIA_AND_JOURNAL.ru.md) · [Школа](sections/SCHOOL.ru.md) · [Экономика сознания](sections/GMS_AND_GFS.ru.md) · [Искусство, приборы, вещи](sections/ART_AND_GOODS.ru.md) · [Как мы зарабатываем](sections/HOW_ASRP_EARNS.ru.md) · [Партнёрам и меценатам](sections/PARTNERS_AND_PATRONS.ru.md) · [Технологии и ИИ](sections/TECHNOLOGY_AND_AI.ru.md) · [Память и хабы](sections/REPOSITORIES.ru.md)
+
+[Главная страница](../README.ru.md) · [Все страницы](README.ru.md)
 
 ---
-
-[← Проверка репозиториев агентами: рекомендации](RECOMMENDATIONS.ru.md) · [Память и хабы](sections/REPOSITORIES.ru.md) · [Слой знаний и GEO →](KNOWLEDGE_LAYER.ru.md)
-
-[↑ Главная](../README.ru.md) · [ASRP за пять минут](ASRP_IN_FIVE_MINUTES.ru.md) · [Все страницы](README.ru.md)
 
 **Последнее обновление:** 2026-12-30 · [↑ Наверх](#экосистема-asrp--для-сопровождающих) · [EN](MAINTAINERS.md) · [RU](MAINTAINERS.ru.md)
 

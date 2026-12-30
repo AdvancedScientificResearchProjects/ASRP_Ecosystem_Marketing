@@ -2,20 +2,22 @@
 
 [ASRP ecosystem](../README.md) → [Memory and hubs](sections/REPOSITORIES.md) → **For maintainers**
 
+# ASRP Ecosystem — For maintainers
+
 <!-- section-nav:start -->
-In this section: [Every public repository](WHERE_THINGS_ARE.md) · [Interactive graph](../graph/README.md) · [Figures and their sources](MEMORY_FACTS.md) · [Old links](OLD_README_LINKS.md) · [Repository review](RECOMMENDATIONS.md) · **For maintainers** · [Open knowledge for AI](KNOWLEDGE_LAYER.md)
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-maintainers-mobile.en.svg"><img src="assets/sections/open-maintainers.en.svg" width="100%" alt="An open clock: its wheels stand for texts, programs and finished pages. When a text or a figure changes, the programs put together again the pages that show it. You do not need this page to read about ASRP."></picture>
+
+*An open clock: its wheels stand for texts, programs and finished pages. When a text or a figure changes, the programs put together again the pages that show it. You do not need this page to read about ASRP.*
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/facts-maintainers-mobile.en.svg"><img src="assets/sections/facts-maintainers.en.svg" width="100%" alt="In short. Map of folders: what is where; Programs: put pages together; Checks: look for losses and errors"></picture>
+
+**On this page:** [Repository structure](#repository-structure) · [How the main page is made](#how-the-main-page-is-made) · [Rebuild and check](#rebuild-and-check) · [Retired badges](#retired-badges) · [Where next](#where-next)
 
 <!-- section-nav:end -->
 
-<div align="center">
-
-# ASRP Ecosystem — For maintainers
-
-</div>
-
 > How the repository is laid out and how its generated parts are rebuilt. Nothing here is needed to read about ASRP.
-
----
 
 ## Repository structure
 
@@ -112,14 +114,21 @@ ASRP_Ecosystem_Marketing/
 
 `README.md` and `README.ru.md` are a short hub. A longer text belongs on a detail page, and the hub links to it. The test `tests/test_hub.py` fails when a main page outgrows its limits: size, one large figure (the header) and one slot for the picture of the ecosystem, no folded blocks, and the doors, the readers' table and the key facts within the first 15,000 characters.
 
-| Part | Data → tool |
-|---|---|
-| What ASRP sells (short and [full list](WHAT_ASRP_SELLS.md)), stages, the eight contours | `docs/​data/​hub.json`; the stages and prices are read from `money_​wheel.json` and `product_​lines.json`<br>→ `tools/​build_​ecosystem.py` |
-| Repositories; `llms.txt`; JSON-LD | `metadata.yaml`<br>→ `tools/​build_​ecosystem.py` |
-| Doors, readers' table, [all pages](README.md), section pages in `docs/​sections/`, paths, section menus, previous and next | `docs/​data/​site_​map.json`<br>→ `tools/​build_​nav.py` |
-| Memory facts | `docs/​data/​memory_​claims.json`<br>→ `tools/​check_​memory_​sync.py --write` |
-| Phone variants, width and descriptions of figures | the SVG files<br>→ `tools/​mobile_​pictures.py` |
-| [Where the old sections went](OLD_README_LINKS.md) | the archived main pages<br>→ `tools/​build_​legacy_​map.py` |
+<sub>Part · Data → tool</sub>
+
+<img align="left" width="64" src="assets/sections/in-cart-repos-92.svg" alt=""> **What ASRP sells (short and [full list](WHAT_ASRP_SELLS.md)), stages, the eight contours**<br>`docs/​data/​hub.json`; the stages and prices are read from `money_​wheel.json` and `product_​lines.json`<br>→ `tools/​build_​ecosystem.py`<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-shelf-repos.svg" alt=""> **Repositories; `llms.txt`; JSON-LD**<br>`metadata.yaml`<br>→ `tools/​build_​ecosystem.py`<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-door-repos-92.svg" alt=""> **Doors, readers' table, [all pages](README.md), section pages in `docs/​sections/`, paths, section menus, previous and next**<br>`docs/​data/​site_​map.json`<br>→ `tools/​build_​nav.py`<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-page-repos-92.svg" alt=""> **The frame of the pages behind the doors: the opening picture, "In short", "Where next"**<br>`docs/​data/​doors.json`<br>→ `tools/​build_​doors.py`<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-check-repos.svg" alt=""> **Memory facts**<br>`docs/​data/​memory_​claims.json`<br>→ `tools/​check_​memory_​sync.py --write`<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-eye-repos.svg" alt=""> **Phone variants, width and descriptions of figures**<br>the SVG files<br>→ `tools/​mobile_​pictures.py`<br clear="left">
+
+<a href="OLD_README_LINKS.md"><img align="left" width="64" src="assets/sections/in-out-repos.svg" alt=""></a> **[Where the old sections went](OLD_README_LINKS.md)**<br>the archived main pages<br>→ `tools/​build_​legacy_​map.py`<br clear="left">
 
 A new page needs both language versions and one entry in `docs/data/site_map.json`; then run `tools/build_nav.py`. A new thing on sale needs one entry under `sells` in `docs/data/hub.json`; the tests fail when it is missing from either list.
 
@@ -163,13 +172,29 @@ The second stood there from 2026-12-21 to 2026-12-30; the main page now says the
 ```
 
 <!-- page-nav:start -->
-<!-- generated by tools/build_nav.py from docs/data/site_map.json; do not edit by hand -->
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+## Where next
+
+You have seen how these pages are made. The last page behind this door explains why ASRP opens its records to everyone. **[Open knowledge for AI →](KNOWLEDGE_LAYER.md)**
+
+<a href="KNOWLEDGE_LAYER.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/go-knowledge-layer-mobile.en.svg"><img src="assets/sections/go-knowledge-layer.en.svg" width="100%" alt="Open knowledge for AI"></picture></a>
+
+**More behind this door**
+
+<a href="WHERE_THINGS_ARE.md"><img src="assets/sections/mini-where-things-are.en.svg" width="148" alt="Every public repository"></a> <a href="../graph/README.md"><img src="assets/sections/mini-graph-readme.en.svg" width="148" alt="Interactive graph"></a> <a href="MEMORY_FACTS.md"><img src="assets/sections/mini-memory-facts.en.svg" width="148" alt="Figures and their sources"></a> <a href="OLD_README_LINKS.md"><img src="assets/sections/mini-old-readme-links.en.svg" width="148" alt="Old links"></a> <a href="RECOMMENDATIONS.md"><img src="assets/sections/mini-recommendations.en.svg" width="148" alt="Repository review"></a> <img src="assets/sections/here-maintainers.en.svg" width="148" alt="For maintainers (you are here)"> <a href="KNOWLEDGE_LAYER.md"><img src="assets/sections/mini-knowledge-layer.en.svg" width="148" alt="Open knowledge for AI"></a>
+
+[Every public repository](WHERE_THINGS_ARE.md) · [Interactive graph](../graph/README.md) · [Figures and their sources](MEMORY_FACTS.md) · [Old links](OLD_README_LINKS.md) · [Repository review](RECOMMENDATIONS.md) · **For maintainers** · [Open knowledge for AI](KNOWLEDGE_LAYER.md)
+
+**Back to the door:** [Memory and hubs](sections/REPOSITORIES.md)
+
+<a href="sections/REPOSITORIES.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/gate-repos-mobile.en.svg"><img src="assets/sections/gate-repos.en.svg" width="100%" alt="Memory and hubs"></picture></a>
+
+**All ten doors:** [Company](sections/COMPANY.md) · [Research and patents](sections/RESEARCH.md) · [Media](sections/MEDIA_AND_JOURNAL.md) · [School](sections/SCHOOL.md) · [Consciousness economy](sections/GMS_AND_GFS.md) · [Art, devices, objects](sections/ART_AND_GOODS.md) · [How ASRP earns](sections/HOW_ASRP_EARNS.md) · [For partners and patrons](sections/PARTNERS_AND_PATRONS.md) · [Technology and AI](sections/TECHNOLOGY_AND_AI.md) · [Memory and hubs](sections/REPOSITORIES.md)
+
+[Main page](../README.md) · [All pages](README.md)
 
 ---
-
-[← Agents sweep: repository recommendations](RECOMMENDATIONS.md) · [Memory and hubs](sections/REPOSITORIES.md) · [The knowledge layer and GEO →](KNOWLEDGE_LAYER.md)
-
-[↑ Main page](../README.md) · [ASRP in five minutes](ASRP_IN_FIVE_MINUTES.md) · [All pages](README.md)
 
 **Last updated:** 2026-12-30 · [↑ Back to top](#asrp-ecosystem--for-maintainers) · [EN](MAINTAINERS.md) · [RU](MAINTAINERS.ru.md)
 

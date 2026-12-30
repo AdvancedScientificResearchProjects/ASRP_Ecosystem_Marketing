@@ -17,6 +17,54 @@
 
 > Статусы и цифры на этой странице приведены на 2 квартал 2026, если не указана другая дата, и даны со слов проекта; независимо они не перепроверялись. Строки с датой 29 декабря 2026 обновлены в этот день; строки без даты по-прежнему описывают 2 квартал 2026.
 
+## Все проекты: где они сейчас и что дальше
+
+У каждого проекта указаны стадия на 30 декабря 2026 года и следующий шаг. Следующие шаги — планы.
+
+<picture><source media="(max-width: 600px)" srcset="assets/links/launches-2027-mobile.ru.svg"><img src="assets/links/launches-2027.ru.svg" width="100%" alt="Запуски 2027 года по плану: кристалл DAAT 12 января, принты ASRP.art 2 марта, Inspira-X 13 апреля, карты Таро в июне, набор электроники в сентябре"></picture>
+
+### Исследования
+
+- **[Исследование UAP](PRODUCT_UAP_STUDY.ru.md)** <img src="assets/sections/stage-0.ru.svg" height="24" align="absmiddle" alt="работает"><br>*Дальше:* повторить сессию в более строгих условиях, исследовать объект в лаборатории, выпустить статью.
+- **[Гиперболическое поле (FBHFS)](PRODUCT_FBHFS.ru.md)** <img src="assets/sections/stage-6.ru.svg" height="24" align="absmiddle" alt="план"><br>*Дальше:* опыт, в котором настоящее устройство сравнивают с пустышкой.
+- **[Биофотонная система](PRODUCT_BIOPHOTONIC.ru.md)** <img src="assets/sections/stage-6.ru.svg" height="24" align="absmiddle" alt="план"><br>*Дальше:* первое измерение света в тёмной комнате.
+
+### Школа и медиа
+
+- **[Школа Arcanum12th](SCHOOL.ru.md)** <img src="assets/sections/stage-0.ru.svg" height="24" align="absmiddle" alt="работает"><br>*Дальше:* новые версии курсов и запуск курса об UAP.
+- **[ASRP.science](PRODUCT_JOURNAL.ru.md)** <img src="assets/sections/stage-0.ru.svg" height="24" align="absmiddle" alt="работает"><br>*Дальше:* рецензии сторонних учёных и новые авторы.
+- **[ASRP.media](PRODUCT_MEDIA.ru.md)** <img src="assets/sections/stage-0.ru.svg" height="24" align="absmiddle" alt="работает"><br>*Дальше:* пересказать простым языком статьи журнала.
+
+### Приборы, команды и природа
+
+- **[Inspira-X](PRODUCT_INSPIRA_X.ru.md)** <img src="assets/sections/stage-5.ru.svg" height="24" align="absmiddle" alt="в разработке"><br>*Дальше:* доделать устройство, назначить цену, запустить кампанию 13 апреля 2027 года.
+- **[EcoMonitor](PRODUCT_ECOMONITOR.ru.md)** <img src="assets/sections/stage-5.ru.svg" height="24" align="absmiddle" alt="в разработке"><br>*Дальше:* закончить новую версию и открыть карту с настоящими данными.
+- **[ASRP.drift](PRODUCT_DRIFT.ru.md)** <img src="assets/sections/stage-6.ru.svg" height="24" align="absmiddle" alt="план"><br>*Дальше:* описать первую версию и подключить один датчик.
+
+### Экономика сознания
+
+- **[GFS](PRODUCT_GFS.ru.md)** <img src="assets/sections/stage-5.ru.svg" height="24" align="absmiddle" alt="в разработке"><br>*Дальше:* оплата подписки и регулярный прогноз для клиента.
+- **[«Капуста»](PRODUCT_KAPUSTA.ru.md)** <img src="assets/sections/stage-1.ru.svg" height="24" align="absmiddle" alt="построено"><br>*Дальше:* оплата подписок балансом и правило награды.
+- **[Global Mental System](PRODUCT_GMS.ru.md)** <img src="assets/sections/stage-6.ru.svg" height="24" align="absmiddle" alt="план"><br>*Дальше:* первая версия базы с категориями и номерами записей.
+- **[ASRP.exchange](PRODUCT_EXCHANGE.ru.md)** <img src="assets/sections/stage-6.ru.svg" height="24" align="absmiddle" alt="план"><br>*Дальше:* описать, как записывают и продают один объект, назначить комиссию.
+
+### Искусство и вещи
+
+- **[ASRP.art](PRODUCT_ART.ru.md)** <img src="assets/sections/stage-1.ru.svg" height="24" align="absmiddle" alt="построено"><br>*Дальше:* новые работы, правила для экспертов; принты намечены на 2 марта 2027 года.
+- **[Кристалл DAAT](PRODUCT_DAAT_CRYSTAL.ru.md)** <img src="assets/sections/stage-5.ru.svg" height="24" align="absmiddle" alt="в разработке"><br>*Дальше:* отгрузить заказанные кристаллы и запустить кампанию 12 января 2027 года.
+- **[Магазин и другие товары](GOODS_AND_CROWDFUNDING.ru.md)** <img src="assets/sections/stage-5.ru.svg" height="24" align="absmiddle" alt="в разработке"><br>*Дальше:* карты Таро в июне и набор электроники в сентябре 2027 года.
+- **[ASRP.dance](PRODUCT_DANCE.ru.md)** <img src="assets/sections/stage-6.ru.svg" height="24" align="absmiddle" alt="план"><br>*Дальше:* записать одно движение как протокол и проверить его в исследовании.
+- **[ASRP.fashion](PRODUCT_FASHION.ru.md)** <img src="assets/sections/stage-6.ru.svg" height="24" align="absmiddle" alt="план"><br>*Дальше:* вырастить первый образец ткани.
+- **[Body Food System](PRODUCT_BODY_FOOD.ru.md)** <img src="assets/sections/stage-6.ru.svg" height="24" align="absmiddle" alt="план"><br>*Дальше:* описать первый продукт и показать метод специалисту по питанию.
+
+### Общая основа
+
+- **[asrp.tech](TECH_BACKBONE.ru.md)** <img src="assets/sections/stage-0.ru.svg" height="24" align="absmiddle" alt="работает"><br>*Дальше:* подключить к общей оплате магазин и GFS.
+- **[AION](AION_AND_AGENTS.ru.md)** <img src="assets/sections/stage-5.ru.svg" height="24" align="absmiddle" alt="в разработке"><br>*Дальше:* построить полный цикл проектирования, который пока описан.
+- **[Разработка на заказ](CONTRACT_ENGINEERING.ru.md)** <img src="assets/sections/stage-0.ru.svg" height="24" align="absmiddle" alt="работает"><br>*Дальше:* часть дохода направлять на исследования (план).
+
+Ниже — план 2 квартала 2026 года в том виде, в каком его составили.
+
 ## Продуктовая и R&D дорожная карта
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/strip-roadmap-mobile.ru.svg"><img src="assets/sections/strip-roadmap.ru.svg" width="100%" alt="Пять этапов плана 2 квартала 2026: 0–3 месяца, проверка эффекта; 3–9 месяцев, цель: выручка; 6–18 месяцев, питание, MVP; 12–24 месяца, нейросистемы; 2+ года, фарма, клиника"></picture>

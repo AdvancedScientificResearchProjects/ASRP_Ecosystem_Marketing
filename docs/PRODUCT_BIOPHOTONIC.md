@@ -47,7 +47,7 @@ The faint light itself is well documented. In 2009 researchers in Japan imaged i
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/strip-product-biophotonic-mobile.en.svg"><img src="assets/sections/strip-product-biophotonic.en.svg" width="100%" alt="How a first test could run: A dark room, no other light; A counter, counts photons; An EEG, at the same moment; Comparison, with an artificial eye"></picture>
 
-A dark room, a photon counter and an EEG recording at the same moment, compared with a closed shutter and an artificial eye. If the pattern disappears with the real eye covered, there is something to study. If it stays, the instrument is seeing itself. This is our proposal for a first step, not a scheduled experiment.
+A dark room, a photon counter and an EEG recording at the same moment. For comparison, a closed shutter and an artificial eye are needed. If the rhythm stays even with the shutter closed, its source is not the eye. If it disappears, blinks, eye movements and reflections still have to be ruled out. In both cases it is too early to attribute the rhythm to the brain: this is only the first step. This is our proposal for a first step, not a scheduled experiment.
 
 ## How it will earn
 

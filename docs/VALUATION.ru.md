@@ -1,12 +1,21 @@
-**Русский | [English](VALUATION.md)**
+**[English](VALUATION.md) | Русский**
 
-[← Экосистема ASRP](../README.ru.md)
-
-<div align="center">
+[Экосистема ASRP](../README.ru.md) → [Партнёрам и меценатам](sections/PARTNERS_AND_PATRONS.ru.md) → **Потенциальная капитализация и прогноз сбора средств — v2**
 
 # Потенциальная капитализация и прогноз сбора средств — v2
 
-</div>
+<!-- section-nav:start -->
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-valuation-mobile.ru.svg"><img src="assets/sections/open-valuation.ru.svg" width="100%" alt="Белый макет города на столе, рядом линейка и карандаш. По нему примеряют и считают, но это ещё не сам город."></picture>
+
+*Белый макет города на столе, рядом линейка и карандаш. По нему примеряют и считают, но это ещё не сам город.*
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/facts-valuation-mobile.ru.svg"><img src="assets/sections/facts-valuation.ru.svg" width="100%" alt="Главное. Модель: потенциал, не цена; 4 линзы: четыре разных вопроса; Данные: открыты в файлах; Источники: названы в конце"></picture>
+
+**На этой странице:** [Главное — сколько может стоить экосистема](#главное--сколько-может-стоить-экосистема) · [Генератор денег — 8 контуров генерации выручки](#генератор-денег--8-контуров-генерации-выручки) · [Объём, стандарт стоимости и как читать диапазоны](#объём-стандарт-стоимости-и-как-читать-диапазоны) · [Как подготовлена оценка](#как-подготовлена-оценка) · [Применённые методики](#применённые-методики) · [Карта оценки подсистем](#карта-оценки-подсистем) · [Измеренная оценка по репозиториям](#измеренная-оценка-по-репозиториям) · [Веб-имущество (asrp.tech, asrp.science, asrp.media, arcanum12th.education)](#веб-имущество-asrptech-asrpscience-asrpmedia-arcanum12theducation) · [Сводные сценарии](#сводные-сценарии) · [Потенциальная годовая выручка (модель, а не утверждения)](#потенциальная-годовая-выручка-модель-а-не-утверждения) · [Прогноз участия в финансировании — тендеры, DARPA, Tesla, фонды](#прогноз-участия-в-финансировании--тендеры-darpa-tesla-фонды) · [Экономика сознания — Рынок Банченко, Капуста и баннерно-партнёрская модель](#экономика-сознания--рынок-банченко-капуста-и-баннерно-партнёрская-модель) · [Потенциал магазина ASRP.shop (сценарии года 1)](#потенциал-магазина-asrpshop-сценарии-года-1) · [Тендеры и контрактный конвейер](#тендеры-и-контрактный-конвейер) · [Прогноз краудфандинга (Inspira-X)](#прогноз-краудфандинга-inspira-x) · [Оценка журнала ASRP.science (отдельный взгляд)](#оценка-журнала-asrpscience-отдельный-взгляд) · [Сценарии подтверждения (гиперболическая медицина / медицина времени)](#сценарии-подтверждения-гиперболическая-медицина--медицина-времени) · [Лестница роста стоимости (модельные шаги)](#лестница-роста-стоимости-модельные-шаги) · [Пограничные опционы вне диапазона](#пограничные-опционы-вне-диапазона) · [Статус доказательств](#статус-доказательств) · [Обязательные оговорки](#обязательные-оговорки) · [Машиночитаемые данные (для анализа ИИ)](#машиночитаемые-данные-для-анализа-ии) · [Источники](#источники) · [Куда дальше](#куда-дальше)
+
+<!-- section-nav:end -->
 
 ## Главное — сколько может стоить экосистема
 
@@ -550,3 +559,32 @@ Crystal, шоколад, будущие продукты). Это самоуси
 
 Полные таблицы доказательств: [Финансирование](FUNDING.ru.md) · [Исследования и ИС](RESEARCH_AND_IP.ru.md) ·
 [Юрлица](LEGAL_ENTITIES.ru.md).
+
+<!-- page-nav:start -->
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+## Куда дальше
+
+Вы увидели, как считают потенциал. Дальше: на какой технике всё это держится. **[Технологии и ИИ →](sections/TECHNOLOGY_AND_AI.ru.md)**
+
+<a href="sections/TECHNOLOGY_AND_AI.ru.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/gate-tech-mobile.ru.svg"><img src="assets/sections/gate-tech.ru.svg" width="100%" alt="Технологии и ИИ"></picture></a>
+
+**Ещё за этой дверью**
+
+<a href="PARTNERSHIPS_AND_TERMS.ru.md"><img src="assets/sections/mini-partnerships-and-terms.ru.svg" width="148" alt="Условия партнёрства"></a> <a href="FUNDING.ru.md"><img src="assets/sections/mini-funding.ru.svg" width="148" alt="Финансирование и меценаты"></a> <a href="TRACK_RECORD.ru.md"><img src="assets/sections/mini-track-record.ru.svg" width="148" alt="Примеры работ"></a> <a href="OUTREACH.ru.md"><img src="assets/sections/mini-outreach.ru.svg" width="148" alt="Внешние контакты"></a> <a href="TARGET_MARKETS.ru.md"><img src="assets/sections/mini-target-markets.ru.svg" width="148" alt="Целевые рынки"></a> <a href="MARKET_ANALYSIS.ru.md"><img src="assets/sections/mini-market-analysis.ru.svg" width="148" alt="Анализ по 30 рынкам"></a> <a href="VALUATION_SUMMARY.ru.md"><img src="assets/sections/mini-valuation-summary.ru.svg" width="148" alt="Оценка коротко"></a> <img src="assets/sections/here-valuation.ru.svg" width="148" alt="Модель оценки (вы здесь)">
+
+[Условия партнёрства](PARTNERSHIPS_AND_TERMS.ru.md) · [Финансирование и меценаты](FUNDING.ru.md) · [Примеры работ](TRACK_RECORD.ru.md) · [Внешние контакты](OUTREACH.ru.md) · [Целевые рынки](TARGET_MARKETS.ru.md) · [Анализ по 30 рынкам](MARKET_ANALYSIS.ru.md) · [Оценка коротко](VALUATION_SUMMARY.ru.md) · **Модель оценки**
+
+**Вернуться к двери:** [Партнёрам и меценатам](sections/PARTNERS_AND_PATRONS.ru.md)
+
+**Все десять дверей:** [Компания](sections/COMPANY.ru.md) · [Исследования и патенты](sections/RESEARCH.ru.md) · [Медиа](sections/MEDIA_AND_JOURNAL.ru.md) · [Школа](sections/SCHOOL.ru.md) · [Экономика сознания](sections/GMS_AND_GFS.ru.md) · [Искусство, приборы, вещи](sections/ART_AND_GOODS.ru.md) · [Как мы зарабатываем](sections/HOW_ASRP_EARNS.ru.md) · [Партнёрам и меценатам](sections/PARTNERS_AND_PATRONS.ru.md) · [Технологии и ИИ](sections/TECHNOLOGY_AND_AI.ru.md) · [Память и хабы](sections/REPOSITORIES.ru.md)
+
+[Главная страница](../README.ru.md) · [Все страницы](README.ru.md)
+
+---
+
+**Последнее обновление:** 2026-12-30 · [↑ Наверх](#потенциальная-капитализация-и-прогноз-сбора-средств--v2) · [EN](VALUATION.md) · [RU](VALUATION.ru.md)
+
+**Поддержать:** если эта работа для вас ценна — [asrp.tech/ru/patrons](https://asrp.tech/ru/patrons)
+
+<!-- page-nav:end -->

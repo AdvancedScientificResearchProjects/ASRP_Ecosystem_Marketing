@@ -1,21 +1,21 @@
 **English | [Русский](PATHS_TO_MONEY_RESEARCH.ru.md)**
 
-[ASRP ecosystem](../README.md) → [How ASRP earns](sections/HOW_ASRP_EARNS.md) → **Paths to money: research**
-
-<!-- section-nav:start -->
-In this section: [Ways to earn](MONEY_WHEEL.md) · [Eight contours](PRODUCT_LINES.md) · [What already works together](CHAINS.md) · [Money from products](PATHS_TO_MONEY_PRODUCTS.md) · **Money from research** · [Founder's specification](MONEY_ENGINE_TZ.md)
-
-<!-- section-nav:end -->
-
-<div align="center">
+[ASRP ecosystem](../README.md) → [How ASRP earns](sections/HOW_ASRP_EARNS.md) → **Paths to Money: Research Tracks**
 
 # ASRP Ecosystem — Paths to Money: Research Tracks
 
-</div>
+<!-- section-nav:start -->
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-paths-to-money-research-mobile.en.svg"><img src="assets/sections/open-paths-to-money-research.en.svg" width="100%" alt="A laboratory station with four tracks leading out of it: UAP, blood plasma, agriculture and forecasts. The carriage has only just set off."></picture>
+
+*A laboratory station with four tracks leading out of it: UAP, blood plasma, agriculture and forecasts. The carriage has only just set off.*
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/facts-paths-to-money-research-mobile.en.svg"><img src="assets/sections/facts-paths-to-money-research.en.svg" width="100%" alt="In short. UAP: an open repository (running); Blood plasma: an open repository (running); Plants: an open repository (running); GFS forecasts: in the making (in development)"></picture>
+
+<!-- section-nav:end -->
 
 > Statuses and figures on this page are as of 2026-Q2 unless a date is given, and are stated by the project; they have not been independently re-verified. Lines dated 29 December 2026 were updated on that day; undated lines still describe Q2 2026.
-
----
 
 ## Paths to Money
 
@@ -39,13 +39,17 @@ Five-step target funnel; no contract or grant so far (2026-Q2). 1 Open reverse-e
 
 </details>
 
-- **Client (targets, no engagement agreed):** DoD primes — target organisations: **Boeing** (reverse-engineering patents and DoD reverse-engineering spend under congressional scrutiny), **a Stanford University laboratory** (Gulf War Syndrome research; one LinkedIn contact, no response recorded), **DoE / Los Alamos National Laboratory** (UAP-adjacent reverse-engineering side that funded IBM-supercomputer simulations), plus DARPA-class R&D funds and VA (Gulf War Syndrome programs).
+<img align="left" width="64" src="assets/sections/in-person-earn-164.svg" alt=""> **Client (targets, no engagement agreed):**<br>DoD primes — target organisations: **Boeing** (reverse-engineering patents and DoD reverse-engineering spend under congressional scrutiny), **a Stanford University laboratory** (Gulf War Syndrome research; one LinkedIn contact, no response recorded), **DoE / Los Alamos National Laboratory** (UAP-adjacent reverse-engineering side that funded IBM-supercomputer simulations), plus DARPA-class R&D funds and VA (Gulf War Syndrome programs).<br clear="left">
 
   > ⚠️ The English and Russian versions of this passage differ in the source.
-- **Offer:** Reverse-engineering research in **open public repositories** ([UAP study](PRODUCT_UAP_STUDY.md) + Hyperbolic Field Blood Plasma); <!-- claim:s-pmr-uap-descriptive -->the UAP study is descriptive and generates hypotheses, it does not validate a capability<!-- /claim:s-pmr-uap-descriptive --> → subcontracts on engineered-object research.
-- **Public material:** `UAP_Reverse_Engineering_Study` repo (descriptive, not a validation), <!-- claim:s-pmr-uap-ecp-session -->Hyperbolic Field Blood Plasma study (exploratory pilot), ECP-2026-04-04 session (descriptive)<!-- /claim:s-pmr-uap-ecp-session -->. <!-- claim:s-pmr-doe-read-repo -->The project states that within hours of publication it saw access to the UAP repository from a U.S. federal IP range, which it attributes to the Department of Energy<!-- /claim:s-pmr-doe-read-repo -->; this is an inference, and DoE has not confirmed it.
-- **Channel:** LinkedIn + direct intros + scientific publications + public repositories timed to industry hype windows.
-- **Scale context (illustrative, per founder):** Boeing-class DoD reverse-engineering spend is tracked to **~$40 M / year** on single technology lines (per congressional disclosure patterns); a first-tier subcontractor in the same flow can realistically target **~$2 M / year** on entry-level R&D subcontracts. Figures are order-of-magnitude indicators, not committed amounts.
+
+<img align="left" width="64" src="assets/sections/in-box-earn-116.svg" alt=""> **Offer:**<br>Reverse-engineering research in **open public repositories** ([UAP study](PRODUCT_UAP_STUDY.md) + Hyperbolic Field Blood Plasma); <!-- claim:s-pmr-uap-descriptive -->the UAP study is descriptive and generates hypotheses, it does not validate a capability<!-- /claim:s-pmr-uap-descriptive --> → subcontracts on engineered-object research.<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-shelf-earn-164.svg" alt=""> **Public material:**<br>`UAP_Reverse_Engineering_Study` repo (descriptive, not a validation), <!-- claim:s-pmr-uap-ecp-session -->Hyperbolic Field Blood Plasma study (exploratory pilot), ECP-2026-04-04 session (descriptive)<!-- /claim:s-pmr-uap-ecp-session -->. <!-- claim:s-pmr-doe-read-repo -->The project states that within hours of publication it saw access to the UAP repository from a U.S. federal IP range, which it attributes to the Department of Energy<!-- /claim:s-pmr-doe-read-repo -->; this is an inference, and DoE has not confirmed it.<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-globe-earn.svg" alt=""> **Channel:**<br>LinkedIn + direct intros + scientific publications + public repositories timed to industry hype windows.<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-chart-earn-140.svg" alt=""> **Scale context (illustrative, per founder):**<br>Boeing-class DoD reverse-engineering spend is tracked to **~$40 M / year** on single technology lines (per congressional disclosure patterns); a first-tier subcontractor in the same flow can realistically target **~$2 M / year** on entry-level R&D subcontracts. Figures are order-of-magnitude indicators, not committed amounts.<br clear="left">
 
 ### Blood Plasma / Hyperbolic Biomed → Medical Centers
 
@@ -59,10 +63,13 @@ Three steps in a row, then three possible outcomes. 1 Blood plasma study, explor
 
 </details>
 
-- **Client:** Biocomputing companies (**Cortical Labs — talks, no agreement; owner-reported, 2026-Q2: the company is reviewing the study** · contact, not a partnership), top-tier medical centers, pharma.<br>*29 December 2026:* the state of the talks has not been updated since Q2 2026.
-- **Offer:** <!-- claim:s-pmr-plasma-coagulation-protocols -->Hyperbolic-field modulation protocols for coagulation and regeneration research (acceleration / deceleration kinetics tracks)<!-- /claim:s-pmr-plasma-coagulation-protocols -->, plus bio-signal layer for neural compute platforms.
-- **Public material:** `Hyperbolic_Field_BloodPlasma_Study` — exploratory pilot; by the project's account V. Ovseannicova repeated the protocol after extended training and failed first attempts (no separate repeat run is documented, no effect is confirmed); raw data → analysed by K. Zmiienko; <!-- claim:s-pmr-plasma-repo-published -->unified public repository published on GitHub<!-- /claim:s-pmr-plasma-repo-published -->.
-- **Channel — canonical ASRP engagement playbook (Cortical Labs template):** (1) internal capability built (Valeria trained on the protocol) → (2) reproduction attempts (initial failures; by the project's account the protocol was later repeated after extended training; the study repository documents no separate repeat run, and no effect is confirmed) → (3) raw data → analysis by team → (4) public GitHub repository published → (5) direct outreach to target (Cortical Labs) — **no response** initially → (6) wait for target's own hype-window (Cortical Labs' DishBrain neuron-silicon game announcement) → (7) **post repository as LinkedIn content during the hype peak** → (8) target engages → talks (no agreement, Q2 2026). This same algorithm is used for every defense / biotech engagement track — see [Engagement funnel diagram](OUTREACH.md).
+<img align="left" width="64" src="assets/sections/in-person-earn-140.svg" alt=""> **Client:**<br>Biocomputing companies (**Cortical Labs — talks, no agreement; owner-reported, 2026-Q2: the company is reviewing the study** · contact, not a partnership), top-tier medical centers, pharma.<br>*29 December 2026:* the state of the talks has not been updated since Q2 2026.<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-box-earn-92.svg" alt=""> **Offer:**<br><!-- claim:s-pmr-plasma-coagulation-protocols -->Hyperbolic-field modulation protocols for coagulation and regeneration research (acceleration / deceleration kinetics tracks)<!-- /claim:s-pmr-plasma-coagulation-protocols -->, plus bio-signal layer for neural compute platforms.<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-shelf-earn-140.svg" alt=""> **Public material:**<br>`Hyperbolic_Field_BloodPlasma_Study` — exploratory pilot; by the project's account V. Ovseannicova repeated the protocol after extended training and failed first attempts (no separate repeat run is documented, no effect is confirmed); raw data → analysed by K. Zmiienko; <!-- claim:s-pmr-plasma-repo-published -->unified public repository published on GitHub<!-- /claim:s-pmr-plasma-repo-published -->.<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-globe-earn-212.svg" alt=""> **Channel — canonical ASRP engagement playbook (Cortical Labs template):**<br>(1) internal capability built (Valeria trained on the protocol) → (2) reproduction attempts (initial failures; by the project's account the protocol was later repeated after extended training; the study repository documents no separate repeat run, and no effect is confirmed) → (3) raw data → analysis by team → (4) public GitHub repository published → (5) direct outreach to target (Cortical Labs) — **no response** initially → (6) wait for target's own hype-window (Cortical Labs' DishBrain neuron-silicon game announcement) → (7) **post repository as LinkedIn content during the hype peak** → (8) target engages → talks (no agreement, Q2 2026). This same algorithm is used for every defense / biotech engagement track — see [Engagement funnel diagram](OUTREACH.md).<br clear="left">
 
 #### Primary pathogenic-factor hypothesis — temporal desynchronization
 
@@ -72,11 +79,13 @@ Three steps in a row, then three possible outcomes. 1 Blood plasma study, explor
 
 **Temporal-regime notation (ASRP → external):**
 
-| Sample | Temporal regime · internal taxonomy |
-|---|---|
-| `T₀` | Control — baseline temporal flow<br>*Internal taxonomy:* — |
-| `T₊` | Accelerated kinetics (Δt > 0)<br>*Internal taxonomy:* **Channel 19** (acceleration) |
-| `T₋` | Decelerated kinetics (Δt < 0)<br>*Internal taxonomy:* **Channel 21** (deceleration) |
+<sub>Sample · Temporal regime · internal taxonomy</sub>
+
+<img align="left" width="64" src="assets/sections/in-clock-earn.svg" alt=""> **`T₀`**<br>Control — baseline temporal flow<br>*Internal taxonomy:* —<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-wave-earn.svg" alt=""> **`T₊`**<br>Accelerated kinetics (Δt > 0)<br>*Internal taxonomy:* **Channel 19** (acceleration)<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-wheel-earn.svg" alt=""> **`T₋`**<br>Decelerated kinetics (Δt < 0)<br>*Internal taxonomy:* **Channel 21** (deceleration)<br clear="left">
 
 The channel numbers (17, 19, 21 and the others) are taken from the Tarot arcana: a number is a name, not a frequency and not a measured value.
 
@@ -98,11 +107,15 @@ Six-step target funnel in two rows (2026-Q2). 1 Agricultural trial: public study
 
 </details>
 
-- **Client:** UA/MD post-conflict soil-restoration grants, agri-holdings, food-security funds.
-- **Offer:** <!-- claim:s-pmr-agri-trial-no-results-yet -->A trial of whether hyperbolic-field treatment affects germination and yield (no quantitative results yet).<!-- /claim:s-pmr-agri-trial-no-results-yet -->
-- **Proof:** `Hyperbolic_Field_Agricultural_Study` (<!-- claim:s-pmr-agri-trial-designed -->trial designed; pilot photo reports are preliminary and do not prove an effect<!-- /claim:s-pmr-agri-trial-designed -->).
-- **Channel:** Grant proposals → pilot with agri-holding → royalty model.
-- **Scale example (projected, not based on study data):** +10% soy yield on a 1 M-person food base = projected extra supply for ~100 k people (city-district scale).
+<img align="left" width="64" src="assets/sections/in-person-earn.svg" alt=""> **Client:**<br>UA/MD post-conflict soil-restoration grants, agri-holdings, food-security funds.<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-box-earn.svg" alt=""> **Offer:**<br><!-- claim:s-pmr-agri-trial-no-results-yet -->A trial of whether hyperbolic-field treatment affects germination and yield (no quantitative results yet).<!-- /claim:s-pmr-agri-trial-no-results-yet --><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-shelf-earn.svg" alt=""> **Proof:**<br>`Hyperbolic_Field_Agricultural_Study` (<!-- claim:s-pmr-agri-trial-designed -->trial designed; pilot photo reports are preliminary and do not prove an effect<!-- /claim:s-pmr-agri-trial-designed -->).<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-globe-earn.svg" alt=""> **Channel:**<br>Grant proposals → pilot with agri-holding → royalty model.<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-chart-earn.svg" alt=""> **Scale example (projected, not based on study data):**<br>+10% soy yield on a 1 M-person food base = projected extra supply for ~100 k people (city-district scale).<br clear="left">
 
 ### GFS — Global Forecasting System → Forecast Sales
 
@@ -118,48 +131,88 @@ Main chain (2026-Q2): Arcanum12th\_BOT (dream ingest; live, stated) feeds the ge
 
 > Extended funnel: GFS forecasts flow right to buyers; patrons, investors, grants and occasional donations flow into the model itself (below, solid arrow).
 
-- **Client:** governments (geophysical / military threat forecasts), private desks (markets, commodities, securities), and individual users placing bets on the Market.
-- **Offer:** High-signal forecasts based on distributed human bio-sensors (Arcanum12th_BOT data stream is **non-optional** — <!-- claim:s-pmr-gfs-bot-required -->GFS cannot function without the bot's dream/biosensor input<!-- /claim:s-pmr-gfs-bot-required -->) + open environmental data.<br>*29 December 2026:* planned; no accuracy is claimed.
-- **User funnel:** Arcanum12th_BOT + the bot collects dream records; genetic, EEG and other body data are planned, with separate consent, and are not collected today → GFS ingests → **[Kapusta](PRODUCT_KAPUSTA.md) rating substrate** motivates, stimulates and filters: accurate forecasts raise contributor status + credit more Kapusta, inaccurate ones lower status → validated forecasts publish to **[ASRP.exchange / ASRP Market](PRODUCT_EXCHANGE.md)** → users place stakes → on fulfilment, payouts split across taxes, team premiums, shareholders, and contributor rewards. Over large data the mechanism yields (a) accurate forecasts, (b) high-precision biological sensors, (c) system reliability — <!-- claim:s-pmr-gfs-patent-not-granted -->all described in the GFS patent application (not granted)<!-- /claim:s-pmr-gfs-patent-not-granted -->.<br>*29 December 2026:* this is how the mechanism is meant to work; it has not been shown.
-- **Proof:** Historical forecast track with early flags on geopolitical events — **two non-trivial forecasts are currently on trajectory: (a) tactical-nuclear weapon employment risk, (b) extraterrestrial-contact signal**. Both were dismissed as fantasy when originally logged; current geopolitical context shows gradual convergence toward both (see Case Studies).
-- **Status (29 December 2026):** The flow of forecasts is in development and their sale is planned; **no accuracy is claimed**, and no dated public log of forecasts exists. In Q2 2026 the project stated that two forecasts it had logged earlier, (a) tactical-nuclear weapon employment risk and (b) extraterrestrial-contact signal, were "on trajectory". These are the project's own unverified statements, not proof that GFS works. Details: [GFS](PRODUCT_GFS.md).
-- **Channel:** B2G direct, B2B terminal-style API, and B2C via the ASRP.exchange/Market betting UI.
+<img align="left" width="64" src="assets/sections/in-person-earn-92.svg" alt=""> **Client:**<br>governments (geophysical / military threat forecasts), private desks (markets, commodities, securities), and individual users placing bets on the Market.<br clear="left">
 
----
+<img align="left" width="64" src="assets/sections/in-box-earn-116.svg" alt=""> **Offer:**<br>High-signal forecasts based on distributed human bio-sensors (Arcanum12th_BOT data stream is **non-optional** — <!-- claim:s-pmr-gfs-bot-required -->GFS cannot function without the bot's dream/biosensor input<!-- /claim:s-pmr-gfs-bot-required -->) + open environmental data.<br>*29 December 2026:* planned; no accuracy is claimed.<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-chat-earn-212.svg" alt=""> **User funnel:**<br>Arcanum12th_BOT + the bot collects dream records; genetic, EEG and other body data are planned, with separate consent, and are not collected today → GFS ingests → **[Kapusta](PRODUCT_KAPUSTA.md) rating substrate** motivates, stimulates and filters: accurate forecasts raise contributor status + credit more Kapusta, inaccurate ones lower status → validated forecasts publish to **[ASRP.exchange / ASRP Market](PRODUCT_EXCHANGE.md)** → users place stakes → on fulfilment, payouts split across taxes, team premiums, shareholders, and contributor rewards. Over large data the mechanism yields (a) accurate forecasts, (b) high-precision biological sensors, (c) system reliability — <!-- claim:s-pmr-gfs-patent-not-granted -->all described in the GFS patent application (not granted)<!-- /claim:s-pmr-gfs-patent-not-granted -->.<br>*29 December 2026:* this is how the mechanism is meant to work; it has not been shown.<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-shelf-earn-140.svg" alt=""> **Proof:**<br>Historical forecast track with early flags on geopolitical events — **two non-trivial forecasts are currently on trajectory: (a) tactical-nuclear weapon employment risk, (b) extraterrestrial-contact signal**. Both were dismissed as fantasy when originally logged; current geopolitical context shows gradual convergence toward both (see Case Studies).<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-clock-earn-164.svg" alt=""> **Status (29 December 2026):**<br>The flow of forecasts is in development and their sale is planned; **no accuracy is claimed**, and no dated public log of forecasts exists. In Q2 2026 the project stated that two forecasts it had logged earlier, (a) tactical-nuclear weapon employment risk and (b) extraterrestrial-contact signal, were "on trajectory". These are the project's own unverified statements, not proof that GFS works. Details: [GFS](PRODUCT_GFS.md).<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-globe-earn.svg" alt=""> **Channel:**<br>B2G direct, B2B terminal-style API, and B2C via the ASRP.exchange/Market betting UI.<br clear="left">
 
 ## Evidence status
 
 Checked on 17 November 2026. **VERIFIED** = confirmed by an automated request or by a file in this repository; **STATED** = the project's own statement with a public link a reader can follow, not re-checked; **NOT VERIFIED** = no public evidence in this repository.
 
-- **VERIFIED** · UAP_Reverse_Engineering_Study repository is published<br>*Evidence:* GitHub URL returned 200 on 2026-11-17 (repository now at ASRP_UAP_Reverse_Engineering_Study)
-- **NOT VERIFIED** · The U.S. Department of Energy read the UAP repository within hours of publication ("first tracked federal reader")<br>*Evidence:* none on this page; GitHub does not show reader IP addresses to repository owners, so no checkable source exists
-- **NOT VERIFIED** · Boeing, a Stanford laboratory, DoE / Los Alamos and VA are target organisations; none has agreed to any engagement<br>*Evidence:* none on this page; no contract, correspondence or public statement by any of these parties is linked
-- **NOT VERIFIED** · Passage on client tracks (EN and RU versions differ)<br>*Evidence:* the two language versions differ; see the divergence note on the page
-- **NOT VERIFIED** · DoD reverse-engineering spend of about $40 M / year per technology line; a subcontractor could target about $2 M / year (illustrative, per founder)<br>*Evidence:* none on this page; "congressional disclosure patterns" are not cited
-- **NOT VERIFIED** · Cortical Labs: talks with no agreement (owner-reported, 2026-Q2, the company is reviewing the study)<br>*Evidence:* none on this page; private correspondence, no public statement by Cortical Labs
-- **VERIFIED** · Hyperbolic_Field_BloodPlasma_Study repository is public<br>*Evidence:* GitHub URL returned 200 on 2026-11-17 (repository now at ASRP_Hyperbolic_Field_BloodPlasma_Study)
-- **STATED** · By the project's account V. Ovseannicova repeated the plasma protocol after failed first attempts; raw data analysed by K. Zmiienko<br>*Evidence:* public repository named on the page; it documents no separate repeat run, and no effect is confirmed
-- **NOT VERIFIED** · Cortical Labs did not respond to outreach, then engaged after a LinkedIn post timed to its announcement<br>*Evidence:* none on this page; no post URL, message or reply is linked
-- **NOT VERIFIED** · Working hypothesis: temporal desynchronization is the primary pathogenic factor in UAP-adjacent oncology; preliminary internal observations support further study (page states no regulatory or clinical-efficacy claim)<br>*Evidence:* none on this page; observations are unpublished and not peer-reviewed, per the page itself
-- **NOT VERIFIED** · Hypothesis: plasma-fibrin clots differ between the T+, T0 and T- regimes<br>*Evidence:* the public plasma study did not measure clotting; its best result is suggestive but inconclusive; the photo sent to Stanford is not in this repository
-- **STATED** · Three-Dimensional Time paper is published in World Scientific (peer-reviewed)<br>*Evidence:* DOI link on the page returned 403 on 2026-11-17 (publisher blocks automated clients; existence not confirmed)
-- **NOT VERIFIED** · That framework applies to "localized spacetime curvature at biological scales"<br>*Evidence:* none on this page; the cited paper's applicability to biology is the project's own interpretation
-- **NOT VERIFIED** · Kazakhstan hosts documented radiation and geophysical anomalies that overlap with hyperbolic-field research (radon ionization, geofault plasma, pre-seismic anomalies)<br>*Evidence:* none on this page; no geophysics source is cited
-- **STATED** · Ufology catalogues list the region as a high-density UAP-observation zone<br>*Evidence:* two secondary links (nexusmagazine.com and a Reddit thread) returned 200; they prove the pages exist, not the claim
-- **VERIFIED** · Hyperbolic_Field_Agricultural_Study repository is public<br>*Evidence:* GitHub URL returned 200 on 2026-11-17 (repository now at ASRP_Hyperbolic_Field_Agricultural_Study)
-- **STATED** · A trial of hyperbolic-field treatment on germination and yield is designed; no quantitative results yet<br>*Evidence:* public agricultural repository (200); data and blinding not re-checked; no yield result is stated
-- **NOT VERIFIED** · +10% soy yield on a 1 M-person food base gives extra supply for about 100 k people (projected)<br>*Evidence:* none on this page; a projection with no stated inputs
-- **NOT VERIFIED** · Two GFS forecasts are on trajectory: tactical-nuclear weapon employment and an extraterrestrial-contact signal; both were logged earlier and dismissed<br>*Evidence:* none on this page; no dated forecast log is linked, and the gfs-model repository returned 404 (not publicly reachable)
-- **NOT VERIFIED** · GFS mechanism yields accurate forecasts, high-precision biological sensors and system reliability ("described in the GFS patent application")<br>*Evidence:* none on this page; a patent filing describes a design and does not show forecast accuracy
+<picture><source media="(max-width: 600px)" srcset="assets/sections/proof-key-mobile.en.svg"><img src="assets/sections/proof-key.en.svg" width="100%" alt="VERIFIED: evidence was found; STATED: there is a public link; NOT VERIFIED: no evidence here"></picture>
+
+<img align="left" width="44" src="assets/sections/in-check-proof-100.svg" alt=""> **VERIFIED** · UAP_Reverse_Engineering_Study repository is published<br>*Evidence:* GitHub URL returned 200 on 2026-11-17 (repository now at ASRP_UAP_Reverse_Engineering_Study)<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof-134.svg" alt=""> **NOT VERIFIED** · The U.S. Department of Energy read the UAP repository within hours of publication ("first tracked federal reader")<br>*Evidence:* none on this page; GitHub does not show reader IP addresses to repository owners, so no checkable source exists<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof-134.svg" alt=""> **NOT VERIFIED** · Boeing, a Stanford laboratory, DoE / Los Alamos and VA are target organisations; none has agreed to any engagement<br>*Evidence:* none on this page; no contract, correspondence or public statement by any of these parties is linked<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof-100.svg" alt=""> **NOT VERIFIED** · Passage on client tracks (EN and RU versions differ)<br>*Evidence:* the two language versions differ; see the divergence note on the page<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof-170.svg" alt=""> **NOT VERIFIED** · DoD reverse-engineering spend of about $40 M / year per technology line; a subcontractor could target about $2 M / year (illustrative, per founder)<br>*Evidence:* none on this page; "congressional disclosure patterns" are not cited<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof-134.svg" alt=""> **NOT VERIFIED** · Cortical Labs: talks with no agreement (owner-reported, 2026-Q2, the company is reviewing the study)<br>*Evidence:* none on this page; private correspondence, no public statement by Cortical Labs<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-check-proof-100.svg" alt=""> **VERIFIED** · Hyperbolic_Field_BloodPlasma_Study repository is public<br>*Evidence:* GitHub URL returned 200 on 2026-11-17 (repository now at ASRP_Hyperbolic_Field_BloodPlasma_Study)<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-link-proof-134.svg" alt=""> **STATED** · By the project's account V. Ovseannicova repeated the plasma protocol after failed first attempts; raw data analysed by K. Zmiienko<br>*Evidence:* public repository named on the page; it documents no separate repeat run, and no effect is confirmed<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof-100.svg" alt=""> **NOT VERIFIED** · Cortical Labs did not respond to outreach, then engaged after a LinkedIn post timed to its announcement<br>*Evidence:* none on this page; no post URL, message or reply is linked<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof-205.svg" alt=""> **NOT VERIFIED** · Working hypothesis: temporal desynchronization is the primary pathogenic factor in UAP-adjacent oncology; preliminary internal observations support further study (page states no regulatory or clinical-efficacy claim)<br>*Evidence:* none on this page; observations are unpublished and not peer-reviewed, per the page itself<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof-170.svg" alt=""> **NOT VERIFIED** · Hypothesis: plasma-fibrin clots differ between the T+, T0 and T- regimes<br>*Evidence:* the public plasma study did not measure clotting; its best result is suggestive but inconclusive; the photo sent to Stanford is not in this repository<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-link-proof-134.svg" alt=""> **STATED** · Three-Dimensional Time paper is published in World Scientific (peer-reviewed)<br>*Evidence:* DOI link on the page returned 403 on 2026-11-17 (publisher blocks automated clients; existence not confirmed)<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof-134.svg" alt=""> **NOT VERIFIED** · That framework applies to "localized spacetime curvature at biological scales"<br>*Evidence:* none on this page; the cited paper's applicability to biology is the project's own interpretation<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof-134.svg" alt=""> **NOT VERIFIED** · Kazakhstan hosts documented radiation and geophysical anomalies that overlap with hyperbolic-field research (radon ionization, geofault plasma, pre-seismic anomalies)<br>*Evidence:* none on this page; no geophysics source is cited<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-link-proof-134.svg" alt=""> **STATED** · Ufology catalogues list the region as a high-density UAP-observation zone<br>*Evidence:* two secondary links (nexusmagazine.com and a Reddit thread) returned 200; they prove the pages exist, not the claim<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-check-proof-100.svg" alt=""> **VERIFIED** · Hyperbolic_Field_Agricultural_Study repository is public<br>*Evidence:* GitHub URL returned 200 on 2026-11-17 (repository now at ASRP_Hyperbolic_Field_Agricultural_Study)<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-link-proof-134.svg" alt=""> **STATED** · A trial of hyperbolic-field treatment on germination and yield is designed; no quantitative results yet<br>*Evidence:* public agricultural repository (200); data and blinding not re-checked; no yield result is stated<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof-100.svg" alt=""> **NOT VERIFIED** · +10% soy yield on a 1 M-person food base gives extra supply for about 100 k people (projected)<br>*Evidence:* none on this page; a projection with no stated inputs<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof-170.svg" alt=""> **NOT VERIFIED** · Two GFS forecasts are on trajectory: tactical-nuclear weapon employment and an extraterrestrial-contact signal; both were logged earlier and dismissed<br>*Evidence:* none on this page; no dated forecast log is linked, and the gfs-model repository returned 404 (not publicly reachable)<br clear="left">
+
+<img align="left" width="44" src="assets/sections/in-question-proof-170.svg" alt=""> **NOT VERIFIED** · GFS mechanism yields accurate forecasts, high-precision biological sensors and system reliability ("described in the GFS patent application")<br>*Evidence:* none on this page; a patent filing describes a design and does not show forecast accuracy<br clear="left">
 
 <!-- page-nav:start -->
-<!-- generated by tools/build_nav.py from docs/data/site_map.json; do not edit by hand -->
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+## Where next
+
+You have seen the paths of the research. Next: the drawing it all started from. **[Founder's specification →](MONEY_ENGINE_TZ.md)**
+
+<a href="MONEY_ENGINE_TZ.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/go-money-engine-tz-mobile.en.svg"><img src="assets/sections/go-money-engine-tz.en.svg" width="100%" alt="Founder&#x27;s specification"></picture></a>
+
+**More behind this door**
+
+<a href="MONEY_WHEEL.md"><img src="assets/sections/mini-money-wheel.en.svg" width="148" alt="Ways to earn"></a> <a href="PRODUCT_LINES.md"><img src="assets/sections/mini-product-lines.en.svg" width="148" alt="Eight contours"></a> <a href="CHAINS.md"><img src="assets/sections/mini-chains.en.svg" width="148" alt="What already works together"></a> <a href="PATHS_TO_MONEY_PRODUCTS.md"><img src="assets/sections/mini-paths-to-money-products.en.svg" width="148" alt="Money from products"></a> <img src="assets/sections/here-paths-to-money-research.en.svg" width="148" alt="Money from research (you are here)"> <a href="MONEY_ENGINE_TZ.md"><img src="assets/sections/mini-money-engine-tz.en.svg" width="148" alt="Founder&#x27;s specification"></a>
+
+[Ways to earn](MONEY_WHEEL.md) · [Eight contours](PRODUCT_LINES.md) · [What already works together](CHAINS.md) · [Money from products](PATHS_TO_MONEY_PRODUCTS.md) · **Money from research** · [Founder's specification](MONEY_ENGINE_TZ.md)
+
+**Back to the door:** [How ASRP earns](sections/HOW_ASRP_EARNS.md)
+
+<a href="sections/HOW_ASRP_EARNS.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/gate-earn-mobile.en.svg"><img src="assets/sections/gate-earn.en.svg" width="100%" alt="How ASRP earns"></picture></a>
+
+**All ten doors:** [Company](sections/COMPANY.md) · [Research and patents](sections/RESEARCH.md) · [Media](sections/MEDIA_AND_JOURNAL.md) · [School](sections/SCHOOL.md) · [Consciousness economy](sections/GMS_AND_GFS.md) · [Art, devices, objects](sections/ART_AND_GOODS.md) · [How ASRP earns](sections/HOW_ASRP_EARNS.md) · [For partners and patrons](sections/PARTNERS_AND_PATRONS.md) · [Technology and AI](sections/TECHNOLOGY_AND_AI.md) · [Memory and hubs](sections/REPOSITORIES.md)
+
+[Main page](../README.md) · [All pages](README.md)
 
 ---
-
-[← Paths to money: products](PATHS_TO_MONEY_PRODUCTS.md) · [How ASRP earns](sections/HOW_ASRP_EARNS.md) · [The founder's specification of the money engine →](MONEY_ENGINE_TZ.md)
-
-[↑ Main page](../README.md) · [ASRP in five minutes](ASRP_IN_FIVE_MINUTES.md) · [All pages](README.md)
 
 **Last updated:** 2026-12-30 · [↑ Back to top](#asrp-ecosystem--paths-to-money-research-tracks) · [EN](PATHS_TO_MONEY_RESEARCH.md) · [RU](PATHS_TO_MONEY_RESEARCH.ru.md)
 

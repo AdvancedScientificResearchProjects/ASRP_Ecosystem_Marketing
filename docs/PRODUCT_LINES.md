@@ -2,20 +2,22 @@
 
 [ASRP ecosystem](../README.md) → [How ASRP earns](sections/HOW_ASRP_EARNS.md) → **From a course to a product and a role**
 
+# ASRP Ecosystem — From a course to a product and a role
+
 <!-- section-nav:start -->
-In this section: [Ways to earn](MONEY_WHEEL.md) · **Eight contours** · [What already works together](CHAINS.md) · [Money from products](PATHS_TO_MONEY_PRODUCTS.md) · [Money from research](PATHS_TO_MONEY_RESEARCH.md) · [Founder's specification](MONEY_ENGINE_TZ.md)
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-lines-mobile.en.svg"><img src="assets/sections/open-product-lines.en.svg" width="100%" alt="An octopus holds eight signs, one for each contour: the crystal, the journal, banners, dreams, UAP, the economy of consciousness, chocolate and grants."></picture>
+
+*An octopus holds eight signs, one for each contour: the crystal, the journal, banners, dreams, UAP, the economy of consciousness, chocolate and grants.*
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/facts-product-lines-mobile.en.svg"><img src="assets/sections/facts-product-lines.en.svg" width="100%" alt="In short. 8 contours: the founder&#x27;s model; 6 roads: for one person; A diploma: after any course (running); 80%: to the author (built)"></picture>
+
+**On this page:** [How to read the figures](#how-to-read-the-figures) · [Part 1. The eight contours](#part-1-the-eight-contours) · [Part 2. One person's road](#part-2-one-persons-road) · [The map of the Global Mental System](#the-map-of-the-global-mental-system) · [All contours in one table](#all-contours-in-one-table) · [How to say it outside ASRP](#how-to-say-it-outside-asrp) · [Where next](#where-next)
 
 <!-- section-nav:end -->
 
-<div align="center">
-
-# ASRP Ecosystem — From a course to a product and a role
-
-</div>
-
 > Statuses and figures on this page are as of 29 December 2026. Prices are published prices or are stated by the owner; none of the amounts is bank-confirmed.
-
----
 
 ASRP's thesis: as artificial intelligence takes over routine mental work, value moves to human states of mind, such as attention, insight and dreams. ASRP is building a school, tools and a marketplace for them. This page shows how the parts lead to one another: a course to a diploma, a diploma to a role, a study to a product.
 
@@ -30,13 +32,17 @@ ASRP's thesis: as artificial intelligence takes over routine mental work, value 
 
 The contours show the founder's design in full, including the parts that do not exist yet. The stage beside each step says how far it is built.
 
-| Stage | Line · what it means |
-|---|---|
-| **Running** | solid<br>*What it means:* It works now |
-| **Built** | double<br>*What it means:* Done in code; the owner decides when to switch it on |
-| **In development** | long dashes<br>*What it means:* Being made, not finished |
-| **Planned** | dots<br>*What it means:* Decided, not being built yet |
-| **Long-term vision** | sparse white dots with a star<br>*What it means:* A direction without a plan or a date |
+<sub>Stage · Line · what it means</sub>
+
+<img align="left" width="64" src="assets/sections/in-check-earn.svg" alt=""> **Running**<br>solid<br>*What it means:* It works now<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-box-earn.svg" alt=""> **Built**<br>double<br>*What it means:* Done in code; the owner decides when to switch it on<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-gear-earn.svg" alt=""> **In development**<br>long dashes<br>*What it means:* Being made, not finished<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-clock-earn.svg" alt=""> **Planned**<br>dots<br>*What it means:* Decided, not being built yet<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-eye-earn.svg" alt=""> **Long-term vision**<br>sparse white dots with a star<br>*What it means:* A direction without a plan or a date<br clear="left">
 
 - A step and the link after it can have different stages. A course can be on sale while the way from the course to a role is only planned.
 - Shapes move only along running and built lines. A circle is a person, a gold circle is money, a square is an item or material, a diamond is a right or a role.
@@ -71,12 +77,15 @@ A closed contour of 7 steps: 1. DAAT crystal (numbered, a series of 32; one line
 
 **Where money is taken**
 
-| Payment | Price · who receives · stage |
-|---|---|
-| Sale of the crystal | USD 3,500, published price<br>*Who receives:* 80% to the author or seller, 20% to the platform<br>*Stage:* in development |
-| Course at the school | from USD 3,374 to 3,420, published price<br>*Who receives:* 80% to the author or seller, 20% to the platform<br>*Stage:* running |
-| Certification exam | not set<br>*Who receives:* not set<br>*Stage:* planned |
-| Paid out: checks and the operator’s share | not set<br>*Who receives:* the certified operator; the size is not set<br>*Stage:* planned |
+<sub>Payment · Price · who receives · stage</sub>
+
+<img align="left" width="64" src="assets/sections/in-daat-earn-92.svg" alt=""> **Sale of the crystal**<br>USD 3,500, published price<br>*Who receives:* 80% to the author or seller, 20% to the platform<br>*Stage:* <img src="assets/sections/stage-2.en.svg" height="24" align="absmiddle" alt="in development"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-cap-earn-92.svg" alt=""> **Course at the school**<br>from USD 3,374 to 3,420, published price<br>*Who receives:* 80% to the author or seller, 20% to the platform<br>*Stage:* <img src="assets/sections/stage-0.en.svg" height="24" align="absmiddle" alt="running"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-seal-earn-92.svg" alt=""> **Certification exam**<br>not set<br>*Who receives:* not set<br>*Stage:* <img src="assets/sections/stage-3.en.svg" height="24" align="absmiddle" alt="planned"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-coin-earn-92.svg" alt=""> **Paid out: checks and the operator’s share**<br>not set<br>*Who receives:* the certified operator; the size is not set<br>*Stage:* <img src="assets/sections/stage-3.en.svg" height="24" align="absmiddle" alt="planned"><br clear="left">
 
 **What is left to do**
 
@@ -88,7 +97,7 @@ More detail: [Goods and crowdfunding](GOODS_AND_CROWDFUNDING.md), [The school](S
 
 ### Contour 2. From the journal to a product and back
 
-One study becomes an article, a news story, a course and a product. Each of them brings people to the others.
+One study becomes an article, a news story, a course and a product. Each of them brings people to the others. Journal and courses running, retelling in the media planned.
 
 <picture><source media="(max-width: 600px)" srcset="assets/diagrams/20-line-contour-2-journal-mobile.en.svg"><img src="assets/diagrams/20-line-contour-2-journal.en.svg" width="100%" alt="Contour 2. From the journal to a product and back"></picture>
 
@@ -109,13 +118,17 @@ A closed contour of 6 steps: 1. Research (plasma, plants, yeast, DAAT: pilots an
 
 **Where money is taken**
 
-| Payment | Price · who receives · stage |
-|---|---|
-| Author’s fee for publication | not set<br>*Who receives:* the journal; the size is not set<br>*Stage:* planned |
-| Paid reading | set for each work or access<br>*Who receives:* 80% to the author or seller, 20% to the platform<br>*Stage:* built |
-| Advertising and banners in the media | not set<br>*Who receives:* the media; no advertiser is on record<br>*Stage:* in development |
-| Course | from USD 1,480 to 9,990, published price<br>*Who receives:* 80% to the author or seller, 20% to the platform<br>*Stage:* running |
-| Product | not set<br>*Who receives:* 80% to the author or seller, 20% to the platform<br>*Stage:* in development |
+<sub>Payment · Price · who receives · stage</sub>
+
+<img align="left" width="64" src="assets/sections/in-pencil-earn-92.svg" alt=""> **Author’s fee for publication**<br>not set<br>*Who receives:* the journal; the size is not set<br>*Stage:* <img src="assets/sections/stage-3.en.svg" height="24" align="absmiddle" alt="planned"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-key-earn-92.svg" alt=""> **Paid reading**<br>set for each work or access<br>*Who receives:* 80% to the author or seller, 20% to the platform<br>*Stage:* <img src="assets/sections/stage-1.en.svg" height="24" align="absmiddle" alt="built"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-flag-earn-92.svg" alt=""> **Advertising and banners in the media**<br>not set<br>*Who receives:* the media; no advertiser is on record<br>*Stage:* <img src="assets/sections/stage-2.en.svg" height="24" align="absmiddle" alt="in development"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-cap-earn-92.svg" alt=""> **Course**<br>from USD 1,480 to 9,990, published price<br>*Who receives:* 80% to the author or seller, 20% to the platform<br>*Stage:* <img src="assets/sections/stage-0.en.svg" height="24" align="absmiddle" alt="running"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-cart-earn-92.svg" alt=""> **Product**<br>not set<br>*Who receives:* 80% to the author or seller, 20% to the platform<br>*Stage:* <img src="assets/sections/stage-2.en.svg" height="24" align="absmiddle" alt="in development"><br clear="left">
 
 **What is left to do**
 
@@ -150,11 +163,13 @@ The UTM tag in the figure is a mark in a link: it tells which banner the buyer c
 
 **Where money is taken**
 
-| Payment | Price · who receives · stage |
-|---|---|
-| Goods in the shop | not set<br>*Who receives:* 80% to the author or seller, 20% to the platform<br>*Stage:* in development |
-| The media’s share of a sale | not set<br>*Who receives:* the media; the size is not set<br>*Stage:* in development |
-| Partner’s commission and advertising | not set<br>*Who receives:* the media; no such income is on record<br>*Stage:* planned |
+<sub>Payment · Price · who receives · stage</sub>
+
+<img align="left" width="64" src="assets/sections/in-cart-earn-92.svg" alt=""> **Goods in the shop**<br>not set<br>*Who receives:* 80% to the author or seller, 20% to the platform<br>*Stage:* <img src="assets/sections/stage-2.en.svg" height="24" align="absmiddle" alt="in development"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-chart-earn-92.svg" alt=""> **The media’s share of a sale**<br>not set<br>*Who receives:* the media; the size is not set<br>*Stage:* <img src="assets/sections/stage-2.en.svg" height="24" align="absmiddle" alt="in development"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-flag-earn-92.svg" alt=""> **Partner’s commission and advertising**<br>not set<br>*Who receives:* the media; no such income is on record<br>*Stage:* <img src="assets/sections/stage-3.en.svg" height="24" align="absmiddle" alt="planned"><br clear="left">
 
 **What is left to do**
 
@@ -188,11 +203,13 @@ A closed contour of 6 steps: 1. Dream diary in the school bot (the project says 
 
 **Where money is taken**
 
-| Payment | Price · who receives · stage |
-|---|---|
-| Forecasts for states, companies and people | not set<br>*Who receives:* not set<br>*Stage:* planned |
-| GFS subscription | not set<br>*Who receives:* not set: GFS is not connected to the ecosystem payment yet<br>*Stage:* in development |
-| Exchange fee | not set<br>*Who receives:* not set<br>*Stage:* planned |
+<sub>Payment · Price · who receives · stage</sub>
+
+<img align="left" width="64" src="assets/sections/in-gfs-earn-92.svg" alt=""> **Forecasts for states, companies and people**<br>not set<br>*Who receives:* not set<br>*Stage:* <img src="assets/sections/stage-3.en.svg" height="24" align="absmiddle" alt="planned"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-key-earn-92.svg" alt=""> **GFS subscription**<br>not set<br>*Who receives:* not set: GFS is not connected to the ecosystem payment yet<br>*Stage:* <img src="assets/sections/stage-2.en.svg" height="24" align="absmiddle" alt="in development"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-exchange-earn-92.svg" alt=""> **Exchange fee**<br>not set<br>*Who receives:* not set<br>*Stage:* <img src="assets/sections/stage-3.en.svg" height="24" align="absmiddle" alt="planned"><br clear="left">
 
 **What is left to do**
 
@@ -225,11 +242,13 @@ A closed contour of 6 steps: 1. Open UAP study (11 tracks; descriptive results, 
 
 **Where money is taken**
 
-| Payment | Price · who receives · stage |
-|---|---|
-| Course for engineers | not set<br>*Who receives:* 80% to the author or seller, 20% to the platform<br>*Stage:* in development |
-| Certification exam | not set<br>*Who receives:* not set<br>*Stage:* planned |
-| Contracts and research grants | not set<br>*Who receives:* ASRP; none is signed or received<br>*Stage:* planned |
+<sub>Payment · Price · who receives · stage</sub>
+
+<img align="left" width="64" src="assets/sections/in-cap-earn-92.svg" alt=""> **Course for engineers**<br>not set<br>*Who receives:* 80% to the author or seller, 20% to the platform<br>*Stage:* <img src="assets/sections/stage-2.en.svg" height="24" align="absmiddle" alt="in development"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-seal-earn-92.svg" alt=""> **Certification exam**<br>not set<br>*Who receives:* not set<br>*Stage:* <img src="assets/sections/stage-3.en.svg" height="24" align="absmiddle" alt="planned"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-doc2-earn-92.svg" alt=""> **Contracts and research grants**<br>not set<br>*Who receives:* ASRP; none is signed or received<br>*Stage:* <img src="assets/sections/stage-3.en.svg" height="24" align="absmiddle" alt="planned"><br clear="left">
 
 **What is left to do**
 
@@ -264,11 +283,13 @@ A closed contour of 7 steps: 1. “Banchenko-Market” paper (2023, an outside j
 
 **Where money is taken**
 
-| Payment | Price · who receives · stage |
-|---|---|
-| Fee on each transaction | not set<br>*Who receives:* not set<br>*Stage:* planned |
-| Token sales | not set<br>*Who receives:* not set; no token has been issued<br>*Stage:* long-term vision |
-| Tokens of publications and fan tokens | not set<br>*Who receives:* not set<br>*Stage:* long-term vision |
+<sub>Payment · Price · who receives · stage</sub>
+
+<img align="left" width="64" src="assets/sections/in-exchange-earn-92.svg" alt=""> **Fee on each transaction**<br>not set<br>*Who receives:* not set<br>*Stage:* <img src="assets/sections/stage-3.en.svg" height="24" align="absmiddle" alt="planned"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-kapusta-earn-92.svg" alt=""> **Token sales**<br>not set<br>*Who receives:* not set; no token has been issued<br>*Stage:* long-term vision<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-page-earn-92.svg" alt=""> **Tokens of publications and fan tokens**<br>not set<br>*Who receives:* not set<br>*Stage:* long-term vision<br clear="left">
 
 **What is left to do**
 
@@ -303,11 +324,13 @@ The number in “Channel 19” is the number of an emitter channel. The channel 
 
 **Where money is taken**
 
-| Payment | Price · who receives · stage |
-|---|---|
-| Chocolate | EUR 50, owner-stated, not verified<br>*Who receives:* 80% to the author or seller, 20% to the platform<br>*Stage:* in development |
-| [Inspira-X](PRODUCT_INSPIRA_X.md) and other goods | not set<br>*Who receives:* 80% to the author or seller, 20% to the platform<br>*Stage:* in development |
-| Partner’s commission | not set<br>*Who receives:* the media; the size is not set<br>*Stage:* planned |
+<sub>Payment · Price · who receives · stage</sub>
+
+<img align="left" width="64" src="assets/sections/in-plate-earn-92.svg" alt=""> **Chocolate**<br>EUR 50, owner-stated, not verified<br>*Who receives:* 80% to the author or seller, 20% to the platform<br>*Stage:* <img src="assets/sections/stage-2.en.svg" height="24" align="absmiddle" alt="in development"><br clear="left">
+
+<a href="PRODUCT_INSPIRA_X.md"><img align="left" width="64" src="assets/sections/in-inspira-earn-92.svg" alt=""></a> **[Inspira-X](PRODUCT_INSPIRA_X.md) and other goods**<br>not set<br>*Who receives:* 80% to the author or seller, 20% to the platform<br>*Stage:* <img src="assets/sections/stage-2.en.svg" height="24" align="absmiddle" alt="in development"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-chart-earn-92.svg" alt=""> **Partner’s commission**<br>not set<br>*Who receives:* the media; the size is not set<br>*Stage:* <img src="assets/sections/stage-3.en.svg" height="24" align="absmiddle" alt="planned"><br clear="left">
 
 **What is left to do**
 
@@ -342,9 +365,9 @@ Today patrons support the research: about USD 165,000 from 22 patrons (owner-sta
 
 **Where money is taken**
 
-| Payment | Price · who receives · stage |
-|---|---|
-| Research grant | not set<br>*Who receives:* research; none received yet<br>*Stage:* planned |
+<sub>Payment · Price · who receives · stage</sub>
+
+<img align="left" width="64" src="assets/sections/in-doc2-earn-92.svg" alt=""> **Research grant**<br>not set<br>*Who receives:* research; none received yet<br>*Stage:* <img src="assets/sections/stage-3.en.svg" height="24" align="absmiddle" alt="planned"><br clear="left">
 
 **What is left to do**
 
@@ -386,10 +409,11 @@ A second thread runs beside the road. The 22 Major Arcana and the channels of th
 
 **Where money is taken**
 
-| Payment | Price · who receives · stage |
-|---|---|
-| The student pays for the course | USD 1,480, published price<br>*Who receives:* 80% to the course author; 20% to the platform<br>*Stage:* running |
-| The buyer pays for the cards | not set<br>*Who receives:* 80% to the seller; 20% to the platform<br>*Stage:* in development |
+<sub>Payment · Price · who receives · stage</sub>
+
+<img align="left" width="64" src="assets/sections/in-cap-earn-92.svg" alt=""> **The student pays for the course**<br>USD 1,480, published price<br>*Who receives:* 80% to the course author; 20% to the platform<br>*Stage:* <img src="assets/sections/stage-0.en.svg" height="24" align="absmiddle" alt="running"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-star-earn-92.svg" alt=""> **The buyer pays for the cards**<br>not set<br>*Who receives:* 80% to the seller; 20% to the platform<br>*Stage:* <img src="assets/sections/stage-2.en.svg" height="24" align="absmiddle" alt="in development"><br clear="left">
 
 **What is left to do**
 
@@ -426,16 +450,16 @@ A road of 9 steps: 1. One account: ASRP ID (the same sign-in for the school, asr
 
 **Where money is taken**
 
-| Payment | Price · who receives · stage |
-|---|---|
-| The student pays for a course | from USD 1,480 to 9,990, published price<br>*Who receives:* 80% to the course author; 20% to the platform<br>*Stage:* running |
-| The buyer pays for the work | set for each work or access<br>*Who receives:* 80% to the author of the work; 20% to the platform; The expert's pay: not set<br>*Stage:* built |
+<sub>Payment · Price · who receives · stage</sub>
+
+<img align="left" width="64" src="assets/sections/in-cap-earn-92.svg" alt=""> **The student pays for a course**<br>from USD 1,480 to 9,990, published price<br>*Who receives:* 80% to the course author; 20% to the platform<br>*Stage:* <img src="assets/sections/stage-0.en.svg" height="24" align="absmiddle" alt="running"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-brush-earn-116.svg" alt=""> **The buyer pays for the work**<br>set for each work or access<br>*Who receives:* 80% to the author of the work; 20% to the platform; The expert's pay: not set<br>*Stage:* <img src="assets/sections/stage-1.en.svg" height="24" align="absmiddle" alt="built"><br clear="left">
 
 **What is left to do**
 
 - name the courses that prepare an expert;
 - give the diplomas serial numbers, because the application asks for one;
-- finish the e-mails that confirm an application;
 - set the expert's pay.
 
 More detail: [ASRP.art](PRODUCT_ART.md), [Roles](ROLES.md).
@@ -465,10 +489,11 @@ A road of 8 steps: 1. Course “Extrasensory Perception” or “Artifacts” (E
 
 **Where money is taken**
 
-| Payment | Price · who receives · stage |
-|---|---|
-| The student pays for the course | from USD 3,374 to 3,420, published price<br>*Who receives:* 80% to the course author; 20% to the platform<br>*Stage:* running |
-| The buyer pays for the crystal | USD 3,500, published price<br>*Who receives:* 80% to the seller; 20% to the platform; The operator's share: not set<br>*Stage:* in development |
+<sub>Payment · Price · who receives · stage</sub>
+
+<img align="left" width="64" src="assets/sections/in-cap-earn-92.svg" alt=""> **The student pays for the course**<br>from USD 3,374 to 3,420, published price<br>*Who receives:* 80% to the course author; 20% to the platform<br>*Stage:* <img src="assets/sections/stage-0.en.svg" height="24" align="absmiddle" alt="running"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-daat-earn-116.svg" alt=""> **The buyer pays for the crystal**<br>USD 3,500, published price<br>*Who receives:* 80% to the seller; 20% to the platform; The operator's share: not set<br>*Stage:* <img src="assets/sections/stage-2.en.svg" height="24" align="absmiddle" alt="in development"><br clear="left">
 
 **What is left to do**
 
@@ -503,10 +528,11 @@ A road of 7 steps: 1. 2023 research paper (on inducing lucid dreaming; an outsid
 
 **Where money is taken**
 
-| Payment | Price · who receives · stage |
-|---|---|
-| The student pays for the course | USD 3,740, published price<br>*Who receives:* 80% to the author: USD 2,992; 20% to the platform: USD 748<br>*Stage:* running |
-| The buyer pays for the diary or the device | not set<br>*Who receives:* 80% to the seller; 20% to the platform<br>*Stage:* in development |
+<sub>Payment · Price · who receives · stage</sub>
+
+<img align="left" width="64" src="assets/sections/in-cap-earn-92.svg" alt=""> **The student pays for the course**<br>USD 3,740, published price<br>*Who receives:* 80% to the author: USD 2,992; 20% to the platform: USD 748<br>*Stage:* <img src="assets/sections/stage-0.en.svg" height="24" align="absmiddle" alt="running"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-moon-earn-92.svg" alt=""> **The buyer pays for the diary or the device**<br>not set<br>*Who receives:* 80% to the seller; 20% to the platform<br>*Stage:* <img src="assets/sections/stage-2.en.svg" height="24" align="absmiddle" alt="in development"><br clear="left">
 
 **What is left to do**
 
@@ -539,14 +565,14 @@ A road of 6 steps: 1. One account: ASRP ID (a researcher or a journalist signs u
 
 **Where money is taken**
 
-| Payment | Price · who receives · stage |
-|---|---|
-| The reader pays for access or a course | set for each work or access<br>*Who receives:* 80% to the author; 20% to the platform<br>*Stage:* built |
-| The reader supports the author | any amount<br>*Who receives:* To the author; the split is not recorded<br>*Stage:* running |
+<sub>Payment · Price · who receives · stage</sub>
+
+<img align="left" width="64" src="assets/sections/in-key-earn-92.svg" alt=""> **The reader pays for access or a course**<br>set for each work or access<br>*Who receives:* 80% to the author; 20% to the platform<br>*Stage:* <img src="assets/sections/stage-1.en.svg" height="24" align="absmiddle" alt="built"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-heart-earn-92.svg" alt=""> **The reader supports the author**<br>any amount<br>*Who receives:* To the author; the split is not recorded<br>*Stage:* <img src="assets/sections/stage-0.en.svg" height="24" align="absmiddle" alt="running"><br clear="left">
 
 **What is left to do**
 
-- finish the e-mails that confirm an application;
 - make payouts automatic;
 - write down how support payments are split.
 
@@ -574,10 +600,11 @@ A road of 5 steps: 1. Microelectronics (on sale, the programme is being written;
 
 **Where money is taken**
 
-| Payment | Price · who receives · stage |
-|---|---|
-| The student pays for a course | USD 3,000, published price<br>*Who receives:* 80% to the author: USD 2,400; 20% to the platform: USD 600<br>*Stage:* running |
-| The buyer pays for the kit | not set<br>*Who receives:* 80% to the seller; 20% to the platform<br>*Stage:* planned |
+<sub>Payment · Price · who receives · stage</sub>
+
+<img align="left" width="64" src="assets/sections/in-cap-earn-92.svg" alt=""> **The student pays for a course**<br>USD 3,000, published price<br>*Who receives:* 80% to the author: USD 2,400; 20% to the platform: USD 600<br>*Stage:* <img src="assets/sections/stage-0.en.svg" height="24" align="absmiddle" alt="running"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-code-earn-92.svg" alt=""> **The buyer pays for the kit**<br>not set<br>*Who receives:* 80% to the seller; 20% to the platform<br>*Stage:* <img src="assets/sections/stage-3.en.svg" height="24" align="absmiddle" alt="planned"><br clear="left">
 
 **What is left to do**
 
@@ -591,19 +618,29 @@ More detail: [The school](SCHOOL.md), [Goods and crowdfunding](GOODS_AND_CROWDFU
 
 The rule is the same for every road: a person passes a course, ASRP accredits them and issues a diploma. The diploma is the entrance, and each role then has its own rules. All the roads are drawn on one picture on the [school page](SCHOOL.md#what-a-graduate-becomes); what each role does and receives is on the [roles page](ROLES.md).
 
-| Role | What the person does · stage of the road |
-|---|---|
-| **Author** | Publishes articles, artworks and own courses, receives 80% of each sale<br>*Stage of the road:* in development: publishing works, intake of new applications is in development |
-| **Teacher or mentor** | Helps students with homework, gives lectures, leads a group<br>*Stage of the road:* planned as a programme |
-| **Researcher and co-author** | Prepares a study with ASRP and signs the article<br>*Stage of the road:* planned as a road from the school; the journal is running |
-| **Expert on ASRP.art** | Assesses artworks together with two other experts<br>*Stage of the road:* in development: the role is built, intake of applications is in development |
-| **Certified operator** | Certifies [DAAT crystals](PRODUCT_DAAT_CRYSTAL.md) for a share of the sale<br>*Stage of the road:* planned |
-| **Dream contributor** | Gives dreams to the [Global Mental System](PRODUCT_GMS.md) and is rewarded when an event confirms one<br>*Stage of the road:* planned; the dream diary runs |
-| **UAP engineer** | Works on ASRP's reverse-engineering projects<br>*Stage of the road:* planned; the course is in development |
-| **Study participant** | Agrees to the use of anonymised data and pays less for the course, from the age of 18<br>*Stage of the road:* built |
-| **Dance-protocol holder** | Certifies a movement through the school and licenses it through [ASRP.dance](PRODUCT_DANCE.md)<br>*Stage of the road:* planned |
-| **Member of a synchronised team** | Trains together with the team on the [ASRP.drift](PRODUCT_DRIFT.md) platform<br>*Stage of the road:* planned |
-| **Specialist of the Global Mental System** | Helps to sort and assess states of mind<br>*Stage of the road:* planned |
+<sub>Role · What the person does · stage of the road</sub>
+
+<img align="left" width="64" src="assets/sections/in-pencil-earn-92.svg" alt=""> **Author**<br>Publishes articles, artworks and own courses, receives 80% of each sale<br>*Stage of the road:* <img src="assets/sections/stage-2.en.svg" height="24" align="absmiddle" alt="in development">: publishing works, intake of new applications is in development<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-cap-earn.svg" alt=""> **Teacher or mentor**<br>Helps students with homework, gives lectures, leads a group<br>*Stage of the road:* <img src="assets/sections/stage-3.en.svg" height="24" align="absmiddle" alt="planned"> as a programme<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-flask-earn-92.svg" alt=""> **Researcher and co-author**<br>Prepares a study with ASRP and signs the article<br>*Stage of the road:* <img src="assets/sections/stage-3.en.svg" height="24" align="absmiddle" alt="planned"> as a road from the school; the journal is running<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-brush-earn-92.svg" alt=""> **Expert on ASRP.art**<br>Assesses artworks together with two other experts<br>*Stage of the road:* <img src="assets/sections/stage-2.en.svg" height="24" align="absmiddle" alt="in development">: the role is built, intake of applications is in development<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-daat-earn.svg" alt=""> **Certified operator**<br>Certifies [DAAT crystals](PRODUCT_DAAT_CRYSTAL.md) for a share of the sale<br>*Stage of the road:* <img src="assets/sections/stage-3.en.svg" height="24" align="absmiddle" alt="planned"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-moon-earn-92.svg" alt=""> **Dream contributor**<br>Gives dreams to the [Global Mental System](PRODUCT_GMS.md) and is rewarded when an event confirms one<br>*Stage of the road:* <img src="assets/sections/stage-3.en.svg" height="24" align="absmiddle" alt="planned">; the dream diary runs<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-uap-earn.svg" alt=""> **UAP engineer**<br>Works on ASRP's reverse-engineering projects<br>*Stage of the road:* <img src="assets/sections/stage-3.en.svg" height="24" align="absmiddle" alt="planned">; the course is in development<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-person-earn-92.svg" alt=""> **Study participant**<br>Agrees to the use of anonymised data and pays less for the course, from the age of 18<br>*Stage of the road:* <img src="assets/sections/stage-1.en.svg" height="24" align="absmiddle" alt="built"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-dance-earn.svg" alt=""> **Dance-protocol holder**<br>Certifies a movement through the school and licenses it through [ASRP.dance](PRODUCT_DANCE.md)<br>*Stage of the road:* <img src="assets/sections/stage-3.en.svg" height="24" align="absmiddle" alt="planned"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-drift-earn.svg" alt=""> **Member of a synchronised team**<br>Trains together with the team on the [ASRP.drift](PRODUCT_DRIFT.md) platform<br>*Stage of the road:* <img src="assets/sections/stage-3.en.svg" height="24" align="absmiddle" alt="planned"><br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-gms-earn.svg" alt=""> **Specialist of the Global Mental System**<br>Helps to sort and assess states of mind<br>*Stage of the road:* <img src="assets/sections/stage-3.en.svg" height="24" align="absmiddle" alt="planned"><br clear="left">
 
 ## The map of the Global Mental System
 
@@ -699,13 +736,29 @@ All figures and lists on this page come from one file: [`docs/data/product_lines
 - Launch dates are plans and may move.
 
 <!-- page-nav:start -->
-<!-- generated by tools/build_nav.py from docs/data/site_map.json; do not edit by hand -->
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+## Where next
+
+You have seen the whole design. Next: which of its parts already work together. **[What already works together →](CHAINS.md)**
+
+<a href="CHAINS.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/go-chains-mobile.en.svg"><img src="assets/sections/go-chains.en.svg" width="100%" alt="What already works together"></picture></a>
+
+**More behind this door**
+
+<a href="MONEY_WHEEL.md"><img src="assets/sections/mini-money-wheel.en.svg" width="148" alt="Ways to earn"></a> <img src="assets/sections/here-product-lines.en.svg" width="148" alt="Eight contours (you are here)"> <a href="CHAINS.md"><img src="assets/sections/mini-chains.en.svg" width="148" alt="What already works together"></a> <a href="PATHS_TO_MONEY_PRODUCTS.md"><img src="assets/sections/mini-paths-to-money-products.en.svg" width="148" alt="Money from products"></a> <a href="PATHS_TO_MONEY_RESEARCH.md"><img src="assets/sections/mini-paths-to-money-research.en.svg" width="148" alt="Money from research"></a> <a href="MONEY_ENGINE_TZ.md"><img src="assets/sections/mini-money-engine-tz.en.svg" width="148" alt="Founder&#x27;s specification"></a>
+
+[Ways to earn](MONEY_WHEEL.md) · **Eight contours** · [What already works together](CHAINS.md) · [Money from products](PATHS_TO_MONEY_PRODUCTS.md) · [Money from research](PATHS_TO_MONEY_RESEARCH.md) · [Founder's specification](MONEY_ENGINE_TZ.md)
+
+**Back to the door:** [How ASRP earns](sections/HOW_ASRP_EARNS.md)
+
+<a href="sections/HOW_ASRP_EARNS.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/gate-earn-mobile.en.svg"><img src="assets/sections/gate-earn.en.svg" width="100%" alt="How ASRP earns"></picture></a>
+
+**All ten doors:** [Company](sections/COMPANY.md) · [Research and patents](sections/RESEARCH.md) · [Media](sections/MEDIA_AND_JOURNAL.md) · [School](sections/SCHOOL.md) · [Consciousness economy](sections/GMS_AND_GFS.md) · [Art, devices, objects](sections/ART_AND_GOODS.md) · [How ASRP earns](sections/HOW_ASRP_EARNS.md) · [For partners and patrons](sections/PARTNERS_AND_PATRONS.md) · [Technology and AI](sections/TECHNOLOGY_AND_AI.md) · [Memory and hubs](sections/REPOSITORIES.md)
+
+[Main page](../README.md) · [All pages](README.md)
 
 ---
-
-[← How ASRP earns, in detail](MONEY_WHEEL.md) · [How ASRP earns](sections/HOW_ASRP_EARNS.md) · [What already works together: documented chains →](CHAINS.md)
-
-[↑ Main page](../README.md) · [ASRP in five minutes](ASRP_IN_FIVE_MINUTES.md) · [All pages](README.md)
 
 **Last updated:** 2026-12-30 · [↑ Back to top](#asrp-ecosystem--from-a-course-to-a-product-and-a-role) · [EN](PRODUCT_LINES.md) · [RU](PRODUCT_LINES.ru.md)
 

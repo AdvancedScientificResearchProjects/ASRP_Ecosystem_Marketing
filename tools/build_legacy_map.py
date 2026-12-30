@@ -125,7 +125,7 @@ def build(lang):
         also = {i: "docs/" + p + (".ru.md" if lang == "ru" else ".md") for i, p in DEC_ALSO.items()} if archive != NOV else {}
         out += [row_line(old, page, a, also.get(i)) for i, (_, old, page, a) in enumerate(rows(archive, lang))] + [""]
     import build_nav
-    return build_nav.apply(OUT[lang], "\n".join(out))
+    return build_nav.keep_frame(OUT[lang], "\n".join(out))
 
 
 def main():

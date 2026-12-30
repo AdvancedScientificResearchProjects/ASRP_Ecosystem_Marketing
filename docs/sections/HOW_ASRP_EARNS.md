@@ -4,17 +4,19 @@
 
 # How ASRP earns
 
-People buy from ASRP, buy through ASRP, order from ASRP and later will pay for access. A course can be bought and software ordered today. Part of the income is meant for new research; that is the plan.
+ASRP earns in four ways. It sells its own: courses and objects. It takes 20% when the author of a course or a painting sells through it. It writes software to order. And later it will charge for access, for example to forecasts. A course can be bought and software ordered today. Part of the income is meant for new research; that is the plan.
 
 <picture><source media="(max-width: 600px)" srcset="../assets/sections/open-earn-mobile.en.svg"><img src="../assets/sections/open-earn.en.svg" width="100%" alt="A water mill at night. Water carries coins along a flume, they turn the wheel, and some of the coins flow on down the river."></picture>
 
 *A water mill at night. Water carries coins along a flume, they turn the wheel, and some of the coins flow on down the river.*
 
+**On this page:** [One turn of the wheel](#one-turn-of-the-wheel) · [More than money goes round](#more-than-money-goes-round) · [Eight circles and one person's road](#eight-circles-and-one-persons-road) · [The five phases of the plan](#the-five-phases-of-the-plan) · [What may come next](#what-may-come-next) · [Where next](#where-next)
+
 ## One turn of the wheel
 
 <picture><source media="(max-width: 600px)" srcset="../assets/sections/story-earn-mobile.en.svg"><img src="../assets/sections/story-earn.en.svg" width="100%" alt="A story, an account, a purchase, a payment, research"></picture>
 
-A person read a story, opened an account and bought a course. If an outside author made the course and it costs 3,740 dollars, the author receives 2,992 and ASRP 748. ASRP's own courses are not split this way. ASRP's share is meant for research, research gives a new paper, and the wheel turns again. Gifts and grants stand apart: they are support, not income.
+Take a made-up example. A person read a story, opened an account and bought something. Today that is a course. Payment for paintings on ASRP.art and paid reading of journal papers are not open yet, and the crystal and the forecast lie ahead. The rule is one: of the sale of an author's work 80% goes to the author and 20% to ASRP. If an outside author's course costs 3,740 dollars, the author receives 2,992 and ASRP 748. ASRP's own courses and objects are not split this way. ASRP's share is meant for research, research gives a new paper, and the wheel turns again. Patronage and grants stand apart: they are support, not income.
 
 <a href="../MONEY_WHEEL.md"><img align="left" width="84" src="../assets/sections/tile-wheel.svg" alt="How ASRP earns, in detail"></a>
 **[How ASRP earns, in detail](../MONEY_WHEEL.md)**<br>
@@ -23,6 +25,10 @@ The four ways to earn and every step of a sale. Each sum says how it is known, a
 <a href="../WHAT_ASRP_SELLS.md"><img align="left" width="84" src="../assets/sections/tile-list.svg" alt="What is sold and for how much"></a>
 **[What is sold and for how much](../WHAT_ASRP_SELLS.md)**<br>
 One list: courses, team training, software, art and objects, each with its stage and a price if one is set.<br clear="left">
+
+## More than money goes round
+
+Knowledge moves together with money. A student keeps a dream diary and takes a course. With consent, those records become material for research. Papers, [GFS](../PRODUCT_GFS.md) forecasts and works for the [future market](../PRODUCT_EXCHANGE.md) grow out of them. And [Kapusta](../PRODUCT_KAPUSTA.md), the internal unit of the school and the market, is meant to reward those whose forecasts are more accurate. Of this circle the dream diary and the courses run today; the rest is being built.
 
 ## Eight circles and one person's road
 
@@ -37,6 +43,18 @@ Seven chains where one thing really led to another. You can see which steps are 
 <a href="../MONEY_ENGINE_TZ.md"><img align="left" width="84" src="../assets/sections/tile-engine.svg" alt="The money engine: the founder&#x27;s design"></a>
 **[The money engine: the founder's design](../MONEY_ENGINE_TZ.md)**<br>
 Denis Banchenko's specification of 1 December 2026. An [interactive model](https://advancedscientificresearchprojects.github.io/ASRP_Ecosystem_Marketing/) was made from it: open it and follow the money yourself.<br clear="left">
+
+## The five phases of the plan
+
+In spring 2026 the founders wrote the road down in five phases:
+
+1. **Test the effect.** Bring the field studies on plasma, yeast and plants to repeatable results and a paper.
+2. **First revenue.** Courses, the shop, crowdfunding, the first forecast sold.
+3. **Personal nutrition.** A first version of the [Body Food System](../PRODUCT_BODY_FOOD.md).
+4. **Neurotechnology.** Devices and a trial launch of [GMS](../PRODUCT_GMS.md) with its market.
+5. **Demanding markets.** Pharmaceuticals, clinics, defence research.
+
+This is a plan, and its dates have not been revised since: the [roadmap](../ROADMAP.md).
 
 ## What may come next
 

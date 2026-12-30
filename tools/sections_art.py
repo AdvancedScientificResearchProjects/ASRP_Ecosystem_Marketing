@@ -175,7 +175,7 @@ def sc_repos(c):
     for i, k in enumerate(cols):
         h = r.randint(84, 116); g += f"<rect x='{x}' y='{152-h}' width='19' height='{h}' rx='3' fill='{k}'/><path d='M{x+4} {152-h+14}h11M{x+4} {152-h+21}h11' stroke='#0b1430' stroke-width='2.500' opacity='.6'/>"; x += 23
     lamp = f"<ellipse cx='196' cy='90' rx='170' ry='84' fill='{c}' opacity='.09'/>"
-    chat = ("<g transform='translate(268 166)'><rect x='6' y='-6' width='122' height='29' rx='14' fill='#5b4bd0'/>" + T(67, 14, L("Что за ASRP?", "What is ASRP?"), 15.6, "#fff", 500, "middle")
+    chat = ("<g transform='translate(268 166)'><rect x='-4' y='-6' width='142' height='29' rx='14' fill='#5b4bd0'/>" + T(67, 14, L("Что такое ASRP?", "What is ASRP?"), 15.6, "#fff", 500, "middle")
             + f"<rect x='0' y='30' width='104' height='38' rx='10' fill='#10214d' stroke='{c}' stroke-width='1.500'/><path d='M12 43h78M12 55h54' stroke='{c}' stroke-width='4' stroke-linecap='round'/></g>")
     return lamp + "<path d='M76 156h234' stroke='#5b4a9e' stroke-width='9' stroke-linecap='round'/>" + g + "<rect x='-400' y='234' width='1000' height='20' fill='#1a1445'/>" + person(112, 236, "#fbbf24", .92) + "<g transform='translate(110 192)'><path d='M0 4q12-8 24 0v18q-12-7-24 0zM24 4q12-8 24 0v18q-12-7-24 0z' fill='#e8edf7' stroke='#64748b' stroke-width='1.200'/></g>" + chat
 

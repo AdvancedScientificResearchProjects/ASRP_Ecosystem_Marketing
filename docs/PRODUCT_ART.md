@@ -15,15 +15,33 @@
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-product-art-mobile.en.svg"><img src="assets/sections/facts-product-art.en.svg" width="100%" alt="In short. 80%: goes to the author (built); Three experts: judge separately (built); A certificate: with a QR code (built); 49 tools: for authors and their AI (built)"></picture>
 
-**On this page:** [The path of a sale](#the-path-of-a-sale) · [How it will earn](#how-it-will-earn) · [What is built today](#what-is-built-today) · [Its place in the Global Mental System](#its-place-in-the-global-mental-system) · [How authors and staff work](#how-authors-and-staff-work) · [Numbers](#numbers) · [What is left to do](#what-is-left-to-do) · [How to say it outside](#how-to-say-it-outside) · [Where next](#where-next)
+**On this page:** [The idea behind the marketplace](#the-idea-behind-the-marketplace) · [The path of a sale](#the-path-of-a-sale) · [How it will earn](#how-it-will-earn) · [What is built today](#what-is-built-today) · [Its place in the Global Mental System](#its-place-in-the-global-mental-system) · [How authors and staff work](#how-authors-and-staff-work) · [Numbers](#numbers) · [What is left to do](#what-is-left-to-do) · [How to say it outside](#how-to-say-it-outside) · [Where next](#where-next)
 
 <!-- section-nav:end -->
 
 > Statuses and figures on this page are as of 29 December 2026. No sales figure is on file, so the only money figure here is the platform's fixed 20% share.
 
-**The idea behind it.** What a person brings back from a special state of consciousness, for example a painting from a lucid dream, should have value: the author decides: keep it, sell it or license it. This is ASRP's plan.
+**The idea behind it.** What a person brings back from a special state of consciousness, for example a painting from a lucid dream, should have value, and the author decides: keep it, sell it or license it. This is ASRP's plan.
 
 [ASRP.art](https://asrp.art) is an art marketplace built to sell a work together with its passport and an assessment certificate: three experts check the documents before the work is listed. It is also planned as one part of the [Global Mental System](PRODUCT_LINES.md#the-map-of-the-global-mental-system) ([GMS](PRODUCT_GMS.md)), the network ASRP is building for people and their states of mind.
+
+## The idea behind the marketplace
+
+**A painting as a carrier of a state.** In an [ASRP.media interview of 2024](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/main/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md) Denis Banchenko explained the idea like this: a painting can keep the state in which it was painted and pass it to the viewer. He gives two examples. A monk contemplates a mandala for years, and for him it becomes the carrier of a certain state. The original of the "Mona Lisa" acts on people differently from reproductions. From this comes the measure of value: "You can make a few blots and yet capture a state of consciousness in them, or you can draw a completely symmetrical picture of photographic quality, but an empty one". This is the authors' conviction, not an established fact.
+
+**Why dreams.** According to Denis, not everyone can paint from the right state: a dream is forgotten after waking, and training helps to hold on to it. That is why the marketplace has been linked from the very start with the [Lucid Dreams](SCHOOL.md) course. The idea was first described in the article "The Awakening of Art: Creativity through Lucid Dreams and New Technologies" in the magazine "Russian Gallery XXI", No. 6, 2024.
+
+**The first three paintings.** The first participant was Valeria Ovseannicova, a biomedical engineer and artist who has vivid lucid dreams. She painted three pictures from her dreams and wrote down for each not only the story but also the state: compassion in "Bearer of Souls", estrangement in "The Crowd", a researcher's curiosity in "The Watcher". Today the marketplace catalogue also holds three works.
+
+**What is to be measured.** The plan is to record the artist's dream and their brain signals at work, to film everything, and to record viewers' brain signals in front of the finished painting. The first experiment is designed for 30–50 works by 10–30 artists and 20–50 viewers. Valeria says in the interview that viewers' signals have already been recorded, but no data that would allow this to be checked have been published. There are three questions, and they are different:
+
+- whether the reactions of different viewers to one painting are alike;
+- whether they are like the artist's state at work;
+- whether such a record in the passport changes the choice of a buyer or a gallery.
+
+Even if viewers react alike, this does not yet mean that they lived through the author's state. There is a simple way to check: first the viewer describes what they felt, and only then reads the artist's story about the dream. There are no results yet. The method is called SPR, a platform for recording reactions; a [patent application, KZ 2025/0592.1](RESEARCH_AND_IP.md), has been filed for it, and no patent has been granted.
+
+Today's check by three experts has nothing to do with this: they look at documents and rules, not at viewers' reactions.
 
 <a name="where-it-sits-in-the-money-wheel"></a>
 ## The path of a sale

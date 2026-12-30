@@ -10,15 +10,23 @@ ASRP is an early-stage private research group. The team today is Denis Banchenko
 
 *Denis Banchenko, Valeria Ovseannicova and Mykhailo Kapustin hold up the signs of their work: a light bulb, a flask and a line of code.*
 
+**On this page:** [Start with five minutes](#start-with-five-minutes) · [How the founders describe ASRP](#how-the-founders-describe-asrp) · [People and papers](#people-and-papers) · [Where from and where to](#where-from-and-where-to) · [Where next](#where-next)
+
 ## Start with five minutes
 
 <a href="../ASRP_IN_FIVE_MINUTES.md"><img align="left" width="84" src="../assets/sections/tile-five.svg" alt="ASRP in five minutes"></a>
 **[ASRP in five minutes](../ASRP_IN_FIVE_MINUTES.md)**<br>
-For those hearing about ASRP for the first time: the main idea, the school, the money and the plans in plain words.<br clear="left">
+For those hearing about ASRP for the first time: what the group studies, which projects it has, how they connect, what it lives on and who stands behind it.<br clear="left">
 
 <a href="../AT_A_GLANCE.md"><img align="left" width="84" src="../assets/sections/tile-glance.svg" alt="At a glance, with proof"></a>
 **[At a glance, with proof](../AT_A_GLANCE.md)**<br>
 For those who like to check: what exists today and what backs each statement.<br clear="left">
+
+## How the founders describe ASRP
+
+The company's first description says: ASRP is "a modular ecosystem that combines education, science, media, R&D / deep tech, consciousness technology and commerce into one cross-linked system". Put simply, it looks like this. A study gives a paper. The media outlet retells it in everyday language. The school teaches the method to those who want to try it themselves. Devices and objects help with practice. And part of the income is meant to pay for the next study. There is one entrance everywhere: one account opens the journal, the media outlet, the school and the art platform.
+
+There are several directions, and they stand side by side: [research](RESEARCH.md), [the journal and the media outlet](MEDIA_AND_JOURNAL.md), [the school](SCHOOL.md), [the consciousness economy](GMS_AND_GFS.md), [art, devices and objects](ART_AND_GOODS.md), [its own AI agents](TECHNOLOGY_AND_AI.md). They share one centre: research.
 
 ## People and papers
 
@@ -28,7 +36,7 @@ Denis Banchenko, founder and CEO. Valeria Ovseannicova, founder and chief biomed
 
 <a href="../LEGAL_ENTITIES.md"><img align="left" width="84" src="../assets/sections/tile-legal.svg" alt="Legal entities"></a>
 **[Legal entities](../LEGAL_ENTITIES.md)**<br>
-ASRP LLC in Florida and a limited partnership in Kazakhstan: numbers, dates and links to the state registers.<br clear="left">
+ASRP LLC in Florida handles sales and payments; a limited partnership in Kazakhstan handles research and patent correspondence. The page gives numbers, dates and links to the state registers where this can be checked.<br clear="left">
 
 ## Where from and where to
 

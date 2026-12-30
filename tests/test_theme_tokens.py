@@ -25,7 +25,7 @@ ALLOWED = {c.lower() for c in THEME["colors"].values()} | {"#1d6956", "#763d44"}
 NAMED_OK = {"none", "white", "black", "currentcolor", "transparent", "inherit"}
 # drawn pictures with their own palette: the header, the two scene pictures and the doors of the main page (tools/build_cards.py),
 # and the eight link pictures in the style of the header (docs/assets/links)
-HEADER = re.compile(r"^((hero-banner|25-projects-connected|26-how-asrp-earns)(-mobile)?|(research|school|gms|art|media|tech|money|partners|company|hubs)|region-[1-8]-[a-z]+(-mobile)?)\.(en|ru)\.svg$")
+HEADER = re.compile(r"^((hero-banner|25-projects-connected|26-how-asrp-earns)(-mobile)?|(research|school|gms|art|media|tech|money|partners|company|hubs)|(region-[1-8]-[a-z]+|all-projects|launches-2027|links-ring)(-mobile)?)\.(en|ru)\.svg$")
 FONTS = {THEME["fonts"]["sans"], THEME["fonts"]["mono"]}
 VALUATION_ONLY = re.compile(r"^(valuation-(banchenko|bridge|crowdfunding|funding|scenarios|store|subsystems|tenders)(-mobile)?"
                             r"|money-engine|money-engine-full)\.(en|ru)\.svg$")

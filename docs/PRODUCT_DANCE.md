@@ -15,13 +15,25 @@
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-product-dance-mobile.en.svg"><img src="assets/sections/facts-product-dance.en.svg" width="100%" alt="In short. Three traditions: Toltec, Gurdjieff, dervish; Dancers: a record in their name (planned); Studios: a licence for a protocol (planned)"></picture>
 
-**On this page:** [Who it is for](#who-it-is-for) · [How it is meant to work](#how-it-is-meant-to-work) · [How it will earn](#how-it-will-earn) · [What it takes and gives](#what-it-takes-and-gives) · [What stands behind it](#what-stands-behind-it) · [What is left to do](#what-is-left-to-do) · [Where next](#where-next)
+**On this page:** [What question it asks](#what-question-it-asks) · [Who it is for](#who-it-is-for) · [How it is meant to work](#how-it-is-meant-to-work) · [How it will earn](#how-it-will-earn) · [What it takes and gives](#what-it-takes-and-gives) · [What stands behind it](#what-stands-behind-it) · [What is left to do](#what-is-left-to-do) · [Where next](#where-next)
 
 <!-- section-nav:end -->
 
 > Statuses on this page are as of 29 December 2026. ASRP.dance is planned. It has no study, no sales and no price yet.
 
 [ASRP.dance](https://asrp.tech/ru/projects/asrp.dance) is a planned project about complex and ritual movement: Toltec passes, Gurdjieff movements, dervish dances. It asks how such movement is linked to a person's state of mind, and how a movement can be recorded, checked and taught under its author's name.
+
+## What question it asks
+
+Each part of the body has its own area of the brain's cortex: one for the fingers, another for the foot. When we walk or type, the usual areas work, with the usual links between them. The question of the project: how do the signals of the brain and the muscles differ when a person makes a complex, unfamiliar movement, where the arms, the legs and the count go in different rhythms?
+
+In spring 2026 the founders stated a hypothesis: such sequences switch on areas that are silent in ordinary movement. This can be checked by recording the brain and muscle signals of the same people during a simple movement and during a complex one. There has been no such experiment yet, and there are no publications. It is important not to mix three different results: a person managed to repeat the movement, their sensor record came out similar, they described what they felt in a similar way. Each has to be checked separately.
+
+Why start with old traditions. Dervish dances, Gurdjieff movements and Toltec passes are interesting because they are ready-made complex sequences that people have repeated for centuries and consider linked to a special state. They do not have to be invented; they can be recorded and measured. For a traditional movement, the record must state where it comes from, who passed it on and who allowed the recording; the rules have yet to be agreed with the keepers of the traditions.
+
+In the same description dance stands next to the [DAAT crystal](PRODUCT_DAAT_CRYSTAL.md): two different paths to one question, whether attention and memory can be trained. Both paths are hypotheses for now.
+
+Recording a movement under its author's name and teaching it at the school are possible uses, if the measurements show something.
 
 ## Who it is for
 

@@ -4,43 +4,99 @@
 
 # Art, devices, objects
 
-Here is what you will be able to hold, wear or hang on a wall: the Inspira-X breathing trainer, the DAAT crystal, authors' paintings on ASRP.art, clothes, Tarot cards and chocolate. The shop is still being built, so you cannot buy them there yet. The first launch, the crystal, is planned for 12 January 2027.
+A painting, a crystal, a breathing device, a dance and clothes seem to have nothing in common. At ASRP one question unites them: can a person's inner state be measured, kept and passed on to someone else? Each project looks for the answer in its own way. There is no ready answer yet, and this page shows how it is being sought.
 
 <picture><source media="(max-width: 600px)" srcset="../assets/sections/open-art-mobile.en.svg"><img src="../assets/sections/open-art.en.svg" width="100%" alt="A workshop shelf. At the top a painting of the dream whale and a blue crystal; below, a breathing trainer with belts, a Tarot card, a chocolate bar and books."></picture>
 
 *A workshop shelf. At the top a painting of the dream whale and a blue crystal; below, a breathing trainer with belts, a Tarot card, a chocolate bar and books.*
 
-**On this page:** [How an idea reaches a buyer](#how-an-idea-reaches-a-buyer) · [What is on the shelf](#what-is-on-the-shelf) · [What it is linked with](#what-it-is-linked-with) · [What you can buy right now](#what-you-can-buy-right-now) · [Where next](#where-next)
+**On this page:** [One question, five roads](#one-question-five-roads) · [Painting: does it keep the artist's state](#painting-does-it-keep-the-artists-state) · [Crystal: does a thing remember how it was grown](#crystal-does-a-thing-remember-how-it-was-grown) · [Breath: do I breathe the way I think I do](#breath-do-i-breathe-the-way-i-think-i-do) · [Movement: what dance does to the brain](#movement-what-dance-does-to-the-brain) · [Clothes: can a fabric be alive](#clothes-can-a-fabric-be-alive) · [Devices every road needs](#devices-every-road-needs) · [One experiment where crystal, breath and brain meet](#one-experiment-where-crystal-breath-and-brain-meet) · [Objects for trying it yourself](#objects-for-trying-it-yourself) · [An example: from a study to a device](#an-example-from-a-study-to-a-device) · [What these projects take from others and what they give](#what-these-projects-take-from-others-and-what-they-give) · [What is on sale now](#what-is-on-sale-now) · [Where next](#where-next)
 
-## How an idea reaches a buyer
+## One question, five roads
 
-<picture><source media="(max-width: 600px)" srcset="../assets/sections/story-art-mobile.en.svg"><img src="../assets/sections/story-art.en.svg" width="100%" alt="Inspira-X: a study, a sample, crowdfunding, a shop"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/sections/story-art-ways-mobile.en.svg"><img src="../assets/sections/story-art-ways.en.svg" width="100%" alt="A person&#x27;s state is measured by signals of the body, and the answer is sought along five roads: painting, crystal, breath, movement, clothes"></picture>
 
-Look at **[Inspira-X](../PRODUCT_INSPIRA_X.md)**. ASRP studied breathing: 77 people practised for four weeks, and [a paper](https://doi.org/10.66082/asrp-2026-001) came out. Now there is a working sample of the trainer: two belts follow the breath, an ECG sensor follows the heart, and a program guides you through 22 methods. Crowdfunding is planned for 13 April 2027 and should pay for the first batch. It is not a medical device.
+## Painting: does it keep the artist's state
 
-## What is on the shelf
+People usually know two things about a painting: who made it and what it costs. ASRP's founders think of a third. In [a 2024 interview](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/main/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md) Denis Banchenko put it this way: a painting can keep the state in which it was painted and pass it to the viewer. He gives two examples. A monk contemplates a mandala for years, and it becomes for him the carrier of a certain state. The original Mona Lisa affects people differently from its reproductions. Hence the measure: "You can make a few blots and still capture a state of consciousness in them, or you can paint a perfectly symmetrical picture of photographic quality that is empty." This is the authors' conviction, and ASRP.art is meant as a way to test it.
 
-<a href="../PRODUCT_INSPIRA_X.md"><img align="left" width="84" src="../assets/sections/tile-inspira.svg" alt="Inspira-X"></a>
-**[Inspira-X](../PRODUCT_INSPIRA_X.md)** · in development<br>
-For people who practise breathing on their own and for the school's students. It is planned as the device of the breathing course.<br clear="left">
-
-<a href="../PRODUCT_DAAT_CRYSTAL.md"><img align="left" width="84" src="../assets/sections/tile-daat.svg" alt="DAAT crystal"></a>
-**[DAAT crystal](../PRODUCT_DAAT_CRYSTAL.md)** · in development<br>
-A disc of copper sulphate grown as an object of art. The series has 32 numbers, the price is 3,500 dollars, and the campaign is planned for 12 January 2027.<br clear="left">
+The first participant was Valeria Ovseannicova, a biomedical engineer and an artist who has vivid lucid dreams. She painted three pictures from her dreams and for each wrote down not only the plot but the state: compassion in Bearer of Souls, estrangement in The Crowd, a researcher's curiosity in The Watcher. Measurements have to come next. The plan is to record the artist's sleep and brain signals at work, and viewers' brain signals in front of the finished painting. The first test is meant for 30–50 works by 10–30 artists and 20–50 viewers. There are three questions, and they differ. Do different viewers respond alike? Do their responses resemble the artist's state? Does such a record in the passport change a buyer's choice? There are no results yet. The method is called SPR, a platform for recording reactions; a [patent application](../RESEARCH_AND_IP.md) has been filed for it.
 
 <a href="../PRODUCT_ART.md"><img align="left" width="84" src="../assets/sections/tile-art.svg" alt="ASRP.art"></a>
 **[ASRP.art](../PRODUCT_ART.md)** · built<br>
-A marketplace where a work can later be bought together with its passport. Three experts check the documents independently, and the author will receive 80% of the price.<br clear="left">
+A platform for works, including those painted from lucid dreams. The author tells how the work came about, and three experts check the documents independently. When sales open, the author will receive 80% of the price.<br clear="left">
+
+## Crystal: does a thing remember how it was grown
+
+<picture><source media="(max-width: 600px)" srcset="../assets/sections/story-crystal-line-mobile.en.svg"><img src="../assets/sections/story-crystal-line.en.svg" width="100%" alt="The crystal&#x27;s road: the first crystal and school auctions in 2020, a course article in 2025, a hypothesis in 2026, the numbered DAAT crystal in development, a study planned"></picture>
+
+The DAAT crystal has a long history, and it begins with a question, not with a product. In 2020 Denis Banchenko wrote to the school's students about things made for a definite purpose. The thought was this: an object made in a special way can act on a person, and that action can be registered. The first crystal was grown then, and two auctions were held among students and graduates: DAAT, or the Artificial Sephira, and DAAT Crystal Ver. 2.0. The name comes from Kabbalah: Daat means knowledge. This is [the school's teaching](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/market-of-magical-forms-objects-and-technologies/content.en.md), not a scientific finding.
+
+Then the question was put into a language that can be tested. In 2025 [an article of the Artefacts course](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.en.md) listed what physics knows about crystals. Some of them give an electric charge under pressure. Quartz keeps a rhythm so exactly that clocks run by it. The article named four ways a crystal might affect the body, and noted itself that there are no reliable measurements. In January 2026 the Ovseannicova–Banchenko hypothesis came out ([part one](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p/content.en.md) and [part two](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2/content.en.md)). What matters in it is form, not substance. The authors suggest that a crystal radiates nothing, but that its strict lattice can "remember" a certain order and keep it around itself. The second thought: whether a person notices this depends on their training. Hence the planned certified operator, a trained person who will check each crystal before sale.
+
+Today's crystal is grown for about a month from copper sulphate. All that time an emitter of the [hyperbolic field](../PRODUCT_FBHFS.md) works next to it; as the founders intend, the crystal keeps a "signature" of that field. Other people's experiments teach caution. In a [2025 study](https://doi.org/10.1017/S1092852925100515) 138 people wore rose quartz or its glass copy for two weeks. Anxiety fell only in those who believed in the power of stones, and equally with the real stone and with glass. Quartz and copper sulphate are different substances, but the lesson is shared: DAAT has to be tested next to a twin grown with the emitter switched off, and in such a way that the person does not know which of the two they hold. And even that will only show whether people respond differently. Whether anything changed in the crystal itself has to be measured separately, without a person. The study is planned, there are no results, and ASRP promises nothing about what the crystal does.
+
+<a href="../PRODUCT_DAAT_CRYSTAL.md"><img align="left" width="84" src="../assets/sections/tile-daat.svg" alt="DAAT crystal"></a>
+**[DAAT crystal](../PRODUCT_DAAT_CRYSTAL.md)** · in development<br>
+Presented as a numbered object of art: a blue disc, 32 in all. The announced price is 3,500 dollars; fundraising for the series is planned for 12 January 2027.<br clear="left">
+
+## Breath: do I breathe the way I think I do
+
+You cannot order your heart to calm down, but you can slow your breath. That is why nearly every practice starts with it, the lucid-dream method too. The difficulty lies elsewhere: a person senses their own breathing poorly. They feel they breathe with the belly, while in fact the chest does the work. Inspira-X shows this on a screen. One belt goes on the chest, the other on the belly, and the person sees two lines: how the chest moves and how the belly moves. The feeling of "I think it is working" gives way to a picture you can correct yourself by at once.
+
+This is how a pilot trial with this system went: 77 people practised for four weeks, almost every day for 10–20 minutes. First they simply breathed with the belly while watching the screen, then slowly at a set pace, then by count: in for four, hold, out. According to the [paper](https://doi.org/10.66082/asrp-2026-001), by the end they breathed less often: 12.5 breaths a minute on average instead of 16.6. These numbers were taken with other instruments; the paper has no records from the belts themselves. And there was no group doing the same exercises without the device. So it is unknown why the breathing rate changed: because of the belts, the exercises themselves or the daily attention to oneself. The next trial has to separate these and show the device's own records.
+
+<a href="../PRODUCT_INSPIRA_X.md"><img align="left" width="84" src="../assets/sections/tile-inspira.svg" alt="Inspira-X"></a>
+**[Inspira-X](../PRODUCT_INSPIRA_X.md)** · in development<br>
+A breathing trainer, not a medical device. Two belts record the breathing of the chest and the belly, a sensor follows the heart, and a program guides you through 22 methods (the pilot tested three modes). A working sample exists; fundraising for the first batch is planned for 13 April 2027.<br clear="left">
+
+## Movement: what dance does to the brain
+
+Each part of the body has its own area in the brain. When we walk or type, the familiar ones work. What if the movement is complex and new? ASRP.dance wants to record signals of the brain and muscles during such movements. The plan is to begin with old traditions: dervish dances, Gurdjieff's movements, Toltec passes.
+
+<a href="../PRODUCT_DANCE.md"><img align="left" width="84" src="../assets/sections/tile-move.svg" alt="ASRP.dance"></a>
+**[ASRP.dance](../PRODUCT_DANCE.md)** · planned<br>
+A movement will be recorded, checked with sensors and taught at the school under the name of the person who invented it.<br clear="left">
+
+## Clothes: can a fabric be alive
+
+The fabric we wear is no longer alive. ASRP.fashion wants to grow one that lives on after it is made into clothes: from plants, bacteria and fungal threads. Then the questions begin: how to care for it, how it behaves on the body and whether the hyperbolic field changes its growth.
 
 <a href="../PRODUCT_FASHION.md"><img align="left" width="84" src="../assets/sections/tile-fashion.svg" alt="ASRP.fashion"></a>
 **[ASRP.fashion](../PRODUCT_FASHION.md)** · planned<br>
-Clothes from living textiles grown from plants, bacteria and fungi. Three lines are planned: for dance, for the night and for every day.<br clear="left">
+Three lines are planned: for dance, for sleep and for every day. There is no first sample of the fabric yet.<br clear="left">
 
-<a href="../GOODS_AND_CROWDFUNDING.md"><img align="left" width="84" src="../assets/sections/tile-goods.svg" alt="Goods and launches of 2027"></a>
-**[Goods and launches of 2027](../GOODS_AND_CROWDFUNDING.md)** · in development<br>
-Tarot study cards, the dream diary Thirty Mornings, Channel 19 chocolate, an electronics kit, books. Each has its readiness and a date, if one is set.<br clear="left">
+## Devices every road needs
 
-## What it is linked with
+<a href="../HOW_PROJECTS_CONNECT.md#devices-teams-and-nature"><img align="left" width="84" src="../assets/sections/tile-neuro.svg" alt="Neurointerface"></a>
+**[Neurointerface](../HOW_PROJECTS_CONNECT.md#devices-teams-and-nature)** · planned<br>
+The word usually means a device that links a brain with a computer. In a [2025 paper](https://doi.org/10.33140/JIBF.03.01.03) ASRP's authors set another aim: to pass a state from person to person. The first step is simpler: to record brain signals reliably.<br clear="left">
+
+<a href="../PRODUCT_BIOPHOTONIC.md"><img align="left" width="84" src="../assets/sections/tile-bio.svg" alt="Biophotonic system"></a>
+**[Biophotonic system](../PRODUCT_BIOPHOTONIC.md)** · planned<br>
+Living tissue glows very faintly. The device is meant to test whether light from the eye carries a trace of brain rhythms.<br clear="left">
+
+## One experiment where crystal, breath and brain meet
+
+<picture><source media="(max-width: 600px)" srcset="../assets/sections/story-one-test-mobile.en.svg"><img src="../assets/sections/story-one-test.en.svg" width="100%" alt="Plan of the experiment: will task results differ with two similar crystals grown in different conditions. The participant does not know which one they got. The results are to be compared with records of breath, heart, brain and skin. There is no joint set-up yet"></picture>
+
+In spring 2026 the founders described the crystal not as an ornament but as part of a set of devices: "crystal + Inspira-X neurobreath + neurointerface + ASRP.drift AI". Behind that line is a plan for one experiment. In April it looked simple: tests of memory and attention before and after. Today it is clear that this is not enough: the second time a person does better just because they know the task. So the comparison has to be between a DAAT crystal and its twin, and the person must not know which of the two is in front of them. [Inspira-X](../PRODUCT_INSPIRA_X.md) records breath and heart, a neurointerface records brain signals, a sensor records the skin's electrical response. The [ASRP.drift](../PRODUCT_DRIFT.md) program is meant to put the records together. All the records are needed at once, otherwise there is no telling what happened. A person may have done better simply because they calmed their breathing, and the crystal had nothing to do with it. No such joint set-up exists yet: there is a sample of Inspira-X, the rest is planned.
+
+## Objects for trying it yourself
+
+<a href="../GOODS_AND_CROWDFUNDING.md"><img align="left" width="84" src="../assets/sections/tile-goods.svg" alt="Cards, a diary, an electronics kit"></a>
+**[Cards, a diary, an electronics kit](../GOODS_AND_CROWDFUNDING.md)** · in development<br>
+They continue the school's courses: study cards for the Tarot course, the diary Thirty Mornings for lucid dreaming, a kit for embedded systems. The same page has Channel 19 chocolate, books and launch dates.<br clear="left">
+
+## An example: from a study to a device
+
+<picture><source media="(max-width: 600px)" srcset="../assets/sections/story-art-mobile.en.svg"><img src="../assets/sections/story-art.en.svg" width="100%" alt="Inspira-X: a study, a sample, crowdfunding, a shop"></picture>
+
+Look at **[Inspira-X](../PRODUCT_INSPIRA_X.md)**. ASRP studied breathing: 77 people practised for four weeks, and [a paper](https://doi.org/10.66082/asrp-2026-001) came out. Today the team has a working sample of the trainer. Fundraising is planned for 13 April 2027 and should pay for the first batch; when deliveries start has not been announced. The course Breathing Practices runs alongside: the plan is for Inspira-X to become its device.
+
+## What these projects take from others and what they give
+
+<picture><source media="(max-width: 600px)" srcset="../assets/sections/story-links-art-mobile.en.svg"><img src="../assets/sections/story-links-art.en.svg" width="100%" alt="The Inspira-X sample has already grown out of research. Planned: dreams become paintings, the school trains a crystal operator and gets a device for the breathing course, checked works go to the exchange, and device records return to research"></picture>
 
 **Exists today**
 
@@ -48,6 +104,7 @@ Tarot study cards, the dream diary Thirty Mornings, Channel 19 chocolate, an ele
 
 **Being built or planned**
 
+- **Device → art.** The neurointerface is needed to record how the artist and the viewer respond, for [ASRP.art](../PRODUCT_ART.md).
 - **Dream → painting.** An artist records a dream, and a work for [ASRP.art](../PRODUCT_ART.md) begins with that record.
 - **Painting → exchange.** A reviewed work will be shown on [ASRP.exchange](../PRODUCT_EXCHANGE.md). The author decides whether to keep the rights, sell them or give a licence.
 - **Course → device.** Inspira-X will be the device of the [breathing course](../SCHOOL.md).
@@ -56,15 +113,15 @@ Tarot study cards, the dream diary Thirty Mornings, Channel 19 chocolate, an ele
 
 [All links of art](../HOW_PROJECTS_CONNECT.md#art-and-movement), [goods](../HOW_PROJECTS_CONNECT.md#goods-and-nutrition) and [devices](../HOW_PROJECTS_CONNECT.md#devices-teams-and-nature), with diagrams.
 
-## What you can buy right now
+## What is on sale now
 
 <a href="../WHAT_ASRP_SELLS.md"><img align="left" width="84" src="../assets/sections/tile-sells.svg" alt="Everything ASRP sells"></a>
 **[Everything ASRP sells](../WHAT_ASRP_SELLS.md)**<br>
-The school's courses are on sale today; team training and software are done on request. Everything else is in the same list with its stage and plan.<br clear="left">
+The school's courses are on sale today; team training and software are done on request. The shop for devices and objects is still being built. Everything else is in the same list with its stage and plan.<br clear="left">
 
 ## Where next
 
-You have seen the objects. Next: how they and everything else bring in money. **[How ASRP earns →](HOW_ASRP_EARNS.md)**
+You have seen the art, the devices and the objects. Next: how they and everything else bring in money. **[How ASRP earns →](HOW_ASRP_EARNS.md)**
 
 <a href="HOW_ASRP_EARNS.md"><picture><source media="(max-width: 600px)" srcset="../assets/sections/gate-earn-mobile.en.svg"><img src="../assets/sections/gate-earn.en.svg" width="100%" alt="How ASRP earns"></picture></a>
 

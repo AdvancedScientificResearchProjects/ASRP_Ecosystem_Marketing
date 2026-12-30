@@ -2,20 +2,22 @@
 
 [Экосистема ASRP](../README.ru.md) → [Как мы зарабатываем](sections/HOW_ASRP_EARNS.ru.md) → **Что уже работает вместе: задокументированные цепочки**
 
+# Экосистема ASRP — Что уже работает вместе: задокументированные цепочки
+
 <!-- section-nav:start -->
-В этом разделе: [Способы зарабатывать](MONEY_WHEEL.ru.md) · [Восемь контуров](PRODUCT_LINES.ru.md) · **Что уже работает вместе** · [Деньги от продуктов](PATHS_TO_MONEY_PRODUCTS.ru.md) · [Деньги от исследований](PATHS_TO_MONEY_RESEARCH.ru.md) · [Техзадание основателя](MONEY_ENGINE_TZ.ru.md)
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-chains-mobile.ru.svg"><img src="assets/sections/open-chains.ru.svg" width="100%" alt="Гирлянда из семи фонариков. Каждый обозначает одну цепочку: сны, рынок снов, гиперболическое поле, UAP, Inspira-X, кристаллы и Таро."></picture>
+
+*Гирлянда из семи фонариков. Каждый обозначает одну цепочку: сны, рынок снов, гиперболическое поле, UAP, Inspira-X, кристаллы и Таро.*
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/facts-chains-mobile.ru.svg"><img src="assets/sections/facts-chains.ru.svg" width="100%" alt="Главное. 7 цепочек: разобраны по шагам; 20 материалов: о снах, 2023 год (работает); 3 740 долларов: курс о сновидениях (работает); Открытая память: по номеру факта (работает)"></picture>
+
+**На этой странице:** [Как читать цепочки](#как-читать-цепочки) · [A. Сны: от научной статьи к курсу](#a-сны-от-научной-статьи-к-курсу) · [B. Экономика сновидений: от идеи к системе прогнозов](#b-экономика-сновидений-от-идеи-к-системе-прогнозов) · [C. Гиперболическое поле: от интервью к статье в журнале](#c-гиперболическое-поле-от-интервью-к-статье-в-журнале) · [D. UAP: от текстов к исследованию и курсу](#d-uap-от-текстов-к-исследованию-и-курсу) · [E. Inspira-X: от пилота к устройству](#e-inspira-x-от-пилота-к-устройству) · [F. Кристаллы: одна линия с 2020 года](#f-кристаллы-одна-линия-с-2020-года) · [G. Таро: от книги к курсу и названию на шоколаде](#g-таро-от-книги-к-курсу-и-названию-на-шоколаде) · [Следующее звено: из журнала в СМИ](#следующее-звено-из-журнала-в-сми) · [Сводка](#сводка) · [Куда дальше](#куда-дальше)
 
 <!-- section-nav:end -->
 
-<div align="center">
-
-# Экосистема ASRP — Что уже работает вместе: задокументированные цепочки
-
-</div>
-
 > Статусы и цифры на этой странице приведены на 29 декабря 2026 года. Из сумм здесь только опубликованные цены; о том, что курсы продавались, известно со слов владельца, не проверено.
-
----
 
 Некоторые связи между проектами уже работают, и об этом есть записи: вышла научная статья, о теме написало СМИ, статьи позвали читателей в бот, курс поступил в продажу. Здесь шаг за шагом разобраны семь таких цепочек и сказано, чего не хватает каждой. Куда цепочки должны привести, когда все звенья встанут на место, показывают восемь контуров на странице [От курса до товара и роли](PRODUCT_LINES.ru.md).
 
@@ -125,26 +127,48 @@ UAP — неопознанные аномальные явления. Сама �
 
 ## Сводка
 
-| Цепочка | Какие шаги задокументированы | Следующий шаг |
-|---|---|---|
-| **A. Сны** | научная статья → СМИ → бот → курс в продаже | Запись продаж по этому пути и доля в исследования |
-| **B. Экономика сновидений** | пресса → четыре научные статьи, 2023–2025 → схема [GMS](PRODUCT_GMS.ru.md) и GFS → патентная заявка | База GMS, выдача прогнозов, продукт в продаже |
-| **C. Гиперболическое поле** | интервью → пилоты → статья 003 → кристалл DAAT в разработке | Материал в СМИ; отгрузка кристаллов |
-| **D. UAP** | тексты 2021 года → интервью → исследование → курс в разработке | Статья в журнале; запуск курса |
-| **E. [Inspira-X](PRODUCT_INSPIRA_X.ru.md)** | пилот → статья 001 → патентная заявка → товар в разработке | Материал в СМИ; связь с курсами; первая продажа |
-| **F. Кристаллы** | лекция школы и аукционы 2020 года → тексты с гипотезами → исследование → заявленные заказы | Протокол и первые результаты; кампания |
-| **G. Таро** | книга 2018 года → тексты школы → статья 002 → курс в продаже | Карты в июне 2027; номера дипломов |
+<sub>Цепочка · Какие шаги задокументированы · Следующий шаг</sub>
+
+<img align="left" width="64" src="assets/sections/in-moon-earn.svg" alt=""> **A. Сны**<br>научная статья → СМИ → бот → курс в продаже<br>*Следующий шаг:* Запись продаж по этому пути и доля в исследования<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-exchange-earn-92.svg" alt=""> **B. Экономика сновидений**<br>пресса → четыре научные статьи, 2023–2025 → схема [GMS](PRODUCT_GMS.ru.md) и GFS → патентная заявка<br>*Следующий шаг:* База GMS, выдача прогнозов, продукт в продаже<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-wave-earn.svg" alt=""> **C. Гиперболическое поле**<br>интервью → пилоты → статья 003 → кристалл DAAT в разработке<br>*Следующий шаг:* Материал в СМИ; отгрузка кристаллов<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-uap-earn.svg" alt=""> **D. UAP**<br>тексты 2021 года → интервью → исследование → курс в разработке<br>*Следующий шаг:* Статья в журнале; запуск курса<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-inspira-earn.svg" alt=""> **E. [Inspira-X](PRODUCT_INSPIRA_X.ru.md)**<br>пилот → статья 001 → патентная заявка → товар в разработке<br>*Следующий шаг:* Материал в СМИ; связь с курсами; первая продажа<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-daat-earn-92.svg" alt=""> **F. Кристаллы**<br>лекция школы и аукционы 2020 года → тексты с гипотезами → исследование → заявленные заказы<br>*Следующий шаг:* Протокол и первые результаты; кампания<br clear="left">
+
+<img align="left" width="64" src="assets/sections/in-star-earn.svg" alt=""> **G. Таро**<br>книга 2018 года → тексты школы → статья 002 → курс в продаже<br>*Следующий шаг:* Карты в июне 2027; номера дипломов<br clear="left">
 
 Подробнее о точках продажи: [Школа Arcanum12th](SCHOOL.ru.md) и [Товары и краудфандинг](GOODS_AND_CROWDFUNDING.ru.md). Как хранятся факты: [Слой знаний и GEO](KNOWLEDGE_LAYER.ru.md).
 
 <!-- page-nav:start -->
-<!-- generated by tools/build_nav.py from docs/data/site_map.json; do not edit by hand -->
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+## Куда дальше
+
+Вы увидели, что уже связано. Дальше: как каждый продукт должен дойти до покупателя. **[Деньги от продуктов →](PATHS_TO_MONEY_PRODUCTS.ru.md)**
+
+<a href="PATHS_TO_MONEY_PRODUCTS.ru.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/go-paths-to-money-products-mobile.ru.svg"><img src="assets/sections/go-paths-to-money-products.ru.svg" width="100%" alt="Деньги от продуктов"></picture></a>
+
+**Ещё за этой дверью**
+
+<a href="MONEY_WHEEL.ru.md"><img src="assets/sections/mini-money-wheel.ru.svg" width="148" alt="Способы зарабатывать"></a> <a href="PRODUCT_LINES.ru.md"><img src="assets/sections/mini-product-lines.ru.svg" width="148" alt="Восемь контуров"></a> <img src="assets/sections/here-chains.ru.svg" width="148" alt="Что уже работает вместе (вы здесь)"> <a href="PATHS_TO_MONEY_PRODUCTS.ru.md"><img src="assets/sections/mini-paths-to-money-products.ru.svg" width="148" alt="Деньги от продуктов"></a> <a href="PATHS_TO_MONEY_RESEARCH.ru.md"><img src="assets/sections/mini-paths-to-money-research.ru.svg" width="148" alt="Деньги от исследований"></a> <a href="MONEY_ENGINE_TZ.ru.md"><img src="assets/sections/mini-money-engine-tz.ru.svg" width="148" alt="Техзадание основателя"></a>
+
+[Способы зарабатывать](MONEY_WHEEL.ru.md) · [Восемь контуров](PRODUCT_LINES.ru.md) · **Что уже работает вместе** · [Деньги от продуктов](PATHS_TO_MONEY_PRODUCTS.ru.md) · [Деньги от исследований](PATHS_TO_MONEY_RESEARCH.ru.md) · [Техзадание основателя](MONEY_ENGINE_TZ.ru.md)
+
+**Вернуться к двери:** [Как мы зарабатываем](sections/HOW_ASRP_EARNS.ru.md)
+
+<a href="sections/HOW_ASRP_EARNS.ru.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/gate-earn-mobile.ru.svg"><img src="assets/sections/gate-earn.ru.svg" width="100%" alt="Как мы зарабатываем"></picture></a>
+
+**Все десять дверей:** [Компания](sections/COMPANY.ru.md) · [Исследования и патенты](sections/RESEARCH.ru.md) · [Медиа](sections/MEDIA_AND_JOURNAL.ru.md) · [Школа](sections/SCHOOL.ru.md) · [Экономика сознания](sections/GMS_AND_GFS.ru.md) · [Искусство, приборы, вещи](sections/ART_AND_GOODS.ru.md) · [Как мы зарабатываем](sections/HOW_ASRP_EARNS.ru.md) · [Партнёрам и меценатам](sections/PARTNERS_AND_PATRONS.ru.md) · [Технологии и ИИ](sections/TECHNOLOGY_AND_AI.ru.md) · [Память и хабы](sections/REPOSITORIES.ru.md)
+
+[Главная страница](../README.ru.md) · [Все страницы](README.ru.md)
 
 ---
-
-[← От курса до товара и роли](PRODUCT_LINES.ru.md) · [Как мы зарабатываем](sections/HOW_ASRP_EARNS.ru.md) · [Пути к деньгам: продукты →](PATHS_TO_MONEY_PRODUCTS.ru.md)
-
-[↑ Главная](../README.ru.md) · [ASRP за пять минут](ASRP_IN_FIVE_MINUTES.ru.md) · [Все страницы](README.ru.md)
 
 **Последнее обновление:** 2026-12-30 · [↑ Наверх](#экосистема-asrp--что-уже-работает-вместе-задокументированные-цепочки) · [EN](CHAINS.md) · [RU](CHAINS.ru.md)
 

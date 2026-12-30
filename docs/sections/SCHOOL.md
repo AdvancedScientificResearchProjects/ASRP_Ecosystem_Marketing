@@ -4,21 +4,73 @@
 
 # School
 
-Arcanum12th is ASRP's online school. Fourteen courses are on sale: microelectronics, robotics, lucid dreaming, Tarot, breathing. People come for knowledge, and the diploma opens the way to a role: author, expert, engineer.
+Arcanum12th is ASRP's online school. Fourteen courses are on sale: microelectronics, robotics, lucid dreaming, Tarot, breathing. People come here from the videos, articles and studies of ASRP when they want to try things themselves. A graduate gets a diploma and can take part in other ASRP projects.
 
 <picture><source media="(max-width: 600px)" srcset="../assets/sections/open-school-mobile.en.svg"><img src="../assets/sections/open-school.en.svg" width="100%" alt="A staircase of four steps. A person stands on the first one. Doors glow on the next ones: author, expert, engineer."></picture>
 
 *A staircase of four steps. A person stands on the first one. Doors glow on the next ones: author, expert, engineer.*
 
-**On this page:** [A student's road](#a-students-road) · [What you can become](#what-you-can-become) · [What it is linked with](#what-it-is-linked-with) · [Try it for free](#try-it-for-free) · [Where next](#where-next)
+**On this page:** [A student's road](#a-students-road) · [Why ASRP has a school](#why-asrp-has-a-school) · [Six roads: where a course leads](#six-roads-where-a-course-leads) · [What is taught here](#what-is-taught-here) · [What you can become](#what-you-can-become) · [What the school takes and what it gives](#what-the-school-takes-and-what-it-gives) · [Try it for free](#try-it-for-free) · [Where next](#where-next)
 
 ## A student's road
 
-<picture><source media="(max-width: 600px)" srcset="../assets/sections/story-school-mobile.en.svg"><img src="../assets/sections/story-school.en.svg" width="100%" alt="A course, homework, a diploma, a role"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/sections/story-school-mobile.en.svg"><img src="../assets/sections/story-school.en.svg" width="100%" alt="A person comes from a video, an article, a study, the dream diary or a free lesson, decides to try, picks a course, studies, gets a diploma and goes on"></picture>
 
-The engineering courses form a ladder: microelectronics, embedded systems, communication protocols, robotics, each step resting on the one before. Tarot, extrasensory perception and lucid dreaming are taught as practice and tradition. The courses for the body stand apart: breathing, and bodybuilding for women.
+**First, something catches a person's interest.** They saw [a short video](../MEDIA_AND_CHANNELS.md), read an interview on [ASRP.media](../PRODUCT_MEDIA.md) or found a study on [ASRP.science](../PRODUCT_JOURNAL.md). Some open the school's site straight away.
 
-Curators guide the group, and Telegram works for study too. After the course ASRP accredits the student and issues a diploma.
+**Then they try for free.** Course pages carry short teaching videos, the open archive holds the school's texts, and the bot keeps a dream diary. It shows whether this is for you before you pay.
+
+**If they like it, they pick a course.** The course page says what the programme covers and what it costs. The person chooses an intake, the group they will start with, and pays.
+
+**Study goes at their own pace.** There are video lessons, practice and homework. A mentor checks the work and says what to correct, and it can be handed in again. Telegram works for study too.
+
+**At the end ASRP accredits the student and issues a diploma.** It is ASRP's own document. After that one can take the next course or find something to do in ASRP projects.
+
+## Why ASRP has a school
+
+The school does five jobs at once:
+
+- **It gives research its questions.** The school is older than the research: its first courses ran in 2020. Its texts of that year already speak of an object meant to act measurably on a person, a specially grown crystal and numbered channels. The school set these out as teaching. ASRP's research later set out to test them, and there is no confirmation yet.
+- **It teaches methods that grew out of research.** The lucid-dream method was first described in a paper and then made into a course.
+- **It gives material back to research.** A student keeps a dream diary and practises; by plan, with consent, anonymised records will go into studies. One case has happened: the 2026 yeast experiment is described in the [paper](https://doi.org/10.66082/asrp-2026-003) as laboratory work of the school.
+- **It prepares people for the other projects.** Experts for ASRP.art, operators for the crystal, engineers for the devices.
+- **It earns.** Of an outside author's course 80% goes to the author and 20% to ASRP.
+
+## Six roads: where a course leads
+
+A course is not the end of the road here. Behind each one lies a road of several steps: what a person reads before the course, what they get after it and where money appears along the way. Some steps already work and some are planned; the page of each road gives the stage of every step.
+
+<a href="../PRODUCT_LINES.md#lucid-dreams-from-a-paper-to-a-course-and-a-device"><img align="left" width="84" src="../assets/sections/tile-ex-dream.svg" alt="Dreams: from a paper to a course and a device"></a>
+**[Dreams: from a paper to a course and a device](../PRODUCT_LINES.md#lucid-dreams-from-a-paper-to-a-course-and-a-device)** · running<br>
+In 2023 [a scientific paper](https://doi.org/10.15761/JBN.1000134) on inducing lucid dreams came out. ASRP.media published 20 stories about it. They invite readers into the [bot](https://t.me/Arcanum12th_BOT), where a person starts writing dreams down, and the bot leads to the course at 3,740 dollars. Next in the plan come the diary Thirty Mornings and the Inspira-X breathing trainer. More steps work here than on any other road.<br clear="left">
+
+<a href="../PRODUCT_LINES.md#tarot-book-course-diploma-cards-exchange"><img align="left" width="84" src="../assets/sections/tile-ex-tarot.svg" alt="Tarot: a book, a course, cards, the market"></a>
+**[Tarot: a book, a course, cards, the market](../PRODUCT_LINES.md#tarot-book-course-diploma-cards-exchange)** · running<br>
+The road began with Denis Banchenko's book on Tarot. One can meet the subject through a free text of the school, then take the course at 1,480 dollars and get a diploma. Study cards are being prepared for practice (launch planned for June 2027), then a deck of the school's own. In the end readings are to become a category of the future market.<br clear="left">
+
+<a href="../PRODUCT_LINES.md#from-student-to-certified-operator"><img align="left" width="84" src="../assets/sections/tile-ex-operator.svg" alt="From student to crystal operator"></a>
+**[From student to crystal operator](../PRODUCT_LINES.md#from-student-to-certified-operator)** · planned<br>
+The course Extrasensory Perception teaches holding attention, keeping a diary and telling signal from noise; its eighth module is called The Operator's Higher School. In the founder's design a graduate takes a separate programme, checks DAAT crystals before sale and receives a share of each. The course is already on sale; the checking programme and the share are not yet written down.<br clear="left">
+
+<a href="../PRODUCT_LINES.md#from-student-to-expert-on-asrpart"><img align="left" width="84" src="../assets/sections/tile-ex-expert.svg" alt="From student to ASRP.art expert"></a>
+**[From student to ASRP.art expert](../PRODUCT_LINES.md#from-student-to-expert-on-asrpart)** · built<br>
+A graduate applies and becomes one of three experts who look at a work independently before it is sold. The work receives a certificate with a QR code. The role is built on the platform, intake of applications is in development, and payment to experts is planned.<br clear="left">
+
+<a href="../PRODUCT_LINES.md#the-engineering-ladder-and-the-embedded-kit"><img align="left" width="84" src="../assets/sections/tile-ex-eng.svg" alt="The engineering ladder"></a>
+**[The engineering ladder](../PRODUCT_LINES.md#the-engineering-ladder-and-the-embedded-kit)** · running<br>
+Five courses at 3,000 dollars each, every one resting on the one before: microelectronics, embedded systems, real-time operating systems, communication protocols and, at the end, robotics or security. An electronics kit is being prepared for them (September 2027). The plan is for graduates to work on ASRP devices, with the UAP engineering course as the next step.<br clear="left">
+
+<a href="../PRODUCT_LINES.md#the-authors-road"><img align="left" width="84" src="../assets/sections/tile-ex-author.svg" alt="The author&#x27;s road"></a>
+**[The author's road](../PRODUCT_LINES.md#the-authors-road)** · built<br>
+Someone who wants to teach or write submits one application, and the school, the journal and the media outlet all accept it. One can write in a web panel or with one's own AI assistant; a person always publishes. The author receives 80% of every sale.<br clear="left">
+
+Along each road links to fitting objects are planned: the dream course leads to the diary and the crystal, the breathing course to Inspira-X, the bodybuilding course to nutrition. All the roads, with prices and missing steps, are on the page [From a course to a product and a role](../PRODUCT_LINES.md).
+
+## What is taught here
+
+- **Engineering:** microelectronics, embedded systems, communication protocols, robotics, security, AI agents, mathematics.
+- **Mind and traditions:** lucid dreaming, Tarot, extrasensory perception, artefacts. The school teaches them as practice and tradition.
+- **Body:** breathing practices, and bodybuilding for women.
 
 <a href="../SCHOOL.md"><img align="left" width="84" src="../assets/sections/tile-school.svg" alt="All courses and prices"></a>
 **[All courses and prices](../SCHOOL.md)** · running<br>
@@ -26,7 +78,7 @@ Courses cost from 1,480 to 9,990 dollars. The [open catalogue](https://github.co
 
 ## What you can become
 
-Some roles are open today, others are still opening. The school's diploma brings you closer to a role, and from there each role has its own rules.
+After a course you can stay and take part in ASRP projects. Some doors are open today, others are still being built. Every role has its own rules, and a diploma alone is not enough.
 
 **Today**
 
@@ -46,7 +98,9 @@ Some roles are open today, others are still opening. The school's diploma brings
 **[Find your role](../ROLES.md)**<br>
 Student, author, teacher, buyer, patron, partner, journalist. For each one the page says what they get, what they give and where to start.<br clear="left">
 
-## What it is linked with
+## What the school takes and what it gives
+
+<picture><source media="(max-width: 600px)" srcset="../assets/sections/story-links-school-mobile.en.svg"><img src="../assets/sections/story-links-school.en.svg" width="100%" alt="The school already takes methods from research, readers from ASRP.media and people from the dream-diary bot, and gives companies team training. By plan graduates become ASRP.art experts, crystal operators and device engineers, and students&#x27; records go to research"></picture>
 
 **Exists today**
 
@@ -56,6 +110,7 @@ Student, author, teacher, buyer, patron, partner, journalist. For each one the p
 
 **Being built or planned**
 
+- **Student → research.** An adult student will be able to allow anonymised records to be used in studies and pay less for the course. This plan is built but cannot be chosen yet; consent can be withdrawn.
 - **Graduate → art.** They will be able to train as an [ASRP.art](../PRODUCT_ART.md) expert.
 - **Graduate → crystal.** An operator will check [DAAT crystals](../PRODUCT_DAAT_CRYSTAL.md).
 - **Engineer → devices.** Graduates of the engineering courses are to work on [Inspira-X](../PRODUCT_INSPIRA_X.md) and the neural interface.
@@ -64,11 +119,13 @@ Student, author, teacher, buyer, patron, partner, journalist. For each one the p
 
 ## Try it for free
 
-Read any of the school's [68 open texts](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents), or open the [bot](https://t.me/Arcanum12th_BOT) and write down last night's dream.
+- **Watch:** the teaching videos on the [course](https://arcanum12th.education/en/courses) pages.
+- **Read:** any of the [68 open texts of the school](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents).
+- **Write down:** today's dream in the [bot](https://t.me/Arcanum12th_BOT).
 
 ## Where next
 
-You have seen what is taught here. Next: what can be done with a dream you remember. **[Consciousness economy →](GMS_AND_GFS.md)**
+You have seen what is taught here. Next: how dreams, paintings and ideas can get an author and a price. **[Consciousness economy →](GMS_AND_GFS.md)**
 
 <a href="GMS_AND_GFS.md"><picture><source media="(max-width: 600px)" srcset="../assets/sections/gate-gms-mobile.en.svg"><img src="../assets/sections/gate-gms.en.svg" width="100%" alt="Consciousness economy"></picture></a>
 

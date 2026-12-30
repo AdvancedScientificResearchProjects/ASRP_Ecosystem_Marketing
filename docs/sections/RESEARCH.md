@@ -4,21 +4,68 @@
 
 # Research and patents
 
-Research stands at the centre of ASRP. Papers, courses and devices begin here, and part of the income is meant to come back here (planned). The subjects differ: dreams, the hyperbolic field, unidentified phenomena, the light of living tissue, the state of nature.
+Research stands at the centre of ASRP. Papers, devices, new projects and sometimes courses grow out of it. Part of the income is meant to fund the next studies (planned). The subjects differ: dreams, the hyperbolic field, unidentified phenomena, the light of living tissue, the state of nature.
 
 <picture><source media="(max-width: 600px)" srcset="../assets/sections/open-research-mobile.en.svg"><img src="../assets/sections/open-research.en.svg" width="100%" alt="A laboratory at night: a microscope lights a sample, a culture dish stands beside it. Above the table stars form a question mark."></picture>
 
 *A laboratory at night: a microscope lights a sample, a culture dish stands beside it. Above the table stars form a question mark.*
 
-**On this page:** [From a question to a course](#from-a-question-to-a-course) · [What is being studied now](#what-is-being-studied-now) · [Where to read about it](#where-to-read-about-it) · [What it is linked with](#what-it-is-linked-with) · [Patent applications](#patent-applications) · [Where next](#where-next)
+**On this page:** [The questions ASRP asks](#the-questions-asrp-asks) · [How ASRP runs a study](#how-asrp-runs-a-study) · [Four methods of working with dreams](#four-methods-of-working-with-dreams) · [Who might use the results](#who-might-use-the-results) · [What research leads to](#what-research-leads-to) · [What is being studied now](#what-is-being-studied-now) · [Where to read about it](#where-to-read-about-it) · [What research gives other projects and what it takes](#what-research-gives-other-projects-and-what-it-takes) · [Patent applications](#patent-applications) · [Where next](#where-next)
 
-## From a question to a course
+## The questions ASRP asks
 
-<picture><source media="(max-width: 600px)" srcset="../assets/sections/story-research-mobile.en.svg"><img src="../assets/sections/story-research.en.svg" width="100%" alt="A question, an experiment, a paper, a course: the road of the lucid-dream topic"></picture>
+The subjects differ, but the approach is one: take what people notice and cannot yet explain, and test it.
 
-One topic has already travelled the whole road. Can people learn to have lucid dreams? [A 2023 paper](https://doi.org/10.15761/JBN.1000134) described a daily method tested with a small group. Then ASRP.media wrote about dreams, and today the [school](../SCHOOL.md) sells the course Lucid Dreaming.
+- **Mind and dreams.** Can people learn to steer a dream, share one dream between two, record a person's state and pass it to another? [This is where GMS began](../PRODUCT_GMS.md).
+- **Dreams and events.** Do the dreams of many people hold hints of the future? [GFS](../PRODUCT_GFS.md) is meant to test this.
+- **The hyperbolic field.** Can a field of an unusual shape speed up or slow down processes in living tissue? This is the question of [FBHFS](../PRODUCT_FBHFS.md).
+- **Unexplained phenomena.** What can be learnt about a strange object by putting reports, images, archives and laboratory data together? That is how the [UAP study](../PRODUCT_UAP_STUDY.md) works.
 
-Other topics are nearer the start. ASRP also publishes [what did not work](../RESEARCH_AND_IP.md#asrp-publishes-what-did-not-work), so you can see which questions are still open.
+All of these are hypotheses. A "no" is a result here too.
+
+## How ASRP runs a study
+
+<picture><source media="(max-width: 600px)" srcset="../assets/sections/story-research-method-mobile.en.svg"><img src="../assets/sections/story-research-method.en.svg" width="100%" alt="A researcher learns the method, repeats the experiment, analyses the data, opens it and publishes"></picture>
+
+A laboratory experiment takes this road. First ASRP's own researcher learns the method and repeats the experiment until there is a clean record. So it was with blood plasma: the first attempts of the biomedical engineer Valeria Ovseannicova failed, and the experiment could be run only after long preparation. Then the data is analysed and placed in an open repository together with the method, so that anyone can repeat the analysis. The field experiment itself cannot yet be repeated by an outside group: the design of the emitter is closed, and the authors call this the main limitation. Only after that is a paper written. Other work takes a different road: a theoretical paper needs no experiment, and the UAP study mostly analyses archives.
+
+Open data does not mean a proven hypothesis. The field's action on plasma is not confirmed, yeast shows no reproducible effect so far, and the plant test is designed but has given no results yet. Larger samples and repetitions in other laboratories are needed; that is why everything is published.
+
+## Four methods of working with dreams
+
+The dream papers rest on methods named after their authors:
+
+- **Banchenko's method.** Techniques by which several people prepare to see the same pre-chosen details in a dream.
+- **Blokhin's dream network.** The idea of a group of people dreaming in concert.
+- **Kapustin's model.** An AI program that looks for matches in the dream records of different people.
+- **Grivtsova's method.** A way to measure and lower stress before practice: a tense person finds it hard to become lucid in a dream.
+
+The first three are described in a [2024 paper](https://www.researchgate.net/publication/378492219), the fourth in a [separate paper](https://www.researchgate.net/publication/394039715). These are first observations: the paper on matching dreams had no comparison group, and the [paper on forecasts](https://doi.org/10.33425/2690-8077.1119) gave no statistically significant result. The authors say most of the papers were accepted by journals after four or five rejections.
+
+## Who might use the results
+
+Each direction has people who would need the answer. Everything below holds only if the hypothesis is confirmed.
+
+- **The field and plants.** Seed growers and foundations concerned with food: the question is whether the field changes germination.
+- **The field and yeast.** The food industry: the question is the speed of fermentation.
+- **The field and blood plasma.** Laboratories that study clotting.
+- **Dreams and forecasts.** Companies and public bodies that need an early signal about events.
+- **Unidentified phenomena.** Engineers and research organisations; a course is growing out of this work.
+- **Breathing.** People who train their own breathing; Inspira-X grew from here.
+
+What exactly ASRP wants to offer each industry is set out in [Paths to money: research](../PATHS_TO_MONEY_RESEARCH.md) and [Target markets](../TARGET_MARKETS.md).
+
+## What research leads to
+
+<picture><source media="(max-width: 600px)" srcset="../assets/sections/story-research-mobile.en.svg"><img src="../assets/sections/story-research.en.svg" width="100%" alt="A question leads to a study, and a study can have different results: a paper, a device, a new project, a course or a new question"></picture>
+
+Every study takes its own road, and a course is only one possible result.
+
+- **A paper or report.** The hyperbolic-field tests on blood plasma, yeast and plants are described in [one joint report](https://doi.org/10.66082/asrp-2026-003).
+- **A device and a patent application.** The idea of the [FBHFS](../PRODUCT_FBHFS.md) device is described in an application; the device itself is planned.
+- **A new project.** The dream studies are the basis of [GFS](../PRODUCT_GFS.md), a system that will compare dreams with events. It is in development.
+- **A course.** The [school](../SCHOOL.md) teaches the lucid-dream method from a [2023 paper](https://doi.org/10.15761/JBN.1000134).
+- **A new question.** When a hypothesis fails, [that is published too](../RESEARCH_AND_IP.md#asrp-publishes-what-did-not-work), and the search goes on.
 
 ## What is being studied now
 
@@ -40,15 +87,27 @@ Smoke over a forest, an instrument reading, a satellite image and a resident's r
 
 ## Where to read about it
 
-<a href="../PRODUCT_JOURNAL.md"><img align="left" width="84" src="../assets/sections/tile-science.svg" alt="ASRP.science"></a>
-**[ASRP.science](../PRODUCT_JOURNAL.md)** · running<br>
-Research is carried out and published here. The journal of its own has released three papers with a DOI ([001](https://doi.org/10.66082/asrp-2026-001), [002](https://doi.org/10.66082/asrp-2026-002), [003](https://doi.org/10.66082/asrp-2026-003)), and each can be cited.<br clear="left">
+Finished studies come out on the journal's site. Materials of those under way or in preparation are kept in open repositories, which are folders on GitHub. The Research Hub brings it all together and shows the links.
 
-<a href="../../whitepaper/README.md"><img align="left" width="84" src="../assets/sections/tile-papers.svg" alt="Whitepapers"></a>
-**[Whitepapers](../../whitepaper/README.md)**<br>
-All publications with authors and abstracts: dreams, forecasting, GMS and GFS, breathing. The [Research Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub) shows the stage of each study.<br clear="left">
+<a href="../PRODUCT_JOURNAL.md"><img align="left" width="84" src="../assets/sections/tile-science.svg" alt="ASRP.science: finished studies"></a>
+**[ASRP.science: finished studies](../PRODUCT_JOURNAL.md)** · running<br>
+The journal of ASRP. It has released three papers with a DOI, a permanent number for citing a paper: [on breathing](https://doi.org/10.66082/asrp-2026-001), [on reincarnation](https://doi.org/10.66082/asrp-2026-002) and [on the hyperbolic field](https://doi.org/10.66082/asrp-2026-003).<br clear="left">
 
-## What it is linked with
+<a href="https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/README.md"><img align="left" width="84" src="../assets/sections/tile-openrepos.svg" alt="Open repositories: work in progress"></a>
+**[Open repositories: work in progress](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/README.md)** · running<br>
+Five studies are open: [UAP](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study), [blood plasma](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study), [yeast](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study), [plants](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study) and the [QTDSA time sensors](https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA). Copies of the papers from the journal's site are kept in [a separate hub](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents).<br clear="left">
+
+<a href="https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub"><img align="left" width="84" src="../assets/sections/tile-reshub.svg" alt="Research Hub: analysis and links"></a>
+**[Research Hub: analysis and links](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub)** · running<br>
+One list of 14 studies. It shows their stage, how they are linked with papers and patent applications, and what speaks for and against each claim.<br clear="left">
+
+<a href="../../whitepaper/README.md"><img align="left" width="84" src="../assets/sections/tile-papers.svg" alt="All scientific publications"></a>
+**[All scientific publications](../../whitepaper/README.md)**<br>
+ASRP papers in different journals, with authors and abstracts: dreams, forecasting, GMS and GFS, breathing.<br clear="left">
+
+## What research gives other projects and what it takes
+
+<picture><source media="(max-width: 600px)" srcset="../assets/sections/story-links-research-mobile.en.svg"><img src="../assets/sections/story-links-research.en.svg" width="100%" alt="Research already gives papers to the journal, a method to the school and topics to ASRP.media; by plan GFS, ASRP.drift and the devices build on it. In return it is meant to receive EcoMonitor records, students&#x27; records and part of the income"></picture>
 
 **Exists today**
 
@@ -60,7 +119,7 @@ All publications with authors and abstracts: dreams, forecasting, GMS and GFS, b
 
 - **Dreams → forecasts and teams.** [GFS](../PRODUCT_GFS.md) and [ASRP.drift](../PRODUCT_DRIFT.md) are built on the dream studies.
 - **Nature → checking.** [EcoMonitor](../PRODUCT_ECOMONITOR.md) will give records for checking forecasts and UAP reports.
-- **Income → new studies.** [Part of the income](../MONEY_WHEEL.md) is meant to return here.
+- **Income → new studies.** [Part of the income](../MONEY_WHEEL.md) is meant to fund the next studies.
 
 [All links of this section in a diagram](../HOW_PROJECTS_CONNECT.md#research).
 
@@ -70,7 +129,7 @@ ASRP researchers have filed seven applications in six families: six in Kazakhsta
 
 <a href="../RESEARCH_AND_IP.md#research-and-patent-applications"><img align="left" width="84" src="../assets/sections/tile-rip.svg" alt="Numbers and stages"></a>
 **[Numbers and stages](../RESEARCH_AND_IP.md#research-and-patent-applications)**<br>
-Every application with its number, stage and date, the US copyrights, and the road from a study to a product and a course. The [Patents Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub) keeps the registry.<br clear="left">
+Every application with its number, stage and date, the US copyrights, and how the applications relate to studies and products. The [Patents Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub) keeps the registry.<br clear="left">
 
 ## Where next
 

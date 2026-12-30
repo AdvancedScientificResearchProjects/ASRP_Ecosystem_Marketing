@@ -81,7 +81,7 @@ class MobileTest(unittest.TestCase):
                 if not mobile_pictures.FIG_LINE.fullmatch(line):
                     continue
                 src, alt = mobile_pictures.figure_of(line)
-                if "/links/" in src:      # the table right below the picture says every link in words
+                if "/links/region-" in src:      # the table right below the picture says every link in words
                     self.assertRegex(text.split(line, 1)[1], r"\A\n\n\| [^\n]+ \| [^\n]+ \|\n\|---\|---\|\n\| \d")
                     continue
                 desc = mobile_pictures.svg_desc(os.path.join(os.path.dirname(page), src))

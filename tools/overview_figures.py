@@ -893,7 +893,7 @@ def _n(nid):
 
 PRICE = tuple(mw.evidence("price", lang) for lang in ("en", "ru"))
 PATRONS = tuple("%s %s; %s. %s" % (mw.money(165000, "USD", lang, True), mw.EDGE["L27"]["amount"]["unit_" + lang], OWNER[i],
-                                   ("Gifts, not revenue.", "Это меценатство, а не выручка.")[i]) for i, lang in enumerate(("en", "ru")))
+                                   ("Patronage, not revenue.", "Это меценатство, а не выручка.")[i]) for i, lang in enumerate(("en", "ru")))
 BANDS = (
     (G("media", ("ASRP.media and its channels", "ASRP.media и каналы"), "on", (2, 3, 7), None, (
         ("on", ("ASRP.media", "ASRP.media"), _f("media")),

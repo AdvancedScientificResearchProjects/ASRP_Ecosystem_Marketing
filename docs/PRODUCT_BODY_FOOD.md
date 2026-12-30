@@ -15,13 +15,23 @@
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-product-body-food-mobile.en.svg"><img src="assets/sections/facts-product-body-food.en.svg" width="100%" alt="In short. US copyright: registered in 2018; Two courses: carry the name; A personal plan: from genetic data (planned)"></picture>
 
-**On this page:** [Who it is for](#who-it-is-for) · [Where it is used today](#where-it-is-used-today) · [How it will earn](#how-it-will-earn) · [What it takes and gives](#what-it-takes-and-gives) · [What stands behind it](#what-stands-behind-it) · [What is left to do](#what-is-left-to-do) · [Where next](#where-next)
+**On this page:** [The idea behind it](#the-idea-behind-it) · [Who it is for](#who-it-is-for) · [Where it is used today](#where-it-is-used-today) · [How it will earn](#how-it-will-earn) · [What it takes and gives](#what-it-takes-and-gives) · [What stands behind it](#what-stands-behind-it) · [What is left to do](#what-is-left-to-do) · [Where next](#where-next)
 
 <!-- section-nav:end -->
 
 > Statuses on this page are as of 29 December 2026. Body Food System is planned. There is no product to buy yet.
 
 Body Food System is an idea for personal nutrition: a person's genetic data would help to choose their food. Today it exists as a text registered for copyright in the United States and as a name in the titles of two courses. An app, a menu or a food product has not been made.
+
+## The idea behind it
+
+**Where it comes from.** ASRP's founder Denis Banchenko [has told](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/article.en.md) how he noticed a simple thing: how a team works depends on what people eat and how. Later, while working on an electronic menu for a restaurant chain in Finland, he learned about a programme that changed the diet of a whole region. This led to the question: what if nutrition were chosen not for a region but for one person, by their genetic data and the composition of their microflora?
+
+**How it is described.** In a [text of 2021](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/alimentation-based-on-genetic-code/article.en.md) the system divides foods for a particular person into three lists: desirable, neutral and undesirable. The basis is a genetic analysis.
+
+**Why it stands next to dreams.** In ASRP's method for lucid dreams, nutrition is one of the parts. So Body Food System is designed as a common nutrition part for several courses, not as a separate diet.
+
+**What is missing.** ASRP has not carried out a study that would show that such a choice works better than ordinary recommendations. This is the main open question. It can be approached only together with a nutrition specialist and with a person's clear consent to work with their genetic data.
 
 ## Who it is for
 
@@ -51,7 +61,7 @@ This page gives no advice on food or health.
 
 - describe the first product in one sentence;
 - decide which data are needed and how a person gives consent;
-- have the method checked by a nutrition specialist;
+- show the method to a nutrition specialist;
 - set a price and a date.
 
 <!-- page-nav:start -->

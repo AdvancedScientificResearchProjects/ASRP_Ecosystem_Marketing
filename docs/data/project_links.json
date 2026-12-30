@@ -171,7 +171,7 @@
    "en": "Breathing Practices",
    "ru": "Дыхательные практики",
    "icon": [],
-   "stage": "dev"
+   "stage": "on"
   },
   {
    "id": "c_body",
@@ -179,7 +179,7 @@
    "en": "Bodybuilding",
    "ru": "Бодибилдинг",
    "icon": [],
-   "stage": "dev"
+   "stage": "on"
   },
   {
    "id": "c_artifacts",
@@ -187,7 +187,7 @@
    "en": "Artifacts",
    "ru": "Артефакты",
    "icon": [],
-   "stage": "dev"
+   "stage": "on"
   },
   {
    "id": "c_eng",
@@ -195,7 +195,7 @@
    "en": "engineering courses (6)",
    "ru": "инженерные курсы (6)",
    "icon": [],
-   "stage": "dev"
+   "stage": "on"
   },
   {
    "id": "c_ai",
@@ -203,7 +203,7 @@
    "en": "AI Agents",
    "ru": "ИИ-агенты",
    "icon": [],
-   "stage": "dev"
+   "stage": "on"
   },
   {
    "id": "c_finsler",
@@ -211,7 +211,7 @@
    "en": "Finsler Geometry",
    "ru": "Геометрия Финслера",
    "icon": [],
-   "stage": "dev"
+   "stage": "on"
   },
   {
    "id": "c_uap",

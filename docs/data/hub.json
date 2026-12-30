@@ -491,7 +491,7 @@
  ],
  "not_sales": {
   "en": [
-   "**Gifts of patrons** and **grants** are not sales; grants have been applied for, none received ([Funding](FUNDING.md)).",
+   "**Patronage** and **grants** are not sales; grants have been applied for, none received ([Funding](FUNDING.md)).",
    "**Global Mental System, Kapusta, AION with the agents and ASRP ID** earn nothing themselves: they carry the other projects.",
    "Offers to investors are not goods and are not listed here."
   ],
@@ -1166,9 +1166,9 @@
   "money": {
    "title_en": "How ASRP earns",
    "title_ru": "Как зарабатывает ASRP",
-   "alt_en": "How ASRP earns, four ways: people buy from us and order from us today; buying through us is built for art and paid reading and planned for the rest; paid access is in development or planned. Courses, team training and engineering can be bought or ordered now. Gifts are shown apart: they support research and are not income. The share of income for research is a dotted line, because it is planned.",
-   "alt_ru": "Как зарабатывает ASRP, четыре способа: сегодня у нас покупают и нам заказывают; покупка через нас построена для искусства и платного чтения, остальное в планах; платный доступ в разработке или в планах. Курсы, обучение команд и инженерные работы можно купить или заказать сейчас. Меценатство показано отдельно: оно поддерживает исследования и не являются доходом. Доля дохода для исследований нарисована пунктиром, потому что она в планах.",
-   "text_en": "Today you can buy a course (4 of the 14 programmes are ready, 10 are being written) and order team training or engineering work; the rest is built, in development or planned. The 80/20 split, 80% to the author and 20% to ASRP, is provided for works of outside authors; it does not apply to the school's own courses. Gifts support research and are not income; no grant has been received. A share of income is meant for research (planned).",
+   "alt_en": "How ASRP earns, four ways: people buy from us and order from us today; buying through us is built for art and paid reading and planned for the rest; paid access is in development or planned. Courses, team training and engineering can be bought or ordered now. Patronage is shown apart: it supports research and is not income. The share of income for research is a dotted line, because it is planned.",
+   "alt_ru": "Как зарабатывает ASRP, четыре способа: сегодня у нас покупают и нам заказывают; покупка через нас построена для искусства и платного чтения, остальное в планах; платный доступ в разработке или в планах. Курсы, обучение команд и инженерные работы можно купить или заказать сейчас. Меценатство показано отдельно: оно поддерживает исследования и не является доходом. Доля дохода для исследований нарисована пунктиром, потому что она в планах.",
+   "text_en": "Today you can buy a course (4 of the 14 programmes are ready, 10 are being written) and order team training or engineering work; the rest is built, in development or planned. The 80/20 split, 80% to the author and 20% to ASRP, is provided for works of outside authors; it does not apply to the school's own courses. Patronage supports research and is not income; no grant has been received. A share of income is meant for research (planned).",
    "text_ru": "Сегодня можно купить курс (из 14 программ готовы 4, ещё 10 пишутся) и заказать обучение команды или инженерную работу; остальное построено, в разработке или в планах. Деление 80/20, то есть 80 % автору и 20 % ASRP, предусмотрено для работ внешних авторов и не относится к собственным курсам школы. Меценатство поддерживает исследования и не является доходом; грантов пока нет. Доля дохода предназначена исследованиям (план).",
    "about_en": "Four ways to earn:",
    "about_ru": "Четыре способа заработка:",
@@ -1293,11 +1293,11 @@
    "support": {
     "en": "Support",
     "ru": "Поддержка",
-    "note_en": "gifts, not income",
+    "note_en": "patronage, not income",
     "note_ru": "меценатство, а не доход",
     "items": [
      {
-      "en": "gifts of patrons",
+      "en": "patronage",
       "ru": "меценатство",
       "ref": "node:patrons"
      },
