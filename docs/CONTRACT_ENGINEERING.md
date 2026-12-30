@@ -51,6 +51,10 @@ The open repository [asrp-portfolio-public](https://github.com/AdvancedScientifi
 
 <img align="left" width="64" src="assets/sections/in-chat-tech-140.svg" alt=""> **[Cloud telephony platform](https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public/blob/main/projects/cloud-telephony-platform/README.md)**<br>Three subsystems: integration with an external phone system; routing that rings everyone who is free and connects the first to answer; voice AI inside a live call<br>*ASRP's role:* All three subsystems, from design to hardening<br>*Status in the portfolio:* pilot, as of 11 July 2026<br clear="left">
 
+**What the real task was.** The phone system knows who is on the line right now. The platform's database knows what to show the operator on the screen. When they disagree, a call is lost or goes to two people at once. So the main work was not connecting one program to another. It was deciding in advance which system is responsible for which fact, and bringing the two back into agreement after every delay and every lost signal.
+
+**An example of an error.** Sometimes a call from the queue was answered before the platform had time to record that it had arrived, and the call looked missed. Now the early message waits for its record and is not lost.
+
 Two decisions from the telephony case show how the team works:
 
 <img align="left" width="64" src="assets/sections/in-gear-tech.svg" alt=""> **The voice model reports, the backend decides.**<br>The model cannot end a call or report a value that did not come from a backend lookup. If the AI fails, the call falls back to an ordinary menu.<br clear="left">

@@ -27,7 +27,7 @@ Body Food System — идея персонального питания: выб�
 
 **Откуда она.** Основатель ASRP Денис Банченко [рассказывал](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/article.ru.md), что заметил простую вещь: то, как работает команда, зависит от того, что и как люди едят. Позже, работая над электронным меню для сети ресторанов в Финляндии, он узнал о программе, в которой рацион меняли целому региону. Отсюда вопрос: а если подбирать питание не региону, а одному человеку, по его генетическим данным и по составу его микрофлоры?
 
-**Как это описано.** В [тексте 2021 года](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/alimentation-based-on-genetic-code/article.ru.md) система делит продукты для конкретного человека на три списка: желательные, нейтральные и нежелательные. Основа — генетический анализ.
+**Как это описано.** В [архивном тексте 2021 года](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/alimentation-based-on-genetic-code/article.ru.md) система делит продукты для конкретного человека на три списка: предпочтительные, нейтральные и запрещённые. Это слова текста, издание которого не установлено; научной проверки такого деления ASRP не проводила. Основа — генетический анализ.
 
 **Почему она стоит рядом со снами.** В методе ASRP для осознанных сновидений питание — одна из частей. Поэтому Body Food System задумана как общая часть о питании для нескольких курсов, а не как отдельная диета.
 

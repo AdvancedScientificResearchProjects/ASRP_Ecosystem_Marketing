@@ -67,7 +67,7 @@ Three papers of ASRP's own journal, each with a DOI.<br clear="left">
 
 <a href="https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"><img align="left" width="84" src="../assets/sections/tile-hub-media.svg" alt="ASRP_ASRP.media_Documents: media stories"></a>
 **[ASRP_ASRP.media_Documents: media stories](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents)** · running<br>
-29 items from ASRP.media: 18 interviews, nine articles and two research pieces.<br clear="left">
+29 of the 31 items published on the ASRP.media site: 18 interviews, nine articles and two research pieces.<br clear="left">
 
 <a href="https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents"><img align="left" width="84" src="../assets/sections/tile-hub-press.svg" alt="ASRP_ASRP.press_Documents: what the press wrote"></a>
 **[ASRP_ASRP.press_Documents: what the press wrote](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents)** · running<br>

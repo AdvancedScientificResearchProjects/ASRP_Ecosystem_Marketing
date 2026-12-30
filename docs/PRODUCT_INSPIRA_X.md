@@ -25,7 +25,7 @@
 
 ## What problem it solves
 
-You cannot order your heart to beat more calmly, but you can slow your breathing. That is why almost all practices start with breathing, and the lucid dream method does too. The difficulty is that a person feels their own breathing poorly. They think they are breathing with the belly, while in fact the chest is working.
+You cannot order your heart to beat more calmly, but you can slow your breathing. That is why breathing is part of many practices. The lucid dream method has it too, but there it is a different technique. The difficulty is that a person feels their own breathing poorly. They think they are breathing with the belly, while in fact the chest is working.
 
 Inspira-X shows this on a screen. One belt goes on the chest, the other on the belly, and the person sees two lines: how the rib cage moves and how the belly moves. The feeling "I think it is working" is replaced by a picture that lets a person correct themselves at once. This approach is called biofeedback. The full name of the device is long: Intelligent Neural Specialized Programmatic Instrument for Respiratory Analysis — eXtended Functionality.
 
@@ -42,10 +42,10 @@ Breathing rate, pulse, blood oxygen, exhaled volume and self-assessment were mea
 What the trial did not show:
 
 - there was no group doing the same exercises without the device. It is not known why the breathing rate changed: because of the belts, the exercises themselves or the daily attention to oneself;
-- the article contains no records from the device itself; the indicators were taken with other instruments;
+- the article does not say which instruments were used to take the indicators, and it gives no records from Inspira-X itself;
 - some of the percentages in the tables are calculated inconsistently; this has to be corrected when the trial is repeated.
 
-The device's program guides a person through 22 methods, while the trial tested only three modes. So the article describes a pilot trial, not a proof. The next one should compare training with the device and without it, and show the device's own records.
+The device's program guides a person through 22 methods, while the trial protocol describes three modes. The comparison table in the article contains five, and the article does not explain where the other data come from. The article itself speaks of high effectiveness but gives no statistical test. We read it as a pilot trial, not a proof. ASRP publishes the journal itself, and peer review is not documented. The next trial should compare training with the device and without it, and show the device's own records.
 
 ## Who it is for
 

@@ -15,13 +15,23 @@
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-product-media-mobile.en.svg"><img src="assets/sections/facts-product-media.en.svg" width="100%" alt="In short. Media licence: Kazakhstan, 2024 (running); 18 interviews: 9 articles in catalogue (running); 20 pieces: on lucid dreams (running); 29 tools: for authors and their AI (running)"></picture>
 
-**On this page:** [Where it sits in the money wheel](#where-it-sits-in-the-money-wheel) · [How it earns](#how-it-earns) · [What is built today](#what-is-built-today) · [How authors and staff work](#how-authors-and-staff-work) · [Numbers](#numbers) · [What is left to do](#what-is-left-to-do) · [How to say it outside](#how-to-say-it-outside) · [Where next](#where-next)
+**On this page:** [Why researchers need their own media](#why-researchers-need-their-own-media) · [Where it sits in the money wheel](#where-it-sits-in-the-money-wheel) · [How it earns](#how-it-earns) · [What is built today](#what-is-built-today) · [How authors and staff work](#how-authors-and-staff-work) · [Numbers](#numbers) · [What is left to do](#what-is-left-to-do) · [How to say it outside](#how-to-say-it-outside) · [Where next](#where-next)
 
 <!-- section-nav:end -->
 
 > Statuses and figures on this page are as of 29 December 2026. This page shows how the media earns; amounts will appear once sales are recorded.
 
 [ASRP.media](https://asrp.media) is ASRP's own media outlet: interviews and articles about dreams, technology, health and science, written for a general reader. It has held a Kazakhstan media licence since 2024.
+
+## Why researchers need their own media
+
+**How it began.** The first two interviews about dreams came out on 10 March 2023, earlier than the [ASRP paper on the lucid dream method](https://doi.org/10.15761/JBN.1000134). The editorial team was not retelling a finished work. It was asking questions of people who already study the subject.
+
+**An example.** On 1 June 2023, two researchers from China were asked in an [interview](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/main/documents/in-the-future-dreams-will-be-prescribed-as-medicine-chinese-scientists-on-the-impact-of-lucid-dreams-on-human-health/content.en.md) about the main difficulty of their field. They answered that a lucid dream is hard to induce and it is hard to stay aware in it, and this limits the number of participants in experiments. A year later this conversation is number 27 in the list of sources of the [ASRP paper on forecasts](https://doi.org/10.33425/2690-8077.1119). Items 20 to 29 in that list are 10 pieces from ASRP.media. The reference does not confirm the paper's hypothesis. It shows something else: a journalist's question became material for researchers.
+
+**How the founder explains it.** In a [2025 interview](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/main/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md) Denis Banchenko says that the group created its own media system "to let everyone speak who has something to say".
+
+**What the editorial team prints.** It also prints answers that do not support big expectations. In an [interview](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/main/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md) published in December 2025, a representative of the nuclear research institute in Dubna was asked whether element 115 could serve as fuel for spacecraft. He answered that practical use "is out of the question for now": scientists obtain single atoms that live for fractions of a second.
 
 ## Where it sits in the money wheel
 

@@ -15,13 +15,25 @@
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-product-journal-mobile.en.svg"><img src="assets/sections/facts-product-journal.en.svg" width="100%" alt="In short. 3 articles: each with its own DOI (running); 15 languages: of the site interface (running); 10.66082: ASRP&#x27;s own DOI prefix (running); 38 tools: for authors and their AI (running)"></picture>
 
-**On this page:** [Where it sits in the money wheel](#where-it-sits-in-the-money-wheel) · [How it will earn](#how-it-will-earn) · [What is built today](#what-is-built-today) · [How authors and staff work](#how-authors-and-staff-work) · [Numbers](#numbers) · [What is left to do](#what-is-left-to-do) · [How to say it outside](#how-to-say-it-outside) · [Where next](#where-next)
+**On this page:** [What a reader sees in the three papers](#what-a-reader-sees-in-the-three-papers) · [Where it sits in the money wheel](#where-it-sits-in-the-money-wheel) · [How it will earn](#how-it-will-earn) · [What is built today](#what-is-built-today) · [How authors and staff work](#how-authors-and-staff-work) · [Numbers](#numbers) · [What is left to do](#what-is-left-to-do) · [How to say it outside](#how-to-say-it-outside) · [Where next](#where-next)
 
 <!-- section-nav:end -->
 
 > Statuses and figures on this page are as of 29 December 2026. No journal revenue figure is on file, so this page describes mechanisms, not income.
 
 [ASRP.science](https://asrp.science) carries out research and creates new knowledge. The results are published in its own scientific journal, which ASRP publishes itself. The journal gives a study a permanent public form: a text, a DOI and a page that anyone can cite. The studies themselves are on [Research and IP](RESEARCH_AND_IP.md) and in the [ASRP Research Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub).
+
+## What a reader sees in the three papers
+
+The journal exists so that readers can open a work themselves and see where the measurements end and the authors' explanation begins. The three published papers show this in different ways.
+
+- **[001](https://doi.org/10.66082/asrp-2026-001). Breathing.** The breathing rate of 77 participants was measured before and after four weeks of sessions with [Inspira-X](PRODUCT_INSPIRA_X.md): 16.6 and 12.5 breaths per minute on average. There was no group doing the same exercises without the device, so the contribution of the device itself is unknown. According to the table the decrease is 24.7%, while the text below it says "by more than 25%". Readers can find such a mismatch themselves, because the table is open.
+- **[002](https://doi.org/10.66082/asrp-2026-002). Reincarnation.** This is a theoretical text, with no experiment in it. The paper itself marks its model as speculative, without direct experimental testing.
+- **[003](https://doi.org/10.66082/asrp-2026-003). The hyperbolic field.** A preliminary report in which the authors also described what did not match their expectations: a direct comparison did not confirm the predicted change in cell shape with one of the settings. More on the [hyperbolic field](PRODUCT_FBHFS.md) page.
+
+**Who is responsible for what.** The researchers describe the experiment, the ASRP editorial team accepts the manuscript and checks it, and ASRP publishes the journal. External peer review is not documented, so we write "published", not "peer-reviewed".
+
+**What a paper gives the other projects.** It can be retold in [ASRP.media](PRODUCT_MEDIA.md), studied in a course or attached to an application for funds for the next experiment. The first retelling in ASRP.media is still planned.
 
 ## Where it sits in the money wheel
 

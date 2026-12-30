@@ -34,6 +34,8 @@ Not the dream itself and not the idea itself, but the right to a record of it. T
 
 Photo banks and music publishers already work this way. What is new here is not the form of the deal but the goods: a record of what a person brought back from a dream, an insight or a practice. The first real deal will show whether there is a buyer for it. It has not happened yet.
 
+**Why researchers need such a market.** The [2023 ASRP paper](https://doi.org/10.55186/2413046X_2023_8_8_414) begins with how much time scientists spend looking for money. It cites a 2013 study of Australian grant applications in medicine: one new application took an average of 38 working days, counting all its authors together. This leads to the paper's question: can research have a source of money that does not require a new application every time? The exchange is one of the intended answers, and it has not been tested yet.
+
 ## Who it is for
 
 <img align="left" width="64" src="assets/sections/in-person-gms.svg" alt=""> **Authors:**<br>dreamers, artists, forecasters, Tarot practitioners, holders of movement protocols.<br clear="left">

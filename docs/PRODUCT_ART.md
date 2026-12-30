@@ -33,7 +33,7 @@
 
 **The first three paintings.** The first participant was Valeria Ovseannicova, a biomedical engineer and artist who has vivid lucid dreams. She painted three pictures from her dreams and wrote down for each not only the story but also the state: compassion in "Bearer of Souls", estrangement in "The Crowd", a researcher's curiosity in "The Watcher". Today the marketplace catalogue also holds three works.
 
-**What is to be measured.** The plan is to record the artist's dream and their brain signals at work, to film everything, and to record viewers' brain signals in front of the finished painting. The first experiment is designed for 30–50 works by 10–30 artists and 20–50 viewers. Valeria says in the interview that viewers' signals have already been recorded, but no data that would allow this to be checked have been published. There are three questions, and they are different:
+**What is to be measured.** The plan is to record the artist's dream and their brain signals at work, to film everything, and to record viewers' brain signals in front of the finished painting. The first experiment is designed for 30–50 works by 10–30 artists and 20–50 viewers. Valeria speaks in the interview about recording viewers' signals, but does not say when they were recorded or from how many people. No data that would allow this to be checked have been published. There are three questions, and they are different:
 
 - whether the reactions of different viewers to one painting are alike;
 - whether they are like the artist's state at work;
@@ -42,6 +42,8 @@
 Even if viewers react alike, this does not yet mean that they lived through the author's state. There is a simple way to check: first the viewer describes what they felt, and only then reads the artist's story about the dream. There are no results yet. The method is called SPR, a platform for recording reactions; a [patent application, KZ 2025/0592.1](RESEARCH_AND_IP.md), has been filed for it, and no patent has been granted.
 
 Today's check by three experts has nothing to do with this: they look at documents and rules, not at viewers' reactions.
+
+**What this would give a painting.** Provenance tells who a painting has belonged to. ASRP wants to add another record to it: what the work evokes in viewers. The April description of the project puts it this way: "like provenance, but for a state". For now this is a plan.
 
 <a name="where-it-sits-in-the-money-wheel"></a>
 ## The path of a sale

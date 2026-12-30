@@ -31,6 +31,8 @@ A laboratory experiment takes this road. First ASRP's own researcher learns the 
 
 Open data does not mean a proven hypothesis. The field's action on plasma is not confirmed, yeast shows no reproducible effect so far, and the plant test is designed but has given no results yet. Larger samples and repetitions in other laboratories are needed; that is why everything is published.
 
+The analysis itself is checked too. When AI models scored the images and could see the labels, their answers changed: one model picked the same sample 8 times out of 15 when blind and never when it saw the labels. Now only blind scores are counted. ASRP also recalculates its published numbers with separate open code and records which ones match, which do not and for which data are missing. This checks the calculation; it does not repeat the experiment.
+
 ## Four methods of working with dreams
 
 The dream papers rest on methods named after their authors:

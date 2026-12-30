@@ -27,7 +27,7 @@ Body Food System is an idea for personal nutrition: a person's genetic data woul
 
 **Where it comes from.** ASRP's founder Denis Banchenko [has told](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/article.en.md) how he noticed a simple thing: how a team works depends on what people eat and how. Later, while working on an electronic menu for a restaurant chain in Finland, he learned about a programme that changed the diet of a whole region. This led to the question: what if nutrition were chosen not for a region but for one person, by their genetic data and the composition of their microflora?
 
-**How it is described.** In a [text of 2021](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/alimentation-based-on-genetic-code/article.en.md) the system divides foods for a particular person into three lists: desirable, neutral and undesirable. The basis is a genetic analysis.
+**How it is described.** In an [archived text of 2021](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/alimentation-based-on-genetic-code/article.en.md) the system divides foods for a particular person into three lists: preferred, neutral and forbidden. These are the words of the text, whose publisher has not been established; ASRP has not carried out a scientific check of this division. The basis is a genetic analysis.
 
 **Why it stands next to dreams.** In ASRP's method for lucid dreams, nutrition is one of the parts. So Body Food System is designed as a common nutrition part for several courses, not as a separate diet.
 

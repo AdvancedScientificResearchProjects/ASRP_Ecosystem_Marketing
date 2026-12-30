@@ -19,9 +19,11 @@
 
 > Statuses and figures on this page are as of 29 December 2026. Every money figure here is a modelled estimate; none of them is income.
 
-**AION** is a system ASRP is building to design, develop and reverse-engineer especially complex technology: advanced aerospace transport, hyperbolic field technology, frontier and interdisciplinary science. ASRP founder Denis Banchenko also calls it "a ship-style control system for ASRP's software, engineering, scientific and educational products" (29 December 2026, translated from Russian). The name stands for Artificial Intelligence Ontological Nexus. The **agents hierarchy** is its crew: a registry of 915 AI specialists, each with a profession, tools and a reviewer.
+**AION** is ASRP's own program for working with AI. Today it is an internal prototype: a person works with different models and agents from one window. When a model wants to write a file or run a command, the program asks for permission, and the decision stays in the action log. As an everyday tool for the team AION already works. The name stands for Artificial Intelligence Ontological Nexus.
 
-Today AION is an internal prototype. It works as an everyday tool for the team; the design cycle it is being built for is written down and not built yet.
+**What it is being built for.** The goal is larger than today's tool. ASRP is building AION to design, develop and reverse-engineer especially complex technology: advanced aerospace transport, hyperbolic field technology, frontier and interdisciplinary science. ASRP founder Denis Banchenko also calls it "a ship-style control system for ASRP's software, engineering, scientific and educational products" (29 December 2026, translated from Russian). The design cycle AION is being built for is written down and not built yet.
+
+The **agents hierarchy** is its crew: a registry of 915 roles of AI specialists, each with a profession, tools and a reviewer.
 
 The two sell nothing themselves; they help a small team do more work and check it better.
 

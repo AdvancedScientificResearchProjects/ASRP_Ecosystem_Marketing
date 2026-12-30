@@ -37,15 +37,19 @@ Global Mental System (GMS): a network of people and their states of mind. A map 
 
 ## What question it asks
 
-**The authors' argument.** The [2025 paper](https://doi.org/10.33140/JIBF.03.01.03) starts not with dreams but with the labour market. Programs and robots are taking over calculation, translation and standard decisions. What is left to a person? The authors answer: what is born in a dream, in an insight, in artistic work. They call the technologies for such work "right-hemisphere" technologies.
+**The authors' argument.** The [2025 paper](https://doi.org/10.33140/JIBF.03.01.03) starts not with dreams but with the labour market. Automation is pushing out routine work, and demand for creativity and critical thinking is growing. Among the skills that will be valued the authors name meditation and lucid dreams, that is, what is born in special states of consciousness. They call the technologies for such work "right-hemisphere" technologies.
 
 **The question.** Can such a result be given a record, an author and a price, as a song or an invention has?
 
 **What remains theory in the paper.** Three things, and it is important not to confuse them with what is built:
 
-- the transfer of a state from one person to another through a neurointerface. This is a distant horizon;
+- the transfer of a state from one person to another through a neurointerface. The paper considers this possibility well-founded but describes no experiment with such a transfer. For us this is a distant horizon;
 - the quantum nature of consciousness. This is a hypothesis the authors rely on, not a result of ASRP;
 - the valuation of a dream by its "predictive power". It depends on [GFS](PRODUCT_GFS.md#what-question-it-asks), where hits and misses have not been counted yet.
+
+**How the authors describe the transfer of experience.** As a chain of five links: a person, a way to read the state, a record, a way to pass it on, another person. Paintings and music already travel this path. For a dream there is no such path yet.
+
+**What the authors themselves warn about.** The paper has a section on ethics. It asks three questions. Will personal experience lose its authenticity if it is sold? How can such records be protected from leaks? Will only people with money get access to them? The paper gives no answers. We believe they must be given before the first deal.
 
 **What can be checked already now.** The main thing needs neither a blockchain nor a neurointerface. One real deal is enough: someone buys the right to a record, for example to a drawing from a dream or to the description of an idea. There has been no such deal yet.
 

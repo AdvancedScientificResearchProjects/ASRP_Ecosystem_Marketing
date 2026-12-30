@@ -30,9 +30,9 @@ Arcanum12th is ASRP's online school. Fourteen courses are on sale: microelectron
 
 The school does five jobs at once:
 
-- **It gives research its questions.** The school is older than the research: its first courses ran in 2020. Its texts of that year already speak of an object meant to act measurably on a person, a specially grown crystal and numbered channels. The school set these out as teaching. ASRP's research later set out to test them, and there is no confirmation yet.
-- **It teaches methods that grew out of research.** The lucid-dream method was first described in a paper and then made into a course.
-- **It gives material back to research.** A student keeps a dream diary and practises; by plan, with consent, anonymised records will go into studies. One case has happened: the 2026 yeast experiment is described in the [paper](https://doi.org/10.66082/asrp-2026-003) as laboratory work of the school.
+- **It gives research its questions.** The school is older than the published research: its first courses ran in 2020, and the first paper came out in 2023. Its texts of that year already speak of an object meant to act measurably on a person, a specially grown crystal and numbered channels. The school set these out as teaching. Similar ideas also appear in ASRP's later research. There is no confirmation yet.
+- **It teaches methods that go through research.** The school already ran a course on dreams in 2020. In 2023 the method was described in a paper, and today's course relies on it.
+- **It gives material back to research.** A student keeps a dream diary and practises; by plan, with consent, anonymised records will go into studies. Students' records have not been passed to research yet. The [paper](https://doi.org/10.66082/asrp-2026-003) attributes the 2026 yeast experiment to the school, but it was carried out by ASRP founder Valeria Ovseannicova.
 - **It prepares people for the other projects.** Experts for ASRP.art, operators for the crystal, engineers for the devices.
 - **It earns.** Of an outside author's course 80% goes to the author and 20% to ASRP.
 
@@ -54,7 +54,7 @@ The course Extrasensory Perception teaches holding attention, keeping a diary an
 
 <a href="../PRODUCT_LINES.md#from-student-to-expert-on-asrpart"><img align="left" width="84" src="../assets/sections/tile-ex-expert.svg" alt="From student to ASRP.art expert"></a>
 **[From student to ASRP.art expert](../PRODUCT_LINES.md#from-student-to-expert-on-asrpart)** · built<br>
-A graduate applies and becomes one of three experts who look at a work independently before it is sold. The work receives a certificate with a QR code. The role is built on the platform, intake of applications is in development, and payment to experts is planned.<br clear="left">
+A graduate will be able to apply and become one of three experts who look at a work independently before it is sold. The work receives a certificate with a QR code. The role is built on the platform, intake of applications is in development, and payment to experts is planned.<br clear="left">
 
 <a href="../PRODUCT_LINES.md#the-engineering-ladder-and-the-embedded-kit"><img align="left" width="84" src="../assets/sections/tile-ex-eng.svg" alt="The engineering ladder"></a>
 **[The engineering ladder](../PRODUCT_LINES.md#the-engineering-ladder-and-the-embedded-kit)** · running<br>
@@ -110,7 +110,7 @@ Student, author, teacher, buyer, patron, partner, journalist. For each one the p
 
 **Being built or planned**
 
-- **Student → research.** An adult student will be able to allow anonymised records to be used in studies and pay less for the course. This plan is built but cannot be chosen yet; consent can be withdrawn.
+- **Student → research.** An adult student will be able to allow anonymised records to be used in studies and pay less for the course. This plan is in development and cannot be chosen yet; consent can be withdrawn.
 - **Graduate → art.** They will be able to train as an [ASRP.art](../PRODUCT_ART.md) expert.
 - **Graduate → crystal.** An operator will check [DAAT crystals](../PRODUCT_DAAT_CRYSTAL.md).
 - **Engineer → devices.** Graduates of the engineering courses are to work on [Inspira-X](../PRODUCT_INSPIRA_X.md) and the neural interface.

@@ -14,7 +14,7 @@ A person paints, invents a movement, remembers a dream, foresees an event. All o
 
 ## Why it was invented
 
-Fundamental science struggles to find money: its results often show only years later. In [a 2023 paper](https://doi.org/10.55186/2413046X_2023_8_8_414) ASRP's authors proposed a way out: a market where people sell dreams, ideas and art, and a fee from every deal pays for research. The paper calls it Banchenko-Market. A person is paid for what they made, and science gets its next experiment. The market is still planned.
+Fundamental science struggles to find money: its results often show only years later. In [a 2023 paper](https://doi.org/10.55186/2413046X_2023_8_8_414) ASRP's authors proposed paying for research by selling their own digital works and described a market around lucid dreams. An exchange with a fee appeared in the plans later. The paper calls it Banchenko-Market. A person is paid for what they made, and science gets its next experiment. The market is still planned.
 
 Why now. Programs already keep the books, translate texts and write code. What they find hardest is what a person does in a dream, in a flash of insight and in art. ASRP's founders believe this is the work that will grow in value, and they want to build in advance what it lacks: a record, an author's name and a price.
 
@@ -22,7 +22,7 @@ Why now. Programs already keep the books, translate texts and write code. What t
 
 A dream itself cannot be sold, but a record of it can: a text, a drawing, a video of a movement and, in the future, brain signals. It is like a song: you cannot touch a melody, yet it has an author, a recording and rights. ASRP calls such a record a **mental object**. Each will have an author, a description, a category and a number.
 
-In ASRP's papers these words also have a second, harder meaning. In a [2025 paper](https://doi.org/10.33140/JIBF.03.01.03) a mental object is something made by the mind that keeps a stable form and content, like a painting. In spring 2026 the founders went further and described it as a stable pattern of brain activity that can be found in a recording of signals and one day passed to another person. Writing down the story of a dream, measuring a signal and passing on an experience are three different tasks. Between them lies one more question: can the same state be recognised in a new recording. The first can be done today. ASRP works on the second in its studies; the third remains a distant goal, and the group cannot show it yet.
+In ASRP's papers these words also have a second, harder meaning. In a [2025 paper](https://doi.org/10.33140/JIBF.03.01.03) a mental object is something that is made by the mind, keeps a stable form and content, like a painting, and, in the authors' view, can be perceived by other people, even in a dream. The last point has not been shown. In spring 2026 the founders went further and described it as a stable pattern of brain activity that can be found in a recording of signals and one day passed to another person. Writing down the story of a dream, measuring a signal and passing on an experience are three different tasks. Between them lies one more question: can the same state be recognised in a new recording. The first can be done today. ASRP plans to study the second; the third remains a distant goal, and the group cannot show it yet.
 
 ## What it includes
 

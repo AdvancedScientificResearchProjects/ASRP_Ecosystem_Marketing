@@ -67,7 +67,7 @@
 
 <a href="https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"><img align="left" width="84" src="../assets/sections/tile-hub-media.svg" alt="ASRP_ASRP.media_Documents: материалы СМИ"></a>
 **[ASRP_ASRP.media_Documents: материалы СМИ](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents)** · работает<br>
-29 материалов ASRP.media: 18 интервью, девять статей и два исследовательских материала.<br clear="left">
+29 материалов ASRP.media из 31, вышедшего на сайте: 18 интервью, девять статей и два исследовательских материала.<br clear="left">
 
 <a href="https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents"><img align="left" width="84" src="../assets/sections/tile-hub-press.svg" alt="ASRP_ASRP.press_Documents: что писала пресса"></a>
 **[ASRP_ASRP.press_Documents: что писала пресса](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents)** · работает<br>

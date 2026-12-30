@@ -20,6 +20,8 @@ An AI agent is a program built on a language model and given one profession: a s
 
 An example: in the [ASRP.media](../PRODUCT_MEDIA.md) newsroom 30 agents prepare drafts of articles, and every publication passes through two different people. No agent can publish anything on its own.
 
+Another example, from the laboratory. The program in which several AI models scored images of blood plasma blind was made from part of the journal's application, and the code for the yeast experiment was modelled on it. In the test with plant photographs the frames are also shown mirrored: this shows whether a model picks the plant or just a side of the picture.
+
 ## Our own agents: 915 roles
 
 The roles form a hierarchy, like departments in an institute: medicine, neuroscience, physics, electronics, biology, statistics, law, design, journalism. Each role has a written description: what the agent can do, which tools it uses and to whom it hands the work. If the right specialist is missing, the system says so, and a new role is described. 866 of the 915 roles have passed self-checking.
@@ -41,7 +43,7 @@ AION is fitted to a kind of work with packages. Two are ready: IT, for repositor
 
 ## People learn to work with AI
 
-Everyone at ASRP works this way: a task goes to an agent, and a result is accepted only with a record of its review. Staff and contractors are taught this. For everyone else the [Arcanum12th school](../SCHOOL.md) has the course AI Agents.
+Everyone at ASRP works this way: a task goes to an agent, and a result is accepted only with a record of its review. Staff and contractors are taught this. For everyone else the [Arcanum12th school](../SCHOOL.md) has the course AI Agents: it is on sale, and its programme is still being written.
 
 ## Shared memory
 
@@ -78,7 +80,7 @@ Who has signed in, whether the author is accredited, what is paid for: asrp.tech
 
 <a href="../CONTRACT_ENGINEERING.md"><img align="left" width="84" src="../assets/sections/tile-contract.svg" alt="Contract engineering"></a>
 **[Contract engineering](../CONTRACT_ENGINEERING.md)** · running<br>
-ASRP's engineers also write software for outside clients: telephony, voice AI, platforms for office work. Two examples, clients not named, are in the [open portfolio](https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public).<br clear="left">
+ASRP's engineers also write software for outside clients: telephony, voice AI, platforms for office work. The main work there is not connecting programs but deciding in advance which system answers for which fact about a call. Two examples, clients not named, are in the [open portfolio](https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public).<br clear="left">
 
 ## Where next
 
