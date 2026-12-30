@@ -894,8 +894,8 @@
      "ru": "Прогнозы",
      "fact_en": "politics, markets, geophysical events; no accuracy is claimed",
      "fact_ru": "политика, рынки, геофизические события; точность не заявлена",
-     "detail_en": "A match between a dream and a real event is a forecast case. In the founder’s design GFS covers politics, markets and geophysical events. No accuracy is claimed, and there is no open log of dated forecasts yet.",
-     "detail_ru": "Совпадение сна с реальным событием — это прогностический случай. По замыслу основателя GFS охватывает политику, рынки и геофизические события. Точность не заявлена, открытого журнала прогнозов с датами пока нет.",
+     "detail_en": "A match between a dream and a real event is a forecast case. A distinction matters here. If a dream resembles yesterday’s news, only a likeness has been found. A record becomes a forecast when it is made, with a date, before the event. And to learn whether the dream helped, the hits are compared with how often such an event is guessed without it; this check is proposed in the open research agenda and has not been run yet. In the founder’s design GFS covers politics, markets and geophysical events. No accuracy is claimed, and there is no open log of dated forecasts yet.",
+     "detail_ru": "Совпадение сна с реальным событием — это прогностический случай. Здесь важно различие. Если сон напомнил о вчерашней новости, найдено только сходство. Прогнозом запись становится, когда она сделана с датой до события. А чтобы понять, помог ли сон, попадания сравнивают с тем, как часто такое событие угадывают и без него; эта проверка предложена в открытой исследовательской повестке и ещё не проведена. По замыслу основателя GFS охватывает политику, рынки и геофизические события. Точность не заявлена, открытого журнала прогнозов с датами пока нет.",
      "sources": [
       "tz",
       "gfs"
