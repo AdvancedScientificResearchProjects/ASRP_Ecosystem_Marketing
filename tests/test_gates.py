@@ -10,12 +10,15 @@ import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'tools'))
-import nav
-import sections_art
-
-
 # the cards are measured with Pillow and a font of macOS, as the section pictures are; elsewhere the comparison is skipped
-@unittest.skipUnless(importlib.util.find_spec("PIL") and os.path.exists("/System/Library/Fonts/Helvetica.ttc"), "needs Pillow and the macOS font")
+# and the drawing modules, which need Pillow, are not even imported
+CAN_DRAW = bool(importlib.util.find_spec("PIL")) and os.path.exists("/System/Library/Fonts/Helvetica.ttc")
+if CAN_DRAW:
+    import nav
+    import sections_art
+
+
+@unittest.skipUnless(CAN_DRAW, "needs Pillow and the macOS font")
 class HeaderCards(unittest.TestCase):
     def test_cards_follow_headers_in_both_layouts(self):
         assets = ROOT / "docs/assets/sections"
