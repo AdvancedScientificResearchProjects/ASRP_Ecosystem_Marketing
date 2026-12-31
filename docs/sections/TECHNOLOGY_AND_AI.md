@@ -6,9 +6,9 @@
 
 We build our work around artificial intelligence. We have our own AI agents: 915 roles, from neuroscience to journalism. Our own engineering command centre, AION: we are building it to run software, engineering, research and education projects in one system. Our own shared memory, from which the agents take facts. The team is three people, and we always have the last word.
 
-<picture><source media="(max-width: 600px)" srcset="../assets/sections/open-tech-mobile.en.svg"><img src="../assets/sections/open-tech.en.svg" width="100%" alt="On the left a cloud of dozens of linked dots, the AI agents. A finished draft goes from them to a person, who puts a green mark on it."></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/sections/header-tech-mobile.en.svg"><img src="../assets/sections/header-tech.en.svg" width="100%" alt="A person sets the goal and approves actions. AION applies the rules and tracks progress. A separate reviewer checks the result. AION is an internal prototype."></picture>
 
-*On the left a cloud of dozens of linked dots, the AI agents. A finished draft goes from them to a person, who puts a green mark on it.*
+*A person sets the goal and approves actions. AION applies the rules and tracks progress. A separate reviewer checks the result. AION is an internal prototype.*
 
 **Straight to:** [agents](#our-own-agents-915-roles) · [AION](#aion-the-engineering-command-centre) · [shared memory](#shared-memory) · [engineering by contract](#engineering-by-contract)
 

@@ -8,6 +8,10 @@
 
 </div>
 
+<picture><source media="(max-width: 600px)" srcset="../assets/sections/header-market-direction-debates-mobile.en.svg"><img src="../assets/sections/header-market-direction-debates.en.svg" width="100%" alt="Sixteen squares represent areas of the ecosystem. ASRP considers the case for and against pursuing each one over the next two years."></picture>
+
+*Sixteen squares represent areas of the ecosystem. ASRP considers the case for and against pursuing each one over the next two years.*
+
 This page sets the strongest arguments for and against each ecosystem direction side by side, each tied to register ids. It is for readers who want to see both sides before deciding what to pursue.
 
 **On this page**

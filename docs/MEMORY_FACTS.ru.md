@@ -7,9 +7,9 @@
 <!-- section-nav:start -->
 <!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-memory-facts-mobile.ru.svg"><img src="assets/sections/open-memory-facts.ru.svg" width="100%" alt="Четыре воздушных шара с цифрами, и каждый привязан к камню. Цифра — это то, что ASRP говорит о себе, а камень — запись, в которой видно, откуда эта цифра взята."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-memory-facts-mobile.ru.svg"><img src="assets/sections/header-memory-facts.ru.svg" width="100%" alt="Слои показывают связь утверждения с записью общей памяти и документом. У записи указаны источник, дата и статус."></picture>
 
-*Четыре воздушных шара с цифрами, и каждый привязан к камню. Цифра — это то, что ASRP говорит о себе, а камень — запись, в которой видно, откуда эта цифра взята.*
+*Слои показывают связь утверждения с записью общей памяти и документом. У записи указаны источник, дата и статус.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-memory-facts-mobile.ru.svg"><img src="assets/sections/facts-memory-facts.ru.svg" width="100%" alt="Главное. 14 исследований: в общем списке; 11 работ: статьи и отчёты; 7 заявок: поданы в 6 семействах; 5 открытых: исследований из 14"></picture>
 
@@ -22,6 +22,10 @@
 Каждое утверждение этого репозитория о цифрах, патентах, людях и деньгах сверено с фактом в общей памяти [ASRP_All_Memory](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory). Статус факта: *задокументировано* — документ это показывает (не значит, что утверждение истинно); *заявлено* — так говорит проект или владелец. Денежные цифры и модели — со слов владельца или модельные, не проверены.
 
 ## Утверждения
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-memory-facts-mobile.ru.svg"><img src="assets/sections/open-memory-facts.ru.svg" width="100%" alt="Четыре воздушных шара с цифрами, и каждый привязан к камню. Цифра — это то, что ASRP говорит о себе, а камень — запись, в которой видно, откуда эта цифра взята."></picture>
+
+*Четыре воздушных шара с цифрами, и каждый привязан к камню. Цифра — это то, что ASRP говорит о себе, а камень — запись, в которой видно, откуда эта цифра взята.*
 
 | Утверждение · статус | Как мы это говорим · факт |
 |---|---|

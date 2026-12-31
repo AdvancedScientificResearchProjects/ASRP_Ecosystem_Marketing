@@ -9,9 +9,9 @@
 
 **Stage:** <img src="assets/sections/stage-3.en.svg" height="24" align="absmiddle" alt="planned">
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-fbhfs-mobile.en.svg"><img src="assets/sections/open-product-fbhfs.en.svg" width="100%" alt="On the left is the emitter; on the right, dotted, a dummy of the same shape that creates no field. Between them is what the hypothesis is tested on: a drop of blood plasma on glass, a dish of yeast and a sprout. In place of an answer there is a question mark: the first trials have not established an effect, and the comparison with such a dummy is still ahead. The look of the device is only illustrative."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-product-fbhfs-mobile.en.svg"><img src="assets/sections/header-product-fbhfs.en.svg" width="100%" alt="The surface illustrates the FBHFS geometry hypothesis. The physical field distribution has not been measured. Its relationship to changes in samples remains to be tested."></picture>
 
-*On the left is the emitter; on the right, dotted, a dummy of the same shape that creates no field. Between them is what the hypothesis is tested on: a drop of blood plasma on glass, a dish of yeast and a sprout. In place of an answer there is a question mark: the first trials have not established an effect, and the comparison with such a dummy is still ahead. The look of the device is only illustrative.*
+*The surface illustrates the FBHFS geometry hypothesis. The physical field distribution has not been measured. Its relationship to changes in samples remains to be tested.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-product-fbhfs-mobile.en.svg"><img src="assets/sections/facts-product-fbhfs.en.svg" width="100%" alt="In short. 7 parts: in the system (planned); 990 images: yeast, 2026; 101 photographs: blood plasma, 2026; Application filed: 8 November 2025"></picture>
 
@@ -26,6 +26,10 @@
 Some mathematicians describe space and time with a geometry in which distance works differently from the one we learn at school. It is called hyperbolic. ASRP asks whether a device built around that geometry could create a field that influences living matter. This is a hypothesis. Such a field is not part of established physics, and nobody has yet shown that it exists.
 
 ## What exactly is being tested
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-fbhfs-mobile.en.svg"><img src="assets/sections/open-product-fbhfs.en.svg" width="100%" alt="On the left is the emitter; on the right, dotted, a dummy of the same shape that creates no field. Between them is what the hypothesis is tested on: a drop of blood plasma on glass, a dish of yeast and a sprout. In place of an answer there is a question mark: the first trials have not established an effect, and the comparison with such a dummy is still ahead. The look of the device is only illustrative."></picture>
+
+*On the left is the emitter; on the right, dotted, a dummy of the same shape that creates no field. Between them is what the hypothesis is tested on: a drop of blood plasma on glass, a dish of yeast and a sprout. In place of an answer there is a question mark: the first trials have not established an effect, and the comparison with such a dummy is still ahead. The look of the device is only illustrative.*
 
 **One hypothesis for three experiments.** The field changes not the sample itself but the pace of what happens in it. The authors call this chrono-regulation and add at once that they mean the speed of processes in the sample, not time as such. The emitter has programmes, called channels. The developer labelled channel 19 as "acceleration" and channel 21 as "slowing down".
 

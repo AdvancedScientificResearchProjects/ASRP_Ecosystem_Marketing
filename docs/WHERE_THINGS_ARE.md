@@ -7,9 +7,9 @@
 <!-- section-nav:start -->
 <!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-where-things-are-mobile.en.svg"><img src="assets/sections/open-where-things-are.en.svg" width="100%" alt="A post with five signs: research, patent applications, media, shared memory and software. Each subject has its own repository, an open folder on the GitHub website that anyone can read."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-where-things-are-mobile.en.svg"><img src="assets/sections/header-where-things-are.en.svg" width="100%" alt="A compass marks the directory of ASRP repositories for scientific data, course materials and editorial archives."></picture>
 
-*A post with five signs: research, patent applications, media, shared memory and software. Each subject has its own repository, an open folder on the GitHub website that anyone can read.*
+*A compass marks the directory of ASRP repositories for scientific data, course materials and editorial archives.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-where-things-are-mobile.en.svg"><img src="assets/sections/facts-where-things-are.en.svg" width="100%" alt="In short. 5 studies: code, data and method (running); Press archive: what was written of ASRP (running); Shared memory: facts with sources (running); Files for AI: ASRP in brief (running)"></picture>
 
@@ -20,6 +20,10 @@
 > Which public repository of ASRP holds what. The tables are generated from `metadata.yaml`.
 
 ## Repositories
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-where-things-are-mobile.en.svg"><img src="assets/sections/open-where-things-are.en.svg" width="100%" alt="A post with five signs: research, patent applications, media, shared memory and software. Each subject has its own repository, an open folder on the GitHub website that anyone can read."></picture>
+
+*A post with five signs: research, patent applications, media, shared memory and software. Each subject has its own repository, an open folder on the GitHub website that anyone can read.*
 
 This repository is the entry point to the ASRP ecosystem, not a registry, press archive or offer: research records live in the Research Hub, patent records in the Patents Hub, and this repository links them.
 

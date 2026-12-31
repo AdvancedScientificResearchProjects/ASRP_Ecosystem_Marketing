@@ -7,9 +7,9 @@
 <!-- section-nav:start -->
 <!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-legal-entities-mobile.ru.svg"><img src="assets/sections/open-legal-entities.ru.svg" width="100%" alt="Слева — пальма Флориды, справа — юрта в казахской степи. Между ними — регистрационные листы двух компаний."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-legal-entities-mobile.ru.svg"><img src="assets/sections/header-legal-entities.ru.svg" width="100%" alt="На временной шкале отмечены регистрации ASRP LLC во Флориде в 2017 году и ТОО «ПНИР» в Казахстане в 2024 году."></picture>
 
-*Слева — пальма Флориды, справа — юрта в казахской степи. Между ними — регистрационные листы двух компаний.*
+*На временной шкале отмечены регистрации ASRP LLC во Флориде в 2017 году и ТОО «ПНИР» в Казахстане в 2024 году.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-legal-entities-mobile.ru.svg"><img src="assets/sections/facts-legal-entities.ru.svg" width="100%" alt="Главное. ASRP LLC: Флорида, с 2017 года; ТОО ПНИР: Байконур, с 2024 года; 7 заявок: поданы изобретателями; Годовые отчёты: поданы за 2024–2026"></picture>
 
@@ -18,6 +18,10 @@
 > Статусы и цифры на этой странице приведены на 2 квартал 2026, если не указана другая дата. Это наши собственные данные; независимо они не перепроверялись.
 
 ## Юр. лица и публичная верификация
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-legal-entities-mobile.ru.svg"><img src="assets/sections/open-legal-entities.ru.svg" width="100%" alt="Слева — пальма Флориды, справа — юрта в казахской степи. Между ними — регистрационные листы двух компаний."></picture>
+
+*Слева — пальма Флориды, справа — юрта в казахской степи. Между ними — регистрационные листы двух компаний.*
 
 **ASRP — мультиюрисдикционная группа.** В текущий периметр входят два юрлица: операционный US LLC **ASRP LLC** (Флорида, с 2017) и <!-- claim:s-legal-pnir-2024 -->**ТОО ПНИР** в Казахстане (Байконур, 2024)<!-- /claim:s-legal-pnir-2024 --> — адрес для патентной переписки. Florida LLC и ТОО проверяются через публичные реестры. <!-- claim:s-legal-uk-dissolved -->Бывшая компания в **Великобритании** ликвидирована в 2019 году; её восстановление не задокументировано.<!-- /claim:s-legal-uk-dissolved -->
 

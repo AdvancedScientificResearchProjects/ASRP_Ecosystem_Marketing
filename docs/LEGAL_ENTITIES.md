@@ -7,9 +7,9 @@
 <!-- section-nav:start -->
 <!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-legal-entities-mobile.en.svg"><img src="assets/sections/open-legal-entities.en.svg" width="100%" alt="A Florida palm on the left, a yurt in the Kazakh steppe on the right. Between them, the registration papers of the two companies."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-legal-entities-mobile.en.svg"><img src="assets/sections/header-legal-entities.en.svg" width="100%" alt="The timeline shows the registration of ASRP LLC in Florida in 2017 and PNIR LLP in Kazakhstan in 2024."></picture>
 
-*A Florida palm on the left, a yurt in the Kazakh steppe on the right. Between them, the registration papers of the two companies.*
+*The timeline shows the registration of ASRP LLC in Florida in 2017 and PNIR LLP in Kazakhstan in 2024.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-legal-entities-mobile.en.svg"><img src="assets/sections/facts-legal-entities.en.svg" width="100%" alt="In short. ASRP LLC: Florida, since 2017; ТОО ПНИР: Baikonur, since 2024; 7 applications: filed by the inventors; Annual reports: filed for 2024–2026"></picture>
 
@@ -18,6 +18,10 @@
 > Statuses and figures on this page are as of 2026-Q2 unless a date is given. They are our own data; they have not been independently re-verified.
 
 ## Legal Entities & Registry Verification
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-legal-entities-mobile.en.svg"><img src="assets/sections/open-legal-entities.en.svg" width="100%" alt="A Florida palm on the left, a yurt in the Kazakh steppe on the right. Between them, the registration papers of the two companies."></picture>
+
+*A Florida palm on the left, a yurt in the Kazakh steppe on the right. Between them, the registration papers of the two companies.*
 
 **ASRP operates as a multi-jurisdiction group.** The two legal entities currently in scope are: the U.S. operational **ASRP LLC** (Florida, active since 2017), and <!-- claim:s-legal-pnir-2024 -->**ТОО ПНИР** in Kazakhstan (Baikonur, 2024)<!-- /claim:s-legal-pnir-2024 -->, which serves as the address for patent correspondence. The Florida and Kazakhstan entities are verifiable through public registries. <!-- claim:s-legal-uk-dissolved -->The former **United Kingdom entity** was dissolved in 2019; no reinstatement is documented.<!-- /claim:s-legal-uk-dissolved -->
 

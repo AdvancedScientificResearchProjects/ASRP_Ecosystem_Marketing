@@ -7,9 +7,9 @@
 <!-- section-nav:start -->
 <!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-at-a-glance-mobile.en.svg"><img src="assets/sections/open-at-a-glance.en.svg" width="100%" alt="Three sheets with statements: verified, stated with a link, not verified."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-at-a-glance-mobile.en.svg"><img src="assets/sections/header-at-a-glance.en.svg" width="100%" alt="A lens singles out one record. The ASRP profile links to publications and registration records so readers can check individual claims."></picture>
 
-*Three sheets with statements: verified, stated with a link, not verified.*
+*A lens singles out one record. The ASRP profile links to publications and registration records so readers can check individual claims.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-at-a-glance-mobile.en.svg"><img src="assets/sections/facts-at-a-glance.en.svg" width="100%" alt="In short. 14 studies: 5 public repositories; 11 publications: and reports; 7 applications: in 6 families; 4 services: online, Q2 2026"></picture>
 
@@ -95,6 +95,10 @@ We report first isolated orders and sales (owner-reported, not verified) but pub
 revenue. Details: [Ecosystem map and component status](ECOSYSTEM.md).
 
 ## Proof points
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-at-a-glance-mobile.en.svg"><img src="assets/sections/open-at-a-glance.en.svg" width="100%" alt="Three sheets with statements: verified, stated with a link, not verified."></picture>
+
+*Three sheets with statements: verified, stated with a link, not verified.*
 
 Check status legend: **VERIFIED** = checked by an automated request on 17 November 2026;
 **STATED** = taken from the source documents with a public link you can follow, not re-checked;

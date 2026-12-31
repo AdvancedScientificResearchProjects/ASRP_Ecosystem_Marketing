@@ -7,9 +7,9 @@
 <!-- section-nav:start -->
 <!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-ecosystem-mobile.ru.svg"><img src="assets/sections/open-ecosystem.ru.svg" width="100%" alt="Дерево: корни — это исследования, на ветвях — школа, медиа, искусство, программы, сны и товары."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-ecosystem-mobile.ru.svg"><img src="assets/sections/header-ecosystem.ru.svg" width="100%" alt="Вокруг общего центра расположены проекты из разных кластеров ASRP. На карте видны связи исследований, технологий, образования и медиа."></picture>
 
-*Дерево: корни — это исследования, на ветвях — школа, медиа, искусство, программы, сны и товары.*
+*Вокруг общего центра расположены проекты из разных кластеров ASRP. На карте видны связи исследований, технологий, образования и медиа.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-ecosystem-mobile.ru.svg"><img src="assets/sections/facts-ecosystem.ru.svg" width="100%" alt="Главное. Один аккаунт: зовётся ASRP ID; Сеть GMS: сны, прогнозы, права (план); 7 заявок: в 6 семействах; 14 исследований: в 8 семействах"></picture>
 
@@ -55,6 +55,10 @@
 - 💱 **Коммерция и Lifestyle** — ASRP.exchange, ASRP.fashion, Kapusta.money, Body Food System.
 
 ## Карта экосистемы
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-ecosystem-mobile.ru.svg"><img src="assets/sections/open-ecosystem.ru.svg" width="100%" alt="Дерево: корни — это исследования, на ветвях — школа, медиа, искусство, программы, сны и товары."></picture>
+
+*Дерево: корни — это исследования, на ветвях — школа, медиа, искусство, программы, сны и товары.*
 
 > Цифры из источников по направлениям экосистемы: [Направления экосистемы — указатель](market/ECOSYSTEM_DIRECTIONS.ru.md)
 

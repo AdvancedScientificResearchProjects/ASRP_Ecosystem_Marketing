@@ -7,9 +7,9 @@
 <!-- section-nav:start -->
 <!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-history-2026q2-mobile.en.svg"><img src="assets/sections/open-history-2026q2.en.svg" width="100%" alt="Old snapshots on a line, marked Q2 2026. Under each figure the page says what has changed since."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-history-2026q2-mobile.en.svg"><img src="assets/sections/header-history-2026q2.en.svg" width="100%" alt="Open arcs around the crystal illustrate the proposed study of human responses in the archived Q2 2026 DAAT diagram."></picture>
 
-*Old snapshots on a line, marked Q2 2026. Under each figure the page says what has changed since.*
+*Open arcs around the crystal illustrate the proposed study of human responses in the archived Q2 2026 DAAT diagram.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-history-2026q2-mobile.en.svg"><img src="assets/sections/facts-history-2026q2.en.svg" width="100%" alt="In short. 9 figures: kept unchanged; Q2 2026: a record of that time; What is true now: linked at each figure"></picture>
 
@@ -18,6 +18,10 @@
 <!-- section-nav:end -->
 
 > **This page is a record, not the current state.** It keeps the nine figures that described ASRP in Q2 2026, unchanged. Their statuses were stated by the project and were not independently verified. The current picture, as of 29 December 2026, is on the pages linked under each figure and on the [Money wheel](MONEY_WHEEL.md) page.
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-history-2026q2-mobile.en.svg"><img src="assets/sections/open-history-2026q2.en.svg" width="100%" alt="Old snapshots on a line, marked Q2 2026. Under each figure the page says what has changed since."></picture>
+
+*Old snapshots on a line, marked Q2 2026. Under each figure the page says what has changed since.*
 
 <a id="ecosystem-flow"></a>
 ## How the parts feed each other

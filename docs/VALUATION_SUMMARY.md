@@ -7,9 +7,9 @@
 <!-- section-nav:start -->
 <!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-valuation-summary-mobile.en.svg"><img src="assets/sections/open-valuation-summary.en.svg" width="100%" alt="Four magnifying glasses on one stand: what has been built, what the research is worth, what it may become and what is sold."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-valuation-summary-mobile.en.svg"><img src="assets/sections/header-valuation-summary.en.svg" width="100%" alt="Four lenses distinguish asset development costs, research programmes, valuation scenarios and sales projections. These measures cannot be added together."></picture>
 
-*Four magnifying glasses on one stand: what has been built, what the research is worth, what it may become and what is sold.*
+*Four lenses distinguish asset development costs, research programmes, valuation scenarios and sales projections. These measures cannot be added together.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-valuation-summary-mobile.en.svg"><img src="assets/sections/facts-valuation-summary.en.svg" width="100%" alt="In short. A model: internal estimates; 4 lenses: never added up; 7 applications: filed, in 6 families"></picture>
 
@@ -22,6 +22,10 @@
 ---
 
 ## In plain words
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-valuation-summary-mobile.en.svg"><img src="assets/sections/open-valuation-summary.en.svg" width="100%" alt="Four magnifying glasses on one stand: what has been built, what the research is worth, what it may become and what is sold."></picture>
+
+*Four magnifying glasses on one stand: what has been built, what the research is worth, what it may become and what is sold.*
 
 This page answers a question that investors and partners ask: what could ASRP be worth? The honest answer is that **ASRP has no market price**. Nobody has bought the company and no outside party has valued it. There is an internal calculation, and it answers four different questions:
 

@@ -7,9 +7,9 @@
 <!-- section-nav:start -->
 <!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-at-a-glance-mobile.ru.svg"><img src="assets/sections/open-at-a-glance.ru.svg" width="100%" alt="Три листа с утверждениями: проверено, заявлено со ссылкой, не проверено."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-at-a-glance-mobile.ru.svg"><img src="assets/sections/header-at-a-glance.ru.svg" width="100%" alt="Объектив выделяет одну запись среди документов. В профиле ASRP приведены ссылки на публикации и реестры, по которым можно проверить отдельные утверждения."></picture>
 
-*Три листа с утверждениями: проверено, заявлено со ссылкой, не проверено.*
+*Объектив выделяет одну запись среди документов. В профиле ASRP приведены ссылки на публикации и реестры, по которым можно проверить отдельные утверждения.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-at-a-glance-mobile.ru.svg"><img src="assets/sections/facts-at-a-glance.ru.svg" width="100%" alt="Главное. 14 исследований: 5 открытых репозиториев; 11 публикаций: и отчётов; 7 заявок: в 6 семействах; 4 сервиса: в сети, 2 кв. 2026"></picture>
 
@@ -101,6 +101,10 @@ $164,1 тыс.; пожертвования, не выручка). Подтвер
 Подробнее: [Карта экосистемы и статус компонентов](ECOSYSTEM.ru.md).
 
 ## Подтверждения
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-at-a-glance-mobile.ru.svg"><img src="assets/sections/open-at-a-glance.ru.svg" width="100%" alt="Три листа с утверждениями: проверено, заявлено со ссылкой, не проверено."></picture>
+
+*Три листа с утверждениями: проверено, заявлено со ссылкой, не проверено.*
 
 За каждой цифрой на этой странице стоит источник. Ниже видно, что можно открыть и проверить самому, а что пока известно только с наших слов.
 

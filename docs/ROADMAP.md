@@ -7,9 +7,9 @@
 <!-- section-nav:start -->
 <!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-roadmap-mobile.en.svg"><img src="assets/sections/open-roadmap.en.svg" width="100%" alt="A mountain trail with five flags. A tent already stands at the first one, the other four are dotted."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-roadmap-mobile.en.svg"><img src="assets/sections/header-roadmap.en.svg" width="100%" alt="Points on a schematic landscape illustrate the planned EcoMonitor map. A demo is available. Publishing a map with real observations is a future step."></picture>
 
-*A mountain trail with five flags. A tent already stands at the first one, the other four are dotted.*
+*Points on a schematic landscape illustrate the planned EcoMonitor map. A demo is available. Publishing a map with real observations is a future step.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-roadmap-mobile.en.svg"><img src="assets/sections/facts-roadmap.en.svg" width="100%" alt="In short. 5 phases: from science to pharma; 14 courses: already on sale (running); DAAT crystal: launch 12 January 2027 (in development); Inspira-X: launch 13 April 2027 (in development)"></picture>
 
@@ -66,6 +66,10 @@ Each project is given its stage as of 30 December 2026 and its next step. The ne
 Below is the plan of Q2 2026 as it was drawn up.
 
 ## Product & R&D Rollout
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-roadmap-mobile.en.svg"><img src="assets/sections/open-roadmap.en.svg" width="100%" alt="A mountain trail with five flags. A tent already stands at the first one, the other four are dotted."></picture>
+
+*A mountain trail with five flags. A tent already stands at the first one, the other four are dotted.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/strip-roadmap-mobile.en.svg"><img src="assets/sections/strip-roadmap.en.svg" width="100%" alt="Five phases of the Q2 2026 plan: 0–3 months, test the effect; 3–9 months, target: revenue; 6–18 months, nutrition MVP; 12–24 months, neurosystems; 2+ years, pharma, clinics"></picture>
 

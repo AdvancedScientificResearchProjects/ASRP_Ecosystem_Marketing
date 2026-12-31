@@ -7,9 +7,9 @@
 <!-- section-nav:start -->
 <!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-outreach-mobile.ru.svg"><img src="assets/sections/open-outreach.ru.svg" width="100%" alt="Ночное море и три бутылки с письмами: так исследование отправляется к тем, кто может ответить."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-outreach-mobile.ru.svg"><img src="assets/sections/header-outreach.ru.svg" width="100%" alt="Воронка показывает предполагаемый путь от публикации до обращения к специалисту. Данных о числе переходов между этапами нет."></picture>
 
-*Ночное море и три бутылки с письмами: так исследование отправляется к тем, кто может ответить.*
+*Воронка показывает предполагаемый путь от публикации до обращения к специалисту. Данных о числе переходов между этапами нет.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-outreach-mobile.ru.svg"><img src="assets/sections/facts-outreach.ru.svg" width="100%" alt="Главное. 3 случая: разобраны по шагам; Открытые данные: репозиторий до письма; Частные лица: имена не названы"></picture>
 
@@ -18,6 +18,10 @@
 > Статусы и цифры на этой странице приведены на 2 квартал 2026, если не указана другая дата. Это наши собственные данные; независимо они не перепроверялись.
 
 ## Динамика аутрича
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-outreach-mobile.ru.svg"><img src="assets/sections/open-outreach.ru.svg" width="100%" alt="Ночное море и три бутылки с письмами: так исследование отправляется к тем, кто может ответить."></picture>
+
+*Ночное море и три бутылки с письмами: так исследование отправляется к тем, кто может ответить.*
 
 Внешние реакции на публикации ASRP и воронка аутрича за ними (публично никем не подтверждены).
 

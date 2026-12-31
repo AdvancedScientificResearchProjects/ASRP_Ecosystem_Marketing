@@ -9,15 +9,19 @@
 
 **Стадия:** <img src="assets/sections/stage-5.ru.svg" height="24" align="absmiddle" alt="в разработке">
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-video-mobile.ru.svg"><img src="assets/sections/open-video.ru.svg" width="100%" alt="Хлопушка и доска с планом фильма. В центре доски колба, вокруг неё школа, медиа, сны и искусство."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-video-mobile.ru.svg"><img src="assets/sections/header-video.ru.svg" width="100%" alt="Три кадра киноленты обозначают исследования, образование и искусство. Пока фильм готовится, связи этих направлений можно изучить по карте проектов ASRP."></picture>
 
-*Хлопушка и доска с планом фильма. В центре доски колба, вокруг неё школа, медиа, сны и искусство.*
+*Три кадра киноленты обозначают исследования, образование и искусство. Пока фильм готовится, связи этих направлений можно изучить по карте проектов ASRP.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-video-mobile.ru.svg"><img src="assets/sections/facts-video.ru.svg" width="100%" alt="Главное. Исследования: в центре фильма; Проекты: вокруг исследований; Пять минут: на чтение о главном"></picture>
 
 <!-- section-nav:end -->
 
 Новый фильм готовится. Он покажет ASRP такой, какая она сегодня: в центре исследования, вокруг них проекты.
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-video-mobile.ru.svg"><img src="assets/sections/open-video.ru.svg" width="100%" alt="Хлопушка и доска с планом фильма. В центре доски колба, вокруг неё школа, медиа, сны и искусство."></picture>
+
+*Хлопушка и доска с планом фильма. В центре доски колба, вокруг неё школа, медиа, сны и искусство.*
 
 Пока фильм не готов, то же самое можно прочитать:
 

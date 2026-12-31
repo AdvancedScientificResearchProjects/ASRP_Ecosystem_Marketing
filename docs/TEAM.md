@@ -7,9 +7,9 @@
 <!-- section-nav:start -->
 <!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-team-mobile.en.svg"><img src="assets/sections/open-team.en.svg" width="100%" alt="Three desks: a route map, a flask with a sprout, a laptop with code. These are signs of the work, not portraits."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-team-mobile.en.svg"><img src="assets/sections/header-team.en.svg" width="100%" alt="The three vertices represent executive leadership, biomedical engineering and technology at ASRP."></picture>
 
-*Three desks: a route map, a flask with a sprout, a laptop with code. These are signs of the work, not portraits.*
+*The three vertices represent executive leadership, biomedical engineering and technology at ASRP.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-team-mobile.en.svg"><img src="assets/sections/facts-team.en.svg" width="100%" alt="In short. Denis Banchenko: Founder &amp; CEO; Valeria Ovseannicova: Founder, CBE; Mykhailo Kapustin: Co-Founder, CTO"></picture>
 
@@ -18,6 +18,10 @@
 > Statuses and figures on this page are as of 2026-Q2 unless a date is given. They are our own data; they have not been independently re-verified.
 
 ## Leadership Team
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-team-mobile.en.svg"><img src="assets/sections/open-team.en.svg" width="100%" alt="Three desks: a route map, a flask with a sprout, a laptop with code. These are signs of the work, not portraits."></picture>
+
+*Three desks: a route map, a flask with a sprout, a laptop with code. These are signs of the work, not portraits.*
 
 Denis Banchenko (Founder & CEO), Valeria Ovseannicova (Founder), Mykhailo Kapustin (CTO).
 

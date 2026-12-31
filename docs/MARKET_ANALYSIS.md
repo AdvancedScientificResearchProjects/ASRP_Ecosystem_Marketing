@@ -8,6 +8,10 @@
 
 </div>
 
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-market-analysis-mobile.en.svg"><img src="assets/sections/header-market-analysis.en.svg" width="100%" alt="The ring around the globe represents 30 markets. The register distinguishes source data, third-party estimates and ASRP calculations."></picture>
+
+*The ring around the globe represents 30 markets. The register distinguishes source data, third-party estimates and ASRP calculations.*
+
 This is the entry page of the market analysis. It sums up what the sourced registers show for the thirty markets and links to every page behind it. It is for readers who want the evidence behind the project's statements about its markets.
 
 **On this page**

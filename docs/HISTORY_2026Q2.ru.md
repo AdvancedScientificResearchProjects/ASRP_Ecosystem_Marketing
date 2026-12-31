@@ -7,9 +7,9 @@
 <!-- section-nav:start -->
 <!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-history-2026q2-mobile.ru.svg"><img src="assets/sections/open-history-2026q2.ru.svg" width="100%" alt="Старые снимки на верёвке с подписью «Q2 2026». Под каждым рисунком страницы сказано, что изменилось с тех пор."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-history-2026q2-mobile.ru.svg"><img src="assets/sections/header-history-2026q2.ru.svg" width="100%" alt="Разомкнутые дуги вокруг кристалла обозначают план измерений с участием человека из архивной схемы DAAT за второй квартал 2026 года."></picture>
 
-*Старые снимки на верёвке с подписью «Q2 2026». Под каждым рисунком страницы сказано, что изменилось с тех пор.*
+*Разомкнутые дуги вокруг кристалла обозначают план измерений с участием человека из архивной схемы DAAT за второй квартал 2026 года.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-history-2026q2-mobile.ru.svg"><img src="assets/sections/facts-history-2026q2.ru.svg" width="100%" alt="Главное. 9 рисунков: без изменений; Q2 2026: запись того времени; Что теперь: ссылка у рисунка"></picture>
 
@@ -18,6 +18,10 @@
 <!-- section-nav:end -->
 
 > **Эта страница — запись, а не текущее состояние.** Здесь без изменений хранятся девять рисунков, которые описывали ASRP во 2 квартале 2026. Их статусы даны со слов проекта и независимо не проверялись. Текущая картина на 29 декабря 2026 — на страницах по ссылкам под каждым рисунком и на странице [Колесо денег](MONEY_WHEEL.ru.md).
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-history-2026q2-mobile.ru.svg"><img src="assets/sections/open-history-2026q2.ru.svg" width="100%" alt="Старые снимки на верёвке с подписью «Q2 2026». Под каждым рисунком страницы сказано, что изменилось с тех пор."></picture>
+
+*Старые снимки на верёвке с подписью «Q2 2026». Под каждым рисунком страницы сказано, что изменилось с тех пор.*
 
 <a id="ecosystem-flow"></a>
 ## Как части питают друг друга

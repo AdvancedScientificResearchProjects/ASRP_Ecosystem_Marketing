@@ -7,9 +7,9 @@
 <!-- section-nav:start -->
 <!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-target-markets-mobile.ru.svg"><img src="assets/sections/open-target-markets.ru.svg" width="100%" alt="Компас, а на его круге девять знаков: еда, поля, водоросли, лекарства, вычисления, напитки, оборона, спорт и личное питание."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-target-markets-mobile.ru.svg"><img src="assets/sections/header-target-markets.ru.svg" width="100%" alt="Колосья и грибы обозначают одно из направлений поиска. В аграрном списке указаны компании, которым ASRP могла бы предложить сотрудничество. Наличие компании в списке не подтверждает переговоры."></picture>
 
-*Компас, а на его круге девять знаков: еда, поля, водоросли, лекарства, вычисления, напитки, оборона, спорт и личное питание.*
+*Колосья и грибы обозначают одно из направлений поиска. В аграрном списке указаны компании, которым ASRP могла бы предложить сотрудничество. Наличие компании в списке не подтверждает переговоры.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-target-markets-mobile.ru.svg"><img src="assets/sections/facts-target-markets.ru.svg" width="100%" alt="Главное. 9 направлений: от еды до спорта; Компании: со ссылками на сайты; Цифры рынков: с источниками"></picture>
 
@@ -18,6 +18,10 @@
 > Статусы и цифры на этой странице приведены на 2 квартал 2026, если не указана другая дата. Это наши собственные данные; независимо они не перепроверялись.
 
 ## Целевые рынки и аутрич
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-target-markets-mobile.ru.svg"><img src="assets/sections/open-target-markets.ru.svg" width="100%" alt="Компас, а на его круге девять знаков: еда, поля, водоросли, лекарства, вычисления, напитки, оборона, спорт и личное питание."></picture>
+
+*Компас, а на его круге девять знаков: еда, поля, водоросли, лекарства, вычисления, напитки, оборона, спорт и личное питание.*
 
 Компании, к которым ASRP намерена выходить, по вертикалям. Это цели аутрича, а не партнёры и не клиенты.
 

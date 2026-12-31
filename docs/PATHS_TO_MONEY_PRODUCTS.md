@@ -7,9 +7,9 @@
 <!-- section-nav:start -->
 <!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-paths-to-money-products-mobile.en.svg"><img src="assets/sections/open-paths-to-money-products.en.svg" width="100%" alt="A departures board, as in an airport. Its rows are courses, art, the crystal, the media and dreams, and the colour of the light shows how ready each flight is."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-paths-to-money-products-mobile.en.svg"><img src="assets/sections/header-paths-to-money-products.en.svg" width="100%" alt="A tag groups courses, art and media. Each has distinct buyers, offers, sales channels and stages of readiness."></picture>
 
-*A departures board, as in an airport. Its rows are courses, art, the crystal, the media and dreams, and the colour of the light shows how ready each flight is.*
+*A tag groups courses, art and media. Each has distinct buyers, offers, sales channels and stages of readiness.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-paths-to-money-products-mobile.en.svg"><img src="assets/sections/facts-paths-to-money-products.en.svg" width="100%" alt="In short. 14 courses: already on sale (running); ASRP.art: three experts check (built); Banners: in ASRP.media articles (running); DAAT crystal: a series of 32 (in development)"></picture>
 
@@ -20,6 +20,10 @@
 > Statuses and figures on this page are as of 2026-Q2 unless a date is given. They are our own data; they have not been independently re-verified. Lines dated 29 December 2026 were updated on that day; undated lines still describe Q2 2026.
 
 Research-driven paths (UAP reverse engineering, blood plasma / hyperbolic biomed, agricultural study, GFS) are in [Paths to Money: Research Tracks](PATHS_TO_MONEY_RESEARCH.md).
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-paths-to-money-products-mobile.en.svg"><img src="assets/sections/open-paths-to-money-products.en.svg" width="100%" alt="A departures board, as in an airport. Its rows are courses, art, the crystal, the media and dreams, and the colour of the light shows how ready each flight is."></picture>
+
+*A departures board, as in an airport. Its rows are courses, art, the crystal, the media and dreams, and the colour of the light shows how ready each flight is.*
 
 ## ASRP.art → Art Marketplace with Expert Assessment
 

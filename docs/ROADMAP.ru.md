@@ -7,9 +7,9 @@
 <!-- section-nav:start -->
 <!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-roadmap-mobile.ru.svg"><img src="assets/sections/open-roadmap.ru.svg" width="100%" alt="Горная тропа с пятью флажками. У первого уже стоит палатка, остальные четыре обведены пунктиром."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-roadmap-mobile.ru.svg"><img src="assets/sections/header-roadmap.ru.svg" width="100%" alt="Точки на условном рельефе обозначают будущую карту EcoMonitor. Сейчас доступна демонстрационная версия. Публикация карты с реальными наблюдениями входит в планы проекта."></picture>
 
-*Горная тропа с пятью флажками. У первого уже стоит палатка, остальные четыре обведены пунктиром.*
+*Точки на условном рельефе обозначают будущую карту EcoMonitor. Сейчас доступна демонстрационная версия. Публикация карты с реальными наблюдениями входит в планы проекта.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-roadmap-mobile.ru.svg"><img src="assets/sections/facts-roadmap.ru.svg" width="100%" alt="Главное. 5 этапов: от науки к фарме; 14 курсов: уже в продаже (работает); Кристалл DAAT: запуск 12 января 2027 (в разработке); Inspira-X: запуск 13 апреля 2027 (в разработке)"></picture>
 
@@ -66,6 +66,10 @@
 Ниже — план 2 квартала 2026 года в том виде, в каком его составили.
 
 ## Продуктовая и R&D дорожная карта
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-roadmap-mobile.ru.svg"><img src="assets/sections/open-roadmap.ru.svg" width="100%" alt="Горная тропа с пятью флажками. У первого уже стоит палатка, остальные четыре обведены пунктиром."></picture>
+
+*Горная тропа с пятью флажками. У первого уже стоит палатка, остальные четыре обведены пунктиром.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/strip-roadmap-mobile.ru.svg"><img src="assets/sections/strip-roadmap.ru.svg" width="100%" alt="Пять этапов плана 2 квартала 2026: 0–3 месяца, проверка эффекта; 3–9 месяцев, цель: выручка; 6–18 месяцев, питание, MVP; 12–24 месяца, нейросистемы; 2+ года, фарма, клиника"></picture>
 

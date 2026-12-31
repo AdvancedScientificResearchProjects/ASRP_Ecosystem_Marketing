@@ -7,9 +7,9 @@
 <!-- section-nav:start -->
 <!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-outreach-mobile.en.svg"><img src="assets/sections/open-outreach.en.svg" width="100%" alt="A night sea and three bottles with letters inside: this is how a study is sent to those who may answer."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-outreach-mobile.en.svg"><img src="assets/sections/header-outreach.en.svg" width="100%" alt="The funnel illustrates a proposed route from publication to contacting a specialist. Counts for the transitions between stages are unavailable."></picture>
 
-*A night sea and three bottles with letters inside: this is how a study is sent to those who may answer.*
+*The funnel illustrates a proposed route from publication to contacting a specialist. Counts for the transitions between stages are unavailable.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-outreach-mobile.en.svg"><img src="assets/sections/facts-outreach.en.svg" width="100%" alt="In short. 3 cases: step by step; Open data: a repository first; Private people: are not named"></picture>
 
@@ -18,6 +18,10 @@
 > Statuses and figures on this page are as of 2026-Q2 unless a date is given. They are our own data; they have not been independently re-verified.
 
 ## Outreach Dynamics
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-outreach-mobile.en.svg"><img src="assets/sections/open-outreach.en.svg" width="100%" alt="A night sea and three bottles with letters inside: this is how a study is sent to those who may answer."></picture>
+
+*A night sea and three bottles with letters inside: this is how a study is sent to those who may answer.*
 
 External reactions to ASRP publications and the engagement funnel behind them (none confirmed publicly).
 

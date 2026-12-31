@@ -7,9 +7,9 @@
 <!-- section-nav:start -->
 <!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-lines-mobile.en.svg"><img src="assets/sections/open-product-lines.en.svg" width="100%" alt="An octopus holds eight signs, one for each contour: the crystal, the journal, banners, dreams, UAP, the economy of consciousness, chocolate and grants."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-product-lines-mobile.en.svg"><img src="assets/sections/header-product-lines.en.svg" width="100%" alt="Eight cycles in the ASRP ecosystem model described in Denis Banchenko’s specification. The dotted line shows how resources could return to research. No cycle is complete yet."></picture>
 
-*An octopus holds eight signs, one for each contour: the crystal, the journal, banners, dreams, UAP, the economy of consciousness, chocolate and grants.*
+*Eight cycles in the ASRP ecosystem model described in Denis Banchenko’s specification. The dotted line shows how resources could return to research. No cycle is complete yet.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-product-lines-mobile.en.svg"><img src="assets/sections/facts-product-lines.en.svg" width="100%" alt="In short. 8 contours: the founder&#x27;s model; 6 roads: for one person; A diploma: after any course (running); 80%: to the author (built)"></picture>
 
@@ -50,6 +50,10 @@ The contours show the founder's design in full, including the parts that do not 
 - When someone else's work is sold (art, paid reading, an author's course), the author receives 80% and the platform 20%; ASRP's own courses are not split this way. The 20% is withheld from the payout and not added to the price. Courses have already been sold this way (owner-stated, not verified).
 
 ## Part 1. The eight contours
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-lines-mobile.en.svg"><img src="assets/sections/open-product-lines.en.svg" width="100%" alt="An octopus holds eight signs, one for each contour: the crystal, the journal, banners, dreams, UAP, the economy of consciousness, chocolate and grants."></picture>
+
+*An octopus holds eight signs, one for each contour: the crystal, the journal, banners, dreams, UAP, the economy of consciousness, chocolate and grants.*
 
 Each contour ends where it began, and each round is meant to be stronger than the last. No contour is fully closed today: in each one the link that closes the circle is still planned.
 

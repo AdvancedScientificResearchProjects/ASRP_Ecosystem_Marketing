@@ -7,9 +7,9 @@
 <!-- section-nav:start -->
 <!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-ecosystem-mobile.en.svg"><img src="assets/sections/open-ecosystem.en.svg" width="100%" alt="A tree. The roots are studies; the branches are the school, media, art, software, dreams and goods."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-ecosystem-mobile.en.svg"><img src="assets/sections/header-ecosystem.en.svg" width="100%" alt="The central node links examples from different ASRP clusters, including research, technology, education and media."></picture>
 
-*A tree. The roots are studies; the branches are the school, media, art, software, dreams and goods.*
+*The central node links examples from different ASRP clusters, including research, technology, education and media.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-ecosystem-mobile.en.svg"><img src="assets/sections/facts-ecosystem.en.svg" width="100%" alt="In short. One account: called ASRP ID; The GMS network: dreams, forecasts, rights (planned); 7 applications: in 6 families; 14 studies: in 8 families"></picture>
 
@@ -55,6 +55,10 @@ ASRP's public surface is fragmented across sites, repos, papers and social chann
 - 💱 **Commerce & Lifestyle** — ASRP.exchange, ASRP.fashion, Kapusta.money, Body Food System.
 
 ## Ecosystem Map
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-ecosystem-mobile.en.svg"><img src="assets/sections/open-ecosystem.en.svg" width="100%" alt="A tree. The roots are studies; the branches are the school, media, art, software, dreams and goods."></picture>
+
+*A tree. The roots are studies; the branches are the school, media, art, software, dreams and goods.*
 
 > Sourced figures for the ecosystem directions: [Ecosystem directions — index](market/ECOSYSTEM_DIRECTIONS.md)
 

@@ -8,6 +8,10 @@
 
 </div>
 
+<picture><source media="(max-width: 600px)" srcset="../assets/sections/header-market-findings-mobile.en.svg"><img src="../assets/sections/header-market-findings.en.svg" width="100%" alt="The painting and gavel illustrate finding four. Art Basel and UBS estimated global art sales across all channels at $59.6 billion in 2025."></picture>
+
+*The painting and gavel illustrate finding four. Art Basel and UBS estimated global art sales across all channels at $59.6 billion in 2025.*
+
 This page holds the sixteen findings: what the sources show about the repository's figures, which figures they correct and which conditions apply. It is for readers who want the full text and register ids behind each finding listed on the hub.
 
 **On this page**

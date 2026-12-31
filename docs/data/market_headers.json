@@ -25,6 +25,101 @@
    "header": "header-market-neurotech-bci",
    "ru": "Наушники, повязка и электронный компонент показаны раздельно. Это условные категории техники, которые обзоры рынка учитывают по-разному, а не оборудование ASRP: собственный прибор здесь не заявляется. Оценки рынка BCI (нейроинтерфейсов) расходятся, потому что источники определяют рынок по-разному и относят цифры к разным годам; сравнивать их как оценки одной величины нельзя.",
    "en": "Headphones, a headband and an electronic component are shown apart. They are schematic categories of equipment that market reviews count in different ways, not ASRP equipment: no device of our own is claimed here. Estimates of the BCI (brain-computer interface) market differ because sources define the market differently and refer to different years; they cannot be compared as estimates of one quantity."
+  },
+  "docs/MARKET_ANALYSIS": {
+   "header": "header-market-analysis",
+   "ru": "Кольцо вокруг земного шара объединяет 30 рынков. В реестре разделены данные источников, оценки сторонних организаций и расчёты ASRP.",
+   "en": "The ring around the globe represents 30 markets. The register distinguishes source data, third-party estimates and ASRP calculations."
+  },
+  "docs/market/BEYOND_MARKET_SIZE": {
+   "header": "header-market-beyond-market-size",
+   "ru": "Шесть направлений анализа охватывают спрос, каналы продаж, аудитории, капитал, правовые риски и горизонт до 2030 года.",
+   "en": "Six dimensions cover demand, sales channels, audiences, capital, legal risks and the outlook through 2030."
+  },
+  "docs/market/CLAIM_CHECKS_AND_SCENARIOS": {
+   "header": "header-market-claim-checks-and-scenarios",
+   "ru": "Один слой обозначает десять статей в расчёте S01. Сценарии для 10, 50 и 200 платных публикаций в год иллюстрируют модель дохода журнала. Фактический выпуск на схеме не показан.",
+   "en": "Each layer represents ten articles in scenario S01. The figures of 10, 50 and 200 paid articles per year illustrate revenue scenarios rather than actual publication counts."
+  },
+  "docs/market/DIRECTION_DEBATES": {
+   "header": "header-market-direction-debates",
+   "ru": "Шестнадцать клеток обозначают направления экосистемы. По каждому из них ASRP рассматривает доводы за и против работы в ближайшие два года.",
+   "en": "Sixteen squares represent areas of the ecosystem. ASRP considers the case for and against pursuing each one over the next two years."
+  },
+  "docs/market/ECOSYSTEM_DIRECTIONS": {
+   "header": "header-market-ecosystem-directions",
+   "ru": "Шестнадцать столбцов расположены в порядке строк указателя. Высота показывает число записей с цифрами по каждому рынку, цвет обозначает статус записи. Объёмы продаж здесь не сравниваются.",
+   "en": "Sixteen columns follow the index order. Height measures the number of figure records per market and colour indicates record status. The chart does not compare sales volumes."
+  },
+  "docs/market/FINDINGS": {
+   "header": "header-market-findings",
+   "ru": "Картина и молоток иллюстрируют четвёртый вывод обзора. Art Basel и UBS оценили мировые продажи искусства по всем каналам за 2025 год в 59,6 млрд долларов.",
+   "en": "The painting and gavel illustrate finding four. Art Basel and UBS estimated global art sales across all channels at $59.6 billion in 2025."
+  },
+  "docs/market/PRODUCT_SEGMENTS": {
+   "header": "header-market-product-segments",
+   "ru": "Витрина показывает связь товара с ценой и каналом продаж. Для проектов ASRP рассматриваем покупателей и условия продажи сопоставимых товаров.",
+   "en": "A shop window connects products to their prices and sales channels. The review looks at buyers and sales terms for comparable products."
+  },
+  "docs/market/markets/agri_inputs": {
+   "header": "header-market-markets-agri-inputs",
+   "ru": "Колос и размеченные делянки иллюстрируют замысел полевого испытания. Результаты испытаний ASRP здесь не показаны.",
+   "en": "An ear of grain and marked plots illustrate a proposed field trial. The drawing contains no ASRP trial results."
+  },
+  "docs/market/markets/microalgae": {
+   "header": "header-market-markets-microalgae",
+   "ru": "По данным ФАО за 2020 год доля микроводорослей в мировой массе выращенных водорослей была меньше 0,2 %. Увеличенная спираль показывает форму, её площадь не соответствует доле.",
+   "en": "According to FAO data for 2020, microalgae made up less than 0.2% of global farmed algae by weight. The enlarged spiral shows form and is not drawn to scale."
+  },
+  "docs/market/markets/gut_health_beverages": {
+   "header": "header-market-markets-gut-health-beverages",
+   "ru": "Два грамма клетчатки на банку — цифра из иска покупателей 2024 года. На рисунке условный продукт. Содержание клетчатки указано со слов истцов.",
+   "en": "Two grams of fibre per can is the figure alleged by purchasers in a 2024 complaint. The can is fictional and the figure is attributed to the plaintiffs."
+  },
+  "docs/market/markets/defense_rd": {
+   "header": "header-market-markets-defense-rd",
+   "ru": "Здание и узкая проходная иллюстрируют разницу между масштабом программы и условиями участия в конкурсе. На рисунке нет решения по заявке ASRP.",
+   "en": "A large building and narrow entrance distinguish programme scale from eligibility. No decision on an ASRP application is depicted."
+  },
+  "docs/market/markets/wound_care": {
+   "header": "header-market-markets-wound-care",
+   "ru": "Сумма расходов в рассматриваемой выборке Medicare включает медицинские услуги. Для оценки затрат на расходные материалы нужны отдельные данные.",
+   "en": "The spending total for the Medicare sample includes services. Estimating expenditure on supplies requires separate data."
+  },
+  "docs/market/markets/sports_nutrition": {
+   "header": "header-market-markets-sports-nutrition",
+   "ru": "Метаанализ объединил 49 испытаний приёма белка на фоне силовых тренировок. Число относится к исследованиям, а не к участникам.",
+   "en": "The meta-analysis covered 49 trials of protein intake during resistance training. The number counts trials, not participants."
+  },
+  "docs/market/markets/personalized_nutrition": {
+   "header": "header-market-markets-personalized-nutrition",
+   "ru": "Тарифы ZOE в Великобритании на дату обзора в декабре 2026 года. При годовой подписке приложение стоило 9,99 фунта в месяц. Тест за 149 фунтов оплачивался отдельно.",
+   "en": "The UK prices in the December 2026 review were £9.99 a month for an annual ZOE app subscription and £149 for the separate test."
+  },
+  "docs/market/markets/fermentation_yeast": {
+   "header": "header-market-markets-fermentation-yeast",
+   "ru": "Novonesis сообщила об органическом росте продаж на 7 % за 2025 год. Это показатель всей компании, включая другие направления её деятельности.",
+   "en": "Novonesis reported 7% organic sales growth for 2025. The figure covers the entire company, including its other business lines."
+  },
+  "docs/market/markets/aquaculture_caviar": {
+   "header": "header-market-markets-aquaculture-caviar",
+   "ru": "По данным EUMOFA, на тонну икры приходится около 20 тонн мяса осетровых. Каждый силуэт на схеме обозначает тонну мяса.",
+   "en": "EUMOFA reports about 20 tonnes of sturgeon meat per tonne of caviar. Each fish symbol represents one tonne of meat."
+  },
+  "docs/market/markets/ai": {
+   "header": "header-market-markets-ai",
+   "ru": "Тарифы Opus на дату обзора за миллион токенов. Слева под каждой моделью указана цена входных токенов, справа — выходных. Для Opus 4.1 это 15 и 75 долларов, для Opus 5.5 — 4 и 20 долларов.",
+   "en": "The prices per million tokens at the time of the review are shown below each model, input on the left and output on the right. Opus 4.1 was $15 and $75, and Opus 5.5 was $4 and $20."
+  },
+  "docs/market/markets/art_market": {
+   "header": "header-market-markets-art-market",
+   "ru": "Слева направо показаны продажи дилеров, публичные торги и частные сделки аукционных домов. Онлайн-продажи входят в эти три канала. Показатели за 2025 год округлены.",
+   "en": "From left to right the channels are dealer sales, public auctions and private sales by auction houses. Online sales are included across these channels. Figures for 2025 are rounded."
+  },
+  "docs/market/markets/sleep_dream_economy": {
+   "header": "header-market-markets-sleep-dream-economy",
+   "ru": "Источники по экономике сна используют разные границы рынка. В отдельных обзорах к товарам для сна добавляют характеристики окружающей среды.",
+   "en": "Sources use different definitions of the sleep economy. Some include environmental conditions alongside sleep products."
   }
  }
 }

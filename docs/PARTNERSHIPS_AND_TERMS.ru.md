@@ -7,9 +7,9 @@
 <!-- section-nav:start -->
 <!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-partnerships-and-terms-mobile.ru.svg"><img src="assets/sections/open-partnerships-and-terms.ru.svg" width="100%" alt="Пазл из пяти деталей: курсы, наука, бизнес, медиа и государство. Одна ещё ждёт своего места, и она подходит к остальным."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-partnerships-and-terms-mobile.ru.svg"><img src="assets/sections/header-partnerships-and-terms.ru.svg" width="100%" alt="Пять групп участников на схеме соответствуют пяти предложениям о сотрудничестве. Для каждой группы указаны условия участия и предмет обсуждения."></picture>
 
-*Пазл из пяти деталей: курсы, наука, бизнес, медиа и государство. Одна ещё ждёт своего места, и она подходит к остальным.*
+*Пять групп участников на схеме соответствуют пяти предложениям о сотрудничестве. Для каждой группы указаны условия участия и предмет обсуждения.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-partnerships-and-terms-mobile.ru.svg"><img src="assets/sections/facts-partnerships-and-terms.ru.svg" width="100%" alt="Главное. Авторам курсов: аудитория, платформа; Учёным: журнал и DOI; Бизнесу: пилотные проекты; Медиа: эксклюзивные темы"></picture>
 
@@ -20,6 +20,10 @@
 > Статусы и цифры на этой странице приведены на 2 квартал 2026, если не указана другая дата. Это наши собственные данные; независимо они не перепроверялись.
 
 ## Партнёрство и контакты
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-partnerships-and-terms-mobile.ru.svg"><img src="assets/sections/open-partnerships-and-terms.ru.svg" width="100%" alt="Пазл из пяти деталей: курсы, наука, бизнес, медиа и государство. Одна ещё ждёт своего места, и она подходит к остальным."></picture>
+
+*Пазл из пяти деталей: курсы, наука, бизнес, медиа и государство. Одна ещё ждёт своего места, и она подходит к остальным.*
 
 <sub>Тип партнёрства · Предлагаем · Ищем</sub>
 

@@ -9,9 +9,9 @@
 
 **Стадия:** <img src="assets/sections/stage-6.ru.svg" height="24" align="absmiddle" alt="план">
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-biophotonic-mobile.ru.svg"><img src="assets/sections/open-product-biophotonic.ru.svg" width="100%" alt="Три записи на одной линии времени: сколько света насчитал прибор, что показали электроды на голове и когда человек моргнул. Всплеск света совпал с морганием, поэтому принять его за ритм мозга нельзя. Рисунок условный: такого опыта ещё не было."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-product-biophotonic-mobile.ru.svg"><img src="assets/sections/header-product-biophotonic.ru.svg" width="100%" alt="В предлагаемом опыте оптический сигнал глаза сравнят с сигналом искусственной модели при одинаковых условиях наблюдения. Измерений пока нет."></picture>
 
-*Три записи на одной линии времени: сколько света насчитал прибор, что показали электроды на голове и когда человек моргнул. Всплеск света совпал с морганием, поэтому принять его за ритм мозга нельзя. Рисунок условный: такого опыта ещё не было.*
+*В предлагаемом опыте оптический сигнал глаза сравнят с сигналом искусственной модели при одинаковых условиях наблюдения. Измерений пока нет.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-product-biophotonic-mobile.ru.svg"><img src="assets/sections/facts-product-biophotonic.ru.svg" width="100%" alt="Главное. Без касания: система не светит сама (план); 3 варианта: очки, шлем, установка (план); До 8 каналов: в лаборатории (план); Заявка подана: 8 ноября 2025"></picture>
 
@@ -44,6 +44,10 @@
 <img align="left" width="64" src="assets/sections/in-eye-research.svg" alt=""> Моргание, движения глаз и блики могут выглядеть как ритм. Честная проверка должна их исключить.<br clear="left">
 
 ## Какой опыт дал бы ответ
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-biophotonic-mobile.ru.svg"><img src="assets/sections/open-product-biophotonic.ru.svg" width="100%" alt="Три записи на одной линии времени: сколько света насчитал прибор, что показали электроды на голове и когда человек моргнул. Всплеск света совпал с морганием, поэтому принять его за ритм мозга нельзя. Рисунок условный: такого опыта ещё не было."></picture>
+
+*Три записи на одной линии времени: сколько света насчитал прибор, что показали электроды на голове и когда человек моргнул. Всплеск света совпал с морганием, поэтому принять его за ритм мозга нельзя. Рисунок условный: такого опыта ещё не было.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/strip-product-biophotonic-mobile.ru.svg"><img src="assets/sections/strip-product-biophotonic.ru.svg" width="100%" alt="Как мог бы пройти первый опыт: Тёмная комната, без лишнего света; Счётчик, считает фотоны; ЭЭГ, в тот же момент; Сравнение, с искусственным глазом"></picture>
 

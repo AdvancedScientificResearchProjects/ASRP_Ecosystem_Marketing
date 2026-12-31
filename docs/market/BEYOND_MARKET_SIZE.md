@@ -8,6 +8,10 @@
 
 </div>
 
+<picture><source media="(max-width: 600px)" srcset="../assets/sections/header-market-beyond-market-size-mobile.en.svg"><img src="../assets/sections/header-market-beyond-market-size.en.svg" width="100%" alt="Six dimensions cover demand, sales channels, audiences, capital, legal risks and the outlook through 2030."></picture>
+
+*Six dimensions cover demand, sales channels, audiences, capital, legal risks and the outlook through 2030.*
+
 This page holds six parts that go beyond market size: demand, platform rules and channels, audiences, capital, legal risk and the scheduled events up to 2030. It is for readers who want the sourced detail behind the hub's list of those parts.
 
 **On this page**

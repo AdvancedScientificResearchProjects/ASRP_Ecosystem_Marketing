@@ -9,9 +9,9 @@
 
 **Stage:** <img src="assets/sections/stage-1.en.svg" height="24" align="absmiddle" alt="built">
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-art-mobile.en.svg"><img src="assets/sections/open-product-art.en.svg" width="100%" alt="A painting under three lamps. Its passport is beside it, and three marks below stand for the three experts who check the documents."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-product-art-mobile.en.svg"><img src="assets/sections/header-product-art.en.svg" width="100%" alt="Two viewers look at a painting independently before reading the artist’s account. The traces are illustrative. No results have been published. Similar responses alone would not establish that the viewers shared the artist’s experience."></picture>
 
-*A painting under three lamps. Its passport is beside it, and three marks below stand for the three experts who check the documents.*
+*Two viewers look at a painting independently before reading the artist’s account. The traces are illustrative. No results have been published. Similar responses alone would not establish that the viewers shared the artist’s experience.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-product-art-mobile.en.svg"><img src="assets/sections/facts-product-art.en.svg" width="100%" alt="In short. 80%: goes to the author (built); Three experts: judge separately (built); A certificate: with a QR code (built); 49 tools: for authors and their AI (built)"></picture>
 
@@ -26,6 +26,10 @@
 [ASRP.art](https://asrp.art) is an art marketplace built to sell a work together with its passport and an assessment certificate: three experts check the documents before the work is listed. It is also planned as one part of the [Global Mental System](PRODUCT_LINES.md#the-map-of-the-global-mental-system) ([GMS](PRODUCT_GMS.md)), the network ASRP is building for people and their states of mind.
 
 ## The idea behind the marketplace
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-art-mobile.en.svg"><img src="assets/sections/open-product-art.en.svg" width="100%" alt="A painting under three lamps. Its passport is beside it, and three marks below stand for the three experts who check the documents."></picture>
+
+*A painting under three lamps. Its passport is beside it, and three marks below stand for the three experts who check the documents.*
 
 **A painting as a carrier of a state.** In an [ASRP.media interview of 2024](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/main/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md) Denis Banchenko explained the idea like this: a painting can keep the state in which it was painted and pass it to the viewer. He gives two examples. A monk contemplates a mandala for years, and for him it becomes the carrier of a certain state. The original of the "Mona Lisa" acts on people differently from reproductions. From this comes the measure of value: "You can make a few blots and yet capture a state of consciousness in them, or you can draw a completely symmetrical picture of photographic quality, but an empty one". This is the authors' conviction, not an established fact.
 

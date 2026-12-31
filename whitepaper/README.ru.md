@@ -7,9 +7,9 @@
 <!-- section-nav:start -->
 <!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
 
-<picture><source media="(max-width: 600px)" srcset="../docs/assets/sections/open-whitepaper-readme-mobile.ru.svg"><img src="../docs/assets/sections/open-whitepaper-readme.ru.svg" width="100%" alt="Со стопки бумаги взлетают пять бумажных самолётиков. Над ними знаки тем: луна, монета, сеть, волна и звезда."></picture>
+<picture><source media="(max-width: 600px)" srcset="../docs/assets/sections/header-whitepaper-readme-mobile.ru.svg"><img src="../docs/assets/sections/header-whitepaper-readme.ru.svg" width="100%" alt="На временной шкале отмечены три публикации о сознании. В 2023 году вышла работа об экономической модели, в 2024 году — исследование дневников снов, в 2025 году — журнальная статья об архитектуре GMS и GFS."></picture>
 
-*Со стопки бумаги взлетают пять бумажных самолётиков. Над ними знаки тем: луна, монета, сеть, волна и звезда.*
+*На временной шкале отмечены три публикации о сознании. В 2023 году вышла работа об экономической модели, в 2024 году — исследование дневников снов, в 2025 году — журнальная статья об архитектуре GMS и GFS.*
 
 <picture><source media="(max-width: 600px)" srcset="../docs/assets/sections/facts-whitepaper-readme-mobile.ru.svg"><img src="../docs/assets/sections/facts-whitepaper-readme.ru.svg" width="100%" alt="Главное. 8 работ: на ResearchGate; 11 публикаций: в Научном хабе; 10 с DOI: можно сослаться; GMS и GFS: статья, январь 2025"></picture>
 
@@ -56,6 +56,10 @@ PDF не хранятся в этом репозитории<!-- /claim:wp-pdfs-
 
 <a name="-complete-publication-list--полный-список-публикаций"></a>
 ## Полный список публикаций
+
+<picture><source media="(max-width: 600px)" srcset="../docs/assets/sections/open-whitepaper-readme-mobile.ru.svg"><img src="../docs/assets/sections/open-whitepaper-readme.ru.svg" width="100%" alt="Со стопки бумаги взлетают пять бумажных самолётиков. Над ними знаки тем: луна, монета, сеть, волна и звезда."></picture>
+
+*Со стопки бумаги взлетают пять бумажных самолётиков. Над ними знаки тем: луна, монета, сеть, волна и звезда.*
 
 Все канонические публикации ASRP на ResearchGate, дедуплицированные по версиям (препринт / расширенная / журнальная), — это **подмножество ResearchGate** (8 работ). <!-- claim:s-wp-publications-11-3-imprint -->Всего [Научный хаб ASRP](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/publications/README.ru.md) перечисляет **11 публикаций и отчётов** (10 с DOI; 3 под собственным префиксом ASRP 10.66082).<!-- /claim:s-wp-publications-11-3-imprint --> Отсортированы по дате (новые первые). Все опубликованы, **кроме технического отчёта по BCI / нейроинтерфейсам** — сейчас выпущен как отчёт (журнальная статья готовится); <!-- claim:s-wp-inspira-doi -->статья по Inspira-X издана самим ASRP Science (DOI 10.66082/asrp-2026-001)<!-- /claim:s-wp-inspira-doi -->.
 

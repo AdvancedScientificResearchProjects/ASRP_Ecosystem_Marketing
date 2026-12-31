@@ -9,9 +9,9 @@
 
 **Стадия:** <img src="assets/sections/stage-5.ru.svg" height="24" align="absmiddle" alt="в разработке">
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-ecomonitor-mobile.ru.svg"><img src="assets/sections/open-product-ecomonitor.ru.svg" width="100%" alt="Дым и река пересекают границу. По замыслу спутник, прибор и телефон жителя отправят свои сведения на одну карту."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-product-ecomonitor-mobile.ru.svg"><img src="assets/sections/header-product-ecomonitor.ru.svg" width="100%" alt="В поле зрения спутника попадают два поста наблюдения по разные стороны границы. Местность условная. В демоверсии EcoMonitor показан принцип сопоставления данных."></picture>
 
-*Дым и река пересекают границу. По замыслу спутник, прибор и телефон жителя отправят свои сведения на одну карту.*
+*В поле зрения спутника попадают два поста наблюдения по разные стороны границы. Местность условная. В демоверсии EcoMonitor показан принцип сопоставления данных.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-product-ecomonitor-mobile.ru.svg"><img src="assets/sections/facts-product-ecomonitor.ru.svg" width="100%" alt="Главное. Демоверсия: в браузере (работает); Новая версия: на технике ASRP (в разработке); Открытые данные: воздух и погода; Открытая карта: первый шаг (план)"></picture>
 
@@ -26,6 +26,10 @@
 **ASRP EcoMonitor**, или Единая глобальная система экологического мониторинга, должна собрать эти сведения вместе. Приборы, спутниковые слои, архивы и сообщения людей окажутся на одной карте, и у каждой записи будет видно, откуда она, когда получена и насколько ей можно доверять.
 
 ## Для кого он
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-ecomonitor-mobile.ru.svg"><img src="assets/sections/open-product-ecomonitor.ru.svg" width="100%" alt="Дым и река пересекают границу. По замыслу спутник, прибор и телефон жителя отправят свои сведения на одну карту."></picture>
+
+*Дым и река пересекают границу. По замыслу спутник, прибор и телефон жителя отправят свои сведения на одну карту.*
 
 <img align="left" width="64" src="assets/sections/in-person-research.svg" alt=""> **Жители**<br>сообщают о том, что видят: о свалке, дыме, погибшей рыбе.<br clear="left">
 

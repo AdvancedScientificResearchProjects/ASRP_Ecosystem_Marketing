@@ -7,9 +7,9 @@
 <!-- section-nav:start -->
 <!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-where-things-are-mobile.ru.svg"><img src="assets/sections/open-where-things-are.ru.svg" width="100%" alt="Столб с пятью указателями: исследования, патентные заявки, медиа, общая память и программы. У каждой темы есть свой репозиторий — открытая папка на сайте GitHub, которую может прочитать любой."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-where-things-are-mobile.ru.svg"><img src="assets/sections/header-where-things-are.ru.svg" width="100%" alt="Компас обозначает указатель репозиториев с научными данными, учебными материалами и редакционными архивами ASRP."></picture>
 
-*Столб с пятью указателями: исследования, патентные заявки, медиа, общая память и программы. У каждой темы есть свой репозиторий — открытая папка на сайте GitHub, которую может прочитать любой.*
+*Компас обозначает указатель репозиториев с научными данными, учебными материалами и редакционными архивами ASRP.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-where-things-are-mobile.ru.svg"><img src="assets/sections/facts-where-things-are.ru.svg" width="100%" alt="Главное. 5 исследований: код, данные и метод (работает); Архив прессы: что писали об ASRP (работает); Общая память: факты с источниками (работает); Файлы для ИИ: коротко об ASRP (работает)"></picture>
 
@@ -20,6 +20,10 @@
 > В каком открытом репозитории ASRP что лежит. Таблицы создаются из `metadata.yaml`.
 
 ## Репозитории
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-where-things-are-mobile.ru.svg"><img src="assets/sections/open-where-things-are.ru.svg" width="100%" alt="Столб с пятью указателями: исследования, патентные заявки, медиа, общая память и программы. У каждой темы есть свой репозиторий — открытая папка на сайте GitHub, которую может прочитать любой."></picture>
+
+*Столб с пятью указателями: исследования, патентные заявки, медиа, общая память и программы. У каждой темы есть свой репозиторий — открытая папка на сайте GitHub, которую может прочитать любой.*
 
 Этот репозиторий — точка входа в экосистему ASRP, а не реестр, архив прессы или оферта: записи об исследованиях ведутся в Научном хабе, патентные записи — в Патентном хабе, а этот репозиторий даёт на них ссылки.
 

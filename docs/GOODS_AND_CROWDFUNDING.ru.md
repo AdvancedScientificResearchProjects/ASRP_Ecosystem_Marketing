@@ -9,9 +9,9 @@
 
 **Стадия:** <img src="assets/sections/stage-5.ru.svg" height="24" align="absmiddle" alt="в разработке">
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/header-goods-and-crowdfunding-mobile.ru.svg"><img src="assets/sections/header-goods-and-crowdfunding.ru.svg" width="100%" alt="Четыре стопки светящихся пластин, над каждой знак товара: кристалл, лёгкие, карта и книга. В портфеле ASRP есть прототипы приборов, учебные материалы и предметы искусства; запуски кампаний запланированы на 2027 год."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-goods-and-crowdfunding-mobile.ru.svg"><img src="assets/sections/header-goods-and-crowdfunding.ru.svg" width="100%" alt="В раскрытом футляре два пояса Inspira-X и ссылка на статью 001 в ASRP.science. Рабочий образец тренажёра существует. Статью о пилотном исследовании планируем включить в комплект. На рисунке показан вариант упаковки."></picture>
 
-*Четыре стопки светящихся пластин, над каждой знак товара: кристалл, лёгкие, карта и книга. В портфеле ASRP есть прототипы приборов, учебные материалы и предметы искусства; запуски кампаний запланированы на 2027 год.*
+*В раскрытом футляре два пояса Inspira-X и ссылка на статью 001 в ASRP.science. Рабочий образец тренажёра существует. Статью о пилотном исследовании планируем включить в комплект. На рисунке показан вариант упаковки.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-goods-and-crowdfunding-mobile.ru.svg"><img src="assets/sections/facts-goods-and-crowdfunding.ru.svg" width="100%" alt="Главное. Кристалл DAAT: кампания подготовлена (в разработке); Inspira-X: есть рабочий образец (в разработке); Карты Таро: учебные карты готовы (в разработке); 138 файлов: аудиопрограмм (в разработке)"></picture>
 

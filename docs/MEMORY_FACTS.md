@@ -7,9 +7,9 @@
 <!-- section-nav:start -->
 <!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-memory-facts-mobile.en.svg"><img src="assets/sections/open-memory-facts.en.svg" width="100%" alt="Four balloons with figures, each tied to a stone. A figure is something ASRP says about itself; the stone is the record that shows where the figure comes from."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-memory-facts-mobile.en.svg"><img src="assets/sections/header-memory-facts.en.svg" width="100%" alt="The layers link a claim to its shared memory record and source document. Each record includes a source, date and status."></picture>
 
-*Four balloons with figures, each tied to a stone. A figure is something ASRP says about itself; the stone is the record that shows where the figure comes from.*
+*The layers link a claim to its shared memory record and source document. Each record includes a source, date and status.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-memory-facts-mobile.en.svg"><img src="assets/sections/facts-memory-facts.en.svg" width="100%" alt="In short. 14 studies: in the shared list; 11 works: papers and reports; 7 applications: filed, in 6 families; 5 open: studies out of 14"></picture>
 
@@ -22,6 +22,10 @@
 Every statement of this repository about counts, patents, people and money is matched to a fact in the shared memory [ASRP_All_Memory](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory). Fact status: *documented* means a document shows it (not that the claim is true); *stated* means the project or the owner says so. Money figures and models are owner-stated or modelled, not verified.
 
 ## Claims
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-memory-facts-mobile.en.svg"><img src="assets/sections/open-memory-facts.en.svg" width="100%" alt="Four balloons with figures, each tied to a stone. A figure is something ASRP says about itself; the stone is the record that shows where the figure comes from."></picture>
+
+*Four balloons with figures, each tied to a stone. A figure is something ASRP says about itself; the stone is the record that shows where the figure comes from.*
 
 | Claim · status | How we say it · fact |
 |---|---|

@@ -7,9 +7,9 @@
 <!-- section-nav:start -->
 <!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-partnerships-and-terms-mobile.en.svg"><img src="assets/sections/open-partnerships-and-terms.en.svg" width="100%" alt="A puzzle of five pieces: courses, science, business, media and government. One is still waiting for its place, and it fits the others."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-partnerships-and-terms-mobile.en.svg"><img src="assets/sections/header-partnerships-and-terms.en.svg" width="100%" alt="Five groups correspond to five forms of collaboration. Each entry describes the offer and terms of participation."></picture>
 
-*A puzzle of five pieces: courses, science, business, media and government. One is still waiting for its place, and it fits the others.*
+*Five groups correspond to five forms of collaboration. Each entry describes the offer and terms of participation.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-partnerships-and-terms-mobile.en.svg"><img src="assets/sections/facts-partnerships-and-terms.en.svg" width="100%" alt="In short. Course authors: audience and platform; Researchers: a journal and a DOI; Business: pilot projects; Media: exclusive topics"></picture>
 
@@ -20,6 +20,10 @@
 > Statuses and figures on this page are as of 2026-Q2 unless a date is given. They are our own data; they have not been independently re-verified.
 
 ## Partnerships & Contacts
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-partnerships-and-terms-mobile.en.svg"><img src="assets/sections/open-partnerships-and-terms.en.svg" width="100%" alt="A puzzle of five pieces: courses, science, business, media and government. One is still waiting for its place, and it fits the others."></picture>
+
+*A puzzle of five pieces: courses, science, business, media and government. One is still waiting for its place, and it fits the others.*
 
 <sub>Partnership Type · We Offer · We Seek</sub>
 

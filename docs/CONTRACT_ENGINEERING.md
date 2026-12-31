@@ -7,9 +7,9 @@
 <!-- section-nav:start -->
 <!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-contract-engineering-mobile.en.svg"><img src="assets/sections/open-contract-engineering.en.svg" width="100%" alt="An old telephone wired to a laptop, with two &quot;done&quot; marks above them. ASRP&#x27;s engineers have finished two projects for clients: a program for phone calls and a platform with AI agents. The clients are not named."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-contract-engineering-mobile.en.svg"><img src="assets/sections/header-contract-engineering.en.svg" width="100%" alt="Two documents represent projects with customer acceptance records. Bank confirmation of payment is unavailable."></picture>
 
-*An old telephone wired to a laptop, with two "done" marks above them. ASRP's engineers have finished two projects for clients: a program for phone calls and a platform with AI agents. The clients are not named.*
+*Two documents represent projects with customer acceptance records. Bank confirmation of payment is unavailable.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-contract-engineering-mobile.en.svg"><img src="assets/sections/facts-contract-engineering.en.svg" width="100%" alt="In short. 2 projects: finished and signed; Telephony: calls and voice AI; AI agents: for office work; 2 examples: open to read"></picture>
 
@@ -30,6 +30,10 @@ Most of the [money wheel](MONEY_WHEEL.md) turns through ASRP's own readers and b
 For clients A and B there are documents signed for each period of work.
 
 ## Engagements
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-contract-engineering-mobile.en.svg"><img src="assets/sections/open-contract-engineering.en.svg" width="100%" alt="An old telephone wired to a laptop, with two &quot;done&quot; marks above them. ASRP&#x27;s engineers have finished two projects for clients: a program for phone calls and a platform with AI agents. The clients are not named."></picture>
+
+*An old telephone wired to a laptop, with two "done" marks above them. ASRP's engineers have finished two projects for clients: a program for phone calls and a platform with AI agents. The clients are not named.*
 
 Clients are not named, for confidentiality.
 

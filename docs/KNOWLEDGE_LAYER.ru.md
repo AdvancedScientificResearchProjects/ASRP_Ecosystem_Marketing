@@ -7,9 +7,9 @@
 <!-- section-nav:start -->
 <!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-knowledge-layer-mobile.ru.svg"><img src="assets/sections/open-knowledge-layer.ru.svg" width="100%" alt="Соты из девяти ячеек, рядом пчела-робот. Каждая ячейка — открытый архив ASRP: память, исследования, заявки, пресса и другие. Их читают люди и ИИ-помощники, которые потом отвечают на вопросы об ASRP."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-knowledge-layer-mobile.ru.svg"><img src="assets/sections/header-knowledge-layer.ru.svg" width="100%" alt="Девять открытых хабов связаны с общей памятью. В записях о работе ASRP можно найти ссылки на источники."></picture>
 
-*Соты из девяти ячеек, рядом пчела-робот. Каждая ячейка — открытый архив ASRP: память, исследования, заявки, пресса и другие. Их читают люди и ИИ-помощники, которые потом отвечают на вопросы об ASRP.*
+*Девять открытых хабов связаны с общей памятью. В записях о работе ASRP можно найти ссылки на источники.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-knowledge-layer-mobile.ru.svg"><img src="assets/sections/facts-knowledge-layer.ru.svg" width="100%" alt="Главное. 9 архивов: открыты для всех (работает); 1 274 факта: у каждого есть источник (работает); 10 справок: для разных читателей (работает); Бесплатно: читать и проверять (работает)"></picture>
 
@@ -30,6 +30,10 @@
 Цель простая: когда человек спрашивает ИИ-ассистента, чем занимается ASRP, ассистент уже прочитал репозитории и понимает, как исследования, публикации, курсы и товары зависят друг от друга.
 
 ## Девять хабов
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-knowledge-layer-mobile.ru.svg"><img src="assets/sections/open-knowledge-layer.ru.svg" width="100%" alt="Соты из девяти ячеек, рядом пчела-робот. Каждая ячейка — открытый архив ASRP: память, исследования, заявки, пресса и другие. Их читают люди и ИИ-помощники, которые потом отвечают на вопросы об ASRP."></picture>
+
+*Соты из девяти ячеек, рядом пчела-робот. Каждая ячейка — открытый архив ASRP: память, исследования, заявки, пресса и другие. Их читают люди и ИИ-помощники, которые потом отвечают на вопросы об ASRP.*
 
 <sub>Хаб · Что в нём · цифры и дата</sub>
 

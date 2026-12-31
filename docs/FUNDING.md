@@ -7,9 +7,9 @@
 <!-- section-nav:start -->
 <!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-funding-mobile.en.svg"><img src="assets/sections/open-funding.en.svg" width="100%" alt="Seven streams run down from the mountains to a lake of research. Patronage is already open, and the other six are dotted: they are still being laid."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-funding-mobile.en.svg"><img src="assets/sections/header-funding.en.svg" width="100%" alt="Seven funding routes lead to research. Patron support is active. Work on grants and licensing is ongoing."></picture>
 
-*Seven streams run down from the mountains to a lake of research. Patronage is already open, and the other six are dotted: they are still being laid.*
+*Seven funding routes lead to research. Patron support is active. Work on grants and licensing is ongoing.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-funding-mobile.en.svg"><img src="assets/sections/facts-funding.en.svg" width="100%" alt="In short. Patronage: 7 levels of support (running); A one-off gift: the link works (running); Engineering: for outside clients (running); Crowdfunding: from 12 January 2027 (planned)"></picture>
 
@@ -18,6 +18,10 @@
 > Statuses and figures on this page are as of 2026-Q2 unless a date is given. They are our own data; they have not been independently re-verified. Lines dated 29 December 2026 were updated on that day; undated lines still describe Q2 2026.
 
 ## Funding Sources
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-funding-mobile.en.svg"><img src="assets/sections/open-funding.en.svg" width="100%" alt="Seven streams run down from the mountains to a lake of research. Patronage is already open, and the other six are dotted: they are still being laid."></picture>
+
+*Seven streams run down from the mountains to a lake of research. Patronage is already open, and the other six are dotted: they are still being laid.*
 
 > **If this work is useful to you — support us:** **<https://asrp.tech/en/patrons>** · 7 patron tiers from
 > Principal Philanthropist to Individual Contributor.

@@ -7,9 +7,9 @@
 <!-- section-nav:start -->
 <!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-maintainers-mobile.ru.svg"><img src="assets/sections/open-maintainers.ru.svg" width="100%" alt="Открытый часовой механизм: шестерёнки обозначают тексты, программы и готовые страницы. Меняется текст или цифра — программы заново собирают страницы, где они стоят. Чтобы читать об ASRP, эта страница не нужна."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-maintainers-mobile.ru.svg"><img src="assets/sections/header-maintainers.ru.svg" width="100%" alt="Окно терминала и отметка проверки обозначают этапы сопровождения репозитория. Руководство описывает сборку навигации, схем и файлов данных."></picture>
 
-*Открытый часовой механизм: шестерёнки обозначают тексты, программы и готовые страницы. Меняется текст или цифра — программы заново собирают страницы, где они стоят. Чтобы читать об ASRP, эта страница не нужна.*
+*Окно терминала и отметка проверки обозначают этапы сопровождения репозитория. Руководство описывает сборку навигации, схем и файлов данных.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-maintainers-mobile.ru.svg"><img src="assets/sections/facts-maintainers.ru.svg" width="100%" alt="Главное. Карта папок: что где лежит; Программы: собирают страницы; Проверки: ищут потери и ошибки"></picture>
 
@@ -20,6 +20,10 @@
 > Как устроен репозиторий и как пересобрать его генерируемые части. Чтобы читать об ASRP, эта страница не нужна.
 
 ## Структура репозитория
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-maintainers-mobile.ru.svg"><img src="assets/sections/open-maintainers.ru.svg" width="100%" alt="Открытый часовой механизм: шестерёнки обозначают тексты, программы и готовые страницы. Меняется текст или цифра — программы заново собирают страницы, где они стоят. Чтобы читать об ASRP, эта страница не нужна."></picture>
+
+*Открытый часовой механизм: шестерёнки обозначают тексты, программы и готовые страницы. Меняется текст или цифра — программы заново собирают страницы, где они стоят. Чтобы читать об ASRP, эта страница не нужна.*
 
 ```
 ASRP_Ecosystem_Marketing/

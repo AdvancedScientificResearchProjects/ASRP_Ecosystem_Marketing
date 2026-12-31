@@ -7,9 +7,9 @@
 <!-- section-nav:start -->
 <!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-old-readme-links-mobile.ru.svg"><img src="assets/sections/open-old-readme-links.ru.svg" width="100%" alt="Грузовик перевозит страницы на новое место. В декабре 2026 года главную страницу сделали короче, и её длинные разделы получили собственные адреса."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-old-readme-links-mobile.ru.svg"><img src="assets/sections/header-old-readme-links.ru.svg" width="100%" alt="Линии связывают прежние разделы главной страницы с их нынешними адресами. Указатель охватывает ноябрьскую и декабрьскую версии 2026 года."></picture>
 
-*Грузовик перевозит страницы на новое место. В декабре 2026 года главную страницу сделали короче, и её длинные разделы получили собственные адреса.*
+*Линии связывают прежние разделы главной страницы с их нынешними адресами. Указатель охватывает ноябрьскую и декабрьскую версии 2026 года.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-old-readme-links-mobile.ru.svg"><img src="assets/sections/facts-old-readme-links.ru.svg" width="100%" alt="Главное. Декабрь 2026: разделы и новые адреса; Ноябрь 2026: ещё более ранняя версия; Старые версии: сохранены в архиве"></picture>
 
@@ -20,6 +20,10 @@
 ---
 
 ## Главная страница декабря 2026
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-old-readme-links-mobile.ru.svg"><img src="assets/sections/open-old-readme-links.ru.svg" width="100%" alt="Грузовик перевозит страницы на новое место. В декабре 2026 года главную страницу сделали короче, и её длинные разделы получили собственные адреса."></picture>
+
+*Грузовик перевозит страницы на новое место. В декабре 2026 года главную страницу сделали короче, и её длинные разделы получили собственные адреса.*
 
 Страница, какой она была: [архивная версия](../archive/README_2026-12-30_pre-hub.ru.md). Копия хранит текст; рисунки в ней не открываются, потому что она лежит в другой папке, поэтому смотрите их на действующих страницах из таблицы ниже.
 

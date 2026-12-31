@@ -4,6 +4,10 @@
 
 # Changelog
 
+## 2026-12-31 — section and page headers
+
+- Updated the Technology and AI header and its navigation cards. Installed selected desktop and mobile artwork on 48 internal pages in both languages. Earlier explanatory illustrations remain in the text.
+
 ## 2026-12-30 — two pictures on the main page, dream studies, pages for FBHFS and the biophotonic system
 
 - "Founder's specification": the contour diagrams carry the words of the specification of 1 December 2026 again ("цикл замкнулся" in the Russian text, "10 sold (stated, $35,000)", "NDA tier", "income reinvested" in Russian); today's state of the crystal orders is moved to the note on the page. The list "What was changed in the source text" now has entries for the edits made to the specification between 2 and 24 December and the first two entries for other pages; the checking tool understands such entries (the `since` field).

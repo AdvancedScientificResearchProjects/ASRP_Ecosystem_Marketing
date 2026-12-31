@@ -7,9 +7,9 @@
 <!-- section-nav:start -->
 <!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-team-mobile.ru.svg"><img src="assets/sections/open-team.ru.svg" width="100%" alt="Три рабочих места: карта маршрута, колба с ростком, ноутбук с кодом."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-team-mobile.ru.svg"><img src="assets/sections/header-team.ru.svg" width="100%" alt="Три вершины схемы обозначают руководство альянсом, биомедицинскую инженерию и технологическое развитие ASRP."></picture>
 
-*Три рабочих места: карта маршрута, колба с ростком, ноутбук с кодом.*
+*Три вершины схемы обозначают руководство альянсом, биомедицинскую инженерию и технологическое развитие ASRP.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-team-mobile.ru.svg"><img src="assets/sections/facts-team.ru.svg" width="100%" alt="Главное. Денис Банченко: основатель, CEO; Валерия Овсянникова: основатель, CBE; Михаил Капустин: сооснователь, CTO"></picture>
 
@@ -18,6 +18,10 @@
 > Статусы и цифры на этой странице приведены на 2 квартал 2026, если не указана другая дата. Это наши собственные данные; независимо они не перепроверялись.
 
 ## Команда руководства
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-team-mobile.ru.svg"><img src="assets/sections/open-team.ru.svg" width="100%" alt="Три рабочих места: карта маршрута, колба с ростком, ноутбук с кодом."></picture>
+
+*Три рабочих места: карта маршрута, колба с ростком, ноутбук с кодом.*
 
 Денис Банченко (основатель и генеральный директор (CEO)), Валерия Овсянникова (основатель), Михаил Капустин (CTO).
 

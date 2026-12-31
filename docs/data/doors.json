@@ -99,7 +99,8 @@
      ],
      "sub": "Чем подтверждено каждое слово",
      "desc": "Три листа с утверждениями: проверено, заявлено со ссылкой, не проверено.",
-     "reason": "Вы увидели, чем подтверждены слова. Дальше: что из этого уже построено."
+     "reason": "Вы увидели, чем подтверждены слова. Дальше: что из этого уже построено.",
+     "hdesc": "Объектив выделяет одну запись среди документов. В профиле ASRP приведены ссылки на публикации и реестры, по которым можно проверить отдельные утверждения."
     },
     "en": {
      "head": [
@@ -108,7 +109,8 @@
      ],
      "sub": "What backs each statement",
      "desc": "Three sheets with statements: verified, stated with a link, not verified.",
-     "reason": "You have seen what backs the words. Next: how much of it is already built."
+     "reason": "You have seen what backs the words. Next: how much of it is already built.",
+     "hdesc": "A lens singles out one record. The ASRP profile links to publications and registration records so readers can check individual claims."
     },
     "facts": [
      {
@@ -167,7 +169,8 @@
        "4 public services online"
       ]
      }
-    ]
+    ],
+    "header": "header-at-a-glance"
    },
    "STATUS_TODAY": {
     "icon": "~check",
@@ -181,7 +184,8 @@
      ],
      "sub": "Четыре слова о готовности",
      "desc": "Улица из четырёх домов: в первом горит свет, второй готов, но в окнах темно, третий под краном, вместо четвёртого пока участок с флажком.",
-     "reason": "Вы увидели, что построено. Дальше: как эти части помогают друг другу."
+     "reason": "Вы увидели, что построено. Дальше: как эти части помогают друг другу.",
+     "hdesc": "Ступени показывают четыре стадии готовности проекта от плана до работающего сервиса. Высота ступени не указывает срок разработки."
     },
     "en": {
      "head": [
@@ -190,7 +194,8 @@
      ],
      "sub": "Four words for readiness",
      "desc": "A street of four houses: the first has its lights on, the second is ready but dark, the third is under a crane, the fourth is still a plot with a flag.",
-     "reason": "You have seen what is built. Next: how these parts help one another."
+     "reason": "You have seen what is built. Next: how these parts help one another.",
+     "hdesc": "The steps represent four stages of readiness from a plan to a live service. Their height does not indicate development time."
     },
     "facts": [
      {
@@ -249,7 +254,8 @@
        "decided on but not being built yet"
       ]
      }
-    ]
+    ],
+    "header": "header-status-today"
    },
    "HOW_PROJECTS_CONNECT": {
     "icon": "~link",
@@ -345,7 +351,8 @@
      ],
      "sub": "Карта и стадия каждой ветви",
      "desc": "Дерево: корни — это исследования, на ветвях — школа, медиа, искусство, программы, сны и товары.",
-     "reason": "Вы увидели все ветви. Дальше: в каком порядке они должны расти."
+     "reason": "Вы увидели все ветви. Дальше: в каком порядке они должны расти.",
+     "hdesc": "Вокруг общего центра расположены проекты из разных кластеров ASRP. На карте видны связи исследований, технологий, образования и медиа."
     },
     "en": {
      "head": [
@@ -354,7 +361,8 @@
      ],
      "sub": "The map and stage of each branch",
      "desc": "A tree. The roots are studies; the branches are the school, media, art, software, dreams and goods.",
-     "reason": "You have seen every branch. Next: the order in which they are meant to grow."
+     "reason": "You have seen every branch. Next: the order in which they are meant to grow.",
+     "hdesc": "The central node links examples from different ASRP clusters, including research, technology, education and media."
     },
     "facts": [
      {
@@ -413,7 +421,8 @@
        "14 studies in 8 families"
       ]
      }
-    ]
+    ],
+    "header": "header-ecosystem"
    },
    "ROADMAP": {
     "icon": "~map",
@@ -427,7 +436,8 @@
      ],
      "sub": "План 2 квартала 2026",
      "desc": "Горная тропа с пятью флажками. У первого уже стоит палатка, остальные четыре обведены пунктиром.",
-     "reason": "Вы увидели, куда идёт компания. Дальше: кто её ведёт."
+     "reason": "Вы увидели, куда идёт компания. Дальше: кто её ведёт.",
+     "hdesc": "Точки на условном рельефе обозначают будущую карту EcoMonitor. Сейчас доступна демонстрационная версия. Публикация карты с реальными наблюдениями входит в планы проекта."
     },
     "en": {
      "head": [
@@ -436,7 +446,8 @@
      ],
      "sub": "The plan of Q2 2026",
      "desc": "A mountain trail with five flags. A tent already stands at the first one, the other four are dotted.",
-     "reason": "You have seen where the company is going. Next: who leads it."
+     "reason": "You have seen where the company is going. Next: who leads it.",
+     "hdesc": "Points on a schematic landscape illustrate the planned EcoMonitor map. A demo is available. Publishing a map with real observations is a future step."
     },
     "facts": [
      {
@@ -561,7 +572,8 @@
        ]
       ]
      ]
-    }
+    },
+    "header": "header-roadmap"
    },
    "TEAM": {
     "icon": "~person",
@@ -575,7 +587,8 @@
      ],
      "sub": "Стратегия, протоколы, техника",
      "desc": "Три рабочих места: карта маршрута, колба с ростком, ноутбук с кодом.",
-     "reason": "Вы узнали, кто за что отвечает. Дальше: через какие юридические лица работает ASRP."
+     "reason": "Вы узнали, кто за что отвечает. Дальше: через какие юридические лица работает ASRP.",
+     "hdesc": "Три вершины схемы обозначают руководство альянсом, биомедицинскую инженерию и технологическое развитие ASRP."
     },
     "en": {
      "head": [
@@ -584,7 +597,8 @@
      ],
      "sub": "Strategy, protocols, technology",
      "desc": "Three desks: a route map, a flask with a sprout, a laptop with code. These are signs of the work, not portraits.",
-     "reason": "You know who is responsible for what. Next: the legal entities ASRP works through."
+     "reason": "You know who is responsible for what. Next: the legal entities ASRP works through.",
+     "hdesc": "The three vertices represent executive leadership, biomedical engineering and technology at ASRP."
     },
     "facts": [
      {
@@ -629,7 +643,8 @@
        "**CTO, Co-Founder**<br>Mykhailo Kapustin"
       ]
      }
-    ]
+    ],
+    "header": "header-team"
    },
    "LEGAL_ENTITIES": {
     "icon": "~seal",
@@ -643,7 +658,8 @@
      ],
      "sub": "США с 2017, Казахстан с 2024",
      "desc": "Слева — пальма Флориды, справа — юрта в казахской степи. Между ними — регистрационные листы двух компаний.",
-     "reason": "Вы узнали, через какие компании работает ASRP. Дальше: квартальные отчёты, записи о том, как всё выглядело раньше."
+     "reason": "Вы узнали, через какие компании работает ASRP. Дальше: квартальные отчёты, записи о том, как всё выглядело раньше.",
+     "hdesc": "На временной шкале отмечены регистрации ASRP LLC во Флориде в 2017 году и ТОО «ПНИР» в Казахстане в 2024 году."
     },
     "en": {
      "head": [
@@ -652,7 +668,8 @@
      ],
      "sub": "USA since 2017, Kazakhstan since 2024",
      "desc": "A Florida palm on the left, a yurt in the Kazakh steppe on the right. Between them, the registration papers of the two companies.",
-     "reason": "You know the companies ASRP works through. Next: the quarterly reports, records of how things looked earlier."
+     "reason": "You know the companies ASRP works through. Next: the quarterly reports, records of how things looked earlier.",
+     "hdesc": "The timeline shows the registration of ASRP LLC in Florida in 2017 and PNIR LLP in Kazakhstan in 2024."
     },
     "facts": [
      {
@@ -711,7 +728,8 @@
        "2024 (filed 10 Jun 2025) · 2025 (filed 10 Jun 2025) · 2026 (filed 28 Feb 2026)"
       ]
      }
-    ]
+    ],
+    "header": "header-legal-entities"
    },
    "QUARTERLY_REPORTS": {
     "icon": "~shelf",
@@ -796,7 +814,8 @@
      ],
      "sub": "Запись того времени, не текущее состояние",
      "desc": "Старые снимки на верёвке с подписью «Q2 2026». Под каждым рисунком страницы сказано, что изменилось с тех пор.",
-     "reason": "Вы прошли все страницы о компании. Дальше: какие вопросы она исследует."
+     "reason": "Вы прошли все страницы о компании. Дальше: какие вопросы она исследует.",
+     "hdesc": "Разомкнутые дуги вокруг кристалла обозначают план измерений с участием человека из архивной схемы DAAT за второй квартал 2026 года."
     },
     "en": {
      "head": [
@@ -805,7 +824,8 @@
      ],
      "sub": "A record of that time, not the current state",
      "desc": "Old snapshots on a line, marked Q2 2026. Under each figure the page says what has changed since.",
-     "reason": "You have read every page about the company. Next: the questions it studies."
+     "reason": "You have read every page about the company. Next: the questions it studies.",
+     "hdesc": "Open arcs around the crystal illustrate the proposed study of human responses in the archived Q2 2026 DAAT diagram."
     },
     "facts": [
      {
@@ -850,7 +870,8 @@
        "under each figure"
       ]
      }
-    ]
+    ],
+    "header": "header-history-2026q2"
    }
   },
   "research": {
@@ -948,7 +969,8 @@
      ],
      "sub": "Авторы, версии и ссылки",
      "desc": "Со стопки бумаги взлетают пять бумажных самолётиков. Над ними знаки тем: луна, монета, сеть, волна и звезда.",
-     "reason": "Вы увидели, что уже опубликовано. Дальше: наш собственный журнал и три его статьи."
+     "reason": "Вы увидели, что уже опубликовано. Дальше: наш собственный журнал и три его статьи.",
+     "hdesc": "На временной шкале отмечены три публикации о сознании. В 2023 году вышла работа об экономической модели, в 2024 году — исследование дневников снов, в 2025 году — журнальная статья об архитектуре GMS и GFS."
     },
     "en": {
      "head": [
@@ -957,7 +979,8 @@
      ],
      "sub": "Authors, versions and links",
      "desc": "Five paper planes take off from a sheet of paper. Above them are the signs of their subjects: a moon, a coin, a network, a wave and a star.",
-     "reason": "You have seen what is published. Next: our own journal and its three papers."
+     "reason": "You have seen what is published. Next: our own journal and its three papers.",
+     "hdesc": "The timeline marks three papers on consciousness. The economic model appeared in 2023, the dream diary study in 2024 and the journal article on the GMS and GFS architecture in 2025."
     },
     "facts": [
      {
@@ -1016,7 +1039,8 @@
        "*Journal of Investment Banking and Finance*, January 2025"
       ]
      }
-    ]
+    ],
+    "header": "header-whitepaper-readme"
    },
    "PRODUCT_JOURNAL": {
     "icon": "science",
@@ -1112,7 +1136,8 @@
      ],
      "sub": "Гипотеза и три первых опыта",
      "desc": "Слева излучатель, справа пунктиром макет той же формы, который поля не создаёт. Между ними то, на чём проверяют гипотезу: капля плазмы крови на стекле, чашка с дрожжами и росток. Вместо ответа стоит вопрос: первые пробы эффекта не установили, а сравнение с таким макетом ещё впереди. Вид прибора условный.",
-     "reason": "Вы увидели гипотезу о поле. Дальше: вопрос о свете, который излучает живая ткань."
+     "reason": "Вы увидели гипотезу о поле. Дальше: вопрос о свете, который излучает живая ткань.",
+     "hdesc": "Поверхность на рисунке иллюстрирует геометрическую гипотезу FBHFS. Распределение физического поля не измерено. Связь геометрии с изменениями в образцах предстоит проверить."
     },
     "en": {
      "head": [
@@ -1121,7 +1146,8 @@
      ],
      "sub": "A hypothesis and three first tests",
      "desc": "On the left is the emitter; on the right, dotted, a dummy of the same shape that creates no field. Between them is what the hypothesis is tested on: a drop of blood plasma on glass, a dish of yeast and a sprout. In place of an answer there is a question mark: the first trials have not established an effect, and the comparison with such a dummy is still ahead. The look of the device is only illustrative.",
-     "reason": "You have seen the hypothesis about a field. Next: a question about the light of living tissue."
+     "reason": "You have seen the hypothesis about a field. Next: a question about the light of living tissue.",
+     "hdesc": "The surface illustrates the FBHFS geometry hypothesis. The physical field distribution has not been measured. Its relationship to changes in samples remains to be tested."
     },
     "facts": [
      {
@@ -1234,7 +1260,8 @@
        ]
       ]
      ]
-    }
+    },
+    "header": "header-product-fbhfs"
    },
    "PRODUCT_BIOPHOTONIC": {
     "icon": "biophotonic",
@@ -1248,7 +1275,8 @@
      ],
      "sub": "Вопрос, на который нужен опыт",
      "desc": "Три записи на одной линии времени: сколько света насчитал прибор, что показали электроды на голове и когда человек моргнул. Всплеск света совпал с морганием, поэтому принять его за ритм мозга нельзя. Рисунок условный: такого опыта ещё не было.",
-     "reason": "Вы увидели, как можно проверить идею о свете. Дальше: как изучают предмет, о котором спорят."
+     "reason": "Вы увидели, как можно проверить идею о свете. Дальше: как изучают предмет, о котором спорят.",
+     "hdesc": "В предлагаемом опыте оптический сигнал глаза сравнят с сигналом искусственной модели при одинаковых условиях наблюдения. Измерений пока нет."
     },
     "en": {
      "head": [
@@ -1257,7 +1285,8 @@
      ],
      "sub": "A question that needs a test",
      "desc": "Three records on one time line: how much light the device counted, what the electrodes on the head showed, and when the person blinked. The burst of light falls on a blink, so it cannot be taken for a brain rhythm. This is only an illustration: no such experiment has been done yet.",
-     "reason": "You have seen how an idea about light can be tested. Next: how a disputed object is studied."
+     "reason": "You have seen how an idea about light can be tested. Next: how a disputed object is studied.",
+     "hdesc": "The proposed experiment would compare optical signals from an eye and an artificial model under the same conditions. No measurements are available yet."
     },
     "facts": [
      {
@@ -1370,7 +1399,8 @@
        ]
       ]
      ]
-    }
+    },
+    "header": "header-product-biophotonic"
    },
    "PRODUCT_UAP_STUDY": {
     "icon": "uap",
@@ -1469,7 +1499,8 @@
      ],
      "sub": "Демоверсия уже работает",
      "desc": "Дым и река пересекают границу. По замыслу спутник, прибор и телефон жителя отправят свои сведения на одну карту.",
-     "reason": "Вы прошли все страницы этой двери. Дальше: кто рассказывает об исследованиях."
+     "reason": "Вы прошли все страницы этой двери. Дальше: кто рассказывает об исследованиях.",
+     "hdesc": "В поле зрения спутника попадают два поста наблюдения по разные стороны границы. Местность условная. В демоверсии EcoMonitor показан принцип сопоставления данных."
     },
     "en": {
      "head": [
@@ -1478,7 +1509,8 @@
      ],
      "sub": "A demo already runs",
      "desc": "Smoke and a river cross a border. By design, a satellite, an instrument and a resident's phone will send their records to one map.",
-     "reason": "You have read every page behind this door. Next: who tells the world about the studies."
+     "reason": "You have read every page behind this door. Next: who tells the world about the studies.",
+     "hdesc": "A satellite view spans two observation stations on opposite sides of a border. The landscape is illustrative. EcoMonitor is at the demo stage."
     },
     "facts": [
      {
@@ -1537,7 +1569,8 @@
        "The first step is an open map"
       ]
      }
-    ]
+    ],
+    "header": "header-product-ecomonitor"
    }
   },
   "media": {
@@ -1717,7 +1750,8 @@
      ],
      "sub": "В центре исследования",
      "desc": "Хлопушка и доска с планом фильма. В центре доски колба, вокруг неё школа, медиа, сны и искусство.",
-     "reason": "Вы узнали, о чём будет фильм. Дальше: где этому учат."
+     "reason": "Вы узнали, о чём будет фильм. Дальше: где этому учат.",
+     "hdesc": "Три кадра киноленты обозначают исследования, образование и искусство. Пока фильм готовится, связи этих направлений можно изучить по карте проектов ASRP."
     },
     "en": {
      "head": [
@@ -1726,7 +1760,8 @@
      ],
      "sub": "Research at the centre",
      "desc": "A clapperboard and a board with the plan of the film. A flask is in the middle, with the school, media, dreams and art around it.",
-     "reason": "You have seen what the film will be about. Next: where this is taught."
+     "reason": "You have seen what the film will be about. Next: where this is taught.",
+     "hdesc": "Three film frames represent research, education and art. While the film is in preparation, the ASRP project map shows how these areas connect."
     },
     "facts": [
      {
@@ -1771,7 +1806,8 @@
        "ASRP in five minutes"
       ]
      }
-    ]
+    ],
+    "header": "header-video"
    }
   },
   "school": {
@@ -1787,7 +1823,8 @@
      ],
      "sub": "Готовы 4 программы, 10 пишутся",
      "desc": "Шесть знаков показывают, чему учит школа: микросхема, робот, код, карта Таро, дыхание и луна осознанных снов. От каждого своя линия к диплому с печатью. Курсов в продаже 14, здесь показан разброс тем, а не весь список; полностью программа готова пока у четырёх.",
-     "reason": "Вы увидели, чему здесь учат. Дальше: кем можно стать."
+     "reason": "Вы увидели, чему здесь учат. Дальше: кем можно стать.",
+     "hdesc": "Открытая книга объединяет направления школы Arcanum12th. В каталоге 15 программ, из них 14 в продаже."
     },
     "en": {
      "head": [
@@ -1796,7 +1833,8 @@
      ],
      "sub": "4 programmes ready, 10 being written",
      "desc": "Six signs show what the school teaches: a microchip, a robot, code, a Tarot card, breathing and the moon of lucid dreams. Each has its own line to a diploma with a seal. There are 14 courses on sale: the picture shows the range of subjects, not the whole list, and so far four of them have a finished programme.",
-     "reason": "You have seen what to learn. Next: who you can become."
+     "reason": "You have seen what to learn. Next: who you can become.",
+     "hdesc": "An open book connects the areas taught at Arcanum12th. The school lists 15 programmes, 14 of which are on sale."
     },
     "facts": [
      {
@@ -1921,7 +1959,8 @@
        ]
       ]
      ]
-    }
+    },
+    "header": "header-page-school"
    },
    "ROLES": {
     "icon": "~key",
@@ -2512,7 +2551,8 @@
      ],
      "sub": "Паспорт работы и три эксперта",
      "desc": "Картина под тремя лампами. Рядом её паспорт, внизу три отметки: столько экспертов проверяют документы.",
-     "reason": "Вы узнали, как продаётся картина. Дальше: какие ещё вещи делает ASRP и когда они выйдут."
+     "reason": "Вы узнали, как продаётся картина. Дальше: какие ещё вещи делает ASRP и когда они выйдут.",
+     "hdesc": "Два зрителя независимо рассматривают картину до знакомства с рассказом художницы. Кривые условны. Опубликованных результатов нет. Сходный отклик сам по себе не доказывает, что зрители пережили состояние художницы."
     },
     "en": {
      "head": [
@@ -2521,7 +2561,8 @@
      ],
      "sub": "A passport for the work and three experts",
      "desc": "A painting under three lamps. Its passport is beside it, and three marks below stand for the three experts who check the documents.",
-     "reason": "You have seen how a painting is sold. Next: which other things ASRP makes and when they come out."
+     "reason": "You have seen how a painting is sold. Next: which other things ASRP makes and when they come out.",
+     "hdesc": "Two viewers look at a painting independently before reading the artist’s account. The traces are illustrative. No results have been published. Similar responses alone would not establish that the viewers shared the artist’s experience."
     },
     "facts": [
      {
@@ -2658,7 +2699,8 @@
        ]
       ]
      ]
-    }
+    },
+    "header": "header-product-art"
    },
    "GOODS_AND_CROWDFUNDING": {
     "icon": "~box",
@@ -2673,7 +2715,7 @@
      "sub": "Первый намечен на 12 января",
      "desc": "Календарь на год. Открыты пять окошек: в январе кристалл, в марте картина, в апреле дыхательный тренажёр, в июне карты Таро, в сентябре набор электроники.",
      "reason": "Вы увидели календарь запусков. Дальше: вещь, которая открывает его в январе.",
-     "hdesc": "Четыре стопки светящихся пластин, над каждой знак товара: кристалл, лёгкие, карта и книга. В портфеле ASRP есть прототипы приборов, учебные материалы и предметы искусства; запуски кампаний запланированы на 2027 год."
+     "hdesc": "В раскрытом футляре два пояса Inspira-X и ссылка на статью 001 в ASRP.science. Рабочий образец тренажёра существует. Статью о пилотном исследовании планируем включить в комплект. На рисунке показан вариант упаковки."
     },
     "en": {
      "head": [
@@ -2683,7 +2725,7 @@
      "sub": "The first is set for 12 January",
      "desc": "A calendar of the year. Five windows are open: a crystal in January, a painting in March, a breathing trainer in April, Tarot cards in June and an electronics kit in September.",
      "reason": "You have seen the launch calendar. Next: the object that opens it in January.",
-     "hdesc": "Four stacks of glowing plates, each under the sign of a product: a crystal, lungs, a card and a book. Our portfolio spans device prototypes, course materials and art; the campaign launches are planned for 2027."
+     "hdesc": "An open case holds two Inspira-X belts and a reference to ASRP.science paper 001. A working prototype exists. Including the pilot paper is planned. The packaging is a design concept."
     },
     "facts": [
      {
@@ -3210,7 +3252,8 @@
      ],
      "sub": "Два вида уже открыты",
      "desc": "Четыре крана над бочкой: четыре вида сделки. Из двух уже капает: это курсы школы и заказы на разработку. Продажа чужих работ и платный доступ пока закрыты.",
-     "reason": "Вы увидели, откуда приходят деньги. Дальше: полный список того, что продаётся."
+     "reason": "Вы увидели, откуда приходят деньги. Дальше: полный список того, что продаётся.",
+     "hdesc": "Пять знаков показывают путь от первого знакомства с публикацией до покупки и возможного финансирования следующего исследования. Ниже отдельно приведена исходная схема основателя с шестью станциями."
     },
     "en": {
      "head": [
@@ -3219,7 +3262,8 @@
      ],
      "sub": "Two kinds are already open",
      "desc": "Four taps above a barrel: four kinds of deal. Two are running: school courses and engineering orders. Sales of other authors' work and paid access are still closed.",
-     "reason": "You have seen where money comes from. Next: the full list of what is sold."
+     "reason": "You have seen where money comes from. Next: the full list of what is sold.",
+     "hdesc": "Five symbols trace a path from a first encounter with a publication to a purchase and potential funding for further research. The founder’s original six-station model is shown separately below."
     },
     "facts": [
      {
@@ -3278,7 +3322,8 @@
        "later, pay for access"
       ]
      }
-    ]
+    ],
+    "header": "header-money-wheel"
    },
    "WHAT_ASRP_SELLS": {
     "icon": "~cart",
@@ -3374,7 +3419,8 @@
      ],
      "sub": "План основателя и стадии",
      "desc": "Осьминог держит восемь знаков, по одному на контур: кристалл, журнал, баннеры, сны, UAP, экономика сознания, шоколад и гранты.",
-     "reason": "Вы увидели замысел целиком. Дальше: какие его части уже работают вместе."
+     "reason": "Вы увидели замысел целиком. Дальше: какие его части уже работают вместе.",
+     "hdesc": "Восемь контуров экосистемы ASRP в модели из технического задания Дениса Банченко. Пунктир обозначает предполагаемый возврат ресурсов в исследования. Ни один контур пока не замкнут полностью."
     },
     "en": {
      "head": [
@@ -3383,7 +3429,8 @@
      ],
      "sub": "The founder's plan and stages",
      "desc": "An octopus holds eight signs, one for each contour: the crystal, the journal, banners, dreams, UAP, the economy of consciousness, chocolate and grants.",
-     "reason": "You have seen the whole design. Next: which of its parts already work together."
+     "reason": "You have seen the whole design. Next: which of its parts already work together.",
+     "hdesc": "Eight cycles in the ASRP ecosystem model described in Denis Banchenko’s specification. The dotted line shows how resources could return to research. No cycle is complete yet."
     },
     "facts": [
      {
@@ -3442,7 +3489,8 @@
        "80%"
       ]
      }
-    ]
+    ],
+    "header": "header-product-lines"
    },
    "CHAINS": {
     "icon": "~link",
@@ -3538,7 +3586,8 @@
      ],
      "sub": "Клиент, предложение, канал",
      "desc": "Табло, как в аэропорту. В строках курсы, искусство, кристалл, СМИ и сны, а цвет огонька показывает, насколько готов каждый рейс.",
-     "reason": "Вы увидели пути продуктов. Дальше: пути исследований."
+     "reason": "Вы увидели пути продуктов. Дальше: пути исследований.",
+     "hdesc": "На ярлыке обозначены курсы, искусство и медиа. У каждого направления свои покупатели, предложения и каналы продаж. Стадии готовности различаются."
     },
     "en": {
      "head": [
@@ -3547,7 +3596,8 @@
      ],
      "sub": "Client, offer, channel",
      "desc": "A departures board, as in an airport. Its rows are courses, art, the crystal, the media and dreams, and the colour of the light shows how ready each flight is.",
-     "reason": "You have seen the paths of the products. Next: the paths of the research."
+     "reason": "You have seen the paths of the products. Next: the paths of the research.",
+     "hdesc": "A tag groups courses, art and media. Each has distinct buyers, offers, sales channels and stages of readiness."
     },
     "facts": [
      {
@@ -3606,7 +3656,8 @@
        "a series of 32"
       ]
      }
-    ]
+    ],
+    "header": "header-paths-to-money-products"
    },
    "PATHS_TO_MONEY_RESEARCH": {
     "icon": "~flask",
@@ -3704,7 +3755,8 @@
      ],
      "sub": "Авторам, учёным, бизнесу",
      "desc": "Пазл из пяти деталей: курсы, наука, бизнес, медиа и государство. Одна ещё ждёт своего места, и она подходит к остальным.",
-     "reason": "Вы узнали, что ASRP предлагает и что ищет. Дальше: на что она живёт."
+     "reason": "Вы узнали, что ASRP предлагает и что ищет. Дальше: на что она живёт.",
+     "hdesc": "Пять групп участников на схеме соответствуют пяти предложениям о сотрудничестве. Для каждой группы указаны условия участия и предмет обсуждения."
     },
     "en": {
      "head": [
@@ -3713,7 +3765,8 @@
      ],
      "sub": "For authors, scientists, business",
      "desc": "A puzzle of five pieces: courses, science, business, media and government. One is still waiting for its place, and it fits the others.",
-     "reason": "You have seen what ASRP offers and seeks. Next: what it lives on."
+     "reason": "You have seen what ASRP offers and seeks. Next: what it lives on.",
+     "hdesc": "Five groups correspond to five forms of collaboration. Each entry describes the offer and terms of participation."
     },
     "facts": [
      {
@@ -3772,7 +3825,8 @@
        "Exclusive content, topics"
       ]
      }
-    ]
+    ],
+    "header": "header-partnerships-and-terms"
    },
    "FUNDING": {
     "icon": "~heart",
@@ -3786,7 +3840,8 @@
      ],
      "sub": "Семь источников и их стадии",
      "desc": "Семь потоков спускаются с гор к озеру исследований. Меценатство уже открыто, остальные шесть отмечены пунктиром: их ещё прокладывают.",
-     "reason": "Вы увидели, откуда приходит поддержка. Дальше: что ASRP уже сделала."
+     "reason": "Вы увидели, откуда приходит поддержка. Дальше: что ASRP уже сделала.",
+     "hdesc": "Семь линий ведут к исследованиям. Меценатская поддержка уже действует. Работа над грантами и лицензированием продолжается."
     },
     "en": {
      "head": [
@@ -3795,7 +3850,8 @@
      ],
      "sub": "Seven sources and their stages",
      "desc": "Seven streams run down from the mountains to a lake of research. Patronage is already open, and the other six are dotted: they are still being laid.",
-     "reason": "You have seen where support comes from. Next: what ASRP has already done."
+     "reason": "You have seen where support comes from. Next: what ASRP has already done.",
+     "hdesc": "Seven funding routes lead to research. Patron support is active. Work on grants and licensing is ongoing."
     },
     "facts": [
      {
@@ -3854,7 +3910,8 @@
        "DAAT crystal 12 January 2027"
       ]
      }
-    ]
+    ],
+    "header": "header-funding"
    },
    "TRACK_RECORD": {
     "icon": "~shelf",
@@ -3950,7 +4007,8 @@
      ],
      "sub": "Это контакты, не партнёрства",
      "desc": "Ночное море и три бутылки с письмами: так исследование отправляется к тем, кто может ответить.",
-     "reason": "Вы увидели, как начинается разговор. Дальше: с кем ASRP хочет поговорить ещё."
+     "reason": "Вы увидели, как начинается разговор. Дальше: с кем ASRP хочет поговорить ещё.",
+     "hdesc": "Воронка показывает предполагаемый путь от публикации до обращения к специалисту. Данных о числе переходов между этапами нет."
     },
     "en": {
      "head": [
@@ -3959,7 +4017,8 @@
      ],
      "sub": "Contacts, not partnerships",
      "desc": "A night sea and three bottles with letters inside: this is how a study is sent to those who may answer.",
-     "reason": "You have seen how a conversation starts. Next: who else ASRP wants to talk to."
+     "reason": "You have seen how a conversation starts. Next: who else ASRP wants to talk to.",
+     "hdesc": "The funnel illustrates a proposed route from publication to contacting a specialist. Counts for the transitions between stages are unavailable."
     },
     "facts": [
      {
@@ -4004,7 +4063,8 @@
        "name and post link withheld"
       ]
      }
-    ]
+    ],
+    "header": "header-outreach"
    },
    "TARGET_MARKETS": {
     "icon": "~map",
@@ -4018,7 +4078,8 @@
      ],
      "sub": "Это цели, не партнёры",
      "desc": "Компас, а на его круге девять знаков: еда, поля, водоросли, лекарства, вычисления, напитки, оборона, спорт и личное питание.",
-     "reason": "Вы увидели, куда ASRP смотрит. Дальше: как считают, чего всё это может стоить."
+     "reason": "Вы увидели, куда ASRP смотрит. Дальше: как считают, чего всё это может стоить.",
+     "hdesc": "Колосья и грибы обозначают одно из направлений поиска. В аграрном списке указаны компании, которым ASRP могла бы предложить сотрудничество. Наличие компании в списке не подтверждает переговоры."
     },
     "en": {
      "head": [
@@ -4027,7 +4088,8 @@
      ],
      "sub": "Targets, not partners",
      "desc": "A compass with nine signs around it: food, fields, algae, medicine, computing, drinks, defence, sport and personal nutrition.",
-     "reason": "You have seen where ASRP is looking. Next: how people work out what all this may be worth."
+     "reason": "You have seen where ASRP is looking. Next: how people work out what all this may be worth.",
+     "hdesc": "Grain and mushrooms illustrate one target sector. The list identifies agricultural companies ASRP may approach. Inclusion does not imply that talks have begun."
     },
     "facts": [
      {
@@ -4072,7 +4134,8 @@
        "Sourced figures for this market"
       ]
      }
-    ]
+    ],
+    "header": "header-target-markets"
    },
    "VALUATION_SUMMARY": {
     "icon": "~eye",
@@ -4086,7 +4149,8 @@
      ],
      "sub": "Это расчёт, не цена",
      "desc": "Четыре увеличительных стекла на одной подставке: что построено, чего стоят исследования, чем всё может стать и что продаётся.",
-     "reason": "Вы увидели короткую форму. Дальше: полная модель с методами и источниками."
+     "reason": "Вы увидели короткую форму. Дальше: полная модель с методами и источниками.",
+     "hdesc": "Четыре линзы показывают затраты на создание активов, исследовательские программы, сценарии капитализации и прогноз продаж. Эти показатели нельзя суммировать."
     },
     "en": {
      "head": [
@@ -4095,7 +4159,8 @@
      ],
      "sub": "A calculation, not a price",
      "desc": "Four magnifying glasses on one stand: what has been built, what the research is worth, what it may become and what is sold.",
-     "reason": "You have seen the short form. Next: the full model with its methods and sources."
+     "reason": "You have seen the short form. Next: the full model with its methods and sources.",
+     "hdesc": "Four lenses distinguish asset development costs, research programmes, valuation scenarios and sales projections. These measures cannot be added together."
     },
     "facts": [
      {
@@ -4140,7 +4205,8 @@
        "7 applications in 6 families"
       ]
      }
-    ]
+    ],
+    "header": "header-valuation-summary"
    },
    "VALUATION": {
     "icon": "~chart",
@@ -4405,7 +4471,8 @@
      ],
      "sub": "Два проекта уже сданы",
      "desc": "Старый телефон соединён проводом с ноутбуком, над ними две отметки «готово». Инженеры ASRP сделали для клиентов два проекта: программу для телефонных звонков и платформу с ИИ-агентами. Клиенты не названы.",
-     "reason": "Вы узнали, какие программы делает ASRP. Где лежат её открытые исследования и записи, показывает следующая дверь."
+     "reason": "Вы узнали, какие программы делает ASRP. Где лежат её открытые исследования и записи, показывает следующая дверь.",
+     "hdesc": "Два документа обозначают проекты, по которым есть подтверждение приёмки работ заказчиками. Банковского подтверждения оплаты нет."
     },
     "en": {
      "head": [
@@ -4414,7 +4481,8 @@
      ],
      "sub": "Two projects delivered",
      "desc": "An old telephone wired to a laptop, with two \"done\" marks above them. ASRP's engineers have finished two projects for clients: a program for phone calls and a platform with AI agents. The clients are not named.",
-     "reason": "You have seen what software ASRP makes. The next door shows where its open research and records are kept."
+     "reason": "You have seen what software ASRP makes. The next door shows where its open research and records are kept.",
+     "hdesc": "Two documents represent projects with customer acceptance records. Bank confirmation of payment is unavailable."
     },
     "facts": [
      {
@@ -4473,7 +4541,8 @@
        "two anonymised cases"
       ]
      }
-    ]
+    ],
+    "header": "header-contract-engineering"
    }
   },
   "repos": {
@@ -4489,7 +4558,8 @@
      ],
      "sub": "Указатель открытых архивов",
      "desc": "Столб с пятью указателями: исследования, патентные заявки, медиа, общая память и программы. У каждой темы есть свой репозиторий — открытая папка на сайте GitHub, которую может прочитать любой.",
-     "reason": "Список показывает, где что лежит. А как люди, проекты и статьи связаны между собой, удобнее смотреть на карте."
+     "reason": "Список показывает, где что лежит. А как люди, проекты и статьи связаны между собой, удобнее смотреть на карте.",
+     "hdesc": "Компас обозначает указатель репозиториев с научными данными, учебными материалами и редакционными архивами ASRP."
     },
     "en": {
      "head": [
@@ -4498,7 +4568,8 @@
      ],
      "sub": "A guide to the open archives",
      "desc": "A post with five signs: research, patent applications, media, shared memory and software. Each subject has its own repository, an open folder on the GitHub website that anyone can read.",
-     "reason": "The list shows where things are. To see how people, projects and papers are connected, a map is easier."
+     "reason": "The list shows where things are. To see how people, projects and papers are connected, a map is easier.",
+     "hdesc": "A compass marks the directory of ASRP repositories for scientific data, course materials and editorial archives."
     },
     "facts": [
      {
@@ -4557,7 +4628,8 @@
        "ASRP on one screen for language models"
       ]
      }
-    ]
+    ],
+    "header": "header-where-things-are"
    },
    "graph/README": {
     "icon": "~graph",
@@ -4656,7 +4728,8 @@
      ],
      "sub": "Сверка с общей памятью",
      "desc": "Четыре воздушных шара с цифрами, и каждый привязан к камню. Цифра — это то, что ASRP говорит о себе, а камень — запись, в которой видно, откуда эта цифра взята.",
-     "reason": "Теперь понятно, на чём держатся цифры. А если вы пришли по старой ссылке, следующая страница подскажет новый адрес."
+     "reason": "Теперь понятно, на чём держатся цифры. А если вы пришли по старой ссылке, следующая страница подскажет новый адрес.",
+     "hdesc": "Слои показывают связь утверждения с записью общей памяти и документом. У записи указаны источник, дата и статус."
     },
     "en": {
      "head": [
@@ -4665,7 +4738,8 @@
      ],
      "sub": "Checked against shared memory",
      "desc": "Four balloons with figures, each tied to a stone. A figure is something ASRP says about itself; the stone is the record that shows where the figure comes from.",
-     "reason": "You know now what the figures rest on. If you came by an old link, the next page gives the new address."
+     "reason": "You know now what the figures rest on. If you came by an old link, the next page gives the new address.",
+     "hdesc": "The layers link a claim to its shared memory record and source document. Each record includes a source, date and status."
     },
     "facts": [
      {
@@ -4724,7 +4798,8 @@
        "5 of 14"
       ]
      }
-    ]
+    ],
+    "header": "header-memory-facts"
    },
    "OLD_README_LINKS": {
     "icon": "~out",
@@ -4738,7 +4813,8 @@
      ],
      "sub": "Для тех, кто пришёл по старой ссылке",
      "desc": "Грузовик перевозит страницы на новое место. В декабре 2026 года главную страницу сделали короче, и её длинные разделы получили собственные адреса.",
-     "reason": "Переезд завершён. Что ещё стоит поправить в архивах ASRP, проверили её ИИ-агенты."
+     "reason": "Переезд завершён. Что ещё стоит поправить в архивах ASRP, проверили её ИИ-агенты.",
+     "hdesc": "Линии связывают прежние разделы главной страницы с их нынешними адресами. Указатель охватывает ноябрьскую и декабрьскую версии 2026 года."
     },
     "en": {
      "head": [
@@ -4747,7 +4823,8 @@
      ],
      "sub": "For those who came by an old link",
      "desc": "A van carries pages to a new place. In December 2026 the main page was made shorter, and its long sections got addresses of their own.",
-     "reason": "The move is done. ASRP's AI agents have checked what else in its archives needs fixing."
+     "reason": "The move is done. ASRP's AI agents have checked what else in its archives needs fixing.",
+     "hdesc": "Lines connect former homepage sections with their current locations. The directory covers the November and December 2026 versions."
     },
     "facts": [
      {
@@ -4792,7 +4869,8 @@
        "archived version"
       ]
      }
-    ]
+    ],
+    "header": "header-old-readme-links"
    },
    "RECOMMENDATIONS": {
     "icon": "~eye",
@@ -4942,7 +5020,8 @@
      ],
      "sub": "Для тех, кто их поддерживает",
      "desc": "Открытый часовой механизм: шестерёнки обозначают тексты, программы и готовые страницы. Меняется текст или цифра — программы заново собирают страницы, где они стоят. Чтобы читать об ASRP, эта страница не нужна.",
-     "reason": "Вы увидели, как устроены эти страницы. А зачем ASRP открывает свои записи всем, рассказывает последняя страница за этой дверью."
+     "reason": "Вы увидели, как устроены эти страницы. А зачем ASRP открывает свои записи всем, рассказывает последняя страница за этой дверью.",
+     "hdesc": "Окно терминала и отметка проверки обозначают этапы сопровождения репозитория. Руководство описывает сборку навигации, схем и файлов данных."
     },
     "en": {
      "head": [
@@ -4951,7 +5030,8 @@
      ],
      "sub": "For those who maintain them",
      "desc": "An open clock: its wheels stand for texts, programs and finished pages. When a text or a figure changes, the programs put together again the pages that show it. You do not need this page to read about ASRP.",
-     "reason": "You have seen how these pages are made. The last page behind this door explains why ASRP opens its records to everyone."
+     "reason": "You have seen how these pages are made. The last page behind this door explains why ASRP opens its records to everyone.",
+     "hdesc": "A terminal and a check mark illustrate repository maintenance. The guide covers rebuilding navigation, diagrams and data files."
     },
     "facts": [
      {
@@ -4996,7 +5076,8 @@
        "tests/test_hub.py"
       ]
      }
-    ]
+    ],
+    "header": "header-maintainers"
    },
    "KNOWLEDGE_LAYER": {
     "icon": "~bulb",
@@ -5010,7 +5091,8 @@
      ],
      "sub": "Девять хабов, 1 274 факта",
      "desc": "Соты из девяти ячеек, рядом пчела-робот. Каждая ячейка — открытый архив ASRP: память, исследования, заявки, пресса и другие. Их читают люди и ИИ-помощники, которые потом отвечают на вопросы об ASRP.",
-     "reason": "Это последняя страница за десятью дверями. С первой двери можно начать знакомство с людьми и историей компании."
+     "reason": "Это последняя страница за десятью дверями. С первой двери можно начать знакомство с людьми и историей компании.",
+     "hdesc": "Девять открытых хабов связаны с общей памятью. В записях о работе ASRP можно найти ссылки на источники."
     },
     "en": {
      "head": [
@@ -5019,7 +5101,8 @@
      ],
      "sub": "Nine hubs, 1,274 facts",
      "desc": "A honeycomb of nine cells with a robot bee beside it. Each cell is an open ASRP archive: memory, research, applications, the press and others. People read them, and so do AI assistants that later answer questions about ASRP.",
-     "reason": "This is the last page behind the ten doors. The first door is a good place to meet the people and the history of the company."
+     "reason": "This is the last page behind the ten doors. The first door is a good place to meet the people and the history of the company.",
+     "hdesc": "Nine public hubs connect to shared memory. Records about ASRP projects include links to their sources."
     },
     "facts": [
      {
@@ -5078,7 +5161,8 @@
        "Access is free"
       ]
      }
-    ]
+    ],
+    "header": "header-knowledge-layer"
    }
   }
  },

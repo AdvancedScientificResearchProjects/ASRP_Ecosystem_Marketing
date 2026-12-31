@@ -7,9 +7,9 @@
 <!-- section-nav:start -->
 <!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-target-markets-mobile.en.svg"><img src="assets/sections/open-target-markets.en.svg" width="100%" alt="A compass with nine signs around it: food, fields, algae, medicine, computing, drinks, defence, sport and personal nutrition."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-target-markets-mobile.en.svg"><img src="assets/sections/header-target-markets.en.svg" width="100%" alt="Grain and mushrooms illustrate one target sector. The list identifies agricultural companies ASRP may approach. Inclusion does not imply that talks have begun."></picture>
 
-*A compass with nine signs around it: food, fields, algae, medicine, computing, drinks, defence, sport and personal nutrition.*
+*Grain and mushrooms illustrate one target sector. The list identifies agricultural companies ASRP may approach. Inclusion does not imply that talks have begun.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-target-markets-mobile.en.svg"><img src="assets/sections/facts-target-markets.en.svg" width="100%" alt="In short. 9 directions: from food to sport; Companies: with links to their sites; Market figures: with sources"></picture>
 
@@ -18,6 +18,10 @@
 > Statuses and figures on this page are as of 2026-Q2 unless a date is given. They are our own data; they have not been independently re-verified.
 
 ## Target Markets & Outreach
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-target-markets-mobile.en.svg"><img src="assets/sections/open-target-markets.en.svg" width="100%" alt="A compass with nine signs around it: food, fields, algae, medicine, computing, drinks, defence, sport and personal nutrition."></picture>
+
+*A compass with nine signs around it: food, fields, algae, medicine, computing, drinks, defence, sport and personal nutrition.*
 
 Companies ASRP intends to approach, by vertical. These are outreach targets, not partners or clients.
 

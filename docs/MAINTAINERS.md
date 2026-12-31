@@ -7,9 +7,9 @@
 <!-- section-nav:start -->
 <!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-maintainers-mobile.en.svg"><img src="assets/sections/open-maintainers.en.svg" width="100%" alt="An open clock: its wheels stand for texts, programs and finished pages. When a text or a figure changes, the programs put together again the pages that show it. You do not need this page to read about ASRP."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-maintainers-mobile.en.svg"><img src="assets/sections/header-maintainers.en.svg" width="100%" alt="A terminal and a check mark illustrate repository maintenance. The guide covers rebuilding navigation, diagrams and data files."></picture>
 
-*An open clock: its wheels stand for texts, programs and finished pages. When a text or a figure changes, the programs put together again the pages that show it. You do not need this page to read about ASRP.*
+*A terminal and a check mark illustrate repository maintenance. The guide covers rebuilding navigation, diagrams and data files.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-maintainers-mobile.en.svg"><img src="assets/sections/facts-maintainers.en.svg" width="100%" alt="In short. Map of folders: what is where; Programs: put pages together; Checks: look for losses and errors"></picture>
 
@@ -20,6 +20,10 @@
 > How the repository is laid out and how its generated parts are rebuilt. Nothing here is needed to read about ASRP.
 
 ## Repository structure
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-maintainers-mobile.en.svg"><img src="assets/sections/open-maintainers.en.svg" width="100%" alt="An open clock: its wheels stand for texts, programs and finished pages. When a text or a figure changes, the programs put together again the pages that show it. You do not need this page to read about ASRP."></picture>
+
+*An open clock: its wheels stand for texts, programs and finished pages. When a text or a figure changes, the programs put together again the pages that show it. You do not need this page to read about ASRP.*
 
 ```
 ASRP_Ecosystem_Marketing/

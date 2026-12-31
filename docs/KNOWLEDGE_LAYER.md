@@ -7,9 +7,9 @@
 <!-- section-nav:start -->
 <!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-knowledge-layer-mobile.en.svg"><img src="assets/sections/open-knowledge-layer.en.svg" width="100%" alt="A honeycomb of nine cells with a robot bee beside it. Each cell is an open ASRP archive: memory, research, applications, the press and others. People read them, and so do AI assistants that later answer questions about ASRP."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-knowledge-layer-mobile.en.svg"><img src="assets/sections/header-knowledge-layer.en.svg" width="100%" alt="Nine public hubs connect to shared memory. Records about ASRP projects include links to their sources."></picture>
 
-*A honeycomb of nine cells with a robot bee beside it. Each cell is an open ASRP archive: memory, research, applications, the press and others. People read them, and so do AI assistants that later answer questions about ASRP.*
+*Nine public hubs connect to shared memory. Records about ASRP projects include links to their sources.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-knowledge-layer-mobile.en.svg"><img src="assets/sections/facts-knowledge-layer.en.svg" width="100%" alt="In short. 9 archives: open to everyone (running); 1,274 facts: each with a source (running); 10 short guides: for different readers (running); Free: to read and to check (running)"></picture>
 
@@ -30,6 +30,10 @@ ASRP keeps what it knows about itself in nine open repositories: the company mem
 The aim is simple: when someone asks an AI assistant what ASRP does, the assistant has already read the repositories and understands how research, publications, courses and products depend on each other.
 
 ## The nine hubs
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-knowledge-layer-mobile.en.svg"><img src="assets/sections/open-knowledge-layer.en.svg" width="100%" alt="A honeycomb of nine cells with a robot bee beside it. Each cell is an open ASRP archive: memory, research, applications, the press and others. People read them, and so do AI assistants that later answer questions about ASRP."></picture>
+
+*A honeycomb of nine cells with a robot bee beside it. Each cell is an open ASRP archive: memory, research, applications, the press and others. People read them, and so do AI assistants that later answer questions about ASRP.*
 
 <sub>Hub · What it holds · numbers and date</sub>
 

@@ -7,9 +7,9 @@
 <!-- section-nav:start -->
 <!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-valuation-summary-mobile.ru.svg"><img src="assets/sections/open-valuation-summary.ru.svg" width="100%" alt="Четыре увеличительных стекла на одной подставке: что построено, чего стоят исследования, чем всё может стать и что продаётся."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-valuation-summary-mobile.ru.svg"><img src="assets/sections/header-valuation-summary.ru.svg" width="100%" alt="Четыре линзы показывают затраты на создание активов, исследовательские программы, сценарии капитализации и прогноз продаж. Эти показатели нельзя суммировать."></picture>
 
-*Четыре увеличительных стекла на одной подставке: что построено, чего стоят исследования, чем всё может стать и что продаётся.*
+*Четыре линзы показывают затраты на создание активов, исследовательские программы, сценарии капитализации и прогноз продаж. Эти показатели нельзя суммировать.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-valuation-summary-mobile.ru.svg"><img src="assets/sections/facts-valuation-summary.ru.svg" width="100%" alt="Главное. Модель: внутренний расчёт; 4 линзы: их не складывают; 7 заявок: поданы в 6 семействах"></picture>
 
@@ -22,6 +22,10 @@
 ---
 
 ## Простыми словами
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-valuation-summary-mobile.ru.svg"><img src="assets/sections/open-valuation-summary.ru.svg" width="100%" alt="Четыре увеличительных стекла на одной подставке: что построено, чего стоят исследования, чем всё может стать и что продаётся."></picture>
+
+*Четыре увеличительных стекла на одной подставке: что построено, чего стоят исследования, чем всё может стать и что продаётся.*
 
 Эта страница отвечает на вопрос, который задают инвесторы и партнёры: сколько могла бы стоить ASRP? Честный ответ такой: **рыночной цены у ASRP нет**. Компанию никто не покупал и никто со стороны не оценивал. Есть внутренний расчёт, и он отвечает на четыре разных вопроса:
 

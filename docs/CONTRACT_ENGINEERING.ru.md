@@ -7,9 +7,9 @@
 <!-- section-nav:start -->
 <!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-contract-engineering-mobile.ru.svg"><img src="assets/sections/open-contract-engineering.ru.svg" width="100%" alt="Старый телефон соединён проводом с ноутбуком, над ними две отметки «готово». Инженеры ASRP сделали для клиентов два проекта: программу для телефонных звонков и платформу с ИИ-агентами. Клиенты не названы."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-contract-engineering-mobile.ru.svg"><img src="assets/sections/header-contract-engineering.ru.svg" width="100%" alt="Два документа обозначают проекты, по которым есть подтверждение приёмки работ заказчиками. Банковского подтверждения оплаты нет."></picture>
 
-*Старый телефон соединён проводом с ноутбуком, над ними две отметки «готово». Инженеры ASRP сделали для клиентов два проекта: программу для телефонных звонков и платформу с ИИ-агентами. Клиенты не названы.*
+*Два документа обозначают проекты, по которым есть подтверждение приёмки работ заказчиками. Банковского подтверждения оплаты нет.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-contract-engineering-mobile.ru.svg"><img src="assets/sections/facts-contract-engineering.ru.svg" width="100%" alt="Главное. 2 проекта: завершены и подписаны; Телефония: звонки и голосовой ИИ; ИИ-агенты: для работы в офисе; 2 примера: открыты для чтения"></picture>
 
@@ -30,6 +30,10 @@
 По клиентам А и Б за каждый период работ есть подписанные документы.
 
 ## Проекты
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-contract-engineering-mobile.ru.svg"><img src="assets/sections/open-contract-engineering.ru.svg" width="100%" alt="Старый телефон соединён проводом с ноутбуком, над ними две отметки «готово». Инженеры ASRP сделали для клиентов два проекта: программу для телефонных звонков и платформу с ИИ-агентами. Клиенты не названы."></picture>
+
+*Старый телефон соединён проводом с ноутбуком, над ними две отметки «готово». Инженеры ASRP сделали для клиентов два проекта: программу для телефонных звонков и платформу с ИИ-агентами. Клиенты не названы.*
 
 Клиенты не названы из соображений конфиденциальности.
 

@@ -9,9 +9,9 @@
 
 **Stage:** <img src="assets/sections/stage-2.en.svg" height="24" align="absmiddle" alt="in development">
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-ecomonitor-mobile.en.svg"><img src="assets/sections/open-product-ecomonitor.en.svg" width="100%" alt="Smoke and a river cross a border. By design, a satellite, an instrument and a resident&#x27;s phone will send their records to one map."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-product-ecomonitor-mobile.en.svg"><img src="assets/sections/header-product-ecomonitor.en.svg" width="100%" alt="A satellite view spans two observation stations on opposite sides of a border. The landscape is illustrative. EcoMonitor is at the demo stage."></picture>
 
-*Smoke and a river cross a border. By design, a satellite, an instrument and a resident's phone will send their records to one map.*
+*A satellite view spans two observation stations on opposite sides of a border. The landscape is illustrative. EcoMonitor is at the demo stage.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-product-ecomonitor-mobile.en.svg"><img src="assets/sections/facts-product-ecomonitor.en.svg" width="100%" alt="In short. A demo: in the browser (running); A new version: on ASRP&#x27;s own base (in development); Open data: air and weather; An open map: the first step (planned)"></picture>
 
@@ -26,6 +26,10 @@ Smoke does not stop at a border, and neither does a polluted river. Information 
 **ASRP EcoMonitor**, in full the Unified Global Environmental Monitoring System, is meant to bring these pieces together. Instruments, satellite layers, archives and people's reports are to stand on one map, and each record is to say where it came from, when, and how far it can be trusted.
 
 ## Who it is for
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-ecomonitor-mobile.en.svg"><img src="assets/sections/open-product-ecomonitor.en.svg" width="100%" alt="Smoke and a river cross a border. By design, a satellite, an instrument and a resident&#x27;s phone will send their records to one map."></picture>
+
+*Smoke and a river cross a border. By design, a satellite, an instrument and a resident's phone will send their records to one map.*
 
 <img align="left" width="64" src="assets/sections/in-person-research.svg" alt=""> **Residents**<br>report what they see: a dump, smoke, a dead fish.<br clear="left">
 

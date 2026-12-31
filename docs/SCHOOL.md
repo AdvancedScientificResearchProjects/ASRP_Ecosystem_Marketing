@@ -9,9 +9,9 @@
 
 **Stage:** <img src="assets/sections/stage-0.en.svg" height="24" align="absmiddle" alt="running">
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-page-school-mobile.en.svg"><img src="assets/sections/open-page-school.en.svg" width="100%" alt="Six signs show what the school teaches: a microchip, a robot, code, a Tarot card, breathing and the moon of lucid dreams. Each has its own line to a diploma with a seal. There are 14 courses on sale: the picture shows the range of subjects, not the whole list, and so far four of them have a finished programme."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-page-school-mobile.en.svg"><img src="assets/sections/header-page-school.en.svg" width="100%" alt="An open book connects the areas taught at Arcanum12th. The school lists 15 programmes, 14 of which are on sale."></picture>
 
-*Six signs show what the school teaches: a microchip, a robot, code, a Tarot card, breathing and the moon of lucid dreams. Each has its own line to a diploma with a seal. There are 14 courses on sale: the picture shows the range of subjects, not the whole list, and so far four of them have a finished programme.*
+*An open book connects the areas taught at Arcanum12th. The school lists 15 programmes, 14 of which are on sale.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-page-school-mobile.en.svg"><img src="assets/sections/facts-page-school.en.svg" width="100%" alt="In short. 14 courses: on sale (running); A diploma: and accreditation (running); 80%: to an outside author (built); 68 texts: free to read (running)"></picture>
 
@@ -24,6 +24,10 @@
 Arcanum12th is ASRP's online school: 15 courses, from microelectronics to lucid dreaming, 14 of them on sale at [arcanum12th.education](https://arcanum12th.education). In the [money wheel](MONEY_WHEEL.md) it is a point of sale, and also a node where many other lines meet and where a reader becomes a person with a role. Research becomes a course, articles and the Telegram bot bring learners, a course leads on to a book, a kit or a device, and the course fee goes through ecosystem payment. The school sells its own courses itself: the seller is ASRP, and revenue is not shared with an outside author. For courses by outside authors the rule "80% to an outside author, 20% to the platform" is built; such sales are not open yet. That courses have already been sold is known from the owner (not verified).
 
 ## Three streams
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-page-school-mobile.en.svg"><img src="assets/sections/open-page-school.en.svg" width="100%" alt="Six signs show what the school teaches: a microchip, a robot, code, a Tarot card, breathing and the moon of lucid dreams. Each has its own line to a diploma with a seal. There are 14 courses on sale: the picture shows the range of subjects, not the whole list, and so far four of them have a finished programme."></picture>
+
+*Six signs show what the school teaches: a microchip, a robot, code, a Tarot card, breathing and the moon of lucid dreams. Each has its own line to a diploma with a seal. There are 14 courses on sale: the picture shows the range of subjects, not the whole list, and so far four of them have a finished programme.*
 
 **Engineering.** Seven practical courses, from digital circuits to robots and AI agents, plus Finsler geometry, a course in mathematics and physics. A UAP (unidentified anomalous phenomena) reverse engineering course is being prepared alongside them.
 

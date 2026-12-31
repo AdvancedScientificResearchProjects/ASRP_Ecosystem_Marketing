@@ -7,9 +7,9 @@
 <!-- section-nav:start -->
 <!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-status-today-mobile.en.svg"><img src="assets/sections/open-status-today.en.svg" width="100%" alt="A street of four houses: the first has its lights on, the second is ready but dark, the third is under a crane, the fourth is still a plot with a flag."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-status-today-mobile.en.svg"><img src="assets/sections/header-status-today.en.svg" width="100%" alt="The steps represent four stages of readiness from a plan to a live service. Their height does not indicate development time."></picture>
 
-*A street of four houses: the first has its lights on, the second is ready but dark, the third is under a crane, the fourth is still a plot with a flag.*
+*The steps represent four stages of readiness from a plan to a live service. Their height does not indicate development time.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-status-today-mobile.en.svg"><img src="assets/sections/facts-status-today.en.svg" width="100%" alt="In short. Running: works now (running); Built: done in code (built); In development: being made (in development); Planned: decided on (planned)"></picture>
 
@@ -20,6 +20,10 @@
 > Stages are as of 29 December 2026. The Q2 2026 list further down is history and is dated.
 
 ## The stage words
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-status-today-mobile.en.svg"><img src="assets/sections/open-status-today.en.svg" width="100%" alt="A street of four houses: the first has its lights on, the second is ready but dark, the third is under a crane, the fourth is still a plot with a flag."></picture>
+
+*A street of four houses: the first has its lights on, the second is ready but dark, the third is under a crane, the fourth is still a plot with a flag.*
 
 "Running" means the mechanism works now; "built" that it is done in code and switched on by the owner's decision;
 "in development" that it is being made; "planned" that it is decided on but not being built yet. The figure lists parts of the system and gives no totals. "Long-term vision" is a direction without a date: not a product, not a forecast, not an offer.

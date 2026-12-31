@@ -8,6 +8,10 @@
 
 </div>
 
+<picture><source media="(max-width: 600px)" srcset="../assets/sections/header-market-product-segments-mobile.en.svg"><img src="../assets/sections/header-market-product-segments.en.svg" width="100%" alt="A shop window connects products to their prices and sales channels. The review looks at buyers and sales terms for comparable products."></picture>
+
+*A shop window connects products to their prices and sales channels. The review looks at buyers and sales terms for comparable products.*
+
 This page takes each product or offer the project describes and sets beside it what the registers record about adjacent buyers, lawful channels, price points and missing data. It is for readers who ask who might buy what ASRP sells.
 
 **On this page**

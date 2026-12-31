@@ -7,9 +7,9 @@
 <!-- section-nav:start -->
 <!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-old-readme-links-mobile.en.svg"><img src="assets/sections/open-old-readme-links.en.svg" width="100%" alt="A van carries pages to a new place. In December 2026 the main page was made shorter, and its long sections got addresses of their own."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-old-readme-links-mobile.en.svg"><img src="assets/sections/header-old-readme-links.en.svg" width="100%" alt="Lines connect former homepage sections with their current locations. The directory covers the November and December 2026 versions."></picture>
 
-*A van carries pages to a new place. In December 2026 the main page was made shorter, and its long sections got addresses of their own.*
+*Lines connect former homepage sections with their current locations. The directory covers the November and December 2026 versions.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-old-readme-links-mobile.en.svg"><img src="assets/sections/facts-old-readme-links.en.svg" width="100%" alt="In short. December 2026: sections, new addresses; November 2026: an earlier version; Old versions: kept in the archive"></picture>
 
@@ -20,6 +20,10 @@
 ---
 
 ## Main page of December 2026
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-old-readme-links-mobile.en.svg"><img src="assets/sections/open-old-readme-links.en.svg" width="100%" alt="A van carries pages to a new place. In December 2026 the main page was made shorter, and its long sections got addresses of their own."></picture>
+
+*A van carries pages to a new place. In December 2026 the main page was made shorter, and its long sections got addresses of their own.*
 
 The page as it was: [archived version](../archive/README_2026-12-30_pre-hub.md). The copy keeps the text; its pictures do not open there, because the copy lies in another folder, so look for them on the current pages in the table below.
 

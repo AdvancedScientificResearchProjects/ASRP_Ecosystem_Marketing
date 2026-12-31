@@ -9,9 +9,9 @@
 
 **Stage:** <img src="assets/sections/stage-3.en.svg" height="24" align="absmiddle" alt="planned">
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-biophotonic-mobile.en.svg"><img src="assets/sections/open-product-biophotonic.en.svg" width="100%" alt="Three records on one time line: how much light the device counted, what the electrodes on the head showed, and when the person blinked. The burst of light falls on a blink, so it cannot be taken for a brain rhythm. This is only an illustration: no such experiment has been done yet."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-product-biophotonic-mobile.en.svg"><img src="assets/sections/header-product-biophotonic.en.svg" width="100%" alt="The proposed experiment would compare optical signals from an eye and an artificial model under the same conditions. No measurements are available yet."></picture>
 
-*Three records on one time line: how much light the device counted, what the electrodes on the head showed, and when the person blinked. The burst of light falls on a blink, so it cannot be taken for a brain rhythm. This is only an illustration: no such experiment has been done yet.*
+*The proposed experiment would compare optical signals from an eye and an artificial model under the same conditions. No measurements are available yet.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-product-biophotonic-mobile.en.svg"><img src="assets/sections/facts-product-biophotonic.en.svg" width="100%" alt="In short. No contact: it shines nothing (planned); 3 forms: glasses, headset, unit (planned); Up to 8 channels: in the laboratory (planned); Application filed: 8 November 2025"></picture>
 
@@ -44,6 +44,10 @@ The faint light itself is well documented. In 2009 researchers in Japan imaged i
 <img align="left" width="64" src="assets/sections/in-eye-research.svg" alt=""> Blinks, eye movements and reflections could look like a rhythm. A fair test must rule them out.<br clear="left">
 
 ## The test that would answer the question
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-biophotonic-mobile.en.svg"><img src="assets/sections/open-product-biophotonic.en.svg" width="100%" alt="Three records on one time line: how much light the device counted, what the electrodes on the head showed, and when the person blinked. The burst of light falls on a blink, so it cannot be taken for a brain rhythm. This is only an illustration: no such experiment has been done yet."></picture>
+
+*Three records on one time line: how much light the device counted, what the electrodes on the head showed, and when the person blinked. The burst of light falls on a blink, so it cannot be taken for a brain rhythm. This is only an illustration: no such experiment has been done yet.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/strip-product-biophotonic-mobile.en.svg"><img src="assets/sections/strip-product-biophotonic.en.svg" width="100%" alt="How a first test could run: A dark room, no other light; A counter, counts photons; An EEG, at the same moment; Comparison, with an artificial eye"></picture>
 
