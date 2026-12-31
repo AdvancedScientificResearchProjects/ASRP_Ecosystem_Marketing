@@ -9,9 +9,9 @@
 
 **Stage:** <img src="assets/sections/stage-3.en.svg" height="24" align="absmiddle" alt="planned">
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-body-food-mobile.en.svg"><img src="assets/sections/open-product-body-food.en.svg" width="100%" alt="A menu, the make-up of a dish and a card with one person&#x27;s data are joined by dotted lines to a single plate. The idea is to choose a dish by looking at all of them together. The dotted lines mean that this is still an idea: there is no menu and no app yet."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-product-body-food-mobile.en.svg"><img src="assets/sections/header-product-body-food.en.svg" width="100%" alt="A person&#x27;s profile, a DNA helix, a schematic picture of the microbiota and a plate are joined by dotted lines. The dotted lines show Denis Banchenko&#x27;s original question: could data on the genome and the microbiota help choose food for one person. We have no ready way of choosing a diet and have run no study of such a choice. This is not medical advice."></picture>
 
-*A menu, the make-up of a dish and a card with one person's data are joined by dotted lines to a single plate. The idea is to choose a dish by looking at all of them together. The dotted lines mean that this is still an idea: there is no menu and no app yet.*
+*A person's profile, a DNA helix, a schematic picture of the microbiota and a plate are joined by dotted lines. The dotted lines show Denis Banchenko's original question: could data on the genome and the microbiota help choose food for one person. We have no ready way of choosing a diet and have run no study of such a choice. This is not medical advice.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-product-body-food-mobile.en.svg"><img src="assets/sections/facts-product-body-food.en.svg" width="100%" alt="In short. US copyright: registered in 2018; Two courses: carry the name; A personal plan: from genetic data (planned)"></picture>
 
@@ -24,6 +24,10 @@
 Body Food System is an idea for personal nutrition: a person's genetic data would help to choose their food. Today it exists as a text registered for copyright in the United States and as a name in the titles of two courses. An app, a menu or a food product has not been made.
 
 ## The idea behind it
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-body-food-mobile.en.svg"><img src="assets/sections/open-product-body-food.en.svg" width="100%" alt="A menu, the make-up of a dish and a card with one person&#x27;s data are joined by dotted lines to a single plate. The idea is to choose a dish by looking at all of them together. The dotted lines mean that this is still an idea: there is no menu and no app yet."></picture>
+
+*A menu, the make-up of a dish and a card with one person's data are joined by dotted lines to a single plate. The idea is to choose a dish by looking at all of them together. The dotted lines mean that this is still an idea: there is no menu and no app yet.*
 
 **Where it comes from.** ASRP's founder Denis Banchenko [has told](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/article.en.md) how he noticed a simple thing: how a team works depends on what people eat and how. Later, while working on an electronic menu for a restaurant chain in Finland, he learned about a programme that changed the diet of a whole region. This led to the question: what if nutrition were chosen not for a region but for one person, by their genetic data and the composition of their microflora?
 

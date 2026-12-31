@@ -9,9 +9,9 @@
 
 **Stage:** <img src="assets/sections/stage-3.en.svg" height="24" align="absmiddle" alt="planned">
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-fashion-mobile.en.svg"><img src="assets/sections/open-product-fashion.en.svg" width="100%" alt="A T-shirt grows from a flowerpot. Mushrooms and bacteria are beside it: ASRP wants to make fabric from them and from plants."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-product-fashion-mobile.en.svg"><img src="assets/sections/header-product-fashion.en.svg" width="100%" alt="A dress and an enlarged fragment of one of its folds: a weave with branches grown into it. The enlarged weave is a sketch of a future fabric, not an image of a sample: there is no sample of the fabric and no experiments have been run. The project&#x27;s question is a hypothesis: could a fabric stay alive after sewing and washing."></picture>
 
-*A T-shirt grows from a flowerpot. Mushrooms and bacteria are beside it: ASRP wants to make fabric from them and from plants.*
+*A dress and an enlarged fragment of one of its folds: a weave with branches grown into it. The enlarged weave is a sketch of a future fabric, not an image of a sample: there is no sample of the fabric and no experiments have been run. The project's question is a hypothesis: could a fabric stay alive after sewing and washing.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-product-fashion-mobile.en.svg"><img src="assets/sections/facts-product-fashion.en.svg" width="100%" alt="In short. Three lines: dance, night, every day (planned); Living textiles: plants and fungi (planned); Draft pages: already in catalogue; Designers: the first collections (planned)"></picture>
 
@@ -24,6 +24,10 @@
 [ASRP.fashion](https://asrp.tech/ru/projects/asrp.fashion) is a planned clothing project. Its idea is living textiles: fabrics grown from plants, bacteria and fungi. ASRP wants to grow them in the hyperbolic field, the subject of its own research hypothesis.
 
 ## What question it asks
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-fashion-mobile.en.svg"><img src="assets/sections/open-product-fashion.en.svg" width="100%" alt="A T-shirt grows from a flowerpot. Mushrooms and bacteria are beside it: ASRP wants to make fabric from them and from plants."></picture>
+
+*A T-shirt grows from a flowerpot. Mushrooms and bacteria are beside it: ASRP wants to make fabric from them and from plants.*
 
 Ordinary eco-fabric is good because it breaks down after wear. ASRP.fashion asks something else: can a fabric stay alive when a garment has already been sewn from it? The main thing is not named yet: which part of the finished garment should be alive, for how long, and by what sign this will be judged.
 

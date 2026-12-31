@@ -3052,7 +3052,8 @@
      ],
      "sub": "Из растений, бактерий и грибов",
      "desc": "Футболка растёт из цветочного горшка. Рядом грибы и бактерии: из них и из растений ASRP хочет получать ткань.",
-     "reason": "Вы увидели одежду. Дальше: идея питания, подобранного под одного человека."
+     "reason": "Вы увидели одежду. Дальше: идея питания, подобранного под одного человека.",
+     "hdesc": "Платье и увеличенный фрагмент одной его складки: переплетение, в которое вросли ветви. Увеличенное переплетение — эскиз будущей ткани, а не снимок образца: образца ткани нет, опытов не было. Вопрос проекта — гипотеза: может ли ткань оставаться живой после пошива и стирки."
     },
     "en": {
      "head": [
@@ -3061,7 +3062,8 @@
      ],
      "sub": "From plants, bacteria and fungi",
      "desc": "A T-shirt grows from a flowerpot. Mushrooms and bacteria are beside it: ASRP wants to make fabric from them and from plants.",
-     "reason": "You have seen the clothing. Next: the idea of food chosen for one person."
+     "reason": "You have seen the clothing. Next: the idea of food chosen for one person.",
+     "hdesc": "A dress and an enlarged fragment of one of its folds: a weave with branches grown into it. The enlarged weave is a sketch of a future fabric, not an image of a sample: there is no sample of the fabric and no experiments have been run. The project's question is a hypothesis: could a fabric stay alive after sewing and washing."
     },
     "facts": [
      {
@@ -3120,7 +3122,8 @@
        "small collections with designers"
       ]
      }
-    ]
+    ],
+    "header": "header-product-fashion"
    },
    "PRODUCT_BODY_FOOD": {
     "icon": "bfs",
@@ -3134,7 +3137,8 @@
      ],
      "sub": "Идея персонального питания",
      "desc": "Меню, состав блюда и карточка с данными человека соединены пунктиром с одной тарелкой. По замыслу блюдо выбирали бы, глядя на всё это сразу. Пунктир означает, что это пока идея: ни меню, ни приложения ещё нет.",
-     "reason": "Вы увидели все вещи за этой дверью. Дальше: как они и всё остальное приносят деньги."
+     "reason": "Вы увидели все вещи за этой дверью. Дальше: как они и всё остальное приносят деньги.",
+     "hdesc": "Профиль человека, спираль ДНК, условное изображение микрофлоры и тарелка соединены пунктиром. Пунктир показывает исходный вопрос Дениса Банченко: помогут ли данные о геноме и микрофлоре подобрать питание одному человеку. Готового способа подбирать рацион у нас нет, исследований такого подбора мы не проводили. Это не медицинский совет."
     },
     "en": {
      "head": [
@@ -3143,7 +3147,8 @@
      ],
      "sub": "An idea for personal nutrition",
      "desc": "A menu, the make-up of a dish and a card with one person's data are joined by dotted lines to a single plate. The idea is to choose a dish by looking at all of them together. The dotted lines mean that this is still an idea: there is no menu and no app yet.",
-     "reason": "You have seen everything behind this door. Next: how these things and the rest bring in money."
+     "reason": "You have seen everything behind this door. Next: how these things and the rest bring in money.",
+     "hdesc": "A person's profile, a DNA helix, a schematic picture of the microbiota and a plate are joined by dotted lines. The dotted lines show Denis Banchenko's original question: could data on the genome and the microbiota help choose food for one person. We have no ready way of choosing a diet and have run no study of such a choice. This is not medical advice."
     },
     "facts": [
      {
@@ -3188,7 +3193,8 @@
        "a person's genetic data would help to choose their food"
       ]
      }
-    ]
+    ],
+    "header": "header-product-body-food"
    }
   },
   "earn": {
