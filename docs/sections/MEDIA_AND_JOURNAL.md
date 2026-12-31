@@ -6,9 +6,9 @@
 
 ASRP.media is the outlet of our research group. We publish interviews with scientists and engineers, discuss our own hypotheses with them and introduce readers to the work of ASRP. Scientific papers and reports come out in the ASRP.science journal, described in the section "Research and patents".
 
-<picture><source media="(max-width: 600px)" srcset="../assets/sections/open-media-mobile.en.svg"><img src="../assets/sections/open-media.en.svg" width="100%" alt="Two people talk at a microphone; above them is a speech bubble with a question and an answer. On the right is a page of a scientific paper: one line in its list of references is joined to that bubble. This is how ASRP.media interviews become sources of our papers."></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/sections/header-media-mobile.en.svg"><img src="../assets/sections/header-media.en.svg" width="100%" alt="A landscape rises from the spread of a magazine. The phases of the Moon recall the interviews with sleep researchers, the curved grid a conversation about field theory. These are two subjects of the ASRP.media editorial team; the first interviews came out in 2023."></picture>
 
-*Two people talk at a microphone; above them is a speech bubble with a question and an answer. On the right is a page of a scientific paper: one line in its list of references is joined to that bubble. This is how ASRP.media interviews become sources of our papers.*
+*A landscape rises from the spread of a magazine. The phases of the Moon recall the interviews with sleep researchers, the curved grid a conversation about field theory. These are two subjects of the ASRP.media editorial team; the first interviews came out in 2023.*
 
 **On this page:** [Outlets and archives](#outlets-and-archives) · [From an interview to a scientific publication](#from-an-interview-to-a-scientific-publication) · [Audiences and channels](#audiences-and-channels) · [The newsroom and authors](#the-newsroom-and-authors) · [Where next](#where-next)
 

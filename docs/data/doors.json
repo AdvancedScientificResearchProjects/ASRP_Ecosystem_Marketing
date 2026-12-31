@@ -2900,7 +2900,8 @@
      ],
      "sub": "ASRP.dance: проект в планах",
      "desc": "Слева человек стоит в привычной позе, справа делает сложное непривычное движение. У обоих датчики на голове и на ноге, под каждым место для записи, а между записями вопрос: будет ли разница? Датчики и линии пунктирные и условные, потому что такого опыта ещё не было.",
-     "reason": "Вы узнали, как можно записать движение. Дальше: одежда, которую ASRP хочет вырастить."
+     "reason": "Вы узнали, как можно записать движение. Дальше: одежда, которую ASRP хочет вырастить.",
+     "hdesc": "Рука выполняет жест из последовательности движений. Пунктир между кончиками пальцев и головой в шапочке ЭЭГ обозначает вопрос: связаны ли движение и активность мозга. Данных опыта на рисунке нет; обратная связь через BCI (нейроинтерфейс) в планах."
     },
     "en": {
      "head": [
@@ -2909,7 +2910,8 @@
      ],
      "sub": "ASRP.dance: a planned project",
      "desc": "On the left a person stands in a familiar pose; on the right, another makes a complex, unfamiliar movement. Both have sensors on the head and on the leg, with a place for a record below, and between the records is a question: will there be a difference? The sensors and lines are dotted and only illustrative, because no such experiment has been done yet.",
-     "reason": "You have seen how a movement can be written down. Next: clothing that ASRP wants to grow."
+     "reason": "You have seen how a movement can be written down. Next: clothing that ASRP wants to grow.",
+     "hdesc": "A hand makes a gesture from a sequence of movements. The dotted line between the fingertips and a head in an EEG cap marks the question: are the movement and brain activity linked. The drawing shows no experimental data; feedback through a BCI (brain–computer interface) is planned."
     },
     "facts": [
      {
@@ -3008,7 +3010,8 @@
        ]
       ]
      ]
-    }
+    },
+    "header": "header-product-dance"
    },
    "PRODUCT_FASHION": {
     "icon": "fashion",

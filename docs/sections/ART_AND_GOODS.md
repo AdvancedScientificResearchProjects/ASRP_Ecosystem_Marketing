@@ -6,9 +6,9 @@
 
 A painting, a crystal, a breathing device, a dance and clothes seem to have nothing in common. At ASRP one question unites them: can a person's inner state be measured, kept and passed on to someone else? Each project looks for the answer in its own way. There is no ready answer yet, and this page shows how it is being sought.
 
-<picture><source media="(max-width: 600px)" srcset="../assets/sections/open-art-mobile.en.svg"><img src="../assets/sections/open-art.en.svg" width="100%" alt="A person wears a belt on the chest, and a screen shows the wave of their breath. The same wave, now dotted, appears in a painting with a blue crystal below it, and above a viewer&#x27;s head next to a question mark. Measuring a state can be tried today; whether an object keeps it and another person feels it is still to be tested."></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/sections/header-art-mobile.en.svg"><img src="../assets/sections/header-art.en.svg" width="100%" alt="The figure of a dancer leaves a trace in space, and its threads turn into fabric. It is an image of movement; the drawing shows no EEG data. Around it are the five projects of the section: ASRP.art is built, DAAT and Inspira-X are in development, ASRP.dance and ASRP.fashion are planned."></picture>
 
-*A person wears a belt on the chest, and a screen shows the wave of their breath. The same wave, now dotted, appears in a painting with a blue crystal below it, and above a viewer's head next to a question mark. Measuring a state can be tried today; whether an object keeps it and another person feels it is still to be tested.*
+*The figure of a dancer leaves a trace in space, and its threads turn into fabric. It is an image of movement; the drawing shows no EEG data. Around it are the five projects of the section: ASRP.art is built, DAAT and Inspira-X are in development, ASRP.dance and ASRP.fashion are planned.*
 
 **Straight to:** [five ways](#one-question-five-roads) · [devices](#devices-every-road-needs) · [things to try](#objects-for-trying-it-yourself) · [what is on sale](#what-is-on-sale-now)
 
