@@ -7,9 +7,9 @@
 <!-- section-nav:start -->
 <!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-aion-and-agents-mobile.en.svg"><img src="assets/sections/open-aion-and-agents.en.svg" width="100%" alt="An ancient vase being put together from pieces: some are in place, the rest is a dotted outline. This is how we show one of the goals of AION, our engineering command centre: to work out from documents and photographs how complex machines are built. Today it is an internal prototype."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-aion-and-agents-mobile.en.svg"><img src="assets/sections/header-aion-and-agents.en.svg" width="100%" alt="A model of a camera drone in an exploded view and its projection onto a plane. With this example we demonstrated part of the design process in AION. The demonstration did not test whether the design works; the full design cycle is still a project."></picture>
 
-*An ancient vase being put together from pieces: some are in place, the rest is a dotted outline. This is how we show one of the goals of AION, our engineering command centre: to work out from documents and photographs how complex machines are built. Today it is an internal prototype.*
+*A model of a camera drone in an exploded view and its projection onto a plane. With this example we demonstrated part of the design process in AION. The demonstration did not test whether the design works; the full design cycle is still a project.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-aion-and-agents-mobile.en.svg"><img src="assets/sections/facts-aion-and-agents.en.svg" width="100%" alt="In short. The goal: run complex projects (planned); A prototype: helps the ASRP team (running); 915 AI agents: each with its own role (running); 204 tools: for authors who use AI (running)"></picture>
 
@@ -23,7 +23,7 @@
 
 Today it is an internal prototype: from one window we work with several models and agents. When a model is about to write a file or run a command, the system asks for permission, and the decision stays in the action log. As an everyday tool for the team AION already works.
 
-**What we are building it for.** The goal is wider than today's tool. We are building AION to design, develop and reverse-engineer especially complex technology: advanced aerospace transport, hyperbolic field technology, frontier and interdisciplinary science. The design cycle we are building AION for is written down and not built yet.
+**What we are building it for.** The goal is wider than today's tool. We are building AION to design, develop and reverse-engineer especially complex technology: advanced aerospace transport, hyperbolic field technology, frontier and interdisciplinary science. The design cycle we are building AION for is written down and not built yet. We demonstrated part of this cycle with the example of a camera drone; it has never been run in full, and the demonstration did not test whether the design works.
 
 The **agents hierarchy** is a registry of 915 roles of AI specialists: each has a profession, tools and a reviewer.
 
@@ -32,6 +32,10 @@ The two sell nothing themselves; they let a small team do more work and check it
 ## What AION is being built for
 
 Today AION supports work with several models and control of their actions. The next task is the study of technology that the researcher does not have at hand: to set documents, photographs, descriptions and testimony against competing hypotheses about how it is built, and to lead this work from the first fragment to a design that others can check. It is a purpose, not a claim: we do not say that we have such technology.
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-aion-and-agents-mobile.en.svg"><img src="assets/sections/open-aion-and-agents.en.svg" width="100%" alt="An ancient vase being put together from pieces: some are in place, the rest is a dotted outline. This is how we show one of the goals of AION, our engineering command centre: to work out from documents and photographs how complex machines are built. Today it is an internal prototype."></picture>
+
+*An ancient vase being put together from pieces: some are in place, the rest is a dotted outline. This is how we show one of the goals of AION, our engineering command centre: to work out from documents and photographs how complex machines are built. Today it is an internal prototype.*
 
 The intended cycle has seven steps:
 
