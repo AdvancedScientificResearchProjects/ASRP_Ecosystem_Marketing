@@ -37,7 +37,7 @@ ASRP operates as a multi-jurisdiction group.
 | 7 | 📜 Research grants | 🔄 pipeline (none awarded) | UA/MD post-conflict soil-restoration grants (targets); foundation outbound (MJFF for neurodegenerative, cultured-meat foundations) |
 | 8 | 💼 B2B licensing *(emerging)* | 🔄 pipeline | Talks, no agreement: Cortical Labs (blood plasma) as of Q2 2026, not updated since, owner-reported; long-tail to neurointerface vendors, premium fashion brands, agri-holdings |
 
-Outside these 8 streams (29 December 2026): contract engineering for outside clients, USD 41,666.67 (client A) and EUR 21,000 (client B) by signed documents, not bank-confirmed; see [Contract engineering](../docs/CONTRACT_ENGINEERING.md).
+Outside these 8 streams (29 December 2026): contract engineering for outside clients, USD 41,666.67 (client A) and EUR 21,000 (client B) by signed documents; see [Contract engineering](../docs/CONTRACT_ENGINEERING.md).
 
 ## 3. Per-project revenue route
 

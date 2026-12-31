@@ -65,7 +65,7 @@ The common theory for all the work on the field; the patent application KZ 2025/
 
 <a href="https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/uap-reverse-engineering.md"><img align="left" width="84" src="../assets/sections/tile-st-uap.svg" alt="UAP reverse engineering"></a>
 **[UAP reverse engineering](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/uap-reverse-engineering.md)**<br>
-What does a joint analysis of testimony, images, archives and laboratory data on one observation give? There are eleven tracks. We ran one session with three participants; for two of them the conditions of a blind experiment could not be kept. The results are descriptive. Materials: [open repository](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study). Our page: [the UAP study](../PRODUCT_UAP_STUDY.md).<br clear="left">
+What does a joint analysis of testimony, images, archives and laboratory data on one observation give? The UAP study has eleven lines of inquiry. We ran one session with three participants; for two of them the conditions of a blind experiment could not be kept. The results are descriptive. Materials: [open repository](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study). Our page: [the UAP study](../PRODUCT_UAP_STUDY.md).<br clear="left">
 
 **Quantum sensors**
 
@@ -163,17 +163,17 @@ ASRP papers in different journals, with authors and abstracts: dreams, forecasti
 
 ## Patent applications
 
-ASRP researchers have filed seven applications in six families: six in Kazakhstan and one international, which is considered withdrawn. They describe **GFS**, **ASRP.drift**, **ASRP.art**, **Inspira-X**, the **biophotonic system** and **FBHFS**. No patent has been granted yet: the other applications are being examined.
+ASRP researchers have filed seven applications in six families: six in Kazakhstan and one international, which is considered withdrawn. They describe **GFS**, **ASRP.drift**, **ASRP.art**, **Inspira-X**, the **biophotonic system** and **FBHFS**. No patents have been granted. We list the latest known stage of each national application.
 
 <a href="../RESEARCH_AND_IP.md#research-and-patent-applications"><img align="left" width="84" src="../assets/sections/tile-rip.svg" alt="Numbers and stages"></a>
 **[Numbers and stages](../RESEARCH_AND_IP.md#research-and-patent-applications)**<br>
 Every application with its number, stage and date, the US copyrights, and how the applications relate to studies and products. The [Patents Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub) keeps the registry.<br clear="left">
 
-For four programmes we outline [potential arrangements with prospective clients](../PATHS_TO_MONEY_RESEARCH.md), from a field trial with a farming company to licensing a laboratory protocol.
+For agricultural research, blood plasma experiments, UAP reverse engineering and GFS forecasting, we outline [potential arrangements with prospective clients](../PATHS_TO_MONEY_RESEARCH.md), from a field trial with a farming company to licensing a laboratory protocol.
 
 ## Where next
 
-You have seen how a paper is born. Next: who tells the world about it. **[Media →](MEDIA_AND_JOURNAL.md)**
+How does ASRP.media cover research with scientists and engineers, and how do their interviews inform scientific work? **[Media →](MEDIA_AND_JOURNAL.md)**
 
 <a href="MEDIA_AND_JOURNAL.md"><picture><source media="(max-width: 600px)" srcset="../assets/sections/gate-media-mobile.en.svg"><img src="../assets/sections/gate-media.en.svg" width="100%" alt="Media"></picture></a>
 

@@ -22,7 +22,11 @@
 ## Scientific whitepapers
 
 <!-- claim:s-rip-publications-family -->
-The ASRP business model and scientific foundation are documented across **a family of publications on ResearchGate**<!-- /claim:s-rip-publications-family --> — most went through several journal rejections (typically 4–5, the project's account) before acceptance. They are journal articles except the <!-- claim:s-rd-inspira-self-published,s-rip-inspira-self-published -->**Inspira-X article, self-published under ASRP's own imprint (ASRP Science)**<!-- /claim:s-rd-inspira-self-published,s-rip-inspira-self-published -->, and the **BCI / Neural-Interfaces Technical Report**, <!-- claim:rip-bci-report-future-article -->issued as a report (a journal article is in preparation)<!-- /claim:rip-bci-report-future-article -->. Three flagship works are summarised below; the ResearchGate list (8 canonical works, including multiple versions — the ResearchGate subset of the [ASRP Research Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/publications/README.md)<!-- claim:s-rip-publications-11-10-doi -->'s 11 publications and reports, 10 with a DOI<!-- /claim:s-rip-publications-11-10-doi -->) lives in [`whitepaper/README.md → Complete publication list`](../whitepaper/README.md#-complete-publication-list--полный-список-публикаций).
+The ASRP business model and scientific foundation are documented across **a family of publications on ResearchGate**<!-- /claim:s-rip-publications-family -->. Most went through several journal rejections (typically 4–5, the project's account) before acceptance.
+
+Most appeared in external journals. Two works followed a different route — the <!-- claim:s-rd-inspira-self-published,s-rip-inspira-self-published -->**Inspira-X article, self-published under ASRP's own imprint (ASRP Science)**<!-- /claim:s-rd-inspira-self-published,s-rip-inspira-self-published -->, and the <!-- claim:rip-bci-report-future-article -->**BCI / Neural-Interfaces Technical Report**, issued as a report. A journal article is in preparation<!-- /claim:rip-bci-report-future-article -->.
+
+Three flagship works are summarised below. They cover the design of GMS and GFS, research funding and dreams. The ResearchGate list (8 canonical works, including multiple versions) is a subset of the [ASRP Research Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/publications/README.md)'s <!-- claim:s-rip-publications-11-10-doi -->11 publications and reports, 10 with a DOI<!-- /claim:s-rip-publications-11-10-doi -->. See [`whitepaper/README.md → Complete publication list`](../whitepaper/README.md#-complete-publication-list--полный-список-публикаций).
 
 **[GMS](PRODUCT_GMS.md) / GFS architectural whitepaper (October 2024 → January 2025):**
 > Banchenko D., Kapustin M., Bilovodenko V., Ovseannicova V., Savelev I., Sepehri A., Grivtsova I. <!-- claim:s-rip-gmsgfs-title -->*«Technological transformations, formation of GMS (Global Mental System) and GFS (Global Forecasting System) — right-brain technologies based on biological entities with consciousness, artificial intelligence, quantum computing, and blockchain: Banchenko-Market (Global Market of Lucid Dreams and Other Transcendental States of Consciousness)»*<!-- /claim:s-rip-gmsgfs-title --> · Preprint: [RG 384668260](https://www.researchgate.net/publication/384668260) (October 2024) · Extended preprint: [RG 384706504](https://www.researchgate.net/publication/384706504) · <!-- claim:s-rd-gmsgfs-published -->**Published article: [RG 388438082](https://www.researchgate.net/publication/388438082)** <!-- claim:rip-gmsgfs-paper-facts -->in *Journal of Investment Banking and Finance*, January 2025<!-- /claim:rip-gmsgfs-paper-facts --><!-- /claim:s-rd-gmsgfs-published --> · <!-- claim:s-rip-gmsgfs-article-doi -->[DOI: 10.33140/JIBF.03.01.03](https://doi.org/10.33140/JIBF.03.01.03)<!-- /claim:s-rip-gmsgfs-article-doi --> · <!-- claim:s-rip-gmsgfs-osf-registration -->OSF registration: [10.17605/OSF.IO/P9KHU](https://doi.org/10.17605/OSF.IO/P9KHU)<!-- /claim:s-rip-gmsgfs-osf-registration --> · License (published article): CC BY.
@@ -34,9 +38,13 @@ The ASRP business model and scientific foundation are documented across **a fami
 **Dream-synchronisation methodology (January 2024 preprint → published article):**
 > Banchenko D., Kapustin M., Burilova T., Shishkin L. <!-- claim:s-rip-dreamsync-paper -->*«Application of the Banchenko Dream Synchronization Mnemonics Method for Joint Synchronization of Dream Elements (including Lucid Dreams) within the Blokhin Dream Network Concept and Analysis of Results based on the Kapustin Dream Match Search AI Model»*<!-- /claim:s-rip-dreamsync-paper --> · <!-- claim:rip-dream-sync-paper -->Preprint: [RG 377492383](https://www.researchgate.net/publication/377492383) (January 2024)<!-- /claim:rip-dream-sync-paper --> · <!-- claim:s-rd-dreamsync-published -->**Published article: [RG 378492219](https://www.researchgate.net/publication/378492219)**<!-- /claim:s-rd-dreamsync-published --> · The published article prints these authors: Banchenko D., Kapustin M., Bukach I., Budanova A., Burilova T., Mutsalkhanova-Yushchenko O., Blohin I., Shishkin L. · License: CC BY.
 
-See [`whitepaper/README.md`](../whitepaper/README.md) for the **complete publication list**, full bilingual abstracts, author roles, README-section mapping and foundational methods list.
+The [publications page](../whitepaper/README.md) also covers the authors, dream research methods and connections between the GMS and GFS paper and other ASRP projects.
 
-Complete publication list: [whitepaper/README.md](../whitepaper/README.md).
+The [30 December 2026 overview](../archive/README_2026-12-30_pre-hub.md) described the section as follows.
+
+> “See [`whitepaper/README.md`](../whitepaper/README.md) for the **complete publication list**, full bilingual abstracts, author roles, README-section mapping and foundational methods list.”
+
+Here “complete” refers to the eight works on ResearchGate. The Research Hub maintains the full catalogue of eleven publications and reports.
 
 ## From a study to a product and a course
 
@@ -44,7 +52,7 @@ Complete publication list: [whitepaper/README.md](../whitepaper/README.md).
 
 *A paper reports findings. An application describes what its inventors claim.*
 
-Research is the centre of the ecosystem, and the courses and products on this page start from it. It has two main lines: **dreams** and the **hyperbolic field**. In the school, studies become courses. A third subject, the study of unidentified anomalous phenomena (UAP), stands beside them and joins them through the school. A study here is the subject behind a product, not proof that the product works.
+Two main subjects connect ASRP’s research with courses and products — **dreams** and **the hyperbolic field**. Some courses draw on research materials. A classroom exercise can also inspire a research question. A third topic, unidentified anomalous phenomena (UAP), connects to the school’s engineering courses. A shared topic alone gives no evidence of a product’s effectiveness.
 
 <picture><source media="(max-width: 600px)" srcset="assets/diagrams/23-research-roots-mobile.en.svg"><img src="assets/diagrams/23-research-roots.en.svg" width="100%" alt="ASRP research roots: from studies to papers, applications, products, courses and contours"></picture>
 
@@ -148,7 +156,7 @@ The [ASRP Research Hub](https://github.com/AdvancedScientificResearchProjects/AS
 
 <img align="left" width="64" src="assets/sections/in-bfs-research.svg" alt=""> 7. **[Body Food System](PRODUCT_BODY_FOOD.md)** (a copyright, not a patent)<br><!-- claim:s-rip-bfs-copyright -->US Copyright TXu002116250; no patent application<!-- /claim:s-rip-bfs-copyright --><br>✅ Registered (US)<br clear="left">
 
-> ⚠️ The English and Russian versions of this passage differ in the source.
+> The original English and Russian accounts differed in how they described the examination of GFS and Inspira-X. The table dates the latest available information.
 
 <!-- claim:rip-inventors-individuals -->
 **Inventors on the patent applications:** Ovseannicova V.A. (MD), Kapustin M.M. (DE), Banchenko D.Y. (KZ).<!-- /claim:rip-inventors-individuals -->
@@ -171,7 +179,7 @@ Before discussing a joint project, a prospective partner can check what we have 
 
 <img align="left" width="64" src="assets/sections/in-yeast-research-92.svg" alt=""> 🌐 **OSF**<br>2026<br><!-- claim:s-rd-yeast-osf-jgt3h -->Yeast study: OSF project, not a registration<br>[osf.io/Jgt3h](https://osf.io/Jgt3h)<!-- /claim:s-rd-yeast-osf-jgt3h --><br clear="left">
 
-<img align="left" width="64" src="assets/sections/in-page-research-92.svg" alt=""> 📝 **International Internal Medicine Journal**<br>2024<br>Dream-synchronisation article, [DOI 10.33140/IIMJ.02.01.06](https://doi.org/10.33140/IIMJ.02.01.06)<br>Linked from [asrp.drift page on asrp.tech](https://asrp.tech/ru/projects/asrp.drift)<br clear="left">
+<img align="left" width="64" src="assets/sections/in-page-research-92.svg" alt=""> 📝 **International Internal Medicine Journal**<br>2024<br>Dream-synchronisation article, [DOI 10.33140/IIMJ.02.01.06](https://doi.org/10.33140/IIMJ.02.01.06)<br>Linked from the [ASRP.drift page on asrp.tech](https://asrp.tech/ru/projects/asrp.drift)<br clear="left">
 
 <img align="left" width="64" src="assets/sections/in-flask-research-92.svg" alt=""> 🧪 **ResearchGate**<br>Active<br>Institutional lab page<br>[researchgate.net](https://www.researchgate.net/lab/Advanced-Scientific-Research-Projects-Denis-Banchenko)<br clear="left">
 

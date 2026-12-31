@@ -19,7 +19,7 @@
 
 > Statuses and figures on this page are as of 29 December 2026. Every money figure here is a modelled estimate; none of them is income.
 
-**AION** (Artificial Intelligence Ontological Nexus) is ASRP's engineering command centre: our own system in which we run software, engineering, research and education projects. ASRP founder Denis Banchenko calls it "a ship-style control system for ASRP's software, engineering, scientific and educational products" (29 December 2026, translated from Russian). In it a person sets the goal and confirms actions, AION keeps the state of the work and applies the rules, and a separate reviewer checks the result against the acceptance criteria. Work goes in missions: the goal and the acceptance conditions live longer than one task and one model session.
+**AION** (Artificial Intelligence Ontological Nexus) is ASRP's engineering command centre: our own system in which we run software, engineering, research and education projects. ASRP founder Denis Banchenko calls it "a ship-style control system for ASRP's software, engineering, scientific and educational products" (29 December 2026, translated from Russian). In it a person sets the goal and confirms actions, AION keeps the state of the work and applies the rules, and a separate reviewer checks the result against the acceptance criteria. In AION, the goal and acceptance criteria define a mission. Both carry over from one task or model session to the next.
 
 Today it is an internal prototype: from one window we work with several models and agents. When a model is about to write a file or run a command, the system asks for permission, and the decision stays in the action log. As an everyday tool for the team AION already works.
 
@@ -169,7 +169,7 @@ In the experimental build a package is connected like a plug-in; this work is no
 
 ## "Replacing the staff": what is meant
 
-The idea was first stated for the [ASRP.media](PRODUCT_MEDIA.md) newsroom. There, 30 agents prepare drafts, and two different people publish them. ASRP reads the idea more widely, as applying to all 915 roles.
+The idea of replacing staff first came up in discussions about the [ASRP.media](PRODUCT_MEDIA.md) newsroom. There, 30 agents prepare drafts, and two different people handle each article before publication. ASRP also considers what this idea would mean across all 915 roles.
 
 The scale can be expressed as a **staffing equivalent of USD 122,731,000 per year** (modelled estimate). It takes the yearly salaries of a human team with the same 915 professions and multiplies them by readiness and test quality. The figure is:
 

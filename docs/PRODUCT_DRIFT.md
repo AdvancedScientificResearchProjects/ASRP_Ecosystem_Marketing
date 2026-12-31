@@ -21,11 +21,11 @@
 
 > Statuses on this page are as of 29 December 2026. ASRP.drift is planned. It has no sales and no price.
 
-[ASRP.drift](https://asrp.tech/ru/projects/asrp.drift), also called PlayOne, is a planned platform that helps a team learn to work in step. It is also meant to be the signal hub of the [Global Mental System](PRODUCT_GMS.md): the place where sensor signals are collected and passed to other systems.
+[ASRP.drift](https://asrp.tech/ru/projects/asrp.drift), also called PlayOne, is a proposed training platform for teams. We want to find out whether synchrony in team members’ physiological signals is related to how well they perform a shared task. Within the [Global Mental System](PRODUCT_GMS.md), the platform would collect sensor readings and pass them to other systems.
 
 ## What question it asks
 
-In 2023 eight people from one group kept dream diaries, four of them irregularly. After a month they began to watch one series at a set time and to discuss it after each episode. The researchers compared the dreams of the 30 days before the viewing began and of the 30 days from its start ([2024 paper](https://doi.org/10.33140/IIMJ.02.01.06)).
+One earlier study looked at the dreams of people in the same group. In 2023 eight people from one group kept dream diaries, four of them irregularly. After a month they began to watch one series at a set time and to discuss it after each episode. The researchers compared the dreams of the 30 days before the viewing began and of the 30 days from its start ([2024 paper](https://doi.org/10.33140/IIMJ.02.01.06)).
 
 - The images that the researchers marked as shared markers became more frequent: doors, trees, flows of energy. Halls, a labyrinth and books were also dreamed of more often.
 - The group or one of its members appeared in 21 dreams out of 164 (13%) before the viewing began and in 55 out of 202 (27%) from its start. This includes one participant's dream about another; it does not mean that two people saw the same dream.
@@ -55,7 +55,7 @@ Teams whose result depends on acting together: sports teams, work teams, groups 
 
 <img align="left" width="64" src="assets/sections/in-chart-gms.svg" alt=""> **3. Forecast**<br>an AI model reads the signals of the team<br>*What exists:* a design<br clear="left">
 
-As a platform, all three levels are planned.
+We plan to implement all three levels on the platform.
 
 ## How it will earn
 

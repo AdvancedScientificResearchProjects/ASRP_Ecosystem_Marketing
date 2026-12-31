@@ -21,7 +21,7 @@
 
 > Statuses on this page are as of 29 December 2026. No Kapusta token has been issued. This page is not an offer to buy anything.
 
-[Kapusta](https://asrp.tech/ru/projects/kapusta.money) is the internal balance of the ASRP ecosystem. Today a person earns it for activity in the school bot and spends it there. It is planned to grow into the reward and the rating of the [Global Mental System](PRODUCT_GMS.md).
+[Kapusta](https://asrp.tech/ru/projects/kapusta.money) is ASRP’s internal balance. Participants earn credit for activity in the school bot and can spend it on dream interpretations or comic creation. In the [Global Mental System](PRODUCT_GMS.md), we plan to use Kapusta to reward participants and calculate their ratings.
 
 ## What question is behind it and where the name comes from
 

@@ -237,6 +237,6 @@
 <rect x='13' y='3424.5' width='34' height='22' rx='6' fill='#18284a' stroke='#fbbf24' stroke-width='2.4'/>
 <g transform='translate(30,3435.5)'><circle r='5.8' fill='#fbbf24' stroke='#0b1220' stroke-width='1.4'/></g>
 <text x='59' y='3441' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>money is taken here</text>
-<text x='13' y='3467' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>Shapes move only along running and built lines. No</text>
-<text x='13' y='3488' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>amount here is bank-confirmed.</text>
+<text x='13' y='3467' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>Shapes move only along running and built lines. Each</text>
+<text x='13' y='3488' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>amount has a stated basis.</text>
 </svg>

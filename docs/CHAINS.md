@@ -19,7 +19,9 @@
 
 > Statuses and figures on this page are as of 29 December 2026. The only amounts here are published prices; that courses have been sold is owner-stated, not verified.
 
-Some links between the projects already work, and there are records of it: a paper came out, the media wrote about the subject, articles pointed readers to the bot, and a course went on sale. This page follows seven such chains step by step and says what each one still needs. Where the chains are meant to lead, once every link is in place, is drawn as eight contours in [From a course to a product and a role](PRODUCT_LINES.md).
+How does research relate to what the ASRP school sells? For example, in the year a paper on lucid dreaming appeared, ASRP.media published a series on the same subject. Some articles linked to the school’s bot, where readers could learn about the course.
+
+We trace seven such chains, showing which steps the records support and where gaps remain. For the broader plan behind all eight feedback loops, see [From a course to a product and a role](PRODUCT_LINES.md).
 
 ## How to read the chains
 
@@ -33,7 +35,7 @@ A chain shows the order of events and a shared subject. It does not prove that o
 
 ## A. Dreams: from a paper to a course
 
-This is the strongest chain: it runs from research all the way to a point of sale.
+This is the best documented of the seven examples. We can trace the sequence from a research paper to a course a reader can buy.
 
 1. **March 2023, paper.** An article on inducing lucid dreams is published in the outside journal Brain and Nerves. The publisher's page gives 24 March 2023; the Crossref record gives the year 2022. (fact: `pub-lucid-dreaming-induction.published-2023`)
 2. **2023, media.** ASRP.media publishes twenty pieces on lucid dreams: ten interviews, seven of them with outside researchers, and ten short explainers. (fact: `asrp-media-2023-lucid-wave.composition`)
@@ -46,7 +48,7 @@ Courses have already been sold through the ecosystem payment (owner-stated, not 
 
 ## B. The dream economy: from an idea to a forecasting system
 
-Here five papers in two years take one idea from a dream diary to the design of a whole network. The first of them, the 2023 paper on lucid dreams, opens chain A.
+The dream diary also figures in plans for a wider network. The 2023 paper on lucid dreaming in section A and the four papers below form a series of five publications over two years. To trace the origins of the idea, we start with earlier press coverage.
 
 1. **January 2022, press.** The earliest texts found in the press archive on funding lucid-dream research, and on a related NFT token. (fact: `banchenko-market.first-appearance`)
 2. **August 2023, paper.** The "Banchenko Market" article in the Moscow Economic Journal proposes an NFT-based way to fund research. (fact: `pub-banchenko-market.published-2023-08`)

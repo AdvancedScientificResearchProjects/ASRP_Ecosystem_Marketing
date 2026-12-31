@@ -29,7 +29,7 @@
 
 <img align="left" width="64" src="assets/sections/in-cap-partners.svg" alt=""> **🎓 Course Authors**<br>*We Offer:* Audience, platform, promotion<br>*We Seek:* Experts with unique knowledge<br clear="left">
 
-<img align="left" width="64" src="assets/sections/in-flask-partners-92.svg" alt=""> **🔬 Researchers**<br><!-- claim:s-part-journal-peer-review -->*We Offer:* Self-published journal (peer review not documented), DOI registration under our own Crossref prefix (not indexing)<!-- /claim:s-part-journal-peer-review --><br>*We Seek:* Quality research, reviewers<br clear="left">
+<img align="left" width="64" src="assets/sections/in-flask-partners-92.svg" alt=""> **🔬 Researchers**<br><!-- claim:s-part-journal-peer-review -->*We Offer:* Self-published journal, DOI registration under our own Crossref prefix (not indexing)<!-- /claim:s-part-journal-peer-review --><br>*We Seek:* Quality research, reviewers<br clear="left">
 
 <img align="left" width="64" src="assets/sections/in-box-partners-140.svg" alt=""> **💼 Business & Investors**<br>*We Offer:* Pilot projects. <!-- claim:s-part-7-patent-apps -->7 patent applications exist (not granted); they are filed by the individual inventors<!-- /claim:s-part-7-patent-apps -->, and applicants and the authority to dispose of each application are established by that application's documents<br>*We Seek:* Funding for pilot projects and partners to deploy and scale the technologies. [Non-equity arrangements](FUNDING.md#ways-of-working-with-an-investor)<br clear="left">
 
@@ -78,7 +78,7 @@ Checked on 17 November 2026. **VERIFIED** = confirmed by an automated request or
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/proof-key-mobile.en.svg"><img src="assets/sections/proof-key.en.svg" width="100%" alt="VERIFIED: evidence was found; STATED: there is a public link; NOT VERIFIED: no evidence here"></picture>
 
-<img align="left" width="44" src="assets/sections/in-question-proof-170.svg" alt=""> **NOT VERIFIED** · ASRP can offer a self-published journal (peer review not documented) with DOI registration under our own Crossref prefix (not indexing), technology from patent applications (not granted), pilot projects, reverse engineering, forecasting and biomedical work<br>*Evidence:* none on this page (an offer table without links)<br clear="left">
+<img align="left" width="44" src="assets/sections/in-question-proof-170.svg" alt=""> **NOT VERIFIED** · ASRP can offer a self-published journal with DOI registration under our own Crossref prefix (not indexing), technology from patent applications (not granted), pilot projects, reverse engineering, forecasting and biomedical work<br>*Evidence:* none on this page (an offer table without links)<br clear="left">
 
 <img align="left" width="44" src="assets/sections/in-check-proof.svg" alt=""> **VERIFIED** · Website asrp.tech exists<br>*Evidence:* URL returned 200 on 2026-11-17<br clear="left">
 

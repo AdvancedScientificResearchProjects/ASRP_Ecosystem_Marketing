@@ -22,7 +22,11 @@
 ## Научные статьи
 
 <!-- claim:s-rip-publications-family -->
-Бизнес-модель и научная основа ASRP задокументированы **семьёй публикаций на ResearchGate**<!-- /claim:s-rip-publications-family --> — большинство до принятия прошли несколько отказов журналов (обычно 4–5, по нашему опыту). Это журнальные статьи, кроме <!-- claim:s-rd-inspira-self-published,s-rip-inspira-self-published -->**статьи об Inspira-X, опубликованной под собственным импринтом ASRP (ASRP Science)**<!-- /claim:s-rd-inspira-self-published,s-rip-inspira-self-published -->, и **технического отчёта по BCI / нейроинтерфейсам**, <!-- claim:rip-bci-report-future-article -->выпущенного как отчёт (журнальная статья готовится)<!-- /claim:rip-bci-report-future-article -->. Три флагманских работы — ниже; список ResearchGate (8 канонических работ с учётом разных версий — подмножество ResearchGate <!-- claim:s-rip-publications-11-10-doi -->из 11 публикаций и отчётов [Научного хаба ASRP](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/publications/README.ru.md), 10 с DOI<!-- /claim:s-rip-publications-11-10-doi -->) — в [`whitepaper/README.ru.md → Полный список публикаций`](../whitepaper/README.ru.md#-complete-publication-list--полный-список-публикаций).
+Бизнес-модель и научная основа ASRP задокументированы **семьёй публикаций на ResearchGate**<!-- /claim:s-rip-publications-family -->. Большинство работ до принятия прошли несколько отказов журналов (обычно 4–5, по словам проекта).
+
+В основном это журнальные статьи. Отдельно поясним статус <!-- claim:s-rd-inspira-self-published,s-rip-inspira-self-published -->**статьи об Inspira-X, опубликованной под собственным импринтом ASRP (ASRP Science)**<!-- /claim:s-rd-inspira-self-published,s-rip-inspira-self-published -->, и <!-- claim:rip-bci-report-future-article -->**технического отчёта по BCI / нейроинтерфейсам**. Обзор нейроинтерфейсов пока доступен в виде отчёта. Журнальная статья готовится<!-- /claim:rip-bci-report-future-article -->.
+
+Три флагманских работы — ниже. Список ResearchGate (8 канонических работ с учётом разных версий) — подмножество из <!-- claim:s-rip-publications-11-10-doi -->11 публикаций и отчётов [Научного хаба ASRP](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/publications/README.ru.md), 10 с DOI<!-- /claim:s-rip-publications-11-10-doi -->. Сопоставить версии можно в разделе [`whitepaper/README.ru.md → Полный список публикаций`](../whitepaper/README.ru.md#-complete-publication-list--полный-список-публикаций). Начнём со статей об устройстве GMS и GFS, финансировании исследований и сновидениях.
 
 **Архитектурная статья [GMS](PRODUCT_GMS.ru.md) / GFS (октябрь 2024 → январь 2025):**
 > Banchenko D., Kapustin M., Bilovodenko V., Ovseannicova V., Savelev I., Sepehri A., Grivtsova I. <!-- claim:s-rip-gmsgfs-title -->*«Technological transformations, formation of GMS (Global Mental System) and GFS (Global Forecasting System) — right-brain technologies based on biological entities with consciousness, artificial intelligence, quantum computing, and blockchain: Banchenko-Market (Global Market of Lucid Dreams and Other Transcendental States of Consciousness)»*<!-- /claim:s-rip-gmsgfs-title --> · Препринт: [RG 384668260](https://www.researchgate.net/publication/384668260) (October 2024) · Расширенный препринт: [RG 384706504](https://www.researchgate.net/publication/384706504) · <!-- claim:s-rd-gmsgfs-published -->**Опубликованная статья: [RG 388438082](https://www.researchgate.net/publication/388438082)** <!-- claim:rip-gmsgfs-paper-facts -->в *Journal of Investment Banking and Finance*, January 2025<!-- /claim:rip-gmsgfs-paper-facts --><!-- /claim:s-rd-gmsgfs-published --> · <!-- claim:s-rip-gmsgfs-article-doi -->[DOI: 10.33140/JIBF.03.01.03](https://doi.org/10.33140/JIBF.03.01.03)<!-- /claim:s-rip-gmsgfs-article-doi --> · <!-- claim:s-rip-gmsgfs-osf-registration -->Регистрация OSF: [10.17605/OSF.IO/P9KHU](https://doi.org/10.17605/OSF.IO/P9KHU)<!-- /claim:s-rip-gmsgfs-osf-registration --> · Лицензия (опубликованная статья): CC BY.
@@ -34,9 +38,13 @@
 **Методология синхронизации сновидений (препринт, январь 2024 → опубликованная статья):**
 > Banchenko D., Kapustin M., Burilova T., Shishkin L. <!-- claim:s-rip-dreamsync-paper -->*«Application of the Banchenko Dream Synchronization Mnemonics Method for Joint Synchronization of Dream Elements (including Lucid Dreams) within the Blokhin Dream Network Concept and Analysis of Results based on the Kapustin Dream Match Search AI Model»*<!-- /claim:s-rip-dreamsync-paper --> · <!-- claim:rip-dream-sync-paper -->Препринт: [RG 377492383](https://www.researchgate.net/publication/377492383) (January 2024)<!-- /claim:rip-dream-sync-paper --> · <!-- claim:s-rd-dreamsync-published -->**Опубликованная статья: [RG 378492219](https://www.researchgate.net/publication/378492219)**<!-- /claim:s-rd-dreamsync-published --> · В опубликованной статье напечатаны авторы: Banchenko D., Kapustin M., Bukach I., Budanova A., Burilova T., Mutsalkhanova-Yushchenko O., Blohin I., Shishkin L. · Лицензия: CC BY.
 
-Полный список публикаций, полные двуязычные абстракты, роли авторов, карта соответствия с README и список фундаментальных методов — в [`whitepaper/README.ru.md`](../whitepaper/README.ru.md).
+На [странице публикаций](../whitepaper/README.ru.md) мы также рассказываем об авторах, методах исследования сновидений и связи статьи о GMS и GFS с другими проектами ASRP.
 
-Полный список публикаций: [whitepaper/README.ru.md](../whitepaper/README.ru.md).
+В [обзоре от 30 декабря 2026 года](../archive/README_2026-12-30_pre-hub.ru.md) дано пояснение к указателю работ.
+
+> «Полный список публикаций, полные двуязычные абстракты, роли авторов, карта соответствия с README и список фундаментальных методов — в [`whitepaper/README.ru.md`](../whitepaper/README.ru.md)».
+
+Здесь под полным списком понимаются восемь работ на ResearchGate. Весь перечень из одиннадцати публикаций и отчётов ведёт Научный хаб.
 
 ## От исследования до товара и курса
 
@@ -44,7 +52,7 @@
 
 *Публикация описывает результаты работы. В заявке авторы формулируют, на что претендуют как изобретатели.*
 
-Исследования — центр экосистемы, и с них начинаются курсы и товары на этой странице. Главных линий две: **сны** и **гиперболическое поле**. Некоторые исследования становятся и курсами школы. Третья тема, исследование неопознанных аномальных явлений (UAP), стоит рядом и соединяется с ними через школу. Исследование здесь — тема, которая стоит за товаром, а не доказательство, что товар действует.
+Две основные темы связывают исследования ASRP с курсами и товарами — **сны** и **гиперболическое поле**. В некоторых программах школы мы используем материалы исследований. Бывает и обратная связь, когда практика из курса подсказывает вопрос для исследования. Третья тема, неопознанные аномальные явления (UAP), связана с инженерными курсами школы. Связь по теме сама по себе не подтверждает действие товара.
 
 <picture><source media="(max-width: 600px)" srcset="assets/diagrams/23-research-roots-mobile.ru.svg"><img src="assets/diagrams/23-research-roots.ru.svg" width="100%" alt="Корни исследований ASRP: от исследований к статьям, заявкам, товарам, курсам и контурам"></picture>
 
@@ -130,7 +138,7 @@
 ## Исследования и патентные заявки
 
 <!-- claim:s-rip-seven-applications -->
-**Семь патентных заявок в шести семействах: шесть национальных заявок в Казпатент (Республика Казахстан)<!-- /claim:s-rip-seven-applications --><!-- claim:s-rd-seven-applications --> и одна заявка PCT<!-- /claim:s-rd-seven-applications --> <!-- claim:s-rip-pct-withdrawn -->(PCT/KZ2026/000010, считается отозванной с 12.05.2026)<!-- /claim:s-rip-pct-withdrawn -->; <!-- claim:s-rip-none-granted -->ни одна не выдана.<!-- /claim:s-rip-none-granted -->** <!-- claim:s-rd-filed-by-individuals -->Заявители — сами изобретатели; <!-- claim:s-rip-filed-by-individuals -->уступка прав компании ASRP не задокументирована<!-- /claim:s-rip-filed-by-individuals -->, «ТОО ПНИР» — адрес для патентной переписки.<!-- /claim:s-rd-filed-by-individuals --> Номера и статусы заявок — по [Научному хабу ASRP](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/patents/README.ru.md). Карточку каждой заявки ведёт [Патентный хаб ASRP](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub): все наши ссылки на патентные материалы ведут туда.
+**Семь патентных заявок в шести семействах: шесть национальных заявок в Казпатент (Республика Казахстан)<!-- /claim:s-rip-seven-applications --><!-- claim:s-rd-seven-applications --> и одна заявка PCT<!-- /claim:s-rd-seven-applications --> <!-- claim:s-rip-pct-withdrawn -->(PCT/KZ2026/000010, считается отозванной с 12.05.2026)<!-- /claim:s-rip-pct-withdrawn -->; <!-- claim:s-rip-none-granted -->ни один патент не выдан.<!-- /claim:s-rip-none-granted -->** <!-- claim:s-rd-filed-by-individuals -->Заявители — сами изобретатели; <!-- claim:s-rip-filed-by-individuals -->уступка прав компании ASRP не задокументирована<!-- /claim:s-rip-filed-by-individuals -->, «ТОО ПНИР» — адрес для патентной переписки.<!-- /claim:s-rd-filed-by-individuals --> Номера и статусы заявок — по [Научному хабу ASRP](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/patents/README.ru.md). Карточку каждой заявки ведёт [Патентный хаб ASRP](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub): все наши ссылки на патентные материалы ведут туда.
 
 <sub># · Патентная заявка · № заявки · Статус</sub>
 
@@ -148,7 +156,7 @@
 
 <img align="left" width="64" src="assets/sections/in-bfs-research.svg" alt=""> 7. **Система Питания Тела** ([Body Food System](PRODUCT_BODY_FOOD.ru.md); авторское право, не патент)<br><!-- claim:s-rip-bfs-copyright -->US Copyright TXu002116250; патентной заявки нет<!-- /claim:s-rip-bfs-copyright --><br>✅ Зарегистри­ровано (США)<br clear="left">
 
-> ⚠️ Русская и английская версии этого места в исходнике расходятся.
+> В исходных русской и английской версиях различались формулировки о ходе экспертизы GFS и Inspira-X. В таблице указаны даты последних известных сведений.
 
 <!-- claim:rip-inventors-individuals -->
 **Изобретатели в патентных заявках:** Овсянникова В.А. (MD), Капустин М.М. (DE), Банченко Д.Ю. (KZ).<!-- /claim:rip-inventors-individuals -->
@@ -171,7 +179,7 @@
 
 <img align="left" width="64" src="assets/sections/in-yeast-research-92.svg" alt=""> 🌐 **OSF**<br>2026<br><!-- claim:s-rd-yeast-osf-jgt3h -->Дрожжевое исследование: проект OSF, не регистрация<br>[osf.io/Jgt3h](https://osf.io/Jgt3h)<!-- /claim:s-rd-yeast-osf-jgt3h --><br clear="left">
 
-<img align="left" width="64" src="assets/sections/in-page-research-92.svg" alt=""> 📝 **Международный журнал внутренней медицины**<br>2024<br>Статья о синхронизации снов, [DOI 10.33140/​IIMJ.02.01.06](https://doi.org/10.33140/IIMJ.02.01.06)<br>ссылка с [страница asrp.drift на asrp.tech](https://asrp.tech/ru/projects/asrp.drift)<br clear="left">
+<img align="left" width="64" src="assets/sections/in-page-research-92.svg" alt=""> 📝 **Международный журнал внутренней медицины**<br>2024<br>Статья о синхронизации снов, [DOI 10.33140/​IIMJ.02.01.06](https://doi.org/10.33140/IIMJ.02.01.06)<br>ссылка со [страницы ASRP.drift на asrp.tech](https://asrp.tech/ru/projects/asrp.drift)<br clear="left">
 
 <img align="left" width="64" src="assets/sections/in-flask-research-92.svg" alt=""> 🧪 **ResearchGate**<br>Активно<br>Страница лаборатории<br>[research​gate.net](https://www.researchgate.net/lab/Advanced-Scientific-Research-Projects-Denis-Banchenko)<br clear="left">
 

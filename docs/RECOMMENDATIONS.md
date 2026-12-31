@@ -17,11 +17,9 @@
 
 <!-- section-nav:end -->
 
-**What this page is.** The result of an agents-hierarchy sweep across every repository of the
-ecosystem (17 local clones measured on 2026-12-01, see [Valuation → Repo map](VALUATION.md#measured-repository-by-repository-valuation)):
-analysis corps walked each repository and produced improvement recommendations — what to fix, what
-to build, and how each fix affects the valuation. Priorities: 🔴 high (blocks value), 🟡 medium
-(raises value), 🟢 low (hygiene).
+ASRP’s AI agents reviewed all repositories in the ecosystem. They examined 17 local clones as of 2026-12-01 for the [repository-by-repository valuation](VALUATION.md#measured-repository-by-repository-valuation). The recommendations below describe proposed fixes and additions and their potential impact on the valuation.
+
+🔴 High priority marks issues that prevent a project from realising its value. 🟡 Medium priority marks improvements that could raise the valuation. 🟢 Low priority covers routine repository maintenance.
 
 ## Priority findings
 
@@ -118,7 +116,7 @@ to build, and how each fix affects the valuation. Priorities: 🔴 high (blocks 
 
 ## Money engine implementation status
 
-The accepted direction is now an evidence-linked graph rather than the rejected flat poster:
+The team chose an interactive graph for the Money Engine in place of a static poster. It lets readers trace the links between projects, financial flows and supporting documents.
 
 - [Open official GitHub Pages WebGL app](https://advancedscientificresearchprojects.github.io/ASRP_Ecosystem_Marketing/) · [source files](assets/interactive/money-engine/index.html)
 - [EN system SVG](assets/infographics/money-engine-v2.en.svg) · [financial-flow SVG](assets/infographics/money-engine-financial.en.svg) · [PNG](assets/infographics/money-engine-financial.en.png)
@@ -138,9 +136,7 @@ read as a realized-revenue statement.
 
 ## Method
 
-Sweep produced by the ASRP agents hierarchy: per-repository analysis corps walked the local clones
-(sizes, git history, structure, content classes), the valuation corps priced each finding's impact,
-and the review corps approved the list. The measurements behind every number live in
+One group of ASRP agents examined the size, Git history, structure and types of content in each local repository. A second group assessed how each finding affected the valuation. A third reviewed and approved the list. The underlying measurements are available in
 [docs/valuation/data/](valuation/data/manifest.json).
 
 <!-- page-nav:start -->

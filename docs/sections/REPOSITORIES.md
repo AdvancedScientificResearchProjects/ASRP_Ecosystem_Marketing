@@ -103,7 +103,7 @@ Came by an old link? The page [Where the old sections went](../OLD_README_LINKS.
 
 ## Where next
 
-You have seen where the records are kept. Next: the people behind them. The circle closes. **[About ASRP →](COMPANY.md)**
+Who leads ASRP and which areas does each founder oversee? **[About ASRP →](COMPANY.md)**
 
 <a href="COMPANY.md"><picture><source media="(max-width: 600px)" srcset="../assets/sections/gate-company-mobile.en.svg"><img src="../assets/sections/gate-company.en.svg" width="100%" alt="About ASRP"></picture></a>
 

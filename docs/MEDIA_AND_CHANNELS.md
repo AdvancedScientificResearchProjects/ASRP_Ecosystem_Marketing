@@ -25,7 +25,7 @@
 
 *A prism separates one research topic into formats for different audiences.*
 
-**Same research, different complexity, different audience.**
+The [30 December 2026 overview](../archive/README_2026-12-30_pre-hub.md) puts the editorial principle succinctly. “Same research, different complexity, different audience.” Readers can examine the methods and conclusions in ASRP.science. We plan to turn research findings into articles, videos and short posts for a broader audience. This page first explains the editorial plan, then lists the channels already available.
 
 <picture><source media="(max-width: 600px)" srcset="assets/diagrams/07-frequency-ladder-2026q4-mobile.en.svg"><img src="assets/diagrams/07-frequency-ladder-2026q4.en.svg" width="100%" alt="Frequency ladder: from a study to a course, 29 December 2026"></picture>
 
@@ -37,18 +37,20 @@ A ladder of four steps and the reader's way from the media to a course. As of 29
 
 *As of 29 December 2026. The Q2 2026 figure is in the [quarterly report](HISTORY_2026Q2.md#07-frequency-ladder).*
 
-- Journal builds credibility.
-- Media translates for general audience.
-- YouTube gives depth + monetization.
-- Short-form brings scale.
+The overview sets a goal for each channel. The quoted phrases describe the plan. Reach and revenue still need to be measured.
+
+- **“Journal builds credibility”**. A journal article lets readers check the evidence behind the authors’ conclusions.
+- **“Media translates for general audience”**. ASRP.media explains the topic to a general audience.
+- **“YouTube gives depth + monetization”**. YouTube allows for in-depth coverage and offers a way to earn revenue from videos.
+- **“Short-form brings scale”**. Short videos introduce the topic to new audiences.
 - <!-- claim:med-ladder-concept -->
-  Bot + school convert attention into revenue.<!-- /claim:med-ladder-concept -->
+  **“Bot + school convert attention into revenue”**. Readers can start a dream diary in the school bot and then enrol in a paid course on the school website.<!-- /claim:med-ladder-concept -->
 
 ## Media Strategy — Unified Content Factory
 
 > Sourced figures for this market: [Digital media and advertising](market/markets/digital_media_ads.md)
 
-**Not one channel — one system.** ASRP's media surface is not a collection of independent accounts; it is a **cross-platform content factory** in which <!-- claim:med-one-system -->every project (ASRP.art, ASRP.science, ASRP.fashion, ASRP.drift, ASRP.media, Arcanum12th, GMS, Inspira-X, Kapusta.money, BFS) has its own presence on every available channel<!-- /claim:med-one-system -->, and the channels are orchestrated to feed a single discovery-and-monetisation funnel.
+**How ASRP’s channels fit together.** Under the editorial plan, <!-- claim:med-one-system -->every project (ASRP.art, ASRP.science, ASRP.fashion, ASRP.drift, ASRP.media, Arcanum12th, GMS, Inspira-X, Kapusta.money, BFS) will have a presence on every available platform<!-- /claim:med-one-system -->. Each publication can direct readers to the original research, a course or a product. Some channels have yet to launch.
 
 <picture><source media="(max-width: 600px)" srcset="assets/diagrams/17-media-strategy-mobile.en.svg"><img src="assets/diagrams/17-media-strategy.en.svg" width="100%" alt="ASRP media strategy: one asset, many channels"></picture>
 
@@ -60,7 +62,7 @@ Target workflow of the content factory; reach is not measured. 1 One source asse
 
 ### Content-factory pipeline
 
-**Fan-out target:** <!-- claim:med-fanout-eleven -->the architecture is designed to fan out every raw asset (1 research event or 1 shoot) into **≈11 automated content units across ≈10 platforms**<!-- /claim:med-fanout-eleven --> — 7 video-class + 4 text-class — via tooling, not manual posting. Long-form video (YouTube, VK Video) and LinkedIn long-form posts are produced on separate, human-curated tracks alongside the automated fan-out.
+**Publishing plan.** <!-- claim:med-fanout-eleven -->We plan to automate the production of **about 11 pieces for roughly 10 platforms** from one recording or research update<!-- /claim:med-fanout-eleven -->. That includes 7 short videos and 4 written pieces. Editors will produce longer videos for YouTube and VK Video and in-depth LinkedIn posts separately.
 
 ```
 Raw asset (1 research event · 1 shoot
@@ -143,7 +145,7 @@ Funnel to monetisation
 
 ### Automation tooling classes
 
-The pipeline is intentionally tool-agnostic — three tooling classes are required; the specific vendor in each slot can change without breaking the architecture.
+The workflow uses three types of tools. We can switch suppliers in any category without changing the rest of the process.
 
 <img align="left" width="64" src="assets/sections/in-gear-media-92.svg" alt=""> **AI production**<br>*Function:* Text prompt → full script + footage search + motion graphics + voice-over + SFX + edit-via-chat timeline<br>*Reference example:* **Vidrush** — single-prompt documentary-video generation<br clear="left">
 
@@ -169,20 +171,20 @@ The pipeline is intentionally tool-agnostic — three tooling classes are requir
 
 ### Domain-naming convention
 
-Platform restrictions force different handle forms for the same project — TikTok accepts `@asrp.tech` (dot allowed), YouTube uses `@ASRPtech` (no dot allowed in handle), Facebook group paths use `/asrp.tech/`, Telegram uses `@ASRPtech`. A project's identity is the **concept**, not the handle — the same ASRP.drift appears as `asrp-drift` on some platforms, `asrpdrift` on others, `asrp.drift` on platforms that permit it. Linking between handles is maintained manually in channel bios and in this list to provide canonical cross-references.
+A project may use different account names on different platforms. ASRP uses `@asrp.tech` on TikTok, `@ASRPtech` on YouTube and Telegram, and the path `/asrp.tech/` on Facebook. Depending on the platform, ASRP.drift might appear as `asrp-drift`, `asrpdrift` or `asrp.drift`. We update the cross-links in channel profiles and the list below by hand.
 
 ### Why LinkedIn gets special emphasis
 
 <!-- claim:med-linkedin-yield -->
-LinkedIn is the **highest-yield single channel**<!-- /claim:med-linkedin-yield --> in the ASRP stack for three reasons: (1) the audience self-identifies by role and organisation, making prime-contractor/academic/investor targeting straightforward; (2) every published case lands in front of decision-makers by default — <!-- claim:med-linkedin-contacts -->this is how the Cortical Labs, NSWC IHD and Stanford contacts all opened (contacts, not partnerships)<!-- /claim:med-linkedin-contacts --> (see [Outreach Dynamics](OUTREACH.md)); (3) the platform rewards expert long-form content, which matches ASRP's research-heavy material. ASRP maintains **two LinkedIn company pages** plus **per-project groups** (`ASRP.art`, `ASRP.science`, etc.) — each acts as an independent discovery surface for a different segment.
+The ASRP team considers LinkedIn **its most productive individual channel**<!-- /claim:med-linkedin-yield -->. Job titles and affiliations help us find people at prime contractors, academic institutions and investment firms. Detailed accounts of our work help us reach decision-makers. According to ASRP, <!-- claim:med-linkedin-contacts -->this is how we first made contact with people at Cortical Labs, NSWC IHD and Stanford. We make no claim of partnership with those organisations<!-- /claim:med-linkedin-contacts --> (see [Outreach Dynamics](OUTREACH.md)). We maintain **two LinkedIn company pages** and **project groups**, including `ASRP.art` and `ASRP.science`, where we discuss our work with specialist audiences.
 
 ## Distribution Channels
 
 > Sourced figures for channels and platform rules: [Market analysis — platform rules, marketplaces, crowdfunding and acquisition cost](market/BEYOND_MARKET_SIZE.md#b-reaching-buyers-platform-rules-marketplaces-crowdfunding-and-the-cost-of-acquisition)
 
-**Per-subproject social media matrix — each line of work has (or will have) its own voice.**
+**Where to read and watch ASRP’s work**
 
-> This list is the **inventory** — the strategy that orchestrates these channels is described above in [Media Strategy — Unified Content Factory](#media-strategy--unified-content-factory).
+> This list covers a selection of public channels. See [Media Strategy — Unified Content Factory](#media-strategy--unified-content-factory) for our publishing and launch plans.
 
 - 🎥 TikTok `@asrp.tech` — [tiktok.com/@asrp.tech](https://www.tiktok.com/@asrp.tech)<br>*Reach:* <!-- claim:med-tiktok-reach -->6 014 followers · 51.4 K likes<!-- /claim:med-tiktok-reach --><br>*Purpose:* Main — ecosystem highlights
 - 🎥 TikTok `@asrp.media` — [tiktok.com/@asrp.media](https://www.tiktok.com/@asrp.media)<br>*Reach:* 325 followers · 2 499 likes<br>*Purpose:* Science pop content

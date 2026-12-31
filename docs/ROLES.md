@@ -17,7 +17,7 @@
 
 <!-- section-nav:end -->
 
-> Statuses and figures on this page are as of 29 December 2026. Each money figure is given with its basis: signed documents, a published price, the owner's statement or a model; none is bank-confirmed.
+> Statuses and figures on this page are as of 29 December 2026. Each money figure is given with its basis: signed documents, a published price, the owner's statement or a model.
 
 ASRP connects research, a journal, a media outlet, a school, an art marketplace and goods through one account and one payment system. Other money comes from orders, gifts and, as planned, grants: [How ASRP earns](MONEY_WHEEL.md). The first roles in the list can be taken up from outside; the roles in the middle grow from the school, and the road to them starts with a course. Find yourself in the list, then read your section: what works today, where your money or work goes, and what to read next.
 
@@ -211,7 +211,7 @@ UAP stands for unidentified anomalous phenomena.
 - **Money.** Access to the hubs is free.
 - **Read next.** [The knowledge layer](KNOWLEDGE_LAYER.md), [What already works together](CHAINS.md), [Research, patent applications and accreditations](RESEARCH_AND_IP.md).
 
-The most useful contribution is an outside check. The journal is ASRP's own imprint with no external review documented, and the hyperbolic-field results have not been independently replicated.
+We welcome researchers interested in independently replicating the hyperbolic field experiments. The editors of [ASRP.science](PRODUCT_JOURNAL.md) also invite peer reviewers.
 
 ## What is not offered here
 

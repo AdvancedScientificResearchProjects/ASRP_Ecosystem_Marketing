@@ -27,13 +27,31 @@
 
 *Three records of responses to ASRP material. The open ends indicate that no agreements were signed.*
 
-External reactions to ASRP publications and the engagement funnel behind them are reported by the team. The 30 December review classified these contacts as “none confirmed publicly”.
+How does a research conversation begin? These three examples range from a LinkedIn comment to correspondence with a biocomputing company. The accounts come from ASRP’s team.The other parties have not publicly confirmed these contacts.
 
-**External reactions to ASRP publications — profile-relevant actors who engaged with our repos. Log of observable public signals, updated as new events occur.**
+We update the log as new information comes in. Each entry explains whom we contacted, what we shared and how the person or organisation responded.
 
 ### Engagement strategy
 
-**The same funnel drives every contact — reverse-engineering expertise illustrated by the [open UAP study](PRODUCT_UAP_STUDY.md) → open scientific repository → preprint / journal publication → LinkedIn content wave timed to the target's own hype window → comment or direct outreach → inbound response → bilateral messaging → negotiation.** The three cases logged below (NSWC IHD, Cortical Labs, a Stanford University laboratory) are instances of this pipeline at different stages. <!-- claim:rd-contacts-not-confirmed -->Each is a contact only: none is a partnership, agreement, endorsement or negotiation confirmed by the other side.<!-- /claim:rd-contacts-not-confirmed --> Private individuals are not named on this page.
+The [open UAP study](PRODUCT_UAP_STUDY.md) illustrates how we present our reverse engineering work. We first share research materials in a public repository and prepare a preprint or journal article. When specialists discuss a related subject on LinkedIn, we share a link in the comments or write to them directly. A reply may lead to correspondence and, eventually, negotiations.
+
+The three conversations below reached different stages. <!-- claim:rd-contacts-not-confirmed -->Each is a contact only: none is a partnership, agreement, endorsement or negotiation confirmed by the other side.<!-- /claim:rd-contacts-not-confirmed --> Private individuals are not named on this page.
+
+<details><summary>How ASRP described contacts and negotiations on 30 December 2026</summary>
+
+The [original overview](../archive/README_2026-12-30_pre-hub.md) used two descriptions of the record.
+
+> “External reactions to ASRP publications and the engagement funnel behind them (none confirmed publicly).”
+>
+> “External reactions to ASRP publications — profile-relevant actors who engaged with our repos. Log of observable public signals, updated as new events occur.”
+
+A public LinkedIn post could lead to a private reply. The post alone cannot establish what the parties discussed.
+
+The [original strategy](../archive/README_2026-12-30_pre-hub.md) described the proposed path from publication to negotiations.
+
+> “The same funnel drives every contact — reverse-engineering research (stated, not validated) → open scientific repository → preprint / journal publication → LinkedIn content wave timed to the target's own hype window → comment or direct outreach → inbound response → bilateral messaging → negotiation. The three cases logged below (NSWC IHD, Cortical Labs, a Stanford University laboratory) are instances of this pipeline at different stages.”
+
+</details>
 
 <picture><source media="(max-width: 600px)" srcset="assets/diagrams/16-engagement-funnel-mobile.en.svg"><img src="assets/diagrams/16-engagement-funnel.en.svg" width="100%" alt="ASRP engagement strategy — open research → LinkedIn → negotiation"></picture>
 
@@ -57,13 +75,13 @@ Eight-step funnel in two rows; status per step. 1 Reverse engineering (research 
 
 ### 2. Cortical Labs — ongoing since 2025
 
-- *Actor:* Cortical Labs — established biocomputing company (well-known in the biological-AI sector; not a no-name actor — details publicly discoverable)
+- *Actor:* Cortical Labs, a biocomputing company known for its work at the intersection of biology and AI.
 - *Organisation:* Melbourne, Australia · biocomputing pioneer (organoid-on-silicon) · DishBrain platform (neuron-silicon hybrid compute)
-- *Channel:* GitHub publication of `Hyperbolic_Field_BloodPlasma_Study` → LinkedIn content distribution aligned with Cortical Labs' own sector hype window
-- *Engagement strategy:* (1) <!-- claim:tr-plasma-reproduced -->open scientific publication (`Hyperbolic_Field_BloodPlasma_Study`; raw data and analysis public; by the project's account V. Ovseannicova repeated the protocol, effect not confirmed)<!-- /claim:tr-plasma-reproduced --> → (2) LinkedIn content wave during Cortical Labs' own hype window → (3) comment / direct outreach → (4) inbound response → (5) talks (no agreement).
-- *Trigger:* ASRP blood-plasma photograph dataset (protocol repeated by V. Ovseannicova of our team, by our own account; effect not confirmed) surfaced during the hype cycle; alignment with Cortical Labs' biological-substrate work
-- *ASRP entry:* LinkedIn content wave + direct outreach
-- *Signal:* Two-way engagement initiated — bilateral messaging active
+- *Channel:* GitHub publication of `Hyperbolic_Field_BloodPlasma_Study` → LinkedIn posts during public discussion of a Cortical Labs project
+- *Engagement strategy:* (1) <!-- claim:tr-plasma-reproduced -->open scientific publication (`Hyperbolic_Field_BloodPlasma_Study`; raw data and analysis public; by the project's account V. Ovseannicova repeated the protocol, effect not confirmed)<!-- /claim:tr-plasma-reproduced --> → (2) LinkedIn posts during discussion of the Cortical Labs project → (3) comment / direct outreach → (4) inbound response → (5) talks (no agreement).
+- *Common ground.* During discussion of the Cortical Labs project, we saw a possible connection between the company’s work on biological substrates and our blood plasma photographs. According to ASRP, our team member V. Ovseannicova repeated the protocol. The effect remains unconfirmed.
+- *ASRP’s approach.* We posted the material on LinkedIn and contacted the company directly.
+- *Response.* ASRP reported that the two sides were corresponding at the time of the review.
 - *Status:* talks, no agreement and no term sheet (owner-reported, as of 2026-Q2); Cortical Labs has made no public statement about ASRP. Contact, not a partnership.
 
 ### 3. Stanford University laboratory — LinkedIn message → letter to the lab office (Feb 2026)
@@ -81,7 +99,7 @@ Eight-step funnel in two rows; status per step. 1 Reverse engineering (research 
 
 > Parallel log covering investor, venture-capital and family-office meetings (structure mirrors the Cortical Labs / Stanford entries above; investors are not named without their consent). Each entry will capture: date, fund / individual, channel, ASRP offer, response, status. **Content to be populated once the founder shares the full list** — founder stated on 2026-04-22: «с какими инвесторами провели переговоры, с какими инвестфондами были переговоры, что нам сказали» (English translation: "which investors we held negotiations with, which investment funds we negotiated with, what they told us").
 
-> **Methodology.** Each entry captures an observable public signal (a comment, like, engagement, or documented inbound). Active outreach pipelines (MJFF, cultured-meat companies, etc.) with no public reaction yet are tracked internally and promoted here when a public signal appears.
+> **What the log covers.** We record responses to our work, including public comments, reactions and incoming messages. We identify details known only through private correspondence. Other approaches, including those to MJFF and cultured meat companies, are tracked internally until there is a public response.
 
 ## Evidence status
 

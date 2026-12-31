@@ -21,13 +21,15 @@
 
 > Statuses and figures on this page are as of 29 December 2026. Course prices are the published prices on the school site; that courses have been sold is owner-stated, not verified, and no counts are given.
 
-Arcanum12th is ASRP's online school: 15 courses, from microelectronics to lucid dreaming, 14 of them on sale at [arcanum12th.education](https://arcanum12th.education). In the [money wheel](MONEY_WHEEL.md) it is a point of sale, and also a node where many other lines meet and where a reader becomes a person with a role. Research becomes a course, articles and the Telegram bot bring learners, a course leads on to a book, a kit or a device, and the course fee goes through ecosystem payment. The school sells its own courses itself: the seller is ASRP, and revenue is not shared with an outside author. For courses by outside authors the rule "80% to an outside author, 20% to the platform" is built; such sales are not open yet. That courses have already been sold is known from the owner (not verified).
+Arcanum12th is ASRP’s online school. Its catalogue includes 15 courses, from microelectronics to lucid dreaming. Readers can enrol in 14 of them at [arcanum12th.education](https://arcanum12th.education).
+
+Some courses draw on our own research. Articles and the Telegram bot introduce the subjects, and we are preparing books, kits and devices for practical work. Tuition is the school’s main contribution to [ASRP’s revenue model](MONEY_WHEEL.md). ASRP sells its own courses directly through the shared payment system and keeps the revenue. For courses by outside authors the system already supports an 80% share for the author and 20% for the platform. Those sales have yet to open. The owner reports sales of the school’s own courses. We have no independent confirmation.
 
 ## Three streams
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/open-page-school-mobile.en.svg"><img src="assets/sections/open-page-school.en.svg" width="100%" alt="Of the 14 courses on sale, four have complete programmes and ten are being released in stages."></picture>
 
-*Of the 14 courses on sale, four have complete programmes and ten are being released in stages.*
+*The school lists four of the 14 courses on sale as ready. It releases materials for the other ten in stages.*
 
 **Engineering.** Seven practical courses, from digital circuits to robots and AI agents, plus Finsler geometry, a course in mathematics and physics. A UAP (unidentified anomalous phenomena) reverse engineering course is being prepared alongside them.
 
@@ -37,7 +39,7 @@ Arcanum12th is ASRP's online school: 15 courses, from microelectronics to lucid 
 
 ## All courses
 
-Complete courses are on sale and have already been sold (owner-stated, not verified); four courses have a ready programme today. For the other ten on sale, the programme is being written and published in versions. The school is also writing the next versions of its courses and new ones. The "Content" column shows the stage of each.
+The “Content” column shows what is available today. The school lists four courses as ready. One of them, Extrasensory Perception, has 37 of 40 lessons available. The school releases materials for the other ten courses on sale in stages. The owner reports sales of ready courses, though we have no independent confirmation. The school continues to update programmes and develop new courses.
 
 | Course | Stream | Price, USD | Content |
 |---|---|---|---|
@@ -116,7 +118,7 @@ Lucid dreams have come furthest: [a paper](https://doi.org/10.15761/JBN.1000134)
 <a name="what-a-graduate-becomes"></a>
 ## A graduate's professional development
 
-The school's rule is the same for every course. **A person passes a course, ASRP accredits them and issues a diploma, and the accreditation opens the way to a role**. The diploma has no serial number yet; the number is planned. This is how a reader becomes part of the ecosystem: first an account, then a course, then a diploma, then work with a share or a reward of its own.
+**After each course ASRP accredits graduates and issues a school diploma.** The school plans to add serial numbers to diplomas. Graduates can explore roles in ASRP. Each role has its own selection criteria and terms of compensation.
 
 <picture><source media="(max-width: 600px)" srcset="assets/diagrams/22-person-roads-mobile.en.svg"><img src="assets/diagrams/22-person-roads.en.svg" width="100%" alt="All the roads of one person: from a reader to a student, a diploma and a role"></picture>
 
@@ -134,7 +136,7 @@ Some of these roads can be walked today, others are being built. Each role also 
 
 <img align="left" width="64" src="assets/sections/in-cap-school-92.svg" alt=""> **Teacher or mentor**<br>helps with homework, gives lectures, leads a group<br>*Where the road starts:* the course the person has passed<br>*Stage:* <img src="assets/sections/stage-3.en.svg" height="24" align="absmiddle" alt="planned"> as a programme<br clear="left">
 
-<img align="left" width="64" src="assets/sections/in-brush-school-116.svg" alt=""> **Expert on ASRP.art**<br>reviews an artwork together with two other experts<br>*Where the road starts:* a course and diploma; which courses count is not set<br>*Stage:* role: <img src="assets/sections/stage-1.en.svg" height="24" align="absmiddle" alt="built">; new applications: <img src="assets/sections/stage-2.en.svg" height="24" align="absmiddle" alt="in development">; pay: <img src="assets/sections/stage-3.en.svg" height="24" align="absmiddle" alt="planned"><br clear="left">
+<img align="left" width="64" src="assets/sections/in-brush-school-116.svg" alt=""> **Expert on ASRP.art**<br>checks the artwork’s documentation and compliance with platform rules independently of the two other experts<br>*Where the road starts:* a course and diploma; which courses count is not set<br>*Stage:* role: <img src="assets/sections/stage-1.en.svg" height="24" align="absmiddle" alt="built">; new applications: <img src="assets/sections/stage-2.en.svg" height="24" align="absmiddle" alt="in development">; pay: <img src="assets/sections/stage-3.en.svg" height="24" align="absmiddle" alt="planned"><br clear="left">
 
 <img align="left" width="64" src="assets/sections/in-daat-school-116.svg" alt=""> **Certified operator**<br>checks [DAAT crystals](PRODUCT_DAAT_CRYSTAL.md) and earns a share<br>*Where the road starts:* Extrasensory Perception (its module 8 prepares an operator) or Artifacts; which of the two is being decided<br>*Stage:* courses: <img src="assets/sections/stage-0.en.svg" height="24" align="absmiddle" alt="running">; role: <img src="assets/sections/stage-3.en.svg" height="24" align="absmiddle" alt="planned"><br clear="left">
 
@@ -172,7 +174,7 @@ The Extrasensory Perception course describes an operator as a person with stable
 
 ### The school inside the Global Mental System
 
-The [Global Mental System (GMS)](PRODUCT_GMS.md) is the network ASRP is building: people, their states of mind and the rights to them. The school is the part that brings people in and prepares them. The links have different stages:
+The [Global Mental System (GMS)](PRODUCT_GMS.md) is a proposed network that would link records of personal experiences to their creators and terms of use. The school trains prospective participants. Here is what is available today and what we plan to add.
 
 <img align="left" width="64" src="assets/sections/in-chat-school.svg" alt=""> **School → bot: running.**<br>The school teaches lucid dreaming, and its bot keeps a dream diary.<br clear="left">
 

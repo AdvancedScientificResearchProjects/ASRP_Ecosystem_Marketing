@@ -295,7 +295,7 @@ class Hub:
         figure = original_figure("docs/WHAT_ASRP_SELLS.ru.md" if lang == "ru" else "docs/WHAT_ASRP_SELLS.md")
         if figure:
             out.extend([figure.rstrip(), ""])
-        out += [f"- **{self.link(x, lang, 'docs/')}**: {self.fill(x['price_' + lang], lang)}" for _, x, _ in self.items() if x.get("sale")] + [""]
+        out += [f"- **{self.link(x, lang, 'docs/')}**: {self.fill(x['price_' + lang], lang)}" for _, x, _ in self.items() if x.get("sale") or x["ref"] == "node:donate"] + [""]
         for g in self.d["sells"]:
             rows = sorted(g["items"], key=lambda x: (bool(x.get("last")), order.index(self.stage(x["ref"]))))
             out += ["## " + g[lang], "", t["full"], "|---|---|"] + [self.full_row(x, lang) for x in rows] + [""]
@@ -410,8 +410,8 @@ def llms_txt(meta: dict, eco: dict) -> str:
     out += ["", "## Caveats",
             f"- Research figures and statuses defer to {research}. Repositories checked on GitHub: {eco['as_of']}.",
             "- " + PATENT_LINE + (" Full registry: ASRP_Patents_Hub." if "ASRP_Patents_Hub" in shown else ""),
-            "- Money figures (valuation, sales, patrons) are stated by the project or modelled; none is audited or "
-            f"bank-confirmed. No revenue is published. Investor and money terms only as on {eco['site']}.",
+            "- Amounts for engineering work come from acceptance documents. Sales, patronage and valuation figures have their own sources. "
+            f"Aggregate revenue is not published. Investor and money terms only as on {eco['site']}.",
             "- Nothing here is medical advice; no forecast accuracy is claimed.",
             "- Licence: proprietary, all rights reserved; see LICENSE. Publication grants no licence.",
             f"- Website: {eco['site']}", ""]

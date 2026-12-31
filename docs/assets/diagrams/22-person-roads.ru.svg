@@ -278,5 +278,5 @@
 <rect x='346.4' y='1814.5' width='34' height='22' rx='6' fill='#18284a' stroke='#fbbf24' stroke-width='2.4'/>
 <g transform='translate(363.4,1825.5)'><circle r='5.8' fill='#fbbf24' stroke='#0b1220' stroke-width='1.4'/></g>
 <text x='392.4' y='1831' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>здесь берутся деньги</text>
-<text x='24' y='1857' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>Фигуры движутся только по линиям «работает» и «построено». Ни одна сумма здесь не подтверждена банком.</text>
+<text x='24' y='1857' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>Фигуры движутся только по линиям «работает» и «построено». У каждой суммы указан источник.</text>
 </svg>

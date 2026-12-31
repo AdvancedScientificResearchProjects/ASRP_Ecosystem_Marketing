@@ -89,7 +89,7 @@ The code of these projects is closed; the page here is the public source.
 
 ## Interactive graph
 
-[Interactive graph](https://asrp-graph.surge.sh/preview.html): 147 entities · 246 connections, in the browser (EN/RU): click to explore relationships, filter by type, search, export PNG; source [`graph/`](../graph/). The money-flow reading of the same graph is in [`graph/MONEY_FLOW.md`](../graph/MONEY_FLOW.md).
+[Interactive graph](https://asrp-graph.surge.sh/preview.html) — 147 entities · 246 connections. In the browser (EN/RU), click to explore relationships, filter by type, search or export PNG. Source files are in [`graph/`](../graph/). The money-flow reading of the same graph is in [`graph/MONEY_FLOW.md`](../graph/MONEY_FLOW.md).
 
 ## Two languages
 

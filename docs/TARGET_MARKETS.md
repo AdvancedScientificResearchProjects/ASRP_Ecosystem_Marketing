@@ -27,9 +27,13 @@
 
 *Eight sectors and their connection to Body Food System. The companies are prospective clients.*
 
-Companies ASRP intends to approach, by vertical. These are outreach targets, not partners or clients.
+We identified eight sectors in which we would like to discuss joint research. The [30 December 2026 overview](../archive/README_2026-12-30_pre-hub.md) described the purpose of the list in these terms.
 
-**Outreach targets for the core hyperbolic-field modulation platform. Named companies are targets ASRP may approach: none is a partner, client or in talks unless a line says so, and no named company endorses ASRP** (commercial framing: *biological response modulation / kinetics* — acceleration / deceleration / tissue-healing tracks).
+> “Companies ASRP intends to approach, by vertical. These are outreach targets, not partners or clients.”
+
+Where we have already made contact, we say so in the company’s entry.
+
+The proposals share a research question. Could the hyperbolic field proposed by ASRP speed up or slow down biological processes, including tissue healing? Unless an entry says otherwise, the company is neither a partner nor a client and no talks are under way. Inclusion on this list implies no endorsement of ASRP.
 
 > Market analysis: [hub](MARKET_ANALYSIS.md) · [Target verticals](market/VERTICALS.md) · [Ecosystem directions](market/ECOSYSTEM_DIRECTIONS.md)
 
@@ -46,7 +50,7 @@ Target companies — FDA/EU-accredited or rapidly scaling cultured-meat producer
 - **Aleph Farms** ([aleph-farms.com](https://aleph-farms.com)) — Israeli cultivated-meat leader
 - **Meatly** ([meatly.co](https://meatly.co)) — UK-approved cultivated pet food
 - **MIRAI Foods AG** ([miraifoods.com](https://www.miraifoods.com)) — Swiss cultivated beef, potential EU entry
-- 🇨🇿 **Czech pizza-meat partner** — contacted (entry via existing relationship)
+- 🇨🇿 **Czech partner working on meat toppings for pizza** — an existing relationship gives us a way to discuss this new project.
 
 **Entry pitch:** <!-- claim:s-tm-pitch-doubling -->`biological response modulation → shorter doubling time → lower media cost per kg`<!-- /claim:s-tm-pitch-doubling --> (quantifiable KPIs for their pilot teams).
 
@@ -111,7 +115,7 @@ Target: accelerated wound healing for service personnel, leveraging the accelera
 
 > Sourced figures for this market: [Sports nutrition](market/markets/sports_nutrition.md)
 
-Positioning: **not** «direct muscle-mass boost» — framed as **improved protein absorption, accelerated recovery, optimized metabolism**.
+In sports nutrition we want to test three ideas. Could the proposed approach improve protein absorption, speed recovery and optimise metabolism? Direct muscle growth falls outside the scope of this project.
 
 - Primary: **Abbott Laboratories**, **DSM-Firmenich**, **Glanbia Performance Nutrition** ([glanbia.com](https://www.glanbia.com))
 - Direct-to-consumer channels via ASRPshop (🟡 planned) + ASRP.media content.
@@ -120,7 +124,7 @@ Positioning: **not** «direct muscle-mass boost» — framed as **improved prote
 
 > Sourced figures for this market: [Personalised nutrition](market/markets/personalized_nutrition.md)
 
-BFS stacks genetics + microbiome + biological-response modulation into an adaptive, personalized nutrition layer.
+The proposed Body Food System (BFS) would adapt dietary recommendations to each person using genetic data, microbiome composition and individual biological responses.
 
 > Potential flagship product: **«adaptive nutrition + cognitive modulation system»** — BFS + a Cortical Labs / Koniku gut-brain axis + Nestlé Health Science-type functional drinks (a concept; none of these companies is a partner). Combines three revenue streams (B2C nutrition, B2B microbiome tech, B2B cognitive-enhancement licensing — *subject to clinical validation*).
 

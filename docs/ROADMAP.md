@@ -15,11 +15,11 @@
 
 <!-- section-nav:end -->
 
-> Statuses and figures on this page are as of 2026-Q2 unless a date is given. They are our own data; they have not been independently re-verified. Lines dated 29 December 2026 were updated on that day; undated lines still describe Q2 2026.
+> The current project stages and next steps appear first, followed by the original 2026-Q2 roadmap. Updates made on 29 December 2026 are marked separately. Undated entries in the original roadmap still describe Q2 2026. ASRP supplied the figures and stages, which have not been independently verified.
 
 ## All projects: where they are now and what comes next
 
-Each project is given its stage as of 30 December 2026 and its next step. The next steps are plans.
+Each entry gives the project’s stage as of 30 December 2026 and the team’s planned next step.
 
 <picture><source media="(max-width: 600px)" srcset="assets/links/launches-2027-mobile.en.svg"><img src="assets/links/launches-2027.en.svg" width="100%" alt="Launches planned for 2027: the DAAT crystal on 12 January, ASRP.art prints on 2 March, Inspira-X on 13 April, Tarot cards in June, the electronics kit in September"></picture>
 

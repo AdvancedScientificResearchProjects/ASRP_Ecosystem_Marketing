@@ -35,7 +35,13 @@ The journal exists so that readers can open a work themselves and see where the 
 - **[002](https://doi.org/10.66082/asrp-2026-002). Reincarnation.** This is a theoretical text, with no experiment in it. The paper itself marks its model as speculative, without direct experimental testing.
 - **[003](https://doi.org/10.66082/asrp-2026-003). The hyperbolic field.** A preliminary report in which the authors also described what did not match their expectations: a direct comparison did not confirm the predicted change in cell shape with one of the settings. More on the [hyperbolic field](PRODUCT_FBHFS.md) page. The source materials of the three series sit in open repositories: [blood plasma](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study), [yeast](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study), [crops](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study). They let the published comparisons be calculated again; the experiment with the emitter itself cannot be repeated yet, because its design is not disclosed.
 
-**Who is responsible for what.** The researchers describe the experiment, the ASRP editorial team accepts the manuscript and checks it, and ASRP publishes the journal. External peer review is not documented, so we write "published", not "peer-reviewed".
+**Editorial decisions and peer review.** ASRP publishes the journal and makes the final editorial decision. Its [description of the research programme dated 2 December 2026](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/284ece38dccbe66ae58b2f65ec7cbcb69ecc51a4/README.md#L241) identifies the journal as peer-reviewed. While [manuscript 002](https://asrp.science/en/articles/0c3a73aa-4211-48ee-b597-2112d549613a) was under consideration, the editors reported double-blind review by independent reviewers. The link now leads to the published article.
+
+<details><summary>How our description of peer review has changed</summary>
+
+The [30 December overview](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/f4e59465/archive/README_2026-12-30_pre-hub.md#L377) used the phrase “self-published journal (peer review not documented)”. We now identify the manuscript covered by the editors’ notice. The information about article 002 does not establish how the journal reviewed other submissions.
+
+</details>
 
 **What a paper gives the other projects.** It can be retold in [ASRP.media](PRODUCT_MEDIA.md), studied in a course or attached to an application for funds for the next experiment. The first retelling in ASRP.media is still planned.
 
@@ -111,7 +117,7 @@ The other publications are listed in [Research, patent applications and accredit
 
 <sub>Link · What exists · what is missing</sub>
 
-<img align="left" width="64" src="assets/sections/in-eye-media.svg" alt=""> **Outside review**<br>Internal editorial review<br>*What is missing:* Documented review by outside scientists<br clear="left">
+<img align="left" width="64" src="assets/sections/in-eye-media.svg" alt=""> **Peer review history**<br>The article pages provide the text and author details.<br>*What is missing:* Submission, review completion and acceptance dates for each paper.<br clear="left">
 
 <img align="left" width="64" src="assets/sections/in-media-media.svg" alt=""> **Journal → media**<br>Related-material links are built<br>*What is missing:* A first article retold by [ASRP.media](PRODUCT_MEDIA.md)<br clear="left">
 
@@ -122,7 +128,7 @@ The other publications are listed in [Research, patent applications and accredit
 <a name="how-to-say-it-outside"></a>
 ## What a publication in our journal means
 
-ASRP publishes ASRP.science independently. A DOI identifies a paper for retrieval and citation. Readers can assess its conclusions using the methods, available data and independent replications. The journal’s public materials do not yet describe an external peer-review process.
+ASRP publishes ASRP.science independently. A DOI identifies a paper for retrieval and citation. Readers can assess its conclusions using the methods, available data and independent replications.
 
 If we introduce an author fee, we will publish the amount and keep editorial decisions independent of payment.
 

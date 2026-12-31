@@ -103,7 +103,7 @@
 
 ## Куда дальше
 
-Вы узнали, где лежат записи. Дальше: люди, которые за ними стоят. Круг замкнулся. **[Об ASRP →](COMPANY.ru.md)**
+Кто руководит ASRP и за какие направления отвечает каждый из основателей? **[Об ASRP →](COMPANY.ru.md)**
 
 <a href="COMPANY.ru.md"><picture><source media="(max-width: 600px)" srcset="../assets/sections/gate-company-mobile.ru.svg"><img src="../assets/sections/gate-company.ru.svg" width="100%" alt="Об ASRP"></picture></a>
 

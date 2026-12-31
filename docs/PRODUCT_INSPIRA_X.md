@@ -35,7 +35,9 @@ The Inspira-X screen shows two curves at once: one belt goes on the chest, the o
 
 ## What the first trial showed
 
-77 people trained for four weeks, almost every day, for 10–20 minutes. There were three modes:
+The researchers recruited participants outside clinical settings. [Section 2.1 of the paper](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/main/documents/inspira-x/content.en.md#L24-L32) describes the 77 participants. Of these, 44 were aged 18–64, 28 were aged 65–82 and five were children aged 10–14.
+
+Over four weeks, participants completed six or seven sessions a week, each lasting 10–20 minutes. The protocol covered three breathing patterns.
 
 - breathing with the belly while looking at the screen;
 - breathing slowly at a set pace;
@@ -49,7 +51,7 @@ What the trial did not show:
 - the article does not say which instruments were used to take the indicators, and it gives no records from Inspira-X itself;
 - some of the percentages in the tables are calculated inconsistently; this has to be corrected when the trial is repeated.
 
-The device's program guides a person through 22 methods, while the trial protocol describes three modes. The comparison table in the article contains five, and the article does not explain where the other data come from. The article itself speaks of high effectiveness but gives no statistical test. We read it as a pilot trial, not a proof. ASRP publishes the journal itself, and peer review is not documented. The next trial should compare training with the device and without it, and show the device's own records.
+The device's program guides a person through 22 methods, while the trial protocol describes three modes. The comparison table in the article contains five, and the article does not explain where the other data come from. The article itself speaks of high effectiveness but gives no statistical test. To measure the device’s contribution, we plan to compare training with and without Inspira-X and examine the device’s breathing recordings. The pilot results appeared in [ASRP.science](PRODUCT_JOURNAL.md).
 
 ## Who it is for
 

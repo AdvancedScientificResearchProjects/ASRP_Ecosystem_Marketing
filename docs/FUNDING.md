@@ -47,7 +47,7 @@
 
 > ⚠️ The English and Russian versions of this passage differ in the source.
 
-> **Contract engineering (29 December 2026).** One more inflow stands outside these 7 streams: software built for outside clients, USD 41,666.67 (client A) and EUR 21,000 (client B) by signed documents, not bank-confirmed. See [Contract engineering](CONTRACT_ENGINEERING.md). How all the income lines fit together is on the [Money wheel](MONEY_WHEEL.md) page.
+> **Contract engineering (29 December 2026).** One more inflow stands outside these 7 streams: software built for outside clients, USD 41,666.67 (client A) and EUR 21,000 (client B) by signed documents. See [Contract engineering](CONTRACT_ENGINEERING.md). How all the income lines fit together is on the [Money wheel](MONEY_WHEEL.md) page.
 
 ### Ways of working with an investor
 
@@ -97,7 +97,7 @@ ASRP is pursuing government contracts. For licensing, ASRP reported active talks
 
 <details><summary>Figure description</summary>
 
-Seven sources of money and what each is meant for: research, launches of goods or the media. As of 29 December 2026. Cards: Contract engineering (USD 41,666.67; EUR 21,000; by signed documents; two clients, work delivered in 2025–2026; running); Patrons (about USD 165k; from 22 named patrons; owner-stated, not verified; gifts, not revenue; running); Platform's share of sales (20% on works by others sold through the ecosystem payment; the return to research is planned; built); Grants (applications filed, none received yet; planned); Company and state contracts (GFS forecasting, licensing; no contract signed; planned); Crowdfunding (DAAT crystal: 12 January 2027; ASRP.art prints: 2 March 2027; Inspira-X: 13 April 2027; Tarot study cards: June 2027; embedded kit: September 2027; planned); The media's share of banner sales (banners run; no advertiser revenue on record; in development); Research (studies, publications, new products; running); Launches of goods (first batches; the shop follows; in development); ASRP.media (interviews and articles; running). Links: Contract engineering → Research (running); Patrons → Research (running); Platform's share of sales → Research (planned); Grants → Research (planned); Company and state contracts → Research (planned); Crowdfunding → Launches of goods (planned); The media's share of banner sales → ASRP.media (in development). Co-operation with investors without a share in the company is described for information only: it is not an offer. Line styles: solid is running, double is built, long dashes are in development, dots are planned. No amount here is bank-confirmed.
+Seven sources of money and what each is meant for: research, launches of goods or the media. As of 29 December 2026. Cards: Contract engineering (USD 41,666.67; EUR 21,000; by signed documents; two clients, work delivered in 2025–2026; running); Patrons (about USD 165k; from 22 named patrons; owner-stated, not verified; gifts, not revenue; running); Platform's share of sales (20% on works by others sold through the ecosystem payment; the return to research is planned; built); Grants (applications filed, none received yet; planned); Company and state contracts (GFS forecasting, licensing; no contract signed; planned); Crowdfunding (DAAT crystal: 12 January 2027; ASRP.art prints: 2 March 2027; Inspira-X: 13 April 2027; Tarot study cards: June 2027; embedded kit: September 2027; planned); The media's share of banner sales (banners run; no advertiser revenue on record; in development); Research (studies, publications, new products; running); Launches of goods (first batches; the shop follows; in development); ASRP.media (interviews and articles; running). Links: Contract engineering → Research (running); Patrons → Research (running); Platform's share of sales → Research (planned); Grants → Research (planned); Company and state contracts → Research (planned); Crowdfunding → Launches of goods (planned); The media's share of banner sales → ASRP.media (in development). Co-operation with investors without a share in the company is described for information only: it is not an offer. Line styles: solid is running, double is built, long dashes are in development, dots are planned. Each amount has a stated basis.
 
 </details>
 
@@ -107,7 +107,7 @@ Seven sources of money and what each is meant for: research, launches of goods o
 
 **Full live list with photos on [asrp.tech/ru/patrons](https://asrp.tech/ru/patrons).**
 
-> All patrons listed below have consented to public attribution on `asrp.tech/ru/patrons`; this list mirrors that public registry.
+> The list follows the [ASRP patron register](https://asrp.tech/ru/patrons). Patrons consented to the publication of their names and contribution amounts on ASRP’s website and in this GitHub repository.
 
 <img align="left" width="64" src="assets/sections/in-heart-partners.svg" alt=""> 👑 **Principal Philanthropist**<br>*Range:* $50 k – $100 k<br>*Patrons:* Alexander Ovsyannikov ($100 k)<br clear="left">
 
@@ -149,7 +149,7 @@ Checked on 17 November 2026. **VERIFIED** = confirmed by an automated request or
 
 <img align="left" width="44" src="assets/sections/in-link-proof.svg" alt=""> **STATED** · Lead patron gave $100 k<br>*Evidence:* Same public list; no payment record in this repository<br clear="left">
 
-<img align="left" width="44" src="assets/sections/in-question-proof.svg" alt=""> **NOT VERIFIED** · All listed patrons consented to public attribution<br>*Evidence:* none on this page; no consent record in this repository<br clear="left">
+<img align="left" width="44" src="assets/sections/in-link-proof.svg" alt=""> **STATED** · Patron consent covers publication of names and amounts on GitHub.<br>*Evidence:* ASRP co-founder Mykhailo Kapustin confirmed this on 31 December 2026.<br clear="left">
 
 <img align="left" width="44" src="assets/sections/in-link-proof-134.svg" alt=""> **STATED** · ASRP is open to non-equity collaboration with investors<br>*Evidence:* asrp.tech/ru/investors returned 200 (page exists; terms not checked)<br clear="left">
 

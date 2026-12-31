@@ -87,7 +87,7 @@ Banners are live. In 2024 the owner reported [one sale of a neural interface and
 
 <img align="left" width="64" src="assets/sections/in-map-media.svg" alt=""> UTM tags: the site remembers which link brought a reader and stores it at registration.<br clear="left">
 
-One route is documented from start to finish: in 2023 the media published 20 pieces on lucid dreams, some of its articles point readers to the school bot, and a course is now on sale. How many readers took this path is not recorded. The steps and their records are on the page [What already works together](CHAINS.md).
+In 2023 ASRP.media published 20 pieces on lucid dreaming. Some invited readers to try the school bot. The course is now on sale, but we do not know how many readers enrolled after reading those articles. [What already works together](CHAINS.md) lists the sources for each step.
 
 ## How authors and staff work
 

@@ -45,7 +45,7 @@
 
 Even if viewers react alike, this does not yet mean that they lived through the author's state. To distinguish a response to the painting from the influence of the artist’s account, we propose recording the viewer’s reaction before showing them the dream narrative. There are no results yet. The method is called SPR, a platform for recording reactions; a [patent application, KZ 2025/0592.1](RESEARCH_AND_IP.md), has been filed for it, and no patent has been granted.
 
-In the same year, 2024, a related question was asked about a working team. The two stories stand side by side on the [GMS page](PRODUCT_GMS.md#one-paper-two-questions-a-team-and-a-painting).
+In 2024 we explored a similar question about teamwork. Could recordings of brain activity help predict how well a new colleague would work with a team? We compare the two examples on the [GMS page](PRODUCT_GMS.md#one-paper-two-questions-a-team-and-a-painting).
 
 Today's check by three experts has nothing to do with this: they look at documents and rules, not at viewers' reactions.
 
@@ -54,7 +54,7 @@ Today's check by three experts has nothing to do with this: they look at documen
 <a name="where-it-sits-in-the-money-wheel"></a>
 ## The path of a sale
 
-ASRP.art is a point of sale: a person with an ASRP ID comes here to buy a work. The path of a sale is on [How ASRP earns](MONEY_WHEEL.md), and the expert's road, step by step, is in [From a course to a product and a role](PRODUCT_LINES.md#from-student-to-expert-on-asrpart).
+Once sales open, buyers will be able to sign in to ASRP.art with their ASRP ID and purchase a work. [How ASRP earns](MONEY_WHEEL.md) explains how payments will work. For details on becoming an expert, see [From a course to a product and a role](PRODUCT_LINES.md#from-student-to-expert-on-asrpart).
 
 <sub>Line · What happens · stage</sub>
 

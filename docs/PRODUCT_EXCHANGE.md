@@ -33,7 +33,7 @@
 
 *In the proposed model, authors can retain a record, transfer rights or grant a licence.*
 
-Not the dream itself and not the idea itself, but the right to a record of it. The [2025 paper](https://doi.org/10.33140/JIBF.03.01.03) describes two kinds of deal:
+The transaction would cover rights to a specific work, such as a written account of a dream or a drawing based on it. The [2025 paper](https://doi.org/10.33140/JIBF.03.01.03) describes two kinds of transaction:
 
 - **sale of all rights:** the record passes to the buyer in full;
 - **licence:** the author remains the owner and allows the record to be used.
@@ -64,7 +64,7 @@ Photo banks and music publishers already work this way. What is new here is not 
 
 <img align="left" width="64" src="assets/sections/in-brush-gms.svg" alt=""> **Art and movement**<br>[ASRP.art](PRODUCT_ART.md) (built) and [ASRP.dance](PRODUCT_DANCE.md) (planned)<br clear="left">
 
-Behind the listing stands a database of **mental objects**: records of a state of mind with an author, a description and a number. The database is planned. Treating such records as an asset is long-term vision.
+We plan to build a database of **mental objects** for the catalogue. Each record of a state of mind would have a creator, a description and an identifier. In the longer term, we envisage treating these records as assets.
 
 ## How it will earn
 
@@ -80,7 +80,7 @@ The primary source of income in the ASRP.exchange model is a fee on each transac
 
 <details><summary>Figure description</summary>
 
-A closed contour of 7 steps: 1. “Banchenko-Market” paper (2023, an outside journal; running) → an idea becomes models (long-term vision); 2. Four token models (author’s token, token market, fan tokens, a game; long-term vision) → people earn a status (long-term vision); 3. Kapusta as a rating (accuracy raises status; today it is an internal balance; planned) → work goes to the market (planned); 4. ASRP.exchange (a marketplace of “mental objects”; not built; planned) → a buyer pays (planned); 5. Fee on each transaction (the size is not set; planned) → the market grows (long-term vision); 6. Issue of the Kapusta token (no token has been issued; this is not an offer; long-term vision) → pays for research (long-term vision); 7. Money for science (the purpose named in the paper; long-term vision) → back to step 1: new papers (long-term vision). Long-term vision. Not a product, not a forecast, not an offer. Where money is taken: Fee on each transaction (planned); Token sales (long-term vision); Tokens of publications and fan tokens (long-term vision). Why the next round is stronger: The market is meant to pay for the science that gives it new material. No amount here is bank-confirmed. As of 2026-12-29.
+A closed contour of 7 steps: 1. “Banchenko-Market” paper (2023, an outside journal; running) → an idea becomes models (long-term vision); 2. Four token models (author’s token, token market, fan tokens, a game; long-term vision) → people earn a status (long-term vision); 3. Kapusta as a rating (accuracy raises status; today it is an internal balance; planned) → work goes to the market (planned); 4. ASRP.exchange (a marketplace of “mental objects”; not built; planned) → a buyer pays (planned); 5. Fee on each transaction (the size is not set; planned) → the market grows (long-term vision); 6. Issue of the Kapusta token (no token has been issued; this is not an offer; long-term vision) → pays for research (long-term vision); 7. Money for science (the purpose named in the paper; long-term vision) → back to step 1: new papers (long-term vision). Long-term vision. Not a product, not a forecast, not an offer. Where money is taken: Fee on each transaction (planned); Token sales (long-term vision); Tokens of publications and fan tokens (long-term vision). Why the next round is stronger: The market is meant to pay for the science that gives it new material. Each amount has a stated basis. As of 2026-12-29.
 
 </details>
 

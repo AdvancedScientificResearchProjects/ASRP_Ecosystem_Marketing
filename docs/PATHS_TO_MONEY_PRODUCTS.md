@@ -19,7 +19,9 @@
 
 > Statuses and figures on this page are as of 2026-Q2 unless a date is given. They are our own data; they have not been independently re-verified. Lines dated 29 December 2026 were updated on that day; undated lines still describe Q2 2026.
 
-Research-driven paths (UAP reverse engineering, blood plasma / hyperbolic biomed, agricultural study, GFS) are in [Paths to Money: Research Tracks](PATHS_TO_MONEY_RESEARCH.md).
+A student buys a course from the school. An art buyer would pay an artist through ASRP.art. If a reader follows a banner to another shop and buys a product, the seller may pay ASRP a commission. These nine examples show who pays whom, how buyers discover an offer and what still needs to happen before sales can begin.
+
+Funding options for research (UAP reverse engineering, blood plasma / biomedical hypotheses, agricultural study, GFS) are in [Paths to Money: Research Tracks](PATHS_TO_MONEY_RESEARCH.md).
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/open-paths-to-money-products-mobile.en.svg"><img src="assets/sections/open-paths-to-money-products.en.svg" width="100%" alt="The transaction is at the centre. Nine examples illustrate how it varies by product and buyer."></picture>
 
@@ -31,19 +33,19 @@ Research-driven paths (UAP reverse engineering, blood plasma / hyperbolic biomed
 
 > Sourced figures for this market: [Art market](market/markets/art_market.md)
 
-**Today (29 December 2026).** ASRP.art is an art marketplace: a work is sold with its passport and an assessment certificate. Three experts check rules and documents; they do not set a value and do not confirm authenticity. Details: [ASRP.art](PRODUCT_ART.md). The rest of this section is the Q2 2026 plan for a separate research idea, measuring viewers' reactions; it is not part of today's assessment.
+**Today (29 December 2026).** The ASRP.art marketplace is built. When sales open, buyers will receive a passport and an assessment certificate with each work. Three experts check rules and documents; they do not set a value and do not confirm authenticity. Details: [ASRP.art](PRODUCT_ART.md). The rest of this section is the Q2 2026 plan for a separate research idea, measuring viewers' reactions; it is not part of today's assessment.
 
-**Market context.** Global sales of art and antiques were an estimated **$59.6 billion** in 2025 ([Art Basel and UBS](https://www.artbasel.com/stories/the-art-basel-and-ubs-global-art-market-report-2026)). ASRP.art introduces a new measurable layer — *Sensing Platform of Reactions* (SPR) — producing objective, reproducible reaction metrics for artworks. Mental-state imprinting becomes a quantifiable attribute, complementing provenance.<br>*29 December 2026:* this is a research idea; it is not shown yet that such metrics can be obtained, and it is not part of today's assessment.
+**Market context.** Global sales of art and antiques were an estimated **$59.6 billion** in 2025 ([Art Basel and UBS](https://www.artbasel.com/stories/the-art-basel-and-ubs-global-art-market-report-2026)). The original ASRP.art plan proposed a new measurable layer — *Sensing Platform of Reactions* (SPR) — producing objective, reproducible reaction metrics for artworks. Mental-state imprinting would become a quantifiable attribute, complementing provenance.<br>*29 December 2026:* this is a research idea; it is not shown yet that such metrics can be obtained, and it is not part of today's assessment.
 
 <img align="left" width="64" src="assets/sections/in-person-earn-92.svg" alt=""> **Client:**<br>mid-tier artists (fastest entry), galleries (key multiplier), collectors (risk reduction), top-tier international auction houses (later stage; names withheld pre-contact).<br clear="left">
 
-<img align="left" width="64" src="assets/sections/in-box-earn-140.svg" alt=""> **Offer:**<br>Objective scoring via consciousness-state imprinting measurement; positioned as **an additional valuation layer** (not a market-disruption narrative) — "like provenance, but for state".<br>*29 December 2026:* planned; it describes viewers' reactions and is not a valuation.<br clear="left">
+<img align="left" width="64" src="assets/sections/in-box-earn-140.svg" alt=""> **The SPR proposal.**<br>The plan proposed measuring an “imprint” of the viewer’s state of mind to give an objective score alongside the work’s provenance.<br>*29 December 2026:* planned; it describes viewers' reactions and is not a valuation.<br clear="left">
 
 <img align="left" width="64" src="assets/sections/in-shelf-earn-92.svg" alt=""> **Proof:**<br><!-- claim:s-pmp-art-patent-pct-withdrawn -->Patent application KZ 2025/0592.1 (not granted; the PCT application was deemed withdrawn in May 2026)<!-- /claim:s-pmp-art-patent-pct-withdrawn -->, prototype platform, research base, bilingual podcast on [asrp.tech/projects/asrp.art](https://asrp.tech/ru/projects/asrp.art).<br clear="left">
 
-<img align="left" width="64" src="assets/sections/in-globe-earn-92.svg" alt=""> **Channel:**<br>Bottom-up pressure (artists → galleries → public cases) → private introductions via curators / advisory boards → pilot integration with 5-10 works in auction flow.<br clear="left">
+<img align="left" width="64" src="assets/sections/in-globe-earn-92.svg" alt=""> **Channel:**<br>Start with artists and galleries, publish the results, then ask curators and advisory boards for introductions to auction houses for a pilot involving 5-10 works.<br clear="left">
 
-**Go-to-Market rollout (Q2 2026 plan for SPR):**
+**Proposed rollout of SPR in the Q2 2026 plan**
 
 <sub>Phase · Milestone</sub>
 
@@ -53,17 +55,19 @@ Research-driven paths (UAP reverse engineering, blood plasma / hyperbolic biomed
 
 <img align="left" width="64" src="assets/sections/in-medal-earn.svg" alt=""> 🔹 **6–12 mo** — *«Become the standard»*<br>Top-tier auction-house institutional partnerships · 500+ certified works, 1000+ users · data layer for collectors, funds, galleries.<br clear="left">
 
-**Target-customer order:**
+**Who the SPR team planned to approach first**
+
+The plan proposed a different pitch for each group. The quotations below are examples of that pitch. The effect of SPR on sales remains untested.
 1. **Artists** (fastest entry, open to experiments) — «you are the first artist with measurable impact».
 2. **Galleries** (key multiplier) — «we increase your sales through data».
 3. **Collectors** (risk reduction, investment logic) — «it is not just art — it is a measured asset».
 4. **Auction houses** (later) — framed as «additional valuation layer», not «we change the market».
 
-**Top-tier auction house — 4-step entry:**
-1. **Bottom-up pressure** — artists use SPR → galleries sell with SPR → public cases accumulate.
-2. **Public cases** — stories like «work rose in value after SPR» / «SPR explained the value».
-3. **Private outreach** — via curators, sales directors, advisory boards.
-4. **Pilot** — 5–10 works, SPR-scored, compared to normal sales. If +X% price → we are in.
+**A 4-step proposal for a pilot with a major auction house**
+1. **Start with artists and galleries.** Invite artists to use SPR and galleries to present the works to buyers and document sales.
+2. **Publish the findings.** Check whether the sale price rose after the use of SPR and whether the data helped explain the work’s value.
+3. **Discuss the proposal privately** with curators, sales directors and advisory board members.
+4. **Run a pilot.** Compare sales of 5–10 works assessed with SPR against regular sales. The plan calls for a price increase of X% to proceed. It leaves X unspecified.
 
 > Long-term civilizational vision for ASRP.art (inter-species art-as-currency framing, [GMS](PRODUCT_GMS.md) + GFS + Kapusta.money + hyperbolic-field links) is documented in [`whitepaper/README.md`](../whitepaper/README.md) — deliberately kept outside the commercial pitch.
 
@@ -103,7 +107,7 @@ Research-driven paths (UAP reverse engineering, blood plasma / hyperbolic biomed
 
 ## Cross-Promotion Pattern
 
-**Every piece of content — article, interview, video, course — carries a targeted banner. Two kinds:**
+The original plan calls for a relevant banner in every article, interview, video and course. The examples below show two possible routes for buyers. The difference is who takes payment.
 
 <picture><source media="(max-width: 600px)" srcset="assets/diagrams/11-cross-promo-2026q4-mobile.en.svg"><img src="assets/diagrams/11-cross-promo-2026q4.en.svg" width="100%" alt="Cross-promotion: how a banner leads to a sale, 29 December 2026"></picture>
 
@@ -124,7 +128,7 @@ The path from a banner to a sale, and the path of the tag that has to prove wher
   - ASRP.media article on sleep masks / neurointerfaces → Amazon affiliate link → %.
   - ASRP.science yeast study → lab-equipment vendor banner → B2B affiliate %.
 
-This pattern applies consistently across **ASRP.science, ASRP.media, YouTube, Arcanum12th, ASRP.art** — every content channel becomes a funnel for either own-product sales or commission income.
+The same principle applies across **ASRP.science, ASRP.media, YouTube, Arcanum12th and ASRP.art**. An internal link leads to a direct sale. An external link could earn a commission if the purchase qualifies under an affiliate agreement.
 
 > **An affiliate sale through ASRP.media.** In 2024 the owner reported that a reader followed a banner in an article, bought a neural interface and ASRP earned a commission. Denis calls this transaction the canonical example of cross-promotion and says the mechanism is already in place. We have not published the amount or payment record. Estimating recurring income requires subsequent sales data.
 
@@ -170,7 +174,7 @@ This pattern applies consistently across **ASRP.science, ASRP.media, YouTube, Ar
 
 **Positioning (29 December 2026).** The [DAAT crystal](PRODUCT_DAAT_CRYSTAL.md) disc is a numbered copper-sulphate crystal, a series of 32; it is in development. **No cognitive, therapeutic or health effect is claimed.** Launch is planned for 12 January 2027 by crowdfunding, then in the shop; see [Goods and crowdfunding](GOODS_AND_CROWDFUNDING.md). The stack described below (crystal + [Inspira-X](PRODUCT_INSPIRA_X.md) neurobreath + neurointerface + [ASRP.drift](PRODUCT_DRIFT.md) AI) is a Q2 2026 research plan: what the project wants to study, not what a buyer is promised.
 
-**Positioning.** DAAT crystals are **not** an optical or aesthetic product — they are the focusing element of a cognitive-enhancement stack (crystal + Inspira-X neurobreath + neurointerface + ASRP.drift AI). *(Q2 2026)*
+**Research proposal.** Beyond optical and aesthetic uses, the original plan considered the DAAT crystal as a focusing element in a proposed cognitive enhancement system (crystal + Inspira-X neurobreath + neurointerface + ASRP.drift AI). *(Q2 2026)*
 
 <img align="left" width="64" src="assets/sections/in-person-earn.svg" alt=""> **Client:**<br>Premium B2C (high-load professionals, tech visionaries) + B2B corporate (executive wellness programs for top management, high-performance teams).<br clear="left">
 
@@ -202,7 +206,7 @@ Two separate parts. The product promises nothing about the mind or health; the s
 
 <details><summary>Figure description</summary>
 
-The way of the DAAT crystal as a product (contour 1), with the school course, accreditation as the gate and the planned certified operator beside it. As of 29 December 2026. Cards: DAAT crystal disc (USD 3,500; copper sulphate, numbered series of 32; published price; in development); Crowdfunding (first campaign planned for 12 January 2027; planned); ASRP shop (follows the campaign; delivery, stock and returns are being added to the payment; in development); Ecosystem payment (80% to the author or seller; 20% to the platform; built); Extrasensory Perception course (USD 3,420; published price; one of two courses named for the operator, with Artifacts, USD 3,374; the choice is being decided; running); Accreditation and diploma (the school's rule for every course; serial number planned; running); Certified operator (school graduate who certifies crystals for a share; planned); Orders so far (contracts or prepayments for 10 crystals at list price; 3 of the 10 below full price or on prepayment terms; shipment pending; owner-stated, not verified); Delivery of goods (with DHL; owner-stated, not verified). Links: DAAT crystal disc → Crowdfunding (planned); Crowdfunding → ASRP shop (planned); ASRP shop → Ecosystem payment (in development); Extrasensory Perception course → Accreditation and diploma (finished the course, running); Accreditation and diploma → Certified operator (graduate becomes a certified operator, planned); Certified operator → ASRP shop (operator certifies a crystal and earns a share, planned); DAAT crystal disc → Extrasensory Perception course (the buyer of a crystal gets a discount on the course; its size is not set, planned). No cognitive, therapeutic or health effect is claimed. The crystal is a numbered product; the patent application (not granted) covers the field system and does not name the crystal. Line styles: solid is running, double is built, long dashes are in development, dots are planned. No amount here is bank-confirmed.
+The way of the DAAT crystal as a product (contour 1), with the school course, accreditation as the gate and the planned certified operator beside it. As of 29 December 2026. Cards: DAAT crystal disc (USD 3,500; copper sulphate, numbered series of 32; published price; in development); Crowdfunding (first campaign planned for 12 January 2027; planned); ASRP shop (follows the campaign; delivery, stock and returns are being added to the payment; in development); Ecosystem payment (80% to the author or seller; 20% to the platform; built); Extrasensory Perception course (USD 3,420; published price; one of two courses named for the operator, with Artifacts, USD 3,374; the choice is being decided; running); Accreditation and diploma (the school's rule for every course; serial number planned; running); Certified operator (school graduate who certifies crystals for a share; planned); Orders so far (contracts or prepayments for 10 crystals at list price; 3 of the 10 below full price or on prepayment terms; shipment pending; owner-stated, not verified); Delivery of goods (with DHL; owner-stated, not verified). Links: DAAT crystal disc → Crowdfunding (planned); Crowdfunding → ASRP shop (planned); ASRP shop → Ecosystem payment (in development); Extrasensory Perception course → Accreditation and diploma (finished the course, running); Accreditation and diploma → Certified operator (graduate becomes a certified operator, planned); Certified operator → ASRP shop (operator certifies a crystal and earns a share, planned); DAAT crystal disc → Extrasensory Perception course (the buyer of a crystal gets a discount on the course; its size is not set, planned). No cognitive, therapeutic or health effect is claimed. The crystal is a numbered product; the patent application (not granted) covers the field system and does not name the crystal. Line styles: solid is running, double is built, long dashes are in development, dots are planned. Each amount has a stated basis.
 
 </details>
 
@@ -230,7 +234,7 @@ A linear eight-step concept flow (2026-Q2); only the entry runs today. 1: User i
 
 <img align="left" width="64" src="assets/sections/in-box-earn-164.svg" alt=""> **Offer:**<br>Unified marketplace (ASRP.exchange / ASRP Market) + crypto settlement layer (Kapusta.money, quantum-resistant) + education & certification (Arcanum12th) + forecast layer (GFS) + art certification (ASRP.art).<br>*29 December 2026:* [Kapusta](PRODUCT_KAPUSTA.md) is an internal user balance; the quantum-resistant settlement layer is long-term vision and no token has been issued. [ASRP.exchange](PRODUCT_EXCHANGE.md) is planned.<br clear="left">
 
-<img align="left" width="64" src="assets/sections/in-shelf-earn.svg" alt=""> **Proof:**<br><!-- claim:s-pmp-gms-five-components-live -->All 5 components live or in active development<!-- /claim:s-pmp-gms-five-components-live -->; scientific foundation in the [whitepapers](RESEARCH_AND_IP.md); GMS umbrella page at [asrp.tech](https://asrp.tech/ru/projects/gms).<br clear="left">
+<img align="left" width="64" src="assets/sections/in-shelf-earn.svg" alt=""> **ASRP’s Q2 2026 assessment.**<br><!-- claim:s-pmp-gms-five-components-live -->All 5 components live or in active development<!-- /claim:s-pmp-gms-five-components-live -->; scientific foundation in the [whitepapers](RESEARCH_AND_IP.md); GMS umbrella page at [asrp.tech](https://asrp.tech/ru/projects/gms).<br clear="left">
 
 <img align="left" width="64" src="assets/sections/in-globe-earn-140.svg" alt=""> **Channel:**<br>Transaction fees on Kapusta.money + exchange commissions + Arcanum12th certification fees + premium content subscriptions.<br>*29 December 2026:* planned; transaction fees on Kapusta.money are long-term vision. [Kapusta today](GOODS_AND_CROWDFUNDING.md#kapusta-the-internal-currency) is a balance spent on dream interpretation and comic generation.<br clear="left">
 

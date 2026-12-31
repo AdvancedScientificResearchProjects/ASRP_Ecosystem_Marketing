@@ -681,12 +681,12 @@
       "ru": [
        "ASRP LLC",
        "Флорида, с 2017 года",
-       "**ASRP LLC** (Флорида, с 2017)"
+       "**ASRP LLC** (Флорида, с 2017 года)"
       ],
       "en": [
        "ASRP LLC",
        "Florida, since 2017",
-       "**ASRP LLC** (Florida, active since 2017)"
+       "**ASRP LLC** (Florida, registered in 2017)"
       ]
      },
      {
@@ -766,12 +766,12 @@
       "ru": [
        "1 отчёт",
        "Q2 2026",
-       "Первый отчёт: Q2 2026"
+       "В первом отчёте за Q2 2026"
       ],
       "en": [
        "1 report",
        "Q2 2026",
-       "The first report: Q2 2026"
+       "Our first report preserves the nine original diagrams from Q2 2026"
       ]
      },
      {
@@ -995,12 +995,12 @@
       "ru": [
        "8 работ",
        "на ResearchGate",
-       "(8 работ)"
+       "8 работ на ResearchGate"
       ],
       "en": [
        "8 works",
        "on ResearchGate",
-       "(8 works)"
+       "8 works on ResearchGate"
       ]
      },
      {
@@ -1023,12 +1023,12 @@
       "ru": [
        "10 с DOI",
        "можно сослаться",
-       "(10 с DOI"
+       "у 10 есть DOI"
       ],
       "en": [
        "10 with a DOI",
        "ready to cite",
-       "(10 with a DOI"
+       "10 have a DOI"
       ]
      },
      {
@@ -1643,12 +1643,12 @@
       "ru": [
        "20 материалов",
        "об осознанных снах",
-       "СМИ выпустило 20 материалов об осознанных сновидениях"
+       "ASRP.media выпустило 20 материалов об осознанных сновидениях"
       ],
       "en": [
        "20 pieces",
        "on lucid dreams",
-       "the media published 20 pieces on lucid dreams"
+       "ASRP.media published 20 pieces on lucid dreaming"
       ]
      },
      {
@@ -1785,12 +1785,12 @@
       "ru": [
        "Исследования",
        "в центре фильма",
-       "в центре исследования"
+       "исследования ASRP связаны с проектами группы"
       ],
       "en": [
        "Research",
        "at the centre of the film",
-       "research at the centre"
+       "how ASRP’s research shapes its projects"
       ]
      },
      {
@@ -1799,12 +1799,12 @@
       "ru": [
        "Проекты",
        "вокруг исследований",
-       "вокруг них проекты"
+       "как эти проекты могут приносить доход"
       ],
       "en": [
        "Projects",
        "around the research",
-       "the projects around it"
+       "how those projects can generate income"
       ]
      },
      {
@@ -1858,12 +1858,12 @@
       "ru": [
        "14 курсов",
        "в продаже",
-       "из них 14 продаются"
+       "Записаться на 14 из них можно"
       ],
       "en": [
        "14 courses",
        "on sale",
-       "14 of them on sale"
+       "Readers can enrol in 14 of them"
       ]
      },
      {
@@ -1872,12 +1872,12 @@
       "ru": [
        "Диплом",
        "и аккредитация",
-       "ASRP аккредитует его и выдаёт диплом"
+       "ASRP аккредитует выпускника и выдаёт ему диплом школы"
       ],
       "en": [
        "A diploma",
        "and accreditation",
-       "ASRP accredits them and issues a diploma"
+       "ASRP accredits graduates and issues a school diploma"
       ]
      },
      {
@@ -1886,12 +1886,12 @@
       "ru": [
        "80 %",
        "внешнему автору",
-       "80 % внешнему автору, 20 % платформе"
+       "80 % автору, 20 % платформе"
       ],
       "en": [
        "80%",
        "to an outside author",
-       "80% to an outside author, 20% to the platform"
+       "80% share for the author and 20% for the platform"
       ]
      },
      {
@@ -4508,7 +4508,7 @@
      "sub": "Два принятых проекта",
      "desc": "Программа для телефонных звонков и платформа ИИ-агентов. По обоим проектам заказчики подписали документы о приёмке.",
      "reason": "Вы узнали, какие программы делает ASRP. Где лежат её открытые исследования и записи, показывает следующая дверь.",
-     "hdesc": "Два документа обозначают проекты, по которым есть подтверждение приёмки работ заказчиками. Банковского подтверждения оплаты нет."
+     "hdesc": "Два документа обозначают проекты, по которым есть подтверждение приёмки работ заказчиками."
     },
     "en": {
      "head": [
@@ -4518,7 +4518,7 @@
      "sub": "Two accepted projects",
      "desc": "Call software and an AI agent platform. Both clients signed acceptance documents.",
      "reason": "You have seen what software ASRP makes. The next door shows where its open research and records are kept.",
-     "hdesc": "Two documents represent projects with customer acceptance records. Bank confirmation of payment is unavailable."
+     "hdesc": "Two documents represent projects with customer acceptance records."
     },
     "facts": [
      {

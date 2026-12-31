@@ -4,7 +4,7 @@
 
 # For partners and patrons
 
-For questions of cooperation write to `info@asrp.tech`.
+We invite laboratories to independently verify our findings and companies to test technologies with us. Patrons can support research through one-off or recurring contributions. Contact us at `info@asrp.tech`.
 
 **Support the research:** [give once](https://asrp.tech/en/donate/asrp) · [choose a tier of support](https://asrp.tech/en/patrons) · [what a patron receives](#a-patron-support-the-research)
 
@@ -25,9 +25,9 @@ For questions of cooperation write to `info@asrp.tech`.
   - *We seek:* experts with unique knowledge.
   - *Today:* we run the school's courses ourselves. The intake of applications from outside authors is still in development; the sale of their courses is built but not open. When an outside author's course is sold through us, the author will receive 80% and the platform 20%: [the author's role](../ROLES.md#author).
 - **Researchers**
-  - *We offer:* a [journal](../PRODUCT_JOURNAL.md) that we publish ourselves, with DOI registration under our own Crossref prefix. Peer review in it is not documented, and DOI registration is not indexing.
+  - *We offer:* a [journal](../PRODUCT_JOURNAL.md) that we publish ourselves, with DOI registration under our own Crossref prefix. The journal page gives an example of peer review. DOI registration does not imply indexing.
   - *We seek:* quality research, reviewers.
-  - *Today:* the data and code of our studies lie in [open repositories](RESEARCH.md#projects-and-their-stages), and the calculations can be checked again from them. Another laboratory cannot yet repeat the field experiment itself: we have not disclosed the design of the emitter. We also need laboratories ready to test our results; "not confirmed" is an answer we need too.
+  - *Today:* our [open repositories](RESEARCH.md#projects-and-their-stages) contain data and analysis code from the hyperbolic field experiments. We invite other laboratories to check our calculations. Repeating the experiments independently requires the emitter design, which we have not yet disclosed.
 - **Business and investors**
   - *We offer:* technologies and pilot projects. We hold no patents: [seven applications](RESEARCH.md#patent-applications) have been filed, and none has been granted.
   - *We seek:* funding, implementation, scale.
@@ -107,7 +107,7 @@ The whole model with its methods and scenarios is another author's page: [Potent
 
 ## Where next
 
-You have seen how to start together. Next: the technology underneath. **[Technology and AI →](TECHNOLOGY_AND_AI.md)**
+What technology does ASRP use to bring engineers, researchers and teachers together? **[Technology and AI →](TECHNOLOGY_AND_AI.md)**
 
 <a href="TECHNOLOGY_AND_AI.md"><picture><source media="(max-width: 600px)" srcset="../assets/sections/gate-tech-mobile.en.svg"><img src="../assets/sections/gate-tech.en.svg" width="100%" alt="Technology and AI"></picture></a>
 

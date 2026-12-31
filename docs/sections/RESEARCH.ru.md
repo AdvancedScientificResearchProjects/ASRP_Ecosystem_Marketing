@@ -65,7 +65,7 @@
 
 <a href="https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/uap-reverse-engineering.ru.md"><img align="left" width="84" src="../assets/sections/tile-st-uap.svg" alt="Обратная инженерия UAP"></a>
 **[Обратная инженерия UAP](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/uap-reverse-engineering.ru.md)**<br>
-Что даёт совместный разбор свидетельств, снимков, архивов и лабораторных данных об одном наблюдении? Направлений одиннадцать. Мы провели одну сессию с тремя участниками; для двоих не удалось соблюсти условия слепого эксперимента. Результаты описательные. Материалы: [открытый репозиторий](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study). Наша страница: [исследование UAP](../PRODUCT_UAP_STUDY.ru.md).<br clear="left">
+Что даёт совместный разбор свидетельств, снимков, архивов и лабораторных данных об одном наблюдении? Исследование UAP включает одиннадцать направлений работы. Мы провели одну сессию с тремя участниками; для двоих не удалось соблюсти условия слепого эксперимента. Результаты описательные. Материалы: [открытый репозиторий](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study). Наша страница: [исследование UAP](../PRODUCT_UAP_STUDY.ru.md).<br clear="left">
 
 **Квантовые сенсоры**
 
@@ -163,17 +163,17 @@
 
 ## Патентные заявки
 
-Исследователи ASRP подали семь заявок в шести семействах: шесть в Казахстане и одну международную, она считается отозванной. Они описывают **GFS**, **ASRP.drift**, **ASRP.art**, **Inspira-X**, **биофотонную систему** и **FBHFS**. Патентов пока нет: остальные заявки проходят экспертизу.
+Исследователи ASRP подали семь заявок в шести семействах: шесть в Казахстане и одну международную, она считается отозванной. Они описывают **GFS**, **ASRP.drift**, **ASRP.art**, **Inspira-X**, **биофотонную систему** и **FBHFS**. Патенты пока не выданы. Для каждой национальной заявки мы указываем последнюю известную стадию рассмотрения.
 
 <a href="../RESEARCH_AND_IP.ru.md#исследования-и-патентные-заявки"><img align="left" width="84" src="../assets/sections/tile-rip.svg" alt="Номера и стадии заявок"></a>
 **[Номера и стадии заявок](../RESEARCH_AND_IP.ru.md#исследования-и-патентные-заявки)**<br>
 Каждая заявка с номером, стадией и датой, авторские права в США и связь заявок с исследованиями и товарами. Отдельный реестр ведёт [Патентный хаб](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub).<br clear="left">
 
-Для четырёх направлений мы описали [возможные условия сотрудничества с заказчиками](../PATHS_TO_MONEY_RESEARCH.ru.md) — от полевого испытания с агрохолдингом до лицензирования лабораторного протокола.
+Для аграрных исследований, экспериментов с плазмой крови, обратного проектирования UAP и прогнозирования GFS мы описали [возможные условия сотрудничества с заказчиками](../PATHS_TO_MONEY_RESEARCH.ru.md) — от полевого испытания с агрохолдингом до лицензирования лабораторного протокола.
 
 ## Куда дальше
 
-Вы узнали, как рождается статья. Дальше: кто о ней рассказывает. **[Медиа →](MEDIA_AND_JOURNAL.ru.md)**
+Как ASRP.media обсуждает исследования с учёными и инженерами и как эти интервью используются в научной работе? **[Медиа →](MEDIA_AND_JOURNAL.ru.md)**
 
 <a href="MEDIA_AND_JOURNAL.ru.md"><picture><source media="(max-width: 600px)" srcset="../assets/sections/gate-media-mobile.ru.svg"><img src="../assets/sections/gate-media.ru.svg" width="100%" alt="Медиа"></picture></a>
 

@@ -18,16 +18,18 @@ SUBS = dict(
     repos=("Девять открытых хабов", "Nine public hubs"),
 )
 # The tour: every door recommends the next one, the last returns to the first. The sentence stands on the page named by the key.
-TOUR = {"company": ("Вы познакомились с людьми. Дальше: какие вопросы они исследуют.", "You have met the people. Next: the questions they study."),
- "research": ("Вы узнали, как рождается статья. Дальше: кто о ней рассказывает.", "You have seen how a paper is born. Next: who tells the world about it."),
- "media": ("Вы узнали, где об этом читают и смотрят. Дальше: где этому учат.", "You have seen where people read and watch. Next: where they learn."),
- "school": ("Вы узнали, чему здесь учат. Дальше: как у снов, картин и идей появятся автор и цена.", "You have seen what is taught here. Next: how dreams, paintings and ideas can get an author and a price."),
- "gms": ("Вы узнали, как мы подходим к ценности личного опыта. Дальше: связанные проекты — искусство, измерительные приборы и предметы, которые мы создаём.", "You have seen how we approach the value of personal experience. Next: the related projects — art, instruments and the objects we make."),
- "art": ("Вы узнали об искусстве, приборах и вещах. Дальше: как они и всё остальное приносят деньги.", "You have seen the art, the devices and the objects. Next: how they and everything else bring in money."),
- "earn": ("Вы узнали, откуда приходят деньги. Дальше: как к этому присоединиться.", "You have seen where the money comes from. Next: how to join in."),
- "partners": ("Вы узнали, с чего начать вместе. Дальше: на какой технике всё это держится.", "You have seen how to start together. Next: the technology underneath."),
- "tech": ("Вы узнали, как люди работают вместе с ИИ. Дальше: где лежат знания, которые они читают.", "You have seen how people work with AI. Next: where the knowledge they read is kept."),
- "repos": ("Вы узнали, где лежат записи. Дальше: люди, которые за ними стоят. Круг замкнулся.", "You have seen where the records are kept. Next: the people behind them. The circle closes.")}
+TOUR = {
+    'company': ('Какие гипотезы исследует ASRP, как устроены эксперименты и где опубликованы результаты?', 'Which hypotheses does ASRP study, how are the experiments designed and where are results published?'),
+    'research': ('Как ASRP.media обсуждает исследования с учёными и инженерами и как эти интервью используются в научной работе?', 'How does ASRP.media cover research with scientists and engineers, and how do their interviews inform scientific work?'),
+    'media': ('Среди тем ASRP.media — осознанные сновидения. Как устроен курс школы по этой теме?', 'ASRP.media covers lucid dreaming. How does the school teach the subject?'),
+    'school': ('Что может сделать автор с записью сна, идеей или произведением, созданным во время обучения?', 'What can a student do with a dream record, an idea or a work created during a course?'),
+    'gms': ('Как личный опыт становится основой картины, хореографии или дизайна одежды?', 'How can personal experience inform a painting, a choreography or a garment design?'),
+    'art': ('Какие продукты ASRP уже продаёт и как планирует финансировать разработку остальных?', 'Which products does ASRP already sell, and how does it plan to fund the others?'),
+    'earn': ('Как предложить совместное исследование, заказать пилотный проект или поддержать работу лаборатории?', 'How can you propose a joint study, commission a pilot project or support laboratory work?'),
+    'partners': ('Какие технологии ASRP использует для совместной работы инженеров, исследователей и преподавателей?', 'What technology does ASRP use to bring engineers, researchers and teachers together?'),
+    'tech': ('Где команда и ИИ-агенты находят исходные данные, публикации и решения по проектам?', 'Where do team members and AI agents find source data, publications and project decisions?'),
+    'repos': ('Кто руководит ASRP и за какие направления отвечает каждый из основателей?', 'Who leads ASRP and which areas does each founder oversee?'),
+}
 ORDER = list(TOUR)
 def after(k): return ORDER[(ORDER.index(k) + 1) % len(ORDER)]
 # Pages behind each door, in reading order: page -> icon. A page belongs to one door.
@@ -142,9 +144,9 @@ def names(items): return " · ".join(f"[{t}]({u})" if u else f"**{t}**" for _, t
 def ways(lang, a):
     x = ext(lang); return f"[Main page]({a}../README{x}.md) · [All pages]({a}README{x}.md)" if lang == "en" else f"[Главная страница]({a}../README{x}.md) · [Все страницы]({a}README{x}.md)"
 def where_next(k, lang):
-    i = lang == "en"; n = after(k); why, last = TOUR[k][i].split(": ", 1); u = durl(n, lang, "../")
+    i = lang == "en"; n = after(k); question = TOUR[k][i]; u = durl(n, lang, "../")
     d = [(("here-" if q == k else "mini-") + q, P[q]["t"][i], None if q == k else durl(q, lang, "../")) for q in ORDER]
-    return ["## " + ("Where next" if i else "Куда дальше"), f"{why}: {last} **[{P[n]['t'][i]} →]({u})**", picture("gate-" + n, P[n]["t"][i], lang, "../", u),
+    return ["## " + ("Where next" if i else "Куда дальше"), f"{question} **[{P[n]['t'][i]} →]({u})**", picture("gate-" + n, P[n]["t"][i], lang, "../", u),
             "**All ten doors**" if i else "**Все десять дверей**", tiles(d, lang, "../"), names(d), ways(lang, "../")]
 def slug(t): return re.sub(r"[^\w\- ]", "", t.lower()).replace(" ", "-")
 def plain(t): return re.sub(r"\[([^\]]*)\]\([^)]*\)|[*`]", r"\1", re.sub(r"<!--.*?-->|<[^>]+>", "", t)).strip()

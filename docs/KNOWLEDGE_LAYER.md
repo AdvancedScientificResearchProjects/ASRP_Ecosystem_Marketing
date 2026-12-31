@@ -145,7 +145,7 @@ These public records help people and machines recognise the same ASRP across dif
 
 ## What the layer does not do
 
-The hubs show what was said, by whom, when and on what basis. They do not prove that an effect exists. Patent applications are not granted patents, and the journal is ASRP's own imprint with no external review documented.
+The hubs show what was said, by whom, when and on what basis. They do not prove that an effect exists. Patent applications are not granted patents, and publication and peer review are separate facts to verify.
 
 ## What is left to do
 

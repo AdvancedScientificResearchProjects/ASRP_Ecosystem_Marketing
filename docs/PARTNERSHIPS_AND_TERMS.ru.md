@@ -29,7 +29,7 @@
 
 <img align="left" width="64" src="assets/sections/in-cap-partners.svg" alt=""> **🎓 Авторы курсов**<br>*Предлагаем:* Аудитория, платформа, продвижение<br>*Ищем:* Эксперты с уникальным знанием<br clear="left">
 
-<img align="left" width="64" src="assets/sections/in-flask-partners-92.svg" alt=""> **🔬 Учёные**<br><!-- claim:s-part-journal-peer-review -->*Предлагаем:* Самоиздаваемый журнал (рецензирование не задокументировано), регистрация DOI под собственным префиксом Crossref (это не индексация)<!-- /claim:s-part-journal-peer-review --><br>*Ищем:* Качественные работы, рецензенты<br clear="left">
+<img align="left" width="64" src="assets/sections/in-flask-partners-92.svg" alt=""> **🔬 Учёные**<br><!-- claim:s-part-journal-peer-review -->*Предлагаем:* Самоиздаваемый журнал, регистрация DOI под собственным префиксом Crossref (это не индексация)<!-- /claim:s-part-journal-peer-review --><br>*Ищем:* Качественные работы, рецензенты<br clear="left">
 
 <img align="left" width="64" src="assets/sections/in-box-partners-116.svg" alt=""> **💼 Бизнес и инвесторы**<br>*Предлагаем:* Пилотные проекты. <!-- claim:s-part-7-patent-apps -->Существуют 7 патентных заявок (патенты не выданы); они поданы самими изобретателями<!-- /claim:s-part-7-patent-apps -->, а заявители и полномочия на распоряжение каждой заявкой устанавливаются по документам этой заявки<br>*Ищем:* Финансирование пилотных проектов и партнёров для внедрения и масштабирования технологий. [Варианты сотрудничества без передачи долей](FUNDING.ru.md#варианты-сотрудничества-с-инвестором)<br clear="left">
 
@@ -78,7 +78,7 @@
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/proof-key-mobile.ru.svg"><img src="assets/sections/proof-key.ru.svg" width="100%" alt="ПРОВЕРЕНО: есть подтверждение; ЗАЯВЛЕНО: есть публичная ссылка; НЕ ПРОВЕРЕНО: подтверждения здесь нет"></picture>
 
-<img align="left" width="44" src="assets/sections/in-question-proof-170.svg" alt=""> **НЕ ПРОВЕРЕНО** · ASRP может предложить самоиздаваемый журнал (рецензирование не задокументировано) с регистрацией DOI под собственным префиксом Crossref (это не индексация), технологии из патентных заявок (патенты не выданы), пилотные проекты, реверс-инжиниринг, прогнозирование и биомедицину<br>*Подтверждение:* на странице нет (таблица предложений без ссылок)<br clear="left">
+<img align="left" width="44" src="assets/sections/in-question-proof-170.svg" alt=""> **НЕ ПРОВЕРЕНО** · ASRP может предложить самоиздаваемый журнал с регистрацией DOI под собственным префиксом Crossref (это не индексация), технологии из патентных заявок (патенты не выданы), пилотные проекты, реверс-инжиниринг, прогнозирование и биомедицину<br>*Подтверждение:* на странице нет (таблица предложений без ссылок)<br clear="left">
 
 <img align="left" width="44" src="assets/sections/in-check-proof.svg" alt=""> **ПРОВЕРЕНО** · Сайт asrp.tech существует<br>*Подтверждение:* URL ответил 200 17.11.2026<br clear="left">
 

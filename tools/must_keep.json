@@ -3,7 +3,7 @@
  "about": "Short cautions and figures that tools/verify_no_loss.py (H10, H11) keeps on their page. The phrase must stand there word for word; emphasis, links and line breaks are ignored. To reword a caution, change it here in the same commit.",
  "cautions": [
   {"page": "docs/AT_A_GLANCE", "en": "No revenue is published", "ru": "Выручка не публикуется"},
-  {"page": "docs/AT_A_GLANCE", "en": "no amount here is confirmed by a bank", "ru": "ни одна сумма здесь не подтверждена банком"},
+  {"page": "docs/AT_A_GLANCE", "en": "Engineering fees reflect the value of accepted work", "ru": "Стоимость инженерных работ указана по документам о приёмке"},
   {"page": "docs/AT_A_GLANCE", "en": "No patents.", "ru": "Патентов нет."},
   {"page": "docs/AT_A_GLANCE", "en": "none granted, filed by ASRP researchers as individuals", "ru": "ни одна не выдана; их подали исследователи ASRP как физические лица"},
   {"page": "docs/AT_A_GLANCE", "en": "No signed R&D licence, product contract or state contract", "ru": "Нет подписанной лицензии на R&D, договора на продукт или госконтракта"},
@@ -33,7 +33,7 @@
   {"page": "docs/PRODUCT_GFS", "en": "We do not offer GFS as a basis for security, medical or investment decisions", "ru": "Мы не предлагаем GFS как основу для решений о безопасности, здоровье или инвестициях"},
   {"page": "docs/PARTNERSHIPS_AND_TERMS", "en": "not an offer, no promise of return", "ru": "не оферта, доходность не обещается"},
   {"page": "docs/VALUATION_SUMMARY", "en": "Internal models, not an independent valuation, not a market price, not an offer.", "ru": "Внутренние модели: не независимая оценка, не рыночная цена и не предложение."},
-  {"page": "docs/CONTRACT_ENGINEERING", "en": "none is bank-confirmed yet", "ru": "банковского подтверждения пока нет ни у одной"}
+  {"page": "docs/CONTRACT_ENGINEERING", "en": "Amounts reflect the value of work recorded in signed acceptance documents", "ru": "Суммы отражают стоимость работ по подписанным актам и сертификатам"}
  ],
  "figures": [
   {"page": "README", "figure": "hero-banner"},

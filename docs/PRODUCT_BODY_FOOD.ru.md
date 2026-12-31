@@ -51,9 +51,9 @@ Body Food System — идея персонального питания: выб�
 
 ## Что берёт и что даёт
 
-<img align="left" width="64" src="assets/sections/in-in-gms.svg" alt=""> **Берёт:**<br>тему из [дороги осознанных сновидений](PRODUCT_LINES.ru.md#осознанные-сновидения-от-статьи-к-курсу-и-прибору). Диета — одна из частей метода в [статье 2023 года об осознанных сновидениях](https://doi.org/10.15761/JBN.1000134).<br clear="left">
+<img align="left" width="64" src="assets/sections/in-in-gms.svg" alt=""> **Берёт:**<br>тему питания из [программы осознанных сновидений](PRODUCT_LINES.ru.md#осознанные-сновидения-от-статьи-к-курсу-и-прибору). Диета — одна из частей метода в [статье 2023 года об осознанных сновидениях](https://doi.org/10.15761/JBN.1000134).<br clear="left">
 
-<img align="left" width="64" src="assets/sections/in-out-gms.svg" alt=""> **Даёт:**<br>будущий товар для [контура 2](PRODUCT_LINES.ru.md#контур-2-от-журнала-к-товару-и-обратно) и для товаров [контура 7](PRODUCT_LINES.ru.md#контур-7-шоколад-и-товары-для-сна) (план). С [Global Mental System](PRODUCT_GMS.ru.md) она связана только по теме.<br clear="left">
+<img align="left" width="64" src="assets/sections/in-out-gms.svg" alt=""> **Даёт:**<br>идею персональных планов питания для [продуктов на основе публикаций (контур 2)](PRODUCT_LINES.ru.md#контур-2-от-журнала-к-товару-и-обратно) и [товаров для сна (контур 7)](PRODUCT_LINES.ru.md#контур-7-шоколад-и-товары-для-сна). Оба направления пока в планах. С [Global Mental System](PRODUCT_GMS.ru.md) проект связан только по теме.<br clear="left">
 
 ## Что за ней стоит
 

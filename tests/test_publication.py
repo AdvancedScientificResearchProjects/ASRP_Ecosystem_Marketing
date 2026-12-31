@@ -87,3 +87,30 @@ class PublicationTests(unittest.TestCase):
             self.assertIn("согласия" if lang else "consent", loops[3][1])
             self.assertIn("оборонный субконтракт ASRP" if lang else "defence subcontract for ASRP", loops[4][1])
             self.assertIn("1–10 млн" if lang else "USD 1–10 million", loops[4][1])
+
+    def test_earnings_figures_follow_the_examples_in_both_languages(self):
+        for ext, lang in ((".ru", "ru"), ("", "en")):
+            page = (ROOT / "docs/sections" / f"HOW_ASRP_EARNS{ext}.md").read_text(encoding="utf-8")
+            figures = ["26-how-asrp-earns", "story-earn", "21-eight-contours",
+                       "04-uap-funnel", "27-founder-flow", "06-funding-stack-2026q4"]
+            pictures = re.findall(r"<picture>.*?</picture>", page, re.S)
+            for fig in figures:
+                with self.subTest(figure=fig, lang=lang):
+                    matches = [tag for tag in pictures if f"/{fig}.{lang}.svg" in tag]
+                    self.assertEqual(len(matches), 1)
+                    self.assertIn(f"/{fig}-mobile.{lang}.svg", matches[0])
+            self.assertLess(page.index("10.15761/JBN.1000134"), page.index("story-earn-"))
+            self.assertLess(page.index("story-earn-"), page.index("21-eight-contours-"))
+            self.assertIn("80 %" if ext else "80%", page.split("story-earn-")[0])
+
+    def test_engineering_work_has_no_obsolete_payment_denials(self):
+        for ext in (".ru", ""):
+            for name in ("sections/HOW_ASRP_EARNS", "CONTRACT_ENGINEERING", "MONEY_WHEEL",
+                         "AT_A_GLANCE", "FUNDING", "TRACK_RECORD"):
+                page = (ROOT / "docs" / f"{name}{ext}.md").read_text(encoding="utf-8")
+                with self.subTest(page=name, lang=ext):
+                    self.assertNotRegex(page.lower(), r"банковского подтверждения оплаты|нет банковских подтверждений|bank confirmation of payment|not bank-confirmed")
+                    if name == "sections/HOW_ASRP_EARNS":
+                        self.assertIn("41 666,67" if ext else "41,666.67", page)
+                        self.assertIn("21 000 евро" if ext else "EUR 21,000", page)
+                        self.assertIn(f"(../CONTRACT_ENGINEERING{ext}.md)", page)

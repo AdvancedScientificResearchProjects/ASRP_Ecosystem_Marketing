@@ -158,7 +158,7 @@ def header_picture(path):
             "*%s*" % h[lang], ""]
 
 
-def nav_header(path, title, purpose, h2s, parent=None, prev=None, nxt=None, note=None, crumb_name=None, see_also=None):
+def nav_header(path, title, purpose, h2s, parent=None, prev=None, nxt=None, note=None, crumb_name=None, see_also=None, intro=None):
     """The header region (without a trailing newline). `path` is the root-relative page path in its own language;
     `parent` is the index stem for pages below VERTICALS / ECOSYSTEM_DIRECTIONS; `crumb_name` is the name shown for the page."""
     lang = lang_of(path)
@@ -171,7 +171,10 @@ def nav_header(path, title, purpose, h2s, parent=None, prev=None, nxt=None, note
         crumbs.append(lnk(path, ext(parent, lang), SHORT[parent][lang == "ru"]))
     crumbs.append(crumb_name or SHORT.get(stem, (title, title))[lang == "ru"])
     o = [s["sw"] % os.path.basename(twin(path)) + " " + START, "", " → ".join(crumbs[:-1]) + " → **" + crumbs[-1] + "**", "",
-         '<div align="center">', "", "# " + title, "", "</div>", ""] + header_picture(path) + [purpose, ""]
+         '<div align="center">', "", "# " + title, "", "</div>", ""]
+    if intro:
+        o += [intro, ""]
+    o += header_picture(path) + [purpose, ""]
     if note:
         o += [note, ""]
     if prev is not None or nxt is not None:

@@ -43,7 +43,7 @@ Smoke does not stop at a border, and neither does a polluted river. Information 
 
 ## A signal is not yet a fact
 
-One report draws attention; it does not declare a disaster. EcoMonitor compares it with other independent sources, and a person makes the final decision. A forecast is never shown as an event. If an instrument goes silent, the map says "no connection", not "all is well".
+A report of smoke warrants a closer look. The demo uses simulated data to show how EcoMonitor compares reports with independent sources. A person makes the final decision. The design keeps forecasts separate from recorded events. If an instrument stops transmitting data, the map will show “no connection”.
 
 By design, each region keeps control of its own data and shares only what it chooses.
 

@@ -17,19 +17,19 @@
 
 <!-- section-nav:end -->
 
-Новый фильм готовится. Он покажет ASRP такой, какая она сегодня: в центре исследования, вокруг них проекты.
+Мы готовим фильм о том, как исследования ASRP связаны с проектами группы и как эти проекты могут приносить доход.
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/open-video-mobile.ru.svg"><img src="assets/sections/open-video.ru.svg" width="100%" alt="Эскиз раскадровки будущего фильма. Изображения условные, монтаж ещё предстоит."></picture>
 
 *Эскиз раскадровки будущего фильма. Изображения условные, монтаж ещё предстоит.*
 
-Пока фильм не готов, то же самое можно прочитать:
+Пока идёт работа над фильмом, познакомиться с проектами можно на трёх страницах.
 
 <img align="left" width="64" src="assets/sections/in-clock-media.svg" alt=""> **[ASRP за пять минут](ASRP_IN_FIVE_MINUTES.ru.md)**: главное простыми словами<br clear="left">
 
 <img align="left" width="64" src="assets/sections/in-wheel-media.svg" alt=""> **[Как зарабатывает ASRP](MONEY_WHEEL.ru.md)**: способы зарабатывать и стадия каждого<br clear="left">
 
-<img align="left" width="64" src="assets/sections/in-link-media.svg" alt=""> **[Как связаны проекты](HOW_PROJECTS_CONNECT.ru.md)**: один рисунок о том, что один проект даёт другому<br clear="left">
+<img align="left" width="64" src="assets/sections/in-link-media.svg" alt=""> **[Как связаны проекты](HOW_PROJECTS_CONNECT.ru.md)**: схемы действующих и запланированных связей между проектами<br clear="left">
 
 <!-- page-nav:start -->
 <!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->

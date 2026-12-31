@@ -33,6 +33,7 @@ Items in all: 38. Running: 4, built: 3, in development: 11, planned: 20.
 
 - **[School courses](SCHOOL.md)**: 14 courses, USD 1,480 to 9,990 (published price); 4 have a finished programme, 10 are still being written
 - **[Courses for a team of three or more](SCHOOL.md)**: the request form is on each course page
+- **[Support for an author](PRODUCT_MEDIA.md)**: the reader chooses the amount
 - **[Engineering by contract](CONTRACT_ENGINEERING.md)**: agreed for each contract
 
 ## Learn
@@ -60,7 +61,7 @@ Items in all: 38. Running: 4, built: 3, in development: 11, planned: 20.
 | **[Honey](GOODS_AND_CROWDFUNDING.md)** | *planned*; no date<br>price to be set; 250 g and 500 g, and a gift set with chocolate |
 | **[Clothing of ASRP.fashion](PRODUCT_FASHION.md)** | *planned*; no date<br>price to be set; three lines, draft pages exist, no garment yet |
 | **[“Same Night” app](GOODS_AND_CROWDFUNDING.md)** | *planned*; no date<br>price to be set; an early-access page exists |
-| **[“Living water” drink](GOODS_AND_CROWDFUNDING.md)** | *planned*; not scheduled<br>price to be set; no effect is claimed |
+| **[“Living water” drink](GOODS_AND_CROWDFUNDING.md)** | *planned*; no launch date yet<br>price to be set; no effect is claimed |
 
 ## Art
 

@@ -23,7 +23,7 @@
 
 *The calendar highlights Q2 2026, the period covered by the first report.*
 
-- **[Q2 2026: an archive review of nine figures](HISTORY_2026Q2.md).** The first report: Q2 2026. It keeps unchanged the nine figures with which ASRP described itself at that time: how the parts feed each other, the status of components, the flow of money, funding, goods. Under each of the nine figures it says what has changed since and links to the current one.
+- **[Q2 2026: an archive review of nine figures](HISTORY_2026Q2.md).** Our first report preserves the nine original diagrams from Q2 2026. They show how projects were connected, their stages, how money flowed, sources of funding and the goods ASRP offered or planned. Each diagram is followed by a summary of what has changed and a link to the current version.
 - **Q1 2026.** No report.
 - **Q3 2026.** No report.
 - **Q4 2026.** No separate report yet. The state at the end of December 2026 is described by the current pages: [What is built today](STATUS_TODAY.md), [The ecosystem in detail](ECOSYSTEM.md) and [The money wheel](MONEY_WHEEL.md).

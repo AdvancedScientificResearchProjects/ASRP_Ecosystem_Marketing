@@ -5,7 +5,7 @@ import sections_art as A
 from sections_art import *
 from sections_text import P
 import os
-import nav, inner_art
+import nav, inner_art, mobile_pictures
 from nav import slug, anchors
 SEC = ROOT / "docs/sections"; DATE = "2026-12-30"
 
@@ -145,6 +145,11 @@ def page(k, lang):
         if it[0] == "h": o.append("## " + it[1 + i])
         elif it[0] == "p": o.append(md(it[1 + i], lang))
         elif it[0] in ("story", "fan", "road", "links"): o.append(pic("story-" + it[1], it[2][i], lang))
+        elif it[0] == "diagram":
+            stem, alt = it[1], html.escape(it[2][i], quote=True)
+            path = "../assets/diagrams/" + stem
+            picture = f'<picture><source media="(max-width: 600px)" srcset="{path}-mobile.{lang}.svg"><img src="{path}.{lang}.svg" width="100%" alt="{alt}"></picture>'
+            o.append(picture + mobile_pictures.description_block(f"{path}.{lang}.svg", it[2][i], SEC / f"{f}.md"))
         elif it[0] == "step":
             st = next(s for s in S if s[0] == it[1]); h = dict(zip([s[0] for s in S], ["SCHOOL", "PRODUCT_GMS", "PRODUCT_GFS", "PRODUCT_EXCHANGE", "PRODUCT_KAPUSTA"]))[it[1]]
             o += [pic("step-" + it[1], f"{st[2][i]}. {st[3][i]} {st[4][i]}", lang, url(h, lang)), md(it[3][i], lang)]

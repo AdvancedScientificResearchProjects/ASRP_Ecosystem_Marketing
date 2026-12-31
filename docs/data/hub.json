@@ -211,8 +211,8 @@
      "source": "docs/GOODS_AND_CROWDFUNDING.md",
      "price_en": "price to be set; no effect is claimed",
      "price_ru": "цена не назначена; никакого эффекта не заявляется",
-     "date_en": "not scheduled",
-     "date_ru": "не запланирован",
+     "date_en": "no launch date yet",
+     "date_ru": "дата запуска не определена",
      "main_page": false
     }
    ]
@@ -1177,8 +1177,8 @@
      "id": "own",
      "en": "Bought from us",
      "ru": "Покупка у нас",
-     "sub_en": "a course or a thing",
-     "sub_ru": "курс или вещь",
+     "sub_en": "course or product",
+     "sub_ru": "курс или товар",
      "items": [
       {
        "en": "school courses",
@@ -1206,8 +1206,8 @@
      "id": "order",
      "en": "Ordered from us",
      "ru": "Заказ",
-     "sub_en": "work or a system",
-     "sub_ru": "работа или система",
+     "sub_en": "training, engineering",
+     "sub_ru": "обучение, разработка",
      "items": [
       {
        "en": "team training",
@@ -1240,8 +1240,8 @@
      "id": "through",
      "en": "Bought through us",
      "ru": "Покупка через нас",
-     "sub_en": "others' work, our share",
-     "sub_ru": "чужое, нам доля",
+     "sub_en": "platform fee",
+     "sub_ru": "комиссия платформы",
      "items": [
       {
        "en": "ASRP.art",
@@ -1249,13 +1249,13 @@
        "part": "node:art"
       },
       {
-       "en": "paid reading",
-       "ru": "платное чтение",
+       "en": "paid articles",
+       "ru": "платные статьи",
        "part": "node:reading"
       },
       {
        "en": "advertising, referrals",
-       "ru": "реклама, рефералы",
+       "ru": "реклама, рекомендации",
        "part": "Advertising and referral links"
       },
       {
@@ -1293,8 +1293,8 @@
    "support": {
     "en": "Support",
     "ru": "Поддержка",
-    "note_en": "patronage, not income",
-    "note_ru": "меценатство, а не доход",
+    "note_en": "patron donations",
+    "note_ru": "взносы меценатов",
     "items": [
      {
       "en": "patronage",
@@ -1310,7 +1310,7 @@
    },
    "share": {
     "en": "a share of income for research",
-    "ru": "доля дохода исследованиям",
+    "ru": "часть дохода на исследования",
     "long_en": "A share of the income is meant for research; no such payment is made today",
     "long_ru": "Доля дохода предназначена исследованиям; сегодня таких выплат нет",
     "ref": "line:L21"

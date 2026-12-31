@@ -37,7 +37,7 @@ The April 2026 concept of ASRP states a hypothesis: such sequences switch on are
 
 Why start with old traditions. Dervish dances, Gurdjieff movements and Toltec passes are interesting because they are ready-made complex sequences that are considered linked to a special state. Some of them are old, others were created or described in the 20th century. They do not have to be invented; they can be recorded and measured. For a traditional movement, the record must state where it comes from, who passed it on and who allowed the recording; the rules have yet to be agreed with the keepers of the traditions.
 
-In the same description dance stands next to the [DAAT crystal](PRODUCT_DAAT_CRYSTAL.md): two different paths to one question, whether attention and memory can be trained. Both paths are hypotheses for now.
+The April 2026 ASRP proposal asks a question about both dance and the [DAAT crystal](PRODUCT_DAAT_CRYSTAL.md). Could either help people train their attention and memory? We have yet to test either hypothesis.
 
 Recording a movement under its author's name and teaching it at the school are possible uses, if the measurements show something.
 

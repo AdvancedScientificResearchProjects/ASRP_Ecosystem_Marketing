@@ -19,9 +19,9 @@
 
 > Statuses and figures on this page are as of 29 December 2026. The only money figures here are the fixed 80/20 split and one published course price; that courses have been sold is owner-stated, not verified.
 
-[asrp.tech](https://asrp.tech) is the shared service behind every connected ASRP product: it knows who a person is, which authors are accredited, what is for sale and what has been paid for. Because of it, the school, the media, the journal and the art marketplace do not each need their own accounts and payment system, and a new product can start selling without building them.
+[asrp.tech](https://asrp.tech) serves all connected ASRP products. It verifies who has signed in, checks author accreditation and records what is for sale and what has been paid for. The school, media outlet, journal and art platform share this infrastructure. New projects can start selling without building their own account and payment systems.
 
-In the [money wheel](MONEY_WHEEL.md), asrp.tech holds two of the five steps: the one account and the ecosystem payment.
+In [ASRP’s sales model](MONEY_WHEEL.md), asrp.tech handles two of the five steps. Customers sign in with their shared account and pay through the common payment system.
 
 ## The one rule
 

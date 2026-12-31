@@ -19,7 +19,7 @@
 
 ## Leadership Team
 
-*Team as of 30 December 2026.*
+*Leadership as of 30 December 2026. An earlier team list below also includes developers.*
 
 <img align="left" width="110" src="assets/team/valeria-ovseannicova.png" alt="Valeria Ovseannicova"> <!-- claim:s-team-founder-cbe -->**Valeria Ovseannicova**<br>Founder and Chief Biomedical Engineer of ASRP (CBE)<!-- /claim:s-team-founder-cbe --><br>Director of Biomedical Research.<br clear="left">
 
@@ -41,7 +41,7 @@ For [ASRP.art](PRODUCT_ART.md), Valeria created three paintings inspired by her 
 
 > **Relocation-ready.** Core team members are open to relocation contingent on partnership/funding outcomes — possible routes include Australia (if the Cortical Labs contact develops), United States (DARPA BAA solicitations / Tesla / DoE; none is a contract), United Kingdom, and Canada. *(As of Q2 2026; not updated since.)*
 >
-> **Whitepaper authorship differs.** The GMS/GFS whitepaper credits seven co-authors — the three team members listed here, Ivan Savelev, and also Vlada Bilovodenko (CRO, per preprint credit), Alireza Sepehri (CPO, Iran, per preprint credit) and Irina Grivtsova (Stress Relief Center "Strategy", Tomsk). The economic whitepaper has six authors and a different list. See [`whitepaper/README.md → Complete publication list`](../whitepaper/README.md#-complete-publication-list--полный-список-публикаций) for every ASRP paper with authors and publication status.
+> **The authors of ASRP’s papers include people outside the leadership team.** The GMS/GFS whitepaper credits seven co-authors — the three team members listed here, Ivan Savelev, and also Vlada Bilovodenko (CRO, per preprint credit), Alireza Sepehri (CPO, Iran, per preprint credit) and Irina Grivtsova (Stress Relief Center "Strategy", Tomsk). The economic whitepaper has six authors and a different list. See [`whitepaper/README.md → Complete publication list`](../whitepaper/README.md#-complete-publication-list--полный-список-публикаций) for every ASRP paper with authors and publication status.
 
 ## ASRP team on 2 December 2026
 

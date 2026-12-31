@@ -17,19 +17,19 @@
 
 <!-- section-nav:end -->
 
-A new film is being made. It will show ASRP as it is today: research at the centre and the projects around it.
+We’re making a film about how ASRP’s research shapes its projects and how those projects can generate income.
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/open-video-mobile.en.svg"><img src="assets/sections/open-video.en.svg" width="100%" alt="A storyboard concept for the proposed film. These are illustrative frames."></picture>
 
 *A storyboard concept for the proposed film. These are illustrative frames.*
 
-Until the new film is ready, read the same story:
+While the film is in production, these three pages cover the same topics.
 
 <img align="left" width="64" src="assets/sections/in-clock-media.svg" alt=""> **[ASRP in five minutes](ASRP_IN_FIVE_MINUTES.md)**: the main thing, in plain words<br clear="left">
 
 <img align="left" width="64" src="assets/sections/in-wheel-media.svg" alt=""> **[How ASRP earns](MONEY_WHEEL.md)**: the ways to earn and the stage of each<br clear="left">
 
-<img align="left" width="64" src="assets/sections/in-link-media.svg" alt=""> **[How the projects connect](HOW_PROJECTS_CONNECT.md)**: one picture of what each project gives another<br clear="left">
+<img align="left" width="64" src="assets/sections/in-link-media.svg" alt=""> **[How the projects connect](HOW_PROJECTS_CONNECT.md)**: diagrams of current and planned links between projects<br clear="left">
 
 <!-- page-nav:start -->
 <!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->

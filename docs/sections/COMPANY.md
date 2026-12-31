@@ -4,7 +4,7 @@
 
 # About ASRP
 
-ASRP (Advanced Scientific Research Projects) is an independent early-stage research group: Valeria Ovseannicova, Mykhailo Kapustin and Denis Banchenko. We do research at the intersection of disciplines and develop technologies, models and systems that are meant to expand the limits of human perception. Behind this door is ASRP as a whole: every project on one map, the people, the papers of the two legal entities, the registrations and the plan of work.
+ASRP (Advanced Scientific Research Projects) is an independent early-stage research group: Valeria Ovseannicova, Mykhailo Kapustin and Denis Banchenko. We do research at the intersection of disciplines and develop technologies, models and systems that are meant to expand the limits of human perception.
 
 <picture><source media="(max-width: 600px)" srcset="../assets/sections/header-company-mobile.en.svg"><img src="../assets/sections/header-company.en.svg" width="100%" alt="Three observers stand on a hill and look at the horizon; above it lines of light form the iris of an eye. The question ASRP starts from: what lies beyond the limits of perception. The team is three people."></picture>
 
@@ -16,7 +16,7 @@ ASRP (Advanced Scientific Research Projects) is an independent early-stage resea
 
 ## What we do
 
-We bring together fundamental research, engineering and education. We publish results in our own journal, [ASRP.science](../PRODUCT_JOURNAL.md), and the data of open studies in research repositories. For example, [report 003](https://doi.org/10.66082/asrp-2026-003) describes three experiments with the emitter, on blood plasma, yeast and plants, together with what was not confirmed. In [ASRP.media](../PRODUCT_MEDIA.md) we discuss ideas with researchers and engineers, and in the school [Arcanum12th](../SCHOOL.md) we teach; some of its programmes are based on our research.
+We bring together fundamental research, engineering and education. We publish results in our own journal, [ASRP.science](../PRODUCT_JOURNAL.md), and the data of open studies in research repositories. For example, [report 003](https://doi.org/10.66082/asrp-2026-003) describes three series of experiments with a hyperbolic field emitter on blood plasma, yeast and plants. The authors identify which predictions the experiments did not confirm. In [ASRP.media](../PRODUCT_MEDIA.md) we discuss ideas with researchers and engineers, and in the school [Arcanum12th](../SCHOOL.md) we teach; some of its programmes are based on our research.
 
 We take some of our questions from old traditions: [our site](https://asrp.tech/en/about) names "Chinese medical treatises, esoteric and occult knowledge", which we consider "through the prism of modern academic views". We test such questions with instruments and counting. Thus the channel numbers of the emitter in [the hyperbolic field experiments](../PRODUCT_FBHFS.md) are taken from the Tarot arcana: they are names of modes, not frequencies.
 
@@ -76,7 +76,7 @@ Records of how the ecosystem looked at the end of a quarter; they are not rewrit
 
 ## Where next
 
-You have met the people. Next: the questions they study. **[Research and patents →](RESEARCH.md)**
+Which hypotheses does ASRP study, how are the experiments designed and where are results published? **[Research and patents →](RESEARCH.md)**
 
 <a href="RESEARCH.md"><picture><source media="(max-width: 600px)" srcset="../assets/sections/gate-research-mobile.en.svg"><img src="../assets/sections/gate-research.en.svg" width="100%" alt="Research and patents"></picture></a>
 

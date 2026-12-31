@@ -54,20 +54,20 @@ This list names what was built and studied in each period. It does not mean unbr
 
 *Nine markers represent nine cases. Spacing is schematic.*
 
-**Concrete events that prove the ecosystem is not paper.**
+**What has ASRP done, and how can readers check it?**
 
 Nine documented cases, including those that went no further. Each account distinguishes what the team reported from the material available for review.
 
 ### 1. UAP repo → U.S. Department of Energy first-reader
 - <!-- claim:s-tr-doe-first-reader -->
-  By our own observation, within hours of publishing `UAP_Reverse_Engineering_Study` it observed access from a U.S. federal IP range<!-- /claim:s-tr-doe-first-reader -->, which it attributes to the **Department of Energy (DoE) / Los Alamos National Laboratory** segment (the same institutional track that historically commissioned IBM-supercomputer simulations on UAP-adjacent research). On that reading, DoE was **the first federal reader**. This is an inference, not a confirmed visit: GitHub does not show repository owners who reads a repository, and DoE has not confirmed it.
+  Within hours of publishing `UAP_Reverse_Engineering_Study`, we observed access from a U.S. federal IP range<!-- /claim:s-tr-doe-first-reader -->, which we attribute to the **Department of Energy (DoE) / Los Alamos National Laboratory** segment (the same institutional track that historically commissioned IBM-supercomputer simulations on UAP-adjacent research). On that reading, DoE was **the first federal reader**. This is an inference, not a confirmed visit: GitHub does not show repository owners who reads a repository, and DoE has not confirmed it.
 
 <a name="2-blood-plasma-study--cortical-labs-negotiations"></a>
 ### 2. Blood-plasma study → Cortical Labs contact
 - <!-- claim:s-tr-plasma-protocol-reproduced -->
   V. Ovseannicova reproduced the hyperbolic-field protocol on blood plasma; raw data passed to analysis → unified public repo.<!-- /claim:s-tr-plasma-protocol-reproduced --> By our own account this is a repeat of the protocol by an ASRP team member; the study repository does not document a separate repeat run. It is not a confirmed effect: the study did not measure clotting directly, and there is no independent replication.
 - Repo initially sent to Cortical Labs (Australian biocomputing company) — no response at first.
-- When Cortical Labs announced their neuron-computing game and hype spiked, ASRP posted the plasma study as content on LinkedIn. Cortical Labs engaged; talks, no agreement (owner-reported; last update: Cortical Labs is reviewing the study). Contact, not a partnership.<br>*29 December 2026:* the state of the talks has not been updated since Q2 2026.
+- When Cortical Labs announced its neuron-based computing game, we shared our plasma study on LinkedIn. According to the owner, Cortical Labs responded and was reviewing the study at the time of the last report. The parties were in talks and had reached no partnership agreement.<br>*29 December 2026:* no update on the talks has been recorded since Q2 2026.
 
 ### 3. GFS — early flags on major events
 - Tactical nuclear weapon use — by our own statement an early flag matched subsequent public events (no dated forecast published).<br>*29 December 2026:* our own unverified statement; without a dated forecast it says nothing about accuracy.
@@ -101,7 +101,7 @@ Nine documented cases, including those that went no further. Each account distin
 
 <a name="8-a-referral-sale-of-a-neurointerface"></a>
 ### 8. Neurointerface affiliate sale — proof-of-mechanism for cross-promotion
-- ASRP.media ran a banner ad for a neurointerface device embedded in related editorial content; a reader converted through the banner and completed a purchase; ASRP received the affiliate commission (owner-reported; amount and record not published). Denis cites the sale as a working example of [cross-promotion](PATHS_TO_MONEY_PRODUCTS.md). The owner reported the sale in 2024.
+- In 2024, the owner reported that an ASRP.media reader followed a banner in a related article and bought a neurointerface device. According to the owner, ASRP received an affiliate commission. The amount and payment record have not been published. Denis Banchenko cites the sale as a working example of [cross-promotion](PATHS_TO_MONEY_PRODUCTS.md).
 
 ### 9. NCI SBIR FY26 — Pediatric & Rare Cancers application (Aug 2025 → Oct 2025 systemic cancellation)
 - **Application.** On 22 Aug 2025, ASRP CEO Denis Banchenko formally contacted the NIH/NCI Contracting Specialist (via the official NIH SBIR portal) for the NCI SBIR Innovative Concept Award Program under **Notice ID `75N91025R00005`**, proposing a research concept for a novel therapeutic approach for pediatric and rare cancers (no clinical testing; no efficacy claim) based on controlled interactions of hyperbolic fields and space-time curvature. The letter confirmed an existing experimental device prototype, preliminary tests, and opened IP/NDA discussion.

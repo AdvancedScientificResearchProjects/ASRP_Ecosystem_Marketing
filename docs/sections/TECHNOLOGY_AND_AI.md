@@ -22,7 +22,7 @@ We build our work around artificial intelligence. We have our own AI agents: 915
 
 <picture><source media="(max-width: 600px)" srcset="../assets/sections/story-tech-work-mobile.en.svg"><img src="../assets/sections/story-tech-work.en.svg" width="100%" alt="A task, a specialist agent, a reviewing agent, a person&#x27;s decision"></picture>
 
-An AI agent is a program built on a language model and given one profession: a statistician, an editor, a sensor engineer. A person sets a task, the system finds the agent with the right profession, and that agent prepares a draft. Then another agent, whose job is to find errors, looks at the work. A person decides. Every run leaves a record: who did it, who checked it and what came out.
+An AI agent’s role at ASRP defines its responsibilities, methods and review criteria. A statistical analysis calls for a statistician, a manuscript for an editor. A person sets the task and chooses a role. One agent prepares the work and another checks it against the requirements. A person makes the decision. The run log records who produced and reviewed the result.
 
 An example: in the [ASRP.media](../PRODUCT_MEDIA.md) newsroom 30 agents prepare drafts of articles, and every publication passes through two different people. No agent can publish anything on its own.
 
@@ -44,7 +44,7 @@ AI models and agents are a part of this system, and they are not the ones in con
 
 Work goes in missions. A mission is a goal together with the conditions on which the result can be accepted. It lives longer than one task and one model session: if a session breaks off, the steps done, the decisions taken and the open questions stay in the log, and the work is continued from the same place. This is what sets AION apart from a chat window with a model.
 
-**Knowledge of the project.** Three things are kept in different places. The craft of an agent is written in the description of its role. Knowledge about the project lies next to the code, on three levels: the common core, the product core, the application. The state of the work — what is done, what is decided, what is open — is kept by AION. So the same agent can be put on another project: its role stays, and it receives new project knowledge. How the three levels work is told in the next block.
+**Knowledge of the project.** Three things are kept in different places. The craft of an agent is written in the description of its role. Knowledge about the project lies next to the code, on three levels: the common core, the product core, the application. The state of the work — what is done, what is decided, what is open — is kept by AION. So the same agent can be put on another project: its role stays, and it receives new project knowledge. The example of an Arcanum12th lesson below illustrates the three levels.
 
 **Why a system of our own.** We work with closed material: drawings, calculations, unpublished data. It cannot be sent unprotected to an outside cloud service, and a model's report that the work is done cannot be accepted without a check. Hence four rules:
 
@@ -117,7 +117,7 @@ Who has signed in, whether the author is accredited, what is paid for: asrp.tech
 **Exists today**
 
 - **One account.** The [school](../SCHOOL.md), [ASRP.media](../PRODUCT_MEDIA.md), [ASRP.science](../PRODUCT_JOURNAL.md) and [ASRP.art](../PRODUCT_ART.md) all use it.
-- **AION → school.** An [AION](../AION_AND_AGENTS.md) package compares a course with its version on the site.
+- **AION → school.** An [AION](../AION_AND_AGENTS.md) package prototype compares course structure and lesson titles with the school’s version. It does not yet compare lesson content.
 - **Agents → media.** They prepare drafts, people decide.
 
 **Being built or planned**
@@ -135,7 +135,7 @@ Our engineers also write software for outside clients: telephony, voice AI, plat
 
 ## Where next
 
-You have seen how people work with AI. Next: where the knowledge they read is kept. **[Memory and hubs →](REPOSITORIES.md)**
+Where do team members and AI agents find source data, publications and project decisions? **[Memory and hubs →](REPOSITORIES.md)**
 
 <a href="REPOSITORIES.md"><picture><source media="(max-width: 600px)" srcset="../assets/sections/gate-repos-mobile.en.svg"><img src="../assets/sections/gate-repos.en.svg" width="100%" alt="Memory and hubs"></picture></a>
 

@@ -23,7 +23,7 @@
 
 **The idea behind it.** A dream, an insight or a movement found in practice lacks today what a song or an invention has: a record with an author and terms of use attached to it. GMS is conceived as a network that provides this link. An example of a work grown out of a dream is on the [ASRP.art](PRODUCT_ART.md) page.
 
-The **Global Mental System** (GMS) is the umbrella ASRP is building: a worldwide network of people, their states of mind and the rights to them. The network is meant to hold records of the states themselves (a dream, an insight) and what grew out of them: an artwork or a movement. The [paper of January 2025](https://doi.org/10.33140/JIBF.03.01.03) calls it a global network with subprojects that "include the Global Forecasting System and others". So GMS is the whole, and [GFS](PRODUCT_GFS.md) is one part of it.
+The **Global Mental System** (GMS) is a proposed worldwide network that would link records of personal experiences to their creators and terms of use. The network is meant to hold records of the states themselves (a dream, an insight) and what grew out of them: an artwork or a movement. The [paper of January 2025](https://doi.org/10.33140/JIBF.03.01.03) calls it a global network with subprojects that "include the Global Forecasting System and others". So GMS is the whole, and [GFS](PRODUCT_GFS.md) is one part of it.
 
 The school bot’s diary can store a dream account. GMS is designed to link a record to its creator, terms of use and history of rights transfers. Creators would be able to keep a record private, license it or transfer rights on agreed terms.
 
@@ -71,7 +71,7 @@ Global Mental System (GMS): a network of people and their states of mind. A map 
 
 <img align="left" width="64" src="assets/sections/in-kapusta-gms.svg" alt=""> **Reward**<br>The author receives [Kapusta](PRODUCT_KAPUSTA.md), and more for a dream confirmed by an event.<br>*Stage:* internal balance: <img src="assets/sections/stage-1.en.svg" height="24" align="absmiddle" alt="built">; this reward: <img src="assets/sections/stage-3.en.svg" height="24" align="absmiddle" alt="planned"><br clear="left">
 
-GFS works between the database and the exchange. It is to compare dreams with event diaries, news and market data, and to offer buyers the forecasts written down before the event. A match found after the news does not count as a forecast. No accuracy is claimed. All the steps are in [contour 4](PRODUCT_LINES.md#contour-4-from-dreams-to-forecasts).
+In the proposed design, the GFS forecasting system would connect the database to the exchange. It is to compare dreams with event diaries, news and market data, and to offer buyers the forecasts written down before the event. A match found after the news does not count as a forecast. No accuracy is claimed. All the steps are in [contour 4](PRODUCT_LINES.md#contour-4-from-dreams-to-forecasts).
 
 ## Who belongs to the network
 

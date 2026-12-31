@@ -8,7 +8,7 @@
 
 </div>
 
-Every page of this repository, in the same sections and the same order as on the [main page](../README.md). Stages of projects are as of 30 December 2026; a page that describes an earlier time says so at its top. Every page has a Russian twin (`*.ru.md`), a menu of its section on top and links to its neighbours at the bottom.
+Find a page by topic, by your role or by the question you want to answer. The sections follow the same order as on the [main page](../README.md). Project stages are current as of 30 December 2026. Pages covering an earlier period give the date at the top. Each page has a Russian version (`*.ru.md`), a section menu at the top and links to neighbouring pages at the bottom.
 
 **On this page:** [Every page by section](#every-page-by-section) · [By reader](#by-reader) · [By question](#by-question) · [Related material](#related-material)
 

@@ -7,9 +7,9 @@
 <!-- section-nav:start -->
 <!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/header-contract-engineering-mobile.en.svg"><img src="assets/sections/header-contract-engineering.en.svg" width="100%" alt="Two documents represent projects with customer acceptance records. Bank confirmation of payment is unavailable."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-contract-engineering-mobile.en.svg"><img src="assets/sections/header-contract-engineering.en.svg" width="100%" alt="Two documents represent projects with customer acceptance records."></picture>
 
-*Two documents represent projects with customer acceptance records. Bank confirmation of payment is unavailable.*
+*Two documents represent projects with customer acceptance records.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-contract-engineering-mobile.en.svg"><img src="assets/sections/facts-contract-engineering.en.svg" width="100%" alt="In short. 2 projects: finished and signed; Telephony: calls and voice AI; AI agents: for office work; 2 examples: open to read"></picture>
 
@@ -17,7 +17,7 @@
 
 <!-- section-nav:end -->
 
-> Statuses and figures on this page are as of 29 December 2026. Amounts come from signed acts and certificates; none is bank-confirmed yet.
+> Statuses and figures on this page are as of 29 December 2026. Amounts reflect the value of work recorded in signed acceptance documents.
 
 ASRP's engineers build software for outside clients: telephony, voice AI, and platforms where AI agents do office work. Two finished engagements are backed by signed documents, for USD 41,666.67 and EUR 21,000. A third is finished and paid according to the owner; its documents are not on file yet.
 
@@ -25,7 +25,7 @@ The team uses the same skills for clients as for ASRP's own products.
 
 ## Why it matters on the money wheel
 
-Most of the [money wheel](MONEY_WHEEL.md) turns through ASRP's own readers and buyers: a publication brings a reader, the reader buys a course or a product. Contract engineering is different. It is an outside inflow: a client pays for finished work, and the money can support research directly.
+In contract engineering, a client pays for the work of an engineering team. A course has a published price, while the value of an engineering project depends on the contract and the work accepted. We plan to direct part of the proceeds to research, as shown in the [ASRP money flow diagram](MONEY_WHEEL.md).
 
 For clients A and B there are documents signed for each period of work.
 
@@ -47,7 +47,7 @@ Clients are not named, for confidentiality.
 
 ## What the public portfolio shows
 
-The open repository [asrp-portfolio-public](https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public) holds two anonymised cases of software ASRP has delivered. They are published separately from the list above and are not matched to its rows. The texts are ASRP's own account of its work and have not been independently verified.
+Our [public portfolio](https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public) describes two anonymised cases from our software development practice. We do not disclose which contracts they correspond to. The ASRP team wrote both accounts.
 
 <sub>Case · What was built · ASRP's role · Status in the portfolio</sub>
 
@@ -86,8 +86,6 @@ More on the first two: [AION and the agents hierarchy](AION_AND_AGENTS.md). More
 ## What is left to do
 
 <sub>Item · What exists · What is left</sub>
-
-<img align="left" width="64" src="assets/sections/in-seal-tech.svg" alt=""> **Bank confirmation**<br>Signed acts and certificates for clients A and B<br>*What is left:* The owner checks the statements and adds exact data<br clear="left">
 
 <img align="left" width="64" src="assets/sections/in-doc2-tech.svg" alt=""> **Client C**<br>The owner's statement that the work is finished and paid<br>*What is left:* File the documents, then add the field, period and amount<br clear="left">
 

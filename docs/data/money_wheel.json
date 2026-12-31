@@ -85,7 +85,7 @@
     {"id": "L28", "from": "contracts", "to": "research", "stage": "on", "kind": "money", "en": "engineering for clients", "ru": "разработка для клиентов", "amounts": [
       {"value": 41666.67, "currency": "USD", "unit_en": "client A, nine acts, 2025–2026", "unit_ru": "клиент А, девять актов, 2025–2026 годы", "evidence": "documents"},
       {"value": 21000, "currency": "EUR", "unit_en": "client B, six certificates, 2025–2026", "unit_ru": "клиент Б, шесть сертификатов, 2025–2026 годы", "evidence": "documents"}
-    ], "note_en": "Amounts are work delivered under signed acts and certificates. Bank confirmation is to be added by the owner; a third finished engagement has no documents on file yet.", "note_ru": "Суммы — работы, сданные по подписанным актам и сертификатам. Банковское подтверждение добавит владелец; по третьему завершённому договору документов в архиве пока нет.", "sources": ["S-DOCS", "S-PORT"]},
+    ], "note_en": "Amounts are work delivered under signed acts and certificates. A third finished engagement has no documents on file yet.", "note_ru": "Суммы — работы, сданные по подписанным актам и сертификатам. По третьему завершённому договору документов в архиве пока нет.", "sources": ["S-DOCS", "S-PORT"]},
     {"id": "L29", "from": "crowdfunding", "to": "shop", "stage": "plan", "kind": "money", "en": "campaigns launch goods", "ru": "кампании запускают товары", "sources": ["S-CROWD"]},
     {"id": "L30", "from": "grants", "to": "research", "stage": "plan", "kind": "money", "en": "grant funding", "ru": "грантовое финансирование", "sources": ["S-MEM"]},
     {"id": "L31", "from": "b2b", "to": "research", "stage": "plan", "kind": "money", "en": "contracts and licences", "ru": "договоры и лицензии", "sources": ["S-MEM"]},

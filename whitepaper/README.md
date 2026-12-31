@@ -20,7 +20,9 @@
 > Statuses and figures on this page are as of 2026-Q2 unless a date is given. They are our own data; they have not been independently re-verified.
 
 <!-- claim:wp-family-published-works -->
-The ASRP ecosystem and its monetisation model are grounded in a **family of published works on ResearchGate** authored by the core ASRP team.<!-- /claim:wp-family-published-works --> <!-- claim:wp-rejections-4-5 -->Most canonical papers went through several journal rejections (typically 4–5, the project's account) before acceptance<!-- /claim:wp-rejections-4-5 -->; all are published in journals <!-- claim:s-wp-inspira-self-published -->except the Inspira-X article, **self-published under ASRP's own imprint (ASRP Science)**<!-- /claim:s-wp-inspira-self-published -->, and the **BCI / Neural-Interfaces Technical Report**, issued as a report (a journal article is in preparation). This file contains three flagship summaries followed by the complete publication list and a map between the papers' sections and the marketing README.
+The core ASRP team describes its research programme and funding model in **publications on ResearchGate**.<!-- /claim:wp-family-published-works --> <!-- claim:wp-rejections-4-5 -->In our experience, most manuscripts drew 4–5 rejections before acceptance<!-- /claim:wp-rejections-4-5 -->. Most articles appeared in other journals. <!-- claim:s-wp-inspira-self-published -->We published the Inspira-X article **in our own journal, ASRP Science**<!-- /claim:s-wp-inspira-self-published -->. The review of neural interfaces (BCI) appeared as a technical report. A journal article is in preparation.
+
+We begin with three papers on the design of GMS and GFS, research funding and dreams. We then list our works on ResearchGate, introduce the authors and explain how their ideas relate to ASRP projects.
 
 > 💛 **Support the research:** **<https://asrp.tech/en/patrons>** · **<https://asrp.tech/ru/patrons>** · 7 patron tiers fund the next paper batch.
 
@@ -67,9 +69,9 @@ The PDFs are not committed to this repository<!-- /claim:wp-pdfs-not-committed -
 
 *Eight papers from the original list, with their authors and available versions.*
 
-Every canonical ASRP publication on ResearchGate, deduplicated across preprint / extended / journal-published versions — the **ResearchGate subset** (8 works). <!-- claim:s-wp-publications-11-3-imprint -->The [ASRP Research Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/publications/README.md) lists **11 publications and reports** in total (10 with a DOI; 3 under ASRP's own 10.66082 imprint).<!-- /claim:s-wp-publications-11-3-imprint --> Sorted by publication date (newest first). All published **except the BCI / Neural-Interfaces Technical Report**, which is currently issued as a report (a journal article is in preparation); <!-- claim:s-wp-inspira-doi -->the Inspira-X article is self-published by ASRP Science (DOI 10.66082/asrp-2026-001)<!-- /claim:s-wp-inspira-doi -->.
+The table covers **8 works on ResearchGate**. We count the preprint, extended version and journal article as one work. <!-- claim:s-wp-publications-11-3-imprint -->The [ASRP Research Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/publications/README.md) lists **11 publications and reports** in total. Of these, 10 have a DOI, including 3 with ASRP’s prefix 10.66082.<!-- /claim:s-wp-publications-11-3-imprint --> The newest works appear first. A journal version of the technical report on neural interfaces (BCI) is in preparation. <!-- claim:s-wp-inspira-doi -->ASRP published the Inspira-X article in its own journal, ASRP Science (DOI 10.66082/asrp-2026-001)<!-- /claim:s-wp-inspira-doi -->.
 
-<sub>Canonical topic · Authors · Versions (RG) · Status</sub>
+<sub>Work · Authors · Versions (RG) · Status</sub>
 
 <img align="left" width="64" src="../docs/assets/sections/in-inspira-research-116.svg" alt=""> 1. <!-- claim:s-wp-row-inspira-title -->**Clinical Validation of the Inspira-X System** — Methodology for Correcting Breathing Patterns via Biofeedback<!-- /claim:s-wp-row-inspira-title --><br>Banchenko D. et al.<br>*Versions (RG):* [RG 404163473](https://www.researchgate.net/publication/404163473)<br>*Status:* ✅ Article, self-published (ASRP Science, [10.66082/asrp-2026-001](https://doi.org/10.66082/asrp-2026-001))<br clear="left">
 
@@ -91,9 +93,9 @@ Every canonical ASRP publication on ResearchGate, deduplicated across preprint /
 
 ## Authors
 
-> Order and roles as in the October 2024 preprint. On the live website ([asrp.tech/ru/team](https://asrp.tech/ru/team)) the operational team listing differs; the difference is not resolved.
+> This table introduces the authors of the October 2024 GMS and GFS preprint and gives their roles at the time. The [ASRP website](https://asrp.tech/ru/team) lists a different operating team. We have yet to establish why the lists differ.
 
-> Listed with **Valeria Ovseannicova first and Denis Banchenko last** per CEO directive for all repo tables (2026-04-21). The original preprint credit order is preserved in the ResearchGate record.
+> Under the CEO’s decision of 2026-04-21, tables in this repository list Valeria Ovseannicova first and Denis Banchenko last. ResearchGate preserves the author order used in the preprint.
 
 <sub>Name · Role · Location</sub>
 
@@ -112,6 +114,8 @@ Every canonical ASRP publication on ResearchGate, deduplicated across preprint /
 <img align="left" width="64" src="../docs/assets/sections/in-flag-research.svg" alt=""> 7. **Denis Y. Banchenko**<br>Founder & CEO<br>*Location:* Baikonur, Republic of Kazakhstan<br clear="left">
 
 ## Abstract
+
+The following summary concerns the paper on the design of GMS and GFS published in January 2025. The authors outline a concept. The paper presents no experimental data on the transfer of states of mind.
 
 Modern research in the field of transmission and fixation of consciousness states opens up new possibilities for studying cognitive processes and their objectification. <!-- claim:wp-abstract-transfer -->This article examines methodological approaches to transmitting consciousness states from one subject to another using advanced **neurointerface** technologies and quantum-resistant blockchain systems.<!-- /claim:wp-abstract-transfer --> Special attention is paid to the objectification of consciousness states through stable patterns of neural activity, captured using technologies such as **electroencephalography (EEG)**, **magnetoencephalography (MEG)**, and **functional magnetic resonance imaging (fMRI)**. Algorithms of **artificial intelligence (AI)** are applied for processing and transmitting data, enabling classification and analysis of neural signals.
 
@@ -162,7 +166,7 @@ Related publications:
 
 ## Long-term civilizational vision
 
-> This section is deliberately kept **out of commercial-facing documents** (README, investor decks, pitches to galleries / auction houses / partners). It belongs here because it is part of the scientific and philosophical arc of the whitepaper.
+> The following thought experiment explores a philosophical question raised by the paper. We deliberately keep it separate from commercial materials, including the README and presentations for investors, galleries, auction houses and partners.
 
 ### Inter-species art-as-currency framing
 
@@ -196,7 +200,7 @@ When speaking to galleries, auction houses, collectors, or investors, **this civ
 <a name="-external-scientific-references--внешние-научные-ссылки"></a>
 ## External scientific references
 
-External literature that ASRP cites next to its hyperbolic-field and temporal-desynchronization hypotheses; its applicability to them is ASRP's own interpretation and is not verified. <!-- claim:s-wp-external-not-asrp -->These are **not** ASRP-authored — they are external literature relevant to the directions ASRP develops.<!-- /claim:s-wp-external-not-asrp -->
+The papers below cover materials with hyperbolic dispersion and a mathematical model of time. We discuss them alongside our hypotheses on hyperbolic fields and temporal desynchronisation. We have yet to test whether these analogies hold. <!-- claim:s-wp-external-not-asrp -->**Other researchers** conducted both studies.<!-- /claim:s-wp-external-not-asrp -->
 
 - *Evaluating Hyperbolic Dispersion Materials for Cancer Detection.* External research paper on hyperbolic dispersion materials applied to cancer-detection sensors. Cited next to the "hyperbolic fields + oncology" hypothesis that ASRP develops from a therapeutic angle.
 

@@ -406,8 +406,8 @@ def gen_note(path, lang):
 
 
 PURPOSE_MARKET = {
-    "en": "This page collects what the registers hold for this market: sourced figures with their status, key players, opposing views, recorded data gaps and, where written, implications for ASRP marked as judgement, not data. It is for readers who want the evidence on one market in one place; every figure carries its register id.",
-    "ru": "На этой странице собрано то, что реестры содержат по этому рынку: цифры из источников со статусом, ключевые игроки, противоположные точки зрения, зафиксированные пробелы в данных и, где они написаны, выводы для ASRP, помеченные как суждение, а не данные. Страница для тех, кому нужны данные по одному рынку в одном месте; у каждой цифры есть идентификатор строки реестра.",
+    "en": "Each figure carries an identifier linking it to the underlying data register. The review of ASRP’s claims and the recommendations refer to the repository as it stood on 8 December 2026. Some pages have since changed.",
+    "ru": "По коду рядом с числом можно найти запись в реестре данных. Замечания к материалам ASRP и рекомендации относятся к версии репозитория от 8 декабря 2026 года. С тех пор часть страниц обновилась.",
 }
 PURPOSE_INDEX = {
     "vertical": ("This is the index of the %d target verticals. Each row links to the market's own page with its figures, players, opposing views and data gaps. It is for readers who want to find one market quickly.",
@@ -477,10 +477,26 @@ def see_also(m, lang, path, debates):
     return " · ".join(parts)
 
 
+def market_intro(path, lang, entry):
+    """Link the opening sentence to the project page in the reader's language."""
+    project = nav.rel(path, nav.ext(entry["project"], lang))
+    anchor = entry.get("anchor_" + lang)
+    if anchor:
+        project += "#" + anchor
+    sentence = entry[lang]
+    if sentence.count("({project})") != 1:
+        raise ValueError("Expected one project link in the introduction to " + path)
+    return sentence.format(project=project)
+
+
 def market_pages(lang, reg, figs, players, gaps, derived, narr, tm):
     """docs/market/markets/<market_id>(.ru).md for every market of the registry (previous / next in registry order)."""
     ru = lang == "ru"
+    with open(os.path.join(DOCS, "data", "market_intros.json"), encoding="utf-8") as stream:
+        intros = json.load(stream)
     order = [(m["market_id"], m["name_ru"] if ru else m["name_en"]) for m in reg]
+    if set(intros) != {mid for mid, _ in order}:
+        raise ValueError("The market introductions must cover exactly the markets in MARKET_REGISTRY.csv")
     debates = debate_sections(reg, lang)
     n = 0
     for i, m in enumerate(reg):
@@ -491,8 +507,14 @@ def market_pages(lang, reg, figs, players, gaps, derived, narr, tm):
         prev = ("docs/market/markets/" + order[i - 1][0], order[i - 1][1]) if i else None
         nxt = ("docs/market/markets/" + order[i + 1][0], order[i + 1][1]) if i + 1 < len(order) else None
         body = "\n".join(market_body(m, lang, path, figs, players, gaps, derived, narr, tm))
-        head = nav.nav_header(path, T[lang]["title_m"] % name, PURPOSE_MARKET[lang], nav.h2_list(body), parent=parent, prev=prev, nxt=nxt,
-                              note=gen_note(path, lang), crumb_name=name, see_also=see_also(m, lang, path, debates))
+        purpose = PURPOSE_MARKET[lang]
+        if m["market_id"] == "art_market":
+            current = nav.rel(path, nav.ext("docs/PATHS_TO_MONEY_PRODUCTS", lang))
+            purpose += (" В [нынешней версии](%s) уже приведена оценка Art Basel и UBS за 2025 год — 59,6 млрд долларов." if ru else
+                        " The [current version](%s) uses the Art Basel and UBS estimate of USD 59.6 billion for 2025.") % current
+        head = nav.nav_header(path, T[lang]["title_m"] % name, purpose, nav.h2_list(body), parent=parent, prev=prev, nxt=nxt,
+                              note=gen_note(path, lang), crumb_name=name, see_also=see_also(m, lang, path, debates),
+                              intro=market_intro(path, lang, intros[m["market_id"]]))
         write(path, nav.assemble(path, head, body, nav.nav_footer(path, parent, prev, nxt)))
         n += 1
     print("wrote %d market pages (%s)" % (n, lang))

@@ -56,7 +56,7 @@ We also ask our guests about our own hypotheses. In a [2025 interview on hyperbo
 
 ## Audiences and channels
 
-Each kind of publication has its own task. A paper in the [ASRP.science journal](../PRODUCT_JOURNAL.md) gives an exact address: it has a DOI, a permanent number by which it can be cited; the number itself does not confirm the result. An ASRP.media story sets the subject out for a general reader. A long video gives depth, a short video and a post give reach. In some stories of 2023 we invited readers to keep a dream diary and introduced them to the programme of the [school](../SCHOOL.md); we did not measure how many followed. The publication of the blood plasma data on LinkedIn in spring 2026 became an occasion for [discussing the results with laboratories](PARTNERS_AND_PATRONS.md#how-a-conversation-begins). All channels and the production plan: [Channels and topics](../MEDIA_AND_CHANNELS.md).
+Each kind of publication has its own task. A paper in the [ASRP.science journal](../PRODUCT_JOURNAL.md) gives an exact address: it has a DOI, a permanent number by which it can be cited; the number itself does not confirm the result. An ASRP.media story sets the subject out for a general reader. A long video gives depth, a short video and a post give reach. In some stories of 2023 we invited readers to keep a dream diary in the school’s Telegram bot and introduced them to the programme of the [school](../SCHOOL.md); we did not measure how many followed. The publication of the blood plasma data on LinkedIn in spring 2026 became an occasion for [discussing the results with laboratories](PARTNERS_AND_PATRONS.md#how-a-conversation-begins). All channels and the production plan: [Channels and topics](../MEDIA_AND_CHANNELS.md).
 
 The outlet's income is meant to come from advertising and partner links: a story, a video and a course each have a place for a link. If it leads to our own product, we are the seller; if to another seller's goods, a commission is due to us. By the owner's account, one such case has happened: a reader followed a banner and bought a neural interface from another seller, and we received a commission. We have not published a record of the payment, so the case is not verified. The ways and their stages: [Paths to money: products](../PATHS_TO_MONEY_PRODUCTS.md).
 
@@ -70,7 +70,7 @@ An author needs one accreditation on asrp.tech, and the journal, the media outle
 
 ## Where next
 
-You have seen where people read and watch. Next: where they learn. **[School →](SCHOOL.md)**
+ASRP.media covers lucid dreaming. How does the school teach the subject? **[School →](SCHOOL.md)**
 
 <a href="SCHOOL.md"><picture><source media="(max-width: 600px)" srcset="../assets/sections/gate-school-mobile.en.svg"><img src="../assets/sections/gate-school.en.svg" width="100%" alt="School"></picture></a>
 

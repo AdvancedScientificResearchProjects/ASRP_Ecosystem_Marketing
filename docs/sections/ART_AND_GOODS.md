@@ -28,7 +28,7 @@ Why a research group has an art platform: "It is precisely by the surviving work
 
 People usually know two things about a painting: who made it and what it costs. ASRP's founders think of a third. In [a 2024 interview](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/main/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md) Denis Banchenko put it this way: a painting can keep the state in which it was painted and pass it to the viewer. He gives two examples. A monk contemplates a mandala for years and begins to see a mental image connected with it. The original Mona Lisa affects people differently from its reproductions. Hence the measure: "You can make a few blots and still capture a state of consciousness in them, or you can paint a perfectly symmetrical picture of photographic quality that is empty." This is the authors' conviction, and ASRP.art is meant as a way to test it.
 
-The first participant was Valeria Ovseannicova, a biomedical engineer and an artist who has vivid lucid dreams. She painted three pictures from her dreams and for each wrote down not only the plot but the state: compassion in Bearer of Souls, estrangement in The Crowd, a researcher's curiosity in The Watcher. Measurements have to come next. The plan is to record the artist's sleep and brain signals at work, and viewers' brain signals in front of the finished painting. The first test is meant for 30–50 works by 10–30 artists and 20–50 viewers. There are three questions, and they differ. Do different viewers respond alike? Do their responses resemble the artist's state? Does such a record in the passport change a buyer's choice? There are no results yet. The method is called SPR, a platform for recording reactions; a [patent application](../RESEARCH_AND_IP.md) has been filed for it.
+The first participant was Valeria Ovseannicova, a biomedical engineer and an artist who has vivid lucid dreams. She painted three pictures from her dreams and for each wrote down not only the plot but the state: compassion in Bearer of Souls, estrangement in The Crowd, a researcher's curiosity in The Watcher. Measurements have to come next. The plan is to record the artist's sleep and brain signals at work, and viewers' brain signals in front of the finished painting. The first test is meant for 30–50 works by 10–30 artists and 20–50 viewers. There are three questions, and they differ. Do different viewers respond alike? Do their responses resemble the artist's state? Does such a record in the passport change a buyer's choice? There are no results yet. We are designing the SPR platform to record and compare viewers’ responses. A [patent application](../RESEARCH_AND_IP.md) has been filed for it.
 
 <a href="../PRODUCT_ART.md"><img align="left" width="84" src="../assets/sections/tile-art.svg" alt="ASRP.art"></a>
 **[ASRP.art](../PRODUCT_ART.md)** · built<br>
@@ -135,7 +135,7 @@ The school's courses are on sale today; team training and software are done on r
 
 ## Where next
 
-You have seen the art, the devices and the objects. Next: how they and everything else bring in money. **[How ASRP earns →](HOW_ASRP_EARNS.md)**
+Which products does ASRP already sell, and how does it plan to fund the others? **[How ASRP earns →](HOW_ASRP_EARNS.md)**
 
 <a href="HOW_ASRP_EARNS.md"><picture><source media="(max-width: 600px)" srcset="../assets/sections/gate-earn-mobile.en.svg"><img src="../assets/sections/gate-earn.en.svg" width="100%" alt="How ASRP earns"></picture></a>
 

@@ -51,9 +51,9 @@ Through personal plans, work with restaurants and suppliers, and licences (plann
 
 ## What it takes and gives
 
-<img align="left" width="64" src="assets/sections/in-in-gms.svg" alt=""> **Takes:**<br>a theme from [the road of lucid dreams](PRODUCT_LINES.md#lucid-dreams-from-a-paper-to-a-course-and-a-device). Diet is one part of the method in the [2023 paper on lucid dreams](https://doi.org/10.15761/JBN.1000134).<br clear="left">
+<img align="left" width="64" src="assets/sections/in-in-gms.svg" alt=""> **Takes:**<br>the topic of nutrition from [the lucid dreaming programme](PRODUCT_LINES.md#lucid-dreams-from-a-paper-to-a-course-and-a-device). Diet is one part of the method in the [2023 paper on lucid dreams](https://doi.org/10.15761/JBN.1000134).<br clear="left">
 
-<img align="left" width="64" src="assets/sections/in-out-gms.svg" alt=""> **Gives:**<br>a future product for [contour 2](PRODUCT_LINES.md#contour-2-from-the-journal-to-a-product-and-back) and for the goods of [contour 7](PRODUCT_LINES.md#contour-7-chocolate-and-goods-for-sleep) (planned). It is joined to the [Global Mental System](PRODUCT_GMS.md) by theme only.<br clear="left">
+<img align="left" width="64" src="assets/sections/in-out-gms.svg" alt=""> **Gives:**<br>a proposal for personalised meal plans linked to [products based on publications (contour 2)](PRODUCT_LINES.md#contour-2-from-the-journal-to-a-product-and-back) and [sleep products (contour 7)](PRODUCT_LINES.md#contour-7-chocolate-and-goods-for-sleep). Both links are planned. The connection to the [Global Mental System](PRODUCT_GMS.md) is thematic only.<br clear="left">
 
 ## What stands behind it
 

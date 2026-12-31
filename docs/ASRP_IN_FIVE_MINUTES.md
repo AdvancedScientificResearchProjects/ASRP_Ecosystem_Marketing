@@ -42,11 +42,11 @@ From the research we make things that others can use: courses, devices, painting
 
 A computer already translates texts, keeps accounts and prepares documents. The better it does this, the less such work costs. We believe that something else will become more valuable: new questions, ideas and images that are born in people themselves.
 
-For now they are treated carelessly. A dream is forgotten by lunchtime, a guess stays unwritten, and later it is hard to show whose it is. ASRP teaches people to notice such things, helps to write them down and wants to secure them for the author, so that the author can keep them, sell them or license them.
+By lunchtime, a dream may be forgotten. If an idea goes unrecorded, it can be hard to establish who thought of it. ASRP teaches people to notice and record these ideas and images. We want authors to be able to establish their rights to their work and decide whether to keep, sell or license it.
 
 ## How it all connects
 
-Research stands in the centre. It gives knowledge. The journal publishes it, the media tells about the same subjects in ordinary language, the school teaches the method to those who want to try it themselves. Devices help to practise and to measure, and the future market is to give a person's work an author's name and a price. Part of the income is to pay for the next study.
+Research connects ASRP’s projects. The journal publishes findings, ASRP.media explains them in plain language, and the school teaches people to apply some of the methods themselves. Devices help people practise and measure the results. The proposed marketplace would list the author and price of each work. We plan to use part of the proceeds to fund further research.
 
 <picture><source media="(max-width: 600px)" srcset="assets/links/links-ring-mobile.en.svg"><img src="assets/links/links-ring.en.svg" width="100%" alt="The eight areas of ASRP and the links between them: research in the centre, each area with the number of its links"></picture>
 
@@ -66,6 +66,8 @@ A detailed map: [how the projects connect](HOW_PROJECTS_CONNECT.md). How each pr
 The Breathing Practices course runs alongside: Inspira-X is planned as its device.
 
 **From a dream to a painting**
+
+Imagine how an artist might use a dream diary and ASRP.art. Some steps in this example are still at the planning stage.
 
 1. **The dream.** An artist learns to remember dreams on the Lucid Dreams course and in the morning writes what she saw into the diary in the school's bot. *Works.*
 2. **The painting.** She paints a picture from the dream and submits it to [ASRP.art](PRODUCT_ART.md) together with a passport. Three experts independently check how the work is documented and whether the rules are followed. *Built.* Later ASRP wants to find out something else: whether the reaction to one painting repeats in different viewers, and whether it is worth writing about this in its passport. *Planned.*
@@ -109,7 +111,7 @@ Part of the income is to fund the next studies (planned).
 
 <details><summary>Figure description</summary>
 
-Four kinds of deal: Bought from us (a course or a thing): school courses (running), DAAT crystal (in development), Inspira-X (in development), shop (in development); Ordered from us (work or a system): team training (running), engineering (running), EcoMonitor (in development), ASRP.drift (planned), certification (planned); Bought through us (others' work, our share): ASRP.art (built), paid reading (built), advertising, referrals (planned), ASRP.exchange (planned); Access (subscription, licence): GFS (in development), Body Food System (planned), ASRP.dance (planned). Support: patronage (running), grants (planned). A share of the income is meant for research; no such payment is made today (planned).
+Four kinds of deal: Bought from us (course or product): school courses (running), DAAT crystal (in development), Inspira-X (in development), shop (in development); Ordered from us (training, engineering): team training (running), engineering (running), EcoMonitor (in development), ASRP.drift (planned), certification (planned); Bought through us (platform fee): ASRP.art (built), paid articles (built), advertising, referrals (planned), ASRP.exchange (planned); Access (subscription, licence): GFS (in development), Body Food System (planned), ASRP.dance (planned). Support: patronage (running), grants (planned). A share of the income is meant for research; no such payment is made today (planned).
 
 </details>
 

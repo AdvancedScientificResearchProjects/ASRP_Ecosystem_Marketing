@@ -42,7 +42,7 @@ GFS is one part of the **[Global Mental System](PRODUCT_GMS.md)** (GMS), the net
 
 There is also a simple control check: shuffle the dates of the dreams at random. If just as many similar "dream and event" pairs remain, the correct date adds nothing.
 
-GFS does not have such a forecast log yet; it has still to be started. Until then GFS remains a hypothesis with a partly built service.
+Readers need a public log of dated forecasts to check every attempt. GFS has no such log yet. Parts of the service are in place, but the forecasting method still needs testing.
 
 ## How it works inside the Global Mental System
 
@@ -106,7 +106,7 @@ The [ASRP plan](PATHS_TO_MONEY_RESEARCH.md) envisages forecasts of geophysical e
 - Subscription plans, subscriptions and API keys.
 - The shared interface kit used by all ASRP web products.
 
-Billing and the forecast flow, the part that would turn incoming data into a regular forecast, are in development.
+We are still developing payment processing and the system that will turn incoming data into regular forecasts.
 
 ### Where the idea comes from
 

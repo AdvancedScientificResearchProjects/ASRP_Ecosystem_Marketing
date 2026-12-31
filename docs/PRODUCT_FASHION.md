@@ -51,11 +51,11 @@ The goods catalogue already has draft pages for three clothing lines. They are p
 
 ## How it will earn
 
-First small collections with designers, sold through the ASRP shop, then licences for the fabric (planned). The shop itself is in development.
+We plan to produce small collections with designers and sell the clothes through the ASRP shop. Later we plan to license the fabric. The shop is still in development.
 
 ## What it takes and gives
 
-<img align="left" width="64" src="assets/sections/in-in-art.svg" alt=""> **Takes:**<br>the field idea from the [second research root](RESEARCH_AND_IP.md#root-two-the-hyperbolic-field) and themes from dance and from the dream course. These links are planned.<br clear="left">
+<img align="left" width="64" src="assets/sections/in-in-art.svg" alt=""> **Takes:**<br>the hypothesis from [our research on hyperbolic fields](RESEARCH_AND_IP.md#root-two-the-hyperbolic-field) and themes from dance and from the dream course. These links are planned.<br clear="left">
 
 <img align="left" width="64" src="assets/sections/in-out-art.svg" alt=""> **Gives:**<br>goods to the shop, next to the other goods for the night in [contour 7](PRODUCT_LINES.md#contour-7-chocolate-and-goods-for-sleep) (planned).<br clear="left">
 

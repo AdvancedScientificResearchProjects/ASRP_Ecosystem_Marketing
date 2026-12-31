@@ -119,6 +119,11 @@
    "id": "obsolete-note",
    "title": "Устаревшее предупреждение о расхождениях переводов",
    "why": "Общее предупреждение ссылалось на три отметки прежней вёрстки. В двух версиях абзаца о назначении хаба смысл совпадает. Формулировки «без длинной переписки» и «without a 10-thread chat» сохранены."
+  },
+  {
+   "id": "readers",
+   "title": "Контекст и последовательность изложения",
+   "why": "При повторной вычитке уточнили, о каком проекте идёт речь, кто его участники и какие результаты уже получены. Если несколько фраз переписаны вместе, показано соответствующее место новой редакции."
   }
  ],
  "open": [],
@@ -3612,34 +3617,6 @@
    "reason": "scope-284"
   },
   {
-   "page": "docs/OUTREACH",
-   "lang": "en",
-   "was": "External reactions to ASRP publications and the engagement funnel behind them (none confirmed publicly).",
-   "is": "Publication, outreach and talks. The open UAP study illustrates the reverse-engineering work.",
-   "reason": "scope-284"
-  },
-  {
-   "page": "docs/OUTREACH",
-   "lang": "en",
-   "was": "**The same funnel drives every contact — reverse-engineering research (stated, not validated) → open scientific repository → preprint / journal publication → LinkedIn content wave timed to the target's own hype window → comment or direct outreach → inbound response → bilateral messaging → negotiation.** The three cases logged below (NSWC IHD, Cortical Labs, a Stanford University laboratory) are instances of this pipeline at different stages.",
-   "is": "Publication, outreach and talks. The open UAP study illustrates the reverse-engineering work.",
-   "reason": "scope-284"
-  },
-  {
-   "page": "docs/OUTREACH",
-   "lang": "ru",
-   "was": "Внешние реакции на публикации ASRP и воронка аутрича за ними (публично никем не подтверждены).",
-   "is": "Путь от публикации до переговоров. Открытое исследование UAP служит примером работы по обратному проектированию.",
-   "reason": "scope-284"
-  },
-  {
-   "page": "docs/OUTREACH",
-   "lang": "ru",
-   "was": "**Одна и та же воронка работает на каждый контакт:** исследования по реверс-инжинирингу (заявлено, не подтверждено) → открытый научный репозиторий → препринт/журнальная публикация → волна LinkedIn-контента в момент профильного хайпа цели → комментарий или прямой аутрич → входящий отклик → двусторонняя переписка → переговоры.",
-   "is": "Путь от публикации до переговоров. Открытое исследование UAP служит примером работы по обратному проектированию.",
-   "reason": "scope-284"
-  },
-  {
    "page": "docs/ROADMAP",
    "lang": "en",
    "was": "**5 phases — from research proof-of-concept to pharma and defense-grade deployments.** Plans, not commitments: companies named in phases 2–5 are targets, and none has agreed to a pilot, partnership or joint research.",
@@ -3848,6 +3825,1338 @@
    "was": "- **ЗАЯВЛЕНО** · Агроисследование: испытание спланировано, количественных результатов нет; пилотные фотоотчёты предварительны",
    "is": "В пилоте команда описала различия на четвёртый день. Количественное испытание спланировано.",
    "reason": "scope-284"
+  },
+  {
+   "lang": "en",
+   "was": "Interactive graph: 147 entities · 246 connections, in the browser (EN/RU): click to explore relationships, filter by type, search, export PNG; source `graph/`.",
+   "page": "docs/WHERE_THINGS_ARE",
+   "reason": "readers",
+   "is": "In the browser (EN/RU), click to explore relationships, filter by type, search or export PNG."
+  },
+  {
+   "lang": "en",
+   "was": "- 🔬 **Science** — self-published journal (peer review not documented), research repositories, patent applications by ASRP researchers (7 in 6 families, none granted) and 3 US copyright registrations.",
+   "page": "docs/ECOSYSTEM",
+   "reason": "readers",
+   "is": "🔬 Science — self-published journal, research repositories, patent applications by ASRP researchers (7 in 6 families, none granted) and 3 US copyright registrations."
+  },
+  {
+   "lang": "en",
+   "was": "Self-published scientific journal (peer review not documented)",
+   "page": "docs/ECOSYSTEM",
+   "reason": "readers",
+   "is": "Self-published scientific journal"
+  },
+  {
+   "lang": "en",
+   "was": "They are journal articles except the **Inspira-X article, self-published under ASRP's own imprint (ASRP Science)**, and the **BCI / Neural-Interfaces Technical Report**, issued as a report (a journal article is in preparation).",
+   "page": "docs/RESEARCH_AND_IP",
+   "reason": "readers",
+   "is": "Two works followed a different route — the Inspira-X article, self-published under ASRP's own imprint (ASRP Science), and the BCI / Neural-Interfaces Technical Report, issued as a report."
+  },
+  {
+   "lang": "en",
+   "was": "Three flagship works are summarised below; the ResearchGate list (8 canonical works, including multiple versions — the ResearchGate subset of the ASRP Research Hub's 11 publications and reports, 10 with a DOI) lives in `whitepaper/README.md → Complete publication list`.",
+   "page": "docs/RESEARCH_AND_IP",
+   "reason": "readers",
+   "is": "The ResearchGate list (8 canonical works, including multiple versions) is a subset of the ASRP Research Hub's 11 publications and reports, 10 with a DOI."
+  },
+  {
+   "lang": "en",
+   "was": "Complete publication list: whitepaper/README.md.",
+   "page": "docs/RESEARCH_AND_IP",
+   "reason": "readers",
+   "is": "The publication index links to whitepaper/README.md and distinguishes the ResearchGate list from the hub catalogue."
+  },
+  {
+   "lang": "en",
+   "was": "Linked from asrp.drift page on asrp.tech",
+   "page": "docs/RESEARCH_AND_IP",
+   "reason": "readers",
+   "is": "Linked from the ASRP.drift page on asrp.tech"
+  },
+  {
+   "lang": "en",
+   "was": "Self-published journal (peer review not documented), DOI registration under our own Crossref prefix (not indexing)",
+   "page": "docs/PARTNERSHIPS_AND_TERMS",
+   "reason": "readers",
+   "is": "ASRP publishes its own journal. The journal page gives the evidence for review of manuscript 002 separately."
+  },
+  {
+   "lang": "en",
+   "was": "Each direction has its own funnel from research to revenue.",
+   "page": "docs/PATHS_TO_MONEY_RESEARCH",
+   "reason": "readers",
+   "is": "Four potential contracts are described separately, with the evidence each prospective customer would need."
+  },
+  {
+   "lang": "en",
+   "was": "**ASRP operates as a multi-jurisdiction group.** The two legal entities currently in scope are: the U.S. operational **ASRP LLC** (Florida, active since 2017), and **ТОО ПНИР** in Kazakhstan (Baikonur, 2024), which serves as the address for patent correspondence.",
+   "page": "docs/LEGAL_ENTITIES",
+   "reason": "readers",
+   "is": "ASRP operates as a multi-jurisdiction group. The two legal entities currently in scope are the U.S. operational company ASRP LLC (Florida, registered in 2017) and ТОО ПНИР in Kazakhstan (Baikonur, 2024), which serves as the address for patent correspondence."
+  },
+  {
+   "lang": "ru",
+   "was": "Интерактивный граф: 147 сущностей · 246 связей, в браузере (EN/RU): кликни для изучения связей, фильтр по типу, поиск, экспорт в PNG; исходники — `graph/`.",
+   "page": "docs/WHERE_THINGS_ARE",
+   "reason": "readers",
+   "is": "Интерактивный граф — 147 сущностей · 246 связей."
+  },
+  {
+   "lang": "ru",
+   "was": "- 🔬 **Наука** — Самоиздаваемый журнал (рецензирование не задокументировано), исследовательские репозитории, патентные заявки исследователей ASRP (7 в 6 семействах, ни одна не выдана) и 3 регистрации авторского права в США.",
+   "page": "docs/ECOSYSTEM",
+   "reason": "readers",
+   "is": "🔬 Наука — Самоиздаваемый журнал, исследовательские репозитории, патентные заявки исследователей ASRP (7 в 6 семействах, ни одна не выдана) и 3 регистрации авторского права в США."
+  },
+  {
+   "lang": "ru",
+   "was": "Самоиздаваемый научный журнал (рецензирование не задокументировано)",
+   "page": "docs/ECOSYSTEM",
+   "reason": "readers",
+   "is": "Самоиздаваемый научный журнал"
+  },
+  {
+   "lang": "ru",
+   "was": "Это журнальные статьи, кроме **статьи об Inspira-X, опубликованной под собственным импринтом ASRP (ASRP Science)**, и **технического отчёта по BCI / нейроинтерфейсам**, выпущенного как отчёт (журнальная статья готовится).",
+   "page": "docs/RESEARCH_AND_IP",
+   "reason": "readers",
+   "is": "Отдельно поясним статус статьи об Inspira-X, опубликованной под собственным импринтом ASRP (ASRP Science), и технического отчёта по BCI / нейроинтерфейсам."
+  },
+  {
+   "lang": "ru",
+   "was": "Три флагманских работы — ниже; список ResearchGate (8 канонических работ с учётом разных версий — подмножество ResearchGate из 11 публикаций и отчётов Научного хаба ASRP, 10 с DOI) — в `whitepaper/README.ru.md → Полный список публикаций`.",
+   "page": "docs/RESEARCH_AND_IP",
+   "reason": "readers",
+   "is": "Список ResearchGate (8 канонических работ с учётом разных версий) — подмножество из 11 публикаций и отчётов Научного хаба ASRP, 10 с DOI."
+  },
+  {
+   "lang": "ru",
+   "was": "**Семь патентных заявок в шести семействах: шесть национальных заявок в Казпатент (Республика Казахстан) и одна заявка PCT (PCT/KZ2026/000010, считается отозванной с 12.05.2026); ни одна не выдана.** Заявители — сами изобретатели; уступка прав компании ASRP не задокументирована, «ТОО ПНИР» — адрес для патентной переписки.",
+   "page": "docs/RESEARCH_AND_IP",
+   "reason": "readers",
+   "is": "Семь патентных заявок в шести семействах: шесть национальных заявок в Казпатент (Республика Казахстан) и одна заявка PCT (PCT/KZ2026/000010, считается отозванной с 12.05.2026); ни один патент не выдан. Заявители — сами изобретатели; уступка прав компании ASRP не задокументирована, «ТОО ПНИР» — адрес для патентной переписки."
+  },
+  {
+   "lang": "ru",
+   "was": "Полный список публикаций: whitepaper/README.ru.md.",
+   "page": "docs/RESEARCH_AND_IP",
+   "reason": "readers",
+   "is": "Указатель ведёт на whitepaper/README.ru.md и разделяет подборку ResearchGate и полный каталог хаба."
+  },
+  {
+   "lang": "ru",
+   "was": "ссылка с страница asrp.drift на asrp.tech",
+   "page": "docs/RESEARCH_AND_IP",
+   "reason": "readers",
+   "is": "ссылка со страницы ASRP.drift на asrp.tech"
+  },
+  {
+   "lang": "ru",
+   "was": "Самоиздаваемый журнал (рецензирование не задокументировано), регистрация DOI под собственным префиксом Crossref (это не индексация)",
+   "page": "docs/PARTNERSHIPS_AND_TERMS",
+   "reason": "readers",
+   "is": "ASRP выпускает собственный журнал. Сведения о рецензировании рукописи 002 приведены на странице журнала отдельно."
+  },
+  {
+   "lang": "ru",
+   "was": "У каждого направления своя воронка от исследования к выручке.",
+   "page": "docs/PATHS_TO_MONEY_RESEARCH",
+   "reason": "readers",
+   "is": "У четырёх исследовательских направлений разные заказчики, условия заключения договора и требования к результату."
+  },
+  {
+   "lang": "ru",
+   "was": "**ASRP — мультиюрисдикционная группа.** В текущий периметр входят два юрлица: операционный US LLC **ASRP LLC** (Флорида, с 2017) и **ТОО ПНИР** в Казахстане (Байконур, 2024) — адрес для патентной переписки.",
+   "page": "docs/LEGAL_ENTITIES",
+   "reason": "readers",
+   "is": "ASRP — мультиюрисдикционная группа. В текущий периметр входят два юрлица."
+  },
+  {
+   "lang": "en",
+   "was": "- **STATED** · ASRP.science is a self-published scientific journal (peer review not documented)",
+   "page": "docs/ECOSYSTEM",
+   "reason": "readers",
+   "is": "ASRP publishes its own journal. The journal page gives the evidence for review of manuscript 002 separately."
+  },
+  {
+   "lang": "en",
+   "was": "Link asrp.science returned 200; no review process, issues or editorial board shown on this page",
+   "page": "docs/ECOSYSTEM",
+   "reason": "readers",
+   "is": "ASRP publishes its own journal. The journal page gives the evidence for review of manuscript 002 separately."
+  },
+  {
+   "lang": "ru",
+   "was": "- **ЗАЯВЛЕНО** · ASRP.science — самоиздаваемый научный журнал (рецензирование не задокументировано)",
+   "page": "docs/ECOSYSTEM",
+   "reason": "readers",
+   "is": "ASRP выпускает собственный журнал. Сведения о рецензировании рукописи 002 приведены на странице журнала отдельно."
+  },
+  {
+   "lang": "ru",
+   "was": "Ссылка asrp.science вернула 200; процесс рецензирования, выпуски и редколлегия на странице не показаны",
+   "page": "docs/ECOSYSTEM",
+   "reason": "readers",
+   "is": "ASRP выпускает собственный журнал. Сведения о рецензировании рукописи 002 приведены на странице журнала отдельно."
+  },
+  {
+   "lang": "en",
+   "was": "All patrons listed below have consented to public attribution on `asrp.tech/ru/patrons`; this list mirrors that public registry.",
+   "page": "docs/FUNDING",
+   "reason": "readers",
+   "is": "On 31 December the owner confirmed consent to publishing names and amounts on GitHub."
+  },
+  {
+   "lang": "en",
+   "was": "- **NOT VERIFIED** · All listed patrons consented to public attribution",
+   "page": "docs/FUNDING",
+   "reason": "readers",
+   "is": "On 31 December the owner confirmed consent to publishing names and amounts on GitHub."
+  },
+  {
+   "lang": "en",
+   "was": "none on this page; no consent record in this repository",
+   "page": "docs/FUNDING",
+   "reason": "readers",
+   "is": "On 31 December the owner confirmed consent to publishing names and amounts on GitHub."
+  },
+  {
+   "lang": "ru",
+   "was": "Все меценаты ниже дали согласие на публичное упоминание на `asrp.tech/ru/patrons`; список отражает публичный реестр.",
+   "page": "docs/FUNDING",
+   "reason": "readers",
+   "is": "31 декабря владелец подтвердил согласие на публикацию имён и сумм на GitHub."
+  },
+  {
+   "lang": "ru",
+   "was": "- **НЕ ПРОВЕРЕНО** · Все перечисленные меценаты согласились на публичное указание имени",
+   "page": "docs/FUNDING",
+   "reason": "readers",
+   "is": "31 декабря владелец подтвердил согласие на публикацию имён и сумм на GitHub."
+  },
+  {
+   "lang": "ru",
+   "was": "на странице нет; записи о согласии в репозитории нет",
+   "page": "docs/FUNDING",
+   "reason": "readers",
+   "is": "31 декабря владелец подтвердил согласие на публикацию имён и сумм на GitHub."
+  },
+  {
+   "lang": "en",
+   "was": "**Not one channel — one system.** ASRP's media surface is not a collection of independent accounts; it is a **cross-platform content factory** in which every project (ASRP.art, ASRP.science, ASRP.fashion, ASRP.drift, ASRP.media, Arcanum12th, GMS, Inspira-X, Kapusta.money, BFS) has its own presence on every available channel, and the channels are orchestrated to feed a single discovery-and-monetisation funnel.",
+   "page": "docs/MEDIA_AND_CHANNELS",
+   "reason": "readers",
+   "is": "How ASRP’s channels fit together. Under the editorial plan, every project (ASRP.art, ASRP.science, ASRP.fashion, ASRP.drift, ASRP.media, Arcanum12th, GMS, Inspira-X, Kapusta.money, BFS) will have a presence on every available platform."
+  },
+  {
+   "lang": "en",
+   "was": "**Fan-out target:** the architecture is designed to fan out every raw asset (1 research event or 1 shoot) into **≈11 automated content units across ≈10 platforms** — 7 video-class + 4 text-class — via tooling, not manual posting.",
+   "page": "docs/MEDIA_AND_CHANNELS",
+   "reason": "readers",
+   "is": "Publishing plan. We plan to automate the production of about 11 pieces for roughly 10 platforms from one recording or research update."
+  },
+  {
+   "lang": "en",
+   "was": "Long-form video (YouTube, VK Video) and LinkedIn long-form posts are produced on separate, human-curated tracks alongside the automated fan-out.",
+   "page": "docs/MEDIA_AND_CHANNELS",
+   "reason": "readers",
+   "is": "Editors will produce longer videos for YouTube and VK Video and in-depth LinkedIn posts separately."
+  },
+  {
+   "lang": "en",
+   "was": "The pipeline is intentionally tool-agnostic — three tooling classes are required; the specific vendor in each slot can change without breaking the architecture.",
+   "page": "docs/MEDIA_AND_CHANNELS",
+   "reason": "readers",
+   "is": "We can switch suppliers in any category without changing the rest of the process."
+  },
+  {
+   "lang": "en",
+   "was": "Platform restrictions force different handle forms for the same project — TikTok accepts `@asrp.tech` (dot allowed), YouTube uses `@ASRPtech` (no dot allowed in handle), Facebook group paths use `/asrp.tech/`, Telegram uses `@ASRPtech`.",
+   "page": "docs/MEDIA_AND_CHANNELS",
+   "reason": "readers",
+   "is": "ASRP uses @asrp.tech on TikTok, @ASRPtech on YouTube and Telegram, and the path /asrp.tech/ on Facebook."
+  },
+  {
+   "lang": "en",
+   "was": "A project's identity is the **concept**, not the handle — the same ASRP.drift appears as `asrp-drift` on some platforms, `asrpdrift` on others, `asrp.drift` on platforms that permit it.",
+   "page": "docs/MEDIA_AND_CHANNELS",
+   "reason": "readers",
+   "is": "Depending on the platform, ASRP.drift might appear as asrp-drift, asrpdrift or asrp.drift."
+  },
+  {
+   "lang": "en",
+   "was": "Linking between handles is maintained manually in channel bios and in this list to provide canonical cross-references.",
+   "page": "docs/MEDIA_AND_CHANNELS",
+   "reason": "readers",
+   "is": "We update the cross-links in channel profiles and the list below by hand."
+  },
+  {
+   "lang": "en",
+   "was": "LinkedIn is the **highest-yield single channel** in the ASRP stack for three reasons: (1) the audience self-identifies by role and organisation, making prime-contractor/academic/investor targeting straightforward; (2) every published case lands in front of decision-makers by default — this is how the Cortical Labs, NSWC IHD and Stanford contacts all opened (contacts, not partnerships) (see Outreach Dynamics); (3) the platform rewards expert long-form content, which matches ASRP's research-heavy material.",
+   "page": "docs/MEDIA_AND_CHANNELS",
+   "reason": "readers",
+   "is": "The team identifies LinkedIn as its most effective individual channel and gives an example."
+  },
+  {
+   "lang": "en",
+   "was": "ASRP maintains **two LinkedIn company pages** plus **per-project groups** (`ASRP.art`, `ASRP.science`, etc.) — each acts as an independent discovery surface for a different segment.",
+   "page": "docs/MEDIA_AND_CHANNELS",
+   "reason": "readers",
+   "is": "We maintain two LinkedIn company pages and project groups, including ASRP.art and ASRP.science, where we discuss our work with specialist audiences."
+  },
+  {
+   "lang": "en",
+   "was": "**Per-subproject social media matrix — each line of work has (or will have) its own voice.**",
+   "page": "docs/MEDIA_AND_CHANNELS",
+   "reason": "readers",
+   "is": "Where to read and watch ASRP’s work"
+  },
+  {
+   "lang": "en",
+   "was": "This list is the **inventory** — the strategy that orchestrates these channels is described above in Media Strategy — Unified Content Factory.",
+   "page": "docs/MEDIA_AND_CHANNELS",
+   "reason": "readers",
+   "is": "The channel inventory and the publication plan are described separately."
+  },
+  {
+   "lang": "ru",
+   "was": "**Не один канал — одна система.** Медиа-поверхность ASRP — это не набор независимых аккаунтов, а **кросс-платформенный контент-завод**, в котором у каждого проекта (ASRP.art, ASRP.science, ASRP.fashion, ASRP.drift, ASRP.media, Arcanum12th, GMS, Inspira-X, Kapusta.money, BFS) своё присутствие на каждой доступной платформе, а каналы оркестрированы под общую воронку открытия и монетизации.",
+   "page": "docs/MEDIA_AND_CHANNELS",
+   "reason": "readers",
+   "is": "Как связаны каналы ASRP. По плану редакции у каждого проекта (ASRP.art, ASRP.science, ASRP.fashion, ASRP.drift, ASRP.media, Arcanum12th, GMS, Inspira-X, Kapusta.money, BFS) будет свой канал на каждой доступной площадке."
+  },
+  {
+   "lang": "ru",
+   "was": "**Цель фан-аута:** Архитектура спроектирована так, чтобы фан-аутить каждый исходный ассет (1 исследовательское событие или 1 съёмка) в **≈11 автоматических единиц контента на ≈10 платформах** — 7 видеоединиц + 4 текстовых — через инструменты, не ручной постинг.",
+   "page": "docs/MEDIA_AND_CHANNELS",
+   "reason": "readers",
+   "is": "План выпуска материалов. Из одной съёмки или новости об исследовании мы планируем автоматически готовить около 11 материалов для примерно 10 площадок."
+  },
+  {
+   "lang": "ru",
+   "was": "Long-form видео (YouTube, VK Video) и LinkedIn long-form посты идут отдельными, human-curated треками параллельно автоматическому фан-ауту.",
+   "page": "docs/MEDIA_AND_CHANNELS",
+   "reason": "readers",
+   "is": "Длинные видео для YouTube и VK Video и развёрнутые публикации для LinkedIn редакция будет готовить отдельно."
+  },
+  {
+   "lang": "ru",
+   "was": "Конвейер намеренно tool-agnostic — нужны три класса инструментов; конкретный вендор в каждом слоте можно менять без перестройки архитектуры.",
+   "page": "docs/MEDIA_AND_CHANNELS",
+   "reason": "readers",
+   "is": "Для этой работы нужны три вида инструментов."
+  },
+  {
+   "lang": "ru",
+   "was": "Ограничения платформ вынуждают использовать разные формы handle для одного и того же проекта — TikTok допускает `@asrp.tech` (точка разрешена), YouTube `@ASRPtech` (точка в handle запрещена), Facebook — путь `/asrp.tech/`, Telegram — `@ASRPtech`.",
+   "page": "docs/MEDIA_AND_CHANNELS",
+   "reason": "readers",
+   "is": "Например, основной аккаунт ASRP в TikTok называется @asrp.tech, в YouTube и Telegram — @ASRPtech."
+  },
+  {
+   "lang": "ru",
+   "was": "Идентичность проекта — это **концепт**, а не handle: один и тот же ASRP.drift появляется как `asrp-drift` на одних площадках, `asrpdrift` на других, `asrp.drift` там, где это допустимо.",
+   "page": "docs/MEDIA_AND_CHANNELS",
+   "reason": "readers",
+   "is": "В зависимости от правил площадки имя ASRP.drift может выглядеть как asrp-drift, asrpdrift или asrp.drift."
+  },
+  {
+   "lang": "ru",
+   "was": "Связь между handle поддерживается вручную в био каналов и в списке ниже.",
+   "page": "docs/MEDIA_AND_CHANNELS",
+   "reason": "readers",
+   "is": "Ссылки на связанные аккаунты мы обновляем вручную в описаниях каналов и в списке ниже."
+  },
+  {
+   "lang": "ru",
+   "was": "LinkedIn — **самый результативный отдельный канал** в стеке ASRP по трём причинам: (1) аудитория сама себя идентифицирует по роли и организации, что делает таргетинг prime-подрядчик/академия/инвестор прямолинейным; (2) каждый опубликованный кейс по умолчанию попадает к ЛПР — именно так открылись контакты с Cortical Labs, NSWC IHD и Stanford (контакты, не партнёрства) (см. раздел Динамика аутрича); (3) платформа поощряет экспертный long-form контент, что совпадает с исследовательским профилем ASRP.",
+   "page": "docs/MEDIA_AND_CHANNELS",
+   "reason": "readers",
+   "is": "Оценка результативности LinkedIn отнесена к команде ASRP и проиллюстрирована примером."
+  },
+  {
+   "lang": "ru",
+   "was": "ASRP держит **две компании на LinkedIn** плюс **группы по проектам** (`ASRP.art`, `ASRP.science`, и т.д.) — каждая работает как отдельная discovery-поверхность для своего сегмента.",
+   "page": "docs/MEDIA_AND_CHANNELS",
+   "reason": "readers",
+   "is": "На LinkedIn мы ведём две страницы компаний и группы отдельных проектов, в том числе ASRP.art и ASRP.science."
+  },
+  {
+   "lang": "ru",
+   "was": "**Матрица соцмедиа по подпроектам — у каждого направления есть (или будет) свой голос.**",
+   "page": "docs/MEDIA_AND_CHANNELS",
+   "reason": "readers",
+   "is": "Где читать и смотреть материалы ASRP"
+  },
+  {
+   "lang": "ru",
+   "was": "Этот список — **инвентарь**; стратегия, оркестрирующая эти каналы, описана выше в разделе «Медиа-стратегия — единый контент-завод».",
+   "page": "docs/MEDIA_AND_CHANNELS",
+   "reason": "readers",
+   "is": "Реестр каналов и план публикаций описаны отдельно."
+  },
+  {
+   "lang": "en",
+   "was": "Cortical Labs — established biocomputing company (well-known in the biological-AI sector; not a no-name actor — details publicly discoverable)",
+   "page": "docs/OUTREACH",
+   "reason": "readers",
+   "is": "Cortical Labs, a biocomputing company known for its work at the intersection of biology and AI."
+  },
+  {
+   "lang": "en",
+   "was": "GitHub publication of `Hyperbolic_Field_BloodPlasma_Study` → LinkedIn content distribution aligned with Cortical Labs' own sector hype window",
+   "page": "docs/OUTREACH",
+   "reason": "readers",
+   "is": "GitHub publication of Hyperbolic_Field_BloodPlasma_Study → LinkedIn posts during public discussion of a Cortical Labs project"
+  },
+  {
+   "lang": "en",
+   "was": "Ovseannicova repeated the protocol, effect not confirmed) → (2) LinkedIn content wave during Cortical Labs' own hype window → (3) comment / direct outreach → (4) inbound response → (5) talks (no agreement).",
+   "page": "docs/OUTREACH",
+   "reason": "readers",
+   "is": "Ovseannicova repeated the protocol, effect not confirmed) → (2) LinkedIn posts during discussion of the Cortical Labs project → (3) comment / direct outreach → (4) inbound response → (5) talks (no agreement)."
+  },
+  {
+   "lang": "en",
+   "was": "ASRP blood-plasma photograph dataset (protocol repeated by V.",
+   "page": "docs/OUTREACH",
+   "reason": "readers",
+   "is": "A dataset of plasma photographs and the team’s replication attempt are described separately."
+  },
+  {
+   "lang": "en",
+   "was": "*ASRP entry:*",
+   "page": "docs/OUTREACH",
+   "reason": "readers",
+   "is": "ASRP’s approach"
+  },
+  {
+   "lang": "en",
+   "was": "LinkedIn content wave + direct outreach",
+   "page": "docs/OUTREACH",
+   "reason": "readers",
+   "is": "ASRP’s approach. We posted the material on LinkedIn and contacted the company directly."
+  },
+  {
+   "lang": "en",
+   "was": "Two-way engagement initiated — bilateral messaging active",
+   "page": "docs/OUTREACH",
+   "reason": "readers",
+   "is": "According to ASRP, correspondence was ongoing at the time of the report."
+  },
+  {
+   "lang": "en",
+   "was": "**Methodology.** Each entry captures an observable public signal (a comment, like, engagement, or documented inbound).",
+   "page": "docs/OUTREACH",
+   "reason": "readers",
+   "is": "What the log covers. We record responses to our work, including public comments, reactions and incoming messages."
+  },
+  {
+   "lang": "en",
+   "was": "Active outreach pipelines (MJFF, cultured-meat companies, etc.) with no public reaction yet are tracked internally and promoted here when a public signal appears.",
+   "page": "docs/OUTREACH",
+   "reason": "readers",
+   "is": "Other approaches, including those to MJFF and cultured meat companies, are tracked internally until there is a public response."
+  },
+  {
+   "lang": "ru",
+   "was": "Cortical Labs — известная компания в биокомпьютерном секторе (не no-name; детали — в открытых источниках)",
+   "page": "docs/OUTREACH",
+   "reason": "readers",
+   "is": "Cortical Labs — компания в области биовычислений, известная работами на стыке биологии и искусственного интеллекта."
+  },
+  {
+   "lang": "ru",
+   "was": "Публикация `Hyperbolic_Field_BloodPlasma_Study` на GitHub → LinkedIn-дистрибуция в момент профильного хайпа вокруг Cortical Labs",
+   "page": "docs/OUTREACH",
+   "reason": "readers",
+   "is": "Публикация Hyperbolic_Field_BloodPlasma_Study на GitHub → публикации в LinkedIn во время обсуждения нового проекта Cortical Labs"
+  },
+  {
+   "lang": "ru",
+   "was": "*Стратегия входа:*",
+   "page": "docs/OUTREACH",
+   "reason": "readers",
+   "is": "Как команда ASRP начала общение с Cortical Labs"
+  },
+  {
+   "lang": "ru",
+   "was": "Овсянникова повторила протокол, эффект не подтверждён) → (2) волна LinkedIn-контента в момент профильного хайпа Cortical Labs → (3) комментарий / прямой аутрич → (4) входящий отклик → (5) переговоры (соглашения нет).",
+   "page": "docs/OUTREACH",
+   "reason": "readers",
+   "is": "Овсянникова повторила протокол, эффект не подтверждён) → (2) публикации в LinkedIn во время обсуждения проекта Cortical Labs → (3) комментарий или прямое обращение → (4) входящий отклик → (5) переговоры (соглашения нет)."
+  },
+  {
+   "lang": "ru",
+   "was": "Датасет ASRP с фотографиями плазмы крови (протокол повторён В.",
+   "page": "docs/OUTREACH",
+   "reason": "readers",
+   "is": "Отдельно описаны набор фотографий плазмы и попытка команды повторить исследование."
+  },
+  {
+   "lang": "ru",
+   "was": "*Вход ASRP:*",
+   "page": "docs/OUTREACH",
+   "reason": "readers",
+   "is": "Действия ASRP"
+  },
+  {
+   "lang": "ru",
+   "was": "волна LinkedIn-контента + прямой аутрич",
+   "page": "docs/OUTREACH",
+   "reason": "readers",
+   "is": "Действия ASRP. Мы опубликовали материалы в LinkedIn и обратились в компанию напрямую."
+  },
+  {
+   "lang": "ru",
+   "was": "Двустороннее взаимодействие начато — двусторонняя переписка идёт",
+   "page": "docs/OUTREACH",
+   "reason": "readers",
+   "is": "По сведениям ASRP, на момент отчёта стороны вели переписку."
+  },
+  {
+   "lang": "ru",
+   "was": "**Методика.** Каждая запись фиксирует публично наблюдаемый сигнал (комментарий, реакция, взаимодействие, входящее сообщение).",
+   "page": "docs/OUTREACH",
+   "reason": "readers",
+   "is": "Что попадает в журнал. Мы фиксируем отклики на наши материалы, включая публичные комментарии, реакции и входящие сообщения."
+  },
+  {
+   "lang": "ru",
+   "was": "Активные конвейеры аутрича (MJFF, компании клеточного мяса и т.д.) без пока публичной реакции — трекаются внутри и переносятся сюда при появлении публичного сигнала.",
+   "page": "docs/OUTREACH",
+   "reason": "readers",
+   "is": "Другие обращения, в том числе в MJFF и компании по производству культивируемого мяса, учитываем внутри команды до появления публичного отклика."
+  },
+  {
+   "lang": "en",
+   "was": "- **NOT VERIFIED** · ASRP can offer a self-published journal (peer review not documented) with DOI registration under our own Crossref prefix (not indexing), technology from patent applications (not granted), pilot projects, reverse engineering, forecasting and biomedical work",
+   "page": "docs/PARTNERSHIPS_AND_TERMS",
+   "reason": "readers",
+   "is": "ASRP publishes its own journal. The journal page gives the evidence for review of manuscript 002 separately."
+  },
+  {
+   "lang": "ru",
+   "was": "- **НЕ ПРОВЕРЕНО** · ASRP может предложить самоиздаваемый журнал (рецензирование не задокументировано) с регистрацией DOI под собственным префиксом Crossref (это не индексация), технологии из патентных заявок (патенты не выданы), пилотные проекты, реверс-инжиниринг, прогнозирование и биомедицину",
+   "page": "docs/PARTNERSHIPS_AND_TERMS",
+   "reason": "readers",
+   "is": "ASRP выпускает собственный журнал. Сведения о рецензировании рукописи 002 приведены на странице журнала отдельно."
+  },
+  {
+   "lang": "en",
+   "was": "Research-driven paths (UAP reverse engineering, blood plasma / hyperbolic biomed, agricultural study, GFS) are in Paths to Money: Research Tracks.",
+   "page": "docs/PATHS_TO_MONEY_PRODUCTS",
+   "reason": "readers",
+   "is": "Funding options for research (UAP reverse engineering, blood plasma / biomedical hypotheses, agricultural study, GFS) are in Paths to Money: Research Tracks."
+  },
+  {
+   "lang": "en",
+   "was": "ASRP.art introduces a new measurable layer — *Sensing Platform of Reactions* (SPR) — producing objective, reproducible reaction metrics for artworks.",
+   "page": "docs/PATHS_TO_MONEY_PRODUCTS",
+   "reason": "readers",
+   "is": "The original ASRP.art plan proposed a new measurable layer — Sensing Platform of Reactions (SPR) — producing objective, reproducible reaction metrics for artworks."
+  },
+  {
+   "lang": "en",
+   "was": "Mental-state imprinting becomes a quantifiable attribute, complementing provenance.",
+   "page": "docs/PATHS_TO_MONEY_PRODUCTS",
+   "reason": "readers",
+   "is": "Mental-state imprinting would become a quantifiable attribute, complementing provenance."
+  },
+  {
+   "lang": "en",
+   "was": "- **Offer:** Objective scoring via consciousness-state imprinting measurement; positioned as **an additional valuation layer** (not a market-disruption narrative) — \"like provenance, but for state\".",
+   "page": "docs/PATHS_TO_MONEY_PRODUCTS",
+   "reason": "readers",
+   "is": "planned; it describes viewers' reactions and is not a valuation."
+  },
+  {
+   "lang": "en",
+   "was": "- **Channel:** Bottom-up pressure (artists → galleries → public cases) → private introductions via curators / advisory boards → pilot integration with 5-10 works in auction flow.",
+   "page": "docs/PATHS_TO_MONEY_PRODUCTS",
+   "reason": "readers",
+   "is": "Start with artists and galleries, publish the results, then ask curators and advisory boards for introductions to auction houses for a pilot involving 5-10 works."
+  },
+  {
+   "lang": "en",
+   "was": "**Go-to-Market rollout:**",
+   "page": "docs/PATHS_TO_MONEY_PRODUCTS",
+   "reason": "readers",
+   "is": "Proposed rollout of SPR in the Q2 2026 plan"
+  },
+  {
+   "lang": "en",
+   "was": "**Target-customer order:**",
+   "page": "docs/PATHS_TO_MONEY_PRODUCTS",
+   "reason": "readers",
+   "is": "Proposed order of contact with prospective customers"
+  },
+  {
+   "lang": "en",
+   "was": "**Top-tier auction house — 4-step entry:**",
+   "page": "docs/PATHS_TO_MONEY_PRODUCTS",
+   "reason": "readers",
+   "is": "A 4-step proposal for a pilot with a major auction house"
+  },
+  {
+   "lang": "en",
+   "was": "**Bottom-up pressure** — artists use SPR → galleries sell with SPR → public cases accumulate.",
+   "page": "docs/PATHS_TO_MONEY_PRODUCTS",
+   "reason": "readers",
+   "is": "Start with artists and galleries. Invite artists to use SPR and galleries to present the works to buyers and document sales."
+  },
+  {
+   "lang": "en",
+   "was": "**Public cases** — stories like «work rose in value after SPR» / «SPR explained the value».",
+   "page": "docs/PATHS_TO_MONEY_PRODUCTS",
+   "reason": "readers",
+   "is": "Publish the findings. Check whether the sale price rose after the use of SPR and whether the data helped explain the work’s value."
+  },
+  {
+   "lang": "en",
+   "was": "**Private outreach** — via curators, sales directors, advisory boards.",
+   "page": "docs/PATHS_TO_MONEY_PRODUCTS",
+   "reason": "readers",
+   "is": "Discuss the proposal privately with curators, sales directors and advisory board members."
+  },
+  {
+   "lang": "en",
+   "was": "**Pilot** — 5–10 works, SPR-scored, compared to normal sales.",
+   "page": "docs/PATHS_TO_MONEY_PRODUCTS",
+   "reason": "readers",
+   "is": "Run a pilot. Compare sales of 5–10 works assessed with SPR against regular sales."
+  },
+  {
+   "lang": "en",
+   "was": "If +X% price → we are in.",
+   "page": "docs/PATHS_TO_MONEY_PRODUCTS",
+   "reason": "readers",
+   "is": "The proposed pilot tests whether the selling price increases by X%."
+  },
+  {
+   "lang": "en",
+   "was": "**Every piece of content — article, interview, video, course — carries a targeted banner.",
+   "page": "docs/PATHS_TO_MONEY_PRODUCTS",
+   "reason": "readers",
+   "is": "The original plan calls for a relevant banner in every article, interview, video and course."
+  },
+  {
+   "lang": "en",
+   "was": "This pattern applies consistently across **ASRP.science, ASRP.media, YouTube, Arcanum12th, ASRP.art** — every content channel becomes a funnel for either own-product sales or commission income.",
+   "page": "docs/PATHS_TO_MONEY_PRODUCTS",
+   "reason": "readers",
+   "is": "The same principle applies across ASRP.science, ASRP.media, YouTube, Arcanum12th and ASRP.art."
+  },
+  {
+   "lang": "en",
+   "was": "**Positioning.** DAAT crystals are **not** an optical or aesthetic product — they are the focusing element of a cognitive-enhancement stack (crystal + Inspira-X neurobreath + neurointerface + ASRP.drift AI).",
+   "page": "docs/PATHS_TO_MONEY_PRODUCTS",
+   "reason": "readers",
+   "is": "Research proposal. Beyond optical and aesthetic uses, the original plan considered the DAAT crystal as a focusing element in a proposed cognitive enhancement system (crystal + Inspira-X neurobreath + neurointerface + ASRP.drift AI)."
+  },
+  {
+   "lang": "en",
+   "was": "- **Proof:** All 5 components live or in active development; scientific foundation in the whitepapers;",
+   "page": "docs/PATHS_TO_MONEY_PRODUCTS",
+   "reason": "readers",
+   "is": "All 5 components live or in active development; scientific foundation in the whitepapers;"
+  },
+  {
+   "lang": "ru",
+   "was": "Исследовательские пути (реверс-инжиниринг UAP, плазма крови / гиперболическая биомедицина, сельскохозяйственное исследование, GFS) — на странице Пути к деньгам: исследовательские треки.",
+   "page": "docs/PATHS_TO_MONEY_PRODUCTS",
+   "reason": "readers",
+   "is": "Варианты финансирования исследований (обратное проектирование UAP, плазма крови / биомедицинские гипотезы, сельскохозяйственное исследование, GFS) — на странице Пути к деньгам: исследовательские направления."
+  },
+  {
+   "lang": "ru",
+   "was": "ASRP.art вводит новый измеримый слой — *Sensing Platform of Reactions* (SPR) — производящий объективные, воспроизводимые метрики реакции на произведения.",
+   "page": "docs/PATHS_TO_MONEY_PRODUCTS",
+   "reason": "readers",
+   "is": "В первоначальной модели ASRP.art предлагалось ввести новый измеримый слой — Sensing Platform of Reactions (SPR) — производящий объективные, воспроизводимые метрики реакции на произведения."
+  },
+  {
+   "lang": "ru",
+   "was": "Отпечаток ментального состояния становится квантифицируемым атрибутом, дополняющим provenance.",
+   "page": "docs/PATHS_TO_MONEY_PRODUCTS",
+   "reason": "readers",
+   "is": "По замыслу авторов, измеримый «отпечаток» состояния зрителя дополнил бы сведения о происхождении работы."
+  },
+  {
+   "lang": "ru",
+   "was": "- **Оффер:** Объективная оценка через измерение отпечатка состояния сознания; позиционируется как **дополнительный слой оценки** (не как disruption-нарратив) — «как provenance, но для состояния».",
+   "page": "docs/PATHS_TO_MONEY_PRODUCTS",
+   "reason": "readers",
+   "is": "Вместе с историей происхождения работы предполагалось показывать измеримый «отпечаток» состояния зрителя."
+  },
+  {
+   "lang": "ru",
+   "was": "- **Канал:** Давление снизу (художники → галереи → публичные кейсы) → private-introductions через кураторов и advisory boards → пилотная интеграция 5–10 работ в аукционном потоке.",
+   "page": "docs/PATHS_TO_MONEY_PRODUCTS",
+   "reason": "readers",
+   "is": "Начать с художников и галерей, опубликовать результаты, затем через кураторов и консультативные советы предложить аукционному дому провести пилот на 5–10 работах."
+  },
+  {
+   "lang": "ru",
+   "was": "**Таймлайн выкатки:**",
+   "page": "docs/PATHS_TO_MONEY_PRODUCTS",
+   "reason": "readers",
+   "is": "Этапы запуска SPR по плану 2 квартала 2026 года"
+  },
+  {
+   "lang": "ru",
+   "was": "**Порядок атаки клиентов:**",
+   "page": "docs/PATHS_TO_MONEY_PRODUCTS",
+   "reason": "readers",
+   "is": "В какой последовательности планируется обращаться к клиентам"
+  },
+  {
+   "lang": "ru",
+   "was": "**Как зайти в аукционный дом высшего эшелона за 4 шага:**",
+   "page": "docs/PATHS_TO_MONEY_PRODUCTS",
+   "reason": "readers",
+   "is": "Как предложить крупному аукционному дому пилотный проект за 4 шага"
+  },
+  {
+   "lang": "ru",
+   "was": "**Давление снизу** — художники используют SPR → галереи продают с SPR → накапливаются публичные кейсы.",
+   "page": "docs/PATHS_TO_MONEY_PRODUCTS",
+   "reason": "readers",
+   "is": "Провести пилот. Сопоставить продажи 5–10 работ с оценкой SPR и обычные продажи."
+  },
+  {
+   "lang": "ru",
+   "was": "**Публичные кейсы** — истории вида «работа выросла в цене после SPR» / «SPR объяснил ценность».",
+   "page": "docs/PATHS_TO_MONEY_PRODUCTS",
+   "reason": "readers",
+   "is": "Опубликовать результаты. Проверить, выросла ли цена работы после применения SPR и помогли ли данные объяснить её ценность."
+  },
+  {
+   "lang": "ru",
+   "was": "**Private-подход** — через кураторов, директоров по продажам, advisory boards.",
+   "page": "docs/PATHS_TO_MONEY_PRODUCTS",
+   "reason": "readers",
+   "is": "Обсудить предложение лично с кураторами, директорами по продажам и членами консультативных советов."
+  },
+  {
+   "lang": "ru",
+   "was": "**Пилот** — 5–10 работ с SPR-оценкой, в сравнении с обычными продажами.",
+   "page": "docs/PATHS_TO_MONEY_PRODUCTS",
+   "reason": "readers",
+   "is": "Провести пилот. Сопоставить продажи 5–10 работ с оценкой SPR и обычные продажи."
+  },
+  {
+   "lang": "ru",
+   "was": "Если +X% к цене → мы внутри.",
+   "page": "docs/PATHS_TO_MONEY_PRODUCTS",
+   "reason": "readers",
+   "is": "В пилоте предполагается проверить, вырастет ли цена продажи на X %."
+  },
+  {
+   "lang": "ru",
+   "was": "**Каждая единица контента — статья, интервью, видео, курс — несёт таргетированный баннер.",
+   "page": "docs/PATHS_TO_MONEY_PRODUCTS",
+   "reason": "readers",
+   "is": "В исходной модели для каждой статьи, интервью, видеозаписи и курса предусмотрен тематический баннер."
+  },
+  {
+   "lang": "ru",
+   "was": "Этот паттерн применяется единообразно ко всем контентным каналам ASRP: каждый канал превращается в воронку либо прямых продаж, либо комиссионного дохода.",
+   "page": "docs/PATHS_TO_MONEY_PRODUCTS",
+   "reason": "readers",
+   "is": "Баннеры в каналах ASRP могут вести к прямым продажам или к комиссионному вознаграждению за рекомендацию."
+  },
+  {
+   "lang": "ru",
+   "was": "Каналы: **ASRP.science, ASRP.media, YouTube, Arcanum12th, ASRP.art**.",
+   "page": "docs/PATHS_TO_MONEY_PRODUCTS",
+   "reason": "readers",
+   "is": "Для ASRP.science, ASRP.media, YouTube, Arcanum12th и ASRP.art предложен один принцип."
+  },
+  {
+   "lang": "ru",
+   "was": "**Позиционирование.** Кристаллы DAAT — **не** оптический или эстетический продукт, это фокусирующий элемент стека когнитивного усиления (кристалл + нейродыхание Inspira-X + нейроинтерфейс + AI ASRP.drift).",
+   "page": "docs/PATHS_TO_MONEY_PRODUCTS",
+   "reason": "readers",
+   "is": "Исследовательский замысел. В первоначальном плане авторы рассматривали кристалл DAAT в роли фокусирующего элемента системы когнитивного усиления, выходя за рамки оптического и эстетического применения (кристалл + нейродыхание Inspira-X + нейроинтерфейс + AI ASRP.drift)."
+  },
+  {
+   "lang": "ru",
+   "was": "- **Доказательство:** Все 5 компонентов работают или в активной разработке; научная основа — в научных статьях; зонтичная страница на asrp.tech.",
+   "page": "docs/PATHS_TO_MONEY_PRODUCTS",
+   "reason": "readers",
+   "is": "Все 5 компонентов работают или в активной разработке; научная основа — в научных статьях; обзор проекта на asrp.tech."
+  },
+  {
+   "lang": "en",
+   "was": "**Each direction has a concrete monetization funnel — not theory, but a documented route from research to revenue.**",
+   "page": "docs/PATHS_TO_MONEY_RESEARCH",
+   "reason": "readers",
+   "is": "Four potential contracts are described separately, with the evidence each prospective customer would need."
+  },
+  {
+   "lang": "en",
+   "was": "- **Channel:** LinkedIn + direct intros + scientific publications + public repositories timed to industry hype windows.",
+   "page": "docs/PATHS_TO_MONEY_RESEARCH",
+   "reason": "readers",
+   "is": "We share public research repositories and papers with specialists directly and through LinkedIn when they are discussing a related topic."
+  },
+  {
+   "lang": "en",
+   "was": "- **Channel — canonical ASRP engagement playbook (Cortical Labs template):** (1) internal capability built (Valeria trained on the protocol) → (2) reproduction attempts (initial failures; by the project's account the protocol was later repeated after extended training; the study repository documents no separate repeat run, and no effect is confirmed) → (3) raw data → analysis by team → (4) public GitHub repository published → (5) direct outreach to target (Cortical Labs) — **no response** initially → (6) wait for target's own hype-window (Cortical Labs' DishBrain neuron-silicon game announcement) → (7) **post repository as LinkedIn content during the hype peak** → (8) target engages → talks (no agreement, Q2 2026).",
+   "page": "docs/PATHS_TO_MONEY_RESEARCH",
+   "reason": "readers",
+   "is": "(1) internal capability built (Valeria trained on the protocol) → (2) reproduction attempts (initial failures; by the project's account the protocol was later repeated after extended training; the study repository documents no separate repeat run, and no effect is confirmed) → (3) raw data → analysis by team → (4) public GitHub repository published → (5) direct outreach to target (Cortical Labs) — no response initially → (6) a reason to follow up (Cortical Labs' DishBrain neuron-silicon game announcement) → (7) share the repository on LinkedIn during discussion of the game → (8) Cortical Labs responds → talks (no agreement, Q2 2026)."
+  },
+  {
+   "lang": "en",
+   "was": "- **Offer:** High-signal forecasts based on distributed human bio-sensors (Arcanum12th_BOT data stream is **non-optional** — GFS cannot function without the bot's dream/biosensor input) + open environmental data.",
+   "page": "docs/PATHS_TO_MONEY_RESEARCH",
+   "reason": "readers",
+   "is": "Produce high-signal forecasts based on distributed human bio-sensors (Arcanum12th_BOT data stream is non-optional — GFS cannot function without the bot's dream/biosensor input) + open environmental data."
+  },
+  {
+   "lang": "en",
+   "was": "Over large data the mechanism yields (a) accurate forecasts, (b) high-precision biological sensors, (c) system reliability — all described in the GFS patent application (not granted).",
+   "page": "docs/PATHS_TO_MONEY_RESEARCH",
+   "reason": "readers",
+   "is": "With enough data, the authors expect the mechanism to yield (a) accurate forecasts, (b) high-precision biological sensors, (c) system reliability — all described in the GFS patent application (not granted)."
+  },
+  {
+   "lang": "en",
+   "was": "- **Proof:** Historical forecast track with early flags on geopolitical events — **two non-trivial forecasts are currently on trajectory: (a) tactical-nuclear weapon employment risk, (b) extraterrestrial-contact signal**.",
+   "page": "docs/PATHS_TO_MONEY_RESEARCH",
+   "reason": "readers",
+   "is": "The team reported that two earlier forecasts concerning the risk of tactical nuclear weapon use and a signal of extraterrestrial contact were initially dismissed as fantasy."
+  },
+  {
+   "lang": "en",
+   "was": "Both were dismissed as fantasy when originally logged; current geopolitical context shows gradual convergence toward both (see Case Studies).",
+   "page": "docs/PATHS_TO_MONEY_RESEARCH",
+   "reason": "readers",
+   "is": "According to ASRP, both predictions were initially dismissed as implausible."
+  },
+  {
+   "lang": "ru",
+   "was": "**У каждого направления есть конкретная воронка монетизации — не теория, а задокументированный путь от исследования к выручке.**",
+   "page": "docs/PATHS_TO_MONEY_RESEARCH",
+   "reason": "readers",
+   "is": "У четырёх исследовательских направлений разные заказчики, условия заключения договора и требования к результату."
+  },
+  {
+   "lang": "ru",
+   "was": "- **Канал:** LinkedIn + прямые контакты + научные публикации + публичные репозитории, синхронизированные с хайп-окнами отрасли.",
+   "page": "docs/PATHS_TO_MONEY_RESEARCH",
+   "reason": "readers",
+   "is": "Мы открываем материалы исследований, публикуем статьи и обращаемся к специалистам напрямую и через LinkedIn, когда они обсуждают близкую тему."
+  },
+  {
+   "lang": "ru",
+   "was": "Этот же алгоритм применяется для каждого оборонного/биотех-трека — см. диаграмму воронки аутрича.",
+   "page": "docs/PATHS_TO_MONEY_RESEARCH",
+   "reason": "readers",
+   "is": "Так же мы обращаемся к специалистам в оборонной промышленности и биотехнологиях — см. диаграмму воронки аутрича."
+  },
+  {
+   "lang": "ru",
+   "was": "- **Оффер:** Высокосигнальные прогнозы на основе распределённых биосенсоров (поток данных из Arcanum12th_BOT **не является опциональным** — без бота GFS не работает) и открытых данных окружающей среды.",
+   "page": "docs/PATHS_TO_MONEY_RESEARCH",
+   "reason": "readers",
+   "is": "Получать прогнозы с высоким отношением сигнала к шуму на основе распределённых биосенсоров (поток данных из Arcanum12th_BOT не является опциональным — без бота GFS не работает) и открытых данных окружающей среды."
+  },
+  {
+   "lang": "ru",
+   "was": "На больших данных механизм даёт (а) точные прогнозы, (б) высокоточные биологические датчики, (в) надёжность системы — всё описано в патентной заявке GFS (патент не выдан).",
+   "page": "docs/PATHS_TO_MONEY_RESEARCH",
+   "reason": "readers",
+   "is": "По замыслу авторов, на больших объёмах данных механизм должен обеспечить (а) точные прогнозы, (б) высокоточные биологические датчики, (в) надёжность системы — всё описано в патентной заявке GFS (патент не выдан)."
+  },
+  {
+   "lang": "ru",
+   "was": "- **Доказательство:** Исторические прогнозы с ранними флагами по геополитическим событиям — **два нетривиальных прогноза сейчас на траектории исполнения: (a) риск применения тактического ядерного оружия, (b) сигнал контакта с внеземной цивилизацией**.",
+   "page": "docs/PATHS_TO_MONEY_RESEARCH",
+   "reason": "readers",
+   "is": "По сообщению команды, два ранее записанных прогноза о риске применения тактического ядерного оружия и о сигнале контакта с внеземной цивилизацией поначалу сочли фантастическими."
+  },
+  {
+   "lang": "ru",
+   "was": "Оба изначально расценивались как фантазия; текущий геополитический контекст показывает постепенную сходимость к обоим (см. раздел Кейсы).",
+   "page": "docs/PATHS_TO_MONEY_RESEARCH",
+   "reason": "readers",
+   "is": "По сообщению команды, оба прогноза поначалу сочли фантастическими."
+  },
+  {
+   "lang": "en",
+   "was": "Every page has a Russian twin (`*.ru.md`).",
+   "page": "docs/README",
+   "reason": "readers",
+   "is": "Each page has a Russian version (.ru.md), a section menu at the top and links to neighbouring pages at the bottom."
+  },
+  {
+   "lang": "ru",
+   "was": "У каждой страницы есть английская пара (`*.md`).",
+   "page": "docs/README",
+   "reason": "readers",
+   "is": "У каждой страницы есть английская версия (.md), меню раздела вверху и ссылки на соседние страницы внизу."
+  },
+  {
+   "lang": "en",
+   "was": "**What this page is.** The result of an agents-hierarchy sweep across every repository of the ecosystem (17 local clones measured on 2026-12-01, see Valuation → Repo map): analysis corps walked each repository and produced improvement recommendations — what to fix, what to build, and how each fix affects the valuation.",
+   "page": "docs/RECOMMENDATIONS",
+   "reason": "readers",
+   "is": "They examined 17 local clones as of 2026-12-01 for the repository-by-repository valuation."
+  },
+  {
+   "lang": "en",
+   "was": "Priorities: 🔴 high (blocks value), 🟡 medium (raises value), 🟢 low (hygiene).",
+   "page": "docs/RECOMMENDATIONS",
+   "reason": "readers",
+   "is": "🔴 High priority marks issues that prevent a project from realising its value. 🟡 Medium priority marks improvements that could raise the valuation. 🟢 Low priority covers routine repository maintenance."
+  },
+  {
+   "lang": "en",
+   "was": "The accepted direction is now an evidence-linked graph rather than the rejected flat poster:",
+   "page": "docs/RECOMMENDATIONS",
+   "reason": "readers",
+   "is": "The team chose an interactive graph for the Money Engine in place of a static poster."
+  },
+  {
+   "lang": "en",
+   "was": "Sweep produced by the ASRP agents hierarchy: per-repository analysis corps walked the local clones (sizes, git history, structure, content classes), the valuation corps priced each finding's impact, and the review corps approved the list.",
+   "page": "docs/RECOMMENDATIONS",
+   "reason": "readers",
+   "is": "Review of individual repositories and separate assessment of their contribution to the ecosystem."
+  },
+  {
+   "lang": "en",
+   "was": "The measurements behind every number live in docs/valuation/data/.",
+   "page": "docs/RECOMMENDATIONS",
+   "reason": "readers",
+   "is": "The measurement data index links to docs/valuation/data/manifest.json."
+  },
+  {
+   "lang": "ru",
+   "was": "**Что это за страница.** Результат рейда иерархии агентов по всем репозиториям экосистемы (17 локальных клонов измерены 2026-12-01, см.",
+   "page": "docs/RECOMMENDATIONS",
+   "reason": "readers",
+   "is": "Для оценки по репозиториям они изучили 17 локальных клонов по состоянию на 2026-12-01."
+  },
+  {
+   "lang": "ru",
+   "was": "Оценка → Карта репо): аналитические корпуса прошли каждый репозиторий и подготовили рекомендации — что чинить, что строить и как каждая правка влияет на оценку.",
+   "page": "docs/RECOMMENDATIONS",
+   "reason": "readers",
+   "is": "Ниже перечислены предложенные исправления и доработки, а также их возможное влияние на оценку стоимости."
+  },
+  {
+   "lang": "ru",
+   "was": "Приоритеты: 🔴 высокий (блокирует стоимость), 🟡 средний (повышает стоимость), 🟢 низкий (гигиена).",
+   "page": "docs/RECOMMENDATIONS",
+   "reason": "readers",
+   "is": "🔴 Высокий приоритет означает, что проблема мешает реализовать стоимость проекта. 🟡 Средний приоритет получили улучшения, способные повысить оценку. 🟢 Низкий приоритет означает обычное обслуживание репозитория."
+  },
+  {
+   "lang": "ru",
+   "was": "Принятое направление теперь является графом доказательств, а не отклонённым плоским постером:",
+   "page": "docs/RECOMMENDATIONS",
+   "reason": "readers",
+   "is": "Для «Генератора денег» команда выбрала интерактивную схему вместо статичного плаката."
+  },
+  {
+   "lang": "ru",
+   "was": "Рейд выполнен иерархией агентов ASRP: по-репозиторные аналитические корпуса прошли локальные клоны (размеры, git-история, структура, классы контента), оценочный корпус оценил влияние каждой находки, ревизионный корпус утвердил список.",
+   "page": "docs/RECOMMENDATIONS",
+   "reason": "readers",
+   "is": "Разбор репозиториев и оценка их вклада в экосистему описаны отдельно."
+  },
+  {
+   "lang": "ru",
+   "was": "Измерения за каждым числом живут в docs/valuation/data/.",
+   "page": "docs/RECOMMENDATIONS",
+   "reason": "readers",
+   "is": "Ссылка на перечень исходных измерений ведёт к docs/valuation/data/manifest.json."
+  },
+  {
+   "lang": "en",
+   "was": "**Outreach targets for the core hyperbolic-field modulation platform.",
+   "page": "docs/TARGET_MARKETS",
+   "reason": "readers",
+   "is": "These are outreach targets, not partners or clients.”"
+  },
+  {
+   "lang": "en",
+   "was": "Named companies are targets ASRP may approach: none is a partner, client or in talks unless a line says so, and no named company endorses ASRP** (commercial framing: *biological response modulation / kinetics* — acceleration / deceleration / tissue-healing tracks).",
+   "page": "docs/TARGET_MARKETS",
+   "reason": "readers",
+   "is": "Unless an entry says otherwise, the company is neither a partner nor a client and no talks are under way."
+  },
+  {
+   "lang": "en",
+   "was": "Positioning: **not** «direct muscle-mass boost» — framed as **improved protein absorption, accelerated recovery, optimized metabolism**.",
+   "page": "docs/TARGET_MARKETS",
+   "reason": "readers",
+   "is": "Could the proposed approach improve protein absorption, speed recovery and optimise metabolism?"
+  },
+  {
+   "lang": "en",
+   "was": "BFS stacks genetics + microbiome + biological-response modulation into an adaptive, personalized nutrition layer.",
+   "page": "docs/TARGET_MARKETS",
+   "reason": "readers",
+   "is": "The proposed Body Food System (BFS) would adapt dietary recommendations to each person using genetic data, microbiome composition and individual biological responses."
+  },
+  {
+   "lang": "ru",
+   "was": "**Цели аутрича по ядру платформы гиперболической полевой модуляции.",
+   "page": "docs/TARGET_MARKETS",
+   "reason": "readers",
+   "is": "Это цели аутрича, а не партнёры и не клиенты»."
+  },
+  {
+   "lang": "ru",
+   "was": "Названные компании — цели, к которым ASRP может обратиться: ни одна не является партнёром, клиентом или участником переговоров, если в строке не сказано иное, и ни одна названная компания не одобряет ASRP** (коммерческая рамка: *модуляция биологического отклика / кинетика* — треки ускорения / замедления / заживления тканей).",
+   "page": "docs/TARGET_MARKETS",
+   "reason": "readers",
+   "is": "Если в записи не указано иное, компания не является партнёром или клиентом ASRP и переговоров с ней нет."
+  },
+  {
+   "lang": "ru",
+   "was": "- 🇨🇿 **Чешский партнёр по пицца-мясу** — контакт есть (вход через существующие отношения)",
+   "page": "docs/TARGET_MARKETS",
+   "reason": "readers",
+   "is": "🇨🇿 Чешский партнёр по производству мясной начинки для пиццы — мы уже знакомы и можем обсудить новое направление сотрудничества."
+  },
+  {
+   "lang": "ru",
+   "was": "Позиционирование: **не** «прирост мышечной массы напрямую», а **улучшение усвоения белка, ускоренное восстановление, оптимизация метаболизма**.",
+   "page": "docs/TARGET_MARKETS",
+   "reason": "readers",
+   "is": "Можно ли улучшить усвоение белка, ускорить восстановление и оптимизировать обмен веществ?"
+  },
+  {
+   "lang": "ru",
+   "was": "BFS объединяет генетику + микробиом + модуляцию биологического отклика в адаптивный персональный слой питания.",
+   "page": "docs/TARGET_MARKETS",
+   "reason": "readers",
+   "is": "В проекте Body Food System (BFS) мы предлагаем учитывать генетические данные, состав микробиома и индивидуальный биологический отклик, чтобы адаптировать рекомендации по питанию к потребностям человека."
+  },
+  {
+   "lang": "en",
+   "was": "- When Cortical Labs announced their neuron-computing game and hype spiked, ASRP posted the plasma study as content on LinkedIn.",
+   "page": "docs/TRACK_RECORD",
+   "reason": "readers",
+   "is": "When Cortical Labs announced its neuron-based computing game, we shared our plasma study on LinkedIn."
+  },
+  {
+   "lang": "en",
+   "was": "Cortical Labs engaged; talks, no agreement (owner-reported; last update: Cortical Labs is reviewing the study).",
+   "page": "docs/TRACK_RECORD",
+   "reason": "readers",
+   "is": "According to the owner, Cortical Labs responded and was reviewing the study at the time of the last report."
+  },
+  {
+   "lang": "en",
+   "was": "- ASRP.media ran a banner ad for a neurointerface device embedded in related editorial content; a reader converted through the banner and completed a purchase;",
+   "page": "docs/TRACK_RECORD",
+   "reason": "readers",
+   "is": "In 2024, the owner reported that an ASRP.media reader followed a banner in a related article and bought a neurointerface device."
+  },
+  {
+   "lang": "en",
+   "was": "ASRP received the affiliate commission (owner-reported; amount and record not published).",
+   "page": "docs/TRACK_RECORD",
+   "reason": "readers",
+   "is": "The owner reported a commission. The payment amount and record are unpublished."
+  },
+  {
+   "lang": "ru",
+   "was": "- Когда Cortical Labs анонсировала свою нейрон-игру и вокруг неё поднялся хайп, ASRP разместила плазменное исследование как контент в LinkedIn.",
+   "page": "docs/TRACK_RECORD",
+   "reason": "readers",
+   "is": "Когда Cortical Labs анонсировала игру на основе нейронных вычислений, мы опубликовали в LinkedIn ссылку на исследование плазмы крови."
+  },
+  {
+   "lang": "ru",
+   "was": "Cortical Labs вышла на связь; переговоры, соглашения нет (со слов владельца; последний апдейт: Cortical Labs рассматривает исследование).",
+   "page": "docs/TRACK_RECORD",
+   "reason": "readers",
+   "is": "По словам владельца, Cortical Labs откликнулась и на момент последнего сообщения изучала материалы."
+  },
+  {
+   "lang": "ru",
+   "was": "- В ASRP.media размещён баннер на нейроинтерфейс внутри смежного редакционного контента; читатель перешёл по баннеру и завершил покупку;",
+   "page": "docs/TRACK_RECORD",
+   "reason": "readers",
+   "is": "В 2024 году владелец сообщил, что читатель ASRP.media перешёл по баннеру в статье на близкую тему и купил нейроинтерфейс."
+  },
+  {
+   "lang": "ru",
+   "was": "ASRP получила партнёрскую комиссию (со слов владельца; сумма и запись не опубликованы).",
+   "page": "docs/TRACK_RECORD",
+   "reason": "readers",
+   "is": "О получении комиссии сообщил владелец. Сумма и запись о выплате не опубликованы."
+  },
+  {
+   "lang": "en",
+   "was": "The ASRP ecosystem and its monetisation model are grounded in a **family of published works on ResearchGate** authored by the core ASRP team.",
+   "page": "whitepaper/README",
+   "reason": "readers",
+   "is": "We then list our works on ResearchGate, introduce the authors and explain how their ideas relate to ASRP projects."
+  },
+  {
+   "lang": "en",
+   "was": "Most canonical papers went through several journal rejections (typically 4–5, the project's account) before acceptance; all are published in journals except the Inspira-X article, **self-published under ASRP's own imprint (ASRP Science)**, and the **BCI / Neural-Interfaces Technical Report**, issued as a report (a journal article is in preparation).",
+   "page": "whitepaper/README",
+   "reason": "readers",
+   "is": "We published the Inspira-X article in our own journal, ASRP Science."
+  },
+  {
+   "lang": "en",
+   "was": "This file contains three flagship summaries followed by the complete publication list and a map between the papers' sections and the marketing README.",
+   "page": "whitepaper/README",
+   "reason": "readers",
+   "is": "We begin with three papers on the design of GMS and GFS, research funding and dreams."
+  },
+  {
+   "lang": "en",
+   "was": "Every canonical ASRP publication on ResearchGate, deduplicated across preprint / extended / journal-published versions — the **ResearchGate subset** (8 works).",
+   "page": "whitepaper/README",
+   "reason": "readers",
+   "is": "We count the preprint, extended version and journal article as one work."
+  },
+  {
+   "lang": "en",
+   "was": "The ASRP Research Hub lists **11 publications and reports** in total (10 with a DOI;",
+   "page": "whitepaper/README",
+   "reason": "readers",
+   "is": "The ASRP Research Hub lists 11 publications and reports in total."
+  },
+  {
+   "lang": "en",
+   "was": "Sorted by publication date (newest first).",
+   "page": "whitepaper/README",
+   "reason": "readers",
+   "is": "The newest works appear first."
+  },
+  {
+   "lang": "en",
+   "was": "All published **except the BCI / Neural-Interfaces Technical Report**, which is currently issued as a report (a journal article is in preparation); the Inspira-X article is self-published by ASRP Science (DOI 10.66082/asrp-2026-001).",
+   "page": "whitepaper/README",
+   "reason": "readers",
+   "is": "The BCI report and the self-published Inspira-X paper are described separately."
+  },
+  {
+   "lang": "en",
+   "was": "Canonical topic",
+   "page": "whitepaper/README",
+   "reason": "readers",
+   "is": "Work · Authors · Versions (RG) · Status"
+  },
+  {
+   "lang": "en",
+   "was": "Order and roles as in the October 2024 preprint.",
+   "page": "whitepaper/README",
+   "reason": "readers",
+   "is": "This table introduces the authors of the October 2024 GMS and GFS preprint and gives their roles at the time."
+  },
+  {
+   "lang": "en",
+   "was": "On the live website (asrp.tech/ru/team) the operational team listing differs; the difference is not resolved.",
+   "page": "whitepaper/README",
+   "reason": "readers",
+   "is": "The ASRP website lists a different operating team."
+  },
+  {
+   "lang": "en",
+   "was": "Listed with **Valeria Ovseannicova first and Denis Banchenko last** per CEO directive for all repo tables (2026-04-21).",
+   "page": "whitepaper/README",
+   "reason": "readers",
+   "is": "Under the CEO’s decision of 2026-04-21, tables in this repository list Valeria Ovseannicova first and Denis Banchenko last."
+  },
+  {
+   "lang": "en",
+   "was": "The original preprint credit order is preserved in the ResearchGate record.",
+   "page": "whitepaper/README",
+   "reason": "readers",
+   "is": "ResearchGate preserves the author order used in the preprint."
+  },
+  {
+   "lang": "en",
+   "was": "This section is deliberately kept **out of commercial-facing documents** (README, investor decks, pitches to galleries / auction houses / partners).",
+   "page": "whitepaper/README",
+   "reason": "readers",
+   "is": "We deliberately keep it separate from commercial materials, including the README and presentations for investors, galleries, auction houses and partners."
+  },
+  {
+   "lang": "en",
+   "was": "It belongs here because it is part of the scientific and philosophical arc of the whitepaper.",
+   "page": "whitepaper/README",
+   "reason": "readers",
+   "is": "The following thought experiment explores a philosophical question raised by the paper."
+  },
+  {
+   "lang": "en",
+   "was": "External literature that ASRP cites next to its hyperbolic-field and temporal-desynchronization hypotheses; its applicability to them is ASRP's own interpretation and is not verified.",
+   "page": "whitepaper/README",
+   "reason": "readers",
+   "is": "We discuss them alongside our hypotheses on hyperbolic fields and temporal desynchronisation."
+  },
+  {
+   "lang": "en",
+   "was": "These are **not** ASRP-authored — they are external literature relevant to the directions ASRP develops.",
+   "page": "whitepaper/README",
+   "reason": "readers",
+   "is": "Other researchers conducted both studies."
+  },
+  {
+   "lang": "ru",
+   "was": "Экосистема ASRP и её модель монетизации базируются на **семье публикаций на ResearchGate**, подготовленных ядром команды ASRP.",
+   "page": "whitepaper/README",
+   "reason": "readers",
+   "is": "В публикациях на ResearchGate основная команда ASRP описывает научную программу и модель её финансирования."
+  },
+  {
+   "lang": "ru",
+   "was": "Ниже — три флагманских саммари, затем полный список публикаций и карта соответствия разделов статей разделам маркетингового README.",
+   "page": "whitepaper/README",
+   "reason": "readers",
+   "is": "Начнём с трёх публикаций об устройстве GMS и GFS, финансировании исследований и сновидениях."
+  },
+  {
+   "lang": "ru",
+   "was": "Все канонические публикации ASRP на ResearchGate, дедуплицированные по версиям (препринт / расширенная / журнальная), — это **подмножество ResearchGate** (8 работ).",
+   "page": "whitepaper/README",
+   "reason": "readers",
+   "is": "Таблица охватывает 8 работ на ResearchGate."
+  },
+  {
+   "lang": "ru",
+   "was": "Всего Научный хаб ASRP перечисляет **11 публикаций и отчётов** (10 с DOI;",
+   "page": "whitepaper/README",
+   "reason": "readers",
+   "is": "В нём 11 публикаций и отчётов, у 10 есть DOI, в том числе у 3 с префиксом ASRP 10.66082."
+  },
+  {
+   "lang": "ru",
+   "was": "Отсортированы по дате (новые первые).",
+   "page": "whitepaper/README",
+   "reason": "readers",
+   "is": "Работы приведены от новых к более ранним."
+  },
+  {
+   "lang": "ru",
+   "was": "Все опубликованы, **кроме технического отчёта по BCI / нейроинтерфейсам** — сейчас выпущен как отчёт (журнальная статья готовится); статья по Inspira-X издана самим ASRP Science (DOI 10.66082/asrp-2026-001).",
+   "page": "whitepaper/README",
+   "reason": "readers",
+   "is": "Отдельно указан статус технического отчёта о BCI и статьи об Inspira-X в собственном журнале."
+  },
+  {
+   "lang": "ru",
+   "was": "Канонический topic",
+   "page": "whitepaper/README",
+   "reason": "readers",
+   "is": "Работа · Авторы · Версии · Статус"
+  },
+  {
+   "lang": "ru",
+   "was": "Порядок и роли — по препринту октября 2024.",
+   "page": "whitepaper/README",
+   "reason": "readers",
+   "is": "Их роли указаны по препринту."
+  },
+  {
+   "lang": "ru",
+   "was": "На живом сайте (asrp.tech/ru/team) операционная команда указана иначе; расхождение не разобрано.",
+   "page": "whitepaper/README",
+   "reason": "readers",
+   "is": "Состав команды на сайте ASRP отличается, причины расхождения мы не уточняли."
+  },
+  {
+   "lang": "ru",
+   "was": "Упорядочено **Валерия Овсянникова первая, Денис Банченко последний** по указанию CEO для всех таблиц репо (21.04.2026).",
+   "page": "whitepaper/README",
+   "reason": "readers",
+   "is": "По принятому 21.04.2026 решению генерального директора в таблицах этого репозитория первой указана Валерия Овсянникова, последним — Денис Банченко."
+  },
+  {
+   "lang": "ru",
+   "was": "Исходный порядок авторства в препринте сохранён в записи ResearchGate.",
+   "page": "whitepaper/README",
+   "reason": "readers",
+   "is": "Порядок авторов в самой работе приведён на ResearchGate."
+  },
+  {
+   "lang": "ru",
+   "was": "Эта секция намеренно вынесена **за пределы коммерческих документов** (README, инвестор-колода, питчи галереям / аукционам / партнёрам).",
+   "page": "whitepaper/README",
+   "reason": "readers",
+   "is": "Мы сознательно оставили его за пределами коммерческих материалов, включая README и презентации для инвесторов, галерей, аукционных домов и партнёров."
+  },
+  {
+   "lang": "ru",
+   "was": "Она здесь, потому что принадлежит научно-философской дуге статьи.",
+   "page": "whitepaper/README",
+   "reason": "readers",
+   "is": "Далее мы рассматриваем философский вопрос, возникший при обсуждении статьи."
+  },
+  {
+   "lang": "ru",
+   "was": "Внешняя литература, которую ASRP цитирует рядом со своими гипотезами о гиперболическом поле и темпоральной десинхронизации; её применимость к ним — собственная интерпретация ASRP, она не проверена.",
+   "page": "whitepaper/README",
+   "reason": "readers",
+   "is": "Мы рассматриваем их в связи с собственными гипотезами о гиперболическом поле и временной десинхронизации."
+  },
+  {
+   "lang": "ru",
+   "was": "**Не авторства ASRP** — внешняя литература, релевантная направлениям, которые ASRP развивает.",
+   "page": "whitepaper/README",
+   "reason": "readers",
+   "is": "Ниже приведены работы о материалах с гиперболической дисперсией и математической модели времени."
+  },
+  {
+   "lang": "en",
+   "was": "This page collects what the registers hold for this market: sourced figures with their status, key players, opposing views, recorded data gaps and, where written, implications for ASRP marked as judgement, not data.",
+   "is": "Each introduction links a market to a specific project, explains the register identifiers and dates the review of prior claims.",
+   "page": "docs/market/markets/agri_inputs",
+   "reason": "readers"
+  },
+  {
+   "lang": "en",
+   "was": "It is for readers who want the evidence on one market in one place; every figure carries its register id.",
+   "is": "Each introduction links a market to a specific project, explains the register identifiers and dates the review of prior claims.",
+   "page": "docs/market/markets/agri_inputs",
+   "reason": "readers"
+  },
+  {
+   "lang": "ru",
+   "was": "На этой странице собрано то, что реестры содержат по этому рынку: цифры из источников со статусом, ключевые игроки, противоположные точки зрения, зафиксированные пробелы в данных и, где они написаны, выводы для ASRP, помеченные как суждение, а не данные.",
+   "is": "Для каждого рынка указана его связь с проектом ASRP, объяснены коды реестра и дата анализа исходных утверждений.",
+   "page": "docs/market/markets/agri_inputs",
+   "reason": "readers"
+  },
+  {
+   "lang": "ru",
+   "was": "Страница для тех, кому нужны данные по одному рынку в одном месте; у каждой цифры есть идентификатор строки реестра.",
+   "is": "Для каждого рынка указана его связь с проектом ASRP, объяснены коды реестра и дата анализа исходных утверждений.",
+   "page": "docs/market/markets/agri_inputs",
+   "reason": "readers"
+  },
+  {
+   "lang": "ru",
+   "was": "Конкретные события, доказывающие, что экосистема не на бумаге.",
+   "page": "docs/TRACK_RECORD",
+   "reason": "readers",
+   "since": "284ece3",
+   "is": "Общую оценку заменили хронологией и описанием отдельных случаев с датами и источниками."
+  },
+  {
+   "lang": "en",
+   "was": "Concrete events that prove the ecosystem is not paper.",
+   "page": "docs/TRACK_RECORD",
+   "reason": "readers",
+   "since": "284ece3",
+   "is": "A timeline and individual cases with dates and sources replace the general assertion."
   }
  ]
 }

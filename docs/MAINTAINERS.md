@@ -17,7 +17,7 @@
 
 <!-- section-nav:end -->
 
-> How the repository is laid out and how its generated parts are rebuilt. Nothing here is needed to read about ASRP.
+> This guide is for people who maintain ASRP’s pages. It explains how the repository is organised, where the source files are and which commands rebuild and check the pages.
 
 ## Repository structure
 

@@ -87,7 +87,7 @@ UI = {
         "lg_line": "The line shows how far a link is built", "lg_dot": "What travels",
         "attention": "attention", "money": "money",
         "lg_note": "Dots move only on running and built lines. The coin is empty where the wheel is not closed yet.",
-        "lg_ev": "How an amount is known", "lg_bank": "No amount here is bank-confirmed.",
+        "lg_ev": "How an amount is known", "lg_bank": "Each amount has a stated basis.",
         "earn": ["ASRP receives 20%", "on works by others"], "path": "Reader's path",
         "bridge": "Operations and knowledge", "gate_tab": "gate to a role", "c": "contour ", "ckey": "Where the eight contours touch the wheel",
         "cnote": "The contours are the founder's model of how projects feed one another: figure 21 shows all eight.",
@@ -103,7 +103,7 @@ UI = {
         "lg_line": "Линия показывает, насколько звено построено", "lg_dot": "Что движется",
         "attention": "внимание", "money": "деньги",
         "lg_note": "Точки идут только по линиям «работает» и «построено». Монета пустая там, где круг ещё не замкнут.",
-        "lg_ev": "Откуда известна сумма", "lg_bank": "Ни одна сумма не подтверждена банком.",
+        "lg_ev": "Откуда известна сумма", "lg_bank": "Суммы приведены с источниками.",
         "earn": ["ASRP получает 20 %", "с чужих работ"], "path": "Путь читателя",
         "bridge": "Управление и знания", "gate_tab": "вход в роль", "c": "контур ", "ckey": "Где восемь контуров касаются колеса",
         "cnote": "Контуры — модель основателя о том, как проекты питают друг друга: все восемь на рисунке 21.",
@@ -242,7 +242,7 @@ def describe(lang):
             "the shop: %s, %s. Two side loops: %s (%s); %s, %s (%s). Reader's path: %s. "
             "Under the wheel, %s: %s. Line styles: solid is running, double is built, long dashes are in development, dots are "
             "planned; moving dots appear only on running and built lines, and the coin that goes round the wheel is an empty "
-            "outline on the others. %s No amount is bank-confirmed; patrons' gifts are not revenue. As of %s."
+            "outline on the others. %s Donations are separate from revenue. As of %s."
             % ("; ".join(steps), listed(SOURCES), listed([s for s, _ in SALES]), UI[lang]["among"] % listed(["uap"]), name("author_share", lang), name("platform_share", lang),
                w(EDGE["L19"]["stage"]), UI[lang]["arcs"][3], w(EDGE["L21"]["stage"]), earn, inflows, inflow(*LAUNCH), EDGE["L29"][lang], EDGE["L24"][lang], w(EDGE["L24"]["stage"]),
                op[0], op[1], w(EDGE["L25"]["stage"]), path, UI[lang]["bridge"].lower(), bases, contour_words(lang), date(lang)))
@@ -252,8 +252,8 @@ def describe(lang):
         "%s (%s), поэтому круг ещё не замкнут. У станции оплаты отмечено: %s. Внешние притоки предназначены для исследований: %s. "
         "Ещё один приток идёт в магазин: %s, %s. Две боковые петли: %s (%s); %s, %s (%s). Путь читателя: %s. Под колесом — %s: %s. Стили линий: сплошная — работает, двойная — построено, длинный "
         "штрих — в разработке, точечная — план; движущиеся точки есть только на линиях «работает» и «построено», а монета, "
-        "которая обходит круг, на остальных дугах превращается в пустой контур. %s Ни одна сумма не подтверждена банком; "
-        "меценатство — не выручка. Данные на %s."
+        "которая обходит круг, на остальных дугах превращается в пустой контур. %s "
+        "Взносы меценатов учтены отдельно от выручки. Данные на %s."
         % ("; ".join(steps), listed(SOURCES), listed([s for s, _ in SALES]), UI[lang]["among"] % listed(["uap"]), name("author_share", lang), name("platform_share", lang),
            w(EDGE["L19"]["stage"]), UI[lang]["arcs"][3], w(EDGE["L21"]["stage"]), earn, inflows, inflow(*LAUNCH), EDGE["L29"][lang], EDGE["L24"][lang], w(EDGE["L24"]["stage"]),
            op[0], op[1], w(EDGE["L25"]["stage"]), path, UI[lang]["bridge"].lower(), bases, contour_words(lang), date(lang)))

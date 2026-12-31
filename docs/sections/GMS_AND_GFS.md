@@ -12,7 +12,7 @@ If AI can reproduce a painter’s style, what gives the artist’s own experienc
 
 **On this page:** [The artist’s intention and the viewer’s experience](#the-artists-intention-and-the-viewers-experience) · [Mental capital and the Global Mental System](#mental-capital-and-the-global-mental-system) · [How to assess a person’s contribution](#how-to-assess-a-persons-contribution) · [Creators’ rights and research funding](#creators-rights-and-research-funding) · [Where next](#where-next)
 
-People can already record dreams in the diary. We have built [ASRP.art](../PRODUCT_ART.md) and the internal Kapusta balance system. We are developing the [GFS](../PRODUCT_GFS.md) forecasting system. The [GMS](../PRODUCT_GMS.md) network and [ASRP.exchange](../PRODUCT_EXCHANGE.md) are planned.
+Participants can already record dreams in the Arcanum12th school’s Telegram bot. We have built [ASRP.art](../PRODUCT_ART.md) and the internal Kapusta balance system. We are developing the [GFS](../PRODUCT_GFS.md) forecasting system. The [GMS](../PRODUCT_GMS.md) network and [ASRP.exchange](../PRODUCT_EXCHANGE.md) are planned.
 
 <a name="an-example-the-road-of-one-image"></a>
 
@@ -70,7 +70,7 @@ A contributor who reports an observation and an analyst who combines many report
 
 Our [2023 paper on the Banchenko Market](https://doi.org/10.55186/2413046X_2023_8_8_414) asked whether a research group could fund fundamental science by selling its own digital work. We explored NFTs issued by creators, using a market for lucid dreams as the example. The [GMS/GFS preprint](https://doi.org/10.31219/osf.io/yq5wt) of 7 October 2024 outlined the architecture of the exchange. The journal article followed in January 2025.
 
-**From buyer to creator.** In [figures 4 and 5](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/knowledge/files/gms-gfs-architectural-whitepaper/paper.txt#L1297-L1356) creators decide what to keep private and what to offer through [ASRP.exchange](../PRODUCT_EXCHANGE.md). Suppose a publisher needs an illustration for a book on perception. The exchange queries GMS for matching works. The rights holder could transfer all rights or license a single edition. This hypothetical example concerns a different work. We discuss The Watcher as a research example. The exchange is planned and has handled no transactions.
+**From buyer to creator.** In [figures 4 and 5](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/knowledge/files/gms-gfs-architectural-whitepaper/paper.txt#L1297-L1356) of the GMS and GFS paper, creators decide what to keep private and what to offer through [ASRP.exchange](../PRODUCT_EXCHANGE.md). Suppose a publisher needs an illustration for a book on perception. The exchange queries GMS for matching works. The rights holder could transfer all rights or license a single edition. This hypothetical example concerns a different work. We discuss The Watcher as a research example. The exchange is planned and has handled no transactions.
 
 Other categories on the [exchange website in Russian](https://asrp.tech/ru/projects/asrp.exchange) include accounts of insights and Tarot readings. We have yet to define what the author would offer in a Tarot reading. One possibility is an interpretation of symbols. Publication alone says nothing about predictive accuracy.
 
@@ -88,7 +88,7 @@ Other categories on the [exchange website in Russian](https://asrp.tech/ru/proje
 
 ## Where next
 
-You have seen how we approach the value of personal experience. Next: the related projects — art, instruments and the objects we make. **[Art, devices, objects →](ART_AND_GOODS.md)**
+How can personal experience inform a painting, a choreography or a garment design? **[Art, devices, objects →](ART_AND_GOODS.md)**
 
 <a href="ART_AND_GOODS.md"><picture><source media="(max-width: 600px)" srcset="../assets/sections/gate-art-mobile.en.svg"><img src="../assets/sections/gate-art.en.svg" width="100%" alt="Art, devices, objects"></picture></a>
 

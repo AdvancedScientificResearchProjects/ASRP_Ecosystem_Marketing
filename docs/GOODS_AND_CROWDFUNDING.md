@@ -21,15 +21,19 @@
 
 > Statuses and figures on this page are as of 29 December 2026. The [DAAT crystal](PRODUCT_DAAT_CRYSTAL.md) has a list price; reported orders, including the EUR 50 chocolate price, are owner-stated, not verified, and launch dates are plans.
 
-ASRP turns its research, courses and art into things a person can buy: a crystal, a breathing trainer, a deck of study cards, an electronics kit, a book. Some of these goods already exist, some are being made, some are still ideas. This page lists all of them, shows when they are planned to launch, and explains the route: a crowdfunding campaign first, ASRP's own shop after it.
+How can ASRP finance a first production run and find buyers? We plan to start with crowdfunding and then continue sales through our own shop.
+
+The catalogue covers products linked to our research, courses and art, from a crystal and a breathing trainer to study cards, an electronics kit and books. Some already exist, some are in development and others are still ideas. Each entry gives the stage of development and a target launch date where available.
 
 ## Where goods sit among the ways of earning
 
-In the [money wheel](MONEY_WHEEL.md), goods are one of the points of sale, next to school courses, paid reading, ASRP.art and support for authors. Research gives the idea for a product, courses and articles bring the reader to it, and the sale goes through the ecosystem payment: 80% to the seller, 20% to the platform. The rule is for the goods of outside authors and sellers: when ASRP itself is the seller, there is no one to share the revenue with. The plan is for the platform share to fund new research.
+The [ASRP sales model](MONEY_WHEEL.md) covers physical goods alongside courses, paid reading, art on ASRP.art and support for authors. Research can inspire a product, and a course or article can introduce it to a buyer. We plan to use ASRP’s shared checkout.
+
+For goods sold by outside creators or sellers, the seller’s share would be 80% and the platform’s 20%. ASRP would receive the full amount for its own products. We plan to use the platform’s share to fund further research.
 
 Three of the founder's eight contours run through goods: the [crystal](PRODUCT_LINES.md#contour-1-the-daat-crystal), the [journal and its products](PRODUCT_LINES.md#contour-2-from-the-journal-to-a-product-and-back), and [chocolate and goods for sleep](PRODUCT_LINES.md#contour-7-chocolate-and-goods-for-sleep).
 
-The shop and its goods are in development. Crowdfunding is planned: it brings money from outside the wheel to launch a product.
+The shop is still in development. We are preparing the first campaigns so buyers can help fund production before regular sales begin.
 
 ## Goods catalogue
 
@@ -133,7 +137,7 @@ In crowdfunding, people back a product before it goes into regular sale. For ASR
 
 The team has studied this route in detail. The research starts with Kickstarter and covers platform rules, how a strong campaign page is built, and which fields the campaign builder asks for. 15 campaign folders are prepared. As of mid-November 2026 no campaign had been submitted. The first launch, the [DAAT crystal](PRODUCT_DAAT_CRYSTAL.md), is planned for 12 January 2027.
 
-ASRP's own shop follows. A campaign launches the product, and the shop then keeps it on sale for readers and students who arrive later.
+After the campaign, we plan to keep the product available in our own shop so people who discover it later through an article or a course can still buy it.
 
 ## How a product page connects to payment
 
