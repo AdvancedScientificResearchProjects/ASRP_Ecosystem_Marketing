@@ -6,7 +6,7 @@
 
 ## 2026-12-31 — section and page headers
 
-- Updated the Technology and AI header and its navigation cards. Installed selected desktop and mobile artwork on 48 internal pages in both languages. Earlier explanatory illustrations remain in the text.
+- Updated the Technology and AI header and its navigation cards. Installed selected desktop and mobile artwork on 50 internal pages in both languages. Earlier explanatory illustrations remain in the text.
 
 ## 2026-12-30 — two pictures on the main page, dream studies, pages for FBHFS and the biophotonic system
 

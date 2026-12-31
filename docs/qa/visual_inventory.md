@@ -6,13 +6,13 @@ Generated: `deterministic build (tools/gate0_inventory.py); see git log for the 
 
 ## Summary
 
-- **svg:** 2551
-- **png:** 2554
+- **svg:** 2559
+- **png:** 2562
 - **xml_invalid:** 0
 - **png_twin_missing:** 0
 - **language_twin_missing:** 5
-- **animation_missing:** 2393
-- **review_required:** 2551
+- **animation_missing:** 2401
+- **review_required:** 2559
 
 ## Files
 
@@ -1079,6 +1079,10 @@ Generated: `deterministic build (tools/gate0_inventory.py); see git log for the 
 | `docs/assets/sections/header-market-markets-art-market-mobile.ru.svg` | PASS | `0 0 480 812` | 12 | 0 | 16.6 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-market-markets-art-market.en.svg` | PASS | `0 0 1200 560` | 12 | 0 | 16.7 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-market-markets-art-market.ru.svg` | PASS | `0 0 1200 560` | 12 | 0 | 16.7 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-market-markets-biomaterials-fashion-mobile.en.svg` | PASS | `0 0 480 812` | 9 | 0 | 16.6 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-market-markets-biomaterials-fashion-mobile.ru.svg` | PASS | `0 0 480 839` | 10 | 0 | 16.6 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-market-markets-biomaterials-fashion.en.svg` | PASS | `0 0 1200 560` | 9 | 0 | 16.7 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-market-markets-biomaterials-fashion.ru.svg` | PASS | `0 0 1200 560` | 9 | 0 | 16.7 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-market-markets-defense-rd-mobile.en.svg` | PASS | `0 0 480 812` | 8 | 0 | 16.6 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-market-markets-defense-rd-mobile.ru.svg` | PASS | `0 0 480 839` | 9 | 0 | 16.6 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-market-markets-defense-rd.en.svg` | PASS | `0 0 1200 560` | 8 | 0 | 16.7 | yes | no_svg_animation_tag |
@@ -1099,6 +1103,10 @@ Generated: `deterministic build (tools/gate0_inventory.py); see git log for the 
 | `docs/assets/sections/header-market-markets-personalized-nutrition-mobile.ru.svg` | PASS | `0 0 480 812` | 12 | 0 | 16.6 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-market-markets-personalized-nutrition.en.svg` | PASS | `0 0 1200 560` | 12 | 0 | 16.7 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-market-markets-personalized-nutrition.ru.svg` | PASS | `0 0 1200 560` | 12 | 0 | 16.7 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-market-markets-premium-chocolate-mobile.en.svg` | PASS | `0 0 480 812` | 11 | 0 | 16.6 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-market-markets-premium-chocolate-mobile.ru.svg` | PASS | `0 0 480 812` | 11 | 0 | 16.6 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-market-markets-premium-chocolate.en.svg` | PASS | `0 0 1200 560` | 11 | 0 | 16.7 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-market-markets-premium-chocolate.ru.svg` | PASS | `0 0 1200 560` | 11 | 0 | 16.7 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-market-markets-sleep-dream-economy-mobile.en.svg` | PASS | `0 0 480 812` | 8 | 0 | 16.6 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-market-markets-sleep-dream-economy-mobile.ru.svg` | PASS | `0 0 480 812` | 8 | 0 | 16.6 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-market-markets-sleep-dream-economy.en.svg` | PASS | `0 0 1200 560` | 8 | 0 | 16.7 | yes | no_svg_animation_tag |

@@ -120,6 +120,16 @@
    "header": "header-market-markets-sleep-dream-economy",
    "ru": "Источники по экономике сна используют разные границы рынка. В отдельных обзорах к товарам для сна добавляют характеристики окружающей среды.",
    "en": "Sources use different definitions of the sleep economy. Some include environmental conditions alongside sleep products."
+  },
+  "docs/market/markets/biomaterials_fashion": {
+   "header": "header-market-markets-biomaterials-fashion",
+   "ru": "Мицелий и слои материала показывают происхождение Mylo. В 2023 году Bolt Threads решила остановить коммерческую разработку этого материала.",
+   "en": "The mushroom and material layers illustrate the origin of Mylo. In 2023 Bolt Threads decided to halt commercial development of the material."
+  },
+  "docs/market/markets/premium_chocolate": {
+   "header": "header-market-markets-premium-chocolate",
+   "ru": "На графике 47 среднемесячных цен Всемирного банка за килограмм какао. В январе 2025 года цена достигла 10,75 доллара за килограмм.",
+   "en": "The chart uses 47 monthly cocoa prices from the World Bank. The January 2025 average reached $10.75 per kilogram."
   }
  }
 }
