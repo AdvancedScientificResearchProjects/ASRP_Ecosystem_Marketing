@@ -23,7 +23,7 @@
 
 **Can light from the eye tell us about brain rhythms?**
 
-Living tissue gives off an extremely faint light. It is far too weak to see, but sensitive detectors can count it, photon by photon. ASRP asks a simple question: does light from the area of the eye carry any trace of the brain's rhythms?
+Living tissue emits extremely faint light. We want to test whether the timing of photon emissions recorded around the eye correlates with rhythms in the brain’s electrical activity.
 
 ## The idea
 

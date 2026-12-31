@@ -49,7 +49,7 @@ The [2 December edition](https://github.com/AdvancedScientificResearchProjects/A
 
 | Team member | Role on 2 December |
 |---|---|
-| **Valeria Ovseannicova** | CBE, Co-Founder · Chief Biomedical Engineer |
+| **Valeria Ovseannicova** | CBE, Co-Founder · Chief Biomedical Engineer · Authorship and replication of research protocols for blood plasma, crops and yeast |
 | **Mykhailo Kapustin** | CTO, Co-Founder · Chief Technology Officer |
 | **Ivan Savelyev** | CSO · Chief Scientific Officer |
 | **Kyryl Zmiienko** | SAIE · Senior AI Engineer. Research analysis, repositories and AI pipelines |

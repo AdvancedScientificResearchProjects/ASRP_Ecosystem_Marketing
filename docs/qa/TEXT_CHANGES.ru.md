@@ -4,10 +4,6 @@
 
 Страницу создаёт `tools/founder_text.py` из `docs/data/text_changes.json`; вручную её не правят.
 
-## Вопросы к автору
-
-- Раздел «Зачем этот хаб нужен» на странице [Экосистема](../ECOSYSTEM.ru.md): русский и английский тексты следующего абзаца расходятся, так было и в исходнике. Оба оставлены как есть. Какой вариант верный?
-
 ## Общая фраза о предварительных результатах
 
 **Почему.** Общую фразу, добавленную 19–21 декабря, убрали. Сказанное об одном конкретном опыте (дрожжи, плазма, растения, статья 003, пилот Inspira-X) осталось на месте. Утверждения об обратном нигде нет.
@@ -104,8 +100,6 @@
 
 **Почему.** Утверждение проверили заново или оно изменилось, поэтому изменилась и строка о его подтверждении.
 
-<details><summary>Показать 33 строк</summary>
-
 **Русские страницы**
 
 | Было | Стало |
@@ -113,8 +107,6 @@
 | **НЕ ПРОВЕРЕНО** · Один аккаунт даёт доступ ко всем сервисам (медиа, журнал, школа, бот, маркетплейс) | ЗАЯВЛЕНО: один аккаунт, ASRP ID, работает в СМИ, журнале, школе, боте и на арт-площадке<br>*[ECOSYSTEM](../ECOSYSTEM.ru.md)* |
 | **НЕ ПРОВЕРЕНО** · Механизм рейтинга Kapusta (точность повышает статус, неточность снижает) описан в патентной заявке GFS | ЗАЯВЛЕНО: рейтинг — концепция проекта; текст заявки прочитан, в нём описана только награда за данные и подтверждённые совпадения<br>*[ECOSYSTEM](../ECOSYSTEM.ru.md)* |
 | Текст заявки GFS на этой странице отсутствует и не читался; репозиторий патентной заявки GFS приведён на странице «Исследования и IP» | ЗАЯВЛЕНО: рейтинг — концепция проекта; текст заявки прочитан, в нём описана только награда за данные и подтверждённые совпадения<br>*[ECOSYSTEM](../ECOSYSTEM.ru.md)* |
-| **НЕ ПРОВЕРЕНО** · Реклама ASRP.media (CPM / CPC) и партнёрка Amazon активны | Рекламодателей, ставок и дохода от баннеров в записях нет; статус потока теперь «в разработке»<br>*[FUNDING](../FUNDING.ru.md)* |
-| на странице нет; данных о выручке и размещениях в репозитории нет | Рекламодателей, ставок и дохода от баннеров в записях нет; статус потока теперь «в разработке»<br>*[FUNDING](../FUNDING.ru.md)* |
 | Данные графа: продажа нейроинтерфейса уже реализована · ✅ реализовано | об одной продаже нейроинтерфейса владелец сообщил в 2024 году, выплата не подтверждена · ⚠ со слов владельца, не проверено — Данные графа читают без страницы-рамки; статус не должен быть сильнее, чем на страницах: продажа известна со слов владельца, выплата не подтверждена<br>*graph/README* |
 | Данные графа: · ✅ реализовано (пилоты со слов основателя) | · 🟡 заказы, отгрузки не было (со слов владельца, не проверено) — На странице graph/​MONEY_​FLOW те же продажи стоят как заказы без отгрузки, со слов владельца; «реализовано» этому противоречит<br>*graph/README* |
 | Данные графа: "Реализованный партнёрский / комиссионный доход через | "Партнёрский / комиссионный доход со слов владельца (выплата не подтверждена) через — Данные графа читают без страницы-рамки; статус не должен быть сильнее, чем на страницах: продажа известна со слов владельца, выплата не подтверждена<br>*graph/README* |
@@ -132,8 +124,6 @@
 | **NOT VERIFIED** · One account gives access to every service (media, journal, school, bot, marketplace layer) | STATED: one account, ASRP ID, is used in the media, the journal, the school, the bot and the art marketplace<br>*[ECOSYSTEM](../ECOSYSTEM.ru.md)* |
 | **NOT VERIFIED** · The Kapusta rating mechanism (accuracy raises status, inaccuracy lowers it) is described in the GFS patent application | STATED: the rating is the project's concept; the application was read and describes only a reward for data and confirmed matches<br>*[ECOSYSTEM](../ECOSYSTEM.ru.md)* |
 | The GFS application text is not on this page and was not read; the GFS patent-application repository is linked on the Research and IP page | STATED: the rating is the project's concept; the application was read and describes only a reward for data and confirmed matches<br>*[ECOSYSTEM](../ECOSYSTEM.ru.md)* |
-| **NOT VERIFIED** · ASRP.media ads (CPM / CPC) and Amazon affiliate are active | No advertiser, ad rate or banner revenue is on record; the stream is now "in development"<br>*[FUNDING](../FUNDING.ru.md)* |
-| none on this page; no revenue or placement data in this repository | No advertiser, ad rate or banner revenue is on record; the stream is now "in development"<br>*[FUNDING](../FUNDING.ru.md)* |
 | Данные графа: neurointerface sale already realised · ✅ realised | one neurointerface sale reported by the owner in 2024, payout not verified · ⚠ owner-reported, not verified — Данные графа читают без страницы-рамки; статус не должен быть сильнее, чем на страницах: продажа известна со слов владельца, выплата не подтверждена<br>*graph/README* |
 | Данные графа: · ✅ realised (founder-disclosed pilots) | · 🟡 orders, nothing shipped (owner-reported, not verified) — На странице graph/​MONEY_​FLOW те же продажи стоят как заказы без отгрузки, со слов владельца; «реализовано» этому противоречит<br>*graph/README* |
 | Данные графа: C("pub-1", "pj-inspira", "validates") | C("pub-1", "pj-inspira", "describes") — Исследование кристалла закрыто без опубликованных результатов, статья описывает прибор; слово validates обещало подтверждение, которого нет<br>*graph/README* |
@@ -148,8 +138,6 @@
 | Данные графа: "Primary pathogenic factor in UAP-adjacent oncology = temporal desynchronization " | "Hypothesis of the April 2026 concept, no data and no clinical work: primary pathogenic factor in UAP-adjacent oncology = temporal desynchronization " — Лечебного действия никто не проверял; пометка о терапии у связи убрана, гипотеза названа гипотезой<br>*graph/README* |
 | Данные графа: of biological processes (NOT classical mutagenic damage); therapy = correction " | of biological processes (NOT classical mutagenic damage); the hypothesis proposes correction " — Лечебного действия никто не проверял; пометка о терапии у связи убрана, гипотеза названа гипотезой<br>*graph/README* |
 | Данные графа: description="Founder broadcast post (views:288 · forwards:2) — named DAAT Crystal individual wearers from Forbes list (names not disclosed)") | description="Founder broadcast post (views:288 · forwards:2) — named DAAT Crystal individual wearers from Forbes list (names not disclosed; not verified, the post is not linked)") — На странице TRACK_​RECORD то же утверждение помечено «не проверено»; в данных графа пометки не было<br>*graph/README* |
-
-</details>
 
 ## Страница оценки: фактические поправки
 
@@ -606,7 +594,6 @@
 
 | Было | Стало |
 |---|---|
-| Конкретные события, доказывающие, что экосистема не на бумаге. | Вводная фраза снята; сами события перечислены на странице без неё<br>*[TRACK RECORD](../TRACK_RECORD.ru.md)* |
 | 🧪 Этап 1 · 0–3 месяца · Фиксация эффекта | 🧪 Этап 1 · 0–3 месяца — Проверка эффекта<br>*[ROADMAP](../ROADMAP.ru.md)* |
 
 ## Порядок представления команды и научная работа Валерии Овсянниковой
@@ -817,3 +804,79 @@
 | Было | Стало |
 |---|---|
 | Commercial validation is owner-reported, not verified: 10 DAAT crystals ordered at the $3,500 list price (3 of 10 below full price) under contracts/​prepayments, shipment pending, and 60 bars of 19-channel irradiated chocolate × €50 reported sold — see Valuation → Stated product sales and how money is counted. | 3 of 10 below full price or on prepayment terms<br>*[AT A GLANCE](../AT_A_GLANCE.ru.md)* |
+
+## Сверка с исходной моделью и историей проектов
+
+**Почему.** Восстановили намерения и наблюдения команды по редакциям апреля и 2 декабря 2026 года (284ece3). Сведения о переговорах и продажах привязаны к дате сообщения. Для исследования семян отделили наблюдение пилота от количественного испытания.
+
+<details><summary>Показать 40 строк</summary>
+
+**Русские страницы**
+
+| Было | Стало |
+|---|---|
+| **НЕ ПРОВЕРЕНО** · Реклама ASRP.media (CPM / CPC) и партнёрка Amazon активны | Активно по данным ASRP за II квартал. Плата за размещение отделена от сообщения о партнёрской продаже.<br>*[FUNDING](../FUNDING.ru.md)* |
+| на странице нет; данных о выручке и размещениях в репозитории нет | Активно по данным ASRP за II квартал. Плата за размещение отделена от сообщения о партнёрской продаже.<br>*[FUNDING](../FUNDING.ru.md)* |
+| Ни одна из них не является наградой, сертификацией, контрактом или одобрением.** Это **доступ к порталу подачи заявок DARPA BAA (учётная запись для подачи предложений на оборонные R&D-конкурсы США; ни одно предложение ASRP не профинансировано)** и **регистрация в Tesla Business Program (программа для корпоративных клиентов, не аккредитация и не партнёрство)** — плюс патентные, авторско-правовые и рецензионные сигналы ниже. | Какие регистрации проверяет инвестор. Названы доступ к подаче и отслеживанию заявок DARPA BAA и регистрация в Tesla Business Program.<br>*[RESEARCH AND IP](../RESEARCH_AND_IP.ru.md)* |
+| DARPA-пункт даёт аутентифицированный доступ для подачи и трекинга предложений по BAA; это не merit-based награда и не должно подаваться как она. | Какие регистрации проверяет инвестор. Названы доступ к подаче и отслеживанию заявок DARPA BAA и регистрация в Tesla Business Program.<br>*[RESEARCH AND IP](../RESEARCH_AND_IP.ru.md)* |
+| - **НЕ ПРОВЕРЕНО** · B2B-лицензирование: переговоры с Cortical Labs без соглашения (плазма крови) | Во II квартале 2026 года ASRP сообщала об активных переговорах. По словам владельца, на тот момент соглашения не было.<br>*[FUNDING](../FUNDING.ru.md)* |
+| Внешние реакции на публикации ASRP и воронка аутрича за ними (публично никем не подтверждены). | Путь от публикации до переговоров. Открытое исследование UAP служит примером работы по обратному проектированию.<br>*[OUTREACH](../OUTREACH.ru.md)* |
+| **Одна и та же воронка работает на каждый контакт:** исследования по реверс-инжинирингу (заявлено, не подтверждено) → открытый научный репозиторий → препринт/​журнальная публикация → волна LinkedIn-контента в момент профильного хайпа цели → комментарий или прямой аутрич → входящий отклик → двусторонняя переписка → переговоры. | Путь от публикации до переговоров. Открытое исследование UAP служит примером работы по обратному проектированию.<br>*[OUTREACH](../OUTREACH.ru.md)* |
+| **5 этапов — от научного доказательства к фарме и оборонке.** Это планы, а не обязательства: компании, названные в этапах 2–5, — цели; ни одна не соглашалась на пилот, партнёрство или совместные исследования. | Пять этапов. Компании из плана — предполагаемые участники, сотрудничество требует согласования.<br>*[ROADMAP](../ROADMAP.ru.md)* |
+| - **ЗАЯВЛЕНО** · Модели сотрудничества с инвесторами без долей описаны (только информация) | ASRP открыта к сотрудничеству без передачи долей. Сохранена оговорка об отсутствии оферты.<br>*[FUNDING](../FUNDING.ru.md)* |
+| **Доказательство механизма (со слов владельца, не проверено):** В ASRP.media размещён баннер на нейроинтерфейс; читатель перешёл по ссылке и купил; | В 2024 году владелец сообщил о покупке нейроинтерфейса через баннер и комиссии ASRP. Условия регулярных выплат отдельно.<br>*[PATHS TO MONEY PRODUCTS](../PATHS_TO_MONEY_PRODUCTS.ru.md)* |
+| ASRP получила партнёрскую комиссию (сумма не опубликована). | В 2024 году владелец сообщил о покупке нейроинтерфейса через баннер и комиссии ASRP. Условия регулярных выплат отдельно.<br>*[PATHS TO MONEY PRODUCTS](../PATHS_TO_MONEY_PRODUCTS.ru.md)* |
+| Это рабочий пример кросс-промо: одна непроверенная продажа иллюстрирует механизм, но не доказывает его в масштабе. | В 2024 году владелец сообщил о покупке нейроинтерфейса через баннер и комиссии ASRP. Условия регулярных выплат отдельно.<br>*[PATHS TO MONEY PRODUCTS](../PATHS_TO_MONEY_PRODUCTS.ru.md)* |
+| - **Доказательство:** `Hyperbolic_​Field_​Agricultural_​Study` (испытание спланировано; пилотные фотоотчёты предварительны и эффекта не доказывают). | Добавлена ссылка на наблюдение пилота. Сохранено ограничение фотоотчётов.<br>*[PATHS TO MONEY RESEARCH](../PATHS_TO_MONEY_RESEARCH.ru.md)* |
+| - **Cortical Labs** (corticallabs.com) — контакт, переговоры, соглашения нет (со слов владельца; | Активные переговоры во II квартале 2026 года, на тот момент без соглашения.<br>*[TARGET MARKETS](../TARGET_MARKETS.ru.md)* |
+| Возможный вход через конкурсы DARPA BAA (у ASRP есть учётная запись на портале заявок; ни одна заявка не профинансирована) и смежный трек VA Gulf War Syndrome. | ASRP получила доступ к подаче заявок через портал DARPA BAA.<br>*[TARGET MARKETS](../TARGET_MARKETS.ru.md)* |
+| **Это рабочий пример** в основе паттерна кросс-промо: одна продажа со слов владельца, не проверена, поэтому механизм проиллюстрирован, но не доказан. | Случай из сообщения владельца за 2024 год показывает механизм перекрёстного продвижения.<br>*[TRACK RECORD](../TRACK_RECORD.ru.md)* |
+| Cortical Labs Q2 2026 — переговоры, соглашения нет | Активные переговоры во II квартале 2026 года, на тот момент без соглашения.<br>*graph/MONEY_FLOW* |
+| События, о которых сообщает проект. | Девять задокументированных случаев с оценкой источников по состоянию на 30 декабря 2026 года.<br>*[TRACK RECORD](../TRACK_RECORD.ru.md)* |
+| Большинство — со слов владельца и независимо не проверены; см. статус подтверждений ниже. | Девять задокументированных случаев с оценкой источников по состоянию на 30 декабря 2026 года.<br>*[TRACK RECORD](../TRACK_RECORD.ru.md)* |
+| - **ЗАЯВЛЕНО** · Агроисследование: испытание спланировано, количественных результатов нет; пилотные фотоотчёты предварительны | В пилоте команда описала различия на четвёртый день. Количественное испытание спланировано.<br>*[TRACK RECORD](../TRACK_RECORD.ru.md)* |
+
+**Английские страницы**
+
+| Было | Стало |
+|---|---|
+| **NOT VERIFIED** · ASRP.media ads (CPM / CPC) and Amazon affiliate are active | Active as reported by ASRP in Q2. Advertising fees are distinct from the reported referral sale.<br>*[FUNDING](../FUNDING.ru.md)* |
+| none on this page; no revenue or placement data in this repository | Active as reported by ASRP in Q2. Advertising fees are distinct from the reported referral sale.<br>*[FUNDING](../FUNDING.ru.md)* |
+| None is an award, certification, contract or endorsement.** They are **DARPA BAA proposal-portal access (an account to submit proposals to U.S. defense R&D solicitations; no ASRP proposal has been funded)** and a **Tesla Business Program registration (a business-customer programme, not an accreditation or partnership)** — plus patent-office, copyright and peer-review signals below. | Prospective partners can check DARPA BAA access to submit and track proposals and Tesla Business Program registration.<br>*[RESEARCH AND IP](../RESEARCH_AND_IP.ru.md)* |
+| The DARPA item grants authenticated access to submit and track Broad Agency Announcement proposals; it is not a merit-based award and should not be presented as one. | Prospective partners can check DARPA BAA access to submit and track proposals and Tesla Business Program registration.<br>*[RESEARCH AND IP](../RESEARCH_AND_IP.ru.md)* |
+| - **NOT VERIFIED** · B2B licensing: talks with Cortical Labs, no agreement (blood plasma) | In Q2 2026 ASRP reported active licensing talks. The owner reported no agreement at that point.<br>*[FUNDING](../FUNDING.ru.md)* |
+| External reactions to ASRP publications and the engagement funnel behind them (none confirmed publicly). | Publication, outreach and talks. The open UAP study illustrates the reverse-engineering work.<br>*[OUTREACH](../OUTREACH.ru.md)* |
+| **The same funnel drives every contact — reverse-engineering research (stated, not validated) → open scientific repository → preprint / journal publication → LinkedIn content wave timed to the target's own hype window → comment or direct outreach → inbound response → bilateral messaging → negotiation.** The three cases logged below (NSWC IHD, Cortical Labs, a Stanford University laboratory) are instances of this pipeline at different stages. | Publication, outreach and talks. The open UAP study illustrates the reverse-engineering work.<br>*[OUTREACH](../OUTREACH.ru.md)* |
+| **5 phases — from research proof-of-concept to pharma and defense-grade deployments.** Plans, not commitments: companies named in phases 2–5 are targets, and none has agreed to a pilot, partnership or joint research. | Five phases. Participation of the companies listed in the plan requires separate agreement.<br>*[ROADMAP](../ROADMAP.ru.md)* |
+| - **STATED** · Non-equity investor co-operation models are described (information only) | ASRP is open to non-equity collaboration. The information is not an offer.<br>*[FUNDING](../FUNDING.ru.md)* |
+| **Proof-of-mechanism (owner-reported, not verified):** ASRP.media ran a banner ad for a neurointerface device; a reader clicked through and completed a purchase; | In 2024 the owner reported a banner referral sale of a neural interface and commission for ASRP. Recurring income requires separate records.<br>*[PATHS TO MONEY PRODUCTS](../PATHS_TO_MONEY_PRODUCTS.ru.md)* |
+| ASRP received the affiliate commission (amount not published). | In 2024 the owner reported a banner referral sale of a neural interface and commission for ASRP. Recurring income requires separate records.<br>*[PATHS TO MONEY PRODUCTS](../PATHS_TO_MONEY_PRODUCTS.ru.md)* |
+| This is the worked example of the cross-promotion model: one unverified sale illustrates the mechanism; it does not prove it at scale. | In 2024 the owner reported a banner referral sale of a neural interface and commission for ASRP. Recurring income requires separate records.<br>*[PATHS TO MONEY PRODUCTS](../PATHS_TO_MONEY_PRODUCTS.ru.md)* |
+| - **Proof:** `Hyperbolic_​Field_​Agricultural_​Study` (trial designed; pilot photo reports are preliminary and do not prove an effect). | Added a link to the pilot observation while retaining the limits of photographic reports.<br>*[PATHS TO MONEY RESEARCH](../PATHS_TO_MONEY_RESEARCH.ru.md)* |
+| - **Cortical Labs** (corticallabs.com) — contact, talks, no agreement (owner-reported; | Active talks in Q2 2026, no agreement at that point.<br>*[TARGET MARKETS](../TARGET_MARKETS.ru.md)* |
+| Possible entry through DARPA BAA solicitations (ASRP has a proposal-portal account; no proposal funded), VA Gulf War Syndrome adjacency. | ASRP has access to submit through the DARPA BAA portal.<br>*[TARGET MARKETS](../TARGET_MARKETS.ru.md)* |
+| **This is the worked example** underpinning the Cross-Promotion Pattern: one owner-reported sale, not verified, so the mechanism is illustrated, not proven. | The owner’s 2024 account illustrates cross-promotion.<br>*[TRACK RECORD](../TRACK_RECORD.ru.md)* |
+| Cortical Labs Q2 2026 talks, no agreement | Active talks in Q2 2026, no agreement at that point.<br>*graph/MONEY_FLOW* |
+| Events reported by the project. | Nine documented cases and ASRP’s assessment of external confirmation as of 30 December 2026.<br>*[TRACK RECORD](../TRACK_RECORD.ru.md)* |
+| Most are owner-reported and not independently verified; see the evidence status below. | Nine documented cases and ASRP’s assessment of external confirmation as of 30 December 2026.<br>*[TRACK RECORD](../TRACK_RECORD.ru.md)* |
+| - **STATED** · Agricultural study: trial designed, no quantitative results; pilot photo reports are preliminary | The team reported a day-four observation in the pilot. A separate quantitative trial is planned.<br>*[TRACK RECORD](../TRACK_RECORD.ru.md)* |
+
+</details>
+
+## Устаревшее предупреждение о расхождениях переводов
+
+**Почему.** Общее предупреждение ссылалось на три отметки прежней вёрстки. В двух версиях абзаца о назначении хаба смысл совпадает. Формулировки «без длинной переписки» и «without a 10-thread chat» сохранены.
+
+**Русские страницы**
+
+| Было | Стало |
+|---|---|
+| - **НЕ ПРОВЕРЕНО** · Три фрагмента (каждый помечен ⚠️ на этой странице) помечены как расходящиеся в английском и русском исходниках | Снята ссылка на три устаревшие отметки на странице.<br>*[ECOSYSTEM](../ECOSYSTEM.ru.md)* |
+| Языковые версии различаются; см. отчёт по ссылке в пометках; расходящиеся формулировки не устранены | Снята ссылка на три устаревшие отметки на странице.<br>*[ECOSYSTEM](../ECOSYSTEM.ru.md)* |
+
+**Английские страницы**
+
+| Было | Стало |
+|---|---|
+| - **NOT VERIFIED** · Three passages (each marked ⚠️ on this page) are marked as differing between the English and Russian source texts | Removed the reference to three obsolete flags on this page.<br>*[ECOSYSTEM](../ECOSYSTEM.ru.md)* |
+| The two language versions differ; see the report linked in the page notes; the differing wording was not resolved | Removed the reference to three obsolete flags on this page.<br>*[ECOSYSTEM](../ECOSYSTEM.ru.md)* |

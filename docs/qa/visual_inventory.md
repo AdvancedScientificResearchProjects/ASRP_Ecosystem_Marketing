@@ -158,9 +158,9 @@ Generated: `deterministic build (tools/gate0_inventory.py); see git log for the 
 | `docs/assets/diagrams/20-line-contour-3-media-partners-mobile.ru.svg` | PASS | `0 0 480 2889` | 99 | 3 | 16.0 | yes | — |
 | `docs/assets/diagrams/20-line-contour-3-media-partners.en.svg` | PASS | `0 0 1200 1195` | 102 | 6 | 16.0 | yes | — |
 | `docs/assets/diagrams/20-line-contour-3-media-partners.ru.svg` | PASS | `0 0 1200 1233` | 106 | 6 | 16.0 | yes | — |
-| `docs/assets/diagrams/20-line-contour-4-dreams-mobile.en.svg` | PASS | `0 0 480 2375` | 87 | 0 | 16.0 | yes | no_svg_animation_tag |
+| `docs/assets/diagrams/20-line-contour-4-dreams-mobile.en.svg` | PASS | `0 0 480 2354` | 86 | 0 | 16.0 | yes | no_svg_animation_tag |
 | `docs/assets/diagrams/20-line-contour-4-dreams-mobile.ru.svg` | PASS | `0 0 480 2450` | 91 | 0 | 16.0 | yes | no_svg_animation_tag |
-| `docs/assets/diagrams/20-line-contour-4-dreams.en.svg` | PASS | `0 0 1200 1086` | 91 | 0 | 16.0 | yes | no_svg_animation_tag |
+| `docs/assets/diagrams/20-line-contour-4-dreams.en.svg` | PASS | `0 0 1200 1065` | 90 | 0 | 16.0 | yes | no_svg_animation_tag |
 | `docs/assets/diagrams/20-line-contour-4-dreams.ru.svg` | PASS | `0 0 1200 1135` | 94 | 0 | 16.0 | yes | no_svg_animation_tag |
 | `docs/assets/diagrams/20-line-contour-5-uap-mobile.en.svg` | PASS | `0 0 480 2023` | 78 | 1 | 16.0 | yes | — |
 | `docs/assets/diagrams/20-line-contour-5-uap-mobile.ru.svg` | PASS | `0 0 480 2107` | 82 | 1 | 16.0 | yes | — |
@@ -192,8 +192,8 @@ Generated: `deterministic build (tools/gate0_inventory.py); see git log for the 
 | `docs/assets/diagrams/20-line-expert.ru.svg` | PASS | `0 0 1200 1472` | 131 | 18 | 16.0 | yes | — |
 | `docs/assets/diagrams/20-line-frontier-mobile.en.svg` | PASS | `0 0 480 5021` | 160 | 3 | 16.0 | yes | — |
 | `docs/assets/diagrams/20-line-frontier-mobile.ru.svg` | PASS | `0 0 480 5210` | 169 | 3 | 16.0 | yes | — |
-| `docs/assets/diagrams/20-line-frontier.en.svg` | PASS | `0 0 1200 2283` | 182 | 17 | 16.0 | yes | — |
-| `docs/assets/diagrams/20-line-frontier.ru.svg` | PASS | `0 0 1200 2353` | 194 | 17 | 16.0 | yes | — |
+| `docs/assets/diagrams/20-line-frontier.en.svg` | PASS | `0 0 1200 2262` | 181 | 17 | 16.0 | yes | — |
+| `docs/assets/diagrams/20-line-frontier.ru.svg` | PASS | `0 0 1200 2374` | 195 | 17 | 16.0 | yes | — |
 | `docs/assets/diagrams/20-line-operator-mobile.en.svg` | PASS | `0 0 480 3595` | 126 | 10 | 16.0 | yes | — |
 | `docs/assets/diagrams/20-line-operator-mobile.ru.svg` | PASS | `0 0 480 3667` | 129 | 10 | 16.0 | yes | — |
 | `docs/assets/diagrams/20-line-operator.en.svg` | PASS | `0 0 1200 1797` | 142 | 17 | 16.0 | yes | — |

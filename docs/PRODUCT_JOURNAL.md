@@ -31,7 +31,7 @@
 
 The journal exists so that readers can open a work themselves and see where the measurements end and the authors' explanation begins. The three published papers show this in different ways.
 
-- **[001](https://doi.org/10.66082/asrp-2026-001). Breathing.** The breathing rate of 77 participants was measured before and after four weeks of sessions with [Inspira-X](PRODUCT_INSPIRA_X.md): 16.6 and 12.5 breaths per minute on average. There was no group doing the same exercises without the device, so the contribution of the device itself is unknown. According to the table the decrease is 24.7%, while the text below it says "by more than 25%". Readers can find such a mismatch themselves, because the table is open.
+- **[001](https://doi.org/10.66082/asrp-2026-001). Breathing.** The breathing rate of 77 participants was measured before and after four weeks of sessions with [Inspira-X](PRODUCT_INSPIRA_X.md): 16.6 and 12.5 breaths per minute on average. There was no group doing the same exercises without the device, so the contribution of the device itself is unknown. According to the table the decrease is 24.7%, while the text below it says "by more than 25%".
 - **[002](https://doi.org/10.66082/asrp-2026-002). Reincarnation.** This is a theoretical text, with no experiment in it. The paper itself marks its model as speculative, without direct experimental testing.
 - **[003](https://doi.org/10.66082/asrp-2026-003). The hyperbolic field.** A preliminary report in which the authors also described what did not match their expectations: a direct comparison did not confirm the predicted change in cell shape with one of the settings. More on the [hyperbolic field](PRODUCT_FBHFS.md) page. The source materials of the three series sit in open repositories: [blood plasma](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study), [yeast](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study), [crops](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study). They let the published comparisons be calculated again; the experiment with the emitter itself cannot be repeated yet, because its design is not disclosed.
 
@@ -83,7 +83,7 @@ Three articles are out. Their texts and sources are kept in a [public repository
 
 <img align="left" width="64" src="assets/sections/in-rings-media.svg" alt=""> **Reincarnation as an object of interdisciplinary research**<br>[10.66082/​asrp-2026-002](https://doi.org/10.66082/asrp-2026-002)<br>*Read with this in mind:* A theoretical essay; it reports no experiment<br clear="left">
 
-<img align="left" width="64" src="assets/sections/in-plasma-media.svg" alt=""> **Chrono-regulatory effects of the hyperbolic field**<br>[10.66082/​asrp-2026-003](https://doi.org/10.66082/asrp-2026-003)<br>*Read with this in mind:* Preliminary results, not independently replicated<br clear="left">
+<img align="left" width="64" src="assets/sections/in-plasma-media.svg" alt=""> **Chrono-regulatory effects of the hyperbolic field**<br>[10.66082/​asrp-2026-003](https://doi.org/10.66082/asrp-2026-003)<br>*Read with this in mind:* The report covers three experimental series. It does not describe independent replication.<br clear="left">
 
 ## How authors and staff work
 
@@ -122,10 +122,9 @@ The other publications are listed in [Research, patent applications and accredit
 <a name="how-to-say-it-outside"></a>
 ## What a publication in our journal means
 
-- ASRP.science is our own scientific journal, ASRP's own imprint. We never say "peer-reviewed": no external review is documented.
-- A DOI identifies a work. It does not certify the result.
-- We give a finding together with its limit: pilot, essay or preliminary.
-- If a fee for authors is introduced, we will name it openly and keep it apart from the editorial decision.
+ASRP publishes ASRP.science independently. A DOI identifies a paper for retrieval and citation. Readers can assess its conclusions using the methods, available data and independent replications. The journal’s public materials do not yet describe an external peer-review process.
+
+If we introduce an author fee, we will publish the amount and keep editorial decisions independent of payment.
 
 <!-- page-nav:start -->
 <!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->

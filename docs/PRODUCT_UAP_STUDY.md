@@ -25,7 +25,7 @@ UAP stands for unidentified anomalous phenomena. ASRP studies them in the open: 
 
 ## What question it asks
 
-**The question:** what can honestly be learned about a strange object if nobody is taken at their word? The study puts together three kinds of information: people's accounts, machine analysis of images, and archives. Then it looks at which claims stand up to checking.
+**The question:** what can we establish about an object of unknown origin by comparing independent sources? The study puts together three kinds of information: people's accounts, machine analysis of images, and archives. Then it looks at which claims stand up to checking.
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-uap-study-mobile.en.svg"><img src="assets/sections/open-product-uap-study.en.svg" width="100%" alt="Two viewpoints and lines of sight illustrate a comparison. The geometry is hypothetical."></picture>
 

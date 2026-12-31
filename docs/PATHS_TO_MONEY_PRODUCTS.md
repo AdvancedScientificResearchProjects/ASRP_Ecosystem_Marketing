@@ -69,7 +69,7 @@ Research-driven paths (UAP reverse engineering, blood plasma / hyperbolic biomed
 
 ## ASRP.drift → Neurointegrative Platform
 
-**Today (29 December 2026).** ASRP.drift is planned: [ASRP.drift](PRODUCT_DRIFT.md). The lines below are the Q2 2026 plan.
+**ASRP.drift (29 December 2026).** ASRP listed research prototypes in its Q2 plan. The [integrated platform](PRODUCT_DRIFT.md) itself is still planned. The original commercial model follows.
 
 > Sourced figures for this market: [Wellness economy, workplace wellness, neurofeedback](market/markets/wellness_corporate.md)
 
@@ -126,7 +126,7 @@ The path from a banner to a sale, and the path of the tag that has to prove wher
 
 This pattern applies consistently across **ASRP.science, ASRP.media, YouTube, Arcanum12th, ASRP.art** — every content channel becomes a funnel for either own-product sales or commission income.
 
-> **Proof-of-mechanism (owner-reported, not verified):** ASRP.media ran a banner ad for a neurointerface device; a reader clicked through and completed a purchase; ASRP received the affiliate commission (amount not published). This is the worked example of the cross-promotion model: one unverified sale illustrates the mechanism; it does not prove it at scale. *Note of 29 December 2026:* the sale was reported in 2024. Commission on other makers' goods is planned: no agreement is signed and no regular income is on record.
+> **An affiliate sale through ASRP.media.** In 2024 the owner reported that a reader followed a banner in an article, bought a neural interface and ASRP earned a commission. Denis calls this transaction the canonical example of cross-promotion and says the mechanism is already in place. We have not published the amount or payment record. Estimating recurring income requires subsequent sales data.
 
 ## ASRP.dance → Movement Neuroscience
 

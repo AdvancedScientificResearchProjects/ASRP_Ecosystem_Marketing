@@ -83,7 +83,7 @@ On 21 October 2020 the school published a [text](https://github.com/AdvancedScie
 
 ## How it will earn
 
-From the sale of the crystal, first through the campaign, then in the shop. Goods are delivered by DHL (owner-stated, not verified).
+The sales plan begins with crowdfunding and continues through ASRP’s own store. DHL is the intended carrier. The [first loop in the ASRP model](MONEY_ENGINE_TZ.md) also includes discounted training for buyers, a paid certification exam and a share of subsequent sales for certified assessors.
 
 ## What it takes and gives
 

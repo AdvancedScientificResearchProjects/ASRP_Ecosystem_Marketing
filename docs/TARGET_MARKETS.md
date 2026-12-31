@@ -90,7 +90,7 @@ Potential directions (each requires case-by-case IRB/regulatory design): scar-re
 
 Target tech companies for the <!-- claim:s-tm-cognitive-stack -->cognitive-enhancement stack (DAAT Crystal + Inspira-X + neurointerface)<!-- /claim:s-tm-cognitive-stack -->; none is a partner. The stack is a research concept, no cognitive effect is shown.
 
-- **Cortical Labs** ([corticallabs.com](https://corticallabs.com)) — contact, talks, no agreement (owner-reported; Blood Plasma Study → LinkedIn inbound)
+- **Cortical Labs** ([corticallabs.com](https://corticallabs.com)) — active talks in Q2 2026, with no agreement at that point (owner-reported; Blood Plasma Study → LinkedIn inbound)
 - **Koniku** ([koniku.com](https://www.koniku.com)) — biohybrid neural-silicon systems
 - **Neurable** ([neurable.com](https://neurable.com)) — consumer neurointerfaces
 - **Paradromics** ([paradromics.com](https://www.paradromics.com)) — high-bandwidth BCI
@@ -105,7 +105,7 @@ Tissue-healing **biological response (healing-kinetics track)** applied to bever
 
 > Sourced figures for these markets: [Defense R&D funding](market/markets/defense_rd.md) · [Wound care (military and civilian)](market/markets/wound_care.md)
 
-Target: accelerated wound healing for service personnel, leveraging the acceleration-kinetics response. Possible entry through DARPA BAA solicitations (ASRP has a proposal-portal account; no proposal funded), VA Gulf War Syndrome adjacency. A research target, not a demonstrated effect.
+Target: accelerated wound healing for service personnel, leveraging the acceleration-kinetics response. Possible entry through DARPA BAA solicitations (ASRP already has access to submit proposals through the portal; no proposal funded), VA Gulf War Syndrome adjacency. A research target, not a demonstrated effect.
 
 ### Sports nutrition — protein + recovery
 

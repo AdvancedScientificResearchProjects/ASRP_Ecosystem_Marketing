@@ -61,6 +61,8 @@ The media introduces ASRP to people who have never heard of it. A reader signs u
 
 ## How it earns
 
+Under the [ASRP.media model](PATHS_TO_MONEY_PRODUCTS.md), an advertiser pays per thousand impressions (CPM), per click (CPC), for a native article or for sponsoring a section. A referral commission has a different trigger — a retailer pays the publication for a purchase it referred.
+
 <sub>Mechanism · Stage · What is known about amounts</sub>
 
 <img align="left" width="64" src="assets/sections/in-heart-media.svg" alt=""> **Support pages: readers support an accredited author**<br><img src="assets/sections/stage-0.en.svg" height="24" align="absmiddle" alt="running"><br>*What is known about amounts:* Not recorded yet<br clear="left">
@@ -71,7 +73,7 @@ The media introduces ASRP to people who have never heard of it. A reader signs u
 
 <img align="left" width="64" src="assets/sections/in-kapusta-media.svg" alt=""> **Paying for media subscriptions with Kapusta, the internal user balance**<br><img src="assets/sections/stage-2.en.svg" height="24" align="absmiddle" alt="in development"><br>*What is known about amounts:* Not recorded yet; no token has been issued<br clear="left">
 
-Banners on articles already run. No advertiser, ad rate or banner revenue is recorded.
+Banners are live. In 2024 the owner reported [one sale of a neural interface and a referral commission](TRACK_RECORD.md). We have not published the amount of that commission or receipts for advertising placements.
 
 ## What is built today
 

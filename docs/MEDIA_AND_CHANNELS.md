@@ -41,7 +41,8 @@ A ladder of four steps and the reader's way from the media to a course. As of 29
 - Media translates for general audience.
 - YouTube gives depth + monetization.
 - Short-form brings scale.
-- Bot + school convert attention into revenue.<!-- /claim:med-ladder-concept -->
+- <!-- claim:med-ladder-concept -->
+  Bot + school convert attention into revenue.<!-- /claim:med-ladder-concept -->
 
 ## Media Strategy — Unified Content Factory
 
@@ -172,6 +173,7 @@ Platform restrictions force different handle forms for the same project — TikT
 
 ### Why LinkedIn gets special emphasis
 
+<!-- claim:med-linkedin-yield -->
 LinkedIn is the **highest-yield single channel**<!-- /claim:med-linkedin-yield --> in the ASRP stack for three reasons: (1) the audience self-identifies by role and organisation, making prime-contractor/academic/investor targeting straightforward; (2) every published case lands in front of decision-makers by default — <!-- claim:med-linkedin-contacts -->this is how the Cortical Labs, NSWC IHD and Stanford contacts all opened (contacts, not partnerships)<!-- /claim:med-linkedin-contacts --> (see [Outreach Dynamics](OUTREACH.md)); (3) the platform rewards expert long-form content, which matches ASRP's research-heavy material. ASRP maintains **two LinkedIn company pages** plus **per-project groups** (`ASRP.art`, `ASRP.science`, etc.) — each acts as an independent discovery surface for a different segment.
 
 ## Distribution Channels
@@ -205,6 +207,7 @@ LinkedIn is the **highest-yield single channel**<!-- /claim:med-linkedin-yield -
 
 ## Press Mentions
 
+<!-- claim:s-med-press-external -->
 **Selected topics featured in external media.**<!-- /claim:s-med-press-external --> Full list on [asrp.tech/ru/about](https://asrp.tech/ru/about) under «О нас говорят».
 
 <sub>Topic</sub>

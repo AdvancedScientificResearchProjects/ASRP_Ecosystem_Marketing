@@ -21,6 +21,7 @@
 
 ## Scientific whitepapers
 
+<!-- claim:s-rip-publications-family -->
 The ASRP business model and scientific foundation are documented across **a family of publications on ResearchGate**<!-- /claim:s-rip-publications-family --> — most went through several journal rejections (typically 4–5, the project's account) before acceptance. They are journal articles except the <!-- claim:s-rd-inspira-self-published,s-rip-inspira-self-published -->**Inspira-X article, self-published under ASRP's own imprint (ASRP Science)**<!-- /claim:s-rd-inspira-self-published,s-rip-inspira-self-published -->, and the **BCI / Neural-Interfaces Technical Report**, <!-- claim:rip-bci-report-future-article -->issued as a report (a journal article is in preparation)<!-- /claim:rip-bci-report-future-article -->. Three flagship works are summarised below; the ResearchGate list (8 canonical works, including multiple versions — the ResearchGate subset of the [ASRP Research Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/publications/README.md)<!-- claim:s-rip-publications-11-10-doi -->'s 11 publications and reports, 10 with a DOI<!-- /claim:s-rip-publications-11-10-doi -->) lives in [`whitepaper/README.md → Complete publication list`](../whitepaper/README.md#-complete-publication-list--полный-список-публикаций).
 
 **[GMS](PRODUCT_GMS.md) / GFS architectural whitepaper (October 2024 → January 2025):**
@@ -128,7 +129,8 @@ The [ASRP Research Hub](https://github.com/AdvancedScientificResearchProjects/AS
 <a name="research--patents-portfolio"></a>
 ## Research and patent applications
 
-**Seven patent applications in six families: six national applications with Kazpatent (Republic of Kazakhstan)<!-- /claim:s-rip-seven-applications --> and one PCT application<!-- /claim:s-rd-seven-applications --> <!-- claim:s-rip-pct-withdrawn -->(PCT/KZ2026/000010, deemed withdrawn on 12 May 2026)<!-- /claim:s-rip-pct-withdrawn -->; <!-- claim:s-rip-none-granted -->none has been granted.<!-- /claim:s-rip-none-granted -->** <!-- claim:s-rd-filed-by-individuals -->The applicants are the individual inventors; <!-- claim:s-rip-filed-by-individuals -->no assignment to an ASRP company is documented<!-- /claim:s-rip-filed-by-individuals -->, and «ТОО ПНИР» is the address for patent correspondence.<!-- /claim:s-rd-filed-by-individuals --> Application numbers and statuses follow the [ASRP Research Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/patents/README.md). The card of every application is kept in the [ASRP Patents Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub): all our links to patent material lead there.
+<!-- claim:s-rip-seven-applications -->
+**Seven patent applications in six families: six national applications with Kazpatent (Republic of Kazakhstan)<!-- /claim:s-rip-seven-applications --><!-- claim:s-rd-seven-applications --> and one PCT application<!-- /claim:s-rd-seven-applications --> <!-- claim:s-rip-pct-withdrawn -->(PCT/KZ2026/000010, deemed withdrawn on 12 May 2026)<!-- /claim:s-rip-pct-withdrawn -->; <!-- claim:s-rip-none-granted -->none has been granted.<!-- /claim:s-rip-none-granted -->** <!-- claim:s-rd-filed-by-individuals -->The applicants are the individual inventors; <!-- claim:s-rip-filed-by-individuals -->no assignment to an ASRP company is documented<!-- /claim:s-rip-filed-by-individuals -->, and «ТОО ПНИР» is the address for patent correspondence.<!-- /claim:s-rd-filed-by-individuals --> Application numbers and statuses follow the [ASRP Research Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/patents/README.md). The card of every application is kept in the [ASRP Patents Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub): all our links to patent material lead there.
 
 <sub># · Patent application · App № · Status</sub>
 
@@ -148,13 +150,14 @@ The [ASRP Research Hub](https://github.com/AdvancedScientificResearchProjects/AS
 
 > ⚠️ The English and Russian versions of this passage differ in the source.
 
+<!-- claim:rip-inventors-individuals -->
 **Inventors on the patent applications:** Ovseannicova V.A. (MD), Kapustin M.M. (DE), Banchenko D.Y. (KZ).<!-- /claim:rip-inventors-individuals -->
 
 ## Accreditations & Credentials
 
 Before discussing a joint project, a prospective partner can check what we have published, which applications we have filed and which programmes we can access. The entries below explain what each record establishes.
 
-**External registrations and accounts we hold. None is an award, certification, contract or endorsement.** They are **DARPA BAA proposal-portal access (an account to submit proposals to U.S. defense R&D solicitations; no ASRP proposal has been funded)** and a **Tesla Business Program registration (a business-customer programme, not an accreditation or partnership)** — plus patent-office, copyright and peer-review signals below. The DARPA item grants authenticated access to submit and track Broad Agency Announcement proposals; it is not a merit-based award and should not be presented as one.
+**External registrations and accounts we hold. None is an award, certification, contract or endorsement.** They are **DARPA BAA proposal-portal access (an account to submit proposals to U.S. defense R&D solicitations; no ASRP proposal has been funded)** and a **Tesla Business Program registration (a business-customer programme, not an accreditation or partnership)**. Patent-office, copyright and peer-review records follow. The DARPA account grants authenticated access to submit and track Broad Agency Announcement proposals.
 
 <sub>Authority · Date · Program · Reference</sub>
 

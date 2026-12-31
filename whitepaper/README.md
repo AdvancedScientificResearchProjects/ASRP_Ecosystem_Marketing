@@ -19,6 +19,7 @@
 
 > Statuses and figures on this page are as of 2026-Q2 unless a date is given. They are our own data; they have not been independently re-verified.
 
+<!-- claim:wp-family-published-works -->
 The ASRP ecosystem and its monetisation model are grounded in a **family of published works on ResearchGate** authored by the core ASRP team.<!-- /claim:wp-family-published-works --> <!-- claim:wp-rejections-4-5 -->Most canonical papers went through several journal rejections (typically 4–5, the project's account) before acceptance<!-- /claim:wp-rejections-4-5 -->; all are published in journals <!-- claim:s-wp-inspira-self-published -->except the Inspira-X article, **self-published under ASRP's own imprint (ASRP Science)**<!-- /claim:s-wp-inspira-self-published -->, and the **BCI / Neural-Interfaces Technical Report**, issued as a report (a journal article is in preparation). This file contains three flagship summaries followed by the complete publication list and a map between the papers' sections and the marketing README.
 
 > 💛 **Support the research:** **<https://asrp.tech/en/patrons>** · **<https://asrp.tech/ru/patrons>** · 7 patron tiers fund the next paper batch.
@@ -27,11 +28,14 @@ The ASRP ecosystem and its monetisation model are grounded in a **family of publ
 
 > Banchenko D., Kapustin M., Bilovodenko V., Ovseannicova V., Savelev I., Sepehri A., Grivtsova I. <!-- claim:s-wp-gmsgfs-title -->**Technological transformations, formation of GMS (Global Mental System) and GFS (Global Forecasting System) — "right-brain technologies" based on biological entities with consciousness, artificial intelligence, quantum computing, and blockchain: "Banchenko-Market" (Global Market of Lucid Dreams and Other Transcendental States of Consciousness).**<!-- /claim:s-wp-gmsgfs-title -->
 
+<!-- claim:wp-gmsgfs-preprint-dates -->
 - **Preprint (October 2024):** https://www.researchgate.net/publication/384668260<!-- /claim:wp-gmsgfs-preprint-dates -->
 - **Extended preprint:** https://www.researchgate.net/publication/384706504
-- **Published article:** https://www.researchgate.net/publication/388438082 · *Journal of Investment Banking and Finance*, January 2025<!-- /claim:s-wp-gmsgfs-published -->
+- <!-- claim:s-wp-gmsgfs-published -->
+  **Published article:** https://www.researchgate.net/publication/388438082 · *Journal of Investment Banking and Finance*, January 2025<!-- /claim:s-wp-gmsgfs-published -->
 - **DOI:** [10.33140/JIBF.03.01.03](https://doi.org/10.33140/JIBF.03.01.03) (journal article) · OSF registration: [10.17605/OSF.IO/P9KHU](https://doi.org/10.17605/OSF.IO/P9KHU)
-- **Submission history:** submitted to Stanford- and Oxford-affiliated journals before being accepted by *Journal of Investment Banking and Finance*.<!-- /claim:wp-stanford-oxford-gmsgfs -->
+- <!-- claim:wp-stanford-oxford-gmsgfs -->
+  **Submission history:** submitted to Stanford- and Oxford-affiliated journals before being accepted by *Journal of Investment Banking and Finance*.<!-- /claim:wp-stanford-oxford-gmsgfs -->
 - **License:** published article — CC BY (Creative Commons Attribution License, version not stated by the publisher).
 
 ## Banchenko-Market economic whitepaper — August 2023 (Moscow Economic Journal, DOI 10.55186/2413046X_2023_8_8_414)
@@ -47,11 +51,13 @@ The ASRP ecosystem and its monetisation model are grounded in a **family of publ
 
 > Banchenko D., Kapustin M., Burilova T., Shishkin L. (list used here; the published article prints: Banchenko D., Kapustin M., Bukach I., Budanova A., Burilova T., Mutsalkhanova-Yushchenko O., Blohin I., Shishkin L.) <!-- claim:s-wp-dreamsync-paper -->**Application of the "Banchenko Dream Synchronization Mnemonics Method" for Joint Synchronization of Dream Elements (including Lucid Dreams) within the "Blokhin Dream Network Concept" and Analysis of Results based on the "Kapustin Dream Match Search AI Model".**<!-- /claim:s-wp-dreamsync-paper -->
 
+<!-- claim:wp-dream-sync-facts -->
 - **Preprint (January 2024):** https://www.researchgate.net/publication/377492383<!-- /claim:wp-dream-sync-facts -->
 - **Published article:** https://www.researchgate.net/publication/378492219
 - **License:** CC BY.
 - **Relation to Oct 2024 paper:** This paper introduces the foundational dream-synchronization methodology that the October 2024 whitepaper later formalises inside the GMS/GFS architecture.
 
+<!-- claim:wp-pdfs-not-committed -->
 The PDFs are not committed to this repository<!-- /claim:wp-pdfs-not-committed --> (hosted on ResearchGate / OSF under the licences given for each paper). Follow the links above to download the full text of each paper.
 
 <a name="-complete-publication-list--полный-список-публикаций"></a>
@@ -111,6 +117,7 @@ Modern research in the field of transmission and fixation of consciousness state
 
 The article also discusses the theoretical aspects of the quantum nature of consciousness, implying the use of quantum processes in the brain to explain cognitive states. The connection of these processes with quantum principles such as **superposition** and **entanglement** provides an opportunity for the application of quantum technologies in transmitting data about the state of consciousness. <!-- claim:s-wp-abstract-qrl -->Within the study, quantum-resistant cryptographic systems are proposed, such as **Quantum Resistant Ledger (QRL)**, which ensure data transmission security and protection against hacking by quantum computers.<!-- /claim:s-wp-abstract-qrl -->
 
+<!-- claim:wp-neurointerface-not-bci -->
 The authors deliberately use **neurointerface** rather than *brain-computer interface (BCI)*, because the research focus is on transfer between biologically conditioned subjects, not on brain-computer interaction.<!-- /claim:wp-neurointerface-not-bci -->
 
 In conclusion, ethical and philosophical aspects of transmitting consciousness states are discussed, as well as the prospects for further research in the integration of technologies and cognitive processes.
@@ -159,6 +166,7 @@ Related publications:
 
 ### Inter-species art-as-currency framing
 
+<!-- claim:wp-civilizational-vision -->
 The ASRP authors propose a long-horizon reframe of **SPR-certified artworks** as a proto-unit of exchange for a hypothetical inter-species / inter-civilisational trade system:<!-- /claim:wp-civilizational-vision -->
 
 - Earth does not produce material goods that advanced civilisations would require, and conventional currency is unlikely to be meaningful to them.
@@ -182,6 +190,7 @@ The framing closes on four ecosystem components already present in the README:
 
 ### Commercial-translation rule
 
+<!-- claim:wp-commercial-translation-rule -->
 When speaking to galleries, auction houses, collectors, or investors, **this civilisational framing is replaced by practical language**: "measurable asset", "additional valuation layer", "provenance-plus-state".<!-- /claim:wp-commercial-translation-rule --> The goal is to first capture the terrestrial art market, then — if and when contact-related events materialise — to have the infrastructure ready.
 
 <a name="-external-scientific-references--внешние-научные-ссылки"></a>

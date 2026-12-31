@@ -27,13 +27,13 @@
 
 *Three records of responses to ASRP material. The open ends indicate that no agreements were signed.*
 
-External reactions to ASRP publications and the engagement funnel behind them (none confirmed publicly).
+External reactions to ASRP publications and the engagement funnel behind them are reported by the team. The 30 December review classified these contacts as “none confirmed publicly”.
 
 **External reactions to ASRP publications — profile-relevant actors who engaged with our repos. Log of observable public signals, updated as new events occur.**
 
 ### Engagement strategy
 
-**The same funnel drives every contact — reverse-engineering research (stated, not validated) → open scientific repository → preprint / journal publication → LinkedIn content wave timed to the target's own hype window → comment or direct outreach → inbound response → bilateral messaging → negotiation.** The three cases logged below (NSWC IHD, Cortical Labs, a Stanford University laboratory) are instances of this pipeline at different stages. <!-- claim:rd-contacts-not-confirmed -->Each is a contact only: none is a partnership, agreement, endorsement or negotiation confirmed by the other side.<!-- /claim:rd-contacts-not-confirmed --> Private individuals are not named on this page.
+**The same funnel drives every contact — reverse-engineering expertise illustrated by the [open UAP study](PRODUCT_UAP_STUDY.md) → open scientific repository → preprint / journal publication → LinkedIn content wave timed to the target's own hype window → comment or direct outreach → inbound response → bilateral messaging → negotiation.** The three cases logged below (NSWC IHD, Cortical Labs, a Stanford University laboratory) are instances of this pipeline at different stages. <!-- claim:rd-contacts-not-confirmed -->Each is a contact only: none is a partnership, agreement, endorsement or negotiation confirmed by the other side.<!-- /claim:rd-contacts-not-confirmed --> Private individuals are not named on this page.
 
 <picture><source media="(max-width: 600px)" srcset="assets/diagrams/16-engagement-funnel-mobile.en.svg"><img src="assets/diagrams/16-engagement-funnel.en.svg" width="100%" alt="ASRP engagement strategy — open research → LinkedIn → negotiation"></picture>
 
@@ -75,7 +75,7 @@ Eight-step funnel in two rows; status per step. 1 Reverse engineering (research 
 - *Messages:* private correspondence, not quoted here.
 - *Follow-up:* same-day scientific-position letter sent to the lab office outlining ASRP's hypothesis (temporal desynchronization as primary pathogenic factor in UAP-adjacent oncology), NCI submission backstory, and current experimental status (prototypes, documented data, publication deliberately delayed for IP reasons).
 - *Artefact sent:* Photo of three plasma-fibrin test tubes illustrating temporal regimes: `T₀` (control) · `T₊` (hypothesised accelerated kinetics, Δt > 0) · `T₋` (hypothesised decelerated kinetics, Δt < 0); hypothesised relation `T₊ ≫ T₀ ≫ T₋`. <!-- claim:s-out-effects-reproducible -->The tubes illustrate a hypothesis: the best computer-vision result is suggestive but inconclusive, and the effect is neither proven nor independently reproduced.<!-- /claim:s-out-effects-reproducible --> This notation maps 1:1 onto ASRP's internal Channel-19 (acceleration) and Channel-21 (deceleration) taxonomy.
-- *Status:* <!-- claim:s-out-stanford-no-response -->no response recorded as of 2026-Q2<!-- /claim:s-out-stanford-no-response -->. Contact only: no collaboration, review or endorsement by Stanford University or the lab.
+- *Status:* the team was awaiting a reply from the office. The log shows <!-- claim:s-out-stanford-no-response -->no response recorded as of 2026-Q2<!-- /claim:s-out-stanford-no-response -->. Contact only: no collaboration, review or endorsement by Stanford University or the lab.
 
 ### 4. Investor outreach log — pending source list
 

@@ -21,6 +21,7 @@
 
 ## Научные статьи
 
+<!-- claim:s-rip-publications-family -->
 Бизнес-модель и научная основа ASRP задокументированы **семьёй публикаций на ResearchGate**<!-- /claim:s-rip-publications-family --> — большинство до принятия прошли несколько отказов журналов (обычно 4–5, по нашему опыту). Это журнальные статьи, кроме <!-- claim:s-rd-inspira-self-published,s-rip-inspira-self-published -->**статьи об Inspira-X, опубликованной под собственным импринтом ASRP (ASRP Science)**<!-- /claim:s-rd-inspira-self-published,s-rip-inspira-self-published -->, и **технического отчёта по BCI / нейроинтерфейсам**, <!-- claim:rip-bci-report-future-article -->выпущенного как отчёт (журнальная статья готовится)<!-- /claim:rip-bci-report-future-article -->. Три флагманских работы — ниже; список ResearchGate (8 канонических работ с учётом разных версий — подмножество ResearchGate <!-- claim:s-rip-publications-11-10-doi -->из 11 публикаций и отчётов [Научного хаба ASRP](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/publications/README.ru.md), 10 с DOI<!-- /claim:s-rip-publications-11-10-doi -->) — в [`whitepaper/README.ru.md → Полный список публикаций`](../whitepaper/README.ru.md#-complete-publication-list--полный-список-публикаций).
 
 **Архитектурная статья [GMS](PRODUCT_GMS.ru.md) / GFS (октябрь 2024 → январь 2025):**
@@ -128,7 +129,8 @@
 <a name="портфель-исследований-и-патентов"></a>
 ## Исследования и патентные заявки
 
-**Семь патентных заявок в шести семействах: шесть национальных заявок в Казпатент (Республика Казахстан)<!-- /claim:s-rip-seven-applications --> и одна заявка PCT<!-- /claim:s-rd-seven-applications --> <!-- claim:s-rip-pct-withdrawn -->(PCT/KZ2026/000010, считается отозванной с 12.05.2026)<!-- /claim:s-rip-pct-withdrawn -->; <!-- claim:s-rip-none-granted -->ни одна не выдана.<!-- /claim:s-rip-none-granted -->** <!-- claim:s-rd-filed-by-individuals -->Заявители — сами изобретатели; <!-- claim:s-rip-filed-by-individuals -->уступка прав компании ASRP не задокументирована<!-- /claim:s-rip-filed-by-individuals -->, «ТОО ПНИР» — адрес для патентной переписки.<!-- /claim:s-rd-filed-by-individuals --> Номера и статусы заявок — по [Научному хабу ASRP](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/patents/README.ru.md). Карточку каждой заявки ведёт [Патентный хаб ASRP](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub): все наши ссылки на патентные материалы ведут туда.
+<!-- claim:s-rip-seven-applications -->
+**Семь патентных заявок в шести семействах: шесть национальных заявок в Казпатент (Республика Казахстан)<!-- /claim:s-rip-seven-applications --><!-- claim:s-rd-seven-applications --> и одна заявка PCT<!-- /claim:s-rd-seven-applications --> <!-- claim:s-rip-pct-withdrawn -->(PCT/KZ2026/000010, считается отозванной с 12.05.2026)<!-- /claim:s-rip-pct-withdrawn -->; <!-- claim:s-rip-none-granted -->ни одна не выдана.<!-- /claim:s-rip-none-granted -->** <!-- claim:s-rd-filed-by-individuals -->Заявители — сами изобретатели; <!-- claim:s-rip-filed-by-individuals -->уступка прав компании ASRP не задокументирована<!-- /claim:s-rip-filed-by-individuals -->, «ТОО ПНИР» — адрес для патентной переписки.<!-- /claim:s-rd-filed-by-individuals --> Номера и статусы заявок — по [Научному хабу ASRP](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/patents/README.ru.md). Карточку каждой заявки ведёт [Патентный хаб ASRP](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub): все наши ссылки на патентные материалы ведут туда.
 
 <sub># · Патентная заявка · № заявки · Статус</sub>
 
@@ -148,13 +150,14 @@
 
 > ⚠️ Русская и английская версии этого места в исходнике расходятся.
 
+<!-- claim:rip-inventors-individuals -->
 **Изобретатели в патентных заявках:** Овсянникова В.А. (MD), Капустин М.М. (DE), Банченко Д.Ю. (KZ).<!-- /claim:rip-inventors-individuals -->
 
 ## Аккредитации и регистрации
 
 Перед обсуждением совместного проекта партнёр может проверить, какие работы мы опубликовали, какие заявки подали и к каким программам получили доступ. Для каждой записи ниже указан предел такого подтверждения.
 
-**Внешние регистрации и учётные записи. Ни одна из них не является наградой, сертификацией, контрактом или одобрением.** Это **доступ к порталу подачи заявок DARPA BAA (учётная запись для подачи предложений на оборонные R&D-конкурсы США; ни одно предложение ASRP не профинансировано)** и **регистрация в Tesla Business Program (программа для корпоративных клиентов, не аккредитация и не партнёрство)** — плюс патентные, авторско-правовые и рецензионные сигналы ниже. DARPA-пункт даёт аутентифицированный доступ для подачи и трекинга предложений по BAA; это не merit-based награда и не должно подаваться как она.
+**Внешние регистрации и учётные записи. Ни одна из них не является наградой, сертификацией, контрактом или одобрением.** Это **доступ к порталу подачи заявок DARPA BAA (учётная запись для подачи предложений на оборонные R&D-конкурсы США; ни одно предложение ASRP не профинансировано)** и **регистрация в Tesla Business Program (программа для корпоративных клиентов, не аккредитация и не партнёрство)**. Патентные, авторско-правовые и рецензионные сведения приведены ниже. Портал DARPA даёт аутентифицированный доступ для подачи и трекинга предложений по BAA.
 
 <sub>Орган · Дата · Программа · Идентификатор</sub>
 

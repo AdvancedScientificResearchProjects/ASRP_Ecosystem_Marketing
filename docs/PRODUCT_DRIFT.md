@@ -59,7 +59,7 @@ As a platform, all three levels are planned.
 
 ## How it will earn
 
-Through programmes for teams and joint projects with sports and research organisations (planned). No price is set and no agreement is signed.
+The [original plan](PATHS_TO_MONEY_PRODUCTS.md) identified research groups, sports organisations and team training programmes as prospective users of ASRP.drift. A contract could cover a joint study or a programme for a specific team. We have not published prices or signed contracts.
 
 ## What it takes and gives
 

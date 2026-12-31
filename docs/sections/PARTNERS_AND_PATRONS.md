@@ -39,7 +39,7 @@ For questions of cooperation write to `info@asrp.tech`.
 - **Government / defense**
   - *We offer:* reverse engineering, forecasting, biomed. These are the three directions as the April 2026 concept names them.
   - *We seek:* contracts, grants, facility access, that is access to research infrastructure.
-  - *Today:* reverse engineering is an [open descriptive study](../PRODUCT_UAP_STUDY.md) of archives. In [GFS](../PRODUCT_GFS.md) the paper on forecasts gave no statistically significant result. The biomedical hypotheses remain working hypotheses, and we have done no clinical work. We have no contracts or grants from public bodies.
+  - *Today:* reverse engineering is an [open descriptive study](../PRODUCT_UAP_STUDY.md) of archives. In [GFS](../PRODUCT_GFS.md) the paper on forecasts gave no statistically significant result. The biomedical hypotheses remain working hypotheses, and we have done no clinical work. We gained access to the DARPA BAA proposal portal. We were preparing an NCI SBIR application when the organisers cancelled the call.
 
 **Contacts:** `info@asrp.tech` · [asrp.tech](https://asrp.tech) · Telegram [@Arcanum12th_BOT](https://t.me/Arcanum12th_BOT) · [GitHub](https://github.com/AdvancedScientificResearchProjects)
 
@@ -51,7 +51,7 @@ The terms and caveats for each offer, the full list of contacts, six working rul
 
 <picture><source media="(max-width: 600px)" srcset="../assets/sections/story-partners-talk-mobile.en.svg"><img src="../assets/sections/story-partners-talk.en.svg" width="100%" alt="An open repository, a publication, a post, a reply, a conversation"></picture>
 
-We do not wait to be found. We put data and method into an open repository, publish a paper and talk about it when the topic is in the air. Most often on LinkedIn, where one can see who works where. Then we answer whoever replied. Three contacts with people from laboratories and companies began this way. They are contacts only: no agreements have come of them, and the other side has confirmed no negotiations.
+Publishing research helps us reach specialists working on related problems. We share the method and data in an open repository, publish a paper and discuss it with relevant laboratories and companies on LinkedIn. ASRP’s contact log describes three such cases and the outcome of each approach.
 
 <a href="../OUTREACH.md"><img align="left" width="84" src="../assets/sections/tile-outreach.svg" alt="Outreach"></a>
 **[Outreach](../OUTREACH.md)**<br>
@@ -59,7 +59,7 @@ Every step of this road and the log of replies: who answered, when and where the
 
 <a href="../TRACK_RECORD.md"><img align="left" width="84" src="../assets/sections/tile-track.svg" alt="Track record"></a>
 **[Track record](../TRACK_RECORD.md)**<br>
-Nine cases from practice, both good and bad. One is a public grant application that stopped when the whole competition was cancelled.<br clear="left">
+Nine cases from ASRP’s work. How a publication led to talks, how a banner led to a sale and why work on a grant application stopped.<br clear="left">
 
 ## A patron: support the research
 
@@ -72,9 +72,9 @@ Patron tiers run from 100 dollars to 100 thousand. A patron is promised a name o
 The funding page says: "ASRP deliberately diversifies funding across 7 streams — this is how we survived 3+ years of research-heavy work and stay independent."
 
 - **Patrons.** Running: about 165 thousand dollars (the owner's figure, not verified).
-- **Advertising and affiliate links** in ASRP.media. Banners stand on the stories; no income from advertisers is on record.
-- **Research grants.** Applications have been filed; no grant yet.
-- **Technology licences.** Talks are under way; no agreements.
+- **Advertising and affiliate links** in ASRP.media. Banners are live. In 2024 the owner reported a referral sale and a commission. Placement fees from advertisers are a separate source of income.
+- **Research grants.** Work includes agricultural applications for Ukraine and Moldova and outreach to specialist foundations.
+- **Technology licences.** In Q2 2026 we reported active licensing talks concerning the blood plasma study. At that point the parties had yet to sign an agreement.
 - **Crowdfunding.** Planned: the [first campaign](../GOODS_AND_CROWDFUNDING.md) is set for 12 January 2027.
 - **Public contracts.** A goal.
 - **Investors without a transfer of shares.** The terms are described on ASRP's site.

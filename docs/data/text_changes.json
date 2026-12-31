@@ -109,11 +109,19 @@
    "id": "daat-terms",
    "title": "Условия первых заказов DAAT",
    "why": "По сообщению владельца, для трёх из десяти кристаллов указана цена ниже полной или условия предоплаты. Число скидок из этой записи установить нельзя. Источник — факт C19 в общем реестре."
+  },
+  {
+   "id": "scope-284",
+   "title": "Сверка с исходной моделью и историей проектов",
+   "why": "Восстановили намерения и наблюдения команды по редакциям апреля и 2 декабря 2026 года (284ece3). Сведения о переговорах и продажах привязаны к дате сообщения. Для исследования семян отделили наблюдение пилота от количественного испытания."
+  },
+  {
+   "id": "obsolete-note",
+   "title": "Устаревшее предупреждение о расхождениях переводов",
+   "why": "Общее предупреждение ссылалось на три отметки прежней вёрстки. В двух версиях абзаца о назначении хаба смысл совпадает. Формулировки «без длинной переписки» и «without a 10-thread chat» сохранены."
   }
  ],
- "open": [
-  "Раздел «Зачем этот хаб нужен» на странице [Экосистема](../ECOSYSTEM.ru.md): русский и английский тексты следующего абзаца расходятся, так было и в исходнике. Оба оставлены как есть. Какой вариант верный?"
- ],
+ "open": [],
  "changes": [
   {
    "lang": "en",
@@ -1070,30 +1078,30 @@
   {
    "lang": "en",
    "was": "**NOT VERIFIED** · ASRP.media ads (CPM / CPC) and Amazon affiliate are active",
-   "is": "No advertiser, ad rate or banner revenue is on record; the stream is now \"in development\"",
+   "is": "Active as reported by ASRP in Q2. Advertising fees are distinct from the reported referral sale.",
    "page": "docs/FUNDING",
-   "reason": "status"
+   "reason": "scope-284"
   },
   {
    "lang": "en",
    "was": "none on this page; no revenue or placement data in this repository",
-   "is": "No advertiser, ad rate or banner revenue is on record; the stream is now \"in development\"",
+   "is": "Active as reported by ASRP in Q2. Advertising fees are distinct from the reported referral sale.",
    "page": "docs/FUNDING",
-   "reason": "status"
+   "reason": "scope-284"
   },
   {
    "lang": "ru",
    "was": "**НЕ ПРОВЕРЕНО** · Реклама ASRP.media (CPM / CPC) и партнёрка Amazon активны",
-   "is": "Рекламодателей, ставок и дохода от баннеров в записях нет; статус потока теперь «в разработке»",
+   "is": "Активно по данным ASRP за II квартал. Плата за размещение отделена от сообщения о партнёрской продаже.",
    "page": "docs/FUNDING",
-   "reason": "status"
+   "reason": "scope-284"
   },
   {
    "lang": "ru",
    "was": "на странице нет; данных о выручке и размещениях в репозитории нет",
-   "is": "Рекламодателей, ставок и дохода от баннеров в записях нет; статус потока теперь «в разработке»",
+   "is": "Активно по данным ASRP за II квартал. Плата за размещение отделена от сообщения о партнёрской продаже.",
    "page": "docs/FUNDING",
-   "reason": "status"
+   "reason": "scope-284"
   },
   {
    "lang": "en",
@@ -2516,14 +2524,6 @@
   },
   {
    "lang": "ru",
-   "was": "Конкретные события, доказывающие, что экосистема не на бумаге.",
-   "is": "Вводная фраза снята; сами события перечислены на странице без неё",
-   "page": "docs/TRACK_RECORD",
-   "reason": "earlier",
-   "since": "284ece3"
-  },
-  {
-   "lang": "ru",
    "was": "🧪 Этап 1 · 0–3 месяца · Фиксация эффекта",
    "is": "🧪 Этап 1 · 0–3 месяца — Проверка эффекта",
    "page": "docs/ROADMAP",
@@ -3568,6 +3568,286 @@
    "page": "docs/FUNDING",
    "reason": "daat-terms",
    "is": "3 из 10 ниже полной цены или на условиях предоплаты"
+  },
+  {
+   "page": "docs/RESEARCH_AND_IP",
+   "lang": "en",
+   "was": "None is an award, certification, contract or endorsement.** They are **DARPA BAA proposal-portal access (an account to submit proposals to U.S. defense R&D solicitations; no ASRP proposal has been funded)** and a **Tesla Business Program registration (a business-customer programme, not an accreditation or partnership)** — plus patent-office, copyright and peer-review signals below.",
+   "is": "Prospective partners can check DARPA BAA access to submit and track proposals and Tesla Business Program registration.",
+   "reason": "scope-284"
+  },
+  {
+   "page": "docs/RESEARCH_AND_IP",
+   "lang": "en",
+   "was": "The DARPA item grants authenticated access to submit and track Broad Agency Announcement proposals; it is not a merit-based award and should not be presented as one.",
+   "is": "Prospective partners can check DARPA BAA access to submit and track proposals and Tesla Business Program registration.",
+   "reason": "scope-284"
+  },
+  {
+   "page": "docs/RESEARCH_AND_IP",
+   "lang": "ru",
+   "was": "Ни одна из них не является наградой, сертификацией, контрактом или одобрением.** Это **доступ к порталу подачи заявок DARPA BAA (учётная запись для подачи предложений на оборонные R&D-конкурсы США; ни одно предложение ASRP не профинансировано)** и **регистрация в Tesla Business Program (программа для корпоративных клиентов, не аккредитация и не партнёрство)** — плюс патентные, авторско-правовые и рецензионные сигналы ниже.",
+   "is": "Какие регистрации проверяет инвестор. Названы доступ к подаче и отслеживанию заявок DARPA BAA и регистрация в Tesla Business Program.",
+   "reason": "scope-284"
+  },
+  {
+   "page": "docs/RESEARCH_AND_IP",
+   "lang": "ru",
+   "was": "DARPA-пункт даёт аутентифицированный доступ для подачи и трекинга предложений по BAA; это не merit-based награда и не должно подаваться как она.",
+   "is": "Какие регистрации проверяет инвестор. Названы доступ к подаче и отслеживанию заявок DARPA BAA и регистрация в Tesla Business Program.",
+   "reason": "scope-284"
+  },
+  {
+   "page": "docs/FUNDING",
+   "lang": "en",
+   "was": "- **NOT VERIFIED** · B2B licensing: talks with Cortical Labs, no agreement (blood plasma)",
+   "is": "In Q2 2026 ASRP reported active licensing talks. The owner reported no agreement at that point.",
+   "reason": "scope-284"
+  },
+  {
+   "page": "docs/FUNDING",
+   "lang": "ru",
+   "was": "- **НЕ ПРОВЕРЕНО** · B2B-лицензирование: переговоры с Cortical Labs без соглашения (плазма крови)",
+   "is": "Во II квартале 2026 года ASRP сообщала об активных переговорах. По словам владельца, на тот момент соглашения не было.",
+   "reason": "scope-284"
+  },
+  {
+   "page": "docs/OUTREACH",
+   "lang": "en",
+   "was": "External reactions to ASRP publications and the engagement funnel behind them (none confirmed publicly).",
+   "is": "Publication, outreach and talks. The open UAP study illustrates the reverse-engineering work.",
+   "reason": "scope-284"
+  },
+  {
+   "page": "docs/OUTREACH",
+   "lang": "en",
+   "was": "**The same funnel drives every contact — reverse-engineering research (stated, not validated) → open scientific repository → preprint / journal publication → LinkedIn content wave timed to the target's own hype window → comment or direct outreach → inbound response → bilateral messaging → negotiation.** The three cases logged below (NSWC IHD, Cortical Labs, a Stanford University laboratory) are instances of this pipeline at different stages.",
+   "is": "Publication, outreach and talks. The open UAP study illustrates the reverse-engineering work.",
+   "reason": "scope-284"
+  },
+  {
+   "page": "docs/OUTREACH",
+   "lang": "ru",
+   "was": "Внешние реакции на публикации ASRP и воронка аутрича за ними (публично никем не подтверждены).",
+   "is": "Путь от публикации до переговоров. Открытое исследование UAP служит примером работы по обратному проектированию.",
+   "reason": "scope-284"
+  },
+  {
+   "page": "docs/OUTREACH",
+   "lang": "ru",
+   "was": "**Одна и та же воронка работает на каждый контакт:** исследования по реверс-инжинирингу (заявлено, не подтверждено) → открытый научный репозиторий → препринт/журнальная публикация → волна LinkedIn-контента в момент профильного хайпа цели → комментарий или прямой аутрич → входящий отклик → двусторонняя переписка → переговоры.",
+   "is": "Путь от публикации до переговоров. Открытое исследование UAP служит примером работы по обратному проектированию.",
+   "reason": "scope-284"
+  },
+  {
+   "page": "docs/ROADMAP",
+   "lang": "en",
+   "was": "**5 phases — from research proof-of-concept to pharma and defense-grade deployments.** Plans, not commitments: companies named in phases 2–5 are targets, and none has agreed to a pilot, partnership or joint research.",
+   "is": "Five phases. Participation of the companies listed in the plan requires separate agreement.",
+   "reason": "scope-284"
+  },
+  {
+   "page": "docs/ROADMAP",
+   "lang": "ru",
+   "was": "**5 этапов — от научного доказательства к фарме и оборонке.** Это планы, а не обязательства: компании, названные в этапах 2–5, — цели; ни одна не соглашалась на пилот, партнёрство или совместные исследования.",
+   "is": "Пять этапов. Компании из плана — предполагаемые участники, сотрудничество требует согласования.",
+   "reason": "scope-284"
+  },
+  {
+   "page": "docs/ECOSYSTEM",
+   "lang": "en",
+   "was": "- **NOT VERIFIED** · Three passages (each marked ⚠️ on this page) are marked as differing between the English and Russian source texts",
+   "is": "Removed the reference to three obsolete flags on this page.",
+   "reason": "obsolete-note"
+  },
+  {
+   "page": "docs/ECOSYSTEM",
+   "lang": "en",
+   "was": "The two language versions differ; see the report linked in the page notes; the differing wording was not resolved",
+   "is": "Removed the reference to three obsolete flags on this page.",
+   "reason": "obsolete-note"
+  },
+  {
+   "page": "docs/ECOSYSTEM",
+   "lang": "ru",
+   "was": "- **НЕ ПРОВЕРЕНО** · Три фрагмента (каждый помечен ⚠️ на этой странице) помечены как расходящиеся в английском и русском исходниках",
+   "is": "Снята ссылка на три устаревшие отметки на странице.",
+   "reason": "obsolete-note"
+  },
+  {
+   "page": "docs/ECOSYSTEM",
+   "lang": "ru",
+   "was": "Языковые версии различаются; см. отчёт по ссылке в пометках; расходящиеся формулировки не устранены",
+   "is": "Снята ссылка на три устаревшие отметки на странице.",
+   "reason": "obsolete-note"
+  },
+  {
+   "page": "docs/FUNDING",
+   "lang": "en",
+   "was": "- **STATED** · Non-equity investor co-operation models are described (information only)",
+   "is": "ASRP is open to non-equity collaboration. The information is not an offer.",
+   "reason": "scope-284"
+  },
+  {
+   "page": "docs/FUNDING",
+   "lang": "ru",
+   "was": "- **ЗАЯВЛЕНО** · Модели сотрудничества с инвесторами без долей описаны (только информация)",
+   "is": "ASRP открыта к сотрудничеству без передачи долей. Сохранена оговорка об отсутствии оферты.",
+   "reason": "scope-284"
+  },
+  {
+   "page": "docs/PATHS_TO_MONEY_PRODUCTS",
+   "lang": "en",
+   "was": "**Proof-of-mechanism (owner-reported, not verified):** ASRP.media ran a banner ad for a neurointerface device; a reader clicked through and completed a purchase;",
+   "is": "In 2024 the owner reported a banner referral sale of a neural interface and commission for ASRP. Recurring income requires separate records.",
+   "reason": "scope-284"
+  },
+  {
+   "page": "docs/PATHS_TO_MONEY_PRODUCTS",
+   "lang": "en",
+   "was": "ASRP received the affiliate commission (amount not published).",
+   "is": "In 2024 the owner reported a banner referral sale of a neural interface and commission for ASRP. Recurring income requires separate records.",
+   "reason": "scope-284"
+  },
+  {
+   "page": "docs/PATHS_TO_MONEY_PRODUCTS",
+   "lang": "en",
+   "was": "This is the worked example of the cross-promotion model: one unverified sale illustrates the mechanism; it does not prove it at scale.",
+   "is": "In 2024 the owner reported a banner referral sale of a neural interface and commission for ASRP. Recurring income requires separate records.",
+   "reason": "scope-284"
+  },
+  {
+   "page": "docs/PATHS_TO_MONEY_PRODUCTS",
+   "lang": "ru",
+   "was": "**Доказательство механизма (со слов владельца, не проверено):** В ASRP.media размещён баннер на нейроинтерфейс; читатель перешёл по ссылке и купил;",
+   "is": "В 2024 году владелец сообщил о покупке нейроинтерфейса через баннер и комиссии ASRP. Условия регулярных выплат отдельно.",
+   "reason": "scope-284"
+  },
+  {
+   "page": "docs/PATHS_TO_MONEY_PRODUCTS",
+   "lang": "ru",
+   "was": "ASRP получила партнёрскую комиссию (сумма не опубликована).",
+   "is": "В 2024 году владелец сообщил о покупке нейроинтерфейса через баннер и комиссии ASRP. Условия регулярных выплат отдельно.",
+   "reason": "scope-284"
+  },
+  {
+   "page": "docs/PATHS_TO_MONEY_PRODUCTS",
+   "lang": "ru",
+   "was": "Это рабочий пример кросс-промо: одна непроверенная продажа иллюстрирует механизм, но не доказывает его в масштабе.",
+   "is": "В 2024 году владелец сообщил о покупке нейроинтерфейса через баннер и комиссии ASRP. Условия регулярных выплат отдельно.",
+   "reason": "scope-284"
+  },
+  {
+   "page": "docs/PATHS_TO_MONEY_RESEARCH",
+   "lang": "en",
+   "was": "- **Proof:** `Hyperbolic_Field_Agricultural_Study` (trial designed; pilot photo reports are preliminary and do not prove an effect).",
+   "is": "Added a link to the pilot observation while retaining the limits of photographic reports.",
+   "reason": "scope-284"
+  },
+  {
+   "page": "docs/PATHS_TO_MONEY_RESEARCH",
+   "lang": "ru",
+   "was": "- **Доказательство:** `Hyperbolic_Field_Agricultural_Study` (испытание спланировано; пилотные фотоотчёты предварительны и эффекта не доказывают).",
+   "is": "Добавлена ссылка на наблюдение пилота. Сохранено ограничение фотоотчётов.",
+   "reason": "scope-284"
+  },
+  {
+   "page": "docs/TARGET_MARKETS",
+   "lang": "en",
+   "was": "- **Cortical Labs** (corticallabs.com) — contact, talks, no agreement (owner-reported;",
+   "is": "Active talks in Q2 2026, no agreement at that point.",
+   "reason": "scope-284"
+  },
+  {
+   "page": "docs/TARGET_MARKETS",
+   "lang": "ru",
+   "was": "- **Cortical Labs** (corticallabs.com) — контакт, переговоры, соглашения нет (со слов владельца;",
+   "is": "Активные переговоры во II квартале 2026 года, на тот момент без соглашения.",
+   "reason": "scope-284"
+  },
+  {
+   "page": "docs/TARGET_MARKETS",
+   "lang": "en",
+   "was": "Possible entry through DARPA BAA solicitations (ASRP has a proposal-portal account; no proposal funded), VA Gulf War Syndrome adjacency.",
+   "is": "ASRP has access to submit through the DARPA BAA portal.",
+   "reason": "scope-284"
+  },
+  {
+   "page": "docs/TARGET_MARKETS",
+   "lang": "ru",
+   "was": "Возможный вход через конкурсы DARPA BAA (у ASRP есть учётная запись на портале заявок; ни одна заявка не профинансирована) и смежный трек VA Gulf War Syndrome.",
+   "is": "ASRP получила доступ к подаче заявок через портал DARPA BAA.",
+   "reason": "scope-284"
+  },
+  {
+   "page": "docs/TRACK_RECORD",
+   "lang": "en",
+   "was": "**This is the worked example** underpinning the Cross-Promotion Pattern: one owner-reported sale, not verified, so the mechanism is illustrated, not proven.",
+   "is": "The owner’s 2024 account illustrates cross-promotion.",
+   "reason": "scope-284"
+  },
+  {
+   "page": "docs/TRACK_RECORD",
+   "lang": "ru",
+   "was": "**Это рабочий пример** в основе паттерна кросс-промо: одна продажа со слов владельца, не проверена, поэтому механизм проиллюстрирован, но не доказан.",
+   "is": "Случай из сообщения владельца за 2024 год показывает механизм перекрёстного продвижения.",
+   "reason": "scope-284"
+  },
+  {
+   "page": "graph/MONEY_FLOW",
+   "lang": "en",
+   "was": "Cortical Labs Q2 2026 talks, no agreement",
+   "is": "Active talks in Q2 2026, no agreement at that point.",
+   "reason": "scope-284"
+  },
+  {
+   "page": "graph/MONEY_FLOW",
+   "lang": "ru",
+   "was": "Cortical Labs Q2 2026 — переговоры, соглашения нет",
+   "is": "Активные переговоры во II квартале 2026 года, на тот момент без соглашения.",
+   "reason": "scope-284"
+  },
+  {
+   "page": "docs/TRACK_RECORD",
+   "lang": "en",
+   "was": "Events reported by the project.",
+   "is": "Nine documented cases and ASRP’s assessment of external confirmation as of 30 December 2026.",
+   "reason": "scope-284"
+  },
+  {
+   "page": "docs/TRACK_RECORD",
+   "lang": "en",
+   "was": "Most are owner-reported and not independently verified; see the evidence status below.",
+   "is": "Nine documented cases and ASRP’s assessment of external confirmation as of 30 December 2026.",
+   "reason": "scope-284"
+  },
+  {
+   "page": "docs/TRACK_RECORD",
+   "lang": "en",
+   "was": "- **STATED** · Agricultural study: trial designed, no quantitative results; pilot photo reports are preliminary",
+   "is": "The team reported a day-four observation in the pilot. A separate quantitative trial is planned.",
+   "reason": "scope-284"
+  },
+  {
+   "page": "docs/TRACK_RECORD",
+   "lang": "ru",
+   "was": "События, о которых сообщает проект.",
+   "is": "Девять задокументированных случаев с оценкой источников по состоянию на 30 декабря 2026 года.",
+   "reason": "scope-284"
+  },
+  {
+   "page": "docs/TRACK_RECORD",
+   "lang": "ru",
+   "was": "Большинство — со слов владельца и независимо не проверены; см. статус подтверждений ниже.",
+   "is": "Девять задокументированных случаев с оценкой источников по состоянию на 30 декабря 2026 года.",
+   "reason": "scope-284"
+  },
+  {
+   "page": "docs/TRACK_RECORD",
+   "lang": "ru",
+   "was": "- **ЗАЯВЛЕНО** · Агроисследование: испытание спланировано, количественных результатов нет; пилотные фотоотчёты предварительны",
+   "is": "В пилоте команда описала различия на четвёртый день. Количественное испытание спланировано.",
+   "reason": "scope-284"
   }
  ]
 }

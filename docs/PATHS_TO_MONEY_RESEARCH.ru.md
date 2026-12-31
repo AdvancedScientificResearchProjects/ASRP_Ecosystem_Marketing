@@ -119,7 +119,7 @@
 
 <img align="left" width="64" src="assets/sections/in-box-earn.svg" alt=""> **Оффер:**<br><!-- claim:s-pmr-agri-trial-no-results-yet -->Испытание того, влияет ли обработка гиперболическим полем на всхожесть и урожайность (количественных результатов пока нет).<!-- /claim:s-pmr-agri-trial-no-results-yet --><br clear="left">
 
-<img align="left" width="64" src="assets/sections/in-shelf-earn.svg" alt=""> **Доказательство:**<br>`Hyperbolic_Field_Agricultural_Study` (<!-- claim:s-pmr-agri-trial-designed -->испытание спланировано; пилотные фотоотчёты предварительны и эффекта не доказывают<!-- /claim:s-pmr-agri-trial-designed -->).<br clear="left">
+<img align="left" width="64" src="assets/sections/in-shelf-earn.svg" alt=""> **Доказательство:**<br>`Hyperbolic_Field_Agricultural_Study`. В пилоте команда отметила [различия на четвёртый день](TRACK_RECORD.ru.md#4-агроисследование--наблюдение-на-четвёртый-день). Отдельный этап — количественная проверка (<!-- claim:s-pmr-agri-trial-designed -->испытание спланировано; пилотные фотоотчёты предварительны и эффекта не доказывают<!-- /claim:s-pmr-agri-trial-designed -->).<br clear="left">
 
 <img align="left" width="64" src="assets/sections/in-globe-earn.svg" alt=""> **Канал:**<br>Грантовые заявки → пилот с агрохолдингом → роялти-модель.<br clear="left">
 

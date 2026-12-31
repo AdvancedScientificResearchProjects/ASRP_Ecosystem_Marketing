@@ -75,7 +75,7 @@ Below is the plan of Q2 2026 as it was drawn up.
 
 > Sourced figures on the horizon: [Market analysis — scheduled events and labelled forecasts, 2027–2030](market/BEYOND_MARKET_SIZE.md#f-horizon-20272030-scheduled-events-and-labelled-forecasts)
 
-**5 phases — from research proof-of-concept to pharma and defense-grade deployments.** Plans, not commitments: companies named in phases 2–5 are targets, and none has agreed to a pilot, partnership or joint research.
+**5 phases — from research proof-of-concept to pharma and defense-grade deployments.** Plans, not commitments. The companies named in phases 2–5 are targets. Their participation would require agreement to a pilot, partnership or joint research.
 
 Markers: ✅ done · 🔄 in progress · 🎯 🚀 🌍 planned or target (not started).
 
@@ -85,7 +85,7 @@ Markers: ✅ done · 🔄 in progress · 🎯 🚀 🌍 planned or target (not s
 
 - ✅ Hyperbolic Field Blood Plasma Study (published)
 - 🔄 Yeast study (OSF project)
-- 🔄 Agricultural study: trial designed, no results
+- 🔄 Seed field trials. ASRP [reported an observation on day four of the pilot](TRACK_RECORD.md#4-agricultural-study--a-day-four-observation). A separate quantitative trial has been designed.
 - 🔄 Cortical Labs — talks, no agreement
 - 🎯 Reproducibility dataset + peer-review submission
 

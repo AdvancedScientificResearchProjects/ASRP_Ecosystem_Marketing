@@ -33,7 +33,7 @@
 
 <img align="left" width="64" src="assets/sections/in-heart-partners-116.svg" alt=""> 💝 **Patrons**<br>*Status:* ✅ Active<br>*Notes:* 7 tiers on [asrp.tech/ru/patrons](https://asrp.tech/ru/patrons); lead patron $100 k; community support ≈$165 k stated (self-reported; the list below sums to $164.1 k) — gifts, not revenue<br clear="left">
 
-<img align="left" width="64" src="assets/sections/in-chat-partners-92.svg" alt=""> 💼 **Investors (non-equity)**<br>*Status:* ℹ️ Information only<br>*Notes:* Co-operation models without share transfer are described at [asrp.tech/ru/investors](https://asrp.tech/ru/investors); this page is not an offer and makes no promise of return<br clear="left">
+<img align="left" width="64" src="assets/sections/in-chat-partners-92.svg" alt=""> 💼 **Investors (non-equity)**<br>*Status:* ✅ Open to non-equity collaboration. Information only<br>*Notes:* Co-operation models without share transfer are described at [asrp.tech/ru/investors](https://asrp.tech/ru/investors); this page is not an offer and makes no promise of return<br clear="left">
 
 <img align="left" width="64" src="assets/sections/in-rocket-partners-212.svg" alt=""> 🚀 **Crowdfunding**<br>*Status:* 🟡 Planned under Inspira-X<br>*29 December 2026:* 🟡 Planned: DAAT crystal 12 January 2027, Inspira-X 13 April 2027<br>*Notes:* Kickstarter-class campaign in preparation; donate link already live at `asrp.tech/ru/donate/asrp`<br>*29 December 2026:* Kickstarter-class campaigns in preparation, none submitted as of mid-November 2026 ([Goods and crowdfunding](GOODS_AND_CROWDFUNDING.md)); donate link already live at `asrp.tech/ru/donate/asrp`<br clear="left">
 
@@ -41,9 +41,9 @@
 
 <img align="left" width="64" src="assets/sections/in-doc2-partners-92.svg" alt=""> 📜 **Research grants**<br>*Status:* 🔄 In pipeline<br>*Notes:* Agri grants UA / MD; foundation outbound (neurodegenerative, cultured meat)<br clear="left">
 
-<img align="left" width="64" src="assets/sections/in-seal-partners-92.svg" alt=""> 💼 **B2B licensing**<br>*Status:* 🔄 In pipeline<br>*Notes:* Talks, no agreement — Cortical Labs (blood plasma; owner-reported as of Q2 2026, not updated since)<br clear="left">
+<img align="left" width="64" src="assets/sections/in-seal-partners-92.svg" alt=""> 💼 **B2B licensing**<br>*Status:* 🔄 In pipeline<br>*Notes:* Active talks, no agreement — Cortical Labs (blood plasma; owner-reported as of Q2 2026, not updated since)<br clear="left">
 
-<img align="left" width="64" src="assets/sections/in-chart-partners-164.svg" alt=""> 📰 **Ads & Affiliate**<br>*Status:* ✅ Active<br>*29 December 2026:* 🔄 In development<br>*Notes:* Banners on ASRP.media articles run, but no advertiser, ad rate or banner revenue is on record; a share of the sales that came through a banner is in development ([ASRP.media](PRODUCT_MEDIA.md)). CPM / CPC + Amazon affiliate via banner placements is the Q2 2026 plan<br clear="left">
+<img align="left" width="64" src="assets/sections/in-chart-partners-164.svg" alt=""> 📰 **Ads & Affiliate**<br>*Status reported by ASRP in Q2 2026:* ✅ Active<br>*Recurring affiliate programme:* 🔄 In development<br>*Notes:* Banners on ASRP.media articles run. In 2024 the owner [reported a sale and an ASRP commission](TRACK_RECORD.md). The 29 December review notes that no advertiser, ad rate or banner revenue is on record. A share of the sales that came through a banner is in development ([ASRP.media](PRODUCT_MEDIA.md)). CPM / CPC + Amazon affiliate via banner placements is the Q2 2026 plan. The 2024 account does not identify the retailer.<br clear="left">
 
 > ⚠️ The English and Russian versions of this passage differ in the source.
 
@@ -91,7 +91,7 @@ The [money flow map](../graph/MONEY_FLOW.md#2-income-streams) lists eight catego
 
 The 29 December diagram shows how funds could support research, initial production runs and editorial work. It groups government contracts and licensing together and covers [non-equity investment](#ways-of-working-with-an-investor) separately. Contract engineering and the platform’s prospective share of third-party sales have been added. Both diagrams have seven entries, but their categories differ.
 
-Government contracts remain a target. We reported preliminary contacts about licensing. Neither route has led to a signed agreement. The diagram covers only prospective commissions on sales through banners. Displaying a banner does not establish advertising income.
+ASRP is pursuing government contracts. For licensing, ASRP reported active talks in Q2. The advertising section of the diagram shows only commissions on banner referrals. We distinguish payments from advertisers for placement from retailer commissions on purchases.
 
 <picture><source media="(max-width: 600px)" srcset="assets/diagrams/06-funding-stack-2026q4-mobile.en.svg"><img src="assets/diagrams/06-funding-stack-2026q4.en.svg" width="100%" alt="Funding stack: where the money comes from, 29 December 2026"></picture>
 
@@ -151,7 +151,7 @@ Checked on 17 November 2026. **VERIFIED** = confirmed by an automated request or
 
 <img align="left" width="44" src="assets/sections/in-question-proof.svg" alt=""> **NOT VERIFIED** · All listed patrons consented to public attribution<br>*Evidence:* none on this page; no consent record in this repository<br clear="left">
 
-<img align="left" width="44" src="assets/sections/in-link-proof-134.svg" alt=""> **STATED** · Non-equity investor co-operation models are described (information only)<br>*Evidence:* asrp.tech/ru/investors returned 200 (page exists; terms not checked)<br clear="left">
+<img align="left" width="44" src="assets/sections/in-link-proof-134.svg" alt=""> **STATED** · ASRP is open to non-equity collaboration with investors<br>*Evidence:* asrp.tech/ru/investors returned 200 (page exists; terms not checked)<br clear="left">
 
 <img align="left" width="44" src="assets/sections/in-check-proof.svg" alt=""> **VERIFIED** · Crowdfunding donate link is live at asrp.tech/ru/donate/asrp<br>*Evidence:* URL returned 200 on 2026-11-17<br clear="left">
 
@@ -159,9 +159,9 @@ Checked on 17 November 2026. **VERIFIED** = confirmed by an automated request or
 
 <img align="left" width="44" src="assets/sections/in-question-proof-100.svg" alt=""> **NOT VERIFIED** · Research grants are in the pipeline (potential grants, not awarded and not income) (agri grants UA / MD; foundation outbound)<br>*Evidence:* none on this page; no application or grantor named<br clear="left">
 
-<img align="left" width="44" src="assets/sections/in-question-proof-100.svg" alt=""> **NOT VERIFIED** · B2B licensing: talks with Cortical Labs, no agreement (blood plasma)<br>*Evidence:* none on this page; counterparty has not confirmed publicly<br clear="left">
+<img align="left" width="44" src="assets/sections/in-question-proof-100.svg" alt=""> **NOT VERIFIED** · B2B licensing: active talks with Cortical Labs in Q2 2026 (blood plasma)<br>*Evidence:* none on this page; counterparty has not confirmed publicly<br clear="left">
 
-<img align="left" width="44" src="assets/sections/in-question-proof-134.svg" alt=""> **NOT VERIFIED** · ASRP.media ads (CPM / CPC) and Amazon affiliate bring income<br>*Evidence:* none; no advertiser, ad rate or banner revenue is on record, so the stream was moved from "Active" to "In development" on 29 December 2026<br clear="left">
+<img align="left" width="44" src="assets/sections/in-question-proof-134.svg" alt=""> **NOT VERIFIED** · Income from ASRP.media advertising (CPM/CPC) and Amazon referrals<br>*Evidence:* banners are published. The public record contains no advertiser reports or evidence of payments specifically from Amazon.<br clear="left">
 
 <img align="left" width="44" src="assets/sections/in-question-proof-100.svg" alt=""> **NOT VERIFIED** · Funding was diversified so ASRP "survived 3+ years" and is independent<br>*Evidence:* none on this page<br clear="left">
 

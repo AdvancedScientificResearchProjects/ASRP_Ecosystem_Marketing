@@ -119,7 +119,7 @@ Six-step target funnel in two rows (2026-Q2). 1 Agricultural trial: public study
 
 <img align="left" width="64" src="assets/sections/in-box-earn.svg" alt=""> **Offer:**<br><!-- claim:s-pmr-agri-trial-no-results-yet -->A trial of whether hyperbolic-field treatment affects germination and yield (no quantitative results yet).<!-- /claim:s-pmr-agri-trial-no-results-yet --><br clear="left">
 
-<img align="left" width="64" src="assets/sections/in-shelf-earn.svg" alt=""> **Proof:**<br>`Hyperbolic_Field_Agricultural_Study` (<!-- claim:s-pmr-agri-trial-designed -->trial designed; pilot photo reports are preliminary and do not prove an effect<!-- /claim:s-pmr-agri-trial-designed -->).<br clear="left">
+<img align="left" width="64" src="assets/sections/in-shelf-earn.svg" alt=""> **Proof:**<br>`Hyperbolic_Field_Agricultural_Study`. The team reported [differences on day four of the pilot](TRACK_RECORD.md#4-agricultural-study--a-day-four-observation). Quantitative testing is a separate step (<!-- claim:s-pmr-agri-trial-designed -->trial designed; pilot photo reports are preliminary and do not prove an effect<!-- /claim:s-pmr-agri-trial-designed -->).<br clear="left">
 
 <img align="left" width="64" src="assets/sections/in-globe-earn.svg" alt=""> **Channel:**<br>Grant proposals → pilot with agri-holding → royalty model.<br clear="left">
 

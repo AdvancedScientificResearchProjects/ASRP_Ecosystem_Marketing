@@ -19,6 +19,7 @@
 
 > Статусы и цифры на этой странице приведены на 2 квартал 2026, если не указана другая дата. Это наши собственные данные; независимо они не перепроверялись.
 
+<!-- claim:wp-family-published-works -->
 Экосистема ASRP и её модель монетизации базируются на **семье публикаций на ResearchGate**, подготовленных ядром команды ASRP.<!-- /claim:wp-family-published-works --> <!-- claim:wp-rejections-4-5 -->Большинство канонических работ до принятия прошли несколько отказов журналов (обычно 4–5, по нашему опыту)<!-- /claim:wp-rejections-4-5 -->; все опубликованы в журналах, <!-- claim:s-wp-inspira-self-published -->кроме статьи об Inspira-X, **опубликованной под собственным импринтом ASRP (ASRP Science)**<!-- /claim:s-wp-inspira-self-published -->, и **технического отчёта по BCI / нейроинтерфейсам**, выпущенного как отчёт (журнальная статья готовится). Ниже — три флагманских саммари, затем полный список публикаций и карта соответствия разделов статей разделам маркетингового README.
 
 > 💛 **Поддержать исследования:** **<https://asrp.tech/en/patrons>** · **<https://asrp.tech/ru/patrons>** · 7 уровней меценатства финансируют следующую серию публикаций.
@@ -27,11 +28,14 @@
 
 > Banchenko D., Kapustin M., Bilovodenko V., Ovseannicova V., Savelev I., Sepehri A., Grivtsova I. <!-- claim:s-wp-gmsgfs-title -->**Technological transformations, formation of GMS (Global Mental System) and GFS (Global Forecasting System) — "right-brain technologies" based on biological entities with consciousness, artificial intelligence, quantum computing, and blockchain: "Banchenko-Market" (Global Market of Lucid Dreams and Other Transcendental States of Consciousness).**<!-- /claim:s-wp-gmsgfs-title -->
 
+<!-- claim:wp-gmsgfs-preprint-dates -->
 - **Препринт (октябрь 2024):** https://www.researchgate.net/publication/384668260<!-- /claim:wp-gmsgfs-preprint-dates -->
 - **Расширенный препринт:** https://www.researchgate.net/publication/384706504
-- **Опубликованная статья:** https://www.researchgate.net/publication/388438082 · *Journal of Investment Banking and Finance*, январь 2025<!-- /claim:s-wp-gmsgfs-published -->
+- <!-- claim:s-wp-gmsgfs-published -->
+  **Опубликованная статья:** https://www.researchgate.net/publication/388438082 · *Journal of Investment Banking and Finance*, январь 2025<!-- /claim:s-wp-gmsgfs-published -->
 - **DOI:** [10.33140/JIBF.03.01.03](https://doi.org/10.33140/JIBF.03.01.03) (журнальная статья) · Регистрация OSF: [10.17605/OSF.IO/P9KHU](https://doi.org/10.17605/OSF.IO/P9KHU)
-- **История подачи:** Подавалась в журналы, аффилированные со Stanford и Oxford, до публикации в *Journal of Investment Banking and Finance*.<!-- /claim:wp-stanford-oxford-gmsgfs -->
+- <!-- claim:wp-stanford-oxford-gmsgfs -->
+  **История подачи:** Подавалась в журналы, аффилированные со Stanford и Oxford, до публикации в *Journal of Investment Banking and Finance*.<!-- /claim:wp-stanford-oxford-gmsgfs -->
 - **Лицензия:** опубликованная статья — CC BY (Creative Commons Attribution License, версию издатель не указывает).
 
 ## Экономическая статья Banchenko-Market — август 2023 («Московский экономический журнал», DOI 10.55186/2413046X_2023_8_8_414)
@@ -47,11 +51,13 @@
 
 > Banchenko D., Kapustin M., Burilova T., Shishkin L. (список, принятый здесь; в опубликованной статье напечатаны: Banchenko D., Kapustin M., Bukach I., Budanova A., Burilova T., Mutsalkhanova-Yushchenko O., Blohin I., Shishkin L.) <!-- claim:s-wp-dreamsync-paper -->**Application of the "Banchenko Dream Synchronization Mnemonics Method" for Joint Synchronization of Dream Elements (including Lucid Dreams) within the "Blokhin Dream Network Concept" and Analysis of Results based on the "Kapustin Dream Match Search AI Model".**<!-- /claim:s-wp-dreamsync-paper -->
 
+<!-- claim:wp-dream-sync-facts -->
 - **Препринт (январь 2024):** https://www.researchgate.net/publication/377492383<!-- /claim:wp-dream-sync-facts -->
 - **Опубликованная статья:** https://www.researchgate.net/publication/378492219
 - **Лицензия:** CC BY.
 - **Связь с октябрьской статьёй:** Эта статья вводит фундаментальную методологию синхронизации сновидений, которую октябрьская статья позже формализует внутри архитектуры GMS/GFS.
 
+<!-- claim:wp-pdfs-not-committed -->
 PDF не хранятся в этом репозитории<!-- /claim:wp-pdfs-not-committed --> (опубликованы на ResearchGate / OSF под лицензиями, указанными у каждой статьи). Полный текст каждой статьи — по ссылкам выше.
 
 <a name="-complete-publication-list--полный-список-публикаций"></a>
@@ -111,6 +117,7 @@ PDF не хранятся в этом репозитории<!-- /claim:wp-pdfs-
 
 Также обсуждается квантовая природа сознания: использование квантовых процессов в мозге для объяснения когнитивных состояний. Связь этих процессов с принципами **суперпозиции** и **запутанности** даёт возможность применять квантовые технологии для передачи данных о состоянии сознания. <!-- claim:s-wp-abstract-qrl -->В рамках исследования предлагаются квантово-устойчивые криптосистемы — например, **Quantum Resistant Ledger (QRL)**, обеспечивающий безопасность передачи данных и защиту от квантовых атак.<!-- /claim:s-wp-abstract-qrl -->
 
+<!-- claim:wp-neurointerface-not-bci -->
 Авторы намеренно используют термин **нейроинтерфейс**, а не *интерфейс мозг-компьютер (BCI)*, поскольку исследование фокусируется на переносе между биологически обусловленными субъектами, а не на взаимодействии мозга с компьютером.<!-- /claim:wp-neurointerface-not-bci -->
 
 В заключении обсуждаются этические и философские аспекты передачи состояний сознания, а также перспективы дальнейших исследований интеграции технологий и когнитивных процессов.
@@ -159,6 +166,7 @@ PDF не хранятся в этом репозитории<!-- /claim:wp-pdfs-
 
 ### Art-as-currency для межвидового обмена
 
+<!-- claim:wp-civilizational-vision -->
 Авторы ASRP предлагают долгосрочное переосмысление **SPR-сертифицированных произведений искусства** как прото-единицы обмена для гипотетической межвидовой / межцивилизационной торговой системы:<!-- /claim:wp-civilizational-vision -->
 
 - Земля не производит материальных товаров, которые были бы нужны развитым цивилизациям, и привычная валюта им вряд ли будет интересна.
@@ -182,6 +190,7 @@ PDF не хранятся в этом репозитории<!-- /claim:wp-pdfs-
 
 ### Правило коммерческого перевода
 
+<!-- claim:wp-commercial-translation-rule -->
 В разговорах с галереями, аукционами, коллекционерами и инвесторами **эта цивилизационная рамка заменяется практическим языком**: «измеримый актив», «дополнительный слой оценки», «provenance-плюс-состояние».<!-- /claim:wp-commercial-translation-rule --> Цель — сначала занять земной арт-рынок, а затем — если и когда события по контакту материализуются — иметь готовую инфраструктуру.
 
 <a name="-external-scientific-references--внешние-научные-ссылки"></a>

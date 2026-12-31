@@ -68,13 +68,13 @@ Behind the listing stands a database of **mental objects**: records of a state o
 
 ## How it will earn
 
-ASRP is to take a fee from each deal (planned). The size of the fee and the author's share are not set.
+The primary source of income in the ASRP.exchange model is a fee on each transaction. We plan to direct a share of the fee to consciousness research. The fee and allocation have yet to be set. The [April money flow model](../graph/MONEY_FLOW.md) also envisages listing and certification fees and forecast subscriptions for government agencies.
 
 ## What it takes and gives
 
 <img align="left" width="64" src="assets/sections/in-in-gms.svg" alt=""> **Takes:**<br>records and rights from the GMS database, forecasts from GFS, reviewed works from ASRP.art. All these links are planned.<br clear="left">
 
-<img align="left" width="64" src="assets/sections/in-out-gms.svg" alt=""> **Gives:**<br>payment to the author, a reward in [Kapusta](PRODUCT_KAPUSTA.md) and, in the long-term vision, money for basic science. These are steps of [contour 4](PRODUCT_LINES.md#contour-4-from-dreams-to-forecasts) and [contour 6](PRODUCT_LINES.md#contour-6-the-economy-of-states-of-mind).<br clear="left">
+<img align="left" width="64" src="assets/sections/in-out-gms.svg" alt=""> **Gives:**<br>payment to the author, a reward in [Kapusta](PRODUCT_KAPUSTA.md) and planned research funding from exchange commissions. These are steps of [contour 4](PRODUCT_LINES.md#contour-4-from-dreams-to-forecasts) and [contour 6](PRODUCT_LINES.md#contour-6-the-economy-of-states-of-mind).<br clear="left">
 
 <picture><source media="(max-width: 600px)" srcset="assets/diagrams/20-line-contour-6-economy-mobile.en.svg"><img src="assets/diagrams/20-line-contour-6-economy.en.svg" width="100%" alt="Contour 6. The economy of states of mind"></picture>
 

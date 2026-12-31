@@ -3441,7 +3441,7 @@
      "sub": "Что возвращается в науку",
      "desc": "Восемь контуров связаны с исследованиями. Пунктир обозначает ещё не завершённый цикл.",
      "reason": "Вы увидели замысел целиком. Дальше: какие его части уже работают вместе.",
-     "hdesc": "Восемь контуров экосистемы ASRP в модели из технического задания Дениса Банченко. Пунктир обозначает предполагаемый возврат ресурсов в исследования. Ни один контур пока не замкнут полностью."
+     "hdesc": "Восемь контуров экосистемы ASRP в модели из технического задания Дениса Банченко. Пунктир обозначает предполагаемый возврат ресурсов в исследования. Стадии проектов указаны в описании каждого контура."
     },
     "en": {
      "head": [
@@ -3451,7 +3451,7 @@
      "sub": "What returns to research",
      "desc": "Eight loops connect to research. Dashed paths indicate incomplete cycles.",
      "reason": "You have seen the whole design. Next: which of its parts already work together.",
-     "hdesc": "Eight cycles in the ASRP ecosystem model described in Denis Banchenko’s specification. The dotted line shows how resources could return to research. No cycle is complete yet."
+     "hdesc": "Eight cycles in the ASRP ecosystem model described in Denis Banchenko’s specification. The dotted line shows how resources could return to research. Each loop below lists the stages of its projects."
     },
     "facts": [
      {

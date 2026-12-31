@@ -26,6 +26,7 @@ I am contacting you regarding the Tuttle Capital UFO Disclosure ETF (UFOD) and y
 
 Our organization is actively developing several interdisciplinary scientific research programs that we believe may be strategically aligned with your investment thesis, including:
 
+<!-- claim:s-letter-research-programs -->
 - UAP-related materials characterization and reverse engineering;<!-- /claim:s-letter-research-programs -->
 - Experimental field physics and unconventional physical phenomena;
 - Advanced materials and crystalline structures;

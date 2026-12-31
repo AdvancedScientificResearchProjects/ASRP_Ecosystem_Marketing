@@ -345,7 +345,8 @@ The AiF interview (Jun 2024) publicly announced the market's formation.<!-- /cla
 - Global sleep economy: **$400–600B** (pillows, bedding, devices, pharma, food, services)
 - NFT market: peaked at **$25B** (2021), now ~$10B — the funding model uses author-token sales
 - MIT/Harvard/Montreal essay: marketers targeting dreams; TDI test 5/18 subjects dreamed the product
-- Cocoa stock rose ~90% after the Banchenko-Market article (cocoa → lucid-dreaming induction link)<!-- /claim:s-val-cocoa-90 -->
+- <!-- claim:s-val-cocoa-90 -->
+  Cocoa stock rose ~90% after the Banchenko-Market article (cocoa → lucid-dreaming induction link)<!-- /claim:s-val-cocoa-90 -->
 
 **ASRP-reachable slices** (from [banchenko_market.json](valuation/data/banchenko_market.json)):
 
@@ -523,7 +524,8 @@ every range above (the same discipline as AION v2):
   not modelled across repositories.
 - The DARPA item is BAA proposal-portal access, **not a merit-based award**.
 - Comparables cited (AAWSAP ~$10M/2yr) are government program **costs**, not private valuations.
-- All patents are pending applications, not granted patents<!-- /claim:s-val-patents-pending -->; the $100K–1M+ post-grant range is speculative.
+- <!-- claim:s-val-patents-pending -->
+  All patents are pending applications, not granted patents<!-- /claim:s-val-patents-pending -->; the $100K–1M+ post-grant range is speculative.
 - Round numbers only — uncertainty at this stage is measured in multiples, not percentages.
 - Frontier breakthrough options are excluded from every headline range on purpose.
 

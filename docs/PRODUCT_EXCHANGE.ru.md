@@ -68,13 +68,13 @@
 
 ## Как она будет зарабатывать
 
-ASRP должна получать комиссию с каждой сделки (план). Размер комиссии и доля автора не установлены.
+Основной источник дохода ASRP.exchange в модели — комиссия с каждой сделки. Часть комиссии мы планируем направлять на исследования сознания. Размер комиссии и доли пока не установлены. В [апрельской модели денежных потоков](../graph/MONEY_FLOW.ru.md) предусмотрены также плата за размещение и сертификацию объектов и подписка на прогнозы для государственных заказчиков.
 
 ## Что берёт и что даёт
 
 <img align="left" width="64" src="assets/sections/in-in-gms.svg" alt=""> **Берёт:**<br>записи и права из базы GMS, прогнозы GFS, проверенные работы с ASRP.art. Все эти связи в планах.<br clear="left">
 
-<img align="left" width="64" src="assets/sections/in-out-gms.svg" alt=""> **Даёт:**<br>оплату автору, награду в [«Капусте»](PRODUCT_KAPUSTA.ru.md), а в долгосрочном видении — деньги на фундаментальную науку. Это шаги [контура 4](PRODUCT_LINES.ru.md#контур-4-от-снов-к-прогнозам) и [контура 6](PRODUCT_LINES.ru.md#контур-6-экономика-сознания).<br clear="left">
+<img align="left" width="64" src="assets/sections/in-out-gms.svg" alt=""> **Даёт:**<br>оплату автору, награду в [«Капусте»](PRODUCT_KAPUSTA.ru.md), по плану — финансирование исследований из комиссии биржи. Это шаги [контура 4](PRODUCT_LINES.ru.md#контур-4-от-снов-к-прогнозам) и [контура 6](PRODUCT_LINES.ru.md#контур-6-экономика-сознания).<br clear="left">
 
 <picture><source media="(max-width: 600px)" srcset="assets/diagrams/20-line-contour-6-economy-mobile.ru.svg"><img src="assets/diagrams/20-line-contour-6-economy.ru.svg" width="100%" alt="Контур 6. Экономика сознания"></picture>
 

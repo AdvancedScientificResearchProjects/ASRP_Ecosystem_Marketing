@@ -31,7 +31,7 @@
 
 Ordinary eco-fabric is good because it breaks down after wear. ASRP.fashion asks something else: can a fabric stay alive when a garment has already been sewn from it? The main thing is not named yet: which part of the finished garment should be alive, for how long, and by what sign this will be judged.
 
-It is more honest to split the idea about the field into two questions. First: does the material change if it is grown next to the emitter? Second: if it does, will the difference stay in the finished garment after washing? The question about the [DAAT crystal](PRODUCT_DAAT_CRYSTAL.md) is built the same way, and the answer to the first depends on whether the [field](PRODUCT_FBHFS.md) itself is found. There is no fabric sample, and no experiments have been done.
+We plan to compare material grown with the emitter switched on and off. If we observe a difference, we will ask whether it persists after the finished garment is washed. A similar comparison is planned for the [DAAT crystal](PRODUCT_DAAT_CRYSTAL.md). Attributing a difference to the [hyperbolic field](PRODUCT_FBHFS.md) would require an independent measurement of the field. Producing a fabric sample and testing it are future steps.
 
 ## Who it is for
 

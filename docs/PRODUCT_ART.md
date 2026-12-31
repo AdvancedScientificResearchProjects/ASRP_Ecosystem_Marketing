@@ -43,13 +43,13 @@
 - whether they are like the artist's state at work;
 - whether such a record in the passport changes the choice of a buyer or a gallery.
 
-Even if viewers react alike, this does not yet mean that they lived through the author's state. There is a simple way to check: first the viewer describes what they felt, and only then reads the artist's story about the dream. There are no results yet. The method is called SPR, a platform for recording reactions; a [patent application, KZ 2025/0592.1](RESEARCH_AND_IP.md), has been filed for it, and no patent has been granted.
+Even if viewers react alike, this does not yet mean that they lived through the author's state. To distinguish a response to the painting from the influence of the artist’s account, we propose recording the viewer’s reaction before showing them the dream narrative. There are no results yet. The method is called SPR, a platform for recording reactions; a [patent application, KZ 2025/0592.1](RESEARCH_AND_IP.md), has been filed for it, and no patent has been granted.
 
 In the same year, 2024, a related question was asked about a working team. The two stories stand side by side on the [GMS page](PRODUCT_GMS.md#one-paper-two-questions-a-team-and-a-painting).
 
 Today's check by three experts has nothing to do with this: they look at documents and rules, not at viewers' reactions.
 
-**What this would give a painting.** Provenance tells who a painting has belonged to. ASRP wants to add another record to it: what the work evokes in viewers. The April description of the project puts it this way: "like provenance, but for a state". For now this is a plan.
+**What this would give a painting.** Provenance tells who a painting has belonged to. We want to add another record to it: what the work evokes in viewers. The April description of the project puts it this way: "like provenance, but for a state". For now this is a plan.
 
 <a name="where-it-sits-in-the-money-wheel"></a>
 ## The path of a sale
@@ -67,6 +67,8 @@ ASRP.art is a point of sale: a person with an ASRP ID comes here to buy a work. 
 <img align="left" width="64" src="assets/sections/in-art-art.svg" alt=""> **Ecosystem payment → platform**<br>20% goes to the platform<br>*Stage:* <img src="assets/sections/stage-1.en.svg" height="24" align="absmiddle" alt="built"><br clear="left">
 
 ## How it will earn
+
+In the [April plan](PATHS_TO_MONEY_PRODUCTS.md), working with artists and galleries would give collectors public examples of the assessment process. The team then intended to approach auction houses. Its third-phase targets were at least 500 certified works and 1,000 users.
 
 <sub>Mechanism · Stage · what is known about amounts</sub>
 

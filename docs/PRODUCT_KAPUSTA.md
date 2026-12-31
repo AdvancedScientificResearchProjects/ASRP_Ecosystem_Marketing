@@ -31,7 +31,7 @@
 
 **The name** was proposed by Denis Banchenko; this is described in the [2025 paper](https://doi.org/10.33140/JIBF.03.01.03). It has three meanings. "Kapusta" is the Russian word for cabbage, and in everyday Russian it also means money. The name is in honour of ASRP's Chief Technology Officer, Mykhailo Kapustin. And a head of cabbage is made of leaves that are taken off one after another, like layers of consciousness.
 
-**What the paper had in mind was wider.** The authors described Kapusta as a cryptocurrency on a blockchain designed to be protected against quantum computers. The papers of 2024 and 2025 promised a release soon. It did not take place: no token has been issued, and there is no decision about one.
+**From internal accounting to a token.** The 2024 and 2025 papers announced plans for an imminent release of Kapusta as a cryptocurrency on a quantum-resistant blockchain. No token has been issued. The current system records participants’ contributions on an internal balance.
 
 **The main unsolved point.** The rule "more for a dream confirmed by an event" can be introduced only after [GFS](PRODUCT_GFS.md#what-question-it-asks) starts to record forecasts before events. Otherwise people will be rewarded for matches found after the fact. And the rating has to show the number of all attempts next to the hits, otherwise the first place will go to whoever simply wrote down the most. There is also the opposite risk: if only matches are rewarded, it becomes profitable to stay silent about misses, and the reward rules will spoil the data. So a record without a match must count as a contribution too.
 
@@ -59,7 +59,7 @@ For people who use the school bot and keep a dream diary. Later, for everyone wh
 
 ## How it earns
 
-Kapusta brings in no money of its own today. Its job is to give people a reason to return to the diary. If the exchange opens, fees may follow; none is set.
+The internal balance is designed to reward participants for regular entries. The model provides for transaction fees. Rates have yet to be set and these transactions generate no income today.
 
 ## What it takes and gives
 

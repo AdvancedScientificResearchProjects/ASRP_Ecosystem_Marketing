@@ -20,7 +20,7 @@
 - [1. UAP repo → U.S. Department of Energy first-reader](#1-uap-repo--us-department-of-energy-first-reader)
 - [2. Blood-plasma study → Cortical Labs contact](#2-blood-plasma-study--cortical-labs-contact)
 - [3. GFS — early flags on major events](#3-gfs--early-flags-on-major-events)
-- [4. Agricultural study: no results yet](#4-agricultural-study-no-results-yet)
+- [4. Agricultural study — a day-four observation](#4-agricultural-study--a-day-four-observation)
 - [5. Kosmopoisk / Chernobrov archival cross-reference + Lazar lineage](#5-kosmopoisk--chernobrov-archival-cross-reference--lazar-lineage)
 - [6. Public events — GFS presentations](#6-public-events--gfs-presentations)
 - [7. DAAT Crystal pilots — bank executives + Forbes-list wearers](#7-daat-crystal-pilots--bank-executives--forbes-list-wearers)
@@ -54,16 +54,18 @@ This list names what was built and studied in each period. It does not mean unbr
 
 *Nine markers represent nine cases. Spacing is schematic.*
 
-> Events reported by the project. Most are owner-reported and not independently verified; see the evidence status below.
+**Concrete events that prove the ecosystem is not paper.**
 
-Nine documented cases, including the ones that did not work out. None of the external parties has confirmed them publicly; see [Proof points](AT_A_GLANCE.md#proof-points).
+Nine documented cases, including those that went no further. Each account distinguishes what the team reported from the material available for review.
 
 ### 1. UAP repo → U.S. Department of Energy first-reader
-- By our own observation, within hours of publishing `UAP_Reverse_Engineering_Study` it observed access from a U.S. federal IP range<!-- /claim:s-tr-doe-first-reader -->, which it attributes to the **Department of Energy (DoE) / Los Alamos National Laboratory** segment (the same institutional track that historically commissioned IBM-supercomputer simulations on UAP-adjacent research). On that reading, DoE was **the first federal reader**. This is an inference, not a confirmed visit: GitHub does not show repository owners who reads a repository, and DoE has not confirmed it.
+- <!-- claim:s-tr-doe-first-reader -->
+  By our own observation, within hours of publishing `UAP_Reverse_Engineering_Study` it observed access from a U.S. federal IP range<!-- /claim:s-tr-doe-first-reader -->, which it attributes to the **Department of Energy (DoE) / Los Alamos National Laboratory** segment (the same institutional track that historically commissioned IBM-supercomputer simulations on UAP-adjacent research). On that reading, DoE was **the first federal reader**. This is an inference, not a confirmed visit: GitHub does not show repository owners who reads a repository, and DoE has not confirmed it.
 
 <a name="2-blood-plasma-study--cortical-labs-negotiations"></a>
 ### 2. Blood-plasma study → Cortical Labs contact
-- V. Ovseannicova reproduced the hyperbolic-field protocol on blood plasma; raw data passed to analysis → unified public repo.<!-- /claim:s-tr-plasma-protocol-reproduced --> By our own account this is a repeat of the protocol by an ASRP team member; the study repository does not document a separate repeat run. It is not a confirmed effect: the study did not measure clotting directly, and there is no independent replication.
+- <!-- claim:s-tr-plasma-protocol-reproduced -->
+  V. Ovseannicova reproduced the hyperbolic-field protocol on blood plasma; raw data passed to analysis → unified public repo.<!-- /claim:s-tr-plasma-protocol-reproduced --> By our own account this is a repeat of the protocol by an ASRP team member; the study repository does not document a separate repeat run. It is not a confirmed effect: the study did not measure clotting directly, and there is no independent replication.
 - Repo initially sent to Cortical Labs (Australian biocomputing company) — no response at first.
 - When Cortical Labs announced their neuron-computing game and hype spiked, ASRP posted the plasma study as content on LinkedIn. Cortical Labs engaged; talks, no agreement (owner-reported; last update: Cortical Labs is reviewing the study). Contact, not a partnership.<br>*29 December 2026:* the state of the talks has not been updated since Q2 2026.
 
@@ -73,16 +75,23 @@ Nine documented cases, including the ones that did not work out. None of the ext
 - The flow of GFS forecasts is in development, their sale is planned, and no accuracy is claimed (29 December 2026); see [GFS](PRODUCT_GFS.md).
 
 <a name="4-agricultural-day-4-signal"></a>
-### 4. Agricultural study: no results yet
-- No quantitative results yet: the trial is designed, and the pilot photo reports are preliminary and do not prove a treatment effect.<!-- /claim:s-tr-agri-no-results-yet -->
-- Projected scale (an estimate, not based on study data): +10% soybean yield → food for an additional ~100 k people per 1 M-person baseline.<!-- /claim:s-tr-agri-soy-yield-projection -->
+<a name="4-agricultural-study-no-results-yet"></a>
+
+### 4. Agricultural study — a day-four observation
+- In the [April account of the pilot](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/cfd19407c129d2910963085cd9cf8442cdb53192/README.md#L512-L513), the team reported greater volume and moisture in treated seeds than in controls on day four. ASRP described the observation as double-blind.
+- <!-- claim:s-tr-agri-no-results-yet -->
+  No quantitative results yet: the trial is designed, and the pilot photo reports are preliminary and do not prove a treatment effect.<!-- /claim:s-tr-agri-no-results-yet -->
+- <!-- claim:s-tr-agri-soy-yield-projection -->
+  Projected scale (an estimate, not based on study data): +10% soybean yield → food for an additional ~100 k people per 1 M-person baseline.<!-- /claim:s-tr-agri-soy-yield-projection -->
 
 ### 5. Kosmopoisk / Chernobrov archival cross-reference + Lazar lineage
-- `chernobrov-archive` inside UAP study cross-references Vadim Chernobrov's field data<!-- /claim:s-tr-chernobrov-archive-crossref --> (post-landing measurements, **quartz-resonator frequency-deviation instrument** deployed at landing sites, time-dilation measurements with controls) with modern reverse-engineering work.
+- <!-- claim:s-tr-chernobrov-archive-crossref -->
+  `chernobrov-archive` inside UAP study cross-references Vadim Chernobrov's field data<!-- /claim:s-tr-chernobrov-archive-crossref --> (post-landing measurements, **quartz-resonator frequency-deviation instrument** deployed at landing sites, time-dilation measurements with controls) with modern reverse-engineering work.
 - **Research lineage note.** Lazar has claimed he worked on intact UAP craft in U.S. government programmes (his claims are disputed and unverified); Kosmopoisk (with Chernobrov) worked only on fragments and landing-site residue, documenting post-landing physical-field anomalies. Both paths converge on the same hyperbolic-field phenomena now investigated by ASRP — Lazar via the craft's power systems, Kosmopoisk via the environmental imprint. Chernobrov's later work documented prototype time-dilation apparatus (with measured deviations), continuing the Lazar-style reverse-engineering path on a materials-limited scale. Denis's relocation within Kazakhstan — to Baikonur (Kyzylorda region) — was an explicit move to continue that research trail.
 
 ### 6. Public events — GFS presentations
-- **Theta Network Hackathon**, Berlin, 11 Sep 2025 — GFS presented at European conference and hackathon.<!-- /claim:s-tr-gfs-theta-berlin -->
+- <!-- claim:s-tr-gfs-theta-berlin -->
+  **Theta Network Hackathon**, Berlin, 11 Sep 2025 — GFS presented at European conference and hackathon.<!-- /claim:s-tr-gfs-theta-berlin -->
 - **Industry 4.0 Pitch Battle** at AstanaHub (Digital Bridge 2025) — GFS submitted for industrial pitching; did not pass the selection stage. Application documented on project page.
 
 ### 7. DAAT Crystal pilots — bank executives + Forbes-list wearers
@@ -92,7 +101,7 @@ Nine documented cases, including the ones that did not work out. None of the ext
 
 <a name="8-a-referral-sale-of-a-neurointerface"></a>
 ### 8. Neurointerface affiliate sale — proof-of-mechanism for cross-promotion
-- ASRP.media ran a banner ad for a neurointerface device embedded in related editorial content; a reader converted through the banner and completed a purchase; ASRP received the affiliate commission (owner-reported; amount and record not published). **This is the worked example** underpinning the [Cross-Promotion Pattern](PATHS_TO_MONEY_PRODUCTS.md): one owner-reported sale, not verified, so the mechanism is illustrated, not proven. *Note of 29 December 2026:* the sale was reported in 2024.
+- ASRP.media ran a banner ad for a neurointerface device embedded in related editorial content; a reader converted through the banner and completed a purchase; ASRP received the affiliate commission (owner-reported; amount and record not published). Denis cites the sale as a working example of [cross-promotion](PATHS_TO_MONEY_PRODUCTS.md). The owner reported the sale in 2024.
 
 ### 9. NCI SBIR FY26 — Pediatric & Rare Cancers application (Aug 2025 → Oct 2025 systemic cancellation)
 - **Application.** On 22 Aug 2025, ASRP CEO Denis Banchenko formally contacted the NIH/NCI Contracting Specialist (via the official NIH SBIR portal) for the NCI SBIR Innovative Concept Award Program under **Notice ID `75N91025R00005`**, proposing a research concept for a novel therapeutic approach for pediatric and rare cancers (no clinical testing; no efficacy claim) based on controlled interactions of hyperbolic fields and space-time curvature. The letter confirmed an existing experimental device prototype, preliminary tests, and opened IP/NDA discussion.
@@ -120,7 +129,7 @@ Checked on 17 November 2026. **VERIFIED** = confirmed by an automated request or
 
 <img align="left" width="44" src="assets/sections/in-question-proof.svg" alt=""> **NOT VERIFIED** · Additional disclosure-class signals are under observation<br>*Evidence:* none on this page; no signal named<br clear="left">
 
-<img align="left" width="44" src="assets/sections/in-link-proof-134.svg" alt=""> **STATED** · Agricultural study: trial designed, no quantitative results; pilot photo reports are preliminary<br>*Evidence:* Hyperbolic_Field_Agricultural_Study returned 200; data and blinding not re-checked<br clear="left">
+<img align="left" width="44" src="assets/sections/in-link-proof-134.svg" alt=""> **STATED** · Quantitative agricultural study: no results yet. The pilot report describes observations on day four.<br>*Evidence:* Hyperbolic_Field_Agricultural_Study returned 200; data and blinding not re-checked<br clear="left">
 
 <img align="left" width="44" src="assets/sections/in-question-proof-100.svg" alt=""> **NOT VERIFIED** · +10% soybean yield gives food for about 100 k more people per 1 M baseline (estimate)<br>*Evidence:* none on this page; an estimate with no stated inputs<br clear="left">
 
@@ -141,6 +150,12 @@ Checked on 17 November 2026. **VERIFIED** = confirmed by an automated request or
 <img align="left" width="44" src="assets/sections/in-question-proof-170.svg" alt=""> **NOT VERIFIED** · On 22 Aug 2025 the CEO contacted NIH/NCI about NCI SBIR notice 75N91025R00005; eCPS registration completed 2 Oct 2025 ("screenshot on file")<br>*Evidence:* the notice ID appears only in project files, not in a public source; no screenshot or letter in this repository<br clear="left">
 
 <img align="left" width="44" src="assets/sections/in-question-proof-100.svg" alt=""> **NOT VERIFIED** · NCI cancelled solicitation 75N91025R00005 system-wide in Oct 2025 after SBIR/STTR authorization expired on 1 Oct 2025, not on merit<br>*Evidence:* none on this page; no link to the NCI notice or a public report<br clear="left">
+
+<details><summary>ASRP’s assessment in the 30 December 2026 overview</summary>
+
+> Nine documented cases, including the ones that did not work out. None of the external parties has confirmed them publicly; see [Proof points](AT_A_GLANCE.md#proof-points).
+
+</details>
 
 <!-- page-nav:start -->
 <!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->

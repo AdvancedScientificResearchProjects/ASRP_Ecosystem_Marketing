@@ -21,9 +21,9 @@
 
 > Statuses on this page are as of 30 December 2026. The system is planned: a patent application and early laboratory pilots. No effect has been established. It has no price and no sales.
 
-**A bold hypothesis and the way to test it.**
+**Emitter geometry and the field hypothesis**
 
-Some mathematicians describe space and time with a geometry in which distance works differently from the one we learn at school. It is called hyperbolic. ASRP asks whether a device built around that geometry could create a field that influences living matter. This is a hypothesis. Such a field is not part of established physics, and nobody has yet shown that it exists.
+FBHFS investigates a possible link between emitter geometry and a physical effect on a sample. The design draws on hyperbolic geometry. Our experiments address two distinct questions. Do sample properties vary across operating modes? Can instruments independently detect the field we propose as an explanation for such differences?
 
 ## What exactly is being tested
 
@@ -51,7 +51,7 @@ Some mathematicians describe space and time with a geometry in which distance wo
 
 The system has seven parts. A shaped body, such as a pyramid or a lens, is meant to concentrate the field. Coils or other sources excite it. Signals from a living body, such as an EEG or an ECG, can steer it. Control and focusing parts direct it at a target: cells, tissue or crystalline structures.
 
-The seventh part is the most interesting. It is a set of precise instruments, including quartz resonators, meant to check whether the field is really there.
+The seventh component is a measurement system that includes quartz resonators. Its purpose is to detect the proposed field independently of observations of the samples.
 
 ## What has been tried
 
@@ -103,7 +103,7 @@ The emitter plays different programmes, called channels. The channel numbers (17
 
 <img align="left" width="64" src="assets/sections/in-cap-research.svg" alt=""> **From these studies to courses and goods:**<br>[Research and IP](RESEARCH_AND_IP.md#root-two-the-hyperbolic-field).<br clear="left">
 
-The application itself names cells, tissues and crystalline structures. The link to the plasma, yeast and plant studies is ASRP's own statement.
+The application refers to cells, tissues and crystalline structures. At ASRP we investigate this hypothesis using plasma samples, yeast cultures and plants.
 
 <!-- page-nav:start -->
 <!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->

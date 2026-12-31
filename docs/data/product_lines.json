@@ -850,10 +850,10 @@
      "stage": "on",
      "en": "Dream diary in the school bot",
      "ru": "Дневник снов в боте школы",
-     "fact_en": "we state that dreams are collected; not independently verified",
-     "fact_ru": "мы заявляем, что сны собираются; независимо не проверено",
-     "detail_en": "A person writes dreams into the school bot. The bot works; that the dreams are collected for forecasting is our own statement and has not been independently verified.",
-     "detail_ru": "Человек записывает сны в бот школы. Бот работает; о том, что сны собирают для прогнозов, заявляет проект, это не проверено.",
+     "fact_en": "diary entries, research use requires consent",
+     "fact_ru": "записи в дневнике, для исследования требуется согласие",
+     "detail_en": "A person writes dreams into the school bot. In ASRP’s model, entries from the school bot are a primary data source for GFS. Using an entry for research requires separate consent from the participant.",
+     "detail_ru": "Человек записывает сны в бот школы. В модели ASRP записи из бота школы служат основным источником данных для GFS. Для использования записи в исследовании нужно отдельное согласие участника.",
      "sources": [
       "tz",
       "m-gms"
@@ -3481,8 +3481,8 @@
     "stage": "on",
     "en": "Entry: dream diary in the school bot",
     "ru": "Вход: дневник снов в боте школы",
-    "fact_en": "collection for forecasts is our own statement, not independently verified; an event diary and a neurointerface are planned",
-    "fact_ru": "о сборе для прогнозов заявляет проект, не проверено; дневник событий и нейроинтерфейс в планах",
+    "fact_en": "the diary is live, use of entries in GFS requires separate consent; an event diary and a neurointerface are planned",
+    "fact_ru": "дневник работает, использование записей в GFS требует отдельного согласия; дневник событий и нейроинтерфейс в планах",
     "sources": [
      "gms-paper",
      "m-gms"
@@ -3571,8 +3571,8 @@
     "kind": "product",
     "en": "writes down a dream",
     "ru": "записывает сон",
-    "detail_en": "A person writes a dream into the school bot. The bot works; that the dreams are collected for forecasts is our own statement and has not been independently verified.",
-    "detail_ru": "Человек записывает сон в бот школы. Бот работает; о том, что сны собирают для прогнозов, заявляет проект, это не проверено."
+    "detail_en": "A person writes a dream into the school bot. In ASRP’s model, entries from the school bot are a primary data source for GFS. Using an entry for research requires separate consent from the participant.",
+    "detail_ru": "Человек записывает сон в бот школы. В модели ASRP записи из бота школы служат основным источником данных для GFS. Для использования записи в исследовании нужно отдельное согласие участника."
    },
    {
     "from": "entry",
