@@ -9,9 +9,9 @@
 
 **Stage:** <img src="assets/sections/stage-0.en.svg" height="24" align="absmiddle" alt="running">
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-uap-study-mobile.en.svg"><img src="assets/sections/open-product-uap-study.en.svg" width="100%" alt="On a workbench lies an object that looks like a fossil sea urchin, with a ruler and a label with a question mark: its origin is not established. Above it are the three kinds of evidence being collected: people&#x27;s reports, compared photographs and archives."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-product-uap-study-mobile.en.svg"><img src="assets/sections/header-product-uap-study.en.svg" width="100%" alt="The sign of the UAP study in the centre and three signs around it: a document, a clock and an eye. We separate archived documents from interpretations and observational data. The hub has 11 strands; there has been one session of our own."></picture>
 
-*On a workbench lies an object that looks like a fossil sea urchin, with a ruler and a label with a question mark: its origin is not established. Above it are the three kinds of evidence being collected: people's reports, compared photographs and archives.*
+*The sign of the UAP study in the centre and three signs around it: a document, a clock and an eye. We separate archived documents from interpretations and observational data. The hub has 11 strands; there has been one session of our own.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-product-uap-study-mobile.en.svg"><img src="assets/sections/facts-product-uap-study.en.svg" width="100%" alt="In short. 11 tracks: in one hub (running); Open to all: a public hub (running); An experiment: a group session; A course: for engineers (in development)"></picture>
 
@@ -26,6 +26,10 @@ UAP stands for unidentified anomalous phenomena. ASRP studies them in the open: 
 ## What question it asks
 
 **The question:** what can honestly be learned about a strange object if nobody is taken at their word? The study puts together three kinds of information: people's accounts, machine analysis of images, and archives. Then it looks at which claims stand up to checking.
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-uap-study-mobile.en.svg"><img src="assets/sections/open-product-uap-study.en.svg" width="100%" alt="On a workbench lies an object that looks like a fossil sea urchin, with a ruler and a label with a question mark: its origin is not established. Above it are the three kinds of evidence being collected: people's reports, compared photographs and archives."></picture>
+
+*On a workbench lies an object that looks like a fossil sea urchin, with a ruler and a label with a question mark: its origin is not established. Above it are the three kinds of evidence being collected: people's reports, compared photographs and archives.*
 
 **There is one experiment of its own.** The object of the study is a small find that looks like a fossil sea urchin.
 

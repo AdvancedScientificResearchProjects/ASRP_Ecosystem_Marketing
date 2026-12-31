@@ -1384,7 +1384,8 @@
      ],
      "sub": "Открытое исследование неопознанных явлений",
      "desc": "На верстаке предмет, похожий на окаменелого морского ежа, рядом линейка и ярлык с вопросом: происхождение предмета не установлено. Сверху три вида сведений, которые о нём собирают: рассказы людей, сравнение снимков и архивы.",
-     "reason": "Вы увидели, как проверяют необычное. Дальше: карта, на которую соберут обычные наблюдения."
+     "reason": "Вы увидели, как проверяют необычное. Дальше: карта, на которую соберут обычные наблюдения.",
+     "hdesc": "Знак исследования UAP в центре и три знака вокруг него: документ, часы и глаз. Мы разделяем архивные документы, их интерпретации и данные наблюдений. В хабе 11 направлений; собственная сессия была одна."
     },
     "en": {
      "head": [
@@ -1393,7 +1394,8 @@
      ],
      "sub": "An open study of unidentified phenomena",
      "desc": "On a workbench lies an object that looks like a fossil sea urchin, with a ruler and a label with a question mark: its origin is not established. Above it are the three kinds of evidence being collected: people's reports, compared photographs and archives.",
-     "reason": "You have seen how the unusual is checked. Next: a map meant to collect ordinary observations."
+     "reason": "You have seen how the unusual is checked. Next: a map meant to collect ordinary observations.",
+     "hdesc": "The sign of the UAP study in the centre and three signs around it: a document, a clock and an eye. We separate archived documents from interpretations and observational data. The hub has 11 strands; there has been one session of our own."
     },
     "facts": [
      {
@@ -1452,7 +1454,8 @@
        "UAP Reverse Engineering course"
       ]
      }
-    ]
+    ],
+    "header": "header-product-uap-study"
    },
    "PRODUCT_ECOMONITOR": {
     "icon": "eco",
