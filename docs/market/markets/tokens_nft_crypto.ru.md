@@ -231,30 +231,30 @@
 
 ## Ключевые игроки
 
-*В каждой записи: игрок · страна · роль · [статус](../MARKET_METHODOLOGY.ru.md#3-словарь-статусов); ниже — один факт с источником.*
+*В обзоре представлены и организации за пределами [перечня целей ASRP](../../TARGET_MARKETS.ru.md). [Статус](../MARKET_METHODOLOGY.ru.md#3-словарь-статусов) относится к отдельной записи. Роль указана на дату источника.*
 
 *По статусам: VERIFIED 16. Остальные записи свёрнуты ниже: нажмите, чтобы открыть.*
 
-- **OpenSea** · US · действующий игрок · **VERIFIED**<br>SEC закрыла расследование в отношении OpenSea в Feb 2025 г. после уведомления Wells, направленного в Aug 2024. ([источник: cointelegraph.com](https://cointelegraph.com/news/sec-closes-investigation-nft-platform-opensea))
-- **US SEC** · US · регулятор · **VERIFIED**<br>Председатель Atkins (Nov 2025) заявляет, что, по его мнению, цифровые коллекционные предметы не являются ценными бумагами; таксономия будет рассмотрена Комиссией. ([источник: sec.gov](https://www.sec.gov/newsroom/speeches-statements/atkins-111225-secs-approach-digital-assets-inside-project-crypto))
-- **European Union (MiCA)** · EU · регулятор · **VERIFIED**<br>MiCA применяется с 30 Dec 2024; для публичных предложений свыше EUR 1m за 12 месяцев требуется white paper; уникальные невзаимозаменяемые криптоактивы вне сферы действия. ([источник: europa.eu](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R1114))
-- **AFSA / AIFC (Kazakhstan)** · KZ · регулятор · **VERIFIED**<br>Правила AIFC по деятельности с цифровыми активами существуют в версии V5 с поправками, вступающими в силу 1 Jan 2026; на странице не упоминаются предложения/выпуск токенов. ([источник: aifc.kz](https://aifc.kz/legal-framework/aifc-rules-on-digital-asset-activities/))
-- **QRL (Quantum Resistant Ledger)** · n/a · претендент · **VERIFIED**<br>На сайте проекта размещено «QRL 2.0 Release Candidate 1 (RC1) Imminent» от 2026-12-04 и описана цепочка, защищённая XMSS. ([источник: theqrl.org](https://www.theqrl.org))
+- **OpenSea** · US · действующий игрок · **VERIFIED** · R9-P01<br>SEC закрыла расследование в отношении OpenSea в феврале 2025 г. после уведомления Wells, направленного в августе 2024. ([источник: cointelegraph.com](https://cointelegraph.com/news/sec-closes-investigation-nft-platform-opensea))
+- **US SEC** · US · регулятор · **VERIFIED** · R9-P02<br>Председатель Atkins (ноябрь 2025) заявляет, что, по его мнению, цифровые коллекционные предметы не являются ценными бумагами; таксономия будет рассмотрена Комиссией. ([источник: sec.gov](https://www.sec.gov/newsroom/speeches-statements/atkins-111225-secs-approach-digital-assets-inside-project-crypto))
+- **European Union (MiCA)** · EU · регулятор · **VERIFIED** · R9-P03<br>MiCA применяется с 30 декабря 2024; для публичных предложений свыше EUR 1m за 12 месяцев требуется white paper; уникальные невзаимозаменяемые криптоактивы вне сферы действия. ([источник: europa.eu](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R1114))
+- **AFSA / AIFC (Kazakhstan)** · KZ · регулятор · **VERIFIED** · R9-P04<br>Правила AIFC по деятельности с цифровыми активами существуют в версии V5 с поправками, вступающими в силу 1 января 2026; на странице не упоминаются предложения/выпуск токенов. ([источник: aifc.kz](https://aifc.kz/legal-framework/aifc-rules-on-digital-asset-activities/))
+- **QRL (Quantum Resistant Ledger)** · n/a · претендент · **VERIFIED** · R9-P05<br>На сайте проекта размещено «QRL 2.0 Release Candidate 1 (RC1) Imminent» от 2026-12-04 и описана цепочка, защищённая XMSS. ([источник: theqrl.org](https://www.theqrl.org))
 
 <details>
-<summary><b>Ещё 11 игроков</b> — игрок, страна, роль, факт</summary>
+<summary><b>Ещё 10 игроков</b> — игрок, страна, роль, факт</summary>
 
-- **rwa.xyz** · n/a · платформа · **VERIFIED**<br>Публикует дашборд токенизированных RWA: распределённая стоимость $42.52B, 6,052,167 держателей на 2026-12-07. ([источник: rwa.xyz](https://app.rwa.xyz/))
-- **Chainalysis** · US · платформа · **VERIFIED**<br>Блокчейн-аналитическая фирма, опубликовавшая анализ wash trading с NFT в 2022 г. ([источник: chainalysis.com](https://www.chainalysis.com/blog/2022-crypto-crime-report-preview-nft-wash-trading-money-laundering/))
-- **rwa.xyz** · US · платформа · **VERIFIED**<br>Дашборд токенизированных активов; на 2026-12-08 показывает Distributed Asset Value $42.72B и Represented Asset Value $445.60B. ([источник: rwa.xyz](https://app.rwa.xyz/))
-- **AFSA / AIFC (Astana)** · Kazakhstan · регулятор · **VERIFIED**<br>Действующая версия правил в силе с 2026-01-01; лицензированным фирмам запрещена деятельность с utility-токенами и NFT, кроме хранения. ([источник: aifc.kz](https://aifc.kz/wp-content/uploads/2024/06/daa_v5_01.01.2026.pdf))
-- **European Supervisory Authorities (ESMA, EBA, EIOPA)** · EU · регулятор · **VERIFIED**<br>Совместная памятка гласит, что уникальные NFT вне MiCA, но NFT в серии или коллекции могут подпадать под неё. ([источник: europa.eu](https://www.eba.europa.eu/sites/default/files/2025-10/0b10e48a-1a95-404c-b771-8bdb6503aac1/Updated%20Joint%20ESAs%20Factsheet%20on%20crypto-assets_EN.pdf))
-- **Coinbase Global** · US · действующий игрок (назван в TARGET_MARKETS) · **VERIFIED**<br>Публичная криптобиржа; годовая отчётность в SEC XBRL. Последняя строка выручки в данных R20: R20-831. ([источник: sec.gov](https://data.sec.gov/api/xbrl/companyfacts/CIK0001679788.json))
-- **ESMA (MiCA)** · EU · регулятор · **VERIFIED**<br>Заявляет, что white paper в её реестре не проверяются и не одобряются ни одним компетентным органом; MiCA действует с июня 2023 г. ([источник: europa.eu](https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica))
-- **AFSA (AIFC)** · KZ · регулятор · **VERIFIED**<br>Правила о сборах в редакции с 1 декабря 2025 г. устанавливают сбор за заявку на Digital Asset Trading Facility 98 000 USD. ([источник: aifc.kz](https://aifc.kz/wp-content/uploads/2024/06/fees-rules-v18.-with-amendments-as-of-13-november-2025-commence-on-1-december-2025.pdf))
-- **Apple App Store** · US · платформа · **VERIFIED**<br>Small Business Program устанавливает для разработчиков комиссию 15% при годовой выручке до 1 млн USD. ([источник: apple.com](https://developer.apple.com/app-store/small-business-program/))
-- **CryptoSlam** · US · платформа · **VERIFIED**<br>Трекер NFT; только интерактивные панели с текущими данными. ([источник: cryptoslam.io](https://www.cryptoslam.io/))
-- **DappRadar** · — · платформа · **VERIFIED**<br>Издатель аналитики по dapp/NFT. ([источник: dappradar.com](https://dappradar.com/blog/state-of-the-dapp-industry-q3-2025))
+- **rwa.xyz** · n/a · платформа · **VERIFIED** · R9-P06<br>Публикует дашборд токенизированных RWA: распределённая стоимость $42.52B, 6,052,167 держателей на 2026-12-07. ([источник: rwa.xyz](https://app.rwa.xyz/))
+  - US · платформа · **VERIFIED** · R15-P02<br>Дашборд токенизированных активов; на 2026-12-08 показывает Distributed Asset Value $42.72B и Represented Asset Value $445.60B. ([источник: rwa.xyz](https://app.rwa.xyz/))
+- **Chainalysis** · US · платформа · **VERIFIED** · R15-P01<br>Блокчейн-аналитическая фирма, опубликовавшая анализ wash trading с NFT в 2022 г. ([источник: chainalysis.com](https://www.chainalysis.com/blog/2022-crypto-crime-report-preview-nft-wash-trading-money-laundering/))
+- **AFSA / AIFC (Astana)** · Kazakhstan · регулятор · **VERIFIED** · R15-P03<br>Действующая версия правил в силе с 2026-01-01; лицензированным фирмам запрещена деятельность с utility-токенами и NFT, кроме хранения. ([источник: aifc.kz](https://aifc.kz/wp-content/uploads/2024/06/daa_v5_01.01.2026.pdf))
+- **European Supervisory Authorities (ESMA, EBA, EIOPA)** · EU · регулятор · **VERIFIED** · R15-P04<br>Совместная памятка гласит, что уникальные NFT вне MiCA, но NFT в серии или коллекции могут подпадать под неё. ([источник: europa.eu](https://www.eba.europa.eu/sites/default/files/2025-10/0b10e48a-1a95-404c-b771-8bdb6503aac1/Updated%20Joint%20ESAs%20Factsheet%20on%20crypto-assets_EN.pdf))
+- **Coinbase Global** · US · действующий игрок (назван в TARGET_MARKETS) · **VERIFIED** · R20-P24<br>Публичная криптобиржа; годовая отчётность в SEC XBRL. Последняя строка выручки в данных R20: R20-831. ([источник: sec.gov](https://data.sec.gov/api/xbrl/companyfacts/CIK0001679788.json))
+- **ESMA (MiCA)** · EU · регулятор · **VERIFIED** · R21-P03<br>Заявляет, что white paper в её реестре не проверяются и не одобряются ни одним компетентным органом; MiCA действует с июня 2023 г. ([источник: europa.eu](https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica))
+- **AFSA (AIFC)** · KZ · регулятор · **VERIFIED** · R21-P04<br>Правила о сборах в редакции с 1 декабря 2025 г. устанавливают сбор за заявку на Digital Asset Trading Facility 98 000 USD. ([источник: aifc.kz](https://aifc.kz/wp-content/uploads/2024/06/fees-rules-v18.-with-amendments-as-of-13-november-2025-commence-on-1-december-2025.pdf))
+- **Apple App Store** · US · платформа · **VERIFIED** · R21-P08<br>Small Business Program устанавливает для разработчиков комиссию 15% при годовой выручке до 1 млн USD. ([источник: apple.com](https://developer.apple.com/app-store/small-business-program/))
+- **CryptoSlam** · US · платформа · **VERIFIED** · R18-P13<br>Трекер NFT; только интерактивные панели с текущими данными. ([источник: cryptoslam.io](https://www.cryptoslam.io/))
+- **DappRadar** · — · платформа · **VERIFIED** · R18-P14<br>Издатель аналитики по dapp/NFT. ([источник: dappradar.com](https://dappradar.com/blog/state-of-the-dapp-industry-q3-2025))
 
 </details>
 

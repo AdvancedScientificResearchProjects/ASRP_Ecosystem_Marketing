@@ -102,12 +102,12 @@
 
 ## Ключевые игроки
 
-*В каждой записи: игрок · страна · роль · [статус](../MARKET_METHODOLOGY.ru.md#3-словарь-статусов); ниже — один факт с источником.*
+*В обзоре представлены и организации за пределами [перечня целей ASRP](../../TARGET_MARKETS.ru.md). [Статус](../MARKET_METHODOLOGY.ru.md#3-словарь-статусов) относится к отдельной записи. Роль указана на дату источника.*
 
-- **Lonza** · CH · действующий игрок · **VERIFIED**<br>Крупный CDMO; продажи непрерывающегося CDMO за FY2025 CHF 6.5 bn. ([источник: sgx.com](https://links.sgx.com/1.0.0/corporate-announcements/JX40DSPFWE3XG83V/873318_20260128_News%20Release_Lonza%20Full-Year%20Results%202025_FINAL_SGX.pdf))
-- **US FDA CDER** · US · регулятор · **VERIFIED**<br>Одобрила 46 новых лекарств в 2025 г. ([источник: fda.gov](https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025))
-- **Sartorius AG (Bioprocess Solutions)** · DE · действующий игрок · **VERIFIED**<br>Bioprocess Solutions - более трёх четвертей продаж группы; расходные материалы, такие как фильтры и одноразовые пакеты, составляют значительное большинство подразделения. ([источник: investegate.co.uk](https://www.investegate.co.uk/announcement/eqs/sartorius-ag-pref-shs--0nir/eqs-news-sartorius-achieves-considerable-pro-/9403231))
-- **Danaher Corporation (Biotechnology segment, Cytiva / Pall)** · US · действующий игрок · **VERIFIED**<br>Сегмент Biotechnology - биопроцессинговое направление; 10-K ожидает продолжения роста расходных материалов за счёт спроса на моноклональные антитела в 2026 г. ([источник: sec.gov](https://www.sec.gov/Archives/edgar/data/313616/000031361626000062/dhr-20251231.htm))
+- **Lonza** · CH · действующий игрок · **VERIFIED** · R3-P22<br>Крупный CDMO; продажи непрерывающегося CDMO за FY2025 CHF 6.5 млрд. ([источник: sgx.com](https://links.sgx.com/1.0.0/corporate-announcements/JX40DSPFWE3XG83V/873318_20260128_News%20Release_Lonza%20Full-Year%20Results%202025_FINAL_SGX.pdf))
+- **US FDA CDER** · US · регулятор · **VERIFIED** · R3-P23<br>Одобрила 46 новых лекарств в 2025 г. ([источник: fda.gov](https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025))
+- **Sartorius AG (Bioprocess Solutions)** · DE · действующий игрок · **VERIFIED** · R13-P05<br>Bioprocess Solutions - более трёх четвертей продаж группы; расходные материалы, такие как фильтры и одноразовые пакеты, составляют значительное большинство подразделения. ([источник: investegate.co.uk](https://www.investegate.co.uk/announcement/eqs/sartorius-ag-pref-shs--0nir/eqs-news-sartorius-achieves-considerable-pro-/9403231))
+- **Danaher Corporation (Biotechnology segment, Cytiva / Pall)** · US · действующий игрок · **VERIFIED** · R13-P06<br>Сегмент Biotechnology - биопроцессинговое направление; 10-K ожидает продолжения роста расходных материалов за счёт спроса на моноклональные антитела в 2026 г. ([источник: sec.gov](https://www.sec.gov/Archives/edgar/data/313616/000031361626000062/dhr-20251231.htm))
 
 ## Рассчитано скриптом
 

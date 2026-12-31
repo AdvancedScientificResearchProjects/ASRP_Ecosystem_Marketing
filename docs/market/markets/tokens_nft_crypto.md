@@ -231,30 +231,30 @@ Positions differ by segment. The BIS calls tokenisation of money, securities and
 
 ## Key players
 
-*Each entry: player · country · role · [status](../MARKET_METHODOLOGY.md#3-status-vocabulary); then one sourced fact.*
+*This review includes organisations beyond [ASRP’s outreach list](../../TARGET_MARKETS.md). [Status](../MARKET_METHODOLOGY.md#3-status-vocabulary) applies to each record. Roles reflect the period covered by the source.*
 
 *By status: VERIFIED 16. The rest is folded below: tap to open.*
 
-- **OpenSea** · US · incumbent · **VERIFIED**<br>SEC closed its investigation into OpenSea in Feb 2025 after a Wells notice issued Aug 2024. ([source: cointelegraph.com](https://cointelegraph.com/news/sec-closes-investigation-nft-platform-opensea))
-- **US SEC** · US · regulator · **VERIFIED**<br>Chair Atkins (Nov 2025) says digital collectibles are not securities in his opinion; taxonomy to be considered by Commission. ([source: sec.gov](https://www.sec.gov/newsroom/speeches-statements/atkins-111225-secs-approach-digital-assets-inside-project-crypto))
-- **European Union (MiCA)** · EU · regulator · **VERIFIED**<br>MiCA applies from 30 Dec 2024; white paper required for public offers above EUR 1m/12 months; unique non-fungible crypto-assets outside scope. ([source: europa.eu](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R1114))
-- **AFSA / AIFC (Kazakhstan)** · KZ · regulator · **VERIFIED**<br>AIFC Rules on Digital Asset Activities exist as V5 with amendments commencing 1 Jan 2026; page does not mention token offerings/issuance. ([source: aifc.kz](https://aifc.kz/legal-framework/aifc-rules-on-digital-asset-activities/))
-- **QRL (Quantum Resistant Ledger)** · n/a · challenger · **VERIFIED**<br>Project site posts "QRL 2.0 Release Candidate 1 (RC1) Imminent" dated 2026-12-04 and describes XMSS-secured chain. ([source: theqrl.org](https://www.theqrl.org))
+- **OpenSea** · US · incumbent · **VERIFIED** · R9-P01<br>SEC closed its investigation into OpenSea in Feb 2025 after a Wells notice issued Aug 2024. ([source: cointelegraph.com](https://cointelegraph.com/news/sec-closes-investigation-nft-platform-opensea))
+- **US SEC** · US · regulator · **VERIFIED** · R9-P02<br>Chair Atkins (Nov 2025) says digital collectibles are not securities in his opinion; taxonomy to be considered by Commission. ([source: sec.gov](https://www.sec.gov/newsroom/speeches-statements/atkins-111225-secs-approach-digital-assets-inside-project-crypto))
+- **European Union (MiCA)** · EU · regulator · **VERIFIED** · R9-P03<br>MiCA applies from 30 Dec 2024; white paper required for public offers above EUR 1m/12 months; unique non-fungible crypto-assets outside scope. ([source: europa.eu](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R1114))
+- **AFSA / AIFC (Kazakhstan)** · KZ · regulator · **VERIFIED** · R9-P04<br>AIFC Rules on Digital Asset Activities exist as V5 with amendments commencing 1 Jan 2026; page does not mention token offerings/issuance. ([source: aifc.kz](https://aifc.kz/legal-framework/aifc-rules-on-digital-asset-activities/))
+- **QRL (Quantum Resistant Ledger)** · n/a · challenger · **VERIFIED** · R9-P05<br>Project site posts "QRL 2.0 Release Candidate 1 (RC1) Imminent" dated 2026-12-04 and describes XMSS-secured chain. ([source: theqrl.org](https://www.theqrl.org))
 
 <details>
-<summary><b>Remaining 11 key players</b> — player, country, role, fact</summary>
+<summary><b>Remaining 10 key players</b> — player, country, role, fact</summary>
 
-- **rwa.xyz** · n/a · platform · **VERIFIED**<br>Publishes tokenized RWA dashboard: distributed value $42.52B, 6,052,167 holders on 2026-12-07. ([source: rwa.xyz](https://app.rwa.xyz/))
-- **Chainalysis** · US · platform · **VERIFIED**<br>Blockchain-analytics firm that published the 2022 NFT wash-trading analysis. ([source: chainalysis.com](https://www.chainalysis.com/blog/2022-crypto-crime-report-preview-nft-wash-trading-money-laundering/))
-- **rwa.xyz** · US · platform · **VERIFIED**<br>Tokenised-asset dashboard; on 2026-12-08 it shows Distributed Asset Value $42.72B and Represented Asset Value $445.60B. ([source: rwa.xyz](https://app.rwa.xyz/))
-- **AFSA / AIFC (Astana)** · Kazakhstan · regulator · **VERIFIED**<br>Current rulebook version in force from 2026-01-01; authorised firms barred from utility-token and NFT activity except custody. ([source: aifc.kz](https://aifc.kz/wp-content/uploads/2024/06/daa_v5_01.01.2026.pdf))
-- **European Supervisory Authorities (ESMA, EBA, EIOPA)** · EU · regulator · **VERIFIED**<br>Joint factsheet says unique NFTs are outside MiCA but NFTs in a series or collection may be inside. ([source: europa.eu](https://www.eba.europa.eu/sites/default/files/2025-10/0b10e48a-1a95-404c-b771-8bdb6503aac1/Updated%20Joint%20ESAs%20Factsheet%20on%20crypto-assets_EN.pdf))
-- **Coinbase Global** · US · incumbent (named in TARGET_MARKETS) · **VERIFIED**<br>Listed crypto exchange; annual accounts in SEC XBRL. Latest revenue row in R20 figures: R20-831. ([source: sec.gov](https://data.sec.gov/api/xbrl/companyfacts/CIK0001679788.json))
-- **ESMA (MiCA)** · EU · regulator · **VERIFIED**<br>States that white papers in its register are not reviewed or approved by any competent authority; MiCA in force since June 2023. ([source: europa.eu](https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica))
-- **AFSA (AIFC)** · KZ · regulator · **VERIFIED**<br>Fees Rules amended from 1 Dec 2025 set a 98 000 USD application fee for a Digital Asset Trading Facility. ([source: aifc.kz](https://aifc.kz/wp-content/uploads/2024/06/fees-rules-v18.-with-amendments-as-of-13-november-2025-commence-on-1-december-2025.pdf))
-- **Apple App Store** · US · platform · **VERIFIED**<br>Small Business Program gives 15% commission to developers up to 1 million USD annual proceeds. ([source: apple.com](https://developer.apple.com/app-store/small-business-program/))
-- **CryptoSlam** · US · platform · **VERIFIED**<br>NFT tracker; live panels only. ([source: cryptoslam.io](https://www.cryptoslam.io/))
-- **DappRadar** · — · platform · **VERIFIED**<br>Dapp/NFT analytics publisher. ([source: dappradar.com](https://dappradar.com/blog/state-of-the-dapp-industry-q3-2025))
+- **rwa.xyz** · n/a · platform · **VERIFIED** · R9-P06<br>Publishes tokenized RWA dashboard: distributed value $42.52B, 6,052,167 holders on 2026-12-07. ([source: rwa.xyz](https://app.rwa.xyz/))
+  - US · platform · **VERIFIED** · R15-P02<br>Tokenised-asset dashboard; on 2026-12-08 it shows Distributed Asset Value $42.72B and Represented Asset Value $445.60B. ([source: rwa.xyz](https://app.rwa.xyz/))
+- **Chainalysis** · US · platform · **VERIFIED** · R15-P01<br>Blockchain-analytics firm that published the 2022 NFT wash-trading analysis. ([source: chainalysis.com](https://www.chainalysis.com/blog/2022-crypto-crime-report-preview-nft-wash-trading-money-laundering/))
+- **AFSA / AIFC (Astana)** · Kazakhstan · regulator · **VERIFIED** · R15-P03<br>Current rulebook version in force from 2026-01-01; authorised firms barred from utility-token and NFT activity except custody. ([source: aifc.kz](https://aifc.kz/wp-content/uploads/2024/06/daa_v5_01.01.2026.pdf))
+- **European Supervisory Authorities (ESMA, EBA, EIOPA)** · EU · regulator · **VERIFIED** · R15-P04<br>Joint factsheet says unique NFTs are outside MiCA but NFTs in a series or collection may be inside. ([source: europa.eu](https://www.eba.europa.eu/sites/default/files/2025-10/0b10e48a-1a95-404c-b771-8bdb6503aac1/Updated%20Joint%20ESAs%20Factsheet%20on%20crypto-assets_EN.pdf))
+- **Coinbase Global** · US · incumbent (named in TARGET_MARKETS) · **VERIFIED** · R20-P24<br>Listed crypto exchange; annual accounts in SEC XBRL. Latest revenue row in R20 figures: R20-831. ([source: sec.gov](https://data.sec.gov/api/xbrl/companyfacts/CIK0001679788.json))
+- **ESMA (MiCA)** · EU · regulator · **VERIFIED** · R21-P03<br>States that white papers in its register are not reviewed or approved by any competent authority; MiCA in force since June 2023. ([source: europa.eu](https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica))
+- **AFSA (AIFC)** · KZ · regulator · **VERIFIED** · R21-P04<br>Fees Rules amended from 1 Dec 2025 set a 98 000 USD application fee for a Digital Asset Trading Facility. ([source: aifc.kz](https://aifc.kz/wp-content/uploads/2024/06/fees-rules-v18.-with-amendments-as-of-13-november-2025-commence-on-1-december-2025.pdf))
+- **Apple App Store** · US · platform · **VERIFIED** · R21-P08<br>Small Business Program gives 15% commission to developers up to 1 million USD annual proceeds. ([source: apple.com](https://developer.apple.com/app-store/small-business-program/))
+- **CryptoSlam** · US · platform · **VERIFIED** · R18-P13<br>NFT tracker; live panels only. ([source: cryptoslam.io](https://www.cryptoslam.io/))
+- **DappRadar** · — · platform · **VERIFIED** · R18-P14<br>Dapp/NFT analytics publisher. ([source: dappradar.com](https://dappradar.com/blog/state-of-the-dapp-industry-q3-2025))
 
 </details>
 

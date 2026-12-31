@@ -138,26 +138,20 @@ The views differ on whether the category works. Mordor Intelligence argues that 
 
 ## Key players
 
-*Each entry: player · country · role · [status](../MARKET_METHODOLOGY.md#3-status-vocabulary); then one sourced fact.*
+*This review includes organisations beyond [ASRP’s outreach list](../../TARGET_MARKETS.md). [Status](../MARKET_METHODOLOGY.md#3-status-vocabulary) applies to each record. Roles reflect the period covered by the source.*
 
-*By status: VERIFIED 7 · SECONDARY 3. The rest is folded below: tap to open.*
+*By status: VERIFIED 7 · SECONDARY 3.*
 
-- **Syngenta Group** · CH/CN · outreach target · **VERIFIED**<br>$28.4B group sales in 2025; biologicals (incl. biostimulants) growing double-digit. ([source: syngentagroup.com](https://www.syngentagroup.com/sites/default/files/2026-03/260331-Syngenta-Group-FYR-Q4-EN_1e822b2f.pdf))
-- **Bayer Crop Science** · DE · outreach target · **SECONDARY**<br>EUR 21.6B division sales in 2025, the largest of the named targets. ([source: chemeurope.com](https://www.chemeurope.com/en/news/1188215/))
-- **Corteva Agriscience** · US · outreach target · **SECONDARY**<br>Announced on 1 Oct 2025 its intent to separate Seed and Crop Protection into two companies. ([source: sec.gov](https://www.sec.gov/Archives/edgar/data/1755672/000175567226000004/ctva-20251231.htm))
-- **Limagrain** · FR · outreach target · **VERIFIED**<br>Farmer-owned cooperative; calls itself the 4th largest seed company in the world. 'Seed-fund supplier' in TARGET_MARKETS has no basis on the company site. ([source: limagrain.com](https://www.limagrain.com/en/news/key-figures-for-limagrain-s-2024-2025-financial-year-and-our-businesses))
-- **BASF Agricultural Solutions** · DE · incumbent · **VERIFIED**<br>EUR 9.6B segment sales in 2025. ([source: basf.com](https://report.basf.com/2025/en/combined-managements-report/basf-groups-business-year/segments/agricultural-solutions.html))
-
-<details>
-<summary><b>Remaining 5 key players</b> — player, country, role, fact</summary>
-
-- **Bayer Crop Science** · Germany · incumbent (named in TARGET_MARKETS) · **VERIFIED**<br>Crop Science division sales of EUR 21.622 billion in 2025; group net income negative because of litigation special charges. ([source: bayer.com](https://www.bayer.com/media/en-us/bayer-delivers-upgraded-2025-ambition-projects-solid-2026-focused-on-strategic-priorities/))
-- **Corteva Agriscience** · US · incumbent (named in TARGET_MARKETS) · **SECONDARY**<br>FY2025 Seed net sales of $9,898 million and Crop Protection of $7,503 million (press release mirror). ([source: seekingalpha.com](https://seekingalpha.com/pr/20386889))
-- **Limagrain / Vilmorin & Cie** · France · incumbent (named in TARGET_MARKETS) · **VERIFIED**<br>Vilmorin & Cie (listed seed arm) FY2024-25 sales of 1,949 million euros; Vegetable Seeds up, Field Seeds down. ([source: vilmorincie.com](https://api.vilmorincie.com/uploads/2024_2025_Annual_results_VCO_EN_5951b9b7f2.pdf))
-- **Corteva, Inc.** · US · incumbent (named in TARGET_MARKETS) · **VERIFIED**<br>Listed seed/crop-protection company; bought Stoller and Symborg (biologicals). Latest revenue row in R20 figures: R20-258. ([source: sec.gov](https://data.sec.gov/api/xbrl/companyfacts/CIK0001755672.json))
-- **FMC Corporation** · US · incumbent (named in TARGET_MARKETS) · **VERIFIED**<br>Listed crop-protection company; annual accounts in SEC XBRL. Latest revenue row in R20 figures: R20-268. ([source: sec.gov](https://data.sec.gov/api/xbrl/companyfacts/CIK0000037785.json))
-
-</details>
+- **Syngenta Group** · CH/CN · outreach target · **VERIFIED** · R1-P09<br>$28.4B group sales in 2025; biologicals (incl. biostimulants) growing double-digit. ([source: syngentagroup.com](https://www.syngentagroup.com/sites/default/files/2026-03/260331-Syngenta-Group-FYR-Q4-EN_1e822b2f.pdf))
+- **Bayer Crop Science** · DE · outreach target · **SECONDARY** · R1-P10<br>EUR 21.6B division sales in 2025, the largest of the named targets. ([source: chemeurope.com](https://www.chemeurope.com/en/news/1188215/))
+  - Germany · incumbent (named in TARGET_MARKETS) · **VERIFIED** · R10-P13<br>Crop Science division sales of EUR 21.622 billion in 2025; group net income negative because of litigation special charges. ([source: bayer.com](https://www.bayer.com/media/en-us/bayer-delivers-upgraded-2025-ambition-projects-solid-2026-focused-on-strategic-priorities/))
+- **Corteva Agriscience** · US · outreach target · **SECONDARY** · R1-P11<br>Announced on 1 Oct 2025 its intent to separate Seed and Crop Protection into two companies. ([source: sec.gov](https://www.sec.gov/Archives/edgar/data/1755672/000175567226000004/ctva-20251231.htm))
+  - US · incumbent (named in TARGET_MARKETS) · **SECONDARY** · R10-P14<br>FY2025 Seed net sales of $9,898 million and Crop Protection of $7,503 million (press release mirror). ([source: seekingalpha.com](https://seekingalpha.com/pr/20386889))
+- **Limagrain** · FR · outreach target · **VERIFIED** · R1-P12<br>Farmer-owned cooperative; calls itself the 4th largest seed company in the world. 'Seed-fund supplier' in TARGET_MARKETS has no basis on the company site. ([source: limagrain.com](https://www.limagrain.com/en/news/key-figures-for-limagrain-s-2024-2025-financial-year-and-our-businesses))
+- **BASF Agricultural Solutions** · DE · incumbent · **VERIFIED** · R1-P13<br>EUR 9.6B segment sales in 2025. ([source: basf.com](https://report.basf.com/2025/en/combined-managements-report/basf-groups-business-year/segments/agricultural-solutions.html))
+- **Limagrain / Vilmorin & Cie** · France · incumbent (named in TARGET_MARKETS) · **VERIFIED** · R10-P15<br>Vilmorin & Cie (listed seed arm) FY2024-25 sales of 1,949 million euros; Vegetable Seeds up, Field Seeds down. ([source: vilmorincie.com](https://api.vilmorincie.com/uploads/2024_2025_Annual_results_VCO_EN_5951b9b7f2.pdf))
+- **Corteva, Inc.** · US · incumbent (named in TARGET_MARKETS) · **VERIFIED** · R20-P12<br>Listed seed/crop-protection company; bought Stoller and Symborg (biologicals). Latest revenue row in R20 figures: R20-258. ([source: sec.gov](https://data.sec.gov/api/xbrl/companyfacts/CIK0001755672.json))
+- **FMC Corporation** · US · incumbent (named in TARGET_MARKETS) · **VERIFIED** · R20-P13<br>Listed crop-protection company; annual accounts in SEC XBRL. Latest revenue row in R20 figures: R20-268. ([source: sec.gov](https://data.sec.gov/api/xbrl/companyfacts/CIK0000037785.json))
 
 ## Derived by script
 

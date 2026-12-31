@@ -98,16 +98,18 @@ The views on mycoprotein are mostly cautionary, with one favourable. ENOUGH's co
 
 ## Key players
 
-*Each entry: player · country · role · [status](../MARKET_METHODOLOGY.md#3-status-vocabulary); then one sourced fact.*
+*This review includes organisations beyond [ASRP’s outreach list](../../TARGET_MARKETS.md). [Status](../MARKET_METHODOLOGY.md#3-status-vocabulary) applies to each record. Roles reflect the period covered by the source.*
 
-- **Monterey Mushrooms** · US · outreach target · **VERIFIED**<br>Describes itself as 'a leading mushroom grower in North America'; 'vertical mushroom leader' is not the company's wording. ([source: montereymushrooms.com](https://www.montereymushrooms.com/about-monterey-mushrooms))
-- **Promyc (Naplasol, VEOS Group; ex-Mycorena)** · BE · outreach target · **SECONDARY**<br>Mycorena went bankrupt in 2024 and was acquired by Naplasol (VEOS Group); Promyc is now made in Bree, Belgium. TARGET_MARKETS calls this a 'reorganisation'. ([source: vegconomist.com](https://vegconomist.com/company-news/mycorena-acquired-by-naplasol-member-veos-group/))
-- **MycoTechnology** · US · outreach target · **UNKNOWN**<br>Current status not checked against a source in this work.
-- **Marlow Foods (Quorn)** · UK · incumbent · **VERIFIED**<br>Largest UK meat-free brand owner; 2025 group revenue 184.5 GBP million, operating loss 14.5 GBP million; subsidiary of Monde Nissin. ([source: service.gov.uk](https://find-and-update.company-information.service.gov.uk/company/01752242/filing-history/MzUxNzUwMTc0NWFkaXF6a2N4/document?format=pdf&download=0))
-- **ENOUGH (ABUNDA)** · UK/Netherlands · challenger · **SECONDARY**<br>Exploring strategic options including sale of its Sas van Gent plant after three years of operational problems (Nov 2026). ([source: agfundernews.com](https://agfundernews.com/exclusive-enough-food-weighs-future-of-mycoprotein-plant-as-production-challenges-force-rethink))
-- **MycoTechnology** · US · outreach target · **SECONDARY**<br>Series E of $85M closed March 2022 (total over $200M); no 2025-2026 news found; company website did not respond. ([source: vegconomist.com](https://vegconomist.com/fungi-mushrooms-mycelium/mycotechnology-closes-85m-series-e/))
-- **Monde Nissin (Quorn)** · PH · incumbent (named in TARGET_MARKETS) · **VERIFIED**<br>Owner of Quorn mycoprotein brand; reports impairments mainly on Meat Alternative business. See R20-1386. ([source: mondenissin.com](https://mondenissin.com/wp-content/uploads/2025/04/Monde-Nissin-Corporation_2024-Annual-Report-17A-with-Annexes_15April2025-1.pdf))
-- **Marlow Foods Limited (Quorn)** · GB · incumbent (named in TARGET_MARKETS) · **VERIFIED**<br>Quorn owner; company states underlying operating loss halved in 2025 and £30m borrowing repaid; outcome loss_making. See R27-117. ([source: quorn.co.uk](https://www.quorn.co.uk/company/press/marlow-foods-2025-accounts))
+*By status: VERIFIED 4 · SECONDARY 3 · UNKNOWN 1.*
+
+- **Monterey Mushrooms** · US · outreach target · **VERIFIED** · R1-P17<br>Describes itself as 'a leading mushroom grower in North America'; 'vertical mushroom leader' is not the company's wording. ([source: montereymushrooms.com](https://www.montereymushrooms.com/about-monterey-mushrooms))
+- **Promyc (Naplasol, VEOS Group; ex-Mycorena)** · BE · Role at the time — outreach target · **SECONDARY** · R1-P18<br>Mycorena went bankrupt in 2024 and was acquired by Naplasol (VEOS Group); Promyc is now made in Bree, Belgium. TARGET_MARKETS calls this a 'reorganisation'. ([source: vegconomist.com](https://vegconomist.com/company-news/mycorena-acquired-by-naplasol-member-veos-group/))
+- **MycoTechnology** · US · outreach target · **UNKNOWN** · R1-P19<br>Current status not checked against a source in this work.
+  - US · outreach target · **SECONDARY** · R10-P23<br>Series E of $85M closed March 2022 (total over $200M); no 2025-2026 news found; company website did not respond. ([source: vegconomist.com](https://vegconomist.com/fungi-mushrooms-mycelium/mycotechnology-closes-85m-series-e/))
+- **Marlow Foods (Quorn)** · UK · incumbent · **VERIFIED** · R10-P21<br>Largest UK meat-free brand owner; 2025 group revenue 184.5 GBP million, operating loss 14.5 GBP million; subsidiary of Monde Nissin. ([source: service.gov.uk](https://find-and-update.company-information.service.gov.uk/company/01752242/filing-history/MzUxNzUwMTc0NWFkaXF6a2N4/document?format=pdf&download=0))
+- **ENOUGH (ABUNDA)** · UK/Netherlands · challenger · **SECONDARY** · R10-P22<br>Exploring strategic options including sale of its Sas van Gent plant after three years of operational problems (Nov 2026). ([source: agfundernews.com](https://agfundernews.com/exclusive-enough-food-weighs-future-of-mycoprotein-plant-as-production-challenges-force-rethink))
+- **Monde Nissin (Quorn)** · PH · incumbent (named in TARGET_MARKETS) · **VERIFIED** · R20-P38<br>Owner of Quorn mycoprotein brand; reports impairments mainly on Meat Alternative business. See R20-1386. ([source: mondenissin.com](https://mondenissin.com/wp-content/uploads/2025/04/Monde-Nissin-Corporation_2024-Annual-Report-17A-with-Annexes_15April2025-1.pdf))
+- **Marlow Foods Limited (Quorn)** · GB · incumbent (named in TARGET_MARKETS) · **VERIFIED** · R27-P06<br>Quorn owner; company states underlying operating loss halved in 2025 and £30m borrowing repaid; outcome loss_making. See R27-117. ([source: quorn.co.uk](https://www.quorn.co.uk/company/press/marlow-foods-2025-accounts))
 
 ## Derived by script
 

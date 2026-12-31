@@ -167,29 +167,29 @@ The register holds optimistic and sceptical positions. A meta-analysis of random
 
 ## Key players
 
-*Each entry: player · country · role · [status](../MARKET_METHODOLOGY.md#3-status-vocabulary); then one sourced fact.*
+*This review includes organisations beyond [ASRP’s outreach list](../../TARGET_MARKETS.md). [Status](../MARKET_METHODOLOGY.md#3-status-vocabulary) applies to each record. Roles reflect the period covered by the source.*
 
 *By status: VERIFIED 7 · SECONDARY 4 · UNKNOWN 4. The rest is folded below: tap to open.*
 
-- **Glanbia Performance Nutrition** · IE · outreach target · **VERIFIED**<br>Glanbia's Performance Nutrition segment is still operating and reports FY2025 revenue and a margin cut by record whey costs; it sold non-core brands SlimFast and Body & Fit. ([source: investegate.co.uk](https://www.investegate.co.uk/announcement/rns/glanbia-cdi---glb/glanbia-full-year-2025-results/9445349))
-- **Abbott Laboratories (Nutrition)** · US · outreach target · **SECONDARY**<br>Abbott Nutrition is a large, mostly paediatric and adult medical/consumer nutrition business, shrinking in Q4 2025; it is not a sports-nutrition specialist. ([source: mediaroom.com](https://abbott.mediaroom.com/2026-01-22-Abbott-Reports-Fourth-Quarter-and-Full-Year-2025-Results-Issues-2026-Financial-Outlook))
-- **dsm-firmenich (Health, Nutrition & Care)** · NL/CH · outreach target · **VERIFIED**<br>dsm-firmenich remains an ingredient supplier; HNC contains dietary supplements and early life nutrition; Animal Nutrition & Health is being divested (reported by search summary). ([source: dsm-firmenich.com](https://annualreport.dsm-firmenich.com/2025/financial-statements/consolidated-financial-statements/notes/net-sales-and-costs.html))
-- **BellRing Brands (Premier Protein, Dymatize)** · US · incumbent · **VERIFIED**<br>Listed protein shake/powder company, FY2025 net sales grew 16.1%. ([source: bellring.com](https://bellring.com/news/bellring-brands-reports-results-fourth-quarter-and-fiscal-year-5))
-- **The Simply Good Foods Company** · US · incumbent · **SECONDARY**<br>Owner of Quest and OWYN; Atkins brand impaired. ([source: sec.gov](https://www.sec.gov/Archives/edgar/data/1702744/000170274425000043/a991_pressreleasexq4x2025.htm))
+- **Glanbia Performance Nutrition** · IE · outreach target · **VERIFIED** · R4-P01<br>Glanbia's Performance Nutrition segment is still operating and reports FY2025 revenue and a margin cut by record whey costs; it sold non-core brands SlimFast and Body & Fit. ([source: investegate.co.uk](https://www.investegate.co.uk/announcement/rns/glanbia-cdi---glb/glanbia-full-year-2025-results/9445349))
+- **Abbott Laboratories (Nutrition)** · US · outreach target · **SECONDARY** · R4-P02<br>Abbott Nutrition is a large, mostly paediatric and adult medical/consumer nutrition business, shrinking in Q4 2025; it is not a sports-nutrition specialist. ([source: mediaroom.com](https://abbott.mediaroom.com/2026-01-22-Abbott-Reports-Fourth-Quarter-and-Full-Year-2025-Results-Issues-2026-Financial-Outlook))
+- **dsm-firmenich (Health, Nutrition & Care)** · NL/CH · outreach target · **VERIFIED** · R4-P03<br>dsm-firmenich remains an ingredient supplier; HNC contains dietary supplements and early life nutrition; Animal Nutrition & Health is being divested (reported by search summary). ([source: dsm-firmenich.com](https://annualreport.dsm-firmenich.com/2025/financial-statements/consolidated-financial-statements/notes/net-sales-and-costs.html))
+- **BellRing Brands (Premier Protein, Dymatize)** · US · incumbent · **VERIFIED** · R4-P04<br>Listed protein shake/powder company, FY2025 net sales grew 16.1%. ([source: bellring.com](https://bellring.com/news/bellring-brands-reports-results-fourth-quarter-and-fiscal-year-5))
+- **The Simply Good Foods Company** · US · incumbent · **SECONDARY** · R4-P05<br>Owner of Quest and OWYN; Atkins brand impaired. ([source: sec.gov](https://www.sec.gov/Archives/edgar/data/1702744/000170274425000043/a991_pressreleasexq4x2025.htm))
+  - US · incumbent (named in TARGET_MARKETS) · **VERIFIED** · R20-P08<br>Listed nutritional snacking company; bought OWYN in 2024. Latest revenue row in R20 figures: R20-096. ([source: sec.gov](https://data.sec.gov/api/xbrl/companyfacts/CIK0001702744.json))
 
 <details>
-<summary><b>Remaining 10 key players</b> — player, country, role, fact</summary>
+<summary><b>Remaining 8 key players</b> — player, country, role, fact</summary>
 
-- **Herbalife** · US · incumbent · **SECONDARY**<br>Direct-selling nutrition company; also acquirer of personalised-supplement firm Bioniq (March 2026). ([source: businesswire.com](https://businesswire.com/news/home/20260218518159/en/Herbalife-Delivers-Fourth-Quarter-and-Full-Year-Net-Sales-Growth-Net-Sales-and-Adjusted-EBITDA1-Exceed-Guidance))
-- **Informed Sport (LGC)** · GB · platform · **VERIFIED**<br>Anti-doping batch-testing certification scheme widely used for sports supplements. ([source: wetestyoutrust.com](https://sport.wetestyoutrust.com/what-informed-sport))
-- **Nestlé Health Science (Orgain, Vital Proteins)** · CH · incumbent · **UNKNOWN**<br>Not researched to a primary source in this session.
-- **THG Nutrition (Myprotein)** · GB · incumbent · **UNKNOWN**<br>Not researched to a primary source in this session.
-- **Science in Sport plc** · GB · incumbent · **UNKNOWN**<br>Not researched to a primary source in this session.
-- **Celsius Holdings** · US · incumbent · **UNKNOWN**<br>Not researched to a primary source in this session.
-- **Glanbia** · IE · incumbent · **VERIFIED**<br>Performance Nutrition margin 13.0% in FY2025 on record whey input costs. ([source: glanbia.com](https://www.glanbia.com/media/press-releases/full-year-2025-results))
-- **BellRing Brands** · US · incumbent (named in TARGET_MARKETS) · **VERIFIED**<br>Listed protein-shake company; annual accounts in SEC XBRL. Latest revenue row in R20 figures: R20-078. ([source: sec.gov](https://data.sec.gov/api/xbrl/companyfacts/CIK0001772016.json))
-- **The Simply Good Foods Company** · US · incumbent (named in TARGET_MARKETS) · **VERIFIED**<br>Listed nutritional snacking company; bought OWYN in 2024. Latest revenue row in R20 figures: R20-096. ([source: sec.gov](https://data.sec.gov/api/xbrl/companyfacts/CIK0001702744.json))
-- **Science in Sport plc** · GB · challenger (named in TARGET_MARKETS) · **SECONDARY**<br>RNS headlines show a scheme of arrangement became effective on 16 Jun 2025, trading on AIM suspended, and the listing cancelled on 17 Jun 2025 - i.e. the company was taken private/acquired; acquirer not read. ([source: investegate.co.uk](https://www.investegate.co.uk/company/SIS))
+- **Herbalife** · US · incumbent · **SECONDARY** · R4-P06<br>Direct-selling nutrition company; also acquirer of personalised-supplement firm Bioniq (March 2026). ([source: businesswire.com](https://businesswire.com/news/home/20260218518159/en/Herbalife-Delivers-Fourth-Quarter-and-Full-Year-Net-Sales-Growth-Net-Sales-and-Adjusted-EBITDA1-Exceed-Guidance))
+- **Informed Sport (LGC)** · GB · platform · **VERIFIED** · R4-P07<br>Anti-doping batch-testing certification scheme widely used for sports supplements. ([source: wetestyoutrust.com](https://sport.wetestyoutrust.com/what-informed-sport))
+- **Nestlé Health Science (Orgain, Vital Proteins)** · CH · Role at the time — industry participant · **UNKNOWN** · R4-P08<br>Not researched to a primary source in this session.
+- **THG Nutrition (Myprotein)** · GB · incumbent · **UNKNOWN** · R4-P09<br>Not researched to a primary source in this session.
+- **Science in Sport plc** · GB · Role at the time — industry participant · **UNKNOWN** · R4-P10<br>Not researched to a primary source in this session.
+  - GB · challenger (named in TARGET_MARKETS) · **SECONDARY** · R34-P01<br>RNS headlines show a scheme of arrangement became effective on 16 Jun 2025, trading on AIM suspended, and the listing cancelled on 17 Jun 2025 - i.e. the company was taken private/acquired; acquirer not read. ([source: investegate.co.uk](https://www.investegate.co.uk/company/SIS))
+- **Celsius Holdings** · US · incumbent · **UNKNOWN** · R4-P11<br>Not researched to a primary source in this session.
+- **Glanbia** · IE · incumbent · **VERIFIED** · R19-P16<br>Performance Nutrition margin 13.0% in FY2025 on record whey input costs. ([source: glanbia.com](https://www.glanbia.com/media/press-releases/full-year-2025-results))
+- **BellRing Brands** · US · incumbent (named in TARGET_MARKETS) · **VERIFIED** · R20-P07<br>Listed protein-shake company; annual accounts in SEC XBRL. Latest revenue row in R20 figures: R20-078. ([source: sec.gov](https://data.sec.gov/api/xbrl/companyfacts/CIK0001772016.json))
 
 </details>
 

@@ -125,13 +125,15 @@ Stanford HAI argues that adoption is spreading faster than for earlier technolog
 
 ## Key players
 
-*Each entry: player · country · role · [status](../MARKET_METHODOLOGY.md#3-status-vocabulary); then one sourced fact.*
+*This review includes organisations beyond [ASRP’s outreach list](../../TARGET_MARKETS.md). [Status](../MARKET_METHODOLOGY.md#3-status-vocabulary) applies to each record. Roles reflect the period covered by the source.*
 
-- **Anthropic** · US · platform · **VERIFIED**<br>Publishes API list prices per million tokens; top model price fell between Opus 4.1 and Opus 5.5 generations. ([source: claude.com](https://platform.claude.com/docs/en/about-claude/pricing))
-- **Anthropic** · US · challenger (named in TARGET_MARKETS) · **VERIFIED**<br>AI developer, also the publisher of this analysis assistant; Series F 2025-09-02. See R20-1395. ([source: anthropic.com](https://www.anthropic.com/news/anthropic-raises-series-f-at-usd183b-post-money-valuation))
-- **European Innovation Council (EIC Accelerator)** · EU · funder · **VERIFIED**<br>Grant up to EUR 2.5M plus equity for SMEs established in EU Member States or Associated Countries; non-associated-country applicants must intend to establish an SME in an eligible country. ([source: europa.eu](https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en))
-- **SBIR/STTR (America's Seed Fund), 11 US agencies** · US · funder · **VERIFIED**<br>Non-dilutive awards limited to US-located, US-owned small businesses. ([source: sbir.gov](https://www.sbir.gov/apply))
-- **NSF America's Seed Fund** · US · funder · **VERIFIED**<br>Funds about 400 companies each year, up to a stated seed amount, no equity taken. ([source: nsf.gov](https://seedfund.nsf.gov/))
+*By status: VERIFIED 5.*
+
+- **Anthropic** · US · platform · **VERIFIED** · R14-P20<br>Publishes API list prices per million tokens; top model price fell between Opus 4.1 and Opus 5.5 generations. ([source: claude.com](https://platform.claude.com/docs/en/about-claude/pricing))
+  - US · challenger (named in TARGET_MARKETS) · **VERIFIED** · R20-P36<br>AI developer, also the publisher of this analysis assistant; Series F 2025-09-02. See R20-1395. ([source: anthropic.com](https://www.anthropic.com/news/anthropic-raises-series-f-at-usd183b-post-money-valuation))
+- **European Innovation Council (EIC Accelerator)** · EU · funder · **VERIFIED** · R22-P05<br>Grant up to EUR 2.5M plus equity for SMEs established in EU Member States or Associated Countries; non-associated-country applicants must intend to establish an SME in an eligible country. ([source: europa.eu](https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en))
+- **SBIR/STTR (America's Seed Fund), 11 US agencies** · US · funder · **VERIFIED** · R22-P07<br>Non-dilutive awards limited to US-located, US-owned small businesses. ([source: sbir.gov](https://www.sbir.gov/apply))
+- **NSF America's Seed Fund** · US · funder · **VERIFIED** · R22-P08<br>Funds about 400 companies each year, up to a stated seed amount, no equity taken. ([source: nsf.gov](https://seedfund.nsf.gov/))
 
 ## Opposing views — sourced positions, not this analysis's opinion
 

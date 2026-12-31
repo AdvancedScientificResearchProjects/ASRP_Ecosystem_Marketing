@@ -167,5 +167,47 @@ class HeaderFooterTest(unittest.TestCase):
             self.assertNotRegex(h1[0], r"^[a-z]", f)
 
 
+class EvidenceTest(unittest.TestCase):
+    def test_valuation_references_point_to_the_reviewed_edition(self):
+        from pathlib import Path
+        import re
+
+        base = ("https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/"
+                "blob/284ece38dccbe66ae58b2f65ec7cbcb69ecc51a4/docs/VALUATION.md#L")
+        references = []
+        for suffix in (".md", ".ru.md"):
+            page = Path(ROOT, "docs/market/VALUATION_RECONCILIATION" + suffix).read_text(encoding="utf-8")
+            labels = re.findall(r"\x60VAL:(\d+(?:-\d+)?)\x60", page)
+            self.assertEqual(len(labels), 110)
+            self.assertIn("147", labels)  # ASRP.art is item 12, not line 12.
+            for label in set(labels):
+                code = chr(96) + "VAL:" + label + chr(96)
+                self.assertEqual(page.count(f"[{code}]({base}{label.replace('-', '-L')})"), labels.count(label))
+            references.append(labels)
+        self.assertEqual(*references)
+
+    def test_player_groups_retain_every_record_and_source(self):
+        import collections
+        from pathlib import Path
+        import build_market_pages as market
+
+        records = collections.defaultdict(list)
+        for row in market.md.load("MARKET_PLAYERS.csv"):
+            records[row["market_id"]].append(row)
+        for lang in ("ru", "en"):
+            for key, rows in records.items():
+                page = Path(ROOT, nav.ext("docs/market/markets/" + key, lang)).read_text(encoding="utf-8")
+                section = page.split("## " + market.T[lang]["players"] + "\n", 1)[1].split("\n## ", 1)[0]
+                for row in rows:
+                    self.assertEqual(section.count("- **" + market.cell(row["player"]) + "** · "), 1)
+                    token = f'**{row["status"]}** · {row["id"]}<br>'
+                    self.assertEqual(section.count(token), 1, row["id"])
+                    head, fact = section.split(token)
+                    if row["source_url"]:
+                        self.assertIn("](" + row["source_url"] + ")", fact.splitlines()[0])
+                    if row["outcome"] in ("wound_down", "bankrupt_or_ch11"):
+                        self.assertNotIn("действующий игрок" if lang == "ru" else "incumbent", head.splitlines()[-1])
+
+
 if __name__ == "__main__":
     unittest.main()

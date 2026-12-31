@@ -205,26 +205,26 @@ The Global Wellness Institute argues the optimistic case, reporting that the wel
 
 ## Key players
 
-*Each entry: player · country · role · [status](../MARKET_METHODOLOGY.md#3-status-vocabulary); then one sourced fact.*
+*This review includes organisations beyond [ASRP’s outreach list](../../TARGET_MARKETS.md). [Status](../MARKET_METHODOLOGY.md#3-status-vocabulary) applies to each record. Roles reflect the period covered by the source.*
 
 *By status: VERIFIED 11 · UNKNOWN 1. The rest is folded below: tap to open.*
 
-- **Global Wellness Institute** · US · funder · **VERIFIED**<br>Non-profit that publishes the Global Wellness Economy Monitor (2026 edition Nov 2026); the main source for wellness-sector sizing. ([source: globalwellnessinstitute.org](https://globalwellnessinstitute.org/industry-research/2026-global-wellness-economy-monitor/))
-- **BCIA (Biofeedback Certification International Alliance)** · US · regulator · **VERIFIED**<br>Certifying body for biofeedback and neurofeedback practitioners; credentials include BCN-L (licensed) and BCN-P (performance, non-licensed). ([source: bcia.org](https://www.bcia.org/))
-- **Myndlift** · IL · challenger · **VERIFIED**<br>Remote neurofeedback app with clinic use: 41,000+ members, 1.6M sessions claimed. ([source: myndlift.com](https://www.myndlift.com/))
-- **NeurOptimal (Zengar)** · CA · challenger · **VERIFIED**<br>Dynamical neurofeedback system; positioned as a training tool, not a medical treatment. ([source: neuroptimal.com](https://neuroptimal.com/))
-- **Muse (Interaxon)** · CA · challenger · **VERIFIED**<br>Consumer EEG meditation/sleep headband. ([source: choosemuse.com](https://choosemuse.com/))
+- **Global Wellness Institute** · US · funder · **VERIFIED** · R8-P09<br>Non-profit that publishes the Global Wellness Economy Monitor (2026 edition Nov 2026); the main source for wellness-sector sizing. ([source: globalwellnessinstitute.org](https://globalwellnessinstitute.org/industry-research/2026-global-wellness-economy-monitor/))
+  - US · industry association · **VERIFIED** · R12-P21<br>Sizes the wellness economy: $10.9 trillion forecast for 2030. ([source: globalwellnessinstitute.org](https://globalwellnessinstitute.org/press-room/statistics-and-facts/))
+- **BCIA (Biofeedback Certification International Alliance)** · US · regulator · **VERIFIED** · R8-P10<br>Certifying body for biofeedback and neurofeedback practitioners; credentials include BCN-L (licensed) and BCN-P (performance, non-licensed). ([source: bcia.org](https://www.bcia.org/))
+- **Myndlift** · IL · challenger · **VERIFIED** · R8-P11<br>Remote neurofeedback app with clinic use: 41,000+ members, 1.6M sessions claimed. ([source: myndlift.com](https://www.myndlift.com/))
+- **NeurOptimal (Zengar)** · CA · challenger · **VERIFIED** · R8-P12<br>Dynamical neurofeedback system; positioned as a training tool, not a medical treatment. ([source: neuroptimal.com](https://neuroptimal.com/))
+- **Muse (Interaxon)** · CA · challenger · **VERIFIED** · R8-P13<br>Consumer EEG meditation/sleep headband. ([source: choosemuse.com](https://choosemuse.com/))
 
 <details>
-<summary><b>Remaining 7 key players</b> — player, country, role, fact</summary>
+<summary><b>Remaining 6 key players</b> — player, country, role, fact</summary>
 
-- **Catapult Sports** · AU · incumbent · **VERIFIED**<br>Listed sports-technology SaaS; FY26 revenue US$140.7M; acquired Perch and IMPECT. ([source: google.com](https://drive.google.com/open?id=1kboR2qvjAh_cTVxBjnDCl6i0ky9d_Svx))
-- **WHOOP** · US · incumbent · **UNKNOWN**<br>Wearable: whoop.com returned HTTP 403; no data. ([source: whoop.com](https://www.whoop.com/))
-- **KFF** · US · funder · **VERIFIED**<br>Publishes the annual Employer Health Benefits Survey (2025 edition 22 Oct 2025). ([source: kff.org](https://www.kff.org/health-costs/2025-employer-health-benefits-survey/))
-- **ZOE Limited** · UK · challenger · **VERIFIED**<br>UK personalised-nutrition company; group revenue fell from 66,108 to 34,070 (GBP thousand) in the year to 31 Aug 2025 on lower membership pricing. ([source: service.gov.uk](https://find-and-update.company-information.service.gov.uk/company/10902884/filing-history/MzUxMjc3NzQ2OGFkaXF6a2N4/document?format=pdf&download=0))
-- **Hims & Hers Health** · US · incumbent · **VERIFIED**<br>Listed online health platform, FY2025 revenue $2,347.6m. ([source: sec.gov](https://www.sec.gov/Archives/edgar/data/1773751/000177375126000022/hims-20251231.htm))
-- **Global Wellness Institute** · US · industry_association · **VERIFIED**<br>Sizes the wellness economy: $10.9 trillion forecast for 2030. ([source: globalwellnessinstitute.org](https://globalwellnessinstitute.org/press-room/statistics-and-facts/))
-- **Headspace** · US · incumbent (named in TARGET_MARKETS) · **VERIFIED**<br>Headspace describes itself as "now part of Sword" and sells to employers and health plans as well as consumers. ([source: headspace.com](https://www.headspace.com/about-us))
+- **Catapult Sports** · AU · incumbent · **VERIFIED** · R8-P14<br>Listed sports-technology SaaS; FY26 revenue US$140.7M; acquired Perch and IMPECT. ([source: google.com](https://drive.google.com/open?id=1kboR2qvjAh_cTVxBjnDCl6i0ky9d_Svx))
+- **WHOOP** · US · incumbent · **UNKNOWN** · R8-P15<br>Wearable: whoop.com returned HTTP 403; no data. ([source: whoop.com](https://www.whoop.com/))
+- **KFF** · US · funder · **VERIFIED** · R8-P16<br>Publishes the annual Employer Health Benefits Survey (2025 edition 22 Oct 2025). ([source: kff.org](https://www.kff.org/health-costs/2025-employer-health-benefits-survey/))
+- **ZOE Limited** · UK · challenger · **VERIFIED** · R12-P19<br>UK personalised-nutrition company; group revenue fell from 66,108 to 34,070 (GBP thousand) in the year to 31 Aug 2025 on lower membership pricing. ([source: service.gov.uk](https://find-and-update.company-information.service.gov.uk/company/10902884/filing-history/MzUxMjc3NzQ2OGFkaXF6a2N4/document?format=pdf&download=0))
+- **Hims & Hers Health** · US · incumbent · **VERIFIED** · R12-P20<br>Listed online health platform, FY2025 revenue $2,347.6m. ([source: sec.gov](https://www.sec.gov/Archives/edgar/data/1773751/000177375126000022/hims-20251231.htm))
+- **Headspace** · US · incumbent (named in TARGET_MARKETS) · **VERIFIED** · R34-P02<br>Headspace describes itself as "now part of Sword" and sells to employers and health plans as well as consumers. ([source: headspace.com](https://www.headspace.com/about-us))
 
 </details>
 

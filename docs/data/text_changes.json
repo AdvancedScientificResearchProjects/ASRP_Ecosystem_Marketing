@@ -124,6 +124,11 @@
    "id": "readers",
    "title": "Контекст и последовательность изложения",
    "why": "При повторной вычитке уточнили, о каком проекте идёт речь, кто его участники и какие результаты уже получены. Если несколько фраз переписаны вместе, показано соответствующее место новой редакции."
+  },
+  {
+   "id": "market-evidence",
+   "title": "Ссылки на исходную оценку и записи о компаниях",
+   "why": "Номера строк относятся к английской версии оценки от 2 декабря 2026 года. В обзорах рынка отделили перечень целей ASRP от отраслевого реестра. Для каждого названия сгруппировали записи и сохранили их статусы и источники. Счётчик свёрнутого списка показывает названия, статусы подсчитываются по записям. В русском тексте унифицировали написание дат и денежных единиц."
   }
  ],
  "open": [],
@@ -5157,6 +5162,2029 @@
    "reason": "readers",
    "since": "284ece3",
    "is": "A timeline and individual cases with dates and sources replace the general assertion."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/VALUATION_RECONCILIATION",
+   "was": "- **It already separates fact from model.** The page labels stated, modelled and conditional figures (`VAL:15-18`, `268-271`, `361-363`, `410`, `443-445`, `499-510`), keeps frontier options outside every range, and says that AAWSAP is a programme cost and not a valuation (`VAL:507`).",
+   "reason": "market-evidence",
+   "is": "- **It already separates fact from model.** The page labels stated, modelled and conditional figures (`VAL:15-18`, `VAL:268-271`, `VAL:361-363`, `VAL:410`, `VAL:443-445`, `VAL:499-510`), keeps frontier options outside every range, and says that AAWSAP is a programme cost and not a valuation (`VAL:507`)."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/VALUATION_RECONCILIATION",
+   "was": "**Item `10`** · Line(s): `VAL:36`, `146`, `282`, `388`",
+   "reason": "market-evidence",
+   "is": "**Item `10`** · Line(s): `VAL:36`, `VAL:146`, `VAL:282`, `VAL:388`"
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/VALUATION_RECONCILIATION",
+   "was": "*`VAL:280`-type references are line numbers of the valuation page, `docs/VALUATION.md`.*",
+   "reason": "market-evidence",
+   "is": "*For example, `VAL:280` points to the DAAT Crystal and Inspira-X sales model.*"
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/VALUATION_RECONCILIATION",
+   "was": "- **DAAT Crystal / Inspira-X (`VAL:280`, `441`)**",
+   "reason": "market-evidence",
+   "is": "- **DAAT Crystal / Inspira-X (`VAL:280`, `VAL:441`)**"
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/VALUATION_RECONCILIATION",
+   "was": "- **ASRPshop + Inspira-X crowdfunding (`VAL:371-379`, `401-408`)**",
+   "reason": "market-evidence",
+   "is": "- **ASRPshop + Inspira-X crowdfunding (`VAL:371-379`, `VAL:401-408`)**"
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/VALUATION_RECONCILIATION",
+   "was": "- **GFS forecasting (`VAL:279`, `340`)**",
+   "reason": "market-evidence",
+   "is": "- **GFS forecasting (`VAL:279`, `VAL:340`)**"
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/VALUATION_RECONCILIATION",
+   "was": "- **Kapusta.money / ASRP.exchange tokens and NFT (`VAL:338-339`, `357-359`)**",
+   "reason": "market-evidence",
+   "is": "- **Kapusta.money / ASRP.exchange tokens and NFT (`VAL:338-339`, `VAL:357-359`)**"
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/VALUATION_RECONCILIATION",
+   "was": "- **ASRP.art (`VAL:172`, `12`)**",
+   "reason": "market-evidence",
+   "is": "- **ASRP.art (`VAL:172`, `VAL:147`)**"
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/VALUATION_RECONCILIATION",
+   "was": "- **Research licensing: plasma, agri, yeast, wound healing (`VAL:278`, `438-440`)**",
+   "reason": "market-evidence",
+   "is": "- **Research licensing: plasma, agri, yeast, wound healing (`VAL:278`, `VAL:438-440`)**"
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/VALUATION_RECONCILIATION",
+   "was": "- **UAP / defence programme (`VAL:36`, `146`, `282`)**",
+   "reason": "market-evidence",
+   "is": "- **UAP / defence programme (`VAL:36`, `VAL:146`, `VAL:282`)**"
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/VALUATION_RECONCILIATION",
+   "was": "- **AION / Agents Hierarchy (AI) (`VAL:122`, `136-137`)**",
+   "reason": "market-evidence",
+   "is": "- **AION / Agents Hierarchy (AI) (`VAL:122`, `VAL:136-137`)**"
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/VALUATION_RECONCILIATION",
+   "was": "- **Patron traction (`VAL:144`, `277`)**",
+   "reason": "market-evidence",
+   "is": "- **Patron traction (`VAL:144`, `VAL:277`)**"
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/VALUATION_RECONCILIATION",
+   "was": "**Crowdfunding (`VAL:37`, `401-408`).** No evidence for the median; partial support that raises of this size happen.",
+   "reason": "market-evidence",
+   "is": "**Crowdfunding (`VAL:37`, `VAL:401-408`).** No evidence for the median; partial support that raises of this size happen."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/VALUATION_RECONCILIATION",
+   "was": "**UAP / defence programme (`VAL:36`, `145-146`).** The order of magnitude is partly supported by one programme; the AAWSAP detail is contradicted; there is no evidence of a route for ASRP.",
+   "reason": "market-evidence",
+   "is": "**UAP / defence programme (`VAL:36`, `VAL:145-146`).** The order of magnitude is partly supported by one programme; the AAWSAP detail is contradicted; there is no evidence of a route for ASRP."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/VALUATION_RECONCILIATION",
+   "was": "**No evidence either way** (no register row bears on them): FQxI (`VAL:301`); the Tesla Business Program, Time Travel / Temporal Sciences Foundations and UFOD / Tuttle (`VAL:303`, `304`, `306`); the Temporal Engineering Initiative budget (`VAL:309`).",
+   "reason": "market-evidence",
+   "is": "**No evidence either way** (no register row bears on them): FQxI (`VAL:301`); the Tesla Business Program, Time Travel / Temporal Sciences Foundations and UFOD / Tuttle (`VAL:303`, `VAL:304`, `VAL:306`); the Temporal Engineering Initiative budget (`VAL:309`)."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/VALUATION_RECONCILIATION",
+   "was": "**Scorecard, VC method, traction, IP, audience, validation envelopes, discount rates, FX (`VAL:122-127`, `142-144`, `436-445`, `472-474`).** Owner assumptions; no register row bears on the scorecard weights, the exit multiple, the traction multiplier, the IP value, the audience value, the validation envelopes, the replication probability or the discount rate.",
+   "reason": "market-evidence",
+   "is": "**Scorecard, VC method, traction, IP, audience, validation envelopes, discount rates, FX (`VAL:122-127`, `VAL:142-144`, `VAL:436-445`, `VAL:472-474`).** Owner assumptions; no register row bears on the scorecard weights, the exit multiple, the traction multiplier, the IP value, the audience value, the validation envelopes, the replication probability or the discount rate."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/VALUATION_RECONCILIATION",
+   "was": "- **Она уже отделяет факт от модели.** Страница помечает заявленные, модельные и условные величины (`VAL:15-18`, `268-271`, `361-363`, `410`, `443-445`, `499-510`), держит фронтирные опционы вне всех диапазонов и говорит, что AAWSAP — затраты программы, а не оценка стоимости (`VAL:507`).",
+   "reason": "market-evidence",
+   "is": "- **Она уже отделяет факт от модели.** Страница помечает заявленные, модельные и условные величины (`VAL:15-18`, `VAL:268-271`, `VAL:361-363`, `VAL:410`, `VAL:443-445`, `VAL:499-510`), держит фронтирные опционы вне всех диапазонов и говорит, что AAWSAP — затраты программы, а не оценка стоимости (`VAL:507`)."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/VALUATION_RECONCILIATION",
+   "was": "**Пункт `10`** · Строки: `VAL:36`, `146`, `282`, `388`",
+   "reason": "market-evidence",
+   "is": "**Пункт `10`** · Строки: `VAL:36`, `VAL:146`, `VAL:282`, `VAL:388`"
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/VALUATION_RECONCILIATION",
+   "was": "*Ссылки вида `VAL:280` — номера строк страницы оценки стоимости, `docs/VALUATION.ru.md`.*",
+   "reason": "market-evidence",
+   "is": "*Например, `VAL:280` ведёт к строке модели продаж DAAT Crystal и Inspira-X.*"
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/VALUATION_RECONCILIATION",
+   "was": "- **DAAT Crystal / Inspira-X (`VAL:280`, `441`)**",
+   "reason": "market-evidence",
+   "is": "- **DAAT Crystal / Inspira-X (`VAL:280`, `VAL:441`)**"
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/VALUATION_RECONCILIATION",
+   "was": "- **ASRPshop + краудфандинг Inspira-X (`VAL:371-379`, `401-408`)**",
+   "reason": "market-evidence",
+   "is": "- **ASRPshop + краудфандинг Inspira-X (`VAL:371-379`, `VAL:401-408`)**"
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/VALUATION_RECONCILIATION",
+   "was": "- **Прогнозирование GFS (`VAL:279`, `340`)**",
+   "reason": "market-evidence",
+   "is": "- **Прогнозирование GFS (`VAL:279`, `VAL:340`)**"
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/VALUATION_RECONCILIATION",
+   "was": "- **Токены Kapusta.money / ASRP.exchange и NFT (`VAL:338-339`, `357-359`)**",
+   "reason": "market-evidence",
+   "is": "- **Токены Kapusta.money / ASRP.exchange и NFT (`VAL:338-339`, `VAL:357-359`)**"
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/VALUATION_RECONCILIATION",
+   "was": "- **ASRP.art (`VAL:172`, `12`)**",
+   "reason": "market-evidence",
+   "is": "- **ASRP.art (`VAL:172`, `VAL:147`)**"
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/VALUATION_RECONCILIATION",
+   "was": "- **Лицензирование исследований: плазма, агро, дрожжи, лечение ран (`VAL:278`, `438-440`)**",
+   "reason": "market-evidence",
+   "is": "- **Лицензирование исследований: плазма, агро, дрожжи, лечение ран (`VAL:278`, `VAL:438-440`)**"
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/VALUATION_RECONCILIATION",
+   "was": "- **Программа UAP / оборона (`VAL:36`, `146`, `282`)**",
+   "reason": "market-evidence",
+   "is": "- **Программа UAP / оборона (`VAL:36`, `VAL:146`, `VAL:282`)**"
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/VALUATION_RECONCILIATION",
+   "was": "- **AION / Agents Hierarchy (ИИ) (`VAL:122`, `136-137`)**",
+   "reason": "market-evidence",
+   "is": "- **AION / Agents Hierarchy (ИИ) (`VAL:122`, `VAL:136-137`)**"
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/VALUATION_RECONCILIATION",
+   "was": "- **Тракция патронов (`VAL:144`, `277`)**",
+   "reason": "market-evidence",
+   "is": "- **Тракция патронов (`VAL:144`, `VAL:277`)**"
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/VALUATION_RECONCILIATION",
+   "was": "**Краудфандинг (`VAL:37`, `401-408`).** Подтверждений для медианы нет; есть частичное подтверждение того, что сборы такого размера бывают.",
+   "reason": "market-evidence",
+   "is": "**Краудфандинг (`VAL:37`, `VAL:401-408`).** Подтверждений для медианы нет; есть частичное подтверждение того, что сборы такого размера бывают."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/VALUATION_RECONCILIATION",
+   "was": "**Программа UAP / оборона (`VAL:36`, `145-146`).** Порядок величины частично подтверждён одной программой; деталь об AAWSAP опровергнута; данных о пути для ASRP нет.",
+   "reason": "market-evidence",
+   "is": "**Программа UAP / оборона (`VAL:36`, `VAL:145-146`).** Порядок величины частично подтверждён одной программой; деталь об AAWSAP опровергнута; данных о пути для ASRP нет."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/VALUATION_RECONCILIATION",
+   "was": "Tesla Business Program, Time Travel / Temporal Sciences Foundations и UFOD / Tuttle (`VAL:303`, `304`, `306`); бюджет Temporal Engineering Initiative (`VAL:309`).",
+   "reason": "market-evidence",
+   "is": "Tesla Business Program, Time Travel / Temporal Sciences Foundations и UFOD / Tuttle (`VAL:303`, `VAL:304`, `VAL:306`); бюджет Temporal Engineering Initiative (`VAL:309`)."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/VALUATION_RECONCILIATION",
+   "was": "**Scorecard, метод VC, тракция, IP, аудитория, объёмы валидации, ставки дисконтирования, валютный курс (`VAL:122-127`, `142-144`, `436-445`, `472-474`).** Допущения владельца; ни одна строка реестров не относится к весам Scorecard, множителю выхода, множителю тракции, стоимости IP, стоимости аудитории, объёмам валидации, вероятности репликации или ставке дисконтирования.",
+   "reason": "market-evidence",
+   "is": "**Scorecard, метод VC, тракция, IP, аудитория, объёмы валидации, ставки дисконтирования, валютный курс (`VAL:122-127`, `VAL:142-144`, `VAL:436-445`, `VAL:472-474`).** Допущения владельца; ни одна строка реестров не относится к весам Scorecard, множителю выхода, множителю тракции, стоимости IP, стоимости аудитории, объёмам валидации, вероятности репликации или ставке дисконтирования."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/agri_inputs",
+   "was": "*Each entry: player · country · role · status; then one sourced fact.*",
+   "reason": "market-evidence",
+   "is": "*This review includes organisations beyond ASRP’s outreach list."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/agri_inputs",
+   "was": "Remaining 5 key players  — player, country, role, fact",
+   "reason": "market-evidence",
+   "is": "All names are visible without expanding the list."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/agri_inputs",
+   "was": "- **Bayer Crop Science** · Germany · incumbent (named in TARGET_MARKETS) · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "Key players groups the records for Bayer Crop Science (R1-P10, R10-P13) with their roles, statuses and sources."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/agri_inputs",
+   "was": "- **Corteva Agriscience** · US · incumbent (named in TARGET_MARKETS) · **SECONDARY**",
+   "reason": "market-evidence",
+   "is": "Key players groups the records for Corteva Agriscience (R1-P11, R10-P14) with their roles, statuses and sources."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/agri_inputs",
+   "was": "*В каждой записи: игрок · страна · роль · статус; ниже — один факт с источником.*",
+   "reason": "market-evidence",
+   "is": "*В обзоре представлены и организации за пределами перечня целей ASRP."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/agri_inputs",
+   "was": "Ещё 5 игроков  — игрок, страна, роль, факт",
+   "reason": "market-evidence",
+   "is": "Все имена видны без раскрытия списка."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/agri_inputs",
+   "was": "- **Bayer Crop Science** · Germany · действующий игрок (назван в TARGET_MARKETS) · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "В разделе «Ключевые игроки» под названием Bayer Crop Science указаны записи R1-P10, R10-P13 с ролями, статусами и источниками."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/agri_inputs",
+   "was": "- **Corteva Agriscience** · US · действующий игрок (назван в TARGET_MARKETS) · **SECONDARY**",
+   "reason": "market-evidence",
+   "is": "В разделе «Ключевые игроки» под названием Corteva Agriscience указаны записи R1-P11, R10-P14 с ролями, статусами и источниками."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/ai",
+   "was": "- **Anthropic** · US · challenger (named in TARGET_MARKETS) · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "Key players groups the records for Anthropic (R14-P20, R20-P36) with their roles, statuses and sources."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/ai",
+   "was": "- **Anthropic** · US · претендент (назван в TARGET_MARKETS) · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "В разделе «Ключевые игроки» под названием Anthropic указаны записи R14-P20, R20-P36 с ролями, статусами и источниками."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/aquaculture_caviar",
+   "was": "- **Benchmark Genetics (salmon egg and genetics supplier)** · NO · incumbent · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "Key players groups the records for Benchmark Genetics (salmon egg and genetics supplier) (R2-P12) with their roles, statuses and sources."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/aquaculture_caviar",
+   "was": "- **Benchmark Genetics (salmon egg and genetics supplier)** · NO · действующий игрок · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "В разделе «Ключевые игроки» под названием Benchmark Genetics (salmon egg and genetics supplier) указана запись R2-P12 с ролями, статусами и источниками."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/biomaterials_fashion",
+   "was": "The register records Bolt Threads, the one listed player with a recorded outcome, as loss-making [R15-P06] [R15-022], and Renewcell as bankrupt [R9-P08] [R15-P08], and MycoWorks as acquired by DFX Corp [R9-P07] [R15-P07] [R35-016]; it also records LVMH, a buyer of such materials, as profitable [R9-P09] [R35-029].",
+   "reason": "market-evidence",
+   "is": "The register records Bolt Threads, on ASRP’s outreach list, as loss-making [R15-P06] [R15-022], and Renewcell as bankrupt [R9-P08] [R15-P08], and MycoWorks as acquired by DFX Corp [R9-P07] [R15-P07] [R35-016]; it also records LVMH, a buyer of such materials, as profitable [R9-P09] [R35-029]."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/biomaterials_fashion",
+   "was": "- **MycoWorks** · US · challenger · **SECONDARY**",
+   "reason": "market-evidence",
+   "is": "Key players groups the records for MycoWorks (R9-P07, R15-P07) with their roles, statuses and sources."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/biomaterials_fashion",
+   "was": "- **Renewcell (now Circulose)** · SE · challenger · **SECONDARY**",
+   "reason": "market-evidence",
+   "is": "Key players groups the records for Renewcell (now Circulose) (R9-P08) with their roles, statuses and sources."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/biomaterials_fashion",
+   "was": "- **Re:NewCell (Renewcell)** · Sweden · challenger · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "Key players groups the records for Re:NewCell (Renewcell) (R15-P08) with their roles, statuses and sources."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/biomaterials_fashion",
+   "was": "В реестре Bolt Threads, единственный игрок из списка с записанным итогом, записана как убыточная [R15-P06] [R15-022], а Renewcell — как обанкротившаяся [R9-P08] [R15-P08], а MycoWorks — как купленная DFX Corp [R9-P07] [R15-P07] [R35-016]; реестр записывает и LVMH, покупателя таких материалов, как прибыльную [R9-P09] [R35-029].",
+   "reason": "market-evidence",
+   "is": "В реестре отмечены убытки Bolt Threads из перечня целей ASRP [R15-P06] [R15-022], банкротство Renewcell [R9-P08] [R15-P08] и приобретение MycoWorks компанией DFX Corp [R9-P07] [R15-P07] [R35-016]; реестр записывает и LVMH, покупателя таких материалов, как прибыльную [R9-P09] [R35-029]."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/biomaterials_fashion",
+   "was": "- **MycoWorks** · US · претендент · **SECONDARY**",
+   "reason": "market-evidence",
+   "is": "В разделе «Ключевые игроки» под названием MycoWorks указаны записи R9-P07, R15-P07 с ролями, статусами и источниками."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/biomaterials_fashion",
+   "was": "- **Renewcell (now Circulose)** · SE · претендент · **SECONDARY**",
+   "reason": "market-evidence",
+   "is": "В разделе «Ключевые игроки» под названием Renewcell (now Circulose) указана запись R9-P08 с ролями, статусами и источниками."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/biomaterials_fashion",
+   "was": "- **Re:NewCell (Renewcell)** · Sweden · претендент · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "В разделе «Ключевые игроки» под названием Re:NewCell (Renewcell) указана запись R15-P08 с ролями, статусами и источниками."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/blood_plasma_biomed",
+   "was": "The register records Octapharma [R2-P17] [R15-028], the listed ADMA Biologics [R20-P30] [R33-045] and Grifols [R2-P14] [R33-202] as profitable and Biotest, a listed player, as loss-making [R15-P10] [R15-032]; none is recorded for CSL, Takeda and Kedrion [R2-P13] [R2-P15] [R2-P16].",
+   "reason": "market-evidence",
+   "is": "The register records Octapharma [R2-P17] [R15-028], the listed ADMA Biologics [R20-P30] [R33-045] and Grifols [R2-P14] [R33-202] as profitable and Biotest, on ASRP’s outreach list, as loss-making [R15-P10] [R15-032]; none is recorded for CSL, Takeda and Kedrion [R2-P13] [R2-P15] [R2-P16]."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/blood_plasma_biomed",
+   "was": "- **Octapharma AG** · Switzerland · incumbent · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "Key players groups the records for Octapharma AG (R2-P17, R15-P09) with their roles, statuses and sources."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/blood_plasma_biomed",
+   "was": "В реестре Octapharma [R2-P17] [R15-028], включённая в список ADMA Biologics [R20-P30] [R33-045] и Grifols [R2-P14] [R33-202] записаны как прибыльные, а Biotest, игрок из списка, — как убыточная [R15-P10] [R15-032]; для CSL, Takeda и Kedrion [R2-P13] [R2-P15] [R2-P16] итог не записан.",
+   "reason": "market-evidence",
+   "is": "В реестре Octapharma [R2-P17] [R15-028], включённая в список ADMA Biologics [R20-P30] [R33-045] и Grifols [R2-P14] [R33-202] записаны как прибыльные, а Biotest из перечня целей ASRP — как убыточная [R15-P10] [R15-032]; для CSL, Takeda и Kedrion [R2-P13] [R2-P15] [R2-P16] итог не записан."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/blood_plasma_biomed",
+   "was": "- **Octapharma AG** · Switzerland · действующий игрок · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "В разделе «Ключевые игроки» под названием Octapharma AG указаны записи R2-P17, R15-P09 с ролями, статусами и источниками."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/cognitive_wearables_crystals",
+   "was": "Remaining 17 key players  — player, country, role, fact",
+   "reason": "market-evidence",
+   "is": "Remaining 13 key players  — player, country, role, fact"
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/cognitive_wearables_crystals",
+   "was": "- **WHOOP** · US · challenger (named in TARGET_MARKETS) · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "Key players groups the records for WHOOP (R12-P02, R19-P11, R20-P32) with their roles, statuses and sources."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/cognitive_wearables_crystals",
+   "was": "- **Oura Inc.** · FI/US · incumbent (named in TARGET_MARKETS) · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "Key players groups the records for Oura Inc. (R12-P04, R20-P41) with their roles, statuses and sources."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/cognitive_wearables_crystals",
+   "was": "Ещё 17 игроков  — игрок, страна, роль, факт",
+   "reason": "market-evidence",
+   "is": "Ещё 13 игроков  — игрок, страна, роль, факт"
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/cognitive_wearables_crystals",
+   "was": "- **WHOOP** · US · претендент (назван в TARGET_MARKETS) · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "В разделе «Ключевые игроки» под названием WHOOP указаны записи R12-P02, R19-P11, R20-P32 с ролями, статусами и источниками."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/cognitive_wearables_crystals",
+   "was": "- **Oura Inc.** · FI/US · действующий игрок (назван в TARGET_MARKETS) · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "В разделе «Ключевые игроки» под названием Oura Inc. указаны записи R12-P04, R20-P41 с ролями, статусами и источниками."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/cultured_meat",
+   "was": "The register records outcomes for two listed companies: Steakholder Foods, loss-making with no revenue in 2025 [R27-P01] [R33-174] [R33-177], and Beyond Meat, an adjacent plant-based comparable, loss-making at the operating level (an operating loss of -333.621 USD million in 2025), though its row notes positive net income from non-operating income [R20-P14] [R20-373]; the outcome documents for UPSIDE Foods, GOOD Meat, BlueNalu, Mosa Meat, Aleph Farms, Meatly, MIRAI and Vow have not been read [R27-G06] [R30-G02].",
+   "reason": "market-evidence",
+   "is": "The register records outcomes for two companies on ASRP’s outreach list: Steakholder Foods, loss-making with no revenue in 2025 [R27-P01] [R33-174] [R33-177], and Beyond Meat, an adjacent plant-based comparable, loss-making at the operating level (an operating loss of -333.621 USD million in 2025), though its row notes positive net income from non-operating income [R20-P14] [R20-373]; the outcome documents for UPSIDE Foods, GOOD Meat, BlueNalu, Mosa Meat, Aleph Farms, Meatly, MIRAI and Vow have not been read [R27-G06] [R30-G02]."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/cultured_meat",
+   "was": "Remaining 18 key players  — player, country, role, fact",
+   "reason": "market-evidence",
+   "is": "Remaining 10 key players  — player, country, role, fact"
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/cultured_meat",
+   "was": "- **GOOD Meat (Eat Just)** · US/Singapore · outreach target · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "Key players groups the records for GOOD Meat (Eat Just) (R1-P02, R10-P02) with their roles, statuses and sources."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/cultured_meat",
+   "was": "- **Aleph Farms** · Israel · outreach target · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "Key players groups the records for Aleph Farms (R1-P05, R10-P03) with their roles, statuses and sources."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/cultured_meat",
+   "was": "- **Mosa Meat** · Netherlands · outreach target · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "Key players groups the records for Mosa Meat (R1-P04, R10-P04) with their roles, statuses and sources."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/cultured_meat",
+   "was": "- **Vow** · Australia · incumbent · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "Key players groups the records for Vow (R1-P08, R10-P06) with their roles, statuses and sources."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/cultured_meat",
+   "was": "- **MIRAI Foods AG** · Switzerland · outreach target · **UNKNOWN**",
+   "reason": "market-evidence",
+   "is": "Key players groups the records for MIRAI Foods AG (R1-P07, R10-P11) with their roles, statuses and sources."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/cultured_meat",
+   "was": "- **BlueNalu** · US · outreach target · **UNKNOWN**",
+   "reason": "market-evidence",
+   "is": "Key players groups the records for BlueNalu (R1-P03, R10-P12) with their roles, statuses and sources."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/cultured_meat",
+   "was": "В реестре записаны итоги для двух компаний из списка: Steakholder Foods, убыточная без выручки в 2025 году [R27-P01] [R33-174] [R33-177], и Beyond Meat, смежный аналог на растительной основе, убыточная на операционном уровне (операционный убыток -333.621 млн USD в 2025 году), хотя в её строке отмечена положительная чистая прибыль за счёт внеоперационного дохода [R20-P14] [R20-373]; итоговые документы по UPSIDE Foods, GOOD Meat, BlueNalu, Mosa Meat, Aleph Farms, Meatly, MIRAI и Vow не прочитаны [R27-G06] [R30-G02].",
+   "reason": "market-evidence",
+   "is": "В реестре записаны итоги для двух компаний из перечня целей ASRP: Steakholder Foods, убыточная без выручки в 2025 году [R27-P01] [R33-174] [R33-177], и Beyond Meat, смежный аналог на растительной основе, убыточная на операционном уровне (операционный убыток -333.621 млн USD в 2025 году), хотя в её строке отмечена положительная чистая прибыль за счёт внеоперационного дохода [R20-P14] [R20-373]; итоговые документы по UPSIDE Foods, GOOD Meat, BlueNalu, Mosa Meat, Aleph Farms, Meatly, MIRAI и Vow не прочитаны [R27-G06] [R30-G02]."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/cultured_meat",
+   "was": "Ещё 18 игроков  — игрок, страна, роль, факт",
+   "reason": "market-evidence",
+   "is": "Ещё 10 игроков  — игрок, страна, роль, факт"
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/cultured_meat",
+   "was": "- **GOOD Meat (Eat Just)** · US/Singapore · цель аутрича · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "В разделе «Ключевые игроки» под названием GOOD Meat (Eat Just) указаны записи R1-P02, R10-P02 с ролями, статусами и источниками."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/cultured_meat",
+   "was": "- **Aleph Farms** · Israel · цель аутрича · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "В разделе «Ключевые игроки» под названием Aleph Farms указаны записи R1-P05, R10-P03 с ролями, статусами и источниками."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/cultured_meat",
+   "was": "- **Mosa Meat** · Netherlands · цель аутрича · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "В разделе «Ключевые игроки» под названием Mosa Meat указаны записи R1-P04, R10-P04 с ролями, статусами и источниками."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/cultured_meat",
+   "was": "- **Vow** · Australia · действующий игрок · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "В разделе «Ключевые игроки» под названием Vow указаны записи R1-P08, R10-P06 с ролями, статусами и источниками."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/cultured_meat",
+   "was": "- **MIRAI Foods AG** · Switzerland · цель аутрича · **UNKNOWN**",
+   "reason": "market-evidence",
+   "is": "В разделе «Ключевые игроки» под названием MIRAI Foods AG указаны записи R1-P07, R10-P11 с ролями, статусами и источниками."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/cultured_meat",
+   "was": "- **BlueNalu** · US · цель аутрича · **UNKNOWN**",
+   "reason": "market-evidence",
+   "is": "В разделе «Ключевые игроки» под названием BlueNalu указаны записи R1-P03, R10-P12 с ролями, статусами и источниками."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/defense_rd",
+   "was": "- **AARO (All-domain Anomaly Resolution Office)** · US · regulator · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "Key players groups the records for AARO (All-domain Anomaly Resolution Office) (R6-P02, R17-P01) with their roles, statuses and sources."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/defense_rd",
+   "was": "- **AARO (All-domain Anomaly Resolution Office)** · US · регулятор · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "В разделе «Ключевые игроки» под названием AARO (All-domain Anomaly Resolution Office) указаны записи R6-P02, R17-P01 с ролями, статусами и источниками."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/dietary_supplements",
+   "was": "The register now records outcomes for most of the listed players: Abbott's Nutritionals segment is profitable [R3-P06] [R13-035];",
+   "reason": "market-evidence",
+   "is": "The register now records outcomes for most of the companies on ASRP’s outreach list: Abbott's Nutritionals segment is profitable [R3-P06] [R13-035];"
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/dietary_supplements",
+   "was": "- **Nestlé Health Science** · CH · outreach target · **SECONDARY**",
+   "reason": "market-evidence",
+   "is": "Key players groups the records for Nestlé Health Science (R3-P05, R13-P13) with their roles, statuses and sources."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/dietary_supplements",
+   "was": "- **Nestlé Health Science** · CH · incumbent (named in TARGET_MARKETS) · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "Key players groups the records for Nestlé Health Science (R3-P05, R13-P13) with their roles, statuses and sources."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/dietary_supplements",
+   "was": "- **Herbalife** · US · incumbent · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "Key players groups the records for Herbalife (R3-P09, R19-P15) with their roles, statuses and sources."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/dietary_supplements",
+   "was": "Теперь в реестре записаны итоги для большинства игроков из списка: сегмент Nutritionals компании Abbott прибылен [R3-P06] [R13-035];",
+   "reason": "market-evidence",
+   "is": "Теперь в реестре записаны итоги для большинства компаний из перечня целей ASRP: сегмент Nutritionals компании Abbott прибылен [R3-P06] [R13-035];"
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/dietary_supplements",
+   "was": "- **Nestlé Health Science** · CH · цель аутрича · **SECONDARY**",
+   "reason": "market-evidence",
+   "is": "В разделе «Ключевые игроки» под названием Nestlé Health Science указаны записи R3-P05, R13-P13 с ролями, статусами и источниками."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/dietary_supplements",
+   "was": "- **Nestlé Health Science** · CH · действующий игрок (назван в TARGET_MARKETS) · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "В разделе «Ключевые игроки» под названием Nestlé Health Science указаны записи R3-P05, R13-P13 с ролями, статусами и источниками."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/dietary_supplements",
+   "was": "- **Herbalife** · US · действующий игрок · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "В разделе «Ключевые игроки» под названием Herbalife указаны записи R3-P09, R19-P15 с ролями, статусами и источниками."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/ecommerce_crowdfunding",
+   "was": "Outcomes are recorded for Etsy, a listed player, as profitable [R20-P25] [R32-040]; among players outside the list, Indiegogo was acquired [R9-P12] and Shopify [R9-P13] [R32-012] and Oura [R9-P15] [R12-019] are profitable, and none is recorded for the listed Kickstarter [R18-P15].",
+   "reason": "market-evidence",
+   "is": "Comparable campaigns exist but are single cases. Oura, a health wearable, raised $650,000 on Kickstarter in 2015 [R9-055], which is 2.60 times the top of the repository's base goal [D60], and has since reported net income of $60.8 million in the nine months to 30 June 2026 [R12-019], a company filing. Neuroon, a sleep mask, raised $438,574 in 2013 [R12-039], 1.75 times that top [D68], and delivered its final product to backers in December 2015, almost two years after the campaign [R12-040]. In the first FTC crowdfunding case a creator raised more than $122,000 from 1,246 backers and delivered no rewards [R12-043]; a $111,793.71 judgment was suspended [R12-044]. These were readable because they are known cases, so they show that such raises occur, not what a typical one is; the repository's claim of comparable campaigns raising a median of $30-150K could not be confirmed [R9-G02] [R12-G04]. Etsy, on ASRP’s outreach list, reported a profit [R20-P25] [R32-040]. The register also records the acquisition of Indiegogo [R9-P12] and profits for Shopify [R9-P13] [R32-012] and Oura [R9-P15] [R12-019]. It records no financial outcome for Kickstarter [R18-P15]. As scenarios, the repository's base-case store of $190,800 in year one [C16] is 89.7 times average GMS per Etsy active seller [D59], under assumption [A04] of one seller. The base crowdfunding goal of $50,000 to $250,000 [C07] would net $47,500 to $237,500 after Kickstarter's fee [S08], before payment processing, production, fulfilment and tax. No campaign has been launched and no pledge is evidenced in the registers."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/ecommerce_crowdfunding",
+   "was": "- **Indiegogo / Gamefound** · US/PL · platform · **SECONDARY**",
+   "reason": "market-evidence",
+   "is": "Key players groups the records for Indiegogo / Gamefound (R9-P12) with their roles, statuses and sources."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/ecommerce_crowdfunding",
+   "was": "- **Kickstarter** · US · platform (named in TARGET_MARKETS) · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "Key players groups the records for Kickstarter (R9-P11, R21-P06, R18-P15) with their roles, statuses and sources."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/ecommerce_crowdfunding",
+   "was": "Итог записан для Etsy, игрока из списка, как прибыльной [R20-P25] [R32-040]; среди игроков вне списка Indiegogo приобретена [R9-P12], а Shopify [R9-P13] [R32-012] и Oura [R9-P15] [R12-019] прибыльны; для включённой в список Kickstarter итог не записан [R18-P15].",
+   "reason": "market-evidence",
+   "is": "Сопоставимые кампании существуют, но это единичные случаи. Oura, носимое устройство для здоровья, собрала $650,000 на Kickstarter в 2015 году [R9-055], что в 2.60 раза выше верхней границы базовой цели репозитория [D60], и с тех пор сообщила о чистой прибыли $60.8 млн за девять месяцев до 30 июня 2026 года [R12-019], это отчётность компании. Neuroon, маска для сна, собрала $438,574 в 2013 году [R12-039], в 1.75 раза выше этой границы [D68], и доставила финальный продукт вкладчикам в декабре 2015 года, почти через два года после кампании [R12-040]. В первом деле FTC о краудфандинге создатель собрал более $122,000 от 1,246 вкладчиков и не доставил никаких вознаграждений [R12-043]; решение суда на $111,793.71 было приостановлено [R12-044]. Эти случаи удалось прочесть, потому что они известны, поэтому они показывают, что такие сборы бывают, а не каков типичный; утверждение репозитория о том, что сопоставимые кампании собирают медиану $30-150K, подтвердить не удалось [R9-G02] [R12-G04]. По данным реестра, Etsy из перечня целей ASRP получила прибыль [R20-P25] [R32-040]. В обзоре также отмечены покупка Indiegogo [R9-P12] и прибыль Shopify [R9-P13] [R32-012] и Oura [R9-P15] [R12-019]. Для Kickstarter в реестре нет данных о финансовом результате [R18-P15]. В качестве сценариев базовый магазин репозитория на $190,800 в первый год [C16] в 89.7 раза превышает средний GMS на активного продавца Etsy [D59], при допущении [A04] об одном продавце. Базовая цель краудфандинга от $50,000 до $250,000 [C07] принесла бы от $47,500 до $237,500 после комиссии Kickstarter [S08], до обработки платежей, производства, исполнения заказов и налогов. Ни одна кампания не запущена, и ни один обещанный взнос в реестрах не подтверждено."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/ecommerce_crowdfunding",
+   "was": "- **Indiegogo / Gamefound** · US/PL · платформа · **SECONDARY**",
+   "reason": "market-evidence",
+   "is": "В разделе «Ключевые игроки» под названием Indiegogo / Gamefound указана запись R9-P12 с ролями, статусами и источниками."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/ecommerce_crowdfunding",
+   "was": "- **Kickstarter** · US · платформа (назван в TARGET_MARKETS) · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "В разделе «Ключевые игроки» под названием Kickstarter указаны записи R9-P11, R21-P06, R18-P15 с ролями, статусами и источниками."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/education_online",
+   "was": "The register records outcomes for most of the listed players: Gaia is loss-making [R7-P07] [R18-084], Coursera is loss-making [R20-P18] [R32-048], Udemy was acquired [R20-P19] [R32-063], Thinkific is restructuring [R18-P05] [R32-076] and Duolingo is profitable [R20-P20] [R32-038], while none is recorded for Kajabi, GetCourse or Skillbox Holding [R18-P06] [R18-P08] [R18-P09].",
+   "reason": "market-evidence",
+   "is": "The register records outcomes for most of the companies on ASRP’s outreach list: Gaia is loss-making [R7-P07] [R18-084], Coursera is loss-making [R20-P18] [R32-048], Udemy was acquired [R20-P19] [R32-063], Thinkific is restructuring [R18-P05] [R32-076] and Duolingo is profitable [R20-P20] [R32-038], while none is recorded for Kajabi, GetCourse or Skillbox Holding [R18-P06] [R18-P08] [R18-P09]."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/education_online",
+   "was": "- **Thinkific** · CA · platform · **SECONDARY**",
+   "reason": "market-evidence",
+   "is": "Key players groups the records for Thinkific (R7-P03) with their roles, statuses and sources."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/education_online",
+   "was": "Remaining 21 key players  — player, country, role, fact",
+   "reason": "market-evidence",
+   "is": "Remaining 16 key players  — player, country, role, fact"
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/education_online",
+   "was": "- **Udemy, Inc.** · US · incumbent (named in TARGET_MARKETS) · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "Key players groups the records for Udemy, Inc. (R20-P19) with their roles, statuses and sources."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/education_online",
+   "was": "- **Thinkific Labs** · CA · challenger (named in TARGET_MARKETS) · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "Key players groups the records for Thinkific Labs (R18-P05) with their roles, statuses and sources."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/education_online",
+   "was": "- **Kajabi** · US · incumbent (named in TARGET_MARKETS) · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "Key players groups the records for Kajabi (R7-P05, R18-P06) with their roles, statuses and sources."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/education_online",
+   "was": "- **Gaia, Inc.** · US · incumbent (named in TARGET_MARKETS) · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "Key players groups the records for Gaia, Inc. (R14-P07, R18-P07) with their roles, statuses and sources."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/education_online",
+   "was": "- **GetCourse** · RU · platform (named in TARGET_MARKETS) · **SECONDARY**",
+   "reason": "market-evidence",
+   "is": "Key players groups the records for GetCourse (R7-P09, R14-P02, R18-P08) with their roles, statuses and sources."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/education_online",
+   "was": "В реестре записаны итоги для большинства игроков из списка: Gaia убыточна [R7-P07] [R18-084], Coursera убыточна [R20-P18] [R32-048], Udemy приобретена [R20-P19] [R32-063], Thinkific проходит реструктуризацию [R18-P05] [R32-076], а Duolingo прибыльна [R20-P20] [R32-038], тогда как для Kajabi, GetCourse и Skillbox Holding итог не записан [R18-P06] [R18-P08] [R18-P09].",
+   "reason": "market-evidence",
+   "is": "В реестре записаны итоги для большинства компаний из перечня целей ASRP: Gaia убыточна [R7-P07] [R18-084], Coursera убыточна [R20-P18] [R32-048], Udemy приобретена [R20-P19] [R32-063], Thinkific проходит реструктуризацию [R18-P05] [R32-076], а Duolingo прибыльна [R20-P20] [R32-038], тогда как для Kajabi, GetCourse и Skillbox Holding итог не записан [R18-P06] [R18-P08] [R18-P09]."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/education_online",
+   "was": "- **Thinkific** · CA · платформа · **SECONDARY**",
+   "reason": "market-evidence",
+   "is": "В разделе «Ключевые игроки» под названием Thinkific указана запись R7-P03 с ролями, статусами и источниками."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/education_online",
+   "was": "Ещё 21 игрок  — игрок, страна, роль, факт",
+   "reason": "market-evidence",
+   "is": "Ещё 16 игроков  — игрок, страна, роль, факт"
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/education_online",
+   "was": "- **Udemy, Inc.** · US · действующий игрок (назван в TARGET_MARKETS) · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "В разделе «Ключевые игроки» под названием Udemy, Inc. указана запись R20-P19 с ролями, статусами и источниками."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/education_online",
+   "was": "- **Thinkific Labs** · CA · претендент (назван в TARGET_MARKETS) · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "В разделе «Ключевые игроки» под названием Thinkific Labs указана запись R18-P05 с ролями, статусами и источниками."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/education_online",
+   "was": "- **Kajabi** · US · действующий игрок (назван в TARGET_MARKETS) · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "В разделе «Ключевые игроки» под названием Kajabi указаны записи R7-P05, R18-P06 с ролями, статусами и источниками."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/education_online",
+   "was": "- **Gaia, Inc.** · US · действующий игрок (назван в TARGET_MARKETS) · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "В разделе «Ключевые игроки» под названием Gaia, Inc. указаны записи R14-P07, R18-P07 с ролями, статусами и источниками."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/education_online",
+   "was": "- **GetCourse** · RU · платформа (назван в TARGET_MARKETS) · **SECONDARY**",
+   "reason": "market-evidence",
+   "is": "В разделе «Ключевые игроки» под названием GetCourse указаны записи R7-P09, R14-P02, R18-P08 с ролями, статусами и источниками."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/fermentation_yeast",
+   "was": "Outcomes are recorded for three named producers, AB Mauri [R2-P07], Angel Yeast [R2-P08] and Novonesis, a listed player, with net profit of 583.6 EUR million in FY2025 [R2-P09] [R20-P40] [R35-023], all profit-making, and for the listed Ginkgo Bioworks as loss-making [R20-P15] [R33-034].",
+   "reason": "market-evidence",
+   "is": "Outcomes are recorded for three named producers, AB Mauri [R2-P07], Angel Yeast [R2-P08] and Novonesis, on ASRP’s outreach list, with net profit of 583.6 EUR million in FY2025 [R2-P09] [R20-P40] [R35-023], all profit-making, and for the listed Ginkgo Bioworks as loss-making [R20-P15] [R33-034]."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/fermentation_yeast",
+   "was": "- **Novonesis** · DK · incumbent (named in TARGET_MARKETS) · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "Key players groups the records for Novonesis (R2-P09, R20-P40) with their roles, statuses and sources."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/fermentation_yeast",
+   "was": "Итоги записаны для трёх названных производителей, AB Mauri [R2-P07], Angel Yeast [R2-P08] и Novonesis, игрока из списка, с чистой прибылью 583.6 млн EUR в FY2025 [R2-P09] [R20-P40] [R35-023], все приносят прибыль, и для включённой в список Ginkgo Bioworks как убыточной [R20-P15] [R33-034].",
+   "reason": "market-evidence",
+   "is": "Итоги записаны для трёх названных производителей, AB Mauri [R2-P07], Angel Yeast [R2-P08] и Novonesis из перечня целей ASRP с чистой прибылью 583.6 млн EUR в FY2025 [R2-P09] [R20-P40] [R35-023], все приносят прибыль, и для включённой в список Ginkgo Bioworks как убыточной [R20-P15] [R33-034]."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/fermentation_yeast",
+   "was": "- **Novonesis** · DK · действующий игрок (назван в TARGET_MARKETS) · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "В разделе «Ключевые игроки» под названием Novonesis указаны записи R2-P09, R20-P40 с ролями, статусами и источниками."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/forecasting_prediction",
+   "was": "Remaining 14 key players  — player, country, role, fact",
+   "reason": "market-evidence",
+   "is": "Remaining 8 key players  — player, country, role, fact"
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/forecasting_prediction",
+   "was": "- **Kalshi** · US · incumbent · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "Key players groups the records for Kalshi (R6-P16, R14-P17, R20-P31) with their roles, statuses and sources."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/forecasting_prediction",
+   "was": "- **Metaculus** · US · incumbent · **SECONDARY**",
+   "reason": "market-evidence",
+   "is": "Key players groups the records for Metaculus (R6-P21, R14-P19, R18-P03) with their roles, statuses and sources."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/forecasting_prediction",
+   "was": "- **Kalshi** · US · challenger (named in TARGET_MARKETS) · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "Key players groups the records for Kalshi (R6-P16, R14-P17, R20-P31) with their roles, statuses and sources."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/forecasting_prediction",
+   "was": "- **Robinhood Markets** · US · platform · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "Key players groups the records for Robinhood Markets (R20-P29, R18-P01) with their roles, statuses and sources."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/forecasting_prediction",
+   "was": "- **Metaculus** · US · outreach target · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "Key players groups the records for Metaculus (R6-P21, R14-P19, R18-P03) with their roles, statuses and sources."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/forecasting_prediction",
+   "was": "Ещё 14 игроков  — игрок, страна, роль, факт",
+   "reason": "market-evidence",
+   "is": "Ещё 8 игроков  — игрок, страна, роль, факт"
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/forecasting_prediction",
+   "was": "- **Kalshi** · US · действующий игрок · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "В разделе «Ключевые игроки» под названием Kalshi указаны записи R6-P16, R14-P17, R20-P31 с ролями, статусами и источниками."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/forecasting_prediction",
+   "was": "- **Metaculus** · US · действующий игрок · **SECONDARY**",
+   "reason": "market-evidence",
+   "is": "В разделе «Ключевые игроки» под названием Metaculus указаны записи R6-P21, R14-P19, R18-P03 с ролями, статусами и источниками."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/forecasting_prediction",
+   "was": "- **Kalshi** · US · претендент (назван в TARGET_MARKETS) · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "В разделе «Ключевые игроки» под названием Kalshi указаны записи R6-P16, R14-P17, R20-P31 с ролями, статусами и источниками."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/forecasting_prediction",
+   "was": "- **Robinhood Markets** · US · платформа · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "В разделе «Ключевые игроки» под названием Robinhood Markets указаны записи R20-P29, R18-P01 с ролями, статусами и источниками."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/forecasting_prediction",
+   "was": "- **Metaculus** · US · цель аутрича · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "В разделе «Ключевые игроки» под названием Metaculus указаны записи R6-P21, R14-P19, R18-P03 с ролями, статусами и источниками."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/gut_health_beverages",
+   "was": "The register records outcomes for five of the listed players: poppi was acquired [R13-P12] [R13-025];",
+   "reason": "market-evidence",
+   "is": "The register records outcomes for five of the companies on ASRP’s outreach list: poppi was acquired [R13-P12] [R13-025];"
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/gut_health_beverages",
+   "was": "VNGR Beverage** · US · incumbent (named in TARGET_MARKETS) · **SECONDARY**",
+   "reason": "market-evidence",
+   "is": "- **poppi (VNGR Beverage, LLC), defendant in Cobbs v. VNGR Beverage** · US · Role at the time — industry participant (named in TARGET_MARKETS) · **SECONDARY** · R13-P12"
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/gut_health_beverages",
+   "was": "В реестре записаны итоги для пяти игроков из списка: poppi приобретена [R13-P12] [R13-025];",
+   "reason": "market-evidence",
+   "is": "В реестре записаны итоги для пяти компаний из перечня целей ASRP: poppi приобретена [R13-P12] [R13-025];"
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/gut_health_beverages",
+   "was": "VNGR Beverage** · US · действующий игрок (назван в TARGET_MARKETS) · **SECONDARY**",
+   "reason": "market-evidence",
+   "is": "- **poppi (VNGR Beverage, LLC), defendant in Cobbs v. VNGR Beverage** · US · Роль в период наблюдения — участник рынка (назван в TARGET_MARKETS) · **SECONDARY** · R13-P12"
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/microalgae",
+   "was": "- **AlgaTechnologies (Algatech), Kibbutz Ketura, Israel** · IL · outreach target · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "Key players groups the records for AlgaTechnologies (Algatech), Kibbutz Ketura, Israel (R2-P03) with their roles, statuses and sources."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/microalgae",
+   "was": "- **DIC Corporation / Earthrise Nutritionals, LLC** · JP / US · outreach target · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "Key players groups the records for DIC Corporation / Earthrise Nutritionals, LLC (R2-P04) with their roles, statuses and sources."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/microalgae",
+   "was": "- **Cyanotech Corporation** · US · incumbent (named in TARGET_MARKETS) · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "Key players groups the records for Cyanotech Corporation (R2-P01, R13-P02, R20-P01, R27-P02) with their roles, statuses and sources."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/microalgae",
+   "was": "- **Algatech (AlgaTechnologies Ltd) / Solabia Group** · IL / FR · incumbent (named in TARGET_MARKETS) · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "Key players groups the records for Algatech (AlgaTechnologies Ltd) / Solabia Group (R13-P03) with their roles, statuses and sources."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/microalgae",
+   "was": "- **Earthrise Nutritionals (DIC Corporation)** · US / JP · incumbent (named in TARGET_MARKETS) · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "Key players groups the records for Earthrise Nutritionals (DIC Corporation) (R13-P04) with their roles, statuses and sources."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/microalgae",
+   "was": "- **AlgaTechnologies (Algatech), Kibbutz Ketura, Israel** · IL · цель аутрича · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "В разделе «Ключевые игроки» под названием AlgaTechnologies (Algatech), Kibbutz Ketura, Israel указана запись R2-P03 с ролями, статусами и источниками."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/microalgae",
+   "was": "- **DIC Corporation / Earthrise Nutritionals, LLC** · JP / US · цель аутрича · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "В разделе «Ключевые игроки» под названием DIC Corporation / Earthrise Nutritionals, LLC указана запись R2-P04 с ролями, статусами и источниками."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/microalgae",
+   "was": "- **Cyanotech Corporation** · US · действующий игрок (назван в TARGET_MARKETS) · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "В разделе «Ключевые игроки» под названием Cyanotech Corporation указаны записи R2-P01, R13-P02, R20-P01, R27-P02 с ролями, статусами и источниками."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/microalgae",
+   "was": "- **Algatech (AlgaTechnologies Ltd) / Solabia Group** · IL / FR · действующий игрок (назван в TARGET_MARKETS) · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "В разделе «Ключевые игроки» под названием Algatech (AlgaTechnologies Ltd) / Solabia Group указана запись R13-P03 с ролями, статусами и источниками."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/microalgae",
+   "was": "- **Earthrise Nutritionals (DIC Corporation)** · US / JP · действующий игрок (назван в TARGET_MARKETS) · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "В разделе «Ключевые игроки» под названием Earthrise Nutritionals (DIC Corporation) указана запись R13-P04 с ролями, статусами и источниками."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/mushrooms_mycoprotein",
+   "was": "- **Promyc (Naplasol, VEOS Group; ex-Mycorena)** · BE · outreach target · **SECONDARY**",
+   "reason": "market-evidence",
+   "is": "Key players groups the records for Promyc (Naplasol, VEOS Group; ex-Mycorena) (R1-P18) with their roles, statuses and sources."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/mushrooms_mycoprotein",
+   "was": "- **MycoTechnology** · US · outreach target · **SECONDARY**",
+   "reason": "market-evidence",
+   "is": "Key players groups the records for MycoTechnology (R1-P19, R10-P23) with their roles, statuses and sources."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/mushrooms_mycoprotein",
+   "was": "- **Promyc (Naplasol, VEOS Group; ex-Mycorena)** · BE · цель аутрича · **SECONDARY**",
+   "reason": "market-evidence",
+   "is": "В разделе «Ключевые игроки» под названием Promyc (Naplasol, VEOS Group; ex-Mycorena) указана запись R1-P18 с ролями, статусами и источниками."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/mushrooms_mycoprotein",
+   "was": "- **MycoTechnology** · US · цель аутрича · **SECONDARY**",
+   "reason": "market-evidence",
+   "is": "В разделе «Ключевые игроки» под названием MycoTechnology указаны записи R1-P19, R10-P23 с ролями, статусами и источниками."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/neurotech_bci",
+   "was": "Remaining 23 key players  — player, country, role, fact",
+   "reason": "market-evidence",
+   "is": "Remaining 10 key players  — player, country, role, fact"
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/neurotech_bci",
+   "was": "- **Neurable** · US · outreach target · **SECONDARY**",
+   "reason": "market-evidence",
+   "is": "Key players groups the records for Neurable (R5-P03, R11-P15) with their roles, statuses and sources."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/neurotech_bci",
+   "was": "- **Paradromics** · US · outreach target · **UNKNOWN**",
+   "reason": "market-evidence",
+   "is": "Key players groups the records for Paradromics (R5-P04, R11-P16, R19-P02) with their roles, statuses and sources."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/neurotech_bci",
+   "was": "- **Synchron** · US/AU · challenger · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "Key players groups the records for Synchron (R5-P06, R11-P18, R19-P13) with their roles, statuses and sources."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/neurotech_bci",
+   "was": "- **Precision Neuroscience** · US · challenger · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "Key players groups the records for Precision Neuroscience (R5-P07, R11-P19, R19-P06) with their roles, statuses and sources."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/neurotech_bci",
+   "was": "- **Neuralink** · US · incumbent (named in TARGET_MARKETS) · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "Key players groups the records for Neuralink (R5-P05, R11-P17, R19-P01, R20-P33) with their roles, statuses and sources."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/neurotech_bci",
+   "was": "- **Paradromics** · US · challenger · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "Key players groups the records for Paradromics (R5-P04, R11-P16, R19-P02) with their roles, statuses and sources."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/neurotech_bci",
+   "was": "- **Neuralink** · US · challenger (named in TARGET_MARKETS) · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "Key players groups the records for Neuralink (R5-P05, R11-P17, R19-P01, R20-P33) with their roles, statuses and sources."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/neurotech_bci",
+   "was": "Ещё 23 игрока  — игрок, страна, роль, факт",
+   "reason": "market-evidence",
+   "is": "Ещё 10 игроков  — игрок, страна, роль, факт"
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/neurotech_bci",
+   "was": "- **Neurable** · US · цель аутрича · **SECONDARY**",
+   "reason": "market-evidence",
+   "is": "В разделе «Ключевые игроки» под названием Neurable указаны записи R5-P03, R11-P15 с ролями, статусами и источниками."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/neurotech_bci",
+   "was": "- **Paradromics** · US · цель аутрича · **UNKNOWN**",
+   "reason": "market-evidence",
+   "is": "В разделе «Ключевые игроки» под названием Paradromics указаны записи R5-P04, R11-P16, R19-P02 с ролями, статусами и источниками."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/neurotech_bci",
+   "was": "- **Synchron** · US/AU · претендент · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "В разделе «Ключевые игроки» под названием Synchron указаны записи R5-P06, R11-P18, R19-P13 с ролями, статусами и источниками."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/neurotech_bci",
+   "was": "- **Precision Neuroscience** · US · претендент · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "В разделе «Ключевые игроки» под названием Precision Neuroscience указаны записи R5-P07, R11-P19, R19-P06 с ролями, статусами и источниками."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/neurotech_bci",
+   "was": "- **Neuralink** · US · действующий игрок (назван в TARGET_MARKETS) · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "В разделе «Ключевые игроки» под названием Neuralink указаны записи R5-P05, R11-P17, R19-P01, R20-P33 с ролями, статусами и источниками."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/neurotech_bci",
+   "was": "- **Paradromics** · US · претендент · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "В разделе «Ключевые игроки» под названием Paradromics указаны записи R5-P04, R11-P16, R19-P02 с ролями, статусами и источниками."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/neurotech_bci",
+   "was": "- **Neuralink** · US · претендент (назван в TARGET_MARKETS) · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "В разделе «Ключевые игроки» под названием Neuralink указаны записи R5-P05, R11-P17, R19-P01, R20-P33 с ролями, статусами и источниками."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/personalized_nutrition",
+   "was": "The register records outcomes for all four listed players: ZOE is loss-making [R13-P10] [R13-050], DayTwo was wound down [R13-P11], 23andMe is in bankruptcy [R20-P35] [R32-060], and Hims & Hers is profitable [R20-P17] [R32-042]; the status of Nutrigenomix, InsideTracker, Levels and Nutrisense was not researched [R4-G14], and whether Nestlé shut down Persona is unconfirmed [R13-G11].",
+   "reason": "market-evidence",
+   "is": "The register records outcomes for all four companies on ASRP’s outreach list: ZOE is loss-making [R13-P10] [R13-050], DayTwo was wound down [R13-P11], 23andMe is in bankruptcy [R20-P35] [R32-060], and Hims & Hers is profitable [R20-P17] [R32-042]; the status of Nutrigenomix, InsideTracker, Levels and Nutrisense was not researched [R4-G14], and whether Nestlé shut down Persona is unconfirmed [R13-G11]."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/personalized_nutrition",
+   "was": "- **23andMe (assets bought by TTAM Research Institute)** · US · incumbent · **SECONDARY**",
+   "reason": "market-evidence",
+   "is": "Key players groups the records for 23andMe (assets bought by TTAM Research Institute) (R4-P12) with their roles, statuses and sources."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/personalized_nutrition",
+   "was": "- **Care/of (Bayer)** · US · incumbent · **SECONDARY**",
+   "reason": "market-evidence",
+   "is": "Key players groups the records for Care/of (Bayer) (R4-P16, R19-P04) with their roles, statuses and sources."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/personalized_nutrition",
+   "was": "- **Persona Nutrition (Nestlé Health Science)** · US · incumbent · **SECONDARY**",
+   "reason": "market-evidence",
+   "is": "Key players groups the records for Persona Nutrition (Nestlé Health Science) (R4-P17) with their roles, statuses and sources."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/personalized_nutrition",
+   "was": "- **DayTwo** · IL · challenger · **UNKNOWN**",
+   "reason": "market-evidence",
+   "is": "Key players groups the records for DayTwo (R4-P19, R13-P11) with their roles, statuses and sources."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/personalized_nutrition",
+   "was": "- **DayTwo** · IL · challenger (named in TARGET_MARKETS) · **SECONDARY**",
+   "reason": "market-evidence",
+   "is": "Key players groups the records for DayTwo (R4-P19, R13-P11) with their roles, statuses and sources."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/personalized_nutrition",
+   "was": "- **Viome Life Sciences** · US · challenger · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "Key players groups the records for Viome Life Sciences (R4-P14, R19-P18) with their roles, statuses and sources."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/personalized_nutrition",
+   "was": "- **23andMe Holding Co.** · US · incumbent (named in TARGET_MARKETS) · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "Key players groups the records for 23andMe Holding Co. (R20-P35) with their roles, statuses and sources."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/personalized_nutrition",
+   "was": "В реестре записаны итоги для всех четырёх игроков из списка: ZOE убыточна [R13-P10] [R13-050], DayTwo свёрнута [R13-P11], 23andMe находится в процедуре банкротства [R20-P35] [R32-060], а Hims & Hers прибыльна [R20-P17] [R32-042]; статус Nutrigenomix, InsideTracker, Levels и Nutrisense не изучался [R4-G14], а закрыла ли Nestlé Persona, не подтверждено [R13-G11].",
+   "reason": "market-evidence",
+   "is": "В реестре записаны итоги для всех четырёх компаний из перечня целей ASRP: ZOE убыточна [R13-P10] [R13-050], DayTwo свёрнута [R13-P11], 23andMe находится в процедуре банкротства [R20-P35] [R32-060], а Hims & Hers прибыльна [R20-P17] [R32-042]; статус Nutrigenomix, InsideTracker, Levels и Nutrisense не изучался [R4-G14], а закрыла ли Nestlé Persona, не подтверждено [R13-G11]."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/personalized_nutrition",
+   "was": "- **23andMe (assets bought by TTAM Research Institute)** · US · действующий игрок · **SECONDARY**",
+   "reason": "market-evidence",
+   "is": "В разделе «Ключевые игроки» под названием 23andMe (assets bought by TTAM Research Institute) указана запись R4-P12 с ролями, статусами и источниками."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/personalized_nutrition",
+   "was": "- **Care/of (Bayer)** · US · действующий игрок · **SECONDARY**",
+   "reason": "market-evidence",
+   "is": "В разделе «Ключевые игроки» под названием Care/of (Bayer) указаны записи R4-P16, R19-P04 с ролями, статусами и источниками."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/personalized_nutrition",
+   "was": "- **Persona Nutrition (Nestlé Health Science)** · US · действующий игрок · **SECONDARY**",
+   "reason": "market-evidence",
+   "is": "В разделе «Ключевые игроки» под названием Persona Nutrition (Nestlé Health Science) указана запись R4-P17 с ролями, статусами и источниками."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/personalized_nutrition",
+   "was": "- **DayTwo** · IL · претендент · **UNKNOWN**",
+   "reason": "market-evidence",
+   "is": "В разделе «Ключевые игроки» под названием DayTwo указаны записи R4-P19, R13-P11 с ролями, статусами и источниками."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/personalized_nutrition",
+   "was": "- **DayTwo** · IL · претендент (назван в TARGET_MARKETS) · **SECONDARY**",
+   "reason": "market-evidence",
+   "is": "В разделе «Ключевые игроки» под названием DayTwo указаны записи R4-P19, R13-P11 с ролями, статусами и источниками."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/personalized_nutrition",
+   "was": "- **Viome Life Sciences** · US · претендент · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "В разделе «Ключевые игроки» под названием Viome Life Sciences указаны записи R4-P14, R19-P18 с ролями, статусами и источниками."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/personalized_nutrition",
+   "was": "- **23andMe Holding Co.** · US · действующий игрок (назван в TARGET_MARKETS) · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "В разделе «Ключевые игроки» под названием 23andMe Holding Co. указана запись R20-P35 с ролями, статусами и источниками."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/premium_chocolate",
+   "was": "- **Lindt & Sprüngli** · Switzerland · incumbent · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "Key players groups the records for Lindt & Sprüngli (R4-P25, R12-P22) with their roles, statuses and sources."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/premium_chocolate",
+   "was": "- **International Cocoa Organization (ICCO)** · UK/intergovernmental · regulator · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "Key players groups the records for International Cocoa Organization (ICCO) (R4-P27, R12-P23) with their roles, statuses and sources."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/premium_chocolate",
+   "was": "- **Barry Callebaut** · Switzerland · incumbent · **UNKNOWN**",
+   "reason": "market-evidence",
+   "is": "Key players groups the records for Barry Callebaut (R4-P24, R12-P24) with their roles, statuses and sources."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/premium_chocolate",
+   "was": "- **Lindt & Sprüngli** · Switzerland · действующий игрок · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "В разделе «Ключевые игроки» под названием Lindt & Sprüngli указаны записи R4-P25, R12-P22 с ролями, статусами и источниками."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/premium_chocolate",
+   "was": "- **International Cocoa Organization (ICCO)** · UK/intergovernmental · регулятор · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "В разделе «Ключевые игроки» под названием International Cocoa Organization (ICCO) указаны записи R4-P27, R12-P23 с ролями, статусами и источниками."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/premium_chocolate",
+   "was": "- **Barry Callebaut** · Switzerland · действующий игрок · **UNKNOWN**",
+   "reason": "market-evidence",
+   "is": "В разделе «Ключевые игроки» под названием Barry Callebaut указаны записи R4-P24, R12-P24 с ролями, статусами и источниками."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/probiotics",
+   "was": "- **Nestlé Health Science** · CH · outreach target · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "Key players groups the records for Nestlé Health Science (R3-P04) with their roles, statuses and sources."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/probiotics",
+   "was": "- **Probi AB / Symrise** · SE/DE · incumbent · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "Key players groups the records for Probi AB / Symrise (R3-P15) with their roles, statuses and sources."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/probiotics",
+   "was": "- **BioGaia AB** · SE · incumbent (named in TARGET_MARKETS) · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "Key players groups the records for BioGaia AB (R17-P03, R27-P03) with their roles, statuses and sources."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/probiotics",
+   "was": "- **Nestlé Health Science** · CH · цель аутрича · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "В разделе «Ключевые игроки» под названием Nestlé Health Science указана запись R3-P04 с ролями, статусами и источниками."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/probiotics",
+   "was": "- **Probi AB / Symrise** · SE/DE · действующий игрок · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "В разделе «Ключевые игроки» под названием Probi AB / Symrise указана запись R3-P15 с ролями, статусами и источниками."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/probiotics",
+   "was": "- **BioGaia AB** · SE · действующий игрок (назван в TARGET_MARKETS) · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "В разделе «Ключевые игроки» под названием BioGaia AB указаны записи R17-P03, R27-P03 с ролями, статусами и источниками."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/scholarly_publishing",
+   "was": "- **DOAJ** · UK · incumbent · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "Key players groups the records for DOAJ (R7-P16, R14-P11) with their roles, statuses and sources."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/scholarly_publishing",
+   "was": "- **Springer Nature** · DE · incumbent (named in TARGET_MARKETS) · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "Key players groups the records for Springer Nature (R7-P11, R20-P39) with their roles, statuses and sources."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/scholarly_publishing",
+   "was": "- **Wiley (Hindawi)** · US · incumbent (named in TARGET_MARKETS) · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "Key players groups the records for Wiley (Hindawi) (R14-P12, R18-P11) with their roles, statuses and sources."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/scholarly_publishing",
+   "was": "- **Clarivate (Web of Science)** · US · platform (named in TARGET_MARKETS) · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "Key players groups the records for Clarivate (Web of Science) (R14-P10, R18-P12) with their roles, statuses and sources."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/scholarly_publishing",
+   "was": "- **DOAJ** · UK · действующий игрок · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "В разделе «Ключевые игроки» под названием DOAJ указаны записи R7-P16, R14-P11 с ролями, статусами и источниками."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/scholarly_publishing",
+   "was": "- **Springer Nature** · DE · действующий игрок (назван в TARGET_MARKETS) · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "В разделе «Ключевые игроки» под названием Springer Nature указаны записи R7-P11, R20-P39 с ролями, статусами и источниками."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/scholarly_publishing",
+   "was": "- **Wiley (Hindawi)** · US · действующий игрок (назван в TARGET_MARKETS) · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "В разделе «Ключевые игроки» под названием Wiley (Hindawi) указаны записи R14-P12, R18-P11 с ролями, статусами и источниками."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/scholarly_publishing",
+   "was": "- **Clarivate (Web of Science)** · US · платформа (назван в TARGET_MARKETS) · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "В разделе «Ключевые игроки» под названием Clarivate (Web of Science) указаны записи R14-P10, R18-P12 с ролями, статусами и источниками."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/sleep_dream_economy",
+   "was": "The register records ResMed, the one listed player, as profitable [R20-P22] [R32-024]; it also records Somnigroup [R8-P02] [R32-030] and Oura [R8-P06] [R12-019] as profitable, Sleep Number as loss-making [R8-P03] [R32-054], and Eight Sleep as operating without published accounts [R8-P05] [R32-084].",
+   "reason": "market-evidence",
+   "is": "The register records ResMed, on ASRP’s outreach list, as profitable [R20-P22] [R32-024]; it also records Somnigroup [R8-P02] [R32-030] and Oura [R8-P06] [R12-019] as profitable, Sleep Number as loss-making [R8-P03] [R32-054], and Eight Sleep as operating without published accounts [R8-P05] [R32-084]."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/sleep_dream_economy",
+   "was": "Remaining 11 key players  — player, country, role, fact",
+   "reason": "market-evidence",
+   "is": "Remaining 9 key players  — player, country, role, fact"
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/sleep_dream_economy",
+   "was": "- **Eight Sleep** · US · incumbent · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "Key players groups the records for Eight Sleep (R8-P05, R12-P16, R19-P09) with their roles, statuses and sources."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/sleep_dream_economy",
+   "was": "В реестре ResMed, единственный игрок из списка, записана как прибыльная [R20-P22] [R32-024]; там же Somnigroup [R8-P02] [R32-030] и Oura [R8-P06] [R12-019] записаны как прибыльные, Sleep Number — как убыточная [R8-P03] [R32-054], а Eight Sleep — как работающая без опубликованной отчётности [R8-P05] [R32-084].",
+   "reason": "market-evidence",
+   "is": "По данным реестра, ResMed из перечня целей ASRP получила прибыль [R20-P22] [R32-024]; там же Somnigroup [R8-P02] [R32-030] и Oura [R8-P06] [R12-019] записаны как прибыльные, Sleep Number — как убыточная [R8-P03] [R32-054], а Eight Sleep — как работающая без опубликованной отчётности [R8-P05] [R32-084]."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/sleep_dream_economy",
+   "was": "Ещё 11 игроков  — игрок, страна, роль, факт",
+   "reason": "market-evidence",
+   "is": "Ещё 9 игроков  — игрок, страна, роль, факт"
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/sleep_dream_economy",
+   "was": "- **Eight Sleep** · US · действующий игрок · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "В разделе «Ключевые игроки» под названием Eight Sleep указаны записи R8-P05, R12-P16, R19-P09 с ролями, статусами и источниками."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/sports_nutrition",
+   "was": "- **Nestlé Health Science (Orgain, Vital Proteins)** · CH · incumbent · **UNKNOWN**",
+   "reason": "market-evidence",
+   "is": "Key players groups the records for Nestlé Health Science (Orgain, Vital Proteins) (R4-P08) with their roles, statuses and sources."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/sports_nutrition",
+   "was": "- **Science in Sport plc** · GB · incumbent · **UNKNOWN**",
+   "reason": "market-evidence",
+   "is": "Key players groups the records for Science in Sport plc (R4-P10, R34-P01) with their roles, statuses and sources."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/sports_nutrition",
+   "was": "- **The Simply Good Foods Company** · US · incumbent (named in TARGET_MARKETS) · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "Key players groups the records for The Simply Good Foods Company (R4-P05, R20-P08) with their roles, statuses and sources."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/sports_nutrition",
+   "was": "- **Science in Sport plc** · GB · challenger (named in TARGET_MARKETS) · **SECONDARY**",
+   "reason": "market-evidence",
+   "is": "Key players groups the records for Science in Sport plc (R4-P10, R34-P01) with their roles, statuses and sources."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/sports_nutrition",
+   "was": "- **Nestlé Health Science (Orgain, Vital Proteins)** · CH · действующий игрок · **UNKNOWN**",
+   "reason": "market-evidence",
+   "is": "В разделе «Ключевые игроки» под названием Nestlé Health Science (Orgain, Vital Proteins) указана запись R4-P08 с ролями, статусами и источниками."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/sports_nutrition",
+   "was": "- **Science in Sport plc** · GB · действующий игрок · **UNKNOWN**",
+   "reason": "market-evidence",
+   "is": "В разделе «Ключевые игроки» под названием Science in Sport plc указаны записи R4-P10, R34-P01 с ролями, статусами и источниками."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/sports_nutrition",
+   "was": "- **The Simply Good Foods Company** · US · действующий игрок (назван в TARGET_MARKETS) · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "В разделе «Ключевые игроки» под названием The Simply Good Foods Company указаны записи R4-P05, R20-P08 с ролями, статусами и источниками."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/sports_nutrition",
+   "was": "- **Science in Sport plc** · GB · претендент (назван в TARGET_MARKETS) · **SECONDARY**",
+   "reason": "market-evidence",
+   "is": "В разделе «Ключевые игроки» под названием Science in Sport plc указаны записи R4-P10, R34-P01 с ролями, статусами и источниками."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/vertical_farming",
+   "was": "The register records Plenty [R1-P15] [R1-030] and Infarm [R10-P19] [R10-032] as bankrupt or in insolvency proceedings and Bowery Farming as wound down [R1-P16]; none of them is a listed player, and no profitable operator is recorded among them.",
+   "reason": "market-evidence",
+   "is": "The register records Plenty [R1-P15] [R1-030] and Infarm [R10-P19] [R10-032] as bankrupt or in insolvency proceedings and Bowery Farming as wound down [R1-P16]."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/vertical_farming",
+   "was": "AeroFarms, named in docs/TARGET_MARKETS.md, went through bankruptcy in 2023 (Case No.",
+   "reason": "market-evidence",
+   "is": "AeroFarms, on ASRP’s outreach list, went through bankruptcy in 2023 (Case No."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/vertical_farming",
+   "was": "23-10737), the one listed player with a recorded outcome [R1-P14] [R10-026]; its Danville-area farm cost $42 million [R10-027]; a layoff notice for 145 employees in March 2026 [R10-028] was rescinded on 29 April 2026, per press, and the farm avoided closure [R17-123] [R10-G15], though a later sale is known only from search excerpts.",
+   "reason": "market-evidence",
+   "is": "23-10737) [R1-P14] [R10-026]; its Danville-area farm cost $42 million [R10-027]; a layoff notice for 145 employees in March 2026 [R10-028] was rescinded on 29 April 2026, per press, and the farm avoided closure [R17-123] [R10-G15], though a later sale is known only from search excerpts."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/vertical_farming",
+   "was": "- **AeroFarms** · US · outreach target · **SECONDARY**",
+   "reason": "market-evidence",
+   "is": "Key players groups the records for AeroFarms (R1-P14, R10-P16) with their roles, statuses and sources."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/vertical_farming",
+   "was": "- **Plenty** · US · challenger · **SECONDARY**",
+   "reason": "market-evidence",
+   "is": "Key players groups the records for Plenty (R1-P15, R10-P17) with their roles, statuses and sources."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/vertical_farming",
+   "was": "- **Bowery Farming** · US · challenger · **SECONDARY**",
+   "reason": "market-evidence",
+   "is": "Key players groups the records for Bowery Farming (R1-P16, R10-P18) with their roles, statuses and sources."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/vertical_farming",
+   "was": "- **Plenty** · US · incumbent · **SECONDARY**",
+   "reason": "market-evidence",
+   "is": "Key players groups the records for Plenty (R1-P15, R10-P17) with their roles, statuses and sources."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/vertical_farming",
+   "was": "- **Bowery Farming** · US · incumbent · **SECONDARY**",
+   "reason": "market-evidence",
+   "is": "Key players groups the records for Bowery Farming (R1-P16, R10-P18) with their roles, statuses and sources."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/vertical_farming",
+   "was": "- **Infarm** · Germany/UK/Canada · incumbent · **SECONDARY**",
+   "reason": "market-evidence",
+   "is": "Key players groups the records for Infarm (R10-P19) with their roles, statuses and sources."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/vertical_farming",
+   "was": "- **AppHarvest** · US · incumbent · **SECONDARY**",
+   "reason": "market-evidence",
+   "is": "Key players groups the records for AppHarvest (R10-P20) with their roles, statuses and sources."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/vertical_farming",
+   "was": "В реестре Plenty [R1-P15] [R1-030] и Infarm [R10-P19] [R10-032] записаны как обанкротившиеся или находящиеся в процедуре несостоятельности, а Bowery Farming — как свёрнутая [R1-P16]; ни одна из них не входит в список игроков, и среди них не записано ни одного прибыльного оператора.",
+   "reason": "market-evidence",
+   "is": "В реестре Plenty [R1-P15] [R1-030] и Infarm [R10-P19] [R10-032] упомянуты в связи с процедурами банкротства, а Bowery Farming [R1-P16] прекратила деятельность."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/vertical_farming",
+   "was": "AeroFarms, названная в docs/TARGET_MARKETS.md, прошла через банкротство в 2023 году (Case No.",
+   "reason": "market-evidence",
+   "is": "AeroFarms, включённая в перечень целей ASRP, прошла через банкротство в 2023 году (Case No."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/vertical_farming",
+   "was": "23-10737), единственный игрок из списка с записанным итогом [R1-P14] [R10-026]; её ферма в районе Данвилла обошлась в $42 млн [R10-027]; уведомление об увольнении 145 сотрудников в марте 2026 года [R10-028] было отозвано 29 апреля 2026 года, по сообщениям прессы, и ферма избежала закрытия [R17-123] [R10-G15], хотя о последующей продаже известно только из фрагментов поисковой выдачи.",
+   "reason": "market-evidence",
+   "is": "23-10737) [R1-P14] [R10-026]; её ферма в районе Данвилла обошлась в $42 млн [R10-027]; уведомление об увольнении 145 сотрудников в марте 2026 года [R10-028] было отозвано 29 апреля 2026 года, по сообщениям прессы, и ферма избежала закрытия [R17-123] [R10-G15], хотя о последующей продаже известно только из фрагментов поисковой выдачи."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/vertical_farming",
+   "was": "- **AeroFarms** · US · цель аутрича · **SECONDARY**",
+   "reason": "market-evidence",
+   "is": "В разделе «Ключевые игроки» под названием AeroFarms указаны записи R1-P14, R10-P16 с ролями, статусами и источниками."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/vertical_farming",
+   "was": "- **Plenty** · US · претендент · **SECONDARY**",
+   "reason": "market-evidence",
+   "is": "В разделе «Ключевые игроки» под названием Plenty указаны записи R1-P15, R10-P17 с ролями, статусами и источниками."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/vertical_farming",
+   "was": "- **Bowery Farming** · US · претендент · **SECONDARY**",
+   "reason": "market-evidence",
+   "is": "В разделе «Ключевые игроки» под названием Bowery Farming указаны записи R1-P16, R10-P18 с ролями, статусами и источниками."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/vertical_farming",
+   "was": "- **Plenty** · US · действующий игрок · **SECONDARY**",
+   "reason": "market-evidence",
+   "is": "В разделе «Ключевые игроки» под названием Plenty указаны записи R1-P15, R10-P17 с ролями, статусами и источниками."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/vertical_farming",
+   "was": "- **Bowery Farming** · US · действующий игрок · **SECONDARY**",
+   "reason": "market-evidence",
+   "is": "В разделе «Ключевые игроки» под названием Bowery Farming указаны записи R1-P16, R10-P18 с ролями, статусами и источниками."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/vertical_farming",
+   "was": "- **Infarm** · Germany/UK/Canada · действующий игрок · **SECONDARY**",
+   "reason": "market-evidence",
+   "is": "В разделе «Ключевые игроки» под названием Infarm указана запись R10-P19 с ролями, статусами и источниками."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/vertical_farming",
+   "was": "- **AppHarvest** · US · действующий игрок · **SECONDARY**",
+   "reason": "market-evidence",
+   "is": "В разделе «Ключевые игроки» под названием AppHarvest указана запись R10-P20 с ролями, статусами и источниками."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/wellness_corporate",
+   "was": "- **Global Wellness Institute** · US · industry_association · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "Key players groups the records for Global Wellness Institute (R8-P09, R12-P21) with their roles, statuses and sources."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/wellness_corporate",
+   "was": "- **Global Wellness Institute** · US · industry_association · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "В разделе «Ключевые игроки» под названием Global Wellness Institute указаны записи R8-P09, R12-P21 с ролями, статусами и источниками."
+  },
+  {
+   "lang": "en",
+   "page": "docs/market/markets/wound_care",
+   "was": "- **Mölnlycke Health Care** · SE · incumbent · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "Key players groups the records for Mölnlycke Health Care (R6-P15, R11-P08) with their roles, statuses and sources."
+  },
+  {
+   "lang": "ru",
+   "page": "docs/market/markets/wound_care",
+   "was": "- **Mölnlycke Health Care** · SE · действующий игрок · **VERIFIED**",
+   "reason": "market-evidence",
+   "is": "В разделе «Ключевые игроки» под названием Mölnlycke Health Care указаны записи R6-P15, R11-P08 с ролями, статусами и источниками."
+  },
+  {
+   "page": "docs/market/CLAIM_CHECKS_AND_SCENARIOS",
+   "lang": "ru",
+   "was": "Первая консультация FDA перед выходом на рынок завершена 16 Nov 2022 (на странице FDA компания не названа); неоднократные сокращения в 2024 г.; оспаривает в суде запреты штатов. (источник: fda.gov)",
+   "is": "Первая консультация FDA перед выходом на рынок завершена 16 ноября 2022 (на странице FDA компания не названа); неоднократные сокращения в 2024 г.; оспаривает в суде запреты штатов. [R1-P01]",
+   "reason": "market-evidence"
+  },
+  {
+   "page": "docs/market/CLAIM_CHECKS_AND_SCENARIOS",
+   "lang": "ru",
+   "was": "Разрешение в Великобритании на клеточное (культивируемое) куриное мясо для кормов для животных (July 2024); первая розничная продажа 7 Feb 2025. (источник: meatly.pet)",
+   "is": "Разрешение в Великобритании на клеточное (культивируемое) куриное мясо для кормов для животных (июль 2024); первая розничная продажа 7 февраля 2025. [R1-P06]",
+   "reason": "market-evidence"
+  },
+  {
+   "page": "docs/market/CLAIM_CHECKS_AND_SCENARIOS",
+   "lang": "ru",
+   "was": "Объявила 1 Oct 2025 о намерении разделить направления Seed и Crop Protection на две компании. (источник: sec.gov)",
+   "is": "Объявила 1 октября 2025 о намерении разделить направления Seed и Crop Protection на две компании. [R1-P11]",
+   "reason": "market-evidence"
+  },
+  {
+   "page": "docs/market/CLAIM_CHECKS_AND_SCENARIOS",
+   "lang": "ru",
+   "was": "Работает на Гавайях; предложила обратное дробление акций 400-к-1 в рамках сделки по выводу с биржи по Schedule 13E-3 (Jan 2026) и подала Form 15 2026-02-13, поэтому более не подаёт в SEC формы 10-K/10-Q. (источник: sec.gov)",
+   "is": "Работает на Гавайях; предложила обратное дробление акций 400-к-1 в рамках сделки по выводу с биржи по Schedule 13E-3 (январь 2026) и подала Form 15 2026-02-13, поэтому более не подаёт в SEC формы 10-K/10-Q. [R2-P01]",
+   "reason": "market-evidence"
+  },
+  {
+   "page": "docs/market/CLAIM_CHECKS_AND_SCENARIOS",
+   "lang": "ru",
+   "was": "С May 2019 принадлежит Solabia Group (80% по данным Globes; оставшиеся 20% в тексте страницы не указаны) - запись в репозитории как независимой целевой компании устарела;",
+   "is": "С мая 2019 принадлежит Solabia Group (80% по данным Globes; оставшиеся 20% в тексте страницы не указаны) - запись в репозитории как независимой целевой компании устарела; Algatech продаёт бренд астаксантина AstaPure и ингредиенты из микроводорослей. [R2-P03]",
+   "reason": "market-evidence"
+  },
+  {
+   "page": "docs/market/CLAIM_CHECKS_AND_SCENARIOS",
+   "lang": "ru",
+   "was": "Hansen как независимая компания больше не существует: объединилась с Novozymes в Novonesis (слияние завершено 29 Jan 2024 по выдержке из поиска); chr-hansen.com закрыт проверкой Cloudflare (HTTP 403 для curl). (источник: novonesis.com)",
+   "is": "Chr. Hansen как независимая компания больше не существует: объединилась с Novozymes в Novonesis (слияние завершено 29 января 2024 по выдержке из поиска); chr-hansen.com закрыт проверкой Cloudflare (HTTP 403 для curl). [R3-P01]",
+   "reason": "market-evidence"
+  },
+  {
+   "page": "docs/market/CLAIM_CHECKS_AND_SCENARIOS",
+   "lang": "ru",
+   "was": "CEO NHS покидает правление 28 Feb 2026 (по данным прессы). (источник: nestle.com)",
+   "is": "NHS интегрируется в единый бизнес Nutrition; CEO NHS покидает правление 28 февраля 2026 (по данным прессы). [R3-P04]",
+   "reason": "market-evidence"
+  },
+  {
+   "page": "docs/market/CLAIM_CHECKS_AND_SCENARIOS",
+   "lang": "ru",
+   "was": "Работает; продаёт биологический компьютер CL1 и доступ к Cortical Cloud; получила инвестиции от Gobi Partners в March 2026 (сумма не указана). (источник: gobi.vc)",
+   "is": "Работает; продаёт биологический компьютер CL1 и доступ к Cortical Cloud; получила инвестиции от Gobi Partners в марте 2026 (сумма не указана). [R5-P01]",
+   "reason": "market-evidence"
+  },
+  {
+   "page": "docs/market/CLAIM_CHECKS_AND_SCENARIOS",
+   "lang": "ru",
+   "was": "Работает; продаёт EEG-наушники Neurable One ($499) и лицензирует Neurable AI; привлекла $35M по Series A в Dec 2025 (пресса). (источник: neurable.com)",
+   "is": "Работает; продаёт EEG-наушники Neurable One ($499) и лицензирует Neurable AI; привлекла $35M по Series A в декабре 2025 (пресса). [R5-P03]",
+   "reason": "market-evidence"
+  },
+  {
+   "page": "docs/market/CLAIM_CHECKS_AND_SCENARIOS",
+   "lang": "ru",
+   "was": "FDA выдало IDE в Nov 2025 для исследования Connect-One полностью имплантируемого BCI Connexus; первая имплантация человеку отмечена в 2026 г. (источник: massdevice.com)",
+   "is": "FDA выдало IDE в ноябре 2025 для исследования Connect-One полностью имплантируемого BCI Connexus; первая имплантация человеку отмечена в 2026 г. [R5-P04]",
+   "reason": "market-evidence"
+  },
+  {
+   "page": "docs/market/CLAIM_CHECKS_AND_SCENARIOS",
+   "lang": "ru",
+   "was": "ICE согласилась инвестировать до $2bn в Polymarket при оценке ~$8bn до инвестиций (октябрь 2025 г.). (источник: sec.gov)",
+   "is": "ICE согласилась инвестировать до $2 млрд в Polymarket при оценке ~$8bn до инвестиций (октябрь 2025 г.). [R18-P02]",
+   "reason": "market-evidence"
+  },
+  {
+   "page": "docs/market/markets/art_market",
+   "lang": "ru",
+   "was": "Сообщила об общих продажах за 2025 г. $6.2 billion (Arts Economics). (источник: artbasel.com)",
+   "is": "Сообщила об общих продажах за 2025 г. $6.2 млрд (Arts Economics). [R8-P18]",
+   "reason": "market-evidence"
+  },
+  {
+   "page": "docs/market/markets/art_market",
+   "lang": "ru",
+   "was": "Сообщил о продажах за 2025 г. $7.1 billion по всем категориям (Arts Economics). (источник: artbasel.com)",
+   "is": "Сообщил о продажах за 2025 г. $7.1 млрд по всем категориям (Arts Economics). [R8-P19]",
+   "reason": "market-evidence"
+  },
+  {
+   "page": "docs/market/markets/biomaterials_fashion",
+   "lang": "ru",
+   "was": "Объявила в Oct 2025 г. о переходе к закупке и дублению мицелия вместо его выращивания с закрытием завода в Южной Каролине. (источник: just-style.com)",
+   "is": "Объявила в октябре 2025 г. о переходе к закупке и дублению мицелия вместо его выращивания с закрытием завода в Южной Каролине. [R9-P07]",
+   "reason": "market-evidence"
+  },
+  {
+   "page": "docs/market/markets/biomaterials_fashion",
+   "lang": "ru",
+   "was": "Подала заявление о банкротстве 26 Feb 2024; ключевым фактором была цена (волокна почти на треть дороже вискозы); позднее куплена Altor (выдержка из поиска). (источник: fortune.com)",
+   "is": "Подала заявление о банкротстве 26 февраля 2024; ключевым фактором была цена (волокна почти на треть дороже вискозы); позднее куплена Altor (выдержка из поиска). [R9-P08]",
+   "reason": "market-evidence"
+  },
+  {
+   "page": "docs/market/markets/biomaterials_fashion",
+   "lang": "ru",
+   "was": "Владелец исследования рынка персональных предметов роскоши (EUR 364 bn в 2024 г.). (источник: bain.com)",
+   "is": "Владелец исследования рынка персональных предметов роскоши (EUR 364 млрд в 2024 г.). [R9-P10]",
+   "reason": "market-evidence"
+  },
+  {
+   "page": "docs/market/markets/blood_plasma_biomed",
+   "lang": "ru",
+   "was": "Вертикально интегрированная компания по сбору и фракционированию плазмы; приобрела центры плазмы у ImmunoTek в Feb 2025. (источник: sec.gov)",
+   "is": "Вертикально интегрированная компания по сбору и фракционированию плазмы; приобрела центры плазмы у ImmunoTek в феврале 2025. [R2-P14]",
+   "reason": "market-evidence"
+  },
+  {
+   "page": "docs/market/markets/blood_plasma_biomed",
+   "lang": "ru",
+   "was": "Группа in-vitro диагностики с экспертизой в области гемостаза; продажи группы за 2025 г. - в файле показателей; продала бизнес Medical Devices в July 2024 (только по выдержке из поиска). (источник: werfen.com)",
+   "is": "Группа in-vitro диагностики с экспертизой в области гемостаза; продажи группы за 2025 г. - в файле показателей; продала бизнес Medical Devices в июле 2024 (только по выдержке из поиска). [R2-P18]",
+   "reason": "market-evidence"
+  },
+  {
+   "page": "docs/market/markets/cognitive_wearables_crystals",
+   "lang": "ru",
+   "was": "Политика в отношении общего самочувствия обновлена 6 Jan 2026; только заявления об оздоровлении, низкий риск. (источник: fda.gov)",
+   "is": "Политика в отношении общего самочувствия обновлена 6 января 2026; только заявления об оздоровлении, низкий риск. [R5-P15]",
+   "reason": "market-evidence"
+  },
+  {
+   "page": "docs/market/markets/defense_rd",
+   "lang": "ru",
+   "was": "Исторический отчёт AARO, том I (8 Mar 2024), не выявил доказательств обратного инжиниринга инопланетных технологий или программ обратного инжиниринга UAP. (источник: space.com)",
+   "is": "Исторический отчёт AARO, том I (8 марта 2024), не выявил доказательств обратного инжиниринга инопланетных технологий или программ обратного инжиниринга UAP. [R6-P02]",
+   "reason": "market-evidence"
+  },
+  {
+   "page": "docs/market/markets/dietary_supplements",
+   "lang": "ru",
+   "was": "Компания прямых продаж в сфере питания, чистые продажи ~USD 5.0 bn в 2025 г. (источник: businesswire.com)",
+   "is": "Компания прямых продаж в сфере питания, чистые продажи ~USD 5.0 млрд в 2025 г. [R3-P09]",
+   "reason": "market-evidence"
+  },
+  {
+   "page": "docs/market/markets/ecommerce_crowdfunding",
+   "lang": "ru",
+   "was": "Gamefound приобрела Indiegogo в July 2025; обе платформы продолжают работать. (источник: techbriefly.com)",
+   "is": "Gamefound приобрела Indiegogo в июле 2025; обе платформы продолжают работать. [R9-P12]",
+   "reason": "market-evidence"
+  },
+  {
+   "page": "docs/market/markets/education_online",
+   "lang": "ru",
+   "was": "Завершила объединение с Udemy 2026-05-11; в 8-K за Nov 2026 сообщается о плане сокращения штата. (источник: sec.gov)",
+   "is": "Завершила объединение с Udemy 2026-05-11; в 8-K за ноябрь 2026 сообщается о плане сокращения штата. [R7-P01]",
+   "reason": "market-evidence"
+  },
+  {
+   "page": "docs/market/markets/education_online",
+   "lang": "ru",
+   "was": "Платформа для авторов, заявляющая о более чем $10 billion совокупного заработка авторов и 100 thousand авторах (Aug 2025). (источник: financialcontent.com)",
+   "is": "По данным платформы за август 2025 года, на ней работали 100 тыс. авторов. Их совокупный заработок превысил $10 млрд. [R7-P05]",
+   "reason": "market-evidence"
+  },
+  {
+   "page": "docs/market/markets/education_online",
+   "lang": "ru",
+   "was": "№2 в российском edtech по выручке за 2025 г. по Smart Ranking (12.8 bn RUB). (источник: skillbox.ru)",
+   "is": "№2 в российском edtech по выручке за 2025 г. по Smart Ranking (12.8 млрд RUB). [R7-P08]",
+   "reason": "market-evidence"
+  },
+  {
+   "page": "docs/market/markets/education_online",
+   "lang": "ru",
+   "was": "Основная русскоязычная платформа школ курсов; выручка 6.6 bn RUB в 2025 г. (-1.8%). (источник: skillbox.ru)",
+   "is": "Основная русскоязычная платформа школ курсов; выручка 6.6 млрд RUB в 2025 г. (-1.8%). [R7-P09]",
+   "reason": "market-evidence"
+  },
+  {
+   "page": "docs/market/markets/forecasting_prediction",
+   "lang": "ru",
+   "was": "Контрактный рынок, назначенный CFTC, с 2020-11-03; оценка $22bn в May 2026. (источник: cftc.gov)",
+   "is": "Контрактный рынок, назначенный CFTC, с 2020-11-03; оценка $22 млрд в мае 2026. [R6-P16]",
+   "reason": "market-evidence"
+  },
+  {
+   "page": "docs/market/markets/forecasting_prediction",
+   "lang": "ru",
+   "was": "ICE объявила об инвестициях до $2bn в Oct 2025 ($9bn post-money, пресса). (источник: yahoo.com)",
+   "is": "ICE объявила об инвестициях до $2 млрд в октябре 2025 ($9bn post-money, пресса). [R6-P17]",
+   "reason": "market-evidence"
+  },
+  {
+   "page": "docs/market/markets/forecasting_prediction",
+   "lang": "ru",
+   "was": "Предложила (12 Jun 2026) поправки о том, какие контракты на события могут противоречить общественным интересам; приём комментариев закрыт 27 Jul 2026. (источник: govinfo.gov)",
+   "is": "Предложила (12 июня 2026) поправки о том, какие контракты на события могут противоречить общественным интересам; приём комментариев закрыт 27 июля 2026. [R6-P19]",
+   "reason": "market-evidence"
+  },
+  {
+   "page": "docs/market/markets/forecasting_prediction",
+   "lang": "ru",
+   "was": "HFC завершила почти трёхлетнее исследование в May 2020. (источник: iarpa.gov)",
+   "is": "HFC завершила почти трёхлетнее исследование в мае 2020. [R6-P20]",
+   "reason": "market-evidence"
+  },
+  {
+   "page": "docs/market/markets/gut_health_beverages",
+   "lang": "ru",
+   "was": "Закрыла сделку по приобретению poppi 19 May 2025 за USD 1.95 bn с учётом налоговых выгод. (источник: nasdaq.com)",
+   "is": "Закрыла сделку по приобретению poppi 19 мая 2025 за USD 1.95 млрд с учётом налоговых выгод. [R3-P17]",
+   "reason": "market-evidence"
+  },
+  {
+   "page": "docs/market/markets/gut_health_beverages",
+   "lang": "ru",
+   "was": "Частный бренд пребиотической газировки с оценкой USD 1.85 bn (раунд Feb 2025). (источник: nbcnews.com)",
+   "is": "Частный бренд пребиотической газировки с оценкой USD 1.85 млрд (раунд в феврале 2025). [R3-P18]",
+   "reason": "market-evidence"
+  },
+  {
+   "page": "docs/market/markets/gut_health_beverages",
+   "lang": "ru",
+   "was": "Запустила пребиотическую газировку Simply Pop, региональный запуск с конца Feb 2025. (источник: fortune.com)",
+   "is": "Запустила пребиотическую газировку Simply Pop, региональный запуск с конца февраля 2025. [R3-P19]",
+   "reason": "market-evidence"
+  },
+  {
+   "page": "docs/market/markets/neurotech_bci",
+   "lang": "ru",
+   "was": "Закрыла Series E на $650M (June 2025);",
+   "is": "Закрыла Series E на $650M (июнь 2025); 21 участник объявлен в январе 2026. [R5-P05]",
+   "reason": "market-evidence"
+  },
+  {
+   "page": "docs/market/markets/neurotech_bci",
+   "lang": "ru",
+   "was": "21 участник объявлен в Jan 2026. (источник: neuralink.com)",
+   "is": "Закрыла Series E на $650M (июнь 2025); 21 участник объявлен в январе 2026. [R5-P05]",
+   "reason": "market-evidence"
+  },
+  {
+   "page": "docs/market/markets/neurotech_bci",
+   "lang": "ru",
+   "was": "Привлекла $200M по Series D (Nov 2025) для ускорения ключевых испытаний и подготовки коммерческого запуска Stentrode. (источник: medtechdive.com)",
+   "is": "Привлекла $200M по Series D (ноябрь 2025) для ускорения ключевых испытаний и подготовки коммерческого запуска Stentrode. [R5-P06]",
+   "reason": "market-evidence"
+  },
+  {
+   "page": "docs/market/markets/personalized_nutrition",
+   "lang": "ru",
+   "was": "Компания персонализированного тестирования микробиома/РНК; последний раскрытый общий объём финансирования $175 million (Aug 2023). (источник: healthcareittoday.com)",
+   "is": "Компания персонализированного тестирования микробиома/РНК; последний раскрытый общий объём финансирования $175 млн (август 2023). [R4-P14]",
+   "reason": "market-evidence"
+  },
+  {
+   "page": "docs/market/markets/personalized_nutrition",
+   "lang": "ru",
+   "was": "Персонализированные добавки на основе биомаркеров крови; приобретена Herbalife по сделке стоимостью до $150 million (March 2026). (источник: thenextweb.com)",
+   "is": "Персонализированные добавки на основе биомаркеров крови; приобретена Herbalife по сделке стоимостью до $150 млн (март 2026). [R4-P15]",
+   "reason": "market-evidence"
+  },
+  {
+   "page": "docs/market/markets/personalized_nutrition",
+   "lang": "ru",
+   "was": "Правило FDA о LDT отменено в March 2025 г. и исключено из CFR в Sept 2025 г.; в настоящее время режима предрыночного одобрения FDA для лабораторно разработанных тестов нет. (источник: federalregister.gov)",
+   "is": "Правило FDA о LDT отменено в марте 2025 г. и исключено из CFR в сентябре 2025 г.; в настоящее время режима предрыночного одобрения FDA для лабораторно разработанных тестов нет. [R4-P18]",
+   "reason": "market-evidence"
+  },
+  {
+   "page": "docs/market/markets/pharma",
+   "lang": "ru",
+   "was": "Крупный CDMO; продажи непрерывающегося CDMO за FY2025 CHF 6.5 bn. (источник: sgx.com)",
+   "is": "Крупный CDMO; продажи непрерывающегося CDMO за FY2025 CHF 6.5 млрд. [R3-P22]",
+   "reason": "market-evidence"
+  },
+  {
+   "page": "docs/market/markets/probiotics",
+   "lang": "ru",
+   "was": "Probi поглощена Symrise: после окончания продлённого периода акцепта предложения 29 Jan 2025 Symrise владела 98.7% акций; объявлены принудительный выкуп и делистинг. (источник: cision.com)",
+   "is": "Probi поглощена Symrise: после окончания продлённого периода акцепта предложения 29 января 2025 Symrise владела 98.7% акций; объявлены принудительный выкуп и делистинг. [R3-P15]",
+   "reason": "market-evidence"
+  },
+  {
+   "page": "docs/market/markets/scholarly_publishing",
+   "lang": "ru",
+   "was": "Публикует собственный показатель средней APC US$2,511 (подборка June 2024). (источник: frontiersin.org)",
+   "is": "Публикует собственный показатель средней APC US$2,511 (подборка за июнь 2024). [R7-P15]",
+   "reason": "market-evidence"
+  },
+  {
+   "page": "docs/market/markets/sleep_dream_economy",
+   "lang": "ru",
+   "was": "Крупнейшая группа по постельным принадлежностям в выборке; приобрела Mattress Firm 5 Feb 2025; переименована из Tempur Sealy. (источник: sec.gov)",
+   "is": "Крупнейшая группа по постельным принадлежностям в выборке; приобрела Mattress Firm 5 февраля 2025; переименована из Tempur Sealy. [R8-P02]",
+   "reason": "market-evidence"
+  },
+  {
+   "page": "docs/market/markets/sleep_dream_economy",
+   "lang": "ru",
+   "was": "Американская компания умных кроватей, по-прежнему подаёт 10-K за FY, закончившийся 3 Jan 2026. (источник: sec.gov)",
+   "is": "Американская компания умных кроватей, по-прежнему подаёт 10-K за FY, закончившийся 3 января 2026. [R8-P03]",
+   "reason": "market-evidence"
+  },
+  {
+   "page": "docs/market/markets/sleep_dream_economy",
+   "lang": "ru",
+   "was": "Стартап, продающий концепцию налобной повязки для индукции осознанных сновидений; привлёк по сообщениям $1.1 million; отгрузки планировались на весну 2025 г.; данных об отгрузке не получено. (источник: cnbc.com)",
+   "is": "Стартап, продающий концепцию налобной повязки для индукции осознанных сновидений; привлёк по сообщениям $1.1 млн; отгрузки планировались на весну 2025 г.; данных об отгрузке не получено. [R8-P04]",
+   "reason": "market-evidence"
+  },
+  {
+   "page": "docs/market/markets/sports_nutrition",
+   "lang": "ru",
+   "was": "Компания прямых продаж в сфере питания; также приобретатель фирмы персонализированных добавок Bioniq (March 2026). (источник: businesswire.com)",
+   "is": "Компания прямых продаж в сфере питания; также приобретатель фирмы персонализированных добавок Bioniq (март 2026). [R4-P06]",
+   "reason": "market-evidence"
+  },
+  {
+   "page": "docs/market/markets/tokens_nft_crypto",
+   "lang": "ru",
+   "was": "SEC закрыла расследование в отношении OpenSea в Feb 2025 г. после уведомления Wells, направленного в Aug 2024. (источник: cointelegraph.com)",
+   "is": "SEC закрыла расследование в отношении OpenSea в феврале 2025 г. после уведомления Wells, направленного в августе 2024. [R9-P01]",
+   "reason": "market-evidence"
+  },
+  {
+   "page": "docs/market/markets/tokens_nft_crypto",
+   "lang": "ru",
+   "was": "Председатель Atkins (Nov 2025) заявляет, что, по его мнению, цифровые коллекционные предметы не являются ценными бумагами; таксономия будет рассмотрена Комиссией. (источник: sec.gov)",
+   "is": "Председатель Atkins (ноябрь 2025) заявляет, что, по его мнению, цифровые коллекционные предметы не являются ценными бумагами; таксономия будет рассмотрена Комиссией. [R9-P02]",
+   "reason": "market-evidence"
+  },
+  {
+   "page": "docs/market/markets/tokens_nft_crypto",
+   "lang": "ru",
+   "was": "MiCA применяется с 30 Dec 2024; для публичных предложений свыше EUR 1m за 12 месяцев требуется white paper; уникальные невзаимозаменяемые криптоактивы вне сферы действия. (источник: europa.eu)",
+   "is": "MiCA применяется с 30 декабря 2024; для публичных предложений свыше EUR 1m за 12 месяцев требуется white paper; уникальные невзаимозаменяемые криптоактивы вне сферы действия. [R9-P03]",
+   "reason": "market-evidence"
+  },
+  {
+   "page": "docs/market/markets/tokens_nft_crypto",
+   "lang": "ru",
+   "was": "Правила AIFC по деятельности с цифровыми активами существуют в версии V5 с поправками, вступающими в силу 1 Jan 2026; на странице не упоминаются предложения/выпуск токенов. (источник: aifc.kz)",
+   "is": "Правила AIFC по деятельности с цифровыми активами существуют в версии V5 с поправками, вступающими в силу 1 января 2026; на странице не упоминаются предложения/выпуск токенов. [R9-P04]",
+   "reason": "market-evidence"
+  },
+  {
+   "page": "docs/market/markets/vertical_farming",
+   "lang": "ru",
+   "was": "Подала заявление о банкротстве в March 2025 г., привлекши почти $1B. (источник: techcrunch.com)",
+   "is": "В марте 2025 года подала заявление о банкротстве. К тому времени компания привлекла почти $1 млрд. [R1-P15]",
+   "reason": "market-evidence"
+  },
+  {
+   "page": "docs/market/markets/vertical_farming",
+   "lang": "ru",
+   "was": "Сообщила о закрытии в November 2024 г. (источник: techcrunch.com)",
+   "is": "В ноябре 2024 года пресса сообщила о закрытии компании. [R1-P16]",
+   "reason": "market-evidence"
+  },
+  {
+   "page": "docs/market/markets/wellness_corporate",
+   "lang": "ru",
+   "was": "Некоммерческая организация, публикующая Global Wellness Economy Monitor (выпуск 2026 г. - Nov 2026); основной источник оценки размера сектора оздоровления. (источник: globalwellnessinstitute.org)",
+   "is": "Некоммерческая организация, публикующая Global Wellness Economy Monitor (выпуск 2026 г. - ноябрь 2026); основной источник оценки размера сектора оздоровления. [R8-P09]",
+   "reason": "market-evidence"
+  },
+  {
+   "page": "docs/market/markets/wellness_corporate",
+   "lang": "ru",
+   "was": "Публикует ежегодное Employer Health Benefits Survey (выпуск 2025 г. - 22 Oct 2025). (источник: kff.org)",
+   "is": "Публикует ежегодное Employer Health Benefits Survey (выпуск 2025 г. - 22 октября 2025). [R8-P16]",
+   "reason": "market-evidence"
+  },
+  {
+   "page": "docs/market/markets/wound_care",
+   "lang": "ru",
+   "was": "Advanced Wound Care USD 1,883m в 2025 г.; закрыла приобретение Acera Surgical в Dec 2025 (выдержка из поиска). (источник: solventum.com)",
+   "is": "Advanced Wound Care USD 1,883m в 2025 г.; закрыла приобретение Acera Surgical в декабре 2025 (выдержка из поиска). [R6-P09]",
+   "reason": "market-evidence"
   }
  ]
 }

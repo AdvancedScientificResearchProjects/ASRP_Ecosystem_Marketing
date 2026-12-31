@@ -205,26 +205,26 @@ Global Wellness Institute излагает оптимистичный случа
 
 ## Ключевые игроки
 
-*В каждой записи: игрок · страна · роль · [статус](../MARKET_METHODOLOGY.ru.md#3-словарь-статусов); ниже — один факт с источником.*
+*В обзоре представлены и организации за пределами [перечня целей ASRP](../../TARGET_MARKETS.ru.md). [Статус](../MARKET_METHODOLOGY.ru.md#3-словарь-статусов) относится к отдельной записи. Роль указана на дату источника.*
 
 *По статусам: VERIFIED 11 · UNKNOWN 1. Остальные записи свёрнуты ниже: нажмите, чтобы открыть.*
 
-- **Global Wellness Institute** · US · источник финансирования · **VERIFIED**<br>Некоммерческая организация, публикующая Global Wellness Economy Monitor (выпуск 2026 г. - Nov 2026); основной источник оценки размера сектора оздоровления. ([источник: globalwellnessinstitute.org](https://globalwellnessinstitute.org/industry-research/2026-global-wellness-economy-monitor/))
-- **BCIA (Biofeedback Certification International Alliance)** · US · регулятор · **VERIFIED**<br>Сертифицирующий орган для специалистов по биологической обратной связи и нейрофидбэку; квалификации включают BCN-L (лицензированный) и BCN-P (performance, без лицензии). ([источник: bcia.org](https://www.bcia.org/))
-- **Myndlift** · IL · претендент · **VERIFIED**<br>Приложение удалённого нейрофидбэка с клиническим использованием: заявлено 41,000+ участников, 1.6M сессий. ([источник: myndlift.com](https://www.myndlift.com/))
-- **NeurOptimal (Zengar)** · CA · претендент · **VERIFIED**<br>Динамическая система нейрофидбэка; позиционируется как инструмент тренировки, а не медицинское лечение. ([источник: neuroptimal.com](https://neuroptimal.com/))
-- **Muse (Interaxon)** · CA · претендент · **VERIFIED**<br>Потребительская налобная повязка EEG для медитации/сна. ([источник: choosemuse.com](https://choosemuse.com/))
+- **Global Wellness Institute** · US · источник финансирования · **VERIFIED** · R8-P09<br>Некоммерческая организация, публикующая Global Wellness Economy Monitor (выпуск 2026 г. - ноябрь 2026); основной источник оценки размера сектора оздоровления. ([источник: globalwellnessinstitute.org](https://globalwellnessinstitute.org/industry-research/2026-global-wellness-economy-monitor/))
+  - US · отраслевая ассоциация · **VERIFIED** · R12-P21<br>Оценивает индустрию благополучия: прогноз на 2030 г. $10.9 трлн. ([источник: globalwellnessinstitute.org](https://globalwellnessinstitute.org/press-room/statistics-and-facts/))
+- **BCIA (Biofeedback Certification International Alliance)** · US · регулятор · **VERIFIED** · R8-P10<br>Сертифицирующий орган для специалистов по биологической обратной связи и нейрофидбэку; квалификации включают BCN-L (лицензированный) и BCN-P (performance, без лицензии). ([источник: bcia.org](https://www.bcia.org/))
+- **Myndlift** · IL · претендент · **VERIFIED** · R8-P11<br>Приложение удалённого нейрофидбэка с клиническим использованием: заявлено 41,000+ участников, 1.6M сессий. ([источник: myndlift.com](https://www.myndlift.com/))
+- **NeurOptimal (Zengar)** · CA · претендент · **VERIFIED** · R8-P12<br>Динамическая система нейрофидбэка; позиционируется как инструмент тренировки, а не медицинское лечение. ([источник: neuroptimal.com](https://neuroptimal.com/))
+- **Muse (Interaxon)** · CA · претендент · **VERIFIED** · R8-P13<br>Потребительская налобная повязка EEG для медитации/сна. ([источник: choosemuse.com](https://choosemuse.com/))
 
 <details>
-<summary><b>Ещё 7 игроков</b> — игрок, страна, роль, факт</summary>
+<summary><b>Ещё 6 игроков</b> — игрок, страна, роль, факт</summary>
 
-- **Catapult Sports** · AU · действующий игрок · **VERIFIED**<br>Публичный SaaS для спортивных технологий; выручка FY26 US$140.7M; приобрела Perch и IMPECT. ([источник: google.com](https://drive.google.com/open?id=1kboR2qvjAh_cTVxBjnDCl6i0ky9d_Svx))
-- **WHOOP** · US · действующий игрок · **UNKNOWN**<br>Носимое устройство: whoop.com вернул HTTP 403; данных нет. ([источник: whoop.com](https://www.whoop.com/))
-- **KFF** · US · источник финансирования · **VERIFIED**<br>Публикует ежегодное Employer Health Benefits Survey (выпуск 2025 г. - 22 Oct 2025). ([источник: kff.org](https://www.kff.org/health-costs/2025-employer-health-benefits-survey/))
-- **ZOE Limited** · UK · претендент · **VERIFIED**<br>Британская компания персонализированного питания; выручка группы упала с 66,108 до 34,070 (тыс. GBP) за год по 31 авг 2025 г. из-за снижения цен на членство. ([источник: service.gov.uk](https://find-and-update.company-information.service.gov.uk/company/10902884/filing-history/MzUxMjc3NzQ2OGFkaXF6a2N4/document?format=pdf&download=0))
-- **Hims & Hers Health** · US · действующий игрок · **VERIFIED**<br>Публичная онлайн-платформа здоровья, выручка FY2025 $2,347.6m. ([источник: sec.gov](https://www.sec.gov/Archives/edgar/data/1773751/000177375126000022/hims-20251231.htm))
-- **Global Wellness Institute** · US · industry_association · **VERIFIED**<br>Оценивает индустрию благополучия: прогноз на 2030 г. $10.9 трлн. ([источник: globalwellnessinstitute.org](https://globalwellnessinstitute.org/press-room/statistics-and-facts/))
-- **Headspace** · US · действующий игрок (назван в TARGET_MARKETS) · **VERIFIED**<br>Headspace называет себя «now part of Sword» и продаёт работодателям и медицинским страховщикам (health plans), а также потребителям. ([источник: headspace.com](https://www.headspace.com/about-us))
+- **Catapult Sports** · AU · действующий игрок · **VERIFIED** · R8-P14<br>Публичный SaaS для спортивных технологий; выручка FY26 US$140.7M; приобрела Perch и IMPECT. ([источник: google.com](https://drive.google.com/open?id=1kboR2qvjAh_cTVxBjnDCl6i0ky9d_Svx))
+- **WHOOP** · US · действующий игрок · **UNKNOWN** · R8-P15<br>Носимое устройство: whoop.com вернул HTTP 403; данных нет. ([источник: whoop.com](https://www.whoop.com/))
+- **KFF** · US · источник финансирования · **VERIFIED** · R8-P16<br>Публикует ежегодное Employer Health Benefits Survey (выпуск 2025 г. - 22 октября 2025). ([источник: kff.org](https://www.kff.org/health-costs/2025-employer-health-benefits-survey/))
+- **ZOE Limited** · UK · претендент · **VERIFIED** · R12-P19<br>Британская компания персонализированного питания; выручка группы упала с 66,108 до 34,070 (тыс. GBP) за год по 31 авг 2025 г. из-за снижения цен на членство. ([источник: service.gov.uk](https://find-and-update.company-information.service.gov.uk/company/10902884/filing-history/MzUxMjc3NzQ2OGFkaXF6a2N4/document?format=pdf&download=0))
+- **Hims & Hers Health** · US · действующий игрок · **VERIFIED** · R12-P20<br>Публичная онлайн-платформа здоровья, выручка FY2025 $2,347.6m. ([источник: sec.gov](https://www.sec.gov/Archives/edgar/data/1773751/000177375126000022/hims-20251231.htm))
+- **Headspace** · US · действующий игрок (назван в TARGET_MARKETS) · **VERIFIED** · R34-P02<br>Headspace называет себя «now part of Sword» и продаёт работодателям и медицинским страховщикам (health plans), а также потребителям. ([источник: headspace.com](https://www.headspace.com/about-us))
 
 </details>
 

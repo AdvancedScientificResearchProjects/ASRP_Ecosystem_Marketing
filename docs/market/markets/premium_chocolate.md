@@ -125,26 +125,26 @@ Series kept in the register and shown on a figure, not listed here: 47 rows (R4-
 
 ## Key players
 
-*Each entry: player · country · role · [status](../MARKET_METHODOLOGY.md#3-status-vocabulary); then one sourced fact.*
+*This review includes organisations beyond [ASRP’s outreach list](../../TARGET_MARKETS.md). [Status](../MARKET_METHODOLOGY.md#3-status-vocabulary) applies to each record. Roles reflect the period covered by the source.*
 
 *By status: VERIFIED 6 · SECONDARY 2 · UNKNOWN 4. The rest is folded below: tap to open.*
 
-- **Barry Callebaut** · CH · incumbent · **SECONDARY**<br>Largest cocoa/chocolate B2B processor; FY2024/25 volume fell while revenue rose with cocoa prices. ([source: barry-callebaut.com](https://www.barry-callebaut.com/en/about-us/media/news-stories/barry-callebaut-group-full-year-results-fiscal-year-2024-25))
-- **Lindt & Sprüngli** · CH · incumbent · **SECONDARY**<br>Premium chocolate group; 2025 organic growth 12.4%. ([source: rttnews.com](https://www.rttnews.com/3609831/lindt-spr-ngli-2025-organic-sales-growth-at-12-4.aspx))
-- **To'ak Chocolate** · EC · challenger · **VERIFIED**<br>Ultra-premium bean-to-bar maker selling directly online. ([source: toakchocolate.com](https://www.toakchocolate.com/products/amazonian-vanilla-aged-harvest-2022-73-5-signature))
-- **International Cocoa Organization (ICCO)** · intergovernmental · regulator · **VERIFIED**<br>Publishes cocoa statistics and the ICCO daily price used by the World Bank series. ([source: icco.org](https://www.icco.org/august-2024-quarterly-bulletin-of-cocoa-statistics/))
-- **Mondelez** · US · incumbent · **UNKNOWN**<br>Not researched to a primary source in this session.
+- **Barry Callebaut** · CH · incumbent · **SECONDARY** · R4-P24<br>Largest cocoa/chocolate B2B processor; FY2024/25 volume fell while revenue rose with cocoa prices. ([source: barry-callebaut.com](https://www.barry-callebaut.com/en/about-us/media/news-stories/barry-callebaut-group-full-year-results-fiscal-year-2024-25))
+  - Switzerland · incumbent · **UNKNOWN** · R12-P24<br>Official release pages returned HTTP 403 again; remains SECONDARY from round 1 (R4-104/105). ([source: barry-callebaut.com](https://www.barry-callebaut.com/en/group/investors/results-and-presentations))
+- **Lindt & Sprüngli** · CH · incumbent · **SECONDARY** · R4-P25<br>Premium chocolate group; 2025 organic growth 12.4%. ([source: rttnews.com](https://www.rttnews.com/3609831/lindt-spr-ngli-2025-organic-sales-growth-at-12-4.aspx))
+  - Switzerland · incumbent · **VERIFIED** · R12-P22<br>Premium-chocolate leader: 2025 sales CHF 5.92bn, EBIT CHF 971.0m, price +19.0% and volume/mix -6.6% inside 12.4% organic growth. ([source: lindt-spruengli.com](https://www.lindt-spruengli.com/investors))
+- **To'ak Chocolate** · EC · challenger · **VERIFIED** · R4-P26<br>Ultra-premium bean-to-bar maker selling directly online. ([source: toakchocolate.com](https://www.toakchocolate.com/products/amazonian-vanilla-aged-harvest-2022-73-5-signature))
+- **International Cocoa Organization (ICCO)** · intergovernmental · regulator · **VERIFIED** · R4-P27<br>Publishes cocoa statistics and the ICCO daily price used by the World Bank series. ([source: icco.org](https://www.icco.org/august-2024-quarterly-bulletin-of-cocoa-statistics/))
+  - UK/intergovernmental · regulator · **VERIFIED** · R12-P23<br>Latest balance read: 2024/25 surplus 37,000 tonnes (Aug 2026 bulletin); 2025/26 production and grindings data temporarily withheld. ([source: icco.org](https://www.icco.org/august-2026-quarterly-bulletin-of-cocoa-statistics/))
+- **Mondelez** · US · incumbent · **UNKNOWN** · R4-P28<br>Not researched to a primary source in this session.
 
 <details>
-<summary><b>Remaining 7 key players</b> — player, country, role, fact</summary>
+<summary><b>Remaining 4 key players</b> — player, country, role, fact</summary>
 
-- **Hershey** · US · incumbent · **UNKNOWN**<br>Not researched to a primary source in this session.
-- **Ferrero** · IT · incumbent · **UNKNOWN**<br>Not researched to a primary source in this session.
-- **Lindt & Sprüngli** · Switzerland · incumbent · **VERIFIED**<br>Premium-chocolate leader: 2025 sales CHF 5.92bn, EBIT CHF 971.0m, price +19.0% and volume/mix -6.6% inside 12.4% organic growth. ([source: lindt-spruengli.com](https://www.lindt-spruengli.com/investors))
-- **International Cocoa Organization (ICCO)** · UK/intergovernmental · regulator · **VERIFIED**<br>Latest balance read: 2024/25 surplus 37,000 tonnes (Aug 2026 bulletin); 2025/26 production and grindings data temporarily withheld. ([source: icco.org](https://www.icco.org/august-2026-quarterly-bulletin-of-cocoa-statistics/))
-- **Barry Callebaut** · Switzerland · incumbent · **UNKNOWN**<br>Official release pages returned HTTP 403 again; remains SECONDARY from round 1 (R4-104/105). ([source: barry-callebaut.com](https://www.barry-callebaut.com/en/group/investors/results-and-presentations))
-- **The Hershey Company** · US · incumbent (named in TARGET_MARKETS) · **VERIFIED**<br>Listed confectioner; annual accounts in SEC XBRL. Latest revenue row in R20 figures: R20-096. ([source: sec.gov](https://data.sec.gov/api/xbrl/companyfacts/CIK0001702744.json))
-- **Mondelez International** · US · incumbent (named in TARGET_MARKETS) · **VERIFIED**<br>Listed snacks and chocolate company; annual accounts in SEC XBRL. Latest revenue row in R20 figures: R20-926. ([source: sec.gov](https://data.sec.gov/api/xbrl/companyfacts/CIK0001103982.json))
+- **Hershey** · US · incumbent · **UNKNOWN** · R4-P29<br>Not researched to a primary source in this session.
+- **Ferrero** · IT · incumbent · **UNKNOWN** · R4-P30<br>Not researched to a primary source in this session.
+- **The Hershey Company** · US · incumbent (named in TARGET_MARKETS) · **VERIFIED** · R20-P26<br>Listed confectioner; annual accounts in SEC XBRL. Latest revenue row in R20 figures: R20-096. ([source: sec.gov](https://data.sec.gov/api/xbrl/companyfacts/CIK0001702744.json))
+- **Mondelez International** · US · incumbent (named in TARGET_MARKETS) · **VERIFIED** · R20-P27<br>Listed snacks and chocolate company; annual accounts in SEC XBRL. Latest revenue row in R20 figures: R20-926. ([source: sec.gov](https://data.sec.gov/api/xbrl/companyfacts/CIK0001103982.json))
 
 </details>
 

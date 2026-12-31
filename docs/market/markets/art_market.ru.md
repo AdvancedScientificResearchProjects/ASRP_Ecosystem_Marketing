@@ -109,16 +109,16 @@ Art Basel и UBS через Arts Economics оценивают мировые п�
 
 ## Ключевые игроки
 
-*В каждой записи: игрок · страна · роль · [статус](../MARKET_METHODOLOGY.ru.md#3-словарь-статусов); ниже — один факт с источником.*
+*В обзоре представлены и организации за пределами [перечня целей ASRP](../../TARGET_MARKETS.ru.md). [Статус](../MARKET_METHODOLOGY.ru.md#3-словарь-статусов) относится к отдельной записи. Роль указана на дату источника.*
 
-- **Art Basel / UBS (Arts Economics)** · CH · источник финансирования · **VERIFIED**<br>Публикуют ежегодный Art Market Report; 10-й выпуск (2026) подготовила Dr. Clare McAndrew. ([источник: artbasel.com](https://theartmarket.artbasel.com/download/The-Art-Basel-and-UBS-Art-Market-Report-2026-by-Arts-Economics.pdf))
-- **Christie's** · UK/US · действующий игрок · **VERIFIED**<br>Сообщила об общих продажах за 2025 г. $6.2 billion (Arts Economics). ([источник: artbasel.com](https://theartmarket.artbasel.com/download/The-Art-Basel-and-UBS-Art-Market-Report-2026-by-Arts-Economics.pdf))
-- **Sotheby's** · US/UK · действующий игрок · **VERIFIED**<br>Сообщил о продажах за 2025 г. $7.1 billion по всем категориям (Arts Economics). ([источник: artbasel.com](https://theartmarket.artbasel.com/download/The-Art-Basel-and-UBS-Art-Market-Report-2026-by-Arts-Economics.pdf))
-- **Artprice, Artnet, Artsy, Art Loss Register, Verisart, Artory** · - · действующий игрок · **UNKNOWN**<br>Не подтверждено: artprice.com вернул страницу проверки на бота; источники для остальных не открывались.
-- **Hiscox** · UK/Bermuda · источник финансирования (назван в TARGET_MARKETS) · **VERIFIED**<br>Страховщик, публикующий Online Art Trade Report; последний найденный выпуск - 2023 г. (данные 2022 г.). ([источник: hiscoxgroup.com](https://www.hiscoxgroup.com/node/48856))
-- **Artnet AG** · DE · претендент (назван в TARGET_MARKETS) · **VERIFIED**<br>Публичная компания: онлайн-данные об искусстве, медиа и маркетплейс. См. R20-1383. ([источник: artnet.com](https://www.artnet.com/investor-relations/annual-reports/250805_artnet_AnnualReport2024_EN.pdf))
-- **Art Basel & UBS / Arts Economics** · CH · источник финансирования · **VERIFIED**<br>Публикует ежегодный отчёт о рынке искусства. ([источник: artbasel.com](https://www.artbasel.com/news/the-art-basel-and-ubs-global-art-market-report-2026))
-- **Auction Technology Group plc** · GB · претендент (назван в TARGET_MARKETS) · **VERIFIED**<br>Онлайн-маркетплейсы аукционов искусства и антиквариата; убыток до налогообложения за FY2025 после обесценения гудвилла; результат loss_making. См. R27-096. ([источник: fca.org.uk](https://data.fca.org.uk/artefacts/NSM/DirectUpload/NI-000135492/reports/213800U8Q9K2XI3WRE39-2025-09-30-T01.html))
+- **Art Basel / UBS (Arts Economics)** · CH · источник финансирования · **VERIFIED** · R8-P17<br>Публикуют ежегодный Art Market Report; 10-й выпуск (2026) подготовила Dr. Clare McAndrew. ([источник: artbasel.com](https://theartmarket.artbasel.com/download/The-Art-Basel-and-UBS-Art-Market-Report-2026-by-Arts-Economics.pdf))
+- **Christie's** · UK/US · действующий игрок · **VERIFIED** · R8-P18<br>Сообщила об общих продажах за 2025 г. $6.2 млрд (Arts Economics). ([источник: artbasel.com](https://theartmarket.artbasel.com/download/The-Art-Basel-and-UBS-Art-Market-Report-2026-by-Arts-Economics.pdf))
+- **Sotheby's** · US/UK · действующий игрок · **VERIFIED** · R8-P19<br>Сообщил о продажах за 2025 г. $7.1 млрд по всем категориям (Arts Economics). ([источник: artbasel.com](https://theartmarket.artbasel.com/download/The-Art-Basel-and-UBS-Art-Market-Report-2026-by-Arts-Economics.pdf))
+- **Artprice, Artnet, Artsy, Art Loss Register, Verisart, Artory** · - · действующий игрок · **UNKNOWN** · R8-P20<br>Не подтверждено: artprice.com вернул страницу проверки на бота; источники для остальных не открывались.
+- **Hiscox** · UK/Bermuda · источник финансирования (назван в TARGET_MARKETS) · **VERIFIED** · R15-P05<br>Страховщик, публикующий Online Art Trade Report; последний найденный выпуск - 2023 г. (данные 2022 г.). ([источник: hiscoxgroup.com](https://www.hiscoxgroup.com/node/48856))
+- **Artnet AG** · DE · претендент (назван в TARGET_MARKETS) · **VERIFIED** · R20-P37<br>Публичная компания: онлайн-данные об искусстве, медиа и маркетплейс. См. R20-1383. ([источник: artnet.com](https://www.artnet.com/investor-relations/annual-reports/250805_artnet_AnnualReport2024_EN.pdf))
+- **Art Basel & UBS / Arts Economics** · CH · источник финансирования · **VERIFIED** · R18-P16<br>Публикует ежегодный отчёт о рынке искусства. ([источник: artbasel.com](https://www.artbasel.com/news/the-art-basel-and-ubs-global-art-market-report-2026))
+- **Auction Technology Group plc** · GB · претендент (назван в TARGET_MARKETS) · **VERIFIED** · R27-P07<br>Онлайн-маркетплейсы аукционов искусства и антиквариата; убыток до налогообложения за FY2025 после обесценения гудвилла; результат loss_making. См. R27-096. ([источник: fca.org.uk](https://data.fca.org.uk/artefacts/NSM/DirectUpload/NI-000135492/reports/213800U8Q9K2XI3WRE39-2025-09-30-T01.html))
 
 ## Рассчитано скриптом
 

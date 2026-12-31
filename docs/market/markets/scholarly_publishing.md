@@ -165,31 +165,31 @@ Scholarly publishing: fees, prices and publisher revenue. 62.4% of DOAJ journals
 
 ## Key players
 
-*Each entry: player · country · role · [status](../MARKET_METHODOLOGY.md#3-status-vocabulary); then one sourced fact.*
+*This review includes organisations beyond [ASRP’s outreach list](../../TARGET_MARKETS.md). [Status](../MARKET_METHODOLOGY.md#3-status-vocabulary) applies to each record. Roles reflect the period covered by the source.*
 
 *By status: VERIFIED 16 · SECONDARY 1. The rest is folded below: tap to open.*
 
-- **Springer Nature** · DE/UK · incumbent · **VERIFIED**<br>Listed publisher (IPO 2024); FY2025 revenue EUR 1,926.4m, more than 53% of primary research articles OA. ([source: springernature.com](https://group.springernature.com/de/group/media/press-releases/fy-2025-results/27849734))
-- **RELX / Elsevier** · UK/NL · incumbent · **VERIFIED**<br>STM segment revenue GBP 2,714m at 38.1% adjusted operating margin in 2025. ([source: relx.com](https://www.relx.com/~/media/Files/R/RELX-Group/documents/results/results-presentations/2025-results-presentation.pdf))
-- **Wiley** · US · incumbent · **VERIFIED**<br>Research segment revenue $1,129.9m FY2026; Hindawi special issues suspended Q3 FY2023. ([source: sec.gov](https://www.sec.gov/Archives/edgar/data/107140/000162828026045111/jwa-20260430.htm))
-- **MDPI** · CH · challenger · **VERIFIED**<br>More than 260,000 articles published in 2025; all journals fully OA. ([source: mdpi.com](https://www.mdpi.com/annual-report-2025))
-- **Frontiers** · CH · challenger · **VERIFIED**<br>Publishes own average APC figure US$2,511 (June 2024 collection). ([source: frontiersin.org](https://www.frontiersin.org/about/publishing-fees))
+- **Springer Nature** · DE/UK · incumbent · **VERIFIED** · R7-P11<br>Listed publisher (IPO 2024); FY2025 revenue EUR 1,926.4m, more than 53% of primary research articles OA. ([source: springernature.com](https://group.springernature.com/de/group/media/press-releases/fy-2025-results/27849734))
+  - DE · incumbent (named in TARGET_MARKETS) · **VERIFIED** · R20-P39<br>Listed Frankfurt October 2024. See R20-1404. ([source: eqs-news.com](https://www.eqs-news.com/news/ad-hoc/springer-nature-ag-co-kgaa-final-offer-price-for-springer-nature-shares-set-at-e22-50-per-share/4d8e9427-dedb-4cef-a1f9-82867d7226d6))
+- **RELX / Elsevier** · UK/NL · incumbent · **VERIFIED** · R7-P12<br>STM segment revenue GBP 2,714m at 38.1% adjusted operating margin in 2025. ([source: relx.com](https://www.relx.com/~/media/Files/R/RELX-Group/documents/results/results-presentations/2025-results-presentation.pdf))
+- **Wiley** · US · incumbent · **VERIFIED** · R7-P13<br>Research segment revenue $1,129.9m FY2026; Hindawi special issues suspended Q3 FY2023. ([source: sec.gov](https://www.sec.gov/Archives/edgar/data/107140/000162828026045111/jwa-20260430.htm))
+- **MDPI** · CH · challenger · **VERIFIED** · R7-P14<br>More than 260,000 articles published in 2025; all journals fully OA. ([source: mdpi.com](https://www.mdpi.com/annual-report-2025))
+- **Frontiers** · CH · challenger · **VERIFIED** · R7-P15<br>Publishes own average APC figure US$2,511 (June 2024 collection). ([source: frontiersin.org](https://www.frontiersin.org/about/publishing-fees))
 
 <details>
-<summary><b>Remaining 12 key players</b> — player, country, role, fact</summary>
+<summary><b>Remaining 8 key players</b> — player, country, role, fact</summary>
 
-- **DOAJ** · UK · funder · **VERIFIED**<br>Directory of 23,888 OA journals at retrieval, 14,914 with no APC. ([source: doaj.org](https://doaj.org/api/search/journals/bibjson.apc.has_apc:false?pageSize=1))
-- **Scopus (Elsevier)** · NL · platform · **VERIFIED**<br>Gatekeeper index: needs ISSN, peer review description, ethics statement and a publication history before CSAB review. ([source: elsevier.com](https://www.elsevier.com/products/scopus/content/content-policy-and-selection))
-- **arXiv** · US · platform · **VERIFIED**<br>Non-profit preprint server; 244,031 new submissions in 2024, funded by memberships, NSF and Simons gifts. ([source: arxiv.org](https://info.arxiv.org/about/reports/2024_arXiv_annual_report.pdf))
-- **Crossref** · US · platform · **VERIFIED**<br>DOI registration agency with membership fees tiered by publishing revenue; DOI registration is the infrastructure a new journal uses. ([source: crossref.org](https://www.crossref.org/fees/))
-- **Clarivate (Web of Science)** · US · incumbent · **VERIFIED**<br>Commercial index; new journals are evaluated on 24 quality criteria and enter ESCI first. ([source: clarivate.com](https://clarivate.com/academia-government/scientific-and-academic-research/research-discovery-and-referencing/web-of-science/web-of-science-core-collection/editorial-selection-process/journal-evaluation-process-selection-criteria/))
-- **DOAJ** · UK · incumbent · **VERIFIED**<br>Open-access whitelist; inclusion needs at least five research articles per year and compliance with Principles of Transparency. ([source: doaj.org](https://doaj.org/apply/guide/))
-- **Wiley (Hindawi)** · US · incumbent · **SECONDARY**<br>Hindawi retracted over 8,000 articles in 2023 and was retired as a brand name per Wiley CEO. ([source: retractionwatch.com](https://retractionwatch.com/2023/12/19/hindawi-reveals-process-for-retracting-more-than-8000-paper-mill-articles/))
-- **John Wiley & Sons** · US · incumbent (named in TARGET_MARKETS) · **VERIFIED**<br>Listed academic publisher; annual accounts in SEC XBRL. Latest revenue row in R20 figures: R20-640. ([source: sec.gov](https://data.sec.gov/api/xbrl/companyfacts/CIK0000107140.json))
-- **Springer Nature** · DE · incumbent (named in TARGET_MARKETS) · **VERIFIED**<br>Listed Frankfurt October 2024. See R20-1404. ([source: eqs-news.com](https://www.eqs-news.com/news/ad-hoc/springer-nature-ag-co-kgaa-final-offer-price-for-springer-nature-shares-set-at-e22-50-per-share/4d8e9427-dedb-4cef-a1f9-82867d7226d6))
-- **PLOS** · US · challenger (named in TARGET_MARKETS) · **VERIFIED**<br>Non-profit OA publisher; FY2025 revenue $49.2M. ([source: plos.org](https://plos.org/financial-overview/))
-- **Wiley (Hindawi)** · US · incumbent (named in TARGET_MARKETS) · **VERIFIED**<br>Hindawi special-issue pause, closed four journals, retracted over 1,700 articles. ([source: sec.gov](https://www.sec.gov/Archives/edgar/data/107140/000010714024000114/jwa-20240430.htm))
-- **Clarivate (Web of Science)** · US · platform (named in TARGET_MARKETS) · **VERIFIED**<br>Gatekeeper index using 28 criteria. ([source: clarivate.com](https://clarivate.com/academia-government/scientific-and-academic-research/research-discovery-and-referencing/web-of-science/web-of-science-core-collection/editorial-selection-process/journal-evaluation-process-selection-criteria/))
+- **DOAJ** · UK · funder · **VERIFIED** · R7-P16<br>Directory of 23,888 OA journals at retrieval, 14,914 with no APC. ([source: doaj.org](https://doaj.org/api/search/journals/bibjson.apc.has_apc:false?pageSize=1))
+  - UK · incumbent · **VERIFIED** · R14-P11<br>Open-access whitelist; inclusion needs at least five research articles per year and compliance with Principles of Transparency. ([source: doaj.org](https://doaj.org/apply/guide/))
+- **Scopus (Elsevier)** · NL · platform · **VERIFIED** · R7-P17<br>Gatekeeper index: needs ISSN, peer review description, ethics statement and a publication history before CSAB review. ([source: elsevier.com](https://www.elsevier.com/products/scopus/content/content-policy-and-selection))
+- **arXiv** · US · platform · **VERIFIED** · R7-P18<br>Non-profit preprint server; 244,031 new submissions in 2024, funded by memberships, NSF and Simons gifts. ([source: arxiv.org](https://info.arxiv.org/about/reports/2024_arXiv_annual_report.pdf))
+- **Crossref** · US · platform · **VERIFIED** · R14-P09<br>DOI registration agency with membership fees tiered by publishing revenue; DOI registration is the infrastructure a new journal uses. ([source: crossref.org](https://www.crossref.org/fees/))
+- **Clarivate (Web of Science)** · US · incumbent · **VERIFIED** · R14-P10<br>Commercial index; new journals are evaluated on 24 quality criteria and enter ESCI first. ([source: clarivate.com](https://clarivate.com/academia-government/scientific-and-academic-research/research-discovery-and-referencing/web-of-science/web-of-science-core-collection/editorial-selection-process/journal-evaluation-process-selection-criteria/))
+  - US · platform (named in TARGET_MARKETS) · **VERIFIED** · R18-P12<br>Gatekeeper index using 28 criteria. ([source: clarivate.com](https://clarivate.com/academia-government/scientific-and-academic-research/research-discovery-and-referencing/web-of-science/web-of-science-core-collection/editorial-selection-process/journal-evaluation-process-selection-criteria/))
+- **Wiley (Hindawi)** · US · incumbent · **SECONDARY** · R14-P12<br>Hindawi retracted over 8,000 articles in 2023 and was retired as a brand name per Wiley CEO. ([source: retractionwatch.com](https://retractionwatch.com/2023/12/19/hindawi-reveals-process-for-retracting-more-than-8000-paper-mill-articles/))
+  - US · incumbent (named in TARGET_MARKETS) · **VERIFIED** · R18-P11<br>Hindawi special-issue pause, closed four journals, retracted over 1,700 articles. ([source: sec.gov](https://www.sec.gov/Archives/edgar/data/107140/000010714024000114/jwa-20240430.htm))
+- **John Wiley & Sons** · US · incumbent (named in TARGET_MARKETS) · **VERIFIED** · R20-P21<br>Listed academic publisher; annual accounts in SEC XBRL. Latest revenue row in R20 figures: R20-640. ([source: sec.gov](https://data.sec.gov/api/xbrl/companyfacts/CIK0000107140.json))
+- **PLOS** · US · challenger (named in TARGET_MARKETS) · **VERIFIED** · R18-P10<br>Non-profit OA publisher; FY2025 revenue $49.2M. ([source: plos.org](https://plos.org/financial-overview/))
 
 </details>
 

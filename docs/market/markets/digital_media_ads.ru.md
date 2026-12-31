@@ -141,28 +141,28 @@
 
 ## Ключевые игроки
 
-*В каждой записи: игрок · страна · роль · [статус](../MARKET_METHODOLOGY.ru.md#3-словарь-статусов); ниже — один факт с источником.*
+*В обзоре представлены и организации за пределами [перечня целей ASRP](../../TARGET_MARKETS.ru.md). [Статус](../MARKET_METHODOLOGY.ru.md#3-словарь-статусов) относится к отдельной записи. Роль указана на дату источника.*
 
 *По статусам: VERIFIED 14. Остальные записи свёрнуты ниже: нажмите, чтобы открыть.*
 
-- **Alphabet / YouTube** · US · платформа · **VERIFIED**<br>Выручка YouTube от рекламы $40.4bn за FY2025; YPP выплачивает 55% чистой рекламной выручки от длинных видео и 45% в пуле Shorts. ([источник: google.com](https://support.google.com/youtube/answer/72902?hl=en))
-- **Meta Platforms** · US · действующий игрок · **VERIFIED**<br>Рекламная выручка $196.2bn за FY2025. ([источник: sec.gov](https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm))
-- **Amazon Associates** · US · платформа · **VERIFIED**<br>Фиксированная таблица комиссий: Physical Books 4.50%, All Other 4.00%. ([источник: amazon.com](https://affiliate-program.amazon.com/help/node/topic/GRXPHT8U84RAYDXZ))
-- **WPP Media / Dentsu / IAB (forecasters)** · UK/JP/US · источник финансирования · **VERIFIED**<br>Независимые мировые прогнозы рекламы: Dentsu ~$1.09tn на 2026 г., WPP Media $1.3tn на 2026 г. (разный охват). ([источник: amazonaws.com](https://s3.amazonaws.com/media.mediapost.com/uploads/Dentsu_Global_Ad_Spend_Forecasts_Dec_2026.pdf))
-- **АКАР** · RU · источник финансирования · **VERIFIED**<br>Российская ассоциация коммуникационных агентств; публикует стандартные оценки объёма рынка. ([источник: akarussia.ru](https://akarussia.ru/volumes/obem-rynka-marketingovyh-kommunikacij-v-2025-godu/))
+- **Alphabet / YouTube** · US · платформа · **VERIFIED** · R7-P19<br>Выручка YouTube от рекламы $40.4bn за FY2025; YPP выплачивает 55% чистой рекламной выручки от длинных видео и 45% в пуле Shorts. ([источник: google.com](https://support.google.com/youtube/answer/72902?hl=en))
+- **Meta Platforms** · US · действующий игрок · **VERIFIED** · R7-P20<br>Рекламная выручка $196.2bn за FY2025. ([источник: sec.gov](https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm))
+- **Amazon Associates** · US · платформа · **VERIFIED** · R7-P21<br>Фиксированная таблица комиссий: Physical Books 4.50%, All Other 4.00%. ([источник: amazon.com](https://affiliate-program.amazon.com/help/node/topic/GRXPHT8U84RAYDXZ))
+- **WPP Media / Dentsu / IAB (forecasters)** · UK/JP/US · источник финансирования · **VERIFIED** · R7-P22<br>Независимые мировые прогнозы рекламы: Dentsu ~$1.09tn на 2026 г., WPP Media $1.3tn на 2026 г. (разный охват). ([источник: amazonaws.com](https://s3.amazonaws.com/media.mediapost.com/uploads/Dentsu_Global_Ad_Spend_Forecasts_Dec_2026.pdf))
+- **АКАР** · RU · источник финансирования · **VERIFIED** · R14-P13<br>Российская ассоциация коммуникационных агентств; публикует стандартные оценки объёма рынка. ([источник: akarussia.ru](https://akarussia.ru/volumes/obem-rynka-marketingovyh-kommunikacij-v-2025-godu/))
 
 <details>
 <summary><b>Ещё 9 игроков</b> — игрок, страна, роль, факт</summary>
 
-- **YouTube** · US · платформа · **VERIFIED**<br>Заявляет о выплатах свыше $100 млрд в 2022-2025 гг. ([источник: youtube.com](https://www.youtube.com/howyoutubeworks/youtubes-impact/))
-- **Telegram** · AE · платформа · **VERIFIED**<br>Владельцы каналов получают 100% Stars от платных реакций (документация API). ([источник: telegram.org](https://core.telegram.org/api/stars))
-- **Alphabet Inc.** · US · действующий игрок (назван в TARGET_MARKETS) · **VERIFIED**<br>Публичный владелец YouTube; годовая отчётность в SEC XBRL. Последняя строка выручки в данных R20: R20-675. ([источник: sec.gov](https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json))
-- **Meta Platforms (Facebook, Instagram ads)** · US · платформа · **VERIFIED**<br>Крупнейший барьер в платной рекламе в соцсетях: реклама криптотрейдинга требует письменного разрешения; реклама БАД и средств для похудения только 18+. ([источник: meta.com](https://transparency.meta.com/policies/ad-standards/restricted-goods-services/health-wellness))
-- **Google Ads (Search, Display, YouTube)** · US · платформа · **VERIFIED**<br>Запрещает заявления о чудодейственном лечении и неодобренные БАД; непроверенные (спекулятивные) методы лечения не допускаются. ([источник: google.com](https://support.google.com/adspolicy/answer/15595718))
-- **TikTok for Business (ads)** · US · платформа · **VERIFIED**<br>Медицинские изделия и БАД допускаются только при наличии одобрений для конкретного рынка; для Казахстана нужно подтверждение комитета Министерства здравоохранения. ([источник: tiktok.com](https://ads.tiktok.com/help/article/tiktok-ads-policy-healthcare-pharmaceuticals?lang=en))
-- **Yandex Direct** · US · платформа · **VERIFIED**<br>Отклоняет немедицинские продукты с описанием терапевтического эффекта и обещания гарантированного дохода. ([источник: yandex.ru](https://yandex.ru/support/direct/en/moderation/restricted-categories))
-- **Pinterest ads** · US · платформа · **VERIFIED**<br>Запрещает нереалистичные заявления или заявления о «магических свойствах» и БАД для похудения. ([источник: pinterest.com](https://policy.pinterest.com/en/advertising-guidelines))
-- **LinkedIn ads** · US · платформа · **VERIFIED**<br>Запрещает рекламу толкования снов (не развлекательную) и нереалистичные заявления о здоровье. ([источник: linkedin.com](https://www.linkedin.com/legal/ads-policy))
+- **YouTube** · US · платформа · **VERIFIED** · R14-P14<br>Заявляет о выплатах свыше $100 млрд в 2022-2025 гг. ([источник: youtube.com](https://www.youtube.com/howyoutubeworks/youtubes-impact/))
+- **Telegram** · AE · платформа · **VERIFIED** · R14-P15<br>Владельцы каналов получают 100% Stars от платных реакций (документация API). ([источник: telegram.org](https://core.telegram.org/api/stars))
+- **Alphabet Inc.** · US · действующий игрок (назван в TARGET_MARKETS) · **VERIFIED** · R20-P28<br>Публичный владелец YouTube; годовая отчётность в SEC XBRL. Последняя строка выручки в данных R20: R20-675. ([источник: sec.gov](https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json))
+- **Meta Platforms (Facebook, Instagram ads)** · US · платформа · **VERIFIED** · R25-P01<br>Крупнейший барьер в платной рекламе в соцсетях: реклама криптотрейдинга требует письменного разрешения; реклама БАД и средств для похудения только 18+. ([источник: meta.com](https://transparency.meta.com/policies/ad-standards/restricted-goods-services/health-wellness))
+- **Google Ads (Search, Display, YouTube)** · US · платформа · **VERIFIED** · R25-P02<br>Запрещает заявления о чудодейственном лечении и неодобренные БАД; непроверенные (спекулятивные) методы лечения не допускаются. ([источник: google.com](https://support.google.com/adspolicy/answer/15595718))
+- **TikTok for Business (ads)** · US · платформа · **VERIFIED** · R25-P03<br>Медицинские изделия и БАД допускаются только при наличии одобрений для конкретного рынка; для Казахстана нужно подтверждение комитета Министерства здравоохранения. ([источник: tiktok.com](https://ads.tiktok.com/help/article/tiktok-ads-policy-healthcare-pharmaceuticals?lang=en))
+- **Yandex Direct** · US · платформа · **VERIFIED** · R25-P06<br>Отклоняет немедицинские продукты с описанием терапевтического эффекта и обещания гарантированного дохода. ([источник: yandex.ru](https://yandex.ru/support/direct/en/moderation/restricted-categories))
+- **Pinterest ads** · US · платформа · **VERIFIED** · R25-P07<br>Запрещает нереалистичные заявления или заявления о «магических свойствах» и БАД для похудения. ([источник: pinterest.com](https://policy.pinterest.com/en/advertising-guidelines))
+- **LinkedIn ads** · US · платформа · **VERIFIED** · R25-P08<br>Запрещает рекламу толкования снов (не развлекательную) и нереалистичные заявления о здоровье. ([источник: linkedin.com](https://www.linkedin.com/legal/ads-policy))
 
 </details>
 

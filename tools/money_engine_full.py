@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Comprehensive money-engine diagram: the full financial flow of the ASRP ecosystem.
 
-    python3 tools/money_engine.py    # build EN + RU SVG (animated SMIL) + PNG twins
+    python3 tools/money_engine_full.py    # build EN + RU SVG (animated SMIL)
 
 Shows ALL revenue contours in one living diagram:
   School → data → publication → news → banners → more students (loop)
@@ -124,10 +124,12 @@ LANG_DATA = {
 # Col 3 (x=756): MONETISATION — Journal APC, Media ads, Store, Exchange, Contracts, Grants
 # Col 4 (x=1122): PRODUCTS — Crystal, Chocolate, BFS, Inspira-X, NFT/Kapusta
 
-def node_box(o, x, y, w, h, title, lines, col, status=None, icon=""):
-    """Glass box with icon, title, body lines and optional status."""
-    global _uid_n
-    _uid_n[0] += 1
+def node_box(o, x, y, w, h, title, lines, col, status=None):
+    """Glass box with coloured border, title, body lines and optional status."""
+    headings = wrap(title, FS_SMALL, w - 20, True)
+    body_lines = [line for body in lines for part in body.splitlines()
+                  for line in wrap(part, FS_MIN, w - 20)]
+    h = max(h, 18 + 20 * (len(headings) + len(body_lines)) + (20 if status else 0))
     gid = _uid()
     light = _shade(col, 1.4); dark = _shade(col, 0.5)
     o.append("<defs><linearGradient id='%s' x1='0' y1='0' x2='0' y2='1'>"
@@ -138,20 +140,28 @@ def node_box(o, x, y, w, h, title, lines, col, status=None, icon=""):
     o.append("<rect x='%d' y='%d' width='%d' height='%d' rx='10' fill='#ffffff' opacity='0.06'/>"
              % (x+1, y+1, w-2, h*0.28))
     ty = y + 22
-    icon_txt = (icon + " " + title) if icon else title
-    for ln in wrap(icon_txt, FS_SMALL, w - 20, True)[:2]:
+    for ln in headings:
         o.append(text(x + 10, ty, ln, FS_SMALL, INK, "start", 700, 0, w - 20))
-        ty += 17
-    for body in lines:
-        for bl in wrap(body, FS_MIN, w - 20):
-            o.append(text(x + 10, ty, bl, FS_MIN, MUTED, "start", 400, 0, w - 20))
-            ty += 16
+        ty += 20
+    for bl in body_lines:
+        o.append(text(x + 10, ty, bl, FS_MIN, MUTED, "start", 400, 0, w - 20))
+        ty += 20
     if status:
-        o.append(text(x + 10, y + h - 8, status, FS_MIN, col, "start", 800, 0, w - 20))
+        o.append(text(x + 10, y + h - 12, status, FS_MIN, col, "start", 800, 0, w - 20))
     return (x, y, w, h)
 
 def arrow_flow(o, x1, y1, x2, y2, col, label=None, dashed=True):
     label = None  # labels don't fit in gaps — nodes are self-descriptive
+    # Route same-column edges around the cards. The media return crosses
+    # the second column above the cards, below the column headings.
+    if x1 > x2:
+        if x1 - x2 > 360:
+            route = f"M{x1},{y1} h-10 V110 H{x2+10} V{y2} H{x2}"
+        else:
+            route = f"M{x1},{y1} h9 V{y2} H{x1}"
+        o.append(f"<path d='{route}' fill='none' stroke='{col}' opacity='.8' "
+                 "stroke-width='1.6' marker-end='url(#fed)'/>")
+        return
     mid = _uid()
     o.append("<defs><marker id='%s' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='6' markerHeight='6' orient='auto'>"
              "<path d='M0,0 L10,5 L0,10z' fill='%s'/></marker></defs>" % (mid, col))
@@ -170,7 +180,8 @@ def money_engine(lang):
     H = 1080
 
     ttl = L["title"]
-    dsc = ttl + ". " + L["sub"]
+    subtitle = ("December 2026 model · " if en else "Сценарий декабря 2026 года · ") + L["sub"]
+    dsc = ttl + ". " + subtitle
     o = [svg_open(W, H, ttl, dsc)]
 
     # Atmosphere
@@ -187,7 +198,7 @@ def money_engine(lang):
                  "</circle>" % (sx, sy, r, c, dd, bb))
 
     o.append(text(24, 44, L["title"], 30, INK, "start", 700, 0, W - 320))
-    o.append(text(24, 72, L["sub"], FS_KICKER, MUTED, "start", 400, 0, W - 48))
+    o.append(text(24, 72, subtitle, FS_KICKER, MUTED, "start", 400, 0, W - 48))
     o.append(text(W - 24, 44, L["tag"], FS_KICKER, GOLD, "end", 700, 2, 250))
 
     # Zone headers
@@ -210,37 +221,37 @@ def money_engine(lang):
 
     # School
     school = node_box(o, col1_x, y, nw, 72,
-                      "🎓 Arcanum12th School" if en else "🎓 Школа Arcanum12th",
+                      "Arcanum12th School" if en else "Школа Arcanum12th",
                       ["Extrasensory · Dream art · Bodybuilding · UAP" if en else "Экстрасенсорика · Искусство снов · Бодибилдинг · UAP"],
-                      C_SCHOOL, "● LIVE · 8 open articles", "🎓")
-    y += 82
+                      C_SCHOOL, "● LIVE · 8 open articles" if en else "● 8 ОТКРЫТЫХ СТАТЕЙ")
+    y += school[3] + 20
 
     # UAP
     uap = node_box(o, col1_x, y, nw, 58,
-                   "📖 UAP Reverse Engineering" if en else "📖 Реверс UAP",
-                   ["Public repo · NDA tier"],
-                   C_UAP, "● OPEN", "📖")
-    y += 68
+                   "UAP Reverse Engineering" if en else "Реверс UAP",
+                   ["Public repo · NDA tier" if en else "Открытый репозиторий · доступ по NDA"],
+                   C_UAP, "● OPEN" if en else "● ОТКРЫТО")
+    y += uap[3] + 20
 
     # Dreams/BOT
     bot = node_box(o, col1_x, y, nw, 58,
-                   "🤖 Arcanum12th_BOT" if en else "🤖 Бот Arcanum12th",
-                   ["Dream diaries + biosensor feed"],
-                   C_GFS, "● LIVE", "🤖")
-    y += 68
+                   "Arcanum12th_BOT" if en else "Бот Arcanum12th",
+                   ["Dream diaries + biosensor feed" if en else "Дневники снов и данные биосенсоров"],
+                   C_GFS, "● LIVE" if en else "● РАБОТАЕТ")
+    y += bot[3] + 20
 
     # Grants
     grants = node_box(o, col1_x, y, nw, 58,
-                      "🏛 DARPA · Templeton · FQxI · NSF" if en else "🏛 DARPA · Templeton · FQxI · NSF",
-                      ["Applications in pipeline"],
-                      C_GRANT, "◐ PIPELINE", "🏛")
-    y += 68
+                      "DARPA · Templeton · FQxI · NSF" if en else "DARPA · Templeton · FQxI · NSF",
+                      ["Applications in pipeline" if en else "Подготовка заявок"],
+                      C_GRANT, "◐ PIPELINE" if en else "◐ В ПОДГОТОВКЕ")
+    y += grants[3] + 20
 
     # Media
     media = node_box(o, col1_x, y, nw, 58,
-                     "📺 ASRP.media · YouTube · TikTok" if en else "📺 ASRP.media · YouTube · TikTok",
-                     ["CPM/CPC · affiliate banners"],
-                     C_MEDIA, "● LIVE", "📺")
+                     "ASRP.media · YouTube · TikTok" if en else "ASRP.media · YouTube · TikTok",
+                     ["CPM/CPC · affiliate banners" if en else "CPM/CPC · партнёрские баннеры"],
+                     C_MEDIA, "● LIVE" if en else "● РАБОТАЕТ")
 
     # ====== COLUMN 2: PROCESSING ======
     col2_x = M + 370
@@ -248,38 +259,38 @@ def money_engine(lang):
 
     # Neuro-data collection
     neuro = node_box(o, col2_x, y2, nw, 72,
-                     "📡 Neuro-data collection" if en else "📡 Сбор нейро-данных",
+                     "Neuro-data collection" if en else "Сбор нейро-данных",
                      ["EEG · GSR · ANS ·Inspira-X pneumograph" if en else "ЭЭГ · КГР · ВНС · Inspira-X пневмограф",
                       fl["neuro_dealer"]],
-                     C_NEURO, "● DURING COURSES", "📡")
-    y2 += 82
+                     C_NEURO, "● DURING COURSES" if en else "● ВО ВРЕМЯ КУРСОВ")
+    y2 += neuro[3] + 20
 
     # Certification
     cert = node_box(o, col2_x, y2, nw, 58,
-                    "✓ Certification (censors, engineers)" if en else "✓ Сертификация (цензоры, инженеры)",
-                    ["Paid exam → certified status"],
-                    C_SCHOOL, "● ACTIVE", "✓")
-    y2 += 68
+                    "Certification (censors, engineers)" if en else "Сертификация (цензоры, инженеры)",
+                    ["Paid exam → certified status" if en else "Платный экзамен → сертификация"],
+                    C_SCHOOL, "● ACTIVE" if en else "● АКТИВНО")
+    y2 += cert[3] + 20
 
     # Publication
     pub = node_box(o, col2_x, y2, nw, 58,
-                   "📄 Scientific publication" if en else "📄 Научная публикация",
-                   ["ASRP.science · ResearchGate · journals"],
-                   C_JOUR, "● 8 canonical + ongoing", "📄")
-    y2 += 68
+                   "Scientific publication" if en else "Научная публикация",
+                   ["ASRP.science · ResearchGate · journals" if en else "ASRP.science · ResearchGate · журналы"],
+                   C_JOUR, "● 8 canonical + ongoing" if en else "● 8 РАБОТ · СЕРИЯ ПРОДОЛЖАЕТСЯ")
+    y2 += pub[3] + 20
 
     # Product development
     prod_dev = node_box(o, col2_x, y2, nw, 72,
-                        "⚙ Product development" if en else "⚙ Разработка продуктов",
-                        ["DAAT Crystal · Chocolate 19-ch · BFS · Inspira-X"],
-                        C_CRYS, "● ACTIVE", "⚙")
-    y2 += 82
+                        "Product development" if en else "Разработка продуктов",
+                        ["DAAT Crystal · Chocolate 19-ch · BFS · Inspira-X" if en else "Кристалл DAAT · шоколад · канал 19 · BFS · Inspira-X"],
+                        C_CRYS, "● ACTIVE" if en else "● АКТИВНО")
+    y2 += prod_dev[3] + 20
 
     # GMS/GFS
     gms = node_box(o, col2_x, y2, nw, 58,
-                   "🧠 GMS → GFS" if en else "🧠 GMS → GFS",
-                   ["Dream data → forecasting engine"],
-                   C_GFS, "◐ DEV", "🧠")
+                   "GMS → GFS" if en else "GMS → GFS",
+                   ["Dream data → forecasting engine" if en else "Данные дневников → система прогнозов"],
+                   C_GFS, "◐ DEV" if en else "◐ В РАЗРАБОТКЕ")
 
     # ====== COLUMN 3: MONETISATION ======
     col3_x = M + 730
@@ -287,88 +298,88 @@ def money_engine(lang):
 
     # ASRP.science revenue
     jour_rev = node_box(o, col3_x, y3, nw, 58,
-                        "💰 ASRP.science revenue" if en else "💰 Доход ASRP.science",
-                        ["APC · subscriptions · institutional"],
-                        C_JOUR, "● LIVE", "💰")
-    y3 += 68
+                        "ASRP.science revenue" if en else "Доход ASRP.science",
+                        ["APC · subscriptions · institutional" if en else "APC · подписки · доступ для организаций"],
+                        C_JOUR, "● LIVE" if en else "● РАБОТАЕТ")
+    y3 += jour_rev[3] + 20
 
     # Media revenue
     media_rev = node_box(o, col3_x, y3, nw, 72,
-                         "💰 Media revenue" if en else "💰 Доход медиа",
+                         "Media revenue" if en else "Доход медиа",
                          ["CPM/CPC · Amazon affiliate % · partner banners" if en else "CPM/CPC · Amazon % · партнёрские баннеры",
-                          "Banners → ASRP.shop + partner products"],
-                         C_MEDIA, "● LIVE", "💰")
-    y3 += 82
+                          "Banners → ASRP.shop + partner products" if en else "Баннеры → ASRP.shop и товары партнёров"],
+                         C_MEDIA, "● LIVE" if en else "● РАБОТАЕТ")
+    y3 += media_rev[3] + 20
 
     # Course revenue
     course_rev = node_box(o, col3_x, y3, nw, 58,
-                          "💰 Course revenue" if en else "💰 Доход курсов",
-                          ["Arcanum12th · certification fees"],
-                          C_SCHOOL, "● LIVE", "💰")
-    y3 += 68
+                          "Course revenue" if en else "Доход курсов",
+                          ["Arcanum12th · certification fees" if en else "Arcanum12th · плата за сертификацию"],
+                          C_SCHOOL, "● LIVE" if en else "● РАБОТАЕТ")
+    y3 += course_rev[3] + 20
 
     # ASRP.shop
     shop = node_box(o, col3_x, y3, nw, 72,
-                    "💰 ASRP.shop / ASRP.market" if en else "💰 ASRP.shop / ASRP.market",
-                    ["DAAT Crystal $3,500 · chocolate €50 · BFS",
-                     "Certified products · artefacts"],
-                    C_CRYS, "◐ BUILDING", "💰")
-    y3 += 82
+                    "ASRP.shop / ASRP.market" if en else "ASRP.shop / ASRP.market",
+                    ["DAAT Crystal $3,500 · chocolate €50 · BFS" if en else "Кристалл DAAT $3,500 · шоколад €50 · BFS",
+                     "Certified products · artefacts" if en else "Сертифицированные товары · артефакты"],
+                    C_CRYS, "◐ BUILDING" if en else "◐ В РАЗРАБОТКЕ")
+    y3 += shop[3] + 38
 
     # Defence contracts
     defence = node_box(o, col3_x, y3, nw, 58,
-                       "💰 Defence contracts" if en else "💰 Оборонные контракты",
-                       ["DARPA · DoD primes · $5–25M envelope"],
-                       C_UAP, "🎯 TARGET", "💰")
-    y3 += 68
+                       "Defence contracts" if en else "Оборонные контракты",
+                       ["DARPA · DoD primes · $5–25M envelope" if en else "DARPA · подрядчики DoD · $5–25 млн"],
+                       C_UAP, "◎ TARGET" if en else "◎ ЦЕЛЬ")
+    y3 += defence[3] + 20
 
     # GFS forecast sales
     gfs_rev = node_box(o, col3_x, y3, nw, 58,
-                       "💰 GFS forecast sales" if en else "💰 Продажа прогнозов GFS",
-                       ["/stock · B2G · B2B · Kapusta rewards"],
-                       C_GFS, "◐ DEV", "💰")
-    y3 += 68
+                       "GFS forecast sales" if en else "Продажа прогнозов GFS",
+                       ["/stock · B2G · B2B · Kapusta rewards" if en else "/stock · B2G · B2B · вознаграждения в Капусте"],
+                       C_GFS, "◐ DEV" if en else "◐ В РАЗРАБОТКЕ")
+    y3 += gfs_rev[3] + 20
 
     # NFT / Kapusta
     nft = node_box(o, col3_x, y3, nw, 72,
-                   "🪙 Kapusta · NFT · ASRP.exchange" if en else "🪙 Капуста · NFT · ASRP.exchange",
-                   ["Token fees · emission · NFT publications",
-                     "4 business models (2023 paper)"],
-                   C_NFT, "○ CONCEPT", "🪙")
+                   "Kapusta · NFT · ASRP.exchange" if en else "Капуста · NFT · ASRP.exchange",
+                   ["Token fees · emission · NFT publications" if en else "Комиссии · эмиссия · публикация NFT",
+                     "4 business models (2023 paper)" if en else "4 бизнес-модели из статьи 2023 года"],
+                   C_NFT, "○ CONCEPT" if en else "○ КОНЦЕПЦИЯ")
 
     # ====== COLUMN 4: FEEDBACK ======
     col4_x = M + 1095
     y4 = 120
 
     feedback = node_box(o, col4_x, y4, nw, 96,
-                        "🔄 REINVEST FEEDBACK" if en else "🔄 РЕИНВЕСТ",
+                        "REINVEST FEEDBACK" if en else "РЕИНВЕСТ",
                         ["Revenue → new research → publications →\nmore content → more students → more revenue" if en else
                          "Выручка → исследования → публикации →\nбольше контента → больше студентов → больше выручки",
-                         "Each loop closes and scales" if en else "Каждый контур замкнут и масштабируется"],
-                        GREEN, "● RUNNING", "🔄")
-    y4 += 106
+                         "Reinvestment is planned" if en else "Реинвестирование в планах"],
+                        GREEN, "○ PLAN" if en else "○ ПЛАН")
+    y4 += feedback[3] + 20
 
     # Stated sales summary
     stated = node_box(o, col4_x, y4, nw, 72,
-                      "💰 STATED SALES TO DATE" if en else "💰 ЗАЯВЛЕННЫЕ ПРОДАЖИ",
-                      ["DAAT 10 × $3,500 = $35,000 (shipping pending)",
-                       "Chocolate 60 × €50 = €3,000 (~$3,240)",
-                       "Total: $38,240 (NOT VERIFIED)"],
-                      GOLD, "STATED", "💰")
-    y4 += 82
+                      "STATED SALES TO DATE" if en else "ЗАЯВЛЕННЫЕ ПРОДАЖИ",
+                      ["DAAT 10 × $3,500 = $35,000 (shipping pending)" if en else "DAAT 10 × $3,500 = $35,000 (ожидается отгрузка)",
+                       "Chocolate 60 × €50 = €3,000 (~$3,240)" if en else "Шоколад 60 × €50 = €3,000 (~$3,240)",
+                       "Total: $38,240 (NOT VERIFIED)" if en else "Итого $38,240 (не проверено)"],
+                      GOLD, "STATED" if en else "ЗАЯВЛЕНО")
+    y4 += stated[3] + 20
 
     # Measured portfolio
     portfolio = node_box(o, col4_x, y4, nw, 58,
-                         "📊 Measured portfolio: $1.81M" if en else "📊 Измеренный портфель: $1,81 млн",
-                         ["Human-team nominal: $2.62M · Staffing: $114.7M/yr"],
-                         BLUE, "COMPUTED", "📊")
-    y4 += 68
+                         "Measured portfolio: $1.81M" if en else "Измеренный портфель: $1,81 млн",
+                         ["Human-team nominal: $2.62M · Staffing: $114.7M/yr" if en else "Номинальная оценка команды $2,62 млн · персонал $114,7 млн в год"],
+                         BLUE, "COMPUTED" if en else "РАСЧЁТ")
+    y4 += portfolio[3] + 20
 
     # Forecast
     forecast_ev = node_box(o, col4_x, y4, nw, 58,
-                           "🎯 Forecast EV: $372K/cycle" if en else "🎯 Прогноз EV: $372 тыс./цикл",
-                           ["11 programs · p×envelope · 12–24mo cycle"],
-                           VIOLET, "MODEL", "🎯")
+                           "Forecast EV: $372K/cycle" if en else "Прогноз EV: $372 тыс./цикл",
+                           ["11 programs · p×envelope · 12–24mo cycle" if en else "11 программ · вероятность × сумма · цикл 12–24 месяца"],
+                           VIOLET, "MODEL" if en else "МОДЕЛЬ")
 
     # ====== ARROWS (money flows) ======
     # School → neuro-data
@@ -380,14 +391,14 @@ def money_engine(lang):
     # Product → store
     arrow_flow(o, col2_x + nw, prod_dev[1] + prod_dev[3]/2, col3_x, shop[1] + shop[3]/2, C_CRYS, fl["product_to_store"], dashed=False)
     # Store → revenue
-    o.append(text(col3_x + nw/2, shop[1] + shop[3] + 14, fl["store_to_revenue"], FS_MIN, GREEN, "middle", 700, 0, nw))
+    o.append(text(col3_x + nw/2, shop[1] + shop[3] + 23, fl["store_to_revenue"], FS_MIN, GREEN, "middle", 700, 0, nw))
 
     # Journal → news
     arrow_flow(o, col2_x + nw, pub[1] + pub[3]/2, col3_x, jour_rev[1] + jour_rev[3]/2, C_JOUR, fl["pub_to_news"], dashed=False)
     # News → banners
     arrow_flow(o, col3_x, media_rev[1] + media_rev[3]/2, col1_x + nw, media[1] + media[3]/2, C_BANNER, fl["news_to_banners"])
     # News → new students (feedback loop)
-    arrow_flow(o, col3_x + nw/2, media_rev[1], col4_x, feedback[1] + feedback[3]/2, GREEN, fl["news_to_students"])
+    arrow_flow(o, col3_x + nw, media_rev[1] + media_rev[3]/2, col4_x, feedback[1] + feedback[3]/2, GREEN, fl["news_to_students"])
     # UAP → training
     arrow_flow(o, col1_x + nw, uap[1] + uap[3]/2, col2_x, cert[1] + cert[3]/2, C_UAP, fl["uap_to_training"])
     # Training → contract
@@ -405,16 +416,19 @@ def money_engine(lang):
 
     # Feedback loop (big arrow from col4 back to col1)
     fx = col4_x + nw + 20
-    o.append("<path d='M%.1f,%.1f V%.1f H%.1f V%.1f' fill='none' stroke='%s' stroke-width='2.5' "
+    o.append("<path d='M%.1f,%.1f V%.1f H%.1f V%.1f h12' fill='none' stroke='%s' stroke-width='2.5' "
              "stroke-dasharray='8 6' marker-end='url(#fed)' opacity='0.6'>"
              "<animate attributeName='stroke-dashoffset' from='28' to='0' dur='3s' repeatCount='indefinite'/>"
-             "</path>" % (fx, feedback[1] + feedback[3]/2, 80, col1_x + nw/2, school[1] + 6, GREEN))
+             "</path>" % (fx, feedback[1] + feedback[3]/2, 80, col1_x - 12, school[1] + 10, GREEN))
     o.append("<defs><marker id='fed' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' "
              "orient='auto'><path d='M0,0 L10,5 L0,10z' fill='%s'/></marker></defs>" % GREEN)
 
+    if max(b[1]+b[3] for b in (media, gms, nft, forecast_ev)) > H-60:
+        raise ValueError("Money engine nodes reached the footer")
+
     # Footer
-    o.append(text(24, H - 28, "● live · ◐ dev · 🎯 target · ○ concept · STATED = owner, NOT VERIFIED. All figures potential." if en else
-              "● работает · ◐ разраб. · 🎯 цель · ○ концепция · ЗАЯВЛЕНО = владелец, НЕ ПРОВЕРЕНО. Все цифры потенциальные.",
+    o.append(text(24, H - 28, "● live · ◐ dev · ◎ target · ○ concept · STATED = owner, NOT VERIFIED. All figures potential." if en else
+              "● работает · ◐ разраб. · ◎ цель · ○ концепция · ЗАЯВЛЕНО = владелец, НЕ ПРОВЕРЕНО. Все цифры потенциальные.",
               FS_MIN, MUTED, "start", 400, 0, W - 48))
     o.append(text(W - 24, H - 6, "design: art-direction · UX/UI · motion agents", FS_MIN, MUTED, "end", 400, 0, 360))
     o.append("</svg>\n")

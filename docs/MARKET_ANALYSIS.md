@@ -113,7 +113,7 @@ Depth follows two criteria: how close a market is to something ASRP states it al
 | PUBLIC BUT OLD | 16 |
 | NOT DISCLOSED | 7 |
 | **Total figures** | **2801** |
-| Key players | 420 |
+| Player records | 420 |
 | Gaps and unconfirmed claims | 393 |
 | Opposing views (optimistic / mixed / sceptical: 64 / 30 / 81) | 175 |
 | Derived rows (script) | 129 |

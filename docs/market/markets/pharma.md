@@ -102,12 +102,12 @@ Danaher's own filing assumes 2026 bioprocessing sales growth like 2025, with con
 
 ## Key players
 
-*Each entry: player · country · role · [status](../MARKET_METHODOLOGY.md#3-status-vocabulary); then one sourced fact.*
+*This review includes organisations beyond [ASRP’s outreach list](../../TARGET_MARKETS.md). [Status](../MARKET_METHODOLOGY.md#3-status-vocabulary) applies to each record. Roles reflect the period covered by the source.*
 
-- **Lonza** · CH · incumbent · **VERIFIED**<br>Large CDMO; FY2025 continuing CDMO sales CHF 6.5 bn. ([source: sgx.com](https://links.sgx.com/1.0.0/corporate-announcements/JX40DSPFWE3XG83V/873318_20260128_News%20Release_Lonza%20Full-Year%20Results%202025_FINAL_SGX.pdf))
-- **US FDA CDER** · US · regulator · **VERIFIED**<br>Approved 46 novel drugs in 2025. ([source: fda.gov](https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025))
-- **Sartorius AG (Bioprocess Solutions)** · DE · incumbent · **VERIFIED**<br>Bioprocess Solutions is more than three quarters of group sales; consumables such as filters and single-use bags are a large majority of the division. ([source: investegate.co.uk](https://www.investegate.co.uk/announcement/eqs/sartorius-ag-pref-shs--0nir/eqs-news-sartorius-achieves-considerable-pro-/9403231))
-- **Danaher Corporation (Biotechnology segment, Cytiva / Pall)** · US · incumbent · **VERIFIED**<br>Biotechnology segment is the bioprocessing arm; 10-K expects continued consumables growth driven by monoclonal antibody demand in 2026. ([source: sec.gov](https://www.sec.gov/Archives/edgar/data/313616/000031361626000062/dhr-20251231.htm))
+- **Lonza** · CH · incumbent · **VERIFIED** · R3-P22<br>Large CDMO; FY2025 continuing CDMO sales CHF 6.5 bn. ([source: sgx.com](https://links.sgx.com/1.0.0/corporate-announcements/JX40DSPFWE3XG83V/873318_20260128_News%20Release_Lonza%20Full-Year%20Results%202025_FINAL_SGX.pdf))
+- **US FDA CDER** · US · regulator · **VERIFIED** · R3-P23<br>Approved 46 novel drugs in 2025. ([source: fda.gov](https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025))
+- **Sartorius AG (Bioprocess Solutions)** · DE · incumbent · **VERIFIED** · R13-P05<br>Bioprocess Solutions is more than three quarters of group sales; consumables such as filters and single-use bags are a large majority of the division. ([source: investegate.co.uk](https://www.investegate.co.uk/announcement/eqs/sartorius-ag-pref-shs--0nir/eqs-news-sartorius-achieves-considerable-pro-/9403231))
+- **Danaher Corporation (Biotechnology segment, Cytiva / Pall)** · US · incumbent · **VERIFIED** · R13-P06<br>Biotechnology segment is the bioprocessing arm; 10-K expects continued consumables growth driven by monoclonal antibody demand in 2026. ([source: sec.gov](https://www.sec.gov/Archives/edgar/data/313616/000031361626000062/dhr-20251231.htm))
 
 ## Derived by script
 

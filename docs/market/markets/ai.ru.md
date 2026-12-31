@@ -125,13 +125,15 @@ Stanford HAI утверждает, что внедрение распростр�
 
 ## Ключевые игроки
 
-*В каждой записи: игрок · страна · роль · [статус](../MARKET_METHODOLOGY.ru.md#3-словарь-статусов); ниже — один факт с источником.*
+*В обзоре представлены и организации за пределами [перечня целей ASRP](../../TARGET_MARKETS.ru.md). [Статус](../MARKET_METHODOLOGY.ru.md#3-словарь-статусов) относится к отдельной записи. Роль указана на дату источника.*
 
-- **Anthropic** · US · платформа · **VERIFIED**<br>Публикует прайс-листы API за миллион токенов; цена топовой модели снизилась между поколениями Opus 4.1 и Opus 5.5. ([источник: claude.com](https://platform.claude.com/docs/en/about-claude/pricing))
-- **Anthropic** · US · претендент (назван в TARGET_MARKETS) · **VERIFIED**<br>Разработчик ИИ, он же создатель ассистента, использованного в этом анализе; Series F 2025-09-02. См. R20-1395. ([источник: anthropic.com](https://www.anthropic.com/news/anthropic-raises-series-f-at-usd183b-post-money-valuation))
-- **European Innovation Council (EIC Accelerator)** · EU · источник финансирования · **VERIFIED**<br>Грант до EUR 2.5M плюс инвестиции в капитал (equity) для МСП, учреждённых в государствах-членах ЕС или ассоциированных странах; заявители из неассоциированных стран должны намереваться создать МСП в стране, отвечающей требованиям. ([источник: europa.eu](https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en))
-- **SBIR/STTR (America's Seed Fund), 11 US agencies** · US · источник финансирования · **VERIFIED**<br>Гранты без размывания доли (non-dilutive) - только для малых предприятий, расположенных в США и принадлежащих американским владельцам. ([источник: sbir.gov](https://www.sbir.gov/apply))
-- **NSF America's Seed Fund** · US · источник финансирования · **VERIFIED**<br>Ежегодно финансирует около 400 компаний в пределах объявленной суммы посевного финансирования, не беря доли в капитале. ([источник: nsf.gov](https://seedfund.nsf.gov/))
+*По статусам: VERIFIED 5.*
+
+- **Anthropic** · US · платформа · **VERIFIED** · R14-P20<br>Публикует прайс-листы API за миллион токенов; цена топовой модели снизилась между поколениями Opus 4.1 и Opus 5.5. ([источник: claude.com](https://platform.claude.com/docs/en/about-claude/pricing))
+  - US · претендент (назван в TARGET_MARKETS) · **VERIFIED** · R20-P36<br>Разработчик ИИ, он же создатель ассистента, использованного в этом анализе; Series F 2025-09-02. См. R20-1395. ([источник: anthropic.com](https://www.anthropic.com/news/anthropic-raises-series-f-at-usd183b-post-money-valuation))
+- **European Innovation Council (EIC Accelerator)** · EU · источник финансирования · **VERIFIED** · R22-P05<br>Грант до EUR 2.5M плюс инвестиции в капитал (equity) для МСП, учреждённых в государствах-членах ЕС или ассоциированных странах; заявители из неассоциированных стран должны намереваться создать МСП в стране, отвечающей требованиям. ([источник: europa.eu](https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en))
+- **SBIR/STTR (America's Seed Fund), 11 US agencies** · US · источник финансирования · **VERIFIED** · R22-P07<br>Гранты без размывания доли (non-dilutive) - только для малых предприятий, расположенных в США и принадлежащих американским владельцам. ([источник: sbir.gov](https://www.sbir.gov/apply))
+- **NSF America's Seed Fund** · US · источник финансирования · **VERIFIED** · R22-P08<br>Ежегодно финансирует около 400 компаний в пределах объявленной суммы посевного финансирования, не беря доли в капитале. ([источник: nsf.gov](https://seedfund.nsf.gov/))
 
 ## Противоположные точки зрения — позиции из источников, не мнение этого анализа
 

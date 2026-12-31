@@ -109,16 +109,16 @@ Positions on record come from industry reports and company filings. Arts Economi
 
 ## Key players
 
-*Each entry: player · country · role · [status](../MARKET_METHODOLOGY.md#3-status-vocabulary); then one sourced fact.*
+*This review includes organisations beyond [ASRP’s outreach list](../../TARGET_MARKETS.md). [Status](../MARKET_METHODOLOGY.md#3-status-vocabulary) applies to each record. Roles reflect the period covered by the source.*
 
-- **Art Basel / UBS (Arts Economics)** · CH · funder · **VERIFIED**<br>Publish the annual Art Market Report; 10th edition (2026) authored by Dr. Clare McAndrew. ([source: artbasel.com](https://theartmarket.artbasel.com/download/The-Art-Basel-and-UBS-Art-Market-Report-2026-by-Arts-Economics.pdf))
-- **Christie's** · UK/US · incumbent · **VERIFIED**<br>Reported 2025 total sales $6.2 billion (Arts Economics). ([source: artbasel.com](https://theartmarket.artbasel.com/download/The-Art-Basel-and-UBS-Art-Market-Report-2026-by-Arts-Economics.pdf))
-- **Sotheby's** · US/UK · incumbent · **VERIFIED**<br>Reported 2025 sales $7.1 billion across all categories (Arts Economics). ([source: artbasel.com](https://theartmarket.artbasel.com/download/The-Art-Basel-and-UBS-Art-Market-Report-2026-by-Arts-Economics.pdf))
-- **Artprice, Artnet, Artsy, Art Loss Register, Verisart, Artory** · - · incumbent · **UNKNOWN**<br>Not verified: artprice.com returned a bot-check page; no source opened for the others.
-- **Hiscox** · UK/Bermuda · funder (named in TARGET_MARKETS) · **VERIFIED**<br>Insurer publishing the Online Art Trade Report; latest edition found is 2023 (2022 data). ([source: hiscoxgroup.com](https://www.hiscoxgroup.com/node/48856))
-- **Artnet AG** · DE · challenger (named in TARGET_MARKETS) · **VERIFIED**<br>Listed online art-data, media and marketplace company. See R20-1383. ([source: artnet.com](https://www.artnet.com/investor-relations/annual-reports/250805_artnet_AnnualReport2024_EN.pdf))
-- **Art Basel & UBS / Arts Economics** · CH · funder · **VERIFIED**<br>Publishes the annual art-market report. ([source: artbasel.com](https://www.artbasel.com/news/the-art-basel-and-ubs-global-art-market-report-2026))
-- **Auction Technology Group plc** · GB · challenger (named in TARGET_MARKETS) · **VERIFIED**<br>Online art/antiques auction marketplaces; FY2025 loss before tax after goodwill impairment; outcome loss_making. See R27-096. ([source: fca.org.uk](https://data.fca.org.uk/artefacts/NSM/DirectUpload/NI-000135492/reports/213800U8Q9K2XI3WRE39-2025-09-30-T01.html))
+- **Art Basel / UBS (Arts Economics)** · CH · funder · **VERIFIED** · R8-P17<br>Publish the annual Art Market Report; 10th edition (2026) authored by Dr. Clare McAndrew. ([source: artbasel.com](https://theartmarket.artbasel.com/download/The-Art-Basel-and-UBS-Art-Market-Report-2026-by-Arts-Economics.pdf))
+- **Christie's** · UK/US · incumbent · **VERIFIED** · R8-P18<br>Reported 2025 total sales $6.2 billion (Arts Economics). ([source: artbasel.com](https://theartmarket.artbasel.com/download/The-Art-Basel-and-UBS-Art-Market-Report-2026-by-Arts-Economics.pdf))
+- **Sotheby's** · US/UK · incumbent · **VERIFIED** · R8-P19<br>Reported 2025 sales $7.1 billion across all categories (Arts Economics). ([source: artbasel.com](https://theartmarket.artbasel.com/download/The-Art-Basel-and-UBS-Art-Market-Report-2026-by-Arts-Economics.pdf))
+- **Artprice, Artnet, Artsy, Art Loss Register, Verisart, Artory** · - · incumbent · **UNKNOWN** · R8-P20<br>Not verified: artprice.com returned a bot-check page; no source opened for the others.
+- **Hiscox** · UK/Bermuda · funder (named in TARGET_MARKETS) · **VERIFIED** · R15-P05<br>Insurer publishing the Online Art Trade Report; latest edition found is 2023 (2022 data). ([source: hiscoxgroup.com](https://www.hiscoxgroup.com/node/48856))
+- **Artnet AG** · DE · challenger (named in TARGET_MARKETS) · **VERIFIED** · R20-P37<br>Listed online art-data, media and marketplace company. See R20-1383. ([source: artnet.com](https://www.artnet.com/investor-relations/annual-reports/250805_artnet_AnnualReport2024_EN.pdf))
+- **Art Basel & UBS / Arts Economics** · CH · funder · **VERIFIED** · R18-P16<br>Publishes the annual art-market report. ([source: artbasel.com](https://www.artbasel.com/news/the-art-basel-and-ubs-global-art-market-report-2026))
+- **Auction Technology Group plc** · GB · challenger (named in TARGET_MARKETS) · **VERIFIED** · R27-P07<br>Online art/antiques auction marketplaces; FY2025 loss before tax after goodwill impairment; outcome loss_making. See R27-096. ([source: fca.org.uk](https://data.fca.org.uk/artefacts/NSM/DirectUpload/NI-000135492/reports/213800U8Q9K2XI3WRE39-2025-09-30-T01.html))
 
 ## Derived by script
 

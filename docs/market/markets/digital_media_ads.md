@@ -141,28 +141,28 @@ Views are mostly favourable on platforms and mixed on Russia. YouTube's statemen
 
 ## Key players
 
-*Each entry: player · country · role · [status](../MARKET_METHODOLOGY.md#3-status-vocabulary); then one sourced fact.*
+*This review includes organisations beyond [ASRP’s outreach list](../../TARGET_MARKETS.md). [Status](../MARKET_METHODOLOGY.md#3-status-vocabulary) applies to each record. Roles reflect the period covered by the source.*
 
 *By status: VERIFIED 14. The rest is folded below: tap to open.*
 
-- **Alphabet / YouTube** · US · platform · **VERIFIED**<br>YouTube ads revenue $40.4bn FY2025; YPP pays 55% of net long-form ad revenue and 45% in Shorts pool. ([source: google.com](https://support.google.com/youtube/answer/72902?hl=en))
-- **Meta Platforms** · US · incumbent · **VERIFIED**<br>Advertising revenue $196.2bn FY2025. ([source: sec.gov](https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm))
-- **Amazon Associates** · US · platform · **VERIFIED**<br>Fixed commission table: Physical Books 4.50%, All Other 4.00%. ([source: amazon.com](https://affiliate-program.amazon.com/help/node/topic/GRXPHT8U84RAYDXZ))
-- **WPP Media / Dentsu / IAB (forecasters)** · UK/JP/US · funder · **VERIFIED**<br>Independent global ad forecasts: Dentsu ~$1.09tn 2026, WPP Media $1.3tn 2026 (different scope). ([source: amazonaws.com](https://s3.amazonaws.com/media.mediapost.com/uploads/Dentsu_Global_Ad_Spend_Forecasts_Dec_2026.pdf))
-- **АКАР** · RU · funder · **VERIFIED**<br>Russian communication agencies association; publishes the standard market-volume estimates. ([source: akarussia.ru](https://akarussia.ru/volumes/obem-rynka-marketingovyh-kommunikacij-v-2025-godu/))
+- **Alphabet / YouTube** · US · platform · **VERIFIED** · R7-P19<br>YouTube ads revenue $40.4bn FY2025; YPP pays 55% of net long-form ad revenue and 45% in Shorts pool. ([source: google.com](https://support.google.com/youtube/answer/72902?hl=en))
+- **Meta Platforms** · US · incumbent · **VERIFIED** · R7-P20<br>Advertising revenue $196.2bn FY2025. ([source: sec.gov](https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm))
+- **Amazon Associates** · US · platform · **VERIFIED** · R7-P21<br>Fixed commission table: Physical Books 4.50%, All Other 4.00%. ([source: amazon.com](https://affiliate-program.amazon.com/help/node/topic/GRXPHT8U84RAYDXZ))
+- **WPP Media / Dentsu / IAB (forecasters)** · UK/JP/US · funder · **VERIFIED** · R7-P22<br>Independent global ad forecasts: Dentsu ~$1.09tn 2026, WPP Media $1.3tn 2026 (different scope). ([source: amazonaws.com](https://s3.amazonaws.com/media.mediapost.com/uploads/Dentsu_Global_Ad_Spend_Forecasts_Dec_2026.pdf))
+- **АКАР** · RU · funder · **VERIFIED** · R14-P13<br>Russian communication agencies association; publishes the standard market-volume estimates. ([source: akarussia.ru](https://akarussia.ru/volumes/obem-rynka-marketingovyh-kommunikacij-v-2025-godu/))
 
 <details>
 <summary><b>Remaining 9 key players</b> — player, country, role, fact</summary>
 
-- **YouTube** · US · platform · **VERIFIED**<br>Claims over $100 billion paid out in 2022-2025. ([source: youtube.com](https://www.youtube.com/howyoutubeworks/youtubes-impact/))
-- **Telegram** · AE · platform · **VERIFIED**<br>Channel owners receive 100% of Stars from paid reactions (API documentation). ([source: telegram.org](https://core.telegram.org/api/stars))
-- **Alphabet Inc.** · US · incumbent (named in TARGET_MARKETS) · **VERIFIED**<br>Listed owner of YouTube; annual accounts in SEC XBRL. Latest revenue row in R20 figures: R20-675. ([source: sec.gov](https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json))
-- **Meta Platforms (Facebook, Instagram ads)** · US · platform · **VERIFIED**<br>Largest paid-social gate: crypto trading ads need written permission; supplement and weight-loss ads are 18+ only. ([source: meta.com](https://transparency.meta.com/policies/ad-standards/restricted-goods-services/health-wellness))
-- **Google Ads (Search, Display, YouTube)** · US · platform · **VERIFIED**<br>Prohibits miracle-cure claims and unapproved supplements; speculative medical treatment not allowed. ([source: google.com](https://support.google.com/adspolicy/answer/15595718))
-- **TikTok for Business (ads)** · US · platform · **VERIFIED**<br>Medical devices and supplements allowed only with market-specific approvals; Kazakhstan needs Ministry of Health committee proof. ([source: tiktok.com](https://ads.tiktok.com/help/article/tiktok-ads-policy-healthcare-pharmaceuticals?lang=en))
-- **Yandex Direct** · US · platform · **VERIFIED**<br>Rejects non-medical products with therapeutic-effect descriptions and guaranteed-income promotions. ([source: yandex.ru](https://yandex.ru/support/direct/en/moderation/restricted-categories))
-- **Pinterest ads** · US · platform · **VERIFIED**<br>Prohibits unrealistic or 'magical properties' claims and weight-loss supplements. ([source: pinterest.com](https://policy.pinterest.com/en/advertising-guidelines))
-- **LinkedIn ads** · US · platform · **VERIFIED**<br>Prohibits dream-interpretation ads (non-amusement) and unrealistic health claims. ([source: linkedin.com](https://www.linkedin.com/legal/ads-policy))
+- **YouTube** · US · platform · **VERIFIED** · R14-P14<br>Claims over $100 billion paid out in 2022-2025. ([source: youtube.com](https://www.youtube.com/howyoutubeworks/youtubes-impact/))
+- **Telegram** · AE · platform · **VERIFIED** · R14-P15<br>Channel owners receive 100% of Stars from paid reactions (API documentation). ([source: telegram.org](https://core.telegram.org/api/stars))
+- **Alphabet Inc.** · US · incumbent (named in TARGET_MARKETS) · **VERIFIED** · R20-P28<br>Listed owner of YouTube; annual accounts in SEC XBRL. Latest revenue row in R20 figures: R20-675. ([source: sec.gov](https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json))
+- **Meta Platforms (Facebook, Instagram ads)** · US · platform · **VERIFIED** · R25-P01<br>Largest paid-social gate: crypto trading ads need written permission; supplement and weight-loss ads are 18+ only. ([source: meta.com](https://transparency.meta.com/policies/ad-standards/restricted-goods-services/health-wellness))
+- **Google Ads (Search, Display, YouTube)** · US · platform · **VERIFIED** · R25-P02<br>Prohibits miracle-cure claims and unapproved supplements; speculative medical treatment not allowed. ([source: google.com](https://support.google.com/adspolicy/answer/15595718))
+- **TikTok for Business (ads)** · US · platform · **VERIFIED** · R25-P03<br>Medical devices and supplements allowed only with market-specific approvals; Kazakhstan needs Ministry of Health committee proof. ([source: tiktok.com](https://ads.tiktok.com/help/article/tiktok-ads-policy-healthcare-pharmaceuticals?lang=en))
+- **Yandex Direct** · US · platform · **VERIFIED** · R25-P06<br>Rejects non-medical products with therapeutic-effect descriptions and guaranteed-income promotions. ([source: yandex.ru](https://yandex.ru/support/direct/en/moderation/restricted-categories))
+- **Pinterest ads** · US · platform · **VERIFIED** · R25-P07<br>Prohibits unrealistic or 'magical properties' claims and weight-loss supplements. ([source: pinterest.com](https://policy.pinterest.com/en/advertising-guidelines))
+- **LinkedIn ads** · US · platform · **VERIFIED** · R25-P08<br>Prohibits dream-interpretation ads (non-amusement) and unrealistic health claims. ([source: linkedin.com](https://www.linkedin.com/legal/ads-policy))
 
 </details>
 

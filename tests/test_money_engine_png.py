@@ -48,5 +48,29 @@ class PngWithoutRenderer(unittest.TestCase):
             self.run_in(commit_only_svg, lambda lang, phone: "<svg/>")
 
 
+class MoneyDiagramLayout(unittest.TestCase):
+    def test_separate_baselines_and_matching_png_canvas(self):
+        import struct
+        from xml.etree import ElementTree as ET
+
+        for stem in ("money-engine", "money-engine-full"):
+            for lang in ("ru", "en"):
+                path = me.INFO / f"{stem}.{lang}.svg"
+                root = ET.parse(path).getroot()
+                width, height = map(int, root.attrib["viewBox"].split()[2:])
+                png = path.with_suffix(".png").read_bytes()
+                pw, ph = struct.unpack(">II", png[16:24])
+                self.assertLessEqual(abs(pw * height - ph * width), width, path)
+                columns = {}
+                for label in root.findall(".//{*}text"):
+                    x, y = (float(label.get(k)) for k in ("x", "y"))
+                    self.assertTrue(0 < x < width and 0 < y < height, (path, label.text))
+                    column = columns.setdefault((x, label.get("text-anchor")), [])
+                    for prev in column:
+                        self.assertGreaterEqual(abs(y - prev), 16, (path, label.text))
+                    column.append(y)
+                self.assertGreater(len(root.findall(".//{*}text")), 60)
+
+
 if __name__ == "__main__":
     unittest.main()
