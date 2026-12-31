@@ -58,6 +58,8 @@ Every step is planned.
 
 Licences for protocols, certification through the school and listings on the exchange (planned). Prices and shares are not set.
 
+**A hypothetical licence.** Suppose a dance studio wants to include in its classes an author's sequence of movements for the fingers of both hands, and by then we have established which changes in brain activity are reproducibly linked to it. Today there is neither such a result nor such a buyer. The author grants the studio a licence for their protocol and for the recording of its performance. Nobody thereby gains exclusive rights to the exercises from the 2023 paper or to traditional gestures: the author's contribution has to be separated from the elements of a shared tradition. Whether to open the performers' own signal recordings to researchers is a separate decision: permission to teach a movement gives no access to personal data. The subject of the contract is clear already at the level of teaching materials; whether information about a performer's state has a value of its own remains to be found out.
+
 ## What it takes and gives
 
 <img align="left" width="64" src="assets/sections/in-in-gms.svg" alt=""> **Takes:**<br>trained and accredited people from the [school](SCHOOL.md#what-a-graduate-becomes) (accreditation is running; a dance programme is planned).<br clear="left">
