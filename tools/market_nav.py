@@ -194,15 +194,24 @@ def assemble(path, header, body, footer):
     return header + "\n\n" + body.strip("\n") + "\n\n" + footer + "\n"
 
 
+def page_title(text):
+    """The H1 of a page: the one in its header region, else the first H1 of the body. Lines inside code fences are not
+    headings: a shell comment `# ...` in a code block of the body must never become the title."""
+    head = re.search(r"%s(.*?)%s" % (re.escape(START), re.escape(END)), text, re.S)
+    for part in ([head.group(1)] if head else []) + [strip_nav(text)]:
+        h1 = [t for lv, t, _ in headings(part) if lv == 1]
+        if h1:
+            return h1[0]
+    return None
+
+
 def refresh_file(root, path, header_fn):
     """Refresh the nav regions of a hand-written page; `header_fn(h2s, title)` returns (header, footer).
     The body is left as it is. A file without markers gets them: its old header (everything up to the first `</div>`,
     that is the language switch, breadcrumbs and title block) is replaced by the header region and the footer is appended."""
     p = os.path.join(root, path)
     text = open(p, encoding="utf-8").read()
-    body = strip_nav(text)
-    m = re.search(r"(?m)^# (.+)$", body) or re.search(r"(?m)^# (.+)$", text)
-    title = m.group(1).strip() if m else os.path.basename(path)
+    title = page_title(text) or os.path.basename(path)
     h2s = h2_list(text)
     header, footer = header_fn(h2s, title)
     hpat = re.compile(r"(?m)^[^\n]*%s.*?%s" % (re.escape(START), re.escape(END)), re.S)

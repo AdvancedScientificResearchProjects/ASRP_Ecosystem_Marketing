@@ -8,9 +8,9 @@ For questions of cooperation write to `info@asrp.tech`.
 
 **Support the research:** [give once](https://asrp.tech/en/donate/asrp) · [choose a tier of support](https://asrp.tech/en/patrons) · [what a patron receives](#a-patron-support-the-research)
 
-<picture><source media="(max-width: 600px)" srcset="../assets/sections/open-partners-mobile.en.svg"><img src="../assets/sections/open-partners.en.svg" width="100%" alt="A river between two shores: ASRP&#x27;s observatory on one, a city on the other. A bridge is being built from both sides; a gap remains in the middle with a star above it, and two people reach for it."></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/sections/header-partners-mobile.en.svg"><img src="../assets/sections/header-partners.en.svg" width="100%" alt="Two open hands hold a scientific model: orbits around the sign of a brain. One hand stands for taking part in the work itself, the other for funding it. These are the two forms of taking part the section is about: laboratories check our work, patrons support the research."></picture>
 
-*A river between two shores: ASRP's observatory on one, a city on the other. A bridge is being built from both sides; a gap remains in the middle with a star above it, and two people reach for it.*
+*Two open hands hold a scientific model: orbits around the sign of a brain. One hand stands for taking part in the work itself, the other for funding it. These are the two forms of taking part the section is about: laboratories check our work, patrons support the research.*
 
 **On this page:** [Partnerships and contacts](#partnerships-and-contacts) · [How a conversation begins](#how-a-conversation-begins) · [A patron: support the research](#a-patron-support-the-research) · [Seven sources of money](#seven-sources-of-money) · [Funding and bringing technologies into use](#funding-and-bringing-technologies-into-use) · [Where next](#where-next)
 

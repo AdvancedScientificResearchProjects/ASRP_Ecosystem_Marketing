@@ -145,6 +145,27 @@ class HeaderFooterTest(unittest.TestCase):
             self.assertEqual(text.count(nav.FSTART), 1)
             self.assertIn("- [Section](#section)", text)
 
+    def test_refresh_keeps_the_title_when_the_body_has_a_code_comment(self):
+        """A `# comment` in a code block is not a heading: it once replaced the title of the methodology page."""
+        with tempfile.TemporaryDirectory() as base:
+            body = "\nBody.\n\n## Reproduce\n\n```\n# validate the registers\npython3 tools/market_data.py\n```\n"
+            write(base, "docs/market/P.md", "**English | [Русский](P.ru.md)**\n\n[← x](y)\n\n<div align=\"center\">\n\n# Real title\n\n</div>\n" + body)
+            fn = lambda h2s, title: (nav.nav_header("docs/market/P.md", title, "Purpose.", h2s, crumb_name="P"), nav.nav_footer("docs/market/P.md"))
+            for _ in range(3):          # the fault showed on the second run, when the title sits inside the header region
+                nav.refresh_file(base, "docs/market/P.md", fn)
+            text = open(os.path.join(base, "docs/market/P.md"), encoding="utf-8").read()
+            self.assertEqual([t for lv, t, _ in nav.headings(text) if lv == 1], ["Real title"])
+            self.assertEqual(nav.page_title(text), "Real title")
+
+    def test_market_pages_have_a_real_title(self):
+        """No page of the market folder is titled by a line of code."""
+        import glob
+        for f in sorted(glob.glob(os.path.join(ROOT, "docs/market/**/*.md"), recursive=True)):
+            text = open(f, encoding="utf-8").read()
+            h1 = [t for lv, t, _ in nav.headings(text) if lv == 1]
+            self.assertEqual(len(h1), 1, f)
+            self.assertNotRegex(h1[0], r"^[a-z]", f)
+
 
 if __name__ == "__main__":
     unittest.main()
