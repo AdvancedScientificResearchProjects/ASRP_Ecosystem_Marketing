@@ -565,8 +565,8 @@ def claims_page(lang, reg, figs, players, gaps, derived, tm):
                  "A check result compares a claim with register rows; it does not rate the project.") + "*"]
     for kind, head, lead in (
             ("CLAIM CHECK", "Проверка заявлений" if ru else "Claim checks",
-             "Каждая запись сопоставляет заявление репозитория с цифрой из источника. Расхождения показаны, существующие документы не переписаны." if ru else
-             "Each entry sets a repository claim against a sourced figure. Discrepancies are shown; the existing documents are not rewritten."),
+             "Каждая запись сопоставляет заявление репозитория с цифрой из источника. Расхождения показаны, существующие документы не переписаны. Записи описывают страницы репозитория на дату анализа, 8 декабря 2026 года; с тех пор часть страниц исправлена. Например, цифра арт-рынка из записи D44 на странице продуктов заменена оценкой Art Basel и UBS, 59,6 млрд долларов за 2025 год." if ru else
+             "Each entry sets a repository claim against a sourced figure. Discrepancies are shown; the existing documents are not rewritten. The entries describe the repository pages as of the date of the analysis, 8 December 2026; some pages have been corrected since. For example, the art-market figure of entry D44 on the products page has been replaced by the Art Basel and UBS estimate, USD 59.6 billion for 2025."),
             ("SCENARIO", "Сценарии (не факты)" if ru else "Scenarios (not facts)",
              "В каждой записи есть хотя бы одно допущение (`A…`) или модельная вводная репозитория (`C…`). Результат — иллюстрация масштаба, не прогноз." if ru else
              "Every entry uses at least one assumption (`A…`) or repository model input (`C…`). The result illustrates scale; it is not a forecast.")):

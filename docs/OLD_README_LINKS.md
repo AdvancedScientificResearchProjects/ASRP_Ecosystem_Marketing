@@ -21,7 +21,7 @@
 
 ## Main page of December 2026
 
-The page as it was: [archived version](../archive/README_2026-12-30_pre-hub.md).
+The page as it was: [archived version](../archive/README_2026-12-30_pre-hub.md). The copy keeps the text; its pictures do not open there, because the copy lies in another folder, so look for them on the current pages in the table below.
 
 | Old section | Where it is now |
 |---|---|
@@ -72,7 +72,7 @@ The page as it was: [archived version](../archive/README_2026-12-30_pre-hub.md).
 
 ## Main page of November 2026 (both languages on one page)
 
-The page as it was: [archived version](../archive/README_2026-11-17_pre-marketing-update.md).
+The page as it was: [archived version](../archive/README_2026-11-17_pre-marketing-update.md). The copy keeps the text; its pictures do not open there, because the copy lies in another folder, so look for them on the current pages in the table below.
 
 | Old section | Where it is now |
 |---|---|

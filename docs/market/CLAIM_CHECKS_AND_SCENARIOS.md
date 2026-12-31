@@ -67,7 +67,7 @@ Repository claims by status in the repository and by check result. judgement: no
 
 ## Claim checks
 
-Each entry sets a repository claim against a sourced figure. Discrepancies are shown; the existing documents are not rewritten.
+Each entry sets a repository claim against a sourced figure. Discrepancies are shown; the existing documents are not rewritten. The entries describe the repository pages as of the date of the analysis, 8 December 2026; some pages have been corrected since. For example, the art-market figure of entry D44 on the products page has been replaced by the Art Basel and UBS estimate, USD 59.6 billion for 2025.
 
 *Each entry: row id · market · result; then what is measured; then the formula; then the input values; then the note.*
 

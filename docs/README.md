@@ -232,7 +232,7 @@ Every page of this repository, in the same sections and the same order as on the
 
 - **[ASRP ecosystem (sibling repositories)](WHERE_THINGS_ARE.md)**: what lives in which public ASRP repository: Research Hub, Patents Hub, shared memory, press, media, school texts, courses, 5 study repositories
 - **For AI readers**: [llms.txt](../llms.txt) · [metadata.yaml](../metadata.yaml) · [data/ecosystem.jsonld](data/ecosystem.jsonld) · [data/money_wheel.json](data/money_wheel.json) · [data/product_lines.json](data/product_lines.json): short map for language models, the ecosystem source (wins over prose), schema.org JSON-LD, the money wheel and the eight contours as data
-- **Archived main pages**: [2026-11-17](../archive/README_2026-11-17_pre-marketing-update.md) · [2026-12-30, the long version](../archive/README_2026-12-30_pre-hub.md): earlier versions, kept for the record
+- **Archived main pages**: [2026-11-17](../archive/README_2026-11-17_pre-marketing-update.md) · [2026-12-30, the long version](../archive/README_2026-12-30_pre-hub.md): earlier versions, kept for the record; the copy of 30 December keeps the text, its pictures do not open there
 - **[Changelog](../CHANGELOG.md)**: what changed and when
 
 ## Visual assets
