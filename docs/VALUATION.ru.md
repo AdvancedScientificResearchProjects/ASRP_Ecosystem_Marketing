@@ -7,9 +7,9 @@
 <!-- section-nav:start -->
 <!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-valuation-mobile.ru.svg"><img src="assets/sections/open-valuation.ru.svg" width="100%" alt="Белый макет города на столе, рядом линейка и карандаш. По нему примеряют и считают, но это ещё не сам город."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-valuation-mobile.ru.svg"><img src="assets/sections/header-valuation.ru.svg" width="100%" alt="Первая ступень показывает исходную оценку. Пунктиром обозначены сценарии, в том числе оформление прав на AION и первый платный пилот."></picture>
 
-*Белый макет города на столе, рядом линейка и карандаш. По нему примеряют и считают, но это ещё не сам город.*
+*Первая ступень показывает исходную оценку. Пунктиром обозначены сценарии, в том числе оформление прав на AION и первый платный пилот.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-valuation-mobile.ru.svg"><img src="assets/sections/facts-valuation.ru.svg" width="100%" alt="Главное. Модель: потенциал, не цена; 4 линзы: четыре разных вопроса; Данные: открыты в файлах; Источники: названы в конце"></picture>
 
@@ -18,6 +18,10 @@
 <!-- section-nav:end -->
 
 ## Главное — сколько может стоить экосистема
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-valuation-mobile.ru.svg"><img src="assets/sections/open-valuation.ru.svg" width="100%" alt="Белый макет города на столе, рядом линейка и карандаш. По нему примеряют и считают, но это ещё не сам город."></picture>
+
+*Белый макет города на столе, рядом линейка и карандаш. По нему примеряют и считают, но это ещё не сам город.*
 
 **Что это за страница.** Прозрачная оценка на основе признанных методик: сколько может стоить вся
 экосистема ASRP — по каждой подсистеме, с вычисленными значениями там, где есть живые модели оценки,

@@ -7,9 +7,9 @@
 <!-- section-nav:start -->
 <!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-recommendations-mobile.ru.svg"><img src="assets/sections/open-recommendations.ru.svg" width="100%" alt="Робот светит фонариком на ящики с архивами ASRP. Четыре полны, один ещё пуст: такие места ИИ-агенты и искали. ИИ-агент — это программа, которой поручена одна роль, например проверять файлы."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-recommendations-mobile.ru.svg"><img src="assets/sections/header-recommendations.ru.svg" width="100%" alt="Столбцы показывают, как распределены 14 рекомендаций. У шести высокий приоритет, у пяти средний и у трёх низкий."></picture>
 
-*Робот светит фонариком на ящики с архивами ASRP. Четыре полны, один ещё пуст: такие места ИИ-агенты и искали. ИИ-агент — это программа, которой поручена одна роль, например проверять файлы.*
+*Столбцы показывают, как распределены 14 рекомендаций. У шести высокий приоритет, у пяти средний и у трёх низкий.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-recommendations-mobile.ru.svg"><img src="assets/sections/facts-recommendations.ru.svg" width="100%" alt="Главное. 17 архивов: проверены 1 декабря; 14 советов: что исправить и зачем; 3 степени: от срочного к мелочам"></picture>
 
@@ -24,6 +24,10 @@
 🟡 средний (повышает стоимость), 🟢 низкий (гигиена).
 
 ## Ключевые находки
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-recommendations-mobile.ru.svg"><img src="assets/sections/open-recommendations.ru.svg" width="100%" alt="Робот светит фонариком на ящики с архивами ASRP. Четыре полны, один ещё пуст: такие места ИИ-агенты и искали. ИИ-агент — это программа, которой поручена одна роль, например проверять файлы."></picture>
+
+*Робот светит фонариком на ящики с архивами ASRP. Четыре полны, один ещё пуст: такие места ИИ-агенты и искали. ИИ-агент — это программа, которой поручена одна роль, например проверять файлы.*
 
 **1.** **ASRP_Time_Machine** · Приоритет: 🔴 высокий
 

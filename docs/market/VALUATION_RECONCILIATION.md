@@ -8,6 +8,10 @@
 
 </div>
 
+<picture><source media="(max-width: 600px)" srcset="../assets/sections/header-market-valuation-reconciliation-mobile.en.svg"><img src="../assets/sections/header-market-valuation-reconciliation.en.svg" width="100%" alt="The two tags represent the deal price and revenue for one company. The review identifies companies for which both figures are available."></picture>
+
+*The two tags represent the deal price and revenue for one company. The review identifies companies for which both figures are available.*
+
 This page sets the market-facing assumptions of the project's valuation against the evidence registers. It is for readers of the valuation who want to know what the registers support and what they cannot settle.
 
 **On this page**

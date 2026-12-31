@@ -4226,7 +4226,8 @@
      ],
      "sub": "Это модель, не цена",
      "desc": "Белый макет города на столе, рядом линейка и карандаш. По нему примеряют и считают, но это ещё не сам город.",
-     "reason": "Вы увидели, как считают потенциал. Дальше: на какой технике всё это держится."
+     "reason": "Вы увидели, как считают потенциал. Дальше: на какой технике всё это держится.",
+     "hdesc": "Первая ступень показывает исходную оценку. Пунктиром обозначены сценарии, в том числе оформление прав на AION и первый платный пилот."
     },
     "en": {
      "head": [
@@ -4235,7 +4236,8 @@
      ],
      "sub": "A model, not a price",
      "desc": "A white model of a town on a table, with a ruler and a pencil. It is for measuring and counting; it is not the town itself.",
-     "reason": "You have seen how the potential is counted. Next: the technology underneath."
+     "reason": "You have seen how the potential is counted. Next: the technology underneath.",
+     "hdesc": "The first step marks the baseline valuation. Dashed steps show scenarios including securing rights to AION and a first paid pilot."
     },
     "facts": [
      {
@@ -4294,7 +4296,8 @@
        "Sources"
       ]
      }
-    ]
+    ],
+    "header": "header-valuation"
    }
   },
   "tech": {
@@ -4890,7 +4893,8 @@
      ],
      "sub": "17 архивов, 14 советов",
      "desc": "Робот светит фонариком на ящики с архивами ASRP. Четыре полны, один ещё пуст: такие места ИИ-агенты и искали. ИИ-агент — это программа, которой поручена одна роль, например проверять файлы.",
-     "reason": "Вы увидели, что советуют агенты. Дальше: задание основателя, по которому нарисована схема денег."
+     "reason": "Вы увидели, что советуют агенты. Дальше: задание основателя, по которому нарисована схема денег.",
+     "hdesc": "Столбцы показывают, как распределены 14 рекомендаций. У шести высокий приоритет, у пяти средний и у трёх низкий."
     },
     "en": {
      "head": [
@@ -4899,7 +4903,8 @@
      ],
      "sub": "17 archives, 14 suggestions",
      "desc": "A robot shines a torch on boxes with ASRP's archives. Four are full and one is still empty: places like that are what the AI agents were looking for. An AI agent is a program given one role, such as checking files.",
-     "reason": "You have seen what the agents advise. Next: the founder's task from which the money scheme was drawn."
+     "reason": "You have seen what the agents advise. Next: the founder's task from which the money scheme was drawn.",
+     "hdesc": "The columns group 14 recommendations by priority. Six rank high, five medium and three low."
     },
     "facts": [
      {
@@ -4944,7 +4949,8 @@
        "🟢 low"
       ]
      }
-    ]
+    ],
+    "header": "header-recommendations"
    },
    "MONEY_ENGINE_TZ": {
     "icon": "~pencil",

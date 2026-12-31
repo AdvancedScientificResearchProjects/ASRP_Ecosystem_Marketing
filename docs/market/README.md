@@ -8,6 +8,10 @@
 
 </div>
 
+<picture><source media="(max-width: 600px)" srcset="../assets/sections/header-market-readme-mobile.en.svg"><img src="../assets/sections/header-market-readme.en.svg" width="100%" alt="Two fans represent 30 market reviews. The left groups 14 target sectors and the right groups 16 areas of the ASRP ecosystem."></picture>
+
+*Two fans represent 30 market reviews. The left groups 14 target sectors and the right groups 16 areas of the ASRP ecosystem.*
+
 This page lists what the market-analysis folder holds and in which order to open it. It only points to pages; it does not summarise them. It is for readers who opened the folder on GitHub and want a route.
 
 **On this page**

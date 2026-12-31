@@ -7,9 +7,9 @@
 <!-- section-nav:start -->
 <!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-valuation-mobile.en.svg"><img src="assets/sections/open-valuation.en.svg" width="100%" alt="A white model of a town on a table, with a ruler and a pencil. It is for measuring and counting; it is not the town itself."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-valuation-mobile.en.svg"><img src="assets/sections/header-valuation.en.svg" width="100%" alt="The first step marks the baseline valuation. Dashed steps show scenarios including securing rights to AION and a first paid pilot."></picture>
 
-*A white model of a town on a table, with a ruler and a pencil. It is for measuring and counting; it is not the town itself.*
+*The first step marks the baseline valuation. Dashed steps show scenarios including securing rights to AION and a first paid pilot.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-valuation-mobile.en.svg"><img src="assets/sections/facts-valuation.en.svg" width="100%" alt="In short. A model: potential, not a price; 4 lenses: four different questions; Data: open, in files; Sources: listed at the end"></picture>
 
@@ -18,6 +18,10 @@
 <!-- section-nav:end -->
 
 ## Headline — what the ecosystem may be worth
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-valuation-mobile.en.svg"><img src="assets/sections/open-valuation.en.svg" width="100%" alt="A white model of a town on a table, with a ruler and a pencil. It is for measuring and counting; it is not the town itself."></picture>
+
+*A white model of a town on a table, with a ruler and a pencil. It is for measuring and counting; it is not the town itself.*
 
 **What this page is.** A transparent, methodology-based estimate of what the whole ASRP ecosystem could be
 worth — every subsystem, computed where a live valuation model exists and ranged where only methods apply —

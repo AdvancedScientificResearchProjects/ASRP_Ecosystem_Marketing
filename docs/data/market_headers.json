@@ -180,6 +180,36 @@
    "header": "header-market-markets-tokens-nft-crypto",
    "ru": "Одна картина и шесть миниатюр иллюстрируют два формата выпуска NFT. В обзоре отдельно рассматриваются уникальные работы и серии.",
    "en": "A painting and six thumbnails illustrate two types of NFT issuance. The review considers individual works and series separately."
+  },
+  "docs/market/README": {
+   "header": "header-market-readme",
+   "ru": "Два веера представляют 30 обзоров рынков. Слева 14 целевых отраслей, справа 16 направлений экосистемы ASRP.",
+   "en": "Two fans represent 30 market reviews. The left groups 14 target sectors and the right groups 16 areas of the ASRP ecosystem."
+  },
+  "docs/market/MARKET_METHODOLOGY": {
+   "header": "header-market-market-methodology",
+   "ru": "Период и единица измерения известны. Прежде чем сопоставить показатели, нужно установить, что охватывает каждый из них.",
+   "en": "The period and unit are known. Before comparing the figures, we also need to establish what each figure covers."
+  },
+  "docs/market/VALUATION_RECONCILIATION": {
+   "header": "header-market-valuation-reconciliation",
+   "ru": "Два ярлыка обозначают цену сделки и выручку одной компании. В обзоре указано, для каких компаний доступны оба показателя.",
+   "en": "The two tags represent the deal price and revenue for one company. The review identifies companies for which both figures are available."
+  },
+  "docs/market/markets/blood_plasma_biomed": {
+   "header": "header-market-markets-blood-plasma-biomed",
+   "ru": "Объектив и пустая шкала показывают пределы метода. В опыте ASRP сравнивали фотографии образцов плазмы. Параметры свёртывания не измеряли.",
+   "en": "The lens and empty scale illustrate the limits of the method. ASRP compared photographs of plasma samples. The study did not measure clotting parameters."
+  },
+  "docs/market/markets/wellness_corporate": {
+   "header": "header-market-markets-wellness-corporate",
+   "ru": "За два финансовых года число платных подписок Peloton Connected Fitness снизилось с 2,976 млн до 2,553 млн.",
+   "en": "Over two fiscal years, paid Peloton Connected Fitness subscriptions fell from 2.976 million to 2.553 million."
+  },
+  "docs/market/markets/cognitive_wearables_crystals": {
+   "header": "header-market-markets-cognitive-wearables-crystals",
+   "ru": "В обзоре указаны цены трёх разных предложений на дату сбора данных. Повязка и гарнитура продаются отдельно, третья цена относится к комплекту устройств.",
+   "en": "The three prices reflect different offers at the time of data collection. The headband and headset are priced individually, while the third price covers a bundle."
   }
  }
 }

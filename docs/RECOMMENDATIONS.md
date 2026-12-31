@@ -7,9 +7,9 @@
 <!-- section-nav:start -->
 <!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-recommendations-mobile.en.svg"><img src="assets/sections/open-recommendations.en.svg" width="100%" alt="A robot shines a torch on boxes with ASRP&#x27;s archives. Four are full and one is still empty: places like that are what the AI agents were looking for. An AI agent is a program given one role, such as checking files."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-recommendations-mobile.en.svg"><img src="assets/sections/header-recommendations.en.svg" width="100%" alt="The columns group 14 recommendations by priority. Six rank high, five medium and three low."></picture>
 
-*A robot shines a torch on boxes with ASRP's archives. Four are full and one is still empty: places like that are what the AI agents were looking for. An AI agent is a program given one role, such as checking files.*
+*The columns group 14 recommendations by priority. Six rank high, five medium and three low.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-recommendations-mobile.en.svg"><img src="assets/sections/facts-recommendations.en.svg" width="100%" alt="In short. 17 archives: checked on 1 December; 14 pieces of advice: what to fix and why; 3 levels: from urgent to minor"></picture>
 
@@ -24,6 +24,10 @@ to build, and how each fix affects the valuation. Priorities: 🔴 high (blocks 
 (raises value), 🟢 low (hygiene).
 
 ## Priority findings
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-recommendations-mobile.en.svg"><img src="assets/sections/open-recommendations.en.svg" width="100%" alt="A robot shines a torch on boxes with ASRP&#x27;s archives. Four are full and one is still empty: places like that are what the AI agents were looking for. An AI agent is a program given one role, such as checking files."></picture>
+
+*A robot shines a torch on boxes with ASRP's archives. Four are full and one is still empty: places like that are what the AI agents were looking for. An AI agent is a program given one role, such as checking files.*
 
 **1.** **ASRP_Time_Machine** · Priority: 🔴 high
 

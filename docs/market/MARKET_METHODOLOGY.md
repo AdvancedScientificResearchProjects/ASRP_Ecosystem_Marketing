@@ -8,6 +8,10 @@
 
 </div>
 
+<picture><source media="(max-width: 600px)" srcset="../assets/sections/header-market-market-methodology-mobile.en.svg"><img src="../assets/sections/header-market-market-methodology.en.svg" width="100%" alt="The period and unit are known. Before comparing the figures, we also need to establish what each figure covers."></picture>
+
+*The period and unit are known. Before comparing the figures, we also need to establish what each figure covers.*
+
 This page states the rules of the analysis: the evidence rule, the register files, the status vocabulary and the steps that rebuild every page. It is for reviewers who want to check how a figure reached a page. Each register file is described in [data/README.md](data/README.md).
 
 **On this page**
