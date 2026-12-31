@@ -51,7 +51,7 @@
 
 <sub>Часть · Стадия</sub>
 
-<img align="left" width="64" src="assets/sections/in-wheel-tech.svg" alt=""> **Цикл из семи шагов**<br>записан в спецификации, не <img src="assets/sections/stage-2.ru.svg" height="24" align="absmiddle" alt="построен"><br clear="left">
+<img align="left" width="64" src="assets/sections/in-wheel-tech.svg" alt=""> **Цикл из семи шагов**<br>записан в спецификации, не построен<br clear="left">
 
 <img align="left" width="64" src="assets/sections/in-code-tech.svg" alt=""> **Демонстрация: квадрокоптер с камерой**, небольшой частный случай цикла<br>демонстрация <img src="assets/sections/stage-0.ru.svg" height="24" align="absmiddle" alt="работает">, формальной приёмки не было<br clear="left">
 

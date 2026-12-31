@@ -37,7 +37,7 @@
 | Было | Стало |
 |---|---|
 | **Контекст рынка.** Оборот мирового арт-рынка ≈ **$600 млрд / год**. | $59,6 млрд продаж в 2025 году, по отчёту Art Basel & UBS<br>*[PATHS TO MONEY PRODUCTS](../PATHS_TO_MONEY_PRODUCTS.ru.md)* |
-| **Потоки:** Платные курсы ($9–499), премиум-подписки ($5–50/​мес), сертификаты ($29–99), доля выручки авторам (30–70%). | Курсы стоят от 1 480 до 9 990 долларов; 80% автору, 20% платформе<br>*[PATHS TO MONEY PRODUCTS](../PATHS_TO_MONEY_PRODUCTS.ru.md)* |
+| **Потоки:** Платные курсы ($9–499), премиум-подписки ($5–50/​мес), сертификаты ($29–99), доля выручки авторам (30–70%). | Курсы стоят от 1 480 до 9 990 долларов; 80% автору и 20% платформе — когда продаётся работа внешнего автора, собственные курсы ASRP так не делятся<br>*[PATHS TO MONEY PRODUCTS](../PATHS_TO_MONEY_PRODUCTS.ru.md)* |
 | **Доказательство:** ~10 курсов в пилоте, инфраструктура прямых продаж готова. | 14 курсов в продаже, 1 в разработке (29 декабря 2026)<br>*[PATHS TO MONEY PRODUCTS](../PATHS_TO_MONEY_PRODUCTS.ru.md)* |
 | **НЕ ПРОВЕРЕНО** · Оборот мирового арт-рынка составляет около $600 млрд в год | $59,6 млрд продаж в 2025 году, по отчёту Art Basel & UBS<br>*[PATHS TO MONEY PRODUCTS](../PATHS_TO_MONEY_PRODUCTS.ru.md)* |
 | **ЗАЯВЛЕНО** · В Arcanum12th около 10 курсов в пилоте, инфраструктура прямых продаж готова, указаны диапазоны цен | 14 курсов в продаже, 1 в разработке (29 декабря 2026)<br>*[PATHS TO MONEY PRODUCTS](../PATHS_TO_MONEY_PRODUCTS.ru.md)* |
@@ -48,7 +48,7 @@
 | Было | Стало |
 |---|---|
 | **Market context.** Global art market turnover ≈ **$600 B / year**. | $59.6B of sales in 2025, by the Art Basel & UBS report<br>*[PATHS TO MONEY PRODUCTS](../PATHS_TO_MONEY_PRODUCTS.ru.md)* |
-| **Streams:** Paid courses ($9–499), premium subs ($5–50/​mo), certificates ($29–99), author revenue-share (30–70%). | Courses cost USD 1,480 to 9,990; 80% to the author, 20% to the platform<br>*[PATHS TO MONEY PRODUCTS](../PATHS_TO_MONEY_PRODUCTS.ru.md)* |
+| **Streams:** Paid courses ($9–499), premium subs ($5–50/​mo), certificates ($29–99), author revenue-share (30–70%). | Courses cost USD 1,480 to 9,990; 80% to the author and 20% to the platform when an outside author's work is sold, ASRP's own courses are not split this way<br>*[PATHS TO MONEY PRODUCTS](../PATHS_TO_MONEY_PRODUCTS.ru.md)* |
 | **Proof:** ~10 courses in pilot, direct-sales infrastructure ready. | 14 courses on sale, 1 in development (29 December 2026)<br>*[PATHS TO MONEY PRODUCTS](../PATHS_TO_MONEY_PRODUCTS.ru.md)* |
 | **NOT VERIFIED** · Global art market turnover is about $600 B / year | $59.6B of sales in 2025, by the Art Basel & UBS report<br>*[PATHS TO MONEY PRODUCTS](../PATHS_TO_MONEY_PRODUCTS.ru.md)* |
 | **STATED** · Arcanum12th has about 10 courses in pilot, direct-sales infrastructure ready, listed price ranges | 14 courses on sale, 1 in development (29 December 2026)<br>*[PATHS TO MONEY PRODUCTS](../PATHS_TO_MONEY_PRODUCTS.ru.md)* |

@@ -91,7 +91,7 @@ Research-driven paths (UAP reverse engineering, blood plasma / hyperbolic biomed
 
 > Sourced figures for this market: [Online education](market/markets/education_online.md)
 
-<img align="left" width="64" src="assets/sections/in-coin-earn-164.svg" alt=""> **Streams:**<br>14 courses on sale at USD 1,480–9,990 and 1 more in development (29 December 2026); 80% of the price goes to the author, 20% to the platform; every course ends with accreditation and a diploma, the diploma's serial number is planned. Details: [School](SCHOOL.md). The Q2 2026 plan listed courses at $9–499, premium subs at $5–50/mo, certificates at $29–99 and an author share of 30–70%.<br clear="left">
+<img align="left" width="64" src="assets/sections/in-coin-earn-164.svg" alt=""> **Streams:**<br>14 courses on sale at USD 1,480–9,990 and 1 more in development (29 December 2026); when an outside author's work is sold, 80% of the price goes to the author and 20% to the platform, and ASRP's own courses are not split this way; every course ends with accreditation and a diploma, the diploma's serial number is planned. Details: [School](SCHOOL.md). The Q2 2026 plan listed courses at $9–499, premium subs at $5–50/mo, certificates at $29–99 and an author share of 30–70%.<br clear="left">
 
 <img align="left" width="64" src="assets/sections/in-shelf-earn-92.svg" alt=""> **Proof:**<br>Course pages and prices are public on [arcanum12th.education](https://arcanum12th.education); 4 of the 14 courses on sale have a ready programme, 10 are still being filled. In Q2 2026 the project reported ~10 courses in pilot.<br clear="left">
 
@@ -111,7 +111,7 @@ The path from a banner to a sale, and the path of the tag that has to prove wher
 
 *As of 29 December 2026. The Q2 2026 figure is in the [quarterly report](HISTORY_2026Q2.md#11-cross-promo).*
 
-- 🟢 **Internal banner** — our own product (direct sale, 100% revenue). Examples:<br>*29 December 2026:* a sale goes through the ecosystem payment, 80% to the author or seller, 20% to the platform.
+- 🟢 **Internal banner** — our own product (direct sale, 100% revenue). Examples:<br>*29 December 2026:* a sale goes through the ecosystem payment. For our own product the seller is ASRP; the split of 80% to the author or seller and 20% to the platform applies to other people's work.
   - ASRP.science article on [Inspira-X](PRODUCT_INSPIRA_X.md) → banner → purchase via ASRPshop.
   - Arcanum12th course on lucid dreaming → banner → [DAAT Crystal](PRODUCT_DAAT_CRYSTAL.md) purchase.
   - ASRP.media interview on sleep science → banner → Arcanum12th course upsell.

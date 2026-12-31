@@ -1507,7 +1507,7 @@
   {
    "lang": "en",
    "was": "**Streams:** Paid courses ($9–499), premium subs ($5–50/mo), certificates ($29–99), author revenue-share (30–70%).",
-   "is": "Courses cost USD 1,480 to 9,990; 80% to the author, 20% to the platform",
+   "is": "Courses cost USD 1,480 to 9,990; 80% to the author and 20% to the platform when an outside author's work is sold, ASRP's own courses are not split this way",
    "page": "docs/PATHS_TO_MONEY_PRODUCTS",
    "reason": "figures"
   },
@@ -1549,7 +1549,7 @@
   {
    "lang": "ru",
    "was": "**Потоки:** Платные курсы ($9–499), премиум-подписки ($5–50/мес), сертификаты ($29–99), доля выручки авторам (30–70%).",
-   "is": "Курсы стоят от 1 480 до 9 990 долларов; 80% автору, 20% платформе",
+   "is": "Курсы стоят от 1 480 до 9 990 долларов; 80% автору и 20% платформе — когда продаётся работа внешнего автора, собственные курсы ASRP так не делятся",
    "page": "docs/PATHS_TO_MONEY_PRODUCTS",
    "reason": "figures"
   },
