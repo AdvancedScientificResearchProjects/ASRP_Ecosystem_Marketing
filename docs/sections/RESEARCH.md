@@ -6,9 +6,9 @@
 
 Research stands at the centre of ASRP. We conduct interdisciplinary research and develop technologies, models and systems that expand the limits of human perception. Our mission is to integrate scattered disciplines into a unified paradigm of the evolution of consciousness, matter, and the Universe.
 
-<picture><source media="(max-width: 600px)" srcset="../assets/sections/cover-research-mobile.jpg"><img src="../assets/sections/cover-research.jpg" width="100%" alt="A seedling, yeast cells, crystals in a dish, the profile of a person in an EEG cap, a microscope and a sensor board against signal traces. This is an illustration of the subjects of our research programme, not a picture of our devices or of the participants in our experiments."></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/sections/header-research-mobile.en.svg"><img src="../assets/sections/header-research.en.svg" width="100%" alt="Six circles around a core of light are the six areas of our research programme: a curved surface, a neuron, an AI network, DNA, a processor and quantum states. They are a range of questions, not findings. On the panel: 14 studies and 7 patent applications."></picture>
 
-*A seedling, yeast cells, crystals in a dish, the profile of a person in an EEG cap, a microscope and a sensor board against signal traces. This is an illustration of the subjects of our research programme, not a picture of our devices or of the participants in our experiments.*
+*Six circles around a core of light are the six areas of our research programme: a curved surface, a neuron, an AI network, DNA, a processor and quantum states. They are a range of questions, not findings. On the panel: 14 studies and 7 patent applications.*
 
 **On this page:** [Six areas of our scientific programme](#six-areas-of-our-scientific-programme) · [Projects and their stages](#projects-and-their-stages) · [Related projects](#related-projects) · [Where to read about it](#where-to-read-about-it) · [Patent applications](#patent-applications) · [Where next](#where-next)
 

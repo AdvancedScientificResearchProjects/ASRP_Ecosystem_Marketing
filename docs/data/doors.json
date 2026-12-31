@@ -14,7 +14,8 @@
      ],
      "sub": "Исследования ASRP за пять минут",
      "desc": "Исследователь сравнивает три вещи: сигнал датчика, запись наблюдения и расчёт модели. Между ними стоят знаки вопроса: совпадают ли они, и есть то, что проверяет исследование.",
-     "reason": "Вы узнали, чем занимается ASRP. Дальше: чем подтверждены эти слова."
+     "reason": "Вы узнали, чем занимается ASRP. Дальше: чем подтверждены эти слова.",
+     "hdesc": "Циферблат с пятью отметками: нейрон, микросхема, атом, ДНК и искривлённая поверхность. Это указатель тем, а не скорость чтения. Вокруг пять проектов ASRP: ASRP.science, Arcanum12th и ASRP.media работают, ASRP.art построена, Inspira-X в разработке."
     },
     "en": {
      "head": [
@@ -23,7 +24,8 @@
      ],
      "sub": "ASRP's research in five minutes",
      "desc": "A researcher compares three things: a sensor signal, a written observation and a model's result. Question marks stand between them: whether they agree is what a study checks.",
-     "reason": "You know what ASRP does. Next: what backs these words."
+     "reason": "You know what ASRP does. Next: what backs these words.",
+     "hdesc": "A dial with five marks: a neuron, a chip, an atom, DNA and a curved surface. It points to topics, not to reading speed. Around it are five ASRP projects: ASRP.science, Arcanum12th and ASRP.media are running, ASRP.art is built, Inspira-X is in development."
     },
     "facts": [
      {
@@ -82,7 +84,8 @@
        "author"
       ]
      }
-    ]
+    ],
+    "header": "header-asrp-in-five-minutes"
    },
    "AT_A_GLANCE": {
     "icon": "~eye",
