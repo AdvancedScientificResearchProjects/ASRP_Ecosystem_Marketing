@@ -5,7 +5,18 @@ from sections_art import *
 from sections_text import P
 SMAP = json.loads((REPO / "docs/data/site_map.json").read_text(encoding="utf-8"))
 ICONS = dict(research="science", school="education", gms="gms", art="daat", media="media", tech="asrp", earn="~wheel", partners="~rings", company="~person", repos="~shelf")
-SUBS = dict(research=("Вопросы, опыты, статьи", "Questions, tests, papers"), school=("Курсы и роли", "Courses and roles"), gms=("Сны, картины, идеи", "Dreams, art, ideas"), art=("От картины до кристалла", "From paintings to a crystal"), media=("Где читать и смотреть", "Where to read and watch"), tech=("Один аккаунт, ИИ, AION", "One account, AI, AION"), earn=("Откуда приходят деньги", "Where the money comes from"), partners=("Проект, дар, вопросы", "A project, a gift, questions"), company=("Люди, документы, планы", "People, papers, plans"), repos=("Девять открытых хабов", "Nine open hubs"))
+SUBS = dict(
+    research=("Научная программа и заявки", "Research and patent applications"),
+    school=("Инженерия, сознание, математика", "Engineering, mind, mathematics"),
+    gms=("GMS, прогнозы и права авторов", "GMS, forecasts and rights"),
+    art=("Восприятие и движение", "Perception and movement"),
+    media=("Интервью и публикации", "Interviews and publications"),
+    tech=("AION, агенты и общая память", "AION, agents and shared memory"),
+    earn=("Продажи и финансирование", "Sales and funding"),
+    partners=("Сотрудничество и поддержка", "Collaboration and support"),
+    company=("Команда и проекты", "Team and projects"),
+    repos=("Девять открытых хабов", "Nine public hubs"),
+)
 # The tour: every door recommends the next one, the last returns to the first. The sentence stands on the page named by the key.
 TOUR = {"company": ("Вы познакомились с людьми. Дальше: какие вопросы они исследуют.", "You have met the people. Next: the questions they study."),
  "research": ("Вы узнали, как рождается статья. Дальше: кто о ней рассказывает.", "You have seen how a paper is born. Next: who tells the world about it."),
@@ -35,17 +46,77 @@ def wrap(t, fs, w):
 def icon(ic, x, y, h, col, maxw=999):
     if ic[0] == "~": return li(ic[1:], x, y, h, col, 2.4 if h > 40 else 2)
     x0, y0, x1, y1 = IC[ic]["box"]; return glyph(ic, x, y, min(h, maxw * (y1 - y0) / (x1 - x0)), col)[0]
+def header_scene(stem, lang):
+    """Extract the illustration from an approved desktop header, without its text panel.
+
+    Keep the header's vector artwork, motion and reduced-motion fallback. A changed
+    layout must be reviewed instead of silently reverting to the old illustration.
+    """
+    import xml.etree.ElementTree as ET
+
+    src = ROOT / "docs/assets/sections" / f"{stem}.{lang}.svg"
+    root = ET.parse(src).getroot()
+    if root.get("viewBox") != "0 0 1200 560":
+        raise ValueError(f"{src}: unexpected header size")
+    groups = root.findall("./{*}g[@clip-path='url(#plate)']")
+    content = groups[-1]
+    panel = next(j for j, n in enumerate(content)
+                 if n.tag.endswith("}rect") and n.get("x") == "616" and n.get("width") == "558")
+    del content[panel:]
+    for parent in list(content.iter()):
+        for item in list(parent):
+            if item.get("data-project") or item.tag.endswith("}text"):
+                parent.remove(item)
+    # Keep only paint servers and symbols used by the illustration.
+    defs = root.find("{*}defs")
+    def refs(node):
+        return {m for el in node.iter() for val in el.attrib.values()
+                for m in re.findall(r"(?:url\(#|^#)([\w-]+)", val)}
+    used = refs(content)
+    for _ in range(len(defs)):
+        before = len(used)
+        for node in defs:
+            if node.get("id") in used:
+                used.update(refs(node))
+        if before == len(used): break
+    for node in list(defs):
+        if node.get("id") not in used:
+            defs.remove(node)
+    if {n.get("id") for n in defs}.intersection({"b", "c", "g", "d", "wh"}):
+        raise ValueError(f"{src}: duplicate id in gate")
+    # Serialize the three self-contained elements with the default SVG namespace.
+    ET.register_namespace("", "http://www.w3.org/2000/svg")
+    ET.register_namespace("xlink", "http://www.w3.org/1999/xlink")
+    # Match the violet tint of the navigation canvas on the DAAT glyph.
+    for section in (content, defs):
+        for node in section.iter():
+            for key in ("fill", "stroke", "stop-color"):
+                if node.get(key) == "#a78bfa":
+                    node.set(key, "#c084fc")
+    # Feather the edge of the smaller scene where it meets the wider card.
+    content.set("mask", "url(#edgeMask)")
+    fade = ("<defs><linearGradient id='edgeFade'>"
+            "<stop offset='0' stop-color='#fff' stop-opacity='0'/>"
+            "<stop offset='.07' stop-color='#fff'/><stop offset='.93' stop-color='#fff'/>"
+            "<stop offset='1' stop-color='#fff' stop-opacity='0'/></linearGradient>"
+            "<mask id='edgeMask' maskUnits='userSpaceOnUse' x='0' y='0' width='610' height='560'>"
+            "<rect width='610' height='560' fill='url(#edgeFade)'/></mask></defs>")
+    return fade + "".join(ET.tostring(part, encoding="unicode")
+                   for part in (root.find("{*}style"), defs, content))
+
+
 def scene(k):
     if k == "gms": return moon(330, 40, 15) + city(-400, 600, 236, 26, 84, 5) + whale(40, 60, 1.35)
     return re.sub(r"<text.*?</text>", "", getattr(A, "sc_" + k)(P[k]["col"]))   # lettering would be too small here
 def gate(k, lang):
     """Large card of a door: name on the left, its own scene on the right."""
-    A.LANG[0] = lang; i = lang == "en"; t = P[k]["t"][i]; c = P[k]["col"]; s = scene(k)
-    g = f"<clipPath id='d'><path d='M{{a}} 0H{{w}}V{{h}}H{{b}}z'/></clipPath><g clip-path='url(#d)'><rect width='{{w}}' height='{{h}}' fill='#0b1220' opacity='.55'/><g transform='translate({{x}} {{y}}) scale({{k}})'>{s}</g></g><path d='M{{a}} 0L{{b}} {{h}}' stroke='{c}' stroke-opacity='.6' stroke-width='2'/>"
+    A.LANG[0] = lang; i = lang == "en"; t = P[k]["t"][i]; c = P[k]["col"]; header = P[k].get("header")
+    s = header_scene(header, lang) if header else scene(k)
+    g = f"<clipPath id='d'><path d='M{{a}} 0H{{w}}V{{h}}H{{b}}z'/></clipPath><g clip-path='url(#d)'><rect width='{{w}}' height='{{h}}' fill='#0b1220' opacity='.55'/><g transform='translate({{x}} {{y}}) scale({{k}})'>{{scene}}</g></g><path d='M{{a}} 0L{{b}} {{h}}' stroke='{c}' stroke-opacity='.6' stroke-width='2'/>"
     fs = min(30, 30 * 330 / wid(t, 30))
-    save(f"gate-{k}.{lang}", 766, 150, t, stars(490, 150, 24, k) + g.format(a=506, b=470, w=766, h=150, x=500, y=9, k=.62) + icon(ICONS[k], 66, 75, 58, c, 70) + T(118, 71, t, round(fs, 1), w=700) + T(118, 100, SUBS[k][i], 18, SUB), col=c, glow=(.1, .5))
+    save(f"gate-{k}.{lang}", 766, 150, t, stars(490, 150, 24, k) + g.format(scene=s, a=506, b=470, w=766, h=150, x=548 if header else 500, y=6 if header else 9, k=.247 if header else .62) + icon(ICONS[k], 66, 75, 58, c, 70) + T(118, 71, t, round(fs, 1), w=700) + T(118, 100, SUBS[k][i], 18, SUB), col=c, glow=(.1, .5))
     ls = wrap(t, 20, 172); y = 62 - 12 * (len(ls) - 1)
-    save(f"gate-{k}-mobile.{lang}", 358, 116, t, stars(200, 116, 14, k) + g.format(a=212, b=192, w=358, h=116, x=205, y=22, k=.375) + "".join(T(18, y + 5 + 25 * j, x, 20, w=700) for j, x in enumerate(ls)), col=c, glow=(.1, .5))
+    save(f"gate-{k}-mobile.{lang}", 358, 116, t, stars(200, 116, 14, k) + g.format(scene=s, a=212, b=192, w=358, h=116, x=218 if header else 205, y=4 if header else 22, k=.193 if header else .375) + "".join(T(18, y + 5 + 25 * j, x, 20, w=700) for j, x in enumerate(ls)), col=c, glow=(.1, .5))
 def mini(name, ic, t, col, here, lang):
     """Small tile 148 x 96; the present one is filled and says so."""
     ls = wrap(t, 13.5, 136); n = len(ls); assert n < 4, (t, ls)
