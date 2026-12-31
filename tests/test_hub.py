@@ -45,9 +45,8 @@ def read(rel):
 
 class HubTest(unittest.TestCase):
     def test_inner_illustrations_have_matching_captions_and_distinct_scenes(self):
-        import inner_art
-
         scenes = set()
+        drawings = {}
         for pages in json.loads(read("docs/data/doors.json"))["doors"].values():
             for page, item in pages.items():
                 key = item["scene"]
@@ -64,8 +63,16 @@ class HubTest(unittest.TestCase):
                         labels = [node.text for node in root.iter(SVG + "text")]
                         for line in item[lang]["head"] + [item[lang]["sub"]]:
                             self.assertIn(line, labels, name)
-        self.assertEqual(scenes, set(inner_art.DRAW))
-        self.assertEqual(len({inner_art.scene(key) for key in scenes}), len(scenes))
+                        # Compare the rendered drawing itself, excluding the translated title,
+                        # page-specific sky and the scaling of the mobile layout.
+                        art = [g for g in root.iter(SVG + "g") if g.find(SVG + "style") is not None]
+                        self.assertEqual(len(art), 1, name)
+                        shape = art[0].find(SVG + "g")
+                        self.assertIsNotNone(shape, name)
+                        self.assertGreater(len(shape), 0, name)
+                        signature = ET.tostring(shape)
+                        self.assertTrue(drawings.setdefault(key, signature) == signature, name)
+        self.assertEqual(len(set(drawings.values())), len(scenes))
 
     def test_current_team_order(self):
         # Leadership profiles follow the order in whitepaper/README.ru.md.
