@@ -2255,7 +2255,8 @@
      ],
      "sub": "Будущая биржа сети GMS",
      "desc": "Пунктирный прилавок, на нём — банки: сон, озарение, картина, идея. Пунктир означает, что биржа в планах.",
-     "reason": "Вы узнали, что должно продаваться на бирже. Дальше: чем сеть благодарит автора."
+     "reason": "Вы узнали, что должно продаваться на бирже. Дальше: чем сеть благодарит автора.",
+     "hdesc": "Три карточки каталога: символ Таро, пейзаж из сна и пластика движения. Замок под ними обозначает разрешение правообладателя: записью можно пользоваться только на условиях автора. Биржа в планах: она не построена, и на ней ничего не продаётся."
     },
     "en": {
      "head": [
@@ -2264,7 +2265,8 @@
      ],
      "sub": "The future exchange of the GMS network",
      "desc": "A dotted stall with jars on it: a dream, an insight, a painting, an idea. Dotted lines mean the exchange is planned.",
-     "reason": "You have seen what the exchange is meant to list. Next: how the network thanks an author."
+     "reason": "You have seen what the exchange is meant to list. Next: how the network thanks an author.",
+     "hdesc": "Three catalogue cards: a Tarot symbol, a landscape from a dream and a study of movement. The lock beneath them stands for the rights holder's permission: a record may be used only on the author's terms. The exchange is planned: it has not been built and nothing is sold on it."
     },
     "facts": [
      {
@@ -2323,7 +2325,8 @@
        "Two published papers"
       ]
      }
-    ]
+    ],
+    "header": "header-product-exchange"
    },
    "PRODUCT_KAPUSTA": {
     "icon": "kapusta",
@@ -2422,7 +2425,8 @@
      ],
      "sub": "ASRP.drift, она же PlayOne",
      "desc": "Лодка с четырьмя гребцами, над ней — четыре волны одного ритма. Платформа задумана, чтобы команды учились действовать слаженно.",
-     "reason": "Вы прошли все страницы этой двери. Дальше: вещи, которые вырастают из таких идей."
+     "reason": "Вы прошли все страницы этой двери. Дальше: вещи, которые вырастают из таких идей.",
+     "hdesc": "Лодка с двумя гребцами, от вёсел расходятся линии общего ритма. Гребцы показывают совместную работу команды; исследований на гребцах мы не проводили и не заявляем. Вопрос платформы — гипотеза: связана ли согласованность дыхания и сигналов мозга участников с результатом команды. Платформа в планах."
     },
     "en": {
      "head": [
@@ -2431,7 +2435,8 @@
      ],
      "sub": "ASRP.drift, also called PlayOne",
      "desc": "A boat with four rowers and four waves of one rhythm above it. The platform is meant to help teams learn to act in step.",
-     "reason": "You have read every page behind this door. Next: the objects that grow out of such ideas."
+     "reason": "You have read every page behind this door. Next: the objects that grow out of such ideas.",
+     "hdesc": "A boat with two rowers; lines of a shared rhythm spread from the oars. The rowers stand for a team working together; we have not carried out and do not claim any study of rowers. The platform's question is a hypothesis: whether the agreement of the participants' breathing and brain signals is linked to the team's result. The platform is planned."
     },
     "facts": [
      {
@@ -2490,7 +2495,8 @@
        "8 people, 366 dreams"
       ]
      }
-    ]
+    ],
+    "header": "header-product-drift"
    }
   },
   "art": {
@@ -2751,7 +2757,8 @@
      ],
      "sub": "32 номерных кристалла и план проверки",
      "desc": "Диск из синих кристаллов медного купороса на подставке. На бирке стоит его номер в серии: 1 из 32.",
-     "reason": "Вы увидели вещь для коллекции. Дальше: прибор для занятий дыханием."
+     "reason": "Вы увидели вещь для коллекции. Дальше: прибор для занятий дыханием.",
+     "hdesc": "Диск, сложенный из граней, которые расходятся от центра слоями. Грани и слои роста — условная иллюстрация, а не фотография кристалла и не результат измерения его структуры. Вопрос — гипотеза: как условия роста влияют на структуру диска из медного купороса. Таких сравнений ещё не было."
     },
     "en": {
      "head": [
@@ -2760,7 +2767,8 @@
      ],
      "sub": "32 numbered crystals and a plan to test",
      "desc": "A disc of blue copper sulphate crystals on a stand. The tag shows its number in the series: 1 of 32.",
-     "reason": "You have seen an object for a collection. Next: a device for breathing practice."
+     "reason": "You have seen an object for a collection. Next: a device for breathing practice.",
+     "hdesc": "A disc made of facets that spread from the centre in layers. The facets and the growth layers are a schematic illustration, not a photograph of the crystal and not the result of measuring its structure. The question is a hypothesis: how growth conditions shape the structure of a copper sulphate disc. No such comparison has been made yet."
     },
     "facts": [
      {
@@ -2819,7 +2827,8 @@
        "12 January 2027"
       ]
      }
-    ]
+    ],
+    "header": "header-product-daat-crystal"
    },
    "PRODUCT_INSPIRA_X": {
     "icon": "inspira",
@@ -2833,7 +2842,8 @@
      ],
      "sub": "Два пояса: грудь и живот на одном экране",
      "desc": "Манекен с двумя поясами и датчиком. На экране рядом три линии: одна от сердца, две от дыхания.",
-     "reason": "Вы увидели прибор для дыхания. Дальше: как можно записать само движение."
+     "reason": "Вы увидели прибор для дыхания. Дальше: как можно записать само движение.",
+     "hdesc": "Корпус с двумя поясами, на груди и на животе, и экран с двумя кривыми. Кривые схематичные: они поясняют, как устроена обратная связь, и не являются записями участников. Исходные записи первого опыта не опубликованы. Inspira-X — тренажёр для хорошего самочувствия, а не медицинское изделие."
     },
     "en": {
      "head": [
@@ -2842,7 +2852,8 @@
      ],
      "sub": "Two belts: chest and belly on one screen",
      "desc": "A mannequin with two belts and a sensor. The screen beside it shows three lines: one from the heart and two from the breathing.",
-     "reason": "You have seen a breathing device. Next: how a movement itself can be written down."
+     "reason": "You have seen a breathing device. Next: how a movement itself can be written down.",
+     "hdesc": "A torso with two belts, on the chest and on the belly, and a screen with two traces. The traces are schematic: they explain how the feedback works and are not participants' recordings. The raw recordings of the first trial have not been published. Inspira-X is a trainer for well-being, not a medical device."
     },
     "facts": [
      {
@@ -2901,7 +2912,8 @@
        "13 April 2027"
       ]
      }
-    ]
+    ],
+    "header": "header-product-inspira-x"
    },
    "PRODUCT_DANCE": {
     "icon": "dance",

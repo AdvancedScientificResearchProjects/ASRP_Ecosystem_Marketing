@@ -9,9 +9,9 @@
 
 **Stage:** <img src="assets/sections/stage-3.en.svg" height="24" align="absmiddle" alt="planned">
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-exchange-mobile.en.svg"><img src="assets/sections/open-product-exchange.en.svg" width="100%" alt="A dotted stall with jars on it: a dream, an insight, a painting, an idea. Dotted lines mean the exchange is planned."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-product-exchange-mobile.en.svg"><img src="assets/sections/header-product-exchange.en.svg" width="100%" alt="Three catalogue cards: a Tarot symbol, a landscape from a dream and a study of movement. The lock beneath them stands for the rights holder&#x27;s permission: a record may be used only on the author&#x27;s terms. The exchange is planned: it has not been built and nothing is sold on it."></picture>
 
-*A dotted stall with jars on it: a dream, an insight, a painting, an idea. Dotted lines mean the exchange is planned.*
+*Three catalogue cards: a Tarot symbol, a landscape from a dream and a study of movement. The lock beneath them stands for the rights holder's permission: a record may be used only on the author's terms. The exchange is planned: it has not been built and nothing is sold on it.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-product-exchange-mobile.en.svg"><img src="assets/sections/facts-product-exchange.en.svg" width="100%" alt="In short. The author: keep, sell or license (planned); The buyer: needs an idea or image (planned); The catalogue: dreams, forecasts, art (planned); Two papers: describe the design"></picture>
 
@@ -28,6 +28,10 @@
 <a name="what-exactly-is-sold-here"></a>
 
 ## What is meant to be sold here
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-exchange-mobile.en.svg"><img src="assets/sections/open-product-exchange.en.svg" width="100%" alt="A dotted stall with jars on it: a dream, an insight, a painting, an idea. Dotted lines mean the exchange is planned."></picture>
+
+*A dotted stall with jars on it: a dream, an insight, a painting, an idea. Dotted lines mean the exchange is planned.*
 
 Not the dream itself and not the idea itself, but the right to a record of it. The [2025 paper](https://doi.org/10.33140/JIBF.03.01.03) describes two kinds of deal:
 

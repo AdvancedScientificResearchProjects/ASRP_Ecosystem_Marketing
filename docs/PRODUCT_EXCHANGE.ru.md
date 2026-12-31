@@ -9,9 +9,9 @@
 
 **Стадия:** <img src="assets/sections/stage-6.ru.svg" height="24" align="absmiddle" alt="план">
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-exchange-mobile.ru.svg"><img src="assets/sections/open-product-exchange.ru.svg" width="100%" alt="Пунктирный прилавок, на нём — банки: сон, озарение, картина, идея. Пунктир означает, что биржа в планах."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-product-exchange-mobile.ru.svg"><img src="assets/sections/header-product-exchange.ru.svg" width="100%" alt="Три карточки каталога: символ Таро, пейзаж из сна и пластика движения. Замок под ними обозначает разрешение правообладателя: записью можно пользоваться только на условиях автора. Биржа в планах: она не построена, и на ней ничего не продаётся."></picture>
 
-*Пунктирный прилавок, на нём — банки: сон, озарение, картина, идея. Пунктир означает, что биржа в планах.*
+*Три карточки каталога: символ Таро, пейзаж из сна и пластика движения. Замок под ними обозначает разрешение правообладателя: записью можно пользоваться только на условиях автора. Биржа в планах: она не построена, и на ней ничего не продаётся.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-product-exchange-mobile.ru.svg"><img src="assets/sections/facts-product-exchange.ru.svg" width="100%" alt="Главное. Автор: оставить или продать (план); Покупатель: ищет идею или образ (план); Каталог: сны, прогнозы, искусство (план); Две статьи: описывают замысел"></picture>
 
@@ -28,6 +28,10 @@
 <a name="что-именно-здесь-продают"></a>
 
 ## Что здесь предполагается продавать
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-exchange-mobile.ru.svg"><img src="assets/sections/open-product-exchange.ru.svg" width="100%" alt="Пунктирный прилавок, на нём — банки: сон, озарение, картина, идея. Пунктир означает, что биржа в планах."></picture>
+
+*Пунктирный прилавок, на нём — банки: сон, озарение, картина, идея. Пунктир означает, что биржа в планах.*
 
 Не сам сон и не саму идею, а право на их запись. В [статье 2025 года](https://doi.org/10.33140/JIBF.03.01.03) описаны два вида сделки:
 

@@ -9,9 +9,9 @@
 
 **Stage:** <img src="assets/sections/stage-2.en.svg" height="24" align="absmiddle" alt="in development">
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-daat-crystal-mobile.en.svg"><img src="assets/sections/open-product-daat-crystal.en.svg" width="100%" alt="A disc of blue copper sulphate crystals on a stand. The tag shows its number in the series: 1 of 32."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-product-daat-crystal-mobile.en.svg"><img src="assets/sections/header-product-daat-crystal.en.svg" width="100%" alt="A disc made of facets that spread from the centre in layers. The facets and the growth layers are a schematic illustration, not a photograph of the crystal and not the result of measuring its structure. The question is a hypothesis: how growth conditions shape the structure of a copper sulphate disc. No such comparison has been made yet."></picture>
 
-*A disc of blue copper sulphate crystals on a stand. The tag shows its number in the series: 1 of 32.*
+*A disc made of facets that spread from the centre in layers. The facets and the growth layers are a schematic illustration, not a photograph of the crystal and not the result of measuring its structure. The question is a hypothesis: how growth conditions shape the structure of a copper sulphate disc. No such comparison has been made yet.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-product-daat-crystal-mobile.en.svg"><img src="assets/sections/facts-product-daat-crystal.en.svg" width="100%" alt="In short. 32 numbers: in the whole series (in development); USD 3,500: list price; Since 2020: one line of crystals; 12 January 2027: campaign start (planned)"></picture>
 
@@ -64,6 +64,10 @@ Collectors, and students and graduates of the school who know the story behind i
 On 21 October 2020 the school published a [text](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/market-of-magical-forms-objects-and-technologies/content.en.md) with a photograph of the crystal "DAAT Ver. 2.0" and referred in it to two auctions among students and graduates: "DAAT, or the Artificial Sefira" and "DAAT Crystal Ver. 2.0". In the school's open archive only the caption of the picture has survived. The number of buyers cannot be established from these references, nor can the composition and the growth conditions of that piece. The crystal of 2026 continues that line (owner-stated, not verified).
 
 ## Where it stands
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-daat-crystal-mobile.en.svg"><img src="assets/sections/open-product-daat-crystal.en.svg" width="100%" alt="A disc of blue copper sulphate crystals on a stand. The tag shows its number in the series: 1 of 32."></picture>
+
+*A disc of blue copper sulphate crystals on a stand. The tag shows its number in the series: 1 of 32.*
 
 <sub>Step · Stage</sub>
 

@@ -9,9 +9,9 @@
 
 **Stage:** <img src="assets/sections/stage-2.en.svg" height="24" align="absmiddle" alt="in development">
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-inspira-x-mobile.en.svg"><img src="assets/sections/open-product-inspira-x.en.svg" width="100%" alt="A mannequin with two belts and a sensor. The screen beside it shows three lines: one from the heart and two from the breathing."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-product-inspira-x-mobile.en.svg"><img src="assets/sections/header-product-inspira-x.en.svg" width="100%" alt="A torso with two belts, on the chest and on the belly, and a screen with two traces. The traces are schematic: they explain how the feedback works and are not participants&#x27; recordings. The raw recordings of the first trial have not been published. Inspira-X is a trainer for well-being, not a medical device."></picture>
 
-*A mannequin with two belts and a sensor. The screen beside it shows three lines: one from the heart and two from the breathing.*
+*A torso with two belts, on the chest and on the belly, and a screen with two traces. The traces are schematic: they explain how the feedback works and are not participants' recordings. The raw recordings of the first trial have not been published. Inspira-X is a trainer for well-being, not a medical device.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-product-inspira-x-mobile.en.svg"><img src="assets/sections/facts-product-inspira-x.en.svg" width="100%" alt="In short. 22 methods: guided by the device (in development); A working unit: already exists (in development); 77 people: in the study; 13 April 2027: campaign start (planned)"></picture>
 
@@ -28,6 +28,10 @@
 Breathing is one of the few physiological processes a person controls voluntarily, which is why it is part of many practices. The lucid dream method has it too, but there it is a different technique. The difficulty is that people judge their own breathing imprecisely: a person may believe they breathe with the abdomen while the chest is working.
 
 The Inspira-X screen shows two curves at once: one belt goes on the chest, the other on the abdomen. During an exercise they let a person compare the movements of the chest and the abdomen and correct the breathing. This is how biofeedback works in the trainer. The full name of the device: Intelligent Neural Specialized Programmatic Instrument for Respiratory Analysis — eXtended Functionality.
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-inspira-x-mobile.en.svg"><img src="assets/sections/open-product-inspira-x.en.svg" width="100%" alt="A mannequin with two belts and a sensor. The screen beside it shows three lines: one from the heart and two from the breathing."></picture>
+
+*A mannequin with two belts and a sensor. The screen beside it shows three lines: one from the heart and two from the breathing.*
 
 ## What the first trial showed
 

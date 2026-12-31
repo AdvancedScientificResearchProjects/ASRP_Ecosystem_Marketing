@@ -9,9 +9,9 @@
 
 **Стадия:** <img src="assets/sections/stage-5.ru.svg" height="24" align="absmiddle" alt="в разработке">
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-daat-crystal-mobile.ru.svg"><img src="assets/sections/open-product-daat-crystal.ru.svg" width="100%" alt="Диск из синих кристаллов медного купороса на подставке. На бирке стоит его номер в серии: 1 из 32."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-product-daat-crystal-mobile.ru.svg"><img src="assets/sections/header-product-daat-crystal.ru.svg" width="100%" alt="Диск, сложенный из граней, которые расходятся от центра слоями. Грани и слои роста — условная иллюстрация, а не фотография кристалла и не результат измерения его структуры. Вопрос — гипотеза: как условия роста влияют на структуру диска из медного купороса. Таких сравнений ещё не было."></picture>
 
-*Диск из синих кристаллов медного купороса на подставке. На бирке стоит его номер в серии: 1 из 32.*
+*Диск, сложенный из граней, которые расходятся от центра слоями. Грани и слои роста — условная иллюстрация, а не фотография кристалла и не результат измерения его структуры. Вопрос — гипотеза: как условия роста влияют на структуру диска из медного купороса. Таких сравнений ещё не было.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-product-daat-crystal-mobile.ru.svg"><img src="assets/sections/facts-product-daat-crystal.ru.svg" width="100%" alt="Главное. 32 номера: во всей серии (в разработке); 3 500 долларов: цена по прайс-листу; С 2020 года: одна линия кристаллов; 12 января 2027: старт кампании (план)"></picture>
 
@@ -64,6 +64,10 @@
 21 октября 2020 года школа опубликовала [материал](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/market-of-magical-forms-objects-and-technologies/content.ru.md) с фотографией кристалла «ДААТ Ver. 2.0» и сослалась в нём на два аукциона среди учеников и выпускников: «ДААТ, или искусственная Сефира» и «Кристалл ДААТ Ver. 2.0». В открытом архиве школы от снимка сохранилась только подпись. Число покупателей по этим ссылкам установить нельзя, как и состав и условия роста того экземпляра. Кристалл 2026 года продолжает эту линию (со слов владельца, не проверено).
 
 ## На какой он стадии
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-daat-crystal-mobile.ru.svg"><img src="assets/sections/open-product-daat-crystal.ru.svg" width="100%" alt="Диск из синих кристаллов медного купороса на подставке. На бирке стоит его номер в серии: 1 из 32."></picture>
+
+*Диск из синих кристаллов медного купороса на подставке. На бирке стоит его номер в серии: 1 из 32.*
 
 <sub>Шаг · Стадия</sub>
 

@@ -9,9 +9,9 @@
 
 **Stage:** <img src="assets/sections/stage-3.en.svg" height="24" align="absmiddle" alt="planned">
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-drift-mobile.en.svg"><img src="assets/sections/open-product-drift.en.svg" width="100%" alt="A boat with four rowers and four waves of one rhythm above it. The platform is meant to help teams learn to act in step."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-product-drift-mobile.en.svg"><img src="assets/sections/header-product-drift.en.svg" width="100%" alt="A boat with two rowers; lines of a shared rhythm spread from the oars. The rowers stand for a team working together; we have not carried out and do not claim any study of rowers. The platform&#x27;s question is a hypothesis: whether the agreement of the participants&#x27; breathing and brain signals is linked to the team&#x27;s result. The platform is planned."></picture>
 
-*A boat with four rowers and four waves of one rhythm above it. The platform is meant to help teams learn to act in step.*
+*A boat with two rowers; lines of a shared rhythm spread from the oars. The rowers stand for a team working together; we have not carried out and do not claim any study of rowers. The platform's question is a hypothesis: whether the agreement of the participants' breathing and brain signals is linked to the team's result. The platform is planned.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-product-drift-mobile.en.svg"><img src="assets/sections/facts-product-drift.en.svg" width="100%" alt="In short. 1. Stress: calm down before work (planned); 2. Shared dreams: diaries on one theme (planned); 3. Forecast: AI reads the signals (planned); 366 dreams: in the 2024 paper"></picture>
 
@@ -34,6 +34,10 @@ In 2023 eight people from one group kept dream diaries, four of them irregularly
 The authors themselves also name a simple explanation: people got used to keeping a diary and began to write down more, 202 dreams against 164. There was no comparison group. Lucid dreams did not become more frequent; their share even fell: 48 out of 202 (24%) against 62 out of 164 (38%).
 
 In the diaries we looked at how the content of dreams changed. In ASRP.drift we want to check something else: whether the agreement of breathing and brain signals is linked to how a team copes with a shared task. The observation about dreams does not answer this question. A separate experiment is needed: to record a team's breathing and brain signals and compare them with the result of a shared task.
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-drift-mobile.en.svg"><img src="assets/sections/open-product-drift.en.svg" width="100%" alt="A boat with four rowers and four waves of one rhythm above it. The platform is meant to help teams learn to act in step."></picture>
+
+*A boat with four rowers and four waves of one rhythm above it. The platform is meant to help teams learn to act in step.*
 
 The platform has a second role too. It is to collect records from several people at once. Other projects need this as well: for example, to compare viewers' reactions to one painting on [ASRP.art](PRODUCT_ART.md) or to bring together the records in the [experiment with the crystal](PRODUCT_DAAT_CRYSTAL.md#how-it-is-to-be-tested). In [ASRP.dance](PRODUCT_DANCE.md#what-question-it-asks) we want to test whether EEG signals can be used to give a participant feedback on a movement. When a group performs, ASRP.drift is to synchronise the participants' recordings.
 
