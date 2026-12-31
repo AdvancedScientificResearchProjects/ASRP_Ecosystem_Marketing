@@ -7,9 +7,9 @@
 <!-- section-nav:start -->
 <!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-quarterly-reports-mobile.en.svg"><img src="assets/sections/open-quarterly-reports.en.svg" width="100%" alt="Four sheets of one year: Q1, Q2, Q3 and Q4. The Q2 sheet is written on, it is the only report; the other three are dotted outlines so far."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-quarterly-reports-mobile.en.svg"><img src="assets/sections/header-quarterly-reports.en.svg" width="100%" alt="A stack of folders and sheets; the top sheet carries the label &quot;Q2 2026&quot;. The Q2 2026 report preserves the plans ASRP had at that point."></picture>
 
-*Four sheets of one year: Q1, Q2, Q3 and Q4. The Q2 sheet is written on, it is the only report; the other three are dotted outlines so far.*
+*A stack of folders and sheets; the top sheet carries the label "Q2 2026". The Q2 2026 report preserves the plans ASRP had at that point.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-quarterly-reports-mobile.en.svg"><img src="assets/sections/facts-quarterly-reports.en.svg" width="100%" alt="In short. 1 report: Q2 2026; 9 figures: in the archive review; Today: on its own page"></picture>
 
@@ -18,6 +18,10 @@
 > **A report is a record of how the ecosystem looked at the end of a quarter.** It is not rewritten. If something has changed, the next report and the pages about today say so. For the current stages of the projects see [What is built today](STATUS_TODAY.md).
 
 ## Reports
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-quarterly-reports-mobile.en.svg"><img src="assets/sections/open-quarterly-reports.en.svg" width="100%" alt="Four sheets of one year: Q1, Q2, Q3 and Q4. The Q2 sheet is written on, it is the only report; the other three are dotted outlines so far."></picture>
+
+*Four sheets of one year: Q1, Q2, Q3 and Q4. The Q2 sheet is written on, it is the only report; the other three are dotted outlines so far.*
 
 - **[Q2 2026: an archive review of nine figures](HISTORY_2026Q2.md).** The first report: Q2 2026. It keeps unchanged the nine figures with which ASRP described itself at that time: how the parts feed each other, the status of components, the flow of money, funding, goods. Under each of the nine figures it says what has changed since and links to the current one.
 - **Q1 2026.** No report.

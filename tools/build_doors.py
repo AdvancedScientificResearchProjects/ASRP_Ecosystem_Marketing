@@ -59,9 +59,9 @@ def strip(n, st, col, X, label="", arrows=False, cols=None):
     save(f"{n}-mobile.{X}", 358, H, al, g, col=col, glow=(.1, .3))
 def go(n, t, ic, col, X):
     """Large card of the recommended page."""
-    fs = min(28, 28 * 520 / wid(t, 28)); ar = lambda x, y: f"<path d='M{x} {y}h26m-10-10l10 10-10 10' fill='none' stroke='{col}' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/>"
-    save(f"{n}.{X}", 766, 112, t, stars(766, 112, 34, n) + icon(ic, 68, 56, 56, col, 80) + T(130, 48, W[X]["go"], 16, SUB) + T(130, 80, t, round(fs, 1), w=700) + ar(704, 56), col=col, glow=(.1, .5))
-    ls = wrap(t, 20, 206); save(f"{n}-mobile.{X}", 358, 104, t, stars(358, 104, 20, n) + icon(ic, 48, 52, 44, col, 62) + T(94, 62 - 12 * len(ls), W[X]["go"], 15, SUB) + "".join(T(94, 88 - 12 * len(ls) + 24 * j, x, 20, w=700) for j, x in enumerate(ls)) + ar(316, 52), col=col, glow=(.1, .5))
+    fs = min(28, 28 * 520 / wid(t, 28)); ar = lambda x, y: f"<path d='M{x} {y}h26m-10-10l10 10-10 10' fill='none' stroke='{ARROW}' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/>"
+    save(f"{n}.{X}", 766, 112, t, stars(766, 112, 34, n) + icon(ic, 68, 56, 56, nav_icon(col), 80) + T(130, 48, W[X]["go"], 16, SUB2) + T(130, 80, t, round(fs, 1), w=700) + ar(704, 56), col=col, glow=(.1, .5))
+    ls = wrap(t, 20, 206); save(f"{n}-mobile.{X}", 358, 104, t, stars(358, 104, 20, n) + icon(ic, 48, 52, 44, nav_icon(col), 62) + T(94, 62 - 12 * len(ls), W[X]["go"], 15, SUB2) + "".join(T(94, 88 - 12 * len(ls) + 24 * j, x, 20, w=700) for j, x in enumerate(ls)) + ar(316, 52), col=col, glow=(.1, .5))
 def badge(n, word, X):
     g, w = pill(1, 1, WORDS[X][word], word, .92); w += 2
     (A.OUT / f"{n}.svg").write_text(f"<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 {w:.0f} 26' width='{w:.0f}' height='26' role='img'><title>{word}</title><rect x='1' y='1' width='{w-2:.0f}' height='24' rx='12' fill='#0b1220'/>{g}</svg>\n", encoding="utf-8")

@@ -725,7 +725,8 @@
      ],
      "sub": "Квартальные отчёты: первый за Q2 2026",
      "desc": "Четыре листа одного года: Q1, Q2, Q3 и Q4. Лист Q2 исписан, это единственный отчёт; три других пока обведены пунктиром.",
-     "reason": "Вы знаете, где лежат отчёты. Дальше: первый из них, Q2 2026."
+     "reason": "Вы знаете, где лежат отчёты. Дальше: первый из них, Q2 2026.",
+     "hdesc": "Стопка папок и листов; на верхнем листе метка «Q2 2026». По отчёту Q2 2026 можно восстановить планы ASRP на тот момент."
     },
     "en": {
      "head": [
@@ -734,7 +735,8 @@
      ],
      "sub": "Quarterly reports: the first is Q2 2026",
      "desc": "Four sheets of one year: Q1, Q2, Q3 and Q4. The Q2 sheet is written on, it is the only report; the other three are dotted outlines so far.",
-     "reason": "You know where the reports are. Next: the first of them, Q2 2026."
+     "reason": "You know where the reports are. Next: the first of them, Q2 2026.",
+     "hdesc": "A stack of folders and sheets; the top sheet carries the label \"Q2 2026\". The Q2 2026 report preserves the plans ASRP had at that point."
     },
     "facts": [
      {
@@ -779,7 +781,8 @@
        "What is built today"
       ]
      }
-    ]
+    ],
+    "header": "header-quarterly-reports"
    },
    "HISTORY_2026Q2": {
     "icon": "~shelf",

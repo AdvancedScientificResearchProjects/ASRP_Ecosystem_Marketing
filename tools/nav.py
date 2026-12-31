@@ -112,16 +112,16 @@ def gate(k, lang):
     """Large card of a door: name on the left, its own scene on the right."""
     A.LANG[0] = lang; i = lang == "en"; t = P[k]["t"][i]; c = P[k]["col"]; header = P[k].get("header")
     s = header_scene(header, lang) if header else scene(k)
-    g = f"<clipPath id='d'><path d='M{{a}} 0H{{w}}V{{h}}H{{b}}z'/></clipPath><g clip-path='url(#d)'><rect width='{{w}}' height='{{h}}' fill='#0b1220' opacity='.55'/><g transform='translate({{x}} {{y}}) scale({{k}})'>{{scene}}</g></g><path d='M{{a}} 0L{{b}} {{h}}' stroke='{c}' stroke-opacity='.6' stroke-width='2'/>"
+    g = f"<clipPath id='d'><path d='M{{a}} 0H{{w}}V{{h}}H{{b}}z'/></clipPath><g clip-path='url(#d)'><rect width='{{w}}' height='{{h}}' fill='#0b1220' opacity='.55'/><g transform='translate({{x}} {{y}}) scale({{k}})'>{{scene}}</g></g><path d='M{{a}} 0L{{b}} {{h}}' stroke='{ARROW}' stroke-opacity='.5' stroke-width='2'/>"
     fs = min(30, 30 * 330 / wid(t, 30))
-    save(f"gate-{k}.{lang}", 766, 150, t, stars(490, 150, 24, k) + g.format(scene=s, a=506, b=470, w=766, h=150, x=548 if header else 500, y=6 if header else 9, k=.247 if header else .62) + icon(ICONS[k], 66, 75, 58, c, 70) + T(118, 71, t, round(fs, 1), w=700) + T(118, 100, SUBS[k][i], 18, SUB), col=c, glow=(.1, .5))
+    save(f"gate-{k}.{lang}", 766, 150, t, stars(490, 150, 24, k) + g.format(scene=s, a=506, b=470, w=766, h=150, x=548 if header else 500, y=6 if header else 9, k=.247 if header else .62) + icon(ICONS[k], 66, 75, 58, nav_icon(c), 70) + T(118, 71, t, round(fs, 1), w=700) + T(118, 100, SUBS[k][i], 18, SUB2), col=c, glow=(.1, .5))
     ls = wrap(t, 20, 172); y = 62 - 12 * (len(ls) - 1)
     save(f"gate-{k}-mobile.{lang}", 358, 116, t, stars(200, 116, 14, k) + g.format(scene=s, a=212, b=192, w=358, h=116, x=218 if header else 205, y=4 if header else 22, k=.193 if header else .375) + "".join(T(18, y + 5 + 25 * j, x, 20, w=700) for j, x in enumerate(ls)), col=c, glow=(.1, .5))
 def mini(name, ic, t, col, here, lang):
     """Small tile 148 x 96; the present one is filled and says so."""
     ls = wrap(t, 13.5, 136); n = len(ls); assert n < 4, (t, ls)
     hh = (T(74, 15, "вы здесь" if lang == "ru" else "you are here", 11.5, "#fff", 700, "middle") + f"<rect x='3' y='3' width='142' height='90' rx='10' fill='{col}' fill-opacity='.2' stroke='{col}' stroke-width='2'/>") if here else ""
-    save(name, 148, 96, t, hh + icon(ic, 74, *((30, 24) if n == 3 else (38, 32)), col, 60) + "".join(T(74, {1: 76, 2: 68, 3: 56}[n] + (15 if n == 3 else 16) * j, x, 13.5, "#fff", 700, "middle") for j, x in enumerate(ls)), rx=12, col=col, glow=(.5, .2))
+    save(name, 148, 96, t, hh + icon(ic, 74, *((30, 24) if n == 3 else (38, 32)), nav_icon(col), 60) + "".join(T(74, {1: 76, 2: 68, 3: 56}[n] + (15 if n == 3 else 16) * j, x, 13.5, "#fff", 700, "middle") for j, x in enumerate(ls)), rx=12, col=col, glow=(.5, .2))
 def doors(lang):
     i = lang == "en"
     for k in ORDER:

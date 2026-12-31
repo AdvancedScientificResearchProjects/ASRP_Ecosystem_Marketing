@@ -3,6 +3,7 @@
 import json, pathlib, random, re, subprocess, sys
 R = pathlib.Path(__file__).resolve().parent.parent
 IC = json.loads((R / "docs/data/project_icons.json").read_text(encoding="utf-8"))["icons"]
+NAV = json.loads((R / "tools/theme/asrp-nav.json").read_text(encoding="utf-8"))     # one canvas for every door; the colour of a door stays in its icons
 F = "font-family='Helvetica Neue, Helvetica, Arial, sans-serif'"
 W, H = 800, 400
 C = [
@@ -37,17 +38,17 @@ def glyph(n, x, y, h, col):
     return "<g fill='none' transform='translate(%.1f %.1f) scale(%.4f)'>%s</g>" % (x - (x0 + x1) / 2 * s, y - (y0 + y1) / 2 * s, s, t), w
 
 def card(c, lang):
-    i, col, icons, en, ru, sen, sru = c; k = lang == "ru"; rnd = random.Random(i); hs = 118
+    i, col, icons, en, ru, sen, sru = c; k = lang == "ru"; rnd = random.Random(i); hs = 118; col = NAV["icon_on_canvas"].get(col, col)
     ws = [glyph(n, 0, 0, hs, col)[1] for n in icons]; gap = 46; tot = sum(ws) + gap * (len(ws) - 1)
     f = min(1, 700 / tot); hs *= f; x = 48; g = ""
     for n, w in zip(icons, ws):
         g += glyph(n, x + w * f / 2, 118, hs, col)[0]; x += w * f + gap * f
     stars = "".join("<circle cx='%d' cy='%d' r='%.1f' fill='#fff' opacity='%.2f'/>" % (rnd.randint(20, 780), rnd.randint(14, 380), rnd.uniform(.8, 2), rnd.uniform(.15, .5)) for _ in range(34))
     title, sub = (ru, sru) if k else (en, sen)
-    return ("<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 %d %d' width='%d' height='%d' role='img'><title>%s</title><desc>%s</desc><defs><linearGradient id='b' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#18284a'/><stop offset='.55' stop-color='#0b1220'/><stop offset='1' stop-color='#0f1a2e'/></linearGradient><radialGradient id='g' cx='.22' cy='.25' r='.6'><stop offset='0' stop-color='%s' stop-opacity='.30'/><stop offset='1' stop-color='%s' stop-opacity='0'/></radialGradient></defs>"
-      "<rect x='2' y='2' width='796' height='396' rx='28' fill='url(#b)'/>%s<rect x='2' y='2' width='796' height='396' rx='28' fill='url(#g)' stroke='%s' stroke-opacity='.55' stroke-width='3'/>%s"
-      "<text x='48' y='262' %s font-size='54' font-weight='700' fill='#fff'>%s</text><text x='48' y='314' %s font-size='34' fill='#a5b4ce'>%s</text><text x='48' y='356' %s font-size='34' fill='#a5b4ce'>%s</text>"
-      "<path d='M706 330h40m-15-15l15 15-15 15' fill='none' stroke='%s' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/></svg>\n") % (W, H, W, H, title, " ".join(sub), col, col, stars, col, g, F, title, F, sub[0], F, sub[1], col)
+    return ("<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 %d %d' width='%d' height='%d' role='img'><title>%s</title><desc>%s</desc><defs><linearGradient id='b' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='%s'/><stop offset='.55' stop-color='%s'/><stop offset='1' stop-color='%s'/></linearGradient><radialGradient id='g' cx='.22' cy='.25' r='.6'><stop offset='0' stop-color='%s' stop-opacity='%s'/><stop offset='1' stop-color='%s' stop-opacity='0'/></radialGradient></defs>"
+      "<rect x='2' y='2' width='796' height='396' rx='28' fill='url(#b)'/>%s<rect x='2' y='2' width='796' height='396' rx='28' fill='url(#g)' stroke='%s' stroke-opacity='%s' stroke-width='3'/>%s"
+      "<text x='48' y='262' %s font-size='54' font-weight='700' fill='#fff'>%s</text><text x='48' y='314' %s font-size='34' fill='%s'>%s</text><text x='48' y='356' %s font-size='34' fill='%s'>%s</text>"
+      "<path d='M706 330h40m-15-15l15 15-15 15' fill='none' stroke='%s' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/></svg>\n") % (W, H, W, H, title, " ".join(sub), *NAV["canvas"], NAV["glow"], NAV["glow_opacity"], NAV["glow"], stars, NAV["frame"], NAV["frame_opacity"], g, F, title, F, NAV["text2"], sub[0], F, NAV["text2"], sub[1], NAV["arrow"])
 
 bad = []
 for c in C:

@@ -7,9 +7,9 @@
 <!-- section-nav:start -->
 <!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-quarterly-reports-mobile.ru.svg"><img src="assets/sections/open-quarterly-reports.ru.svg" width="100%" alt="Четыре листа одного года: Q1, Q2, Q3 и Q4. Лист Q2 исписан, это единственный отчёт; три других пока обведены пунктиром."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-quarterly-reports-mobile.ru.svg"><img src="assets/sections/header-quarterly-reports.ru.svg" width="100%" alt="Стопка папок и листов; на верхнем листе метка «Q2 2026». По отчёту Q2 2026 можно восстановить планы ASRP на тот момент."></picture>
 
-*Четыре листа одного года: Q1, Q2, Q3 и Q4. Лист Q2 исписан, это единственный отчёт; три других пока обведены пунктиром.*
+*Стопка папок и листов; на верхнем листе метка «Q2 2026». По отчёту Q2 2026 можно восстановить планы ASRP на тот момент.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-quarterly-reports-mobile.ru.svg"><img src="assets/sections/facts-quarterly-reports.ru.svg" width="100%" alt="Главное. 1 отчёт: Q2 2026; 9 схем: в архивном обзоре; Сегодня: на отдельной странице"></picture>
 
@@ -18,6 +18,10 @@
 > **Отчёт — это запись о том, как экосистема выглядела в конце квартала.** Его не переписывают. Если что-то изменилось, об этом говорят следующий отчёт и страницы о сегодняшнем дне. Текущие стадии проектов смотрите на странице [Что построено сегодня](STATUS_TODAY.ru.md).
 
 ## Отчёты
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-quarterly-reports-mobile.ru.svg"><img src="assets/sections/open-quarterly-reports.ru.svg" width="100%" alt="Четыре листа одного года: Q1, Q2, Q3 и Q4. Лист Q2 исписан, это единственный отчёт; три других пока обведены пунктиром."></picture>
+
+*Четыре листа одного года: Q1, Q2, Q3 и Q4. Лист Q2 исписан, это единственный отчёт; три других пока обведены пунктиром.*
 
 - **[Q2 2026: архивный обзор девяти схем](HISTORY_2026Q2.ru.md).** Первый отчёт: Q2 2026. В нём без изменений хранятся девять схем, которыми ASRP описывала себя в то время: как части питают друг друга, статус компонентов, поток денег, финансирование, товары. Под каждой из девяти схем сказано, что изменилось с тех пор, и стоит ссылка на сегодняшнюю.
 - **Q1 2026.** Отчёта нет.

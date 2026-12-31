@@ -11,6 +11,10 @@ F = "font-family=\"'Helvetica Neue', Helvetica, Arial, sans-serif\""
 LANG = ["ru"]
 L = lambda ru, en: ru if LANG[0] == "ru" else en
 V, SUB = "#818cf8", "#a5b4ce"
+# One canvas for every drawn picture (tools/theme/asrp-nav.json): the colour of a section stays in its icon only.
+NAV = json.loads((ROOT / "tools/theme/asrp-nav.json").read_text(encoding="utf-8"))
+ARROW, SUB2 = NAV["arrow"], NAV["text2"]
+def nav_icon(col): return NAV["icon_on_canvas"].get(col, col)     # the colour of an icon on a navigation card
 ST = {"works": ("#34d399", "работает", ""), "built": ("#38bdf8", "построено", ""), "dev": ("#818cf8", "в разработке", "6 4"), "plan": ("#94a3b8", "в планах", "1.5 4")}
 STEN = {"works": "running", "built": "built", "dev": "in development", "plan": "planned"}
 
@@ -61,12 +65,14 @@ def small_png(p):
     o.paste(255, mask=al.point(lambda a: 255 if a < 128 else 0)); o.save(q, compress_level=9, transparency=255)
 
 def save(name, w, h, title, body, rx=14, col=V, glow=(.8, .4)):
+    """`col` is the colour of the section: the callers draw their icons with it; the canvas, the glow and the frame are common."""
+    b0, b1, b2 = NAV["canvas"]; col = NAV["glow"]
     s = (f"<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 {w} {h}' width='{w}' height='{h}' role='img'><title>{title}</title><defs>"
-         "<linearGradient id='b' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#18284a'/><stop offset='.55' stop-color='#0b1220'/><stop offset='1' stop-color='#0f1a2e'/></linearGradient>"
-         f"<radialGradient id='g' cx='{glow[0]}' cy='{glow[1]}' r='.6'><stop offset='0' stop-color='{col}' stop-opacity='.32'/><stop offset='1' stop-color='{col}' stop-opacity='0'/></radialGradient>"
+         "<linearGradient id='b' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='" + b0 + "'/><stop offset='.55' stop-color='" + b1 + "'/><stop offset='1' stop-color='" + b2 + "'/></linearGradient>"
+         f"<radialGradient id='g' cx='{glow[0]}' cy='{glow[1]}' r='.6'><stop offset='0' stop-color='{col}' stop-opacity='{NAV['glow_opacity']}'/><stop offset='1' stop-color='{col}' stop-opacity='0'/></radialGradient>"
          "<linearGradient id='wh' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#38bdf8'/><stop offset='.5' stop-color='#818cf8'/><stop offset='1' stop-color='#c084fc'/></linearGradient>"
          f"<clipPath id='c'><rect x='1' y='1' width='{w-2}' height='{h-2}' rx='{rx}'/></clipPath></defs><g clip-path='url(#c)'><rect width='{w}' height='{h}' fill='url(#b)'/><rect width='{w}' height='{h}' fill='url(#g)'/>{body}</g>"
-         f"<rect x='1' y='1' width='{w-2}' height='{h-2}' rx='{rx}' fill='none' stroke='{col}' stroke-opacity='.55' stroke-width='{1.5 if w < 800 else 3}'/></svg>\n")
+         f"<rect x='1' y='1' width='{w-2}' height='{h-2}' rx='{rx}' fill='none' stroke='{NAV['frame']}' stroke-opacity='{NAV['frame_opacity']}' stroke-width='{1.5 if w < 800 else 3}'/></svg>\n")
     p = OUT / f"{name}.svg"; p.write_text(s, encoding="utf-8")
     small_png(p)
 

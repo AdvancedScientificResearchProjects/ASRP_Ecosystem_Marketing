@@ -11,11 +11,11 @@ The README header (docs/assets/banner) is not checked: it follows the headers of
 their own colours and font; tests/test_hub.py checks its stage colours and its font. The two pictures of the main page
 (25 and 26, tools/ecosystem_pictures.py) stand under that header, are drawn with its helpers and share its colours.
 
-The drawn pictures of the ten doors, of the sections and of the pages behind them (docs/assets/cards, docs/assets/sections,
-and the three link maps of tools/project_maps.py) stand on the same canvas as the figures: test T3 checks that their
-background, panels, borders, secondary text and stage colours are the theme's, and that none of the earlier violet base
-colours is left. A drawn scene keeps the colours of its objects, and each door keeps its own hue (shown with an icon and
-a name, never by colour alone).
+The drawn pictures of the ten doors, of the sections and of the pages behind them (docs/assets/cards, docs/assets/sections)
+and the three link maps of tools/project_maps.py stand on one navigation canvas, tools/theme/asrp-nav.json: the same background, glow and frame for every section. Test T3
+checks that the background and the glow are exactly those tokens, that none of the earlier violet base colours is left,
+and that the lilac of the arrow and of the divider is used for a stroked line and for nothing else. A drawn scene keeps the colours of its objects, and each door
+keeps its own hue in its icon (shown with an icon and a name, never by colour alone).
 
 docs/assets/interactive (the WebGL app) and the figures shown only on docs/VALUATION*.md (not ours: their generators
 are left as their owner wrote them) are not checked.
@@ -29,6 +29,7 @@ import unittest
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ASSETS = os.path.join(ROOT, "docs", "assets")
 THEME = json.load(open(os.path.join(ROOT, "tools", "theme", "asrp-dark.json"), encoding="utf-8"))
+NAV = json.load(open(os.path.join(ROOT, "tools", "theme", "asrp-nav.json"), encoding="utf-8"))
 ALLOWED = {c.lower() for c in THEME["colors"].values()} | {"#1d6956", "#763d44"} | {"#ffffff", "#fff", "#000000", "#000"}
 NAMED_OK = {"none", "white", "black", "currentcolor", "transparent", "inherit"}
 # drawn pictures with their own palette: the header, the two scene pictures and the doors of the main page (tools/build_cards.py),
@@ -107,13 +108,22 @@ class ThemeTokens(unittest.TestCase):
                 seen += 1
                 with open(os.path.join(ASSETS, d, f), encoding="utf-8") as fh:
                     svg = markup_of(fh.read())
+                nav = True
+                if nav:      # the lilac of the navigation tokens: only the stroke of an arrow or of a divider
+                    svg = re.sub(r"(<path\b[^>]*\bstroke=['\"])%s(['\"])" % re.escape(NAV["arrow"]), r"\1none\2", svg, flags=re.I)
                 for h in HEX.findall(svg):
                     if h.lower() in EARLIER_BASE:
                         bad.add("%s/%s: %s" % (d, f, h))
                 for stops in re.findall(r"<linearGradient id='b'.*?</linearGradient>", svg, flags=re.S):
-                    for c in re.findall(r"stop-color='(#[0-9a-fA-F]{3,8})'", stops):
-                        if c.lower() not in ALLOWED:
+                    cs = [c.lower() for c in re.findall(r"stop-color='(#[0-9a-fA-F]{3,8})'", stops)]
+                    if nav and cs != NAV["canvas"]:
+                        bad.add("%s/%s: background %s is not the navigation canvas" % (d, f, cs))
+                    for c in cs:
+                        if not nav and c not in ALLOWED:
                             bad.add("%s/%s: background stop %s" % (d, f, c))
+                for stops in re.findall(r"<radialGradient id='g'.*?</radialGradient>", svg, flags=re.S) if nav else ():
+                    if set(c.lower() for c in re.findall(r"stop-color='(#[0-9a-fA-F]{3,8})'", stops)) != {NAV["glow"]}:
+                        bad.add("%s/%s: glow is not the navigation glow" % (d, f))
         self.assertGreater(seen, 1000)
         self.assertEqual(sorted(bad)[:40], [], "%d colours off the theme canvas" % len(bad))
 
