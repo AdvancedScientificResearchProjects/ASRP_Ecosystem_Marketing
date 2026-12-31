@@ -1687,14 +1687,14 @@
    "id": "L87",
    "from": "aion",
    "to": "school",
-   "stage": "on",
+   "stage": "plan",
    "main": false,
    "short": {
-    "en": "course check",
-    "ru": "сверка курсов"
+    "en": "lesson comparison",
+    "ru": "сверка уроков"
    },
-   "en": "An AION package compares a course with its version on the school site so that nothing is lost.",
-   "ru": "Пакет AION сверяет курс с его версией на сайте школы, чтобы ничего не потерялось.",
+   "en": "The prototype of the Course package compares the structure of a course and the titles of its lessons with the school version. It does not yet confirm that the text is intact.",
+   "ru": "Прототип пакета «Курс» сравнивает структуру курса и названия уроков с версией школы. Сохранность текста он пока не подтверждает.",
    "n": 89
   },
   {

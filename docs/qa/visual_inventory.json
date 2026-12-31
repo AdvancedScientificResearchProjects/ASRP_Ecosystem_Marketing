@@ -7522,7 +7522,7 @@
     {
       "path": "docs/assets/links/region-2-school-mobile.en.svg",
       "format": "SVG",
-      "bytes": 98136,
+      "bytes": 98207,
       "xml_valid": true,
       "width": "480",
       "height": "2773",
@@ -7546,7 +7546,7 @@
     {
       "path": "docs/assets/links/region-2-school-mobile.ru.svg",
       "format": "SVG",
-      "bytes": 101591,
+      "bytes": 101658,
       "xml_valid": true,
       "width": "480",
       "height": "2773",
@@ -7570,7 +7570,7 @@
     {
       "path": "docs/assets/links/region-2-school.en.svg",
       "format": "SVG",
-      "bytes": 101851,
+      "bytes": 101922,
       "xml_valid": true,
       "width": "1200",
       "height": "1362",
@@ -7594,7 +7594,7 @@
     {
       "path": "docs/assets/links/region-2-school.ru.svg",
       "format": "SVG",
-      "bytes": 105294,
+      "bytes": 105361,
       "xml_valid": true,
       "width": "1200",
       "height": "1362",
@@ -8098,7 +8098,7 @@
     {
       "path": "docs/assets/links/region-8-base-mobile.en.svg",
       "format": "SVG",
-      "bytes": 56508,
+      "bytes": 56579,
       "xml_valid": true,
       "width": "480",
       "height": "1080",
@@ -8122,7 +8122,7 @@
     {
       "path": "docs/assets/links/region-8-base-mobile.ru.svg",
       "format": "SVG",
-      "bytes": 57485,
+      "bytes": 57552,
       "xml_valid": true,
       "width": "480",
       "height": "1080",
@@ -8146,7 +8146,7 @@
     {
       "path": "docs/assets/links/region-8-base.en.svg",
       "format": "SVG",
-      "bytes": 57900,
+      "bytes": 57971,
       "xml_valid": true,
       "width": "1200",
       "height": "510",
@@ -8170,7 +8170,7 @@
     {
       "path": "docs/assets/links/region-8-base.ru.svg",
       "format": "SVG",
-      "bytes": 58964,
+      "bytes": 59031,
       "xml_valid": true,
       "width": "1200",
       "height": "510",

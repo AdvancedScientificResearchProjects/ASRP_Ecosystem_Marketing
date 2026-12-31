@@ -198,7 +198,7 @@ The other numbers in the picture: [Research](#research): 8, 82; [Shared base](#s
 | Who with whom | What links them |
 |---|---|
 | 88. [asrp.tech](TECH_BACKBONE.md) → [ASRP research](RESEARCH_AND_IP.md) | A share of the platform’s income is meant to pay for new research; no such payment is recorded yet.<br>*Stage:* planned or being built |
-| 89. [AION](AION_AND_AGENTS.md) → [Arcanum12th](SCHOOL.md) | An AION package compares a course with its version on the school site so that nothing is lost.<br>*Stage:* **exists today** |
+| 89. [AION](AION_AND_AGENTS.md) → [Arcanum12th](SCHOOL.md) | The prototype of the Course package compares the structure of a course and the titles of its lessons with the school version. It does not yet confirm that the text is intact.<br>*Stage:* planned or being built |
 | 90. AION → [agents hierarchy](AION_AND_AGENTS.md) | AION is to pick a specialist from the agents hierarchy for each task.<br>*Stage:* planned or being built |
 | 91. agents hierarchy → [ASRP.media](PRODUCT_MEDIA.md) | A newsroom of agents prepares drafts; people decide on publication.<br>*Stage:* **exists today** |
 | 92. [work for companies](CONTRACT_ENGINEERING.md) → ASRP research | ASRP intends to put part of the income from engineering orders into research; no such payment is recorded yet.<br>*Stage:* planned or being built |

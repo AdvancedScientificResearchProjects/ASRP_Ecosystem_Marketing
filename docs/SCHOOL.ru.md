@@ -190,7 +190,7 @@ Arcanum12th — онлайн-школа ASRP: 15 курсов, от микроэ
 
 <img align="left" width="64" src="assets/sections/in-key-school-92.svg" alt=""> **Сервер с личным ключом**<br>ИИ-ассистент автора готовит черновики и отправляет их на проверку; 88 инструментов, ни один не публикует<br>*Стадия:* <img src="assets/sections/stage-0.ru.svg" height="24" align="absmiddle" alt="работает"><br clear="left">
 
-<img align="left" width="64" src="assets/sections/in-box-school.svg" alt=""> **Пакет курсов в AION**<br>сверяет репозиторий курса с версией в школе, чтобы ничего не потерялось<br>*Стадия:* <img src="assets/sections/stage-1.ru.svg" height="24" align="absmiddle" alt="построено">, для внутренней работы<br clear="left">
+<img align="left" width="64" src="assets/sections/in-box-school.svg" alt=""> **Пакет курсов в AION**<br>прототип, который только читает: сравнивает структуру курса и названия уроков в репозитории и в школе; сохранность текста уроков он пока не подтверждает<br>*Стадия:* <img src="assets/sections/stage-5.ru.svg" height="24" align="absmiddle" alt="в разработке">, для внутренней работы<br clear="left">
 
 На любом из этих путей решение о публикации принимает человек.
 

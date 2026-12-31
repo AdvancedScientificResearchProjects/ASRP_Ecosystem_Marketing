@@ -190,7 +190,7 @@ The whole map is on the page [From a course to a product and a role](PRODUCT_LIN
 
 <img align="left" width="64" src="assets/sections/in-key-school-92.svg" alt=""> **Personal-key server**<br>the author's own AI assistant prepares drafts and submits them for review; 88 tools, none can publish<br>*Stage:* <img src="assets/sections/stage-0.en.svg" height="24" align="absmiddle" alt="running"><br clear="left">
 
-<img align="left" width="64" src="assets/sections/in-box-school-92.svg" alt=""> **AION course package**<br>compares the course repository with the school version so that nothing is lost<br>*Stage:* <img src="assets/sections/stage-1.en.svg" height="24" align="absmiddle" alt="built">, internal<br clear="left">
+<img align="left" width="64" src="assets/sections/in-box-school-92.svg" alt=""> **AION course package**<br>a prototype that only reads: it compares the structure of a course and the titles of its lessons in the repository and in the school; it does not yet confirm that the text of the lessons is intact<br>*Stage:* <img src="assets/sections/stage-2.en.svg" height="24" align="absmiddle" alt="in development">, internal<br clear="left">
 
 On every route, a person makes the decision to publish.
 
