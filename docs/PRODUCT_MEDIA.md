@@ -130,15 +130,15 @@ The channels are described in [Media and channels](MEDIA_AND_CHANNELS.md).
 
 ## Where next
 
-You have seen how ASRP tells a general reader about science. Next: where the scientific articles themselves come out. **[ASRP.science: research, journal →](PRODUCT_JOURNAL.md)**
+You have seen how we tell a general reader about science. Next: the channels, and how one piece becomes a post and a video. **[Channels and press →](MEDIA_AND_CHANNELS.md)**
 
-<a href="PRODUCT_JOURNAL.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/go-product-journal-mobile.en.svg"><img src="assets/sections/go-product-journal.en.svg" width="100%" alt="ASRP.science: research, journal"></picture></a>
+<a href="MEDIA_AND_CHANNELS.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/go-media-and-channels-mobile.en.svg"><img src="assets/sections/go-media-and-channels.en.svg" width="100%" alt="Channels and press"></picture></a>
 
 **More behind this door**
 
-<img src="assets/sections/here-product-media.en.svg" width="148" alt="ASRP.media (you are here)"> <a href="PRODUCT_JOURNAL.md"><img src="assets/sections/mini-product-journal.en.svg" width="148" alt="ASRP.science: research, journal"></a> <a href="MEDIA_AND_CHANNELS.md"><img src="assets/sections/mini-media-and-channels.en.svg" width="148" alt="Channels and press"></a> <a href="VIDEO.md"><img src="assets/sections/mini-video.en.svg" width="148" alt="Film (in the making)"></a>
+<img src="assets/sections/here-product-media.en.svg" width="148" alt="ASRP.media (you are here)"> <a href="MEDIA_AND_CHANNELS.md"><img src="assets/sections/mini-media-and-channels.en.svg" width="148" alt="Channels and press"></a> <a href="VIDEO.md"><img src="assets/sections/mini-video.en.svg" width="148" alt="Film (in the making)"></a>
 
-**ASRP.media** · [ASRP.science: research, journal](PRODUCT_JOURNAL.md) · [Channels and press](MEDIA_AND_CHANNELS.md) · [Film (in the making)](VIDEO.md)
+**ASRP.media** · [Channels and press](MEDIA_AND_CHANNELS.md) · [Film (in the making)](VIDEO.md)
 
 **Back to the door:** [Media](sections/MEDIA_AND_JOURNAL.md)
 

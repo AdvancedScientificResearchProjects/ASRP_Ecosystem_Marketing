@@ -4,13 +4,13 @@
   "scope": "docs/assets/**/*.svg and PNG twins",
   "warning": "Structural inventory is not human visual acceptance.",
   "summary": {
-    "svg": 2304,
-    "png": 2307,
+    "svg": 2303,
+    "png": 2306,
     "xml_invalid": 0,
     "png_twin_missing": 0,
     "language_twin_missing": 5,
-    "animation_missing": 2146,
-    "review_required": 2304
+    "animation_missing": 2145,
+    "review_required": 2303
   },
   "files": [
     {
@@ -304,7 +304,7 @@
     {
       "path": "docs/assets/cards/media.en.svg",
       "format": "SVG",
-      "bytes": 5614,
+      "bytes": 5612,
       "xml_valid": true,
       "width": "800",
       "height": "400",
@@ -328,7 +328,7 @@
     {
       "path": "docs/assets/cards/media.ru.svg",
       "format": "SVG",
-      "bytes": 5646,
+      "bytes": 5654,
       "xml_valid": true,
       "width": "800",
       "height": "400",
@@ -49334,7 +49334,7 @@
     {
       "path": "docs/assets/sections/open-media-mobile.en.svg",
       "format": "SVG",
-      "bytes": 7686,
+      "bytes": 7654,
       "xml_valid": true,
       "width": "358",
       "height": "318",
@@ -49344,7 +49344,7 @@
       "rect_count": 13,
       "animation_count": 0,
       "animateMotion_count": 0,
-      "min_font_size": 14.3,
+      "min_font_size": 18.0,
       "png_twin": "docs/assets/sections/open-media-mobile.en.png",
       "png_twin_missing": false,
       "language": "en",
@@ -49352,14 +49352,13 @@
       "generator_candidates": [],
       "status": "REVIEW_REQUIRED",
       "warnings": [
-        "font_below_15px",
         "no_svg_animation_tag"
       ]
     },
     {
       "path": "docs/assets/sections/open-media-mobile.ru.svg",
       "format": "SVG",
-      "bytes": 7766,
+      "bytes": 7738,
       "xml_valid": true,
       "width": "358",
       "height": "318",
@@ -49369,7 +49368,7 @@
       "rect_count": 13,
       "animation_count": 0,
       "animateMotion_count": 0,
-      "min_font_size": 15.5,
+      "min_font_size": 18.0,
       "png_twin": "docs/assets/sections/open-media-mobile.ru.png",
       "png_twin_missing": false,
       "language": "ru",
@@ -49383,7 +49382,7 @@
     {
       "path": "docs/assets/sections/open-media.en.svg",
       "format": "SVG",
-      "bytes": 8289,
+      "bytes": 8259,
       "xml_valid": true,
       "width": "766",
       "height": "262",
@@ -49407,7 +49406,7 @@
     {
       "path": "docs/assets/sections/open-media.ru.svg",
       "format": "SVG",
-      "bytes": 8365,
+      "bytes": 8339,
       "xml_valid": true,
       "width": "766",
       "height": "262",
@@ -58230,36 +58229,6 @@
       ]
     },
     {
-      "path": "docs/assets/sections/tile-journal.svg",
-      "format": "SVG",
-      "bytes": 3533,
-      "xml_valid": true,
-      "width": "120",
-      "height": "120",
-      "viewBox": "0 0 120 120",
-      "text_count": 0,
-      "path_count": 4,
-      "rect_count": 4,
-      "animation_count": 0,
-      "animateMotion_count": 0,
-      "min_font_size": null,
-      "png_twin": "docs/assets/sections/tile-journal.png",
-      "png_twin_missing": false,
-      "language": "unpaired",
-      "language_twin": null,
-      "generator_candidates": [
-        "build_diagrams.py",
-        "build_visuals.py",
-        "valuation_visuals.py",
-        "money_engine.py",
-        "money_engine_full.py"
-      ],
-      "status": "REVIEW_REQUIRED",
-      "warnings": [
-        "no_svg_animation_tag"
-      ]
-    },
-    {
       "path": "docs/assets/sections/tile-layer.svg",
       "format": "SVG",
       "bytes": 1251,
@@ -61985,7 +61954,6 @@
     "docs/assets/sections/tile-hub-school.png",
     "docs/assets/sections/tile-hub-science.png",
     "docs/assets/sections/tile-inspira.png",
-    "docs/assets/sections/tile-journal.png",
     "docs/assets/sections/tile-layer.png",
     "docs/assets/sections/tile-legal.png",
     "docs/assets/sections/tile-lines.png",

@@ -204,15 +204,15 @@ PDF не хранятся в этом репозитории<!-- /claim:wp-pdfs-
 
 ## Куда дальше
 
-Вы увидели, что уже опубликовано. Дальше: одна из самых смелых гипотез. **[Система гиперболических полей →](../docs/PRODUCT_FBHFS.ru.md)**
+Вы увидели, что уже опубликовано. Дальше: наш собственный журнал и три его статьи. **[ASRP.science: исследования, журнал →](../docs/PRODUCT_JOURNAL.ru.md)**
 
-<a href="../docs/PRODUCT_FBHFS.ru.md"><picture><source media="(max-width: 600px)" srcset="../docs/assets/sections/go-product-fbhfs-mobile.ru.svg"><img src="../docs/assets/sections/go-product-fbhfs.ru.svg" width="100%" alt="Система гиперболических полей"></picture></a>
+<a href="../docs/PRODUCT_JOURNAL.ru.md"><picture><source media="(max-width: 600px)" srcset="../docs/assets/sections/go-product-journal-mobile.ru.svg"><img src="../docs/assets/sections/go-product-journal.ru.svg" width="100%" alt="ASRP.science: исследования, журнал"></picture></a>
 
 **Ещё за этой дверью**
 
-<a href="../docs/RESEARCH_AND_IP.ru.md"><img src="../docs/assets/sections/mini-research-and-ip.ru.svg" width="148" alt="Исследования и патентные заявки"></a> <img src="../docs/assets/sections/here-whitepaper-readme.ru.svg" width="148" alt="Научные статьи (вы здесь)"> <a href="../docs/PRODUCT_FBHFS.ru.md"><img src="../docs/assets/sections/mini-product-fbhfs.ru.svg" width="148" alt="Система гиперболических полей"></a> <a href="../docs/PRODUCT_BIOPHOTONIC.ru.md"><img src="../docs/assets/sections/mini-product-biophotonic.ru.svg" width="148" alt="Биофотонная система"></a> <a href="../docs/PRODUCT_UAP_STUDY.ru.md"><img src="../docs/assets/sections/mini-product-uap-study.ru.svg" width="148" alt="Исследование UAP"></a> <a href="../docs/PRODUCT_ECOMONITOR.ru.md"><img src="../docs/assets/sections/mini-product-ecomonitor.ru.svg" width="148" alt="EcoMonitor"></a>
+<a href="../docs/RESEARCH_AND_IP.ru.md"><img src="../docs/assets/sections/mini-research-and-ip.ru.svg" width="148" alt="Исследования и патентные заявки"></a> <img src="../docs/assets/sections/here-whitepaper-readme.ru.svg" width="148" alt="Научные статьи (вы здесь)"> <a href="../docs/PRODUCT_JOURNAL.ru.md"><img src="../docs/assets/sections/mini-product-journal.ru.svg" width="148" alt="ASRP.science: исследования, журнал"></a> <a href="../docs/PRODUCT_FBHFS.ru.md"><img src="../docs/assets/sections/mini-product-fbhfs.ru.svg" width="148" alt="Система гиперболических полей"></a> <a href="../docs/PRODUCT_BIOPHOTONIC.ru.md"><img src="../docs/assets/sections/mini-product-biophotonic.ru.svg" width="148" alt="Биофотонная система"></a> <a href="../docs/PRODUCT_UAP_STUDY.ru.md"><img src="../docs/assets/sections/mini-product-uap-study.ru.svg" width="148" alt="Исследование UAP"></a> <a href="../docs/PRODUCT_ECOMONITOR.ru.md"><img src="../docs/assets/sections/mini-product-ecomonitor.ru.svg" width="148" alt="EcoMonitor"></a>
 
-[Исследования и патентные заявки](../docs/RESEARCH_AND_IP.ru.md) · **Научные статьи** · [Система гиперболических полей](../docs/PRODUCT_FBHFS.ru.md) · [Биофотонная система](../docs/PRODUCT_BIOPHOTONIC.ru.md) · [Исследование UAP](../docs/PRODUCT_UAP_STUDY.ru.md) · [EcoMonitor](../docs/PRODUCT_ECOMONITOR.ru.md)
+[Исследования и патентные заявки](../docs/RESEARCH_AND_IP.ru.md) · **Научные статьи** · [ASRP.science: исследования, журнал](../docs/PRODUCT_JOURNAL.ru.md) · [Система гиперболических полей](../docs/PRODUCT_FBHFS.ru.md) · [Биофотонная система](../docs/PRODUCT_BIOPHOTONIC.ru.md) · [Исследование UAP](../docs/PRODUCT_UAP_STUDY.ru.md) · [EcoMonitor](../docs/PRODUCT_ECOMONITOR.ru.md)
 
 **Вернуться к двери:** [Исследования и патенты](../docs/sections/RESEARCH.ru.md)
 

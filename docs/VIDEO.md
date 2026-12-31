@@ -38,9 +38,9 @@ You have seen what the film will be about. Next: where this is taught. **[School
 
 **More behind this door**
 
-<a href="PRODUCT_MEDIA.md"><img src="assets/sections/mini-product-media.en.svg" width="148" alt="ASRP.media"></a> <a href="PRODUCT_JOURNAL.md"><img src="assets/sections/mini-product-journal.en.svg" width="148" alt="ASRP.science: research, journal"></a> <a href="MEDIA_AND_CHANNELS.md"><img src="assets/sections/mini-media-and-channels.en.svg" width="148" alt="Channels and press"></a> <img src="assets/sections/here-video.en.svg" width="148" alt="Film (in the making) (you are here)">
+<a href="PRODUCT_MEDIA.md"><img src="assets/sections/mini-product-media.en.svg" width="148" alt="ASRP.media"></a> <a href="MEDIA_AND_CHANNELS.md"><img src="assets/sections/mini-media-and-channels.en.svg" width="148" alt="Channels and press"></a> <img src="assets/sections/here-video.en.svg" width="148" alt="Film (in the making) (you are here)">
 
-[ASRP.media](PRODUCT_MEDIA.md) · [ASRP.science: research, journal](PRODUCT_JOURNAL.md) · [Channels and press](MEDIA_AND_CHANNELS.md) · **Film (in the making)**
+[ASRP.media](PRODUCT_MEDIA.md) · [Channels and press](MEDIA_AND_CHANNELS.md) · **Film (in the making)**
 
 **Back to the door:** [Media](sections/MEDIA_AND_JOURNAL.md)
 

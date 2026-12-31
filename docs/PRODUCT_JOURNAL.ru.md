@@ -1,6 +1,6 @@
 **[English](PRODUCT_JOURNAL.md) | Русский**
 
-[Экосистема ASRP](../README.ru.md) → [Медиа](sections/MEDIA_AND_JOURNAL.ru.md) → **Журнал ASRP.science**
+[Экосистема ASRP](../README.ru.md) → [Исследования и патенты](sections/RESEARCH.ru.md) → **Журнал ASRP.science**
 
 # Экосистема ASRP — Журнал ASRP.science
 
@@ -21,7 +21,7 @@
 
 > Статусы и цифры на этой странице приведены на 29 декабря 2026 года. Данных о выручке журнала в архиве нет, поэтому страница описывает механизмы, а не доход.
 
-[ASRP.science](https://asrp.science) проводит исследования и рождает новые знания. Результаты выходят в собственном научном журнале, который ASRP издаёт сама. Журнал закрепляет исследование в открытом виде: текст, DOI и страница, на которую может сослаться любой. Сами исследования — на странице [Исследования и ИС](RESEARCH_AND_IP.ru.md) и в [Научном хабе ASRP](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/README.ru.md).
+[ASRP.science](https://asrp.science) — научное направление ASRP: здесь мы проводим исследования и получаем новые знания. Результаты выходят в собственном научном журнале, который мы издаём сами. Журнал закрепляет исследование в открытом виде: текст, DOI и страница, на которую может сослаться любой. Сами исследования — на странице [Исследования и ИС](RESEARCH_AND_IP.ru.md) и в [Научном хабе ASRP](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/README.ru.md).
 
 ## Что читатель видит в трёх статьях
 
@@ -128,19 +128,19 @@
 
 ## Куда дальше
 
-Вы узнали, где статья получает свой адрес. Дальше: как она превращается в пост и видео. **[Каналы и пресса →](MEDIA_AND_CHANNELS.ru.md)**
+Вы прочитали, что измерено в трёх статьях журнала. Дальше: одна из самых смелых гипотез. **[Система гиперболических полей →](PRODUCT_FBHFS.ru.md)**
 
-<a href="MEDIA_AND_CHANNELS.ru.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/go-media-and-channels-mobile.ru.svg"><img src="assets/sections/go-media-and-channels.ru.svg" width="100%" alt="Каналы и пресса"></picture></a>
+<a href="PRODUCT_FBHFS.ru.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/go-product-fbhfs-mobile.ru.svg"><img src="assets/sections/go-product-fbhfs.ru.svg" width="100%" alt="Система гиперболических полей"></picture></a>
 
 **Ещё за этой дверью**
 
-<a href="PRODUCT_MEDIA.ru.md"><img src="assets/sections/mini-product-media.ru.svg" width="148" alt="ASRP.media"></a> <img src="assets/sections/here-product-journal.ru.svg" width="148" alt="ASRP.science: исследования, журнал (вы здесь)"> <a href="MEDIA_AND_CHANNELS.ru.md"><img src="assets/sections/mini-media-and-channels.ru.svg" width="148" alt="Каналы и пресса"></a> <a href="VIDEO.ru.md"><img src="assets/sections/mini-video.ru.svg" width="148" alt="Фильм (готовится)"></a>
+<a href="RESEARCH_AND_IP.ru.md"><img src="assets/sections/mini-research-and-ip.ru.svg" width="148" alt="Исследования и патентные заявки"></a> <a href="../whitepaper/README.ru.md"><img src="assets/sections/mini-whitepaper-readme.ru.svg" width="148" alt="Научные статьи"></a> <img src="assets/sections/here-product-journal.ru.svg" width="148" alt="ASRP.science: исследования, журнал (вы здесь)"> <a href="PRODUCT_FBHFS.ru.md"><img src="assets/sections/mini-product-fbhfs.ru.svg" width="148" alt="Система гиперболических полей"></a> <a href="PRODUCT_BIOPHOTONIC.ru.md"><img src="assets/sections/mini-product-biophotonic.ru.svg" width="148" alt="Биофотонная система"></a> <a href="PRODUCT_UAP_STUDY.ru.md"><img src="assets/sections/mini-product-uap-study.ru.svg" width="148" alt="Исследование UAP"></a> <a href="PRODUCT_ECOMONITOR.ru.md"><img src="assets/sections/mini-product-ecomonitor.ru.svg" width="148" alt="EcoMonitor"></a>
 
-[ASRP.media](PRODUCT_MEDIA.ru.md) · **ASRP.science: исследования, журнал** · [Каналы и пресса](MEDIA_AND_CHANNELS.ru.md) · [Фильм (готовится)](VIDEO.ru.md)
+[Исследования и патентные заявки](RESEARCH_AND_IP.ru.md) · [Научные статьи](../whitepaper/README.ru.md) · **ASRP.science: исследования, журнал** · [Система гиперболических полей](PRODUCT_FBHFS.ru.md) · [Биофотонная система](PRODUCT_BIOPHOTONIC.ru.md) · [Исследование UAP](PRODUCT_UAP_STUDY.ru.md) · [EcoMonitor](PRODUCT_ECOMONITOR.ru.md)
 
-**Вернуться к двери:** [Медиа](sections/MEDIA_AND_JOURNAL.ru.md)
+**Вернуться к двери:** [Исследования и патенты](sections/RESEARCH.ru.md)
 
-<a href="sections/MEDIA_AND_JOURNAL.ru.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/gate-media-mobile.ru.svg"><img src="assets/sections/gate-media.ru.svg" width="100%" alt="Медиа"></picture></a>
+<a href="sections/RESEARCH.ru.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/gate-research-mobile.ru.svg"><img src="assets/sections/gate-research.ru.svg" width="100%" alt="Исследования и патенты"></picture></a>
 
 **Все десять дверей:** [Об ASRP](sections/COMPANY.ru.md) · [Исследования и патенты](sections/RESEARCH.ru.md) · [Медиа](sections/MEDIA_AND_JOURNAL.ru.md) · [Школа](sections/SCHOOL.ru.md) · [Экономика сознания](sections/GMS_AND_GFS.ru.md) · [Искусство, приборы, вещи](sections/ART_AND_GOODS.ru.md) · [Как мы зарабатываем](sections/HOW_ASRP_EARNS.ru.md) · [Партнёрам и меценатам](sections/PARTNERS_AND_PATRONS.ru.md) · [Технологии и ИИ](sections/TECHNOLOGY_AND_AI.ru.md) · [Память и хабы](sections/REPOSITORIES.ru.md)
 

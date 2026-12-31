@@ -1,6 +1,6 @@
 **English | [Русский](PRODUCT_JOURNAL.ru.md)**
 
-[ASRP ecosystem](../README.md) → [Media](sections/MEDIA_AND_JOURNAL.md) → **ASRP.science journal**
+[ASRP ecosystem](../README.md) → [Research and patents](sections/RESEARCH.md) → **ASRP.science journal**
 
 # ASRP Ecosystem — ASRP.science journal
 
@@ -21,7 +21,7 @@
 
 > Statuses and figures on this page are as of 29 December 2026. No journal revenue figure is on file, so this page describes mechanisms, not income.
 
-[ASRP.science](https://asrp.science) carries out research and creates new knowledge. The results are published in its own scientific journal, which ASRP publishes itself. The journal gives a study a permanent public form: a text, a DOI and a page that anyone can cite. The studies themselves are on [Research and IP](RESEARCH_AND_IP.md) and in the [ASRP Research Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub).
+[ASRP.science](https://asrp.science) is the science direction of ASRP: here we carry out research and gain new knowledge. The results are published in our own scientific journal, which we publish ourselves. The journal gives a study a permanent public form: a text, a DOI and a page that anyone can cite. The studies themselves are on [Research and IP](RESEARCH_AND_IP.md) and in the [ASRP Research Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub).
 
 ## What a reader sees in the three papers
 
@@ -128,19 +128,19 @@ The other publications are listed in [Research, patent applications and accredit
 
 ## Where next
 
-You have seen where an article gets its address. Next: how it becomes a post and a video. **[Channels and press →](MEDIA_AND_CHANNELS.md)**
+You have read what the three papers of the journal measured. Next: one of the boldest hypotheses. **[Hyperbolic field system →](PRODUCT_FBHFS.md)**
 
-<a href="MEDIA_AND_CHANNELS.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/go-media-and-channels-mobile.en.svg"><img src="assets/sections/go-media-and-channels.en.svg" width="100%" alt="Channels and press"></picture></a>
+<a href="PRODUCT_FBHFS.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/go-product-fbhfs-mobile.en.svg"><img src="assets/sections/go-product-fbhfs.en.svg" width="100%" alt="Hyperbolic field system"></picture></a>
 
 **More behind this door**
 
-<a href="PRODUCT_MEDIA.md"><img src="assets/sections/mini-product-media.en.svg" width="148" alt="ASRP.media"></a> <img src="assets/sections/here-product-journal.en.svg" width="148" alt="ASRP.science: research, journal (you are here)"> <a href="MEDIA_AND_CHANNELS.md"><img src="assets/sections/mini-media-and-channels.en.svg" width="148" alt="Channels and press"></a> <a href="VIDEO.md"><img src="assets/sections/mini-video.en.svg" width="148" alt="Film (in the making)"></a>
+<a href="RESEARCH_AND_IP.md"><img src="assets/sections/mini-research-and-ip.en.svg" width="148" alt="Studies and patent applications"></a> <a href="../whitepaper/README.md"><img src="assets/sections/mini-whitepaper-readme.en.svg" width="148" alt="Papers"></a> <img src="assets/sections/here-product-journal.en.svg" width="148" alt="ASRP.science: research, journal (you are here)"> <a href="PRODUCT_FBHFS.md"><img src="assets/sections/mini-product-fbhfs.en.svg" width="148" alt="Hyperbolic field system"></a> <a href="PRODUCT_BIOPHOTONIC.md"><img src="assets/sections/mini-product-biophotonic.en.svg" width="148" alt="Biophotonic system"></a> <a href="PRODUCT_UAP_STUDY.md"><img src="assets/sections/mini-product-uap-study.en.svg" width="148" alt="UAP study"></a> <a href="PRODUCT_ECOMONITOR.md"><img src="assets/sections/mini-product-ecomonitor.en.svg" width="148" alt="EcoMonitor"></a>
 
-[ASRP.media](PRODUCT_MEDIA.md) · **ASRP.science: research, journal** · [Channels and press](MEDIA_AND_CHANNELS.md) · [Film (in the making)](VIDEO.md)
+[Studies and patent applications](RESEARCH_AND_IP.md) · [Papers](../whitepaper/README.md) · **ASRP.science: research, journal** · [Hyperbolic field system](PRODUCT_FBHFS.md) · [Biophotonic system](PRODUCT_BIOPHOTONIC.md) · [UAP study](PRODUCT_UAP_STUDY.md) · [EcoMonitor](PRODUCT_ECOMONITOR.md)
 
-**Back to the door:** [Media](sections/MEDIA_AND_JOURNAL.md)
+**Back to the door:** [Research and patents](sections/RESEARCH.md)
 
-<a href="sections/MEDIA_AND_JOURNAL.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/gate-media-mobile.en.svg"><img src="assets/sections/gate-media.en.svg" width="100%" alt="Media"></picture></a>
+<a href="sections/RESEARCH.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/gate-research-mobile.en.svg"><img src="assets/sections/gate-research.en.svg" width="100%" alt="Research and patents"></picture></a>
 
 **All ten doors:** [About ASRP](sections/COMPANY.md) · [Research and patents](sections/RESEARCH.md) · [Media](sections/MEDIA_AND_JOURNAL.md) · [School](sections/SCHOOL.md) · [Consciousness economy](sections/GMS_AND_GFS.md) · [Art, devices, objects](sections/ART_AND_GOODS.md) · [How ASRP earns](sections/HOW_ASRP_EARNS.md) · [For partners and patrons](sections/PARTNERS_AND_PATRONS.md) · [Technology and AI](sections/TECHNOLOGY_AND_AI.md) · [Memory and hubs](sections/REPOSITORIES.md)
 

@@ -262,9 +262,9 @@ You have seen where ASRP runs its channels. Next: the film that is being made. *
 
 **More behind this door**
 
-<a href="PRODUCT_MEDIA.md"><img src="assets/sections/mini-product-media.en.svg" width="148" alt="ASRP.media"></a> <a href="PRODUCT_JOURNAL.md"><img src="assets/sections/mini-product-journal.en.svg" width="148" alt="ASRP.science: research, journal"></a> <img src="assets/sections/here-media-and-channels.en.svg" width="148" alt="Channels and press (you are here)"> <a href="VIDEO.md"><img src="assets/sections/mini-video.en.svg" width="148" alt="Film (in the making)"></a>
+<a href="PRODUCT_MEDIA.md"><img src="assets/sections/mini-product-media.en.svg" width="148" alt="ASRP.media"></a> <img src="assets/sections/here-media-and-channels.en.svg" width="148" alt="Channels and press (you are here)"> <a href="VIDEO.md"><img src="assets/sections/mini-video.en.svg" width="148" alt="Film (in the making)"></a>
 
-[ASRP.media](PRODUCT_MEDIA.md) · [ASRP.science: research, journal](PRODUCT_JOURNAL.md) · **Channels and press** · [Film (in the making)](VIDEO.md)
+[ASRP.media](PRODUCT_MEDIA.md) · **Channels and press** · [Film (in the making)](VIDEO.md)
 
 **Back to the door:** [Media](sections/MEDIA_AND_JOURNAL.md)
 

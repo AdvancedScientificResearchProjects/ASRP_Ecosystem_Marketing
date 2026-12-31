@@ -39,12 +39,13 @@ Every page of this repository, in the same sections and the same order as on the
 <a name="research"></a>
 ## Research and patents
 
-<a href="sections/RESEARCH.md"><img src="assets/icons/research.svg" width="44" height="44" align="left" alt="Research and patents"></a> Dreams, the hyperbolic field, UAP, nature, biophotonics; papers and patent applications.<br>[→ whole section](sections/RESEARCH.md)
+<a href="sections/RESEARCH.md"><img src="assets/icons/research.svg" width="44" height="44" align="left" alt="Research and patents"></a> Dreams, the hyperbolic field, UAP, nature, biophotonics; the journal, papers and patent applications.<br>[→ whole section](sections/RESEARCH.md)
 
 <br clear="left">
 
 - **[Research and IP](RESEARCH_AND_IP.md)**: flagship papers, patent applications with numbers and exam status, accreditations, timeline; the road from each study to a product and a course
 - **[Whitepapers](../whitepaper/README.md)**: complete publication list, abstracts, authors, external scientific references
+- **[ASRP.science: research and journal](PRODUCT_JOURNAL.md)** (*running*): carries out research and publishes it: own journal and imprint, DOI, paid reading, what is planned
 - **[FBHFS, the hyperbolic field system](PRODUCT_FBHFS.md)** (*planned*): a patent application and first laboratory pilots with yeast, blood plasma and plants; no effect established, and what test would answer the question
 - **[Biophotonic Neurodiagnostic System](PRODUCT_BIOPHOTONIC.md)** (*planned*): can faint light from the eye tell us about brain rhythms: the idea, what science knows, what nobody has measured yet
 - **[The open UAP study](PRODUCT_UAP_STUDY.md)** (*running*): a public hub where every claim is a hypothesis: what was done, what is not established, the course that grows out of it
@@ -52,12 +53,11 @@ Every page of this repository, in the same sections and the same order as on the
 
 ## Media
 
-<a href="sections/MEDIA_AND_JOURNAL.md"><img src="assets/icons/media.svg" width="44" height="44" align="left" alt="Media"></a> Interviews and articles for everyone, papers with a DOI, video and press.<br>[→ whole section](sections/MEDIA_AND_JOURNAL.md)
+<a href="sections/MEDIA_AND_JOURNAL.md"><img src="assets/icons/media.svg" width="44" height="44" align="left" alt="Media"></a> Interviews and articles for everyone, channels, video and press.<br>[→ whole section](sections/MEDIA_AND_JOURNAL.md)
 
 <br clear="left">
 
 - **[ASRP.media](PRODUCT_MEDIA.md)** (*running*): the media outlet: where it sits in the wheel, how it earns, what is built
-- **[ASRP.science: research and journal](PRODUCT_JOURNAL.md)** (*running*): carries out research and publishes it: own journal and imprint, DOI, paid reading, what is planned
 - **[Media and channels](MEDIA_AND_CHANNELS.md)**: frequency ladder, content-factory pipeline, channel inventory with reach, press topics
 - **[How ASRP earns: the film](VIDEO.md)**: a new film is being made; until it is ready, where to read the same story
 

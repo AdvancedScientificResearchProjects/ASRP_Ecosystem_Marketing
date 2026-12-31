@@ -934,7 +934,7 @@
     "icon": "~page",
     "scene": "planes",
     "stage": null,
-    "next": "PRODUCT_FBHFS",
+    "next": "PRODUCT_JOURNAL",
     "ru": {
      "head": [
       "Сны, рынок, прогнозы:",
@@ -942,7 +942,7 @@
      ],
      "sub": "Авторы, версии и ссылки",
      "desc": "Со стопки бумаги взлетают пять бумажных самолётиков. Над ними знаки тем: луна, монета, сеть, волна и звезда.",
-     "reason": "Вы увидели, что уже опубликовано. Дальше: одна из самых смелых гипотез."
+     "reason": "Вы увидели, что уже опубликовано. Дальше: наш собственный журнал и три его статьи."
     },
     "en": {
      "head": [
@@ -951,7 +951,7 @@
      ],
      "sub": "Authors, versions and links",
      "desc": "Five paper planes take off from a sheet of paper. Above them are the signs of their subjects: a moon, a coin, a network, a wave and a star.",
-     "reason": "You have seen what is published. Next: one of the boldest hypotheses."
+     "reason": "You have seen what is published. Next: our own journal and its three papers."
     },
     "facts": [
      {
@@ -1008,6 +1008,88 @@
        "GMS and GFS",
        "article, January 2025",
        "*Journal of Investment Banking and Finance*, January 2025"
+      ]
+     }
+    ]
+   },
+   "PRODUCT_JOURNAL": {
+    "icon": "science",
+    "scene": "mailboxes",
+    "stage": "works",
+    "next": "PRODUCT_FBHFS",
+    "ru": {
+     "head": [
+      "Что измерили",
+      "и что предположили."
+     ],
+     "sub": "Три статьи журнала ASRP.science",
+     "desc": "Три раскрытые статьи журнала. В 001 дыхание измерили до и после занятий, а пустые пунктирные клетки напоминают, что группы сравнения не было. 002 — эссе: в нём идеи и связи между ними, опыта нет. В 003 пунктиром показано, чего ждали, сплошным — что измерили; крестик означает, что одно из предсказаний не подтвердилось.",
+     "reason": "Вы прочитали, что измерено в трёх статьях журнала. Дальше: одна из самых смелых гипотез."
+    },
+    "en": {
+     "head": [
+      "What was measured",
+      "and what was assumed."
+     ],
+     "sub": "Three papers of ASRP.science",
+     "desc": "Three open papers of the journal. In 001 breathing was measured before and after the training, and the empty dotted boxes are a reminder that there was no comparison group. 002 is an essay: it holds ideas and the links between them, with no experiment. In 003 the dotted bar is what was expected and the solid one is what was measured; the cross means that one of the predictions was not confirmed.",
+     "reason": "You have read what the three papers of the journal measured. Next: one of the boldest hypotheses."
+    },
+    "facts": [
+     {
+      "icon": "page",
+      "stage": "works",
+      "ru": [
+       "3 статьи",
+       "у каждой свой DOI",
+       "Вышли три статьи"
+      ],
+      "en": [
+       "3 articles",
+       "each with its own DOI",
+       "Three articles are out"
+      ]
+     },
+     {
+      "icon": "globe",
+      "stage": "works",
+      "ru": [
+       "15 языков",
+       "интерфейса сайта",
+       "Сайт журнала с интерфейсом на 15 языках"
+      ],
+      "en": [
+       "15 languages",
+       "of the site interface",
+       "A journal site with 15 interface languages"
+      ]
+     },
+     {
+      "icon": "seal",
+      "stage": "works",
+      "ru": [
+       "10.66082",
+       "свой префикс DOI",
+       "под собственным префиксом ASRP — 10.66082"
+      ],
+      "en": [
+       "10.66082",
+       "ASRP's own DOI prefix",
+       "under ASRP's own prefix, 10.66082"
+      ]
+     },
+     {
+      "icon": "key",
+      "stage": "works",
+      "ru": [
+       "38 инструментов",
+       "для автора и его ИИ",
+       "Доступно 38 инструментов"
+      ],
+      "en": [
+       "38 tools",
+       "for authors and their AI",
+       "It has 38 tools"
       ]
      }
     ]
@@ -1454,7 +1536,7 @@
     "icon": "media",
     "scene": "mic",
     "stage": "works",
-    "next": "PRODUCT_JOURNAL",
+    "next": "MEDIA_AND_CHANNELS",
     "ru": {
      "head": [
       "Вопрос журналиста",
@@ -1462,7 +1544,7 @@
      ],
      "sub": "Собственное СМИ ASRP",
      "desc": "Слева микрофон и вопрос журналиста: интервью вышло в 2023 году. Справа список источников научной статьи 2024 года, в нём это интервью стоит под номером 27. Ссылка показывает, откуда взята мысль, но не доказывает её.",
-     "reason": "Вы узнали, как ASRP рассказывает о науке широкому читателю. Дальше: где выходят сами научные статьи."
+     "reason": "Вы узнали, как мы рассказываем о науке широкому читателю. Дальше: каналы и то, как один материал становится постом и видео."
     },
     "en": {
      "head": [
@@ -1471,7 +1553,7 @@
      ],
      "sub": "ASRP's own media outlet",
      "desc": "On the left are a microphone and a journalist's question: the interview came out in 2023. On the right is the reference list of a 2024 scientific paper, where this interview is number 27. The reference shows where a thought came from; it does not prove it.",
-     "reason": "You have seen how ASRP tells a general reader about science. Next: where the scientific articles themselves come out."
+     "reason": "You have seen how we tell a general reader about science. Next: the channels, and how one piece becomes a post and a video."
     },
     "facts": [
      {
@@ -1528,88 +1610,6 @@
        "29 tools",
        "for authors and their AI",
        "It has 29 tools"
-      ]
-     }
-    ]
-   },
-   "PRODUCT_JOURNAL": {
-    "icon": "science",
-    "scene": "mailboxes",
-    "stage": "works",
-    "next": "MEDIA_AND_CHANNELS",
-    "ru": {
-     "head": [
-      "Что измерили",
-      "и что предположили."
-     ],
-     "sub": "Три статьи журнала ASRP.science",
-     "desc": "Три раскрытые статьи журнала. В 001 дыхание измерили до и после занятий, а пустые пунктирные клетки напоминают, что группы сравнения не было. 002 — эссе: в нём идеи и связи между ними, опыта нет. В 003 пунктиром показано, чего ждали, сплошным — что измерили; крестик означает, что одно из предсказаний не подтвердилось.",
-     "reason": "Вы узнали, где статья получает свой адрес. Дальше: как она превращается в пост и видео."
-    },
-    "en": {
-     "head": [
-      "What was measured",
-      "and what was assumed."
-     ],
-     "sub": "Three papers of ASRP.science",
-     "desc": "Three open papers of the journal. In 001 breathing was measured before and after the training, and the empty dotted boxes are a reminder that there was no comparison group. 002 is an essay: it holds ideas and the links between them, with no experiment. In 003 the dotted bar is what was expected and the solid one is what was measured; the cross means that one of the predictions was not confirmed.",
-     "reason": "You have seen where an article gets its address. Next: how it becomes a post and a video."
-    },
-    "facts": [
-     {
-      "icon": "page",
-      "stage": "works",
-      "ru": [
-       "3 статьи",
-       "у каждой свой DOI",
-       "Вышли три статьи"
-      ],
-      "en": [
-       "3 articles",
-       "each with its own DOI",
-       "Three articles are out"
-      ]
-     },
-     {
-      "icon": "globe",
-      "stage": "works",
-      "ru": [
-       "15 языков",
-       "интерфейса сайта",
-       "Сайт журнала с интерфейсом на 15 языках"
-      ],
-      "en": [
-       "15 languages",
-       "of the site interface",
-       "A journal site with 15 interface languages"
-      ]
-     },
-     {
-      "icon": "seal",
-      "stage": "works",
-      "ru": [
-       "10.66082",
-       "свой префикс DOI",
-       "под собственным префиксом ASRP — 10.66082"
-      ],
-      "en": [
-       "10.66082",
-       "ASRP's own DOI prefix",
-       "under ASRP's own prefix, 10.66082"
-      ]
-     },
-     {
-      "icon": "key",
-      "stage": "works",
-      "ru": [
-       "38 инструментов",
-       "для автора и его ИИ",
-       "Доступно 38 инструментов"
-      ],
-      "en": [
-       "38 tools",
-       "for authors and their AI",
-       "It has 38 tools"
       ]
      }
     ]

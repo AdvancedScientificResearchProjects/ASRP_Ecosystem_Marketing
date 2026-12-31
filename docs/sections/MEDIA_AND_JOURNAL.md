@@ -4,7 +4,7 @@
 
 # Media
 
-ASRP.media is the outlet of our research group. We publish interviews with scientists and engineers, discuss our own hypotheses with them and introduce readers to the work of ASRP. In the journal ASRP.science we publish scientific papers and reports.
+ASRP.media is the outlet of our research group. We publish interviews with scientists and engineers, discuss our own hypotheses with them and introduce readers to the work of ASRP. Scientific papers and reports come out in the ASRP.science journal, described in the section "Research and patents".
 
 <picture><source media="(max-width: 600px)" srcset="../assets/sections/open-media-mobile.en.svg"><img src="../assets/sections/open-media.en.svg" width="100%" alt="Two people talk at a microphone; above them is a speech bubble with a question and an answer. On the right is a page of a scientific paper: one line in its list of references is joined to that bubble. This is how ASRP.media interviews become sources of our papers."></picture>
 
@@ -23,10 +23,6 @@ Why a research group needs outlets of its own, Denis Banchenko explained in [a 2
 <a href="../PRODUCT_MEDIA.md"><img align="left" width="84" src="../assets/sections/tile-media.svg" alt="ASRP.media"></a>
 **[ASRP.media](../PRODUCT_MEDIA.md)** · running<br>
 ASRP's own media outlet, licensed in Kazakhstan: interviews and stories on dreams, technology, health and science. AI agents help with drafts, people publish. Read it at [asrp.media](https://asrp.media).<br clear="left">
-
-<a href="../PRODUCT_JOURNAL.md"><img align="left" width="84" src="../assets/sections/tile-journal.svg" alt="The ASRP.science journal"></a>
-**[The ASRP.science journal](../PRODUCT_JOURNAL.md)** · running<br>
-A journal we publish ourselves. Three papers with a DOI are out: on the [Inspira-X breathing system](https://doi.org/10.66082/asrp-2026-001), on [reincarnation as a subject of study](https://doi.org/10.66082/asrp-2026-002) and on the [hyperbolic field](https://doi.org/10.66082/asrp-2026-003). [The site](https://asrp.science) has an interface in 15 languages.<br clear="left">
 
 <a href="../MEDIA_AND_CHANNELS.md"><img align="left" width="84" src="../assets/sections/tile-channels.svg" alt="Channels and topics"></a>
 **[Channels and topics](../MEDIA_AND_CHANNELS.md)**<br>
@@ -60,7 +56,7 @@ We also ask our guests about our own hypotheses. In a [2025 interview on hyperbo
 
 ## Audiences and channels
 
-Each kind of publication has its own task. A journal paper gives an exact address: it has a DOI, a permanent number by which it can be cited; the number itself does not confirm the result. An ASRP.media story sets the subject out for a general reader. A long video gives depth, a short video and a post give reach. In some stories of 2023 we invited readers to keep a dream diary and introduced them to the programme of the [school](../SCHOOL.md); we did not measure how many followed. The publication of the blood plasma data on LinkedIn in spring 2026 became an occasion for [discussing the results with laboratories](PARTNERS_AND_PATRONS.md#how-a-conversation-begins). All channels and the production plan: [Channels and topics](../MEDIA_AND_CHANNELS.md).
+Each kind of publication has its own task. A paper in the [ASRP.science journal](../PRODUCT_JOURNAL.md) gives an exact address: it has a DOI, a permanent number by which it can be cited; the number itself does not confirm the result. An ASRP.media story sets the subject out for a general reader. A long video gives depth, a short video and a post give reach. In some stories of 2023 we invited readers to keep a dream diary and introduced them to the programme of the [school](../SCHOOL.md); we did not measure how many followed. The publication of the blood plasma data on LinkedIn in spring 2026 became an occasion for [discussing the results with laboratories](PARTNERS_AND_PATRONS.md#how-a-conversation-begins). All channels and the production plan: [Channels and topics](../MEDIA_AND_CHANNELS.md).
 
 The outlet's income is meant to come from advertising and partner links: a story, a video and a course each have a place for a link. If it leads to our own product, we are the seller; if to another seller's goods, a commission is due to us. By the owner's account, one such case has happened: a reader followed a banner and bought a neural interface from another seller, and we received a commission. We have not published a record of the payment, so the case is not verified. The ways and their stages: [Paths to money: products](../PATHS_TO_MONEY_PRODUCTS.md).
 

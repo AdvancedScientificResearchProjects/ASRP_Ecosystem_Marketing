@@ -266,9 +266,9 @@ LinkedIn — **самый результативный отдельный кан
 
 **Ещё за этой дверью**
 
-<a href="PRODUCT_MEDIA.ru.md"><img src="assets/sections/mini-product-media.ru.svg" width="148" alt="ASRP.media"></a> <a href="PRODUCT_JOURNAL.ru.md"><img src="assets/sections/mini-product-journal.ru.svg" width="148" alt="ASRP.science: исследования, журнал"></a> <img src="assets/sections/here-media-and-channels.ru.svg" width="148" alt="Каналы и пресса (вы здесь)"> <a href="VIDEO.ru.md"><img src="assets/sections/mini-video.ru.svg" width="148" alt="Фильм (готовится)"></a>
+<a href="PRODUCT_MEDIA.ru.md"><img src="assets/sections/mini-product-media.ru.svg" width="148" alt="ASRP.media"></a> <img src="assets/sections/here-media-and-channels.ru.svg" width="148" alt="Каналы и пресса (вы здесь)"> <a href="VIDEO.ru.md"><img src="assets/sections/mini-video.ru.svg" width="148" alt="Фильм (готовится)"></a>
 
-[ASRP.media](PRODUCT_MEDIA.ru.md) · [ASRP.science: исследования, журнал](PRODUCT_JOURNAL.ru.md) · **Каналы и пресса** · [Фильм (готовится)](VIDEO.ru.md)
+[ASRP.media](PRODUCT_MEDIA.ru.md) · **Каналы и пресса** · [Фильм (готовится)](VIDEO.ru.md)
 
 **Вернуться к двери:** [Медиа](sections/MEDIA_AND_JOURNAL.ru.md)
 

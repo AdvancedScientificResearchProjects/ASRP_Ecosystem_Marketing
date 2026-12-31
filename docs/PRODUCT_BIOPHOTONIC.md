@@ -86,9 +86,9 @@ You have seen how an idea about light can be tested. Next: how a disputed object
 
 **More behind this door**
 
-<a href="RESEARCH_AND_IP.md"><img src="assets/sections/mini-research-and-ip.en.svg" width="148" alt="Studies and patent applications"></a> <a href="../whitepaper/README.md"><img src="assets/sections/mini-whitepaper-readme.en.svg" width="148" alt="Papers"></a> <a href="PRODUCT_FBHFS.md"><img src="assets/sections/mini-product-fbhfs.en.svg" width="148" alt="Hyperbolic field system"></a> <img src="assets/sections/here-product-biophotonic.en.svg" width="148" alt="Biophotonic system (you are here)"> <a href="PRODUCT_UAP_STUDY.md"><img src="assets/sections/mini-product-uap-study.en.svg" width="148" alt="UAP study"></a> <a href="PRODUCT_ECOMONITOR.md"><img src="assets/sections/mini-product-ecomonitor.en.svg" width="148" alt="EcoMonitor"></a>
+<a href="RESEARCH_AND_IP.md"><img src="assets/sections/mini-research-and-ip.en.svg" width="148" alt="Studies and patent applications"></a> <a href="../whitepaper/README.md"><img src="assets/sections/mini-whitepaper-readme.en.svg" width="148" alt="Papers"></a> <a href="PRODUCT_JOURNAL.md"><img src="assets/sections/mini-product-journal.en.svg" width="148" alt="ASRP.science: research, journal"></a> <a href="PRODUCT_FBHFS.md"><img src="assets/sections/mini-product-fbhfs.en.svg" width="148" alt="Hyperbolic field system"></a> <img src="assets/sections/here-product-biophotonic.en.svg" width="148" alt="Biophotonic system (you are here)"> <a href="PRODUCT_UAP_STUDY.md"><img src="assets/sections/mini-product-uap-study.en.svg" width="148" alt="UAP study"></a> <a href="PRODUCT_ECOMONITOR.md"><img src="assets/sections/mini-product-ecomonitor.en.svg" width="148" alt="EcoMonitor"></a>
 
-[Studies and patent applications](RESEARCH_AND_IP.md) · [Papers](../whitepaper/README.md) · [Hyperbolic field system](PRODUCT_FBHFS.md) · **Biophotonic system** · [UAP study](PRODUCT_UAP_STUDY.md) · [EcoMonitor](PRODUCT_ECOMONITOR.md)
+[Studies and patent applications](RESEARCH_AND_IP.md) · [Papers](../whitepaper/README.md) · [ASRP.science: research, journal](PRODUCT_JOURNAL.md) · [Hyperbolic field system](PRODUCT_FBHFS.md) · **Biophotonic system** · [UAP study](PRODUCT_UAP_STUDY.md) · [EcoMonitor](PRODUCT_ECOMONITOR.md)
 
 **Back to the door:** [Research and patents](sections/RESEARCH.md)
 

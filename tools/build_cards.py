@@ -10,7 +10,7 @@ C = [
  ("school", "#fbbf24", ["education"], "The school", "Школа", ["Courses: dreams, Tarot,", "breathing, engineering"], ["Курсы: сны, Таро,", "дыхание, инженерия"]),
  ("gms", "#818cf8", ["gms", "gfs"], "Consciousness economy", "Экономика сознания", ["GMS, GFS, the exchange,", "Kapusta, drift"], ["GMS, GFS, биржа,", "«Капуста», drift"]),
  ("art", "#f472b6", ["daat", "inspira", "art"], "Art, devices, objects", "Искусство, приборы, вещи", ["ASRP.art, Inspira-X, DAAT,", "dance, fashion, food"], ["ASRP.art, Inspira-X, DAAT,", "dance, fashion, питание"]),
- ("media", "#38bdf8", ["media"], "Media", "Медиа", ["ASRP.media, the journal,", "channels and press"], ["ASRP.media, журнал,", "каналы и пресса"]),
+ ("media", "#38bdf8", ["media"], "Media", "Медиа", ["ASRP.media, interviews,", "channels and press"], ["ASRP.media, интервью,", "каналы и пресса"]),
  ("tech", "#22d3ee", ["asrp"], "Technology and AI", "Технологии и ИИ", ["One account and payment,", "AION, 915 AI agents"], ["Один аккаунт и оплата,", "AION, 915 ИИ-агентов"]),
  ("money", "#facc15", ["$", "@gold"], "How ASRP earns", "Как мы зарабатываем", ["What is sold, for how much,", "where the money goes"], ["Что продаём, за сколько", "и куда идут деньги"]),
  ("partners", "#fb923c", ["@handshake"], "For partners", "Партнёрам", ["Terms, funding, markets,", "case studies, valuation"], ["Условия, финансирование,", "рынки, кейсы, оценка"]),

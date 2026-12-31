@@ -143,7 +143,7 @@
 
 <a href="../PRODUCT_JOURNAL.ru.md"><img align="left" width="84" src="../assets/sections/tile-science.svg" alt="ASRP.science: готовые исследования"></a>
 **[ASRP.science: готовые исследования](../PRODUCT_JOURNAL.ru.md)** · работает<br>
-Наш журнал. В нём вышли три статьи с DOI, постоянным номером, по которому на статью можно сослаться: [о дыхании](https://doi.org/10.66082/asrp-2026-001), [о реинкарнации](https://doi.org/10.66082/asrp-2026-002) и [о гиперболическом поле](https://doi.org/10.66082/asrp-2026-003).<br clear="left">
+Наш журнал. В нём вышли три статьи с DOI, постоянным номером, по которому на статью можно сослаться: [о дыхании](https://doi.org/10.66082/asrp-2026-001), [о реинкарнации](https://doi.org/10.66082/asrp-2026-002) и [о гиперболическом поле](https://doi.org/10.66082/asrp-2026-003). Интерфейс [сайта](https://asrp.science) есть на 15 языках.<br clear="left">
 
 <a href="https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/README.ru.md"><img align="left" width="84" src="../assets/sections/tile-openrepos.svg" alt="Открытые репозитории: как идёт работа"></a>
 **[Открытые репозитории: как идёт работа](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/README.ru.md)** · работает<br>

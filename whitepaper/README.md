@@ -204,15 +204,15 @@ If these papers help your research, citation work, or investor due-diligence —
 
 ## Where next
 
-You have seen what is published. Next: one of the boldest hypotheses. **[Hyperbolic field system →](../docs/PRODUCT_FBHFS.md)**
+You have seen what is published. Next: our own journal and its three papers. **[ASRP.science: research, journal →](../docs/PRODUCT_JOURNAL.md)**
 
-<a href="../docs/PRODUCT_FBHFS.md"><picture><source media="(max-width: 600px)" srcset="../docs/assets/sections/go-product-fbhfs-mobile.en.svg"><img src="../docs/assets/sections/go-product-fbhfs.en.svg" width="100%" alt="Hyperbolic field system"></picture></a>
+<a href="../docs/PRODUCT_JOURNAL.md"><picture><source media="(max-width: 600px)" srcset="../docs/assets/sections/go-product-journal-mobile.en.svg"><img src="../docs/assets/sections/go-product-journal.en.svg" width="100%" alt="ASRP.science: research, journal"></picture></a>
 
 **More behind this door**
 
-<a href="../docs/RESEARCH_AND_IP.md"><img src="../docs/assets/sections/mini-research-and-ip.en.svg" width="148" alt="Studies and patent applications"></a> <img src="../docs/assets/sections/here-whitepaper-readme.en.svg" width="148" alt="Papers (you are here)"> <a href="../docs/PRODUCT_FBHFS.md"><img src="../docs/assets/sections/mini-product-fbhfs.en.svg" width="148" alt="Hyperbolic field system"></a> <a href="../docs/PRODUCT_BIOPHOTONIC.md"><img src="../docs/assets/sections/mini-product-biophotonic.en.svg" width="148" alt="Biophotonic system"></a> <a href="../docs/PRODUCT_UAP_STUDY.md"><img src="../docs/assets/sections/mini-product-uap-study.en.svg" width="148" alt="UAP study"></a> <a href="../docs/PRODUCT_ECOMONITOR.md"><img src="../docs/assets/sections/mini-product-ecomonitor.en.svg" width="148" alt="EcoMonitor"></a>
+<a href="../docs/RESEARCH_AND_IP.md"><img src="../docs/assets/sections/mini-research-and-ip.en.svg" width="148" alt="Studies and patent applications"></a> <img src="../docs/assets/sections/here-whitepaper-readme.en.svg" width="148" alt="Papers (you are here)"> <a href="../docs/PRODUCT_JOURNAL.md"><img src="../docs/assets/sections/mini-product-journal.en.svg" width="148" alt="ASRP.science: research, journal"></a> <a href="../docs/PRODUCT_FBHFS.md"><img src="../docs/assets/sections/mini-product-fbhfs.en.svg" width="148" alt="Hyperbolic field system"></a> <a href="../docs/PRODUCT_BIOPHOTONIC.md"><img src="../docs/assets/sections/mini-product-biophotonic.en.svg" width="148" alt="Biophotonic system"></a> <a href="../docs/PRODUCT_UAP_STUDY.md"><img src="../docs/assets/sections/mini-product-uap-study.en.svg" width="148" alt="UAP study"></a> <a href="../docs/PRODUCT_ECOMONITOR.md"><img src="../docs/assets/sections/mini-product-ecomonitor.en.svg" width="148" alt="EcoMonitor"></a>
 
-[Studies and patent applications](../docs/RESEARCH_AND_IP.md) · **Papers** · [Hyperbolic field system](../docs/PRODUCT_FBHFS.md) · [Biophotonic system](../docs/PRODUCT_BIOPHOTONIC.md) · [UAP study](../docs/PRODUCT_UAP_STUDY.md) · [EcoMonitor](../docs/PRODUCT_ECOMONITOR.md)
+[Studies and patent applications](../docs/RESEARCH_AND_IP.md) · **Papers** · [ASRP.science: research, journal](../docs/PRODUCT_JOURNAL.md) · [Hyperbolic field system](../docs/PRODUCT_FBHFS.md) · [Biophotonic system](../docs/PRODUCT_BIOPHOTONIC.md) · [UAP study](../docs/PRODUCT_UAP_STUDY.md) · [EcoMonitor](../docs/PRODUCT_ECOMONITOR.md)
 
 **Back to the door:** [Research and patents](../docs/sections/RESEARCH.md)
 

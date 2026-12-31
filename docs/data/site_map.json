@@ -159,10 +159,10 @@
    "icon": "research",
    "en": "Research and patents",
    "ru": "Исследования и патенты",
-   "line_en": "dreams, the hyperbolic field, UAP, nature, biophotonics; papers and patent applications",
-   "line_ru": "сны, гиперболическое поле, UAP, природа, биофотоника; статьи и патентные заявки",
-   "intro_en": "Research is the centre of ASRP: everything starts here, and money is meant to return here (planned). The patent entries are applications, not patents. The registry of studies is the [ASRP Research Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub). ASRP also publishes [what did not work](../RESEARCH_AND_IP.md#results-that-did-not-confirm-the-idea): failed predictions and results at chance level.",
-   "intro_ru": "Исследования — центр ASRP: с них всё начинается, и к ним должны возвращаться деньги (план). Патентные записи — заявки, не патенты. Реестр исследований — [Научный хаб ASRP](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/README.ru.md). ASRP публикует и [то, что не подтвердилось](../RESEARCH_AND_IP.ru.md#результаты-которые-не-подтвердили-идею): несбывшиеся предсказания и результаты на уровне случайного.",
+   "line_en": "dreams, the hyperbolic field, UAP, nature, biophotonics; the journal, papers and patent applications",
+   "line_ru": "сны, гиперболическое поле, UAP, природа, биофотоника; журнал, статьи и патентные заявки",
+   "intro_en": "Research is the centre of ASRP: everything starts here, and money is meant to return here (planned). ASRP.science carries out research and publishes it in its own journal. The patent entries are applications, not patents. The registry of studies is the [ASRP Research Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub). ASRP also publishes [what did not work](../RESEARCH_AND_IP.md#results-that-did-not-confirm-the-idea): failed predictions and results at chance level.",
+   "intro_ru": "Исследования — центр ASRP: с них всё начинается, и к ним должны возвращаться деньги (план). ASRP.science проводит исследования и публикует их в собственном журнале. Патентные записи — заявки, не патенты. Реестр исследований — [Научный хаб ASRP](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/README.ru.md). ASRP публикует и [то, что не подтвердилось](../RESEARCH_AND_IP.ru.md#результаты-которые-не-подтвердили-идею): несбывшиеся предсказания и результаты на уровне случайного.",
    "card": [
     "docs/RESEARCH_AND_IP",
     {
@@ -176,7 +176,8 @@
     "docs/PRODUCT_BIOPHOTONIC",
     "docs/PRODUCT_UAP_STUDY",
     "docs/PRODUCT_ECOMONITOR",
-    "whitepaper/README"
+    "whitepaper/README",
+    "docs/PRODUCT_JOURNAL"
    ],
    "ask": [
     {
@@ -259,6 +260,15 @@
      "short_ru": "Научные статьи"
     },
     {
+     "page": "docs/PRODUCT_JOURNAL",
+     "en": "ASRP.science: research and journal",
+     "ru": "ASRP.science: исследования и журнал",
+     "desc_en": "carries out research and publishes it: own journal and imprint, DOI, paid reading, what is planned",
+     "desc_ru": "проводит исследования и публикует их: собственный журнал и издание, DOI, платное чтение, что в планах",
+     "short_en": "ASRP.science: research, journal",
+     "short_ru": "ASRP.science: исследования, журнал"
+    },
+    {
      "page": "docs/PRODUCT_FBHFS",
      "en": "FBHFS, the hyperbolic field system",
      "ru": "FBHFS, система гиперболических полей",
@@ -302,13 +312,12 @@
    "icon": "media",
    "en": "Media",
    "ru": "Медиа",
-   "line_en": "interviews and articles for everyone, papers with a DOI, video and press",
-   "line_ru": "интервью и статьи для всех, научные работы с DOI, видео и пресса",
-   "intro_en": "ASRP.media is ASRP's own media outlet. ASRP.science carries out research and publishes it in its own journal. Together they explain the research to a general reader and to specialists.",
-   "intro_ru": "ASRP.media — собственное СМИ ASRP. ASRP.science проводит исследования и публикует их в собственном журнале. Вместе они рассказывают об исследованиях широкому читателю и специалистам.",
+   "line_en": "interviews and articles for everyone, channels, video and press",
+   "line_ru": "интервью и статьи для всех, каналы, видео и пресса",
+   "intro_en": "ASRP.media is ASRP's own media outlet: interviews with scientists and engineers, stories about our work, the channels and the press archive. Scientific papers come out in the ASRP.science journal, which stands in the section \"Research and patents\".",
+   "intro_ru": "ASRP.media — собственное СМИ ASRP: интервью с учёными и инженерами, рассказы о наших работах, каналы и архив прессы. Научные статьи выходят в журнале ASRP.science; он стоит в разделе «Исследования и патенты».",
    "card": [
     "docs/PRODUCT_MEDIA",
-    "docs/PRODUCT_JOURNAL",
     "docs/MEDIA_AND_CHANNELS",
     {
      "en": "Press archive",
@@ -356,15 +365,6 @@
      "desc_ru": "СМИ: место в колесе, как зарабатывает, что построено",
      "short_en": "ASRP.media",
      "short_ru": "ASRP.media"
-    },
-    {
-     "page": "docs/PRODUCT_JOURNAL",
-     "en": "ASRP.science: research and journal",
-     "ru": "ASRP.science: исследования и журнал",
-     "desc_en": "carries out research and publishes it: own journal and imprint, DOI, paid reading, what is planned",
-     "desc_ru": "проводит исследования и публикует их: собственный журнал и издание, DOI, платное чтение, что в планах",
-     "short_en": "ASRP.science: research, journal",
-     "short_ru": "ASRP.science: исследования, журнал"
     },
     {
      "page": "docs/MEDIA_AND_CHANNELS",

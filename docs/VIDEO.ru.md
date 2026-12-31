@@ -38,9 +38,9 @@
 
 **Ещё за этой дверью**
 
-<a href="PRODUCT_MEDIA.ru.md"><img src="assets/sections/mini-product-media.ru.svg" width="148" alt="ASRP.media"></a> <a href="PRODUCT_JOURNAL.ru.md"><img src="assets/sections/mini-product-journal.ru.svg" width="148" alt="ASRP.science: исследования, журнал"></a> <a href="MEDIA_AND_CHANNELS.ru.md"><img src="assets/sections/mini-media-and-channels.ru.svg" width="148" alt="Каналы и пресса"></a> <img src="assets/sections/here-video.ru.svg" width="148" alt="Фильм (готовится) (вы здесь)">
+<a href="PRODUCT_MEDIA.ru.md"><img src="assets/sections/mini-product-media.ru.svg" width="148" alt="ASRP.media"></a> <a href="MEDIA_AND_CHANNELS.ru.md"><img src="assets/sections/mini-media-and-channels.ru.svg" width="148" alt="Каналы и пресса"></a> <img src="assets/sections/here-video.ru.svg" width="148" alt="Фильм (готовится) (вы здесь)">
 
-[ASRP.media](PRODUCT_MEDIA.ru.md) · [ASRP.science: исследования, журнал](PRODUCT_JOURNAL.ru.md) · [Каналы и пресса](MEDIA_AND_CHANNELS.ru.md) · **Фильм (готовится)**
+[ASRP.media](PRODUCT_MEDIA.ru.md) · [Каналы и пресса](MEDIA_AND_CHANNELS.ru.md) · **Фильм (готовится)**
 
 **Вернуться к двери:** [Медиа](sections/MEDIA_AND_JOURNAL.ru.md)
 

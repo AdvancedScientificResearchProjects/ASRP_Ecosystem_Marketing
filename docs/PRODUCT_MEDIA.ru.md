@@ -130,15 +130,15 @@
 
 ## Куда дальше
 
-Вы узнали, как ASRP рассказывает о науке широкому читателю. Дальше: где выходят сами научные статьи. **[ASRP.science: исследования, журнал →](PRODUCT_JOURNAL.ru.md)**
+Вы узнали, как мы рассказываем о науке широкому читателю. Дальше: каналы и то, как один материал становится постом и видео. **[Каналы и пресса →](MEDIA_AND_CHANNELS.ru.md)**
 
-<a href="PRODUCT_JOURNAL.ru.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/go-product-journal-mobile.ru.svg"><img src="assets/sections/go-product-journal.ru.svg" width="100%" alt="ASRP.science: исследования, журнал"></picture></a>
+<a href="MEDIA_AND_CHANNELS.ru.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/go-media-and-channels-mobile.ru.svg"><img src="assets/sections/go-media-and-channels.ru.svg" width="100%" alt="Каналы и пресса"></picture></a>
 
 **Ещё за этой дверью**
 
-<img src="assets/sections/here-product-media.ru.svg" width="148" alt="ASRP.media (вы здесь)"> <a href="PRODUCT_JOURNAL.ru.md"><img src="assets/sections/mini-product-journal.ru.svg" width="148" alt="ASRP.science: исследования, журнал"></a> <a href="MEDIA_AND_CHANNELS.ru.md"><img src="assets/sections/mini-media-and-channels.ru.svg" width="148" alt="Каналы и пресса"></a> <a href="VIDEO.ru.md"><img src="assets/sections/mini-video.ru.svg" width="148" alt="Фильм (готовится)"></a>
+<img src="assets/sections/here-product-media.ru.svg" width="148" alt="ASRP.media (вы здесь)"> <a href="MEDIA_AND_CHANNELS.ru.md"><img src="assets/sections/mini-media-and-channels.ru.svg" width="148" alt="Каналы и пресса"></a> <a href="VIDEO.ru.md"><img src="assets/sections/mini-video.ru.svg" width="148" alt="Фильм (готовится)"></a>
 
-**ASRP.media** · [ASRP.science: исследования, журнал](PRODUCT_JOURNAL.ru.md) · [Каналы и пресса](MEDIA_AND_CHANNELS.ru.md) · [Фильм (готовится)](VIDEO.ru.md)
+**ASRP.media** · [Каналы и пресса](MEDIA_AND_CHANNELS.ru.md) · [Фильм (готовится)](VIDEO.ru.md)
 
 **Вернуться к двери:** [Медиа](sections/MEDIA_AND_JOURNAL.ru.md)
 

@@ -143,7 +143,7 @@ Finished studies come out on the journal's site. Materials of those under way or
 
 <a href="../PRODUCT_JOURNAL.md"><img align="left" width="84" src="../assets/sections/tile-science.svg" alt="ASRP.science: finished studies"></a>
 **[ASRP.science: finished studies](../PRODUCT_JOURNAL.md)** · running<br>
-Our journal. It has released three papers with a DOI, a permanent number for citing a paper: [on breathing](https://doi.org/10.66082/asrp-2026-001), [on reincarnation](https://doi.org/10.66082/asrp-2026-002) and [on the hyperbolic field](https://doi.org/10.66082/asrp-2026-003).<br clear="left">
+Our journal. It has released three papers with a DOI, a permanent number for citing a paper: [on breathing](https://doi.org/10.66082/asrp-2026-001), [on reincarnation](https://doi.org/10.66082/asrp-2026-002) and [on the hyperbolic field](https://doi.org/10.66082/asrp-2026-003). [The site](https://asrp.science) has an interface in 15 languages.<br clear="left">
 
 <a href="https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/README.md"><img align="left" width="84" src="../assets/sections/tile-openrepos.svg" alt="Open repositories: work in progress"></a>
 **[Open repositories: work in progress](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/README.md)** · running<br>
