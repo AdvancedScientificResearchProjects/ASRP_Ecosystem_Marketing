@@ -6,13 +6,13 @@ Generated: `deterministic build (tools/gate0_inventory.py); see git log for the 
 
 ## Summary
 
-- **svg:** 2643
-- **png:** 2646
+- **svg:** 2683
+- **png:** 2686
 - **xml_invalid:** 0
 - **png_twin_missing:** 0
 - **language_twin_missing:** 5
-- **animation_missing:** 2485
-- **review_required:** 2643
+- **animation_missing:** 2525
+- **review_required:** 2683
 
 ## Files
 
@@ -983,6 +983,10 @@ Generated: `deterministic build (tools/gate0_inventory.py); see git log for the 
 | `docs/assets/sections/header-at-a-glance-mobile.ru.svg` | PASS | `0 0 480 839` | 10 | 0 | 16.6 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-at-a-glance.en.svg` | PASS | `0 0 1200 560` | 9 | 0 | 16.7 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-at-a-glance.ru.svg` | PASS | `0 0 1200 560` | 9 | 0 | 16.7 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-chains-mobile.en.svg` | PASS | `0 0 480 812` | 9 | 0 | 16.6 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-chains-mobile.ru.svg` | PASS | `0 0 480 812` | 9 | 0 | 16.6 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-chains.en.svg` | PASS | `0 0 1200 560` | 9 | 0 | 16.7 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-chains.ru.svg` | PASS | `0 0 1200 560` | 9 | 0 | 16.7 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-company-mobile.en.svg` | PASS | `0 0 480 812` | 8 | 0 | 16.6 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-company-mobile.ru.svg` | PASS | `0 0 480 812` | 8 | 0 | 16.6 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-company.en.svg` | PASS | `0 0 1200 560` | 8 | 0 | 16.7 | yes | no_svg_animation_tag |
@@ -1111,6 +1115,10 @@ Generated: `deterministic build (tools/gate0_inventory.py); see git log for the 
 | `docs/assets/sections/header-market-markets-digital-media-ads-mobile.ru.svg` | PASS | `0 0 480 839` | 11 | 0 | 16.6 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-market-markets-digital-media-ads.en.svg` | PASS | `0 0 1200 560` | 10 | 0 | 16.7 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-market-markets-digital-media-ads.ru.svg` | PASS | `0 0 1200 560` | 10 | 0 | 16.7 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-market-markets-ecommerce-crowdfunding-mobile.en.svg` | PASS | `0 0 480 812` | 9 | 0 | 16.6 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-market-markets-ecommerce-crowdfunding-mobile.ru.svg` | PASS | `0 0 480 812` | 9 | 0 | 16.6 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-market-markets-ecommerce-crowdfunding.en.svg` | PASS | `0 0 1200 560` | 9 | 0 | 16.7 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-market-markets-ecommerce-crowdfunding.ru.svg` | PASS | `0 0 1200 560` | 9 | 0 | 16.7 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-market-markets-education-online-mobile.en.svg` | PASS | `0 0 480 812` | 9 | 0 | 16.6 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-market-markets-education-online-mobile.ru.svg` | PASS | `0 0 480 812` | 9 | 0 | 16.6 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-market-markets-education-online.en.svg` | PASS | `0 0 1200 560` | 9 | 0 | 16.7 | yes | no_svg_animation_tag |
@@ -1247,6 +1255,10 @@ Generated: `deterministic build (tools/gate0_inventory.py); see git log for the 
 | `docs/assets/sections/header-paths-to-money-products-mobile.ru.svg` | PASS | `0 0 480 812` | 8 | 0 | 16.6 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-paths-to-money-products.en.svg` | PASS | `0 0 1200 560` | 8 | 0 | 16.7 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-paths-to-money-products.ru.svg` | PASS | `0 0 1200 560` | 8 | 0 | 16.7 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-paths-to-money-research-mobile.en.svg` | PASS | `0 0 480 812` | 9 | 0 | 16.6 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-paths-to-money-research-mobile.ru.svg` | PASS | `0 0 480 839` | 10 | 0 | 16.6 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-paths-to-money-research.en.svg` | PASS | `0 0 1200 560` | 9 | 0 | 16.7 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-paths-to-money-research.ru.svg` | PASS | `0 0 1200 560` | 9 | 0 | 16.7 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-product-art-mobile.en.svg` | PASS | `0 0 480 812` | 8 | 0 | 16.6 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-product-art-mobile.ru.svg` | PASS | `0 0 480 839` | 9 | 0 | 16.6 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-product-art.en.svg` | PASS | `0 0 1200 560` | 8 | 0 | 16.7 | yes | no_svg_animation_tag |
@@ -1299,6 +1311,10 @@ Generated: `deterministic build (tools/gate0_inventory.py); see git log for the 
 | `docs/assets/sections/header-product-inspira-x-mobile.ru.svg` | PASS | `0 0 480 812` | 8 | 0 | 16.6 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-product-inspira-x.en.svg` | PASS | `0 0 1200 560` | 8 | 0 | 16.7 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-product-inspira-x.ru.svg` | PASS | `0 0 1200 560` | 8 | 0 | 16.7 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-product-journal-mobile.en.svg` | PASS | `0 0 480 812` | 10 | 0 | 16.6 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-product-journal-mobile.ru.svg` | PASS | `0 0 480 839` | 11 | 0 | 16.6 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-product-journal.en.svg` | PASS | `0 0 1200 560` | 10 | 0 | 16.7 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-product-journal.ru.svg` | PASS | `0 0 1200 560` | 10 | 0 | 16.7 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-product-kapusta-mobile.en.svg` | PASS | `0 0 480 812` | 8 | 0 | 16.6 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-product-kapusta-mobile.ru.svg` | PASS | `0 0 480 839` | 9 | 0 | 16.6 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-product-kapusta.en.svg` | PASS | `0 0 1200 560` | 8 | 0 | 16.7 | yes | no_svg_animation_tag |
@@ -1307,6 +1323,10 @@ Generated: `deterministic build (tools/gate0_inventory.py); see git log for the 
 | `docs/assets/sections/header-product-lines-mobile.ru.svg` | PASS | `0 0 480 812` | 8 | 0 | 16.6 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-product-lines.en.svg` | PASS | `0 0 1200 560` | 8 | 0 | 16.7 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-product-lines.ru.svg` | PASS | `0 0 1200 560` | 8 | 0 | 16.7 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-product-media-mobile.en.svg` | PASS | `0 0 480 812` | 10 | 0 | 16.6 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-product-media-mobile.ru.svg` | PASS | `0 0 480 812` | 10 | 0 | 16.6 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-product-media.en.svg` | PASS | `0 0 1200 560` | 10 | 0 | 16.7 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-product-media.ru.svg` | PASS | `0 0 1200 560` | 10 | 0 | 16.7 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-product-uap-study-mobile.en.svg` | PASS | `0 0 480 812` | 8 | 0 | 16.6 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-product-uap-study-mobile.ru.svg` | PASS | `0 0 480 812` | 8 | 0 | 16.6 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-product-uap-study.en.svg` | PASS | `0 0 1200 560` | 8 | 0 | 16.7 | yes | no_svg_animation_tag |
@@ -1323,6 +1343,10 @@ Generated: `deterministic build (tools/gate0_inventory.py); see git log for the 
 | `docs/assets/sections/header-repos-mobile.ru.svg` | PASS | `0 0 480 812` | 8 | 0 | 16.6 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-repos.en.svg` | PASS | `0 0 1200 560` | 8 | 0 | 16.7 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-repos.ru.svg` | PASS | `0 0 1200 560` | 8 | 0 | 16.7 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-research-and-ip-mobile.en.svg` | PASS | `0 0 480 812` | 9 | 0 | 16.6 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-research-and-ip-mobile.ru.svg` | PASS | `0 0 480 839` | 10 | 0 | 16.6 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-research-and-ip.en.svg` | PASS | `0 0 1200 560` | 9 | 0 | 16.7 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-research-and-ip.ru.svg` | PASS | `0 0 1200 560` | 9 | 0 | 16.7 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-research-mobile.en.svg` | PASS | `0 0 480 812` | 8 | 0 | 16.6 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-research-mobile.ru.svg` | PASS | `0 0 480 812` | 8 | 0 | 16.6 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-research.en.svg` | PASS | `0 0 1200 560` | 8 | 0 | 16.7 | yes | no_svg_animation_tag |
@@ -1331,6 +1355,10 @@ Generated: `deterministic build (tools/gate0_inventory.py); see git log for the 
 | `docs/assets/sections/header-roadmap-mobile.ru.svg` | PASS | `0 0 480 812` | 8 | 0 | 16.6 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-roadmap.en.svg` | PASS | `0 0 1200 560` | 8 | 0 | 16.7 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-roadmap.ru.svg` | PASS | `0 0 1200 560` | 8 | 0 | 16.7 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-roles-mobile.en.svg` | PASS | `0 0 480 812` | 9 | 0 | 16.6 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-roles-mobile.ru.svg` | PASS | `0 0 480 839` | 10 | 0 | 16.6 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-roles.en.svg` | PASS | `0 0 1200 560` | 9 | 0 | 16.7 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-roles.ru.svg` | PASS | `0 0 1200 560` | 9 | 0 | 16.7 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-school-mobile.en.svg` | PASS | `0 0 480 812` | 8 | 0 | 16.6 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-school-mobile.ru.svg` | PASS | `0 0 480 839` | 9 | 0 | 16.6 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-school.en.svg` | PASS | `0 0 1200 560` | 8 | 0 | 16.7 | yes | no_svg_animation_tag |
@@ -1347,10 +1375,18 @@ Generated: `deterministic build (tools/gate0_inventory.py); see git log for the 
 | `docs/assets/sections/header-team-mobile.ru.svg` | PASS | `0 0 480 812` | 11 | 0 | 16.6 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-team.en.svg` | PASS | `0 0 1200 560` | 11 | 0 | 16.7 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-team.ru.svg` | PASS | `0 0 1200 560` | 11 | 0 | 16.7 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-tech-backbone-mobile.en.svg` | PASS | `0 0 480 812` | 8 | 0 | 16.6 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-tech-backbone-mobile.ru.svg` | PASS | `0 0 480 812` | 8 | 0 | 16.6 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-tech-backbone.en.svg` | PASS | `0 0 1200 560` | 8 | 0 | 16.7 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-tech-backbone.ru.svg` | PASS | `0 0 1200 560` | 8 | 0 | 16.7 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-tech-mobile.en.svg` | PASS | `0 0 480 812` | 9 | 0 | 16.6 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-tech-mobile.ru.svg` | PASS | `0 0 480 839` | 10 | 0 | 16.6 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-tech.en.svg` | PASS | `0 0 1200 560` | 9 | 0 | 16.7 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-tech.ru.svg` | PASS | `0 0 1200 560` | 9 | 0 | 16.7 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-track-record-mobile.en.svg` | PASS | `0 0 480 812` | 9 | 0 | 16.6 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-track-record-mobile.ru.svg` | PASS | `0 0 480 839` | 10 | 0 | 16.6 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-track-record.en.svg` | PASS | `0 0 1200 560` | 9 | 0 | 16.7 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-track-record.ru.svg` | PASS | `0 0 1200 560` | 9 | 0 | 16.7 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-valuation-mobile.en.svg` | PASS | `0 0 480 812` | 15 | 0 | 16.6 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-valuation-mobile.ru.svg` | PASS | `0 0 480 812` | 15 | 0 | 16.6 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-valuation-summary-mobile.en.svg` | PASS | `0 0 480 812` | 8 | 0 | 16.6 | yes | no_svg_animation_tag |
@@ -1363,6 +1399,10 @@ Generated: `deterministic build (tools/gate0_inventory.py); see git log for the 
 | `docs/assets/sections/header-video-mobile.ru.svg` | PASS | `0 0 480 812` | 8 | 0 | 16.6 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-video.en.svg` | PASS | `0 0 1200 560` | 8 | 0 | 16.7 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-video.ru.svg` | PASS | `0 0 1200 560` | 8 | 0 | 16.7 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-what-asrp-sells-mobile.en.svg` | PASS | `0 0 480 812` | 9 | 0 | 16.6 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-what-asrp-sells-mobile.ru.svg` | PASS | `0 0 480 812` | 9 | 0 | 16.6 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-what-asrp-sells.en.svg` | PASS | `0 0 1200 560` | 9 | 0 | 16.7 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-what-asrp-sells.ru.svg` | PASS | `0 0 1200 560` | 9 | 0 | 16.7 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-where-things-are-mobile.en.svg` | PASS | `0 0 480 812` | 8 | 0 | 16.6 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-where-things-are-mobile.ru.svg` | PASS | `0 0 480 812` | 8 | 0 | 16.6 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-where-things-are.en.svg` | PASS | `0 0 1200 560` | 8 | 0 | 16.7 | yes | no_svg_animation_tag |

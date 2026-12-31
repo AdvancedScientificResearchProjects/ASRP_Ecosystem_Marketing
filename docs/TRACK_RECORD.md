@@ -7,9 +7,9 @@
 <!-- section-nav:start -->
 <!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-track-record-mobile.en.svg"><img src="assets/sections/open-track-record.en.svg" width="100%" alt="A cork board with nine cards. A thread links the cases: UAP, plasma, forecasts, the field, an archive, public events, the crystal, a banner and an application."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-track-record-mobile.en.svg"><img src="assets/sections/header-track-record.en.svg" width="100%" alt="A dotted line leads from an ASRP.media banner to a question about payment evidence. The owner reported a sales commission. No payment record has been published."></picture>
 
-*A cork board with nine cards. A thread links the cases: UAP, plasma, forecasts, the field, an archive, public events, the crystal, a banner and an application.*
+*A dotted line leads from an ASRP.media banner to a question about payment evidence. The owner reported a sales commission. No payment record has been published.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-track-record-mobile.en.svg"><img src="assets/sections/facts-track-record.en.svg" width="100%" alt="In short. 9 cases: good and bad; Since 2017: a Florida company; 2023–2024: papers on dreams; 2025–2026: pilots and a journal"></picture>
 
@@ -33,6 +33,10 @@
 This list names what was built and studied in each period. It does not mean unbroken work.
 
 ## Track Record & Case Studies
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-track-record-mobile.en.svg"><img src="assets/sections/open-track-record.en.svg" width="100%" alt="A cork board with nine cards. A thread links the cases: UAP, plasma, forecasts, the field, an archive, public events, the crystal, a banner and an application."></picture>
+
+*A cork board with nine cards. A thread links the cases: UAP, plasma, forecasts, the field, an archive, public events, the crystal, a banner and an application.*
 
 > Events reported by the project. Most are owner-reported and not independently verified; see the evidence status below.
 

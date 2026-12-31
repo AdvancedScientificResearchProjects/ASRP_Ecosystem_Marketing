@@ -7,9 +7,9 @@
 <!-- section-nav:start -->
 <!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-tech-backbone-mobile.en.svg"><img src="assets/sections/open-tech-backbone.en.svg" width="100%" alt="A large key and four houses: ASRP&#x27;s school, news site, journal and art marketplace. The key is an account on the fifth site, asrp.tech: a person registers once and uses it to enter each of them."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-tech-backbone-mobile.en.svg"><img src="assets/sections/header-tech-backbone.en.svg" width="100%" alt="Two halves of a connector illustrate how a product integrates with asrp.tech. Each product registers its items and prices and uses shared accounts and payments."></picture>
 
-*A large key and four houses: ASRP's school, news site, journal and art marketplace. The key is an account on the fifth site, asrp.tech: a person registers once and uses it to enter each of them.*
+*Two halves of a connector illustrate how a product integrates with asrp.tech. Each product registers its items and prices and uses shared accounts and payments.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-tech-backbone-mobile.en.svg"><img src="assets/sections/facts-tech-backbone.en.svg" width="100%" alt="In short. ASRP ID: one login for five sites (running); 5 products: already work together (running); One checkout: through Stripe or PayPal (built); 80% to the author: 20% to the platform (built)"></picture>
 
@@ -24,6 +24,10 @@
 In the [money wheel](MONEY_WHEEL.md), asrp.tech holds two of the five steps: the one account and the ecosystem payment.
 
 ## The one rule
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-tech-backbone-mobile.en.svg"><img src="assets/sections/open-tech-backbone.en.svg" width="100%" alt="A large key and four houses: ASRP&#x27;s school, news site, journal and art marketplace. The key is an account on the fifth site, asrp.tech: a person registers once and uses it to enter each of them."></picture>
+
+*A large key and four houses: ASRP's school, news site, journal and art marketplace. The key is an account on the fifth site, asrp.tech: a person registers once and uses it to enter each of them.*
 
 asrp.tech answers "who is this person, and are they accredited?" The product decides what that person may do.
 

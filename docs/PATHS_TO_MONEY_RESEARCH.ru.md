@@ -7,9 +7,9 @@
 <!-- section-nav:start -->
 <!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-paths-to-money-research-mobile.ru.svg"><img src="assets/sections/open-paths-to-money-research.ru.svg" width="100%" alt="Станция-лаборатория, от неё расходятся четыре пути: UAP, плазма крови, сельское хозяйство и прогнозы. Вагончик только отправился."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-paths-to-money-research-mobile.ru.svg"><img src="assets/sections/header-paths-to-money-research.ru.svg" width="100%" alt="Детали условного механизма разнесены вдоль одной оси. Это иллюстрация метода обратного проектирования. Открытое исследование UAP носит описательный характер."></picture>
 
-*Станция-лаборатория, от неё расходятся четыре пути: UAP, плазма крови, сельское хозяйство и прогнозы. Вагончик только отправился.*
+*Детали условного механизма разнесены вдоль одной оси. Это иллюстрация метода обратного проектирования. Открытое исследование UAP носит описательный характер.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-paths-to-money-research-mobile.ru.svg"><img src="assets/sections/facts-paths-to-money-research.ru.svg" width="100%" alt="Главное. UAP: открытый репозиторий (работает); Плазма крови: открытый репозиторий (работает); Растения: открытый репозиторий (работает); Прогнозы GFS: поток в разработке (в разработке)"></picture>
 
@@ -18,6 +18,10 @@
 > Статусы и цифры на этой странице приведены на 2 квартал 2026, если не указана другая дата. Это наши собственные данные; независимо они не перепроверялись. Строки с датой 29 декабря 2026 обновлены в этот день; строки без даты по-прежнему описывают 2 квартал 2026.
 
 ## Пути к деньгам
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-paths-to-money-research-mobile.ru.svg"><img src="assets/sections/open-paths-to-money-research.ru.svg" width="100%" alt="Станция-лаборатория, от неё расходятся четыре пути: UAP, плазма крови, сельское хозяйство и прогнозы. Вагончик только отправился."></picture>
+
+*Станция-лаборатория, от неё расходятся четыре пути: UAP, плазма крови, сельское хозяйство и прогнозы. Вагончик только отправился.*
 
 **У каждого направления есть конкретная воронка монетизации — не теория, а задокументированный путь от исследования к выручке.**
 

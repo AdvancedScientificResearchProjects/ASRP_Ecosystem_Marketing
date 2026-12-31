@@ -7,9 +7,9 @@
 <!-- section-nav:start -->
 <!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-research-and-ip-mobile.ru.svg"><img src="assets/sections/open-research-and-ip.ru.svg" width="100%" alt="Гора и два родника: под знаком луны и под знаком изогнутого пространства. Каждый ручей проходит мимо статьи и впадает в озеро, где на острове стоит школа."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-research-and-ip-mobile.ru.svg"><img src="assets/sections/header-research-and-ip.ru.svg" width="100%" alt="Две дуги связывают модели GMS и GFS. Статья 2025 года описывает их архитектуру без экспериментальных данных."></picture>
 
-*Гора и два родника: под знаком луны и под знаком изогнутого пространства. Каждый ручей проходит мимо статьи и впадает в озеро, где на острове стоит школа.*
+*Две дуги связывают модели GMS и GFS. Статья 2025 года описывает их архитектуру без экспериментальных данных.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-research-and-ip-mobile.ru.svg"><img src="assets/sections/facts-research-and-ip.ru.svg" width="100%" alt="Главное. 11 публикаций: и отчётов; 366 снов: в исследовании 2024 года; 7 заявок: поданы, 6 семейств; 3 регистрации: авторских прав в США"></picture>
 
@@ -38,6 +38,10 @@
 Полный список публикаций: [whitepaper/README.ru.md](../whitepaper/README.ru.md).
 
 ## От исследования до товара и курса
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-research-and-ip-mobile.ru.svg"><img src="assets/sections/open-research-and-ip.ru.svg" width="100%" alt="Гора и два родника: под знаком луны и под знаком изогнутого пространства. Каждый ручей проходит мимо статьи и впадает в озеро, где на острове стоит школа."></picture>
+
+*Гора и два родника: под знаком луны и под знаком изогнутого пространства. Каждый ручей проходит мимо статьи и впадает в озеро, где на острове стоит школа.*
 
 Исследования — центр экосистемы, и с них начинаются курсы и товары на этой странице. Главных линий две: **сны** и **гиперболическое поле**. Некоторые исследования становятся и курсами школы. Третья тема, исследование неопознанных аномальных явлений (UAP), стоит рядом и соединяется с ними через школу. Исследование здесь — тема, которая стоит за товаром, а не доказательство, что товар действует.
 

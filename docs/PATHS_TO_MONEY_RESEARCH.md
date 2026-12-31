@@ -7,9 +7,9 @@
 <!-- section-nav:start -->
 <!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-paths-to-money-research-mobile.en.svg"><img src="assets/sections/open-paths-to-money-research.en.svg" width="100%" alt="A laboratory station with four tracks leading out of it: UAP, blood plasma, agriculture and forecasts. The carriage has only just set off."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-paths-to-money-research-mobile.en.svg"><img src="assets/sections/header-paths-to-money-research.en.svg" width="100%" alt="The parts of an illustrative mechanism are separated along one axis to show the idea of reverse engineering. The open UAP study is descriptive."></picture>
 
-*A laboratory station with four tracks leading out of it: UAP, blood plasma, agriculture and forecasts. The carriage has only just set off.*
+*The parts of an illustrative mechanism are separated along one axis to show the idea of reverse engineering. The open UAP study is descriptive.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-paths-to-money-research-mobile.en.svg"><img src="assets/sections/facts-paths-to-money-research.en.svg" width="100%" alt="In short. UAP: an open repository (running); Blood plasma: an open repository (running); Plants: an open repository (running); GFS forecasts: in the making (in development)"></picture>
 
@@ -18,6 +18,10 @@
 > Statuses and figures on this page are as of 2026-Q2 unless a date is given. They are our own data; they have not been independently re-verified. Lines dated 29 December 2026 were updated on that day; undated lines still describe Q2 2026.
 
 ## Paths to Money
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-paths-to-money-research-mobile.en.svg"><img src="assets/sections/open-paths-to-money-research.en.svg" width="100%" alt="A laboratory station with four tracks leading out of it: UAP, blood plasma, agriculture and forecasts. The carriage has only just set off."></picture>
+
+*A laboratory station with four tracks leading out of it: UAP, blood plasma, agriculture and forecasts. The carriage has only just set off.*
 
 **Each direction has a concrete monetization funnel — not theory, but a documented route from research to revenue.**
 

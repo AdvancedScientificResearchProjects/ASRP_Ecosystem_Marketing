@@ -7,9 +7,9 @@
 <!-- section-nav:start -->
 <!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-what-asrp-sells-mobile.ru.svg"><img src="assets/sections/open-what-asrp-sells.ru.svg" width="100%" alt="Длинный чек. На нём курсы, разработка, искусство, вещи и книги, а цвет точки показывает стадию каждой строки."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-what-asrp-sells-mobile.ru.svg"><img src="assets/sections/header-what-asrp-sells.ru.svg" width="100%" alt="Веер карт иллюстрирует замысел учебной колоды Таро. Запуск намечен на июнь 2027 года. Цена пока не назначена."></picture>
 
-*Длинный чек. На нём курсы, разработка, искусство, вещи и книги, а цвет точки показывает стадию каждой строки.*
+*Веер карт иллюстрирует замысел учебной колоды Таро. Запуск намечен на июнь 2027 года. Цена пока не назначена.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-what-asrp-sells-mobile.ru.svg"><img src="assets/sections/facts-what-asrp-sells.ru.svg" width="100%" alt="Главное. 4 позиции: доступны сегодня (работает); 3 позиции: включит владелец (построено); 11 позиций: делаются (в разработке); 20 позиций: решение принято (план)"></picture>
 
@@ -26,6 +26,10 @@
 Всего позиций: 38. Работает — 4, построено — 3, в разработке — 11, в планах — 20.
 
 ## В продаже или по заявке уже сегодня
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-what-asrp-sells-mobile.ru.svg"><img src="assets/sections/open-what-asrp-sells.ru.svg" width="100%" alt="Длинный чек. На нём курсы, разработка, искусство, вещи и книги, а цвет точки показывает стадию каждой строки."></picture>
+
+*Длинный чек. На нём курсы, разработка, искусство, вещи и книги, а цвет точки показывает стадию каждой строки.*
 
 - **[Курсы школы](SCHOOL.ru.md)**: 14 курсов, от 1 480 до 9 990 долларов (опубликованная цена); у 4 программа готова, у 10 ещё пишется
 - **[Обучение команды от трёх человек](SCHOOL.ru.md)**: форма заявки есть на странице каждого курса

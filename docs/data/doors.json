@@ -890,7 +890,8 @@
      ],
      "sub": "11 публикаций и отчётов, 7 патентных заявок",
      "desc": "Гора и два родника: под знаком луны и под знаком изогнутого пространства. Каждый ручей проходит мимо статьи и впадает в озеро, где на острове стоит школа.",
-     "reason": "Вы узнали, что изучает ASRP и какие заявки подала. Дальше: сами статьи."
+     "reason": "Вы узнали, что изучает ASRP и какие заявки подала. Дальше: сами статьи.",
+     "hdesc": "Две дуги связывают модели GMS и GFS. Статья 2025 года описывает их архитектуру без экспериментальных данных."
     },
     "en": {
      "head": [
@@ -899,7 +900,8 @@
      ],
      "sub": "11 papers and reports, 7 patent applications",
      "desc": "A mountain with two springs, one under the sign of the moon, one under the sign of curved space. Each stream passes a paper and flows into a lake with a school on its island.",
-     "reason": "You know what ASRP studies and which applications it has filed. Next: the papers themselves."
+     "reason": "You know what ASRP studies and which applications it has filed. Next: the papers themselves.",
+     "hdesc": "Two arcs connect GMS and GFS. The 2025 paper describes their architecture and reports no experimental data."
     },
     "facts": [
      {
@@ -958,7 +960,8 @@
        "3 registrations (works, not patents)"
       ]
      }
-    ]
+    ],
+    "header": "header-research-and-ip"
    },
    "whitepaper/README": {
     "icon": "~page",
@@ -1057,7 +1060,8 @@
      ],
      "sub": "Три статьи журнала ASRP.science",
      "desc": "Три раскрытые статьи журнала. В 001 дыхание измерили до и после занятий, а пустые пунктирные клетки напоминают, что группы сравнения не было. 002 — эссе: в нём идеи и связи между ними, опыта нет. В 003 пунктиром показано, чего ждали, сплошным — что измерили; крестик означает, что одно из предсказаний не подтвердилось.",
-     "reason": "Вы прочитали, что измерено в трёх статьях журнала. Дальше: одна из самых смелых гипотез."
+     "reason": "Вы прочитали, что измерено в трёх статьях журнала. Дальше: одна из самых смелых гипотез.",
+     "hdesc": "На развороте журнала указан DOI отчёта о гиперболическом поле. По идентификатору 10.66082/asrp-2026-003 можно найти публикацию и сослаться на неё."
     },
     "en": {
      "head": [
@@ -1066,7 +1070,8 @@
      ],
      "sub": "Three papers of ASRP.science",
      "desc": "Three open papers of the journal. In 001 breathing was measured before and after the training, and the empty dotted boxes are a reminder that there was no comparison group. 002 is an essay: it holds ideas and the links between them, with no experiment. In 003 the dotted bar is what was expected and the solid one is what was measured; the cross means that one of the predictions was not confirmed.",
-     "reason": "You have read what the three papers of the journal measured. Next: one of the boldest hypotheses."
+     "reason": "You have read what the three papers of the journal measured. Next: one of the boldest hypotheses.",
+     "hdesc": "An open journal displays the field report’s DOI. Readers can locate and cite the publication using 10.66082/asrp-2026-003."
     },
     "facts": [
      {
@@ -1125,7 +1130,8 @@
        "It has 38 tools"
       ]
      }
-    ]
+    ],
+    "header": "header-product-journal"
    },
    "PRODUCT_FBHFS": {
     "icon": "fbhfs",
@@ -1589,7 +1595,8 @@
      ],
      "sub": "Собственное СМИ ASRP",
      "desc": "Слева микрофон и вопрос журналиста: интервью вышло в 2023 году. Справа список источников научной статьи 2024 года, в нём это интервью стоит под номером 27. Ссылка показывает, откуда взята мысль, но не доказывает её.",
-     "reason": "Вы узнали, как мы рассказываем о науке широкому читателю. Дальше: каналы и то, как один материал становится постом и видео."
+     "reason": "Вы узнали, как мы рассказываем о науке широкому читателю. Дальше: каналы и то, как один материал становится постом и видео.",
+     "hdesc": "Рядом с условной моделью атома стоит обозначение московия. В интервью о применении элемента 115 исследователь из Дубны объясняет, как мало времени живут полученные атомы."
     },
     "en": {
      "head": [
@@ -1598,7 +1605,8 @@
      ],
      "sub": "ASRP's own media outlet",
      "desc": "On the left are a microphone and a journalist's question: the interview came out in 2023. On the right is the reference list of a 2024 scientific paper, where this interview is number 27. The reference shows where a thought came from; it does not prove it.",
-     "reason": "You have seen how we tell a general reader about science. Next: the channels, and how one piece becomes a post and a video."
+     "reason": "You have seen how we tell a general reader about science. Next: the channels, and how one piece becomes a post and a video.",
+     "hdesc": "A schematic atom appears alongside the symbol for moscovium. Asked about potential uses of element 115, a researcher in Dubna describes the short lifetimes of the atoms produced."
     },
     "facts": [
      {
@@ -1657,7 +1665,8 @@
        "It has 29 tools"
       ]
      }
-    ]
+    ],
+    "header": "header-product-media"
    },
    "MEDIA_AND_CHANNELS": {
     "icon": "~chat",
@@ -1980,7 +1989,8 @@
      ],
      "sub": "16 ролей и что для них нужно",
      "desc": "Вешалка и зеркало. На крючках берет, каска, шапочка выпускника и шляпа журналиста, а последний крючок ждёт вас.",
-     "reason": "Вы нашли свою роль. Дальше: что можно сделать со сном, который вы запомнили."
+     "reason": "Вы нашли свою роль. Дальше: что можно сделать со сном, который вы запомнили.",
+     "hdesc": "Сечения условного объекта иллюстрируют задачу инженера в исследовании UAP. По наблюдаемой форме ещё нельзя установить устройство объекта. Программа подготовки инженеров в разработке."
     },
     "en": {
      "head": [
@@ -1989,7 +1999,8 @@
      ],
      "sub": "16 roles and what they take",
      "desc": "A coat rack and a mirror. On the hooks are a beret, a helmet, a graduate's cap and a journalist's hat, and the last hook is waiting for you.",
-     "reason": "You have found your role. Next: what can be done with a dream you remember."
+     "reason": "You have found your role. Next: what can be done with a dream you remember.",
+     "hdesc": "Sections of an illustrative object show an engineering problem in UAP research. Its visible shape alone cannot reveal its construction. The training programme is in development."
     },
     "facts": [
      {
@@ -2048,7 +2059,8 @@
        "The company memory holds 1,274 facts"
       ]
      }
-    ]
+    ],
+    "header": "header-roles"
    }
   },
   "gms": {
@@ -3343,7 +3355,8 @@
      ],
      "sub": "Все 38 позиций, у каждой своя стадия",
      "desc": "Длинный чек. На нём курсы, разработка, искусство, вещи и книги, а цвет точки показывает стадию каждой строки.",
-     "reason": "Вы увидели весь список. Дальше: восемь кругов, по которым должны ходить деньги."
+     "reason": "Вы увидели весь список. Дальше: восемь кругов, по которым должны ходить деньги.",
+     "hdesc": "Веер карт иллюстрирует замысел учебной колоды Таро. Запуск намечен на июнь 2027 года. Цена пока не назначена."
     },
     "en": {
      "head": [
@@ -3352,7 +3365,8 @@
      ],
      "sub": "All 38 items, each with its stage",
      "desc": "A long receipt. It lists courses, engineering, art, goods and books, and the colour of the dot shows the stage of each line.",
-     "reason": "You have seen the whole list. Next: the eight circles money is meant to travel."
+     "reason": "You have seen the whole list. Next: the eight circles money is meant to travel.",
+     "hdesc": "A fan of cards illustrates the concept for a Tarot teaching deck. Its launch is planned for June 2027. No price has been set."
     },
     "facts": [
      {
@@ -3411,7 +3425,8 @@
        "planned: 20"
       ]
      }
-    ]
+    ],
+    "header": "header-what-asrp-sells"
    },
    "PRODUCT_LINES": {
     "icon": "~graph",
@@ -3510,7 +3525,8 @@
      ],
      "sub": "С датами и источниками",
      "desc": "Гирлянда из семи фонариков. Каждый обозначает одну цепочку: сны, рынок снов, гиперболическое поле, UAP, Inspira-X, кристаллы и Таро.",
-     "reason": "Вы увидели, что уже связано. Дальше: как каждый продукт должен дойти до покупателя."
+     "reason": "Вы увидели, что уже связано. Дальше: как каждый продукт должен дойти до покупателя.",
+     "hdesc": "Одиннадцать секторов условной звёздной карты представляют направления исследования UAP. Школа опубликовала серию текстов в 2021 году. В 2026 году в открытом исследовании собраны архивы, анализ и материалы собственной сессии."
     },
     "en": {
      "head": [
@@ -3519,7 +3535,8 @@
      ],
      "sub": "With dates and sources",
      "desc": "A garland of seven lanterns. Each one stands for a chain: dreams, the dream market, the hyperbolic field, UAP, Inspira-X, crystals and Tarot.",
-     "reason": "You have seen what is already linked. Next: how each product is meant to reach its buyer."
+     "reason": "You have seen what is already linked. Next: how each product is meant to reach its buyer.",
+     "hdesc": "Eleven sectors of a stylised sky chart represent the strands of the UAP study. School essays appeared in 2021. By 2026 the open study included archives, analysis and records from a session conducted by ASRP."
     },
     "facts": [
      {
@@ -3578,7 +3595,8 @@
        "ASRP's open memory"
       ]
      }
-    ]
+    ],
+    "header": "header-chains"
    },
    "PATHS_TO_MONEY_PRODUCTS": {
     "icon": "~cart",
@@ -3677,7 +3695,8 @@
      ],
      "sub": "От исследования к заказчику",
      "desc": "Станция-лаборатория, от неё расходятся четыре пути: UAP, плазма крови, сельское хозяйство и прогнозы. Вагончик только отправился.",
-     "reason": "Вы увидели пути исследований. Дальше: как присоединиться к этой работе."
+     "reason": "Вы увидели пути исследований. Дальше: как присоединиться к этой работе.",
+     "hdesc": "Детали условного механизма разнесены вдоль одной оси. Это иллюстрация метода обратного проектирования. Открытое исследование UAP носит описательный характер."
     },
     "en": {
      "head": [
@@ -3686,7 +3705,8 @@
      ],
      "sub": "From a study to a client",
      "desc": "A laboratory station with four tracks leading out of it: UAP, blood plasma, agriculture and forecasts. The carriage has only just set off.",
-     "reason": "You have seen the paths of the research. Next: how to join this work."
+     "reason": "You have seen the paths of the research. Next: how to join this work.",
+     "hdesc": "The parts of an illustrative mechanism are separated along one axis to show the idea of reverse engineering. The open UAP study is descriptive."
     },
     "facts": [
      {
@@ -3745,7 +3765,8 @@
        "in development"
       ]
      }
-    ]
+    ],
+    "header": "header-paths-to-money-research"
    }
   },
   "partners": {
@@ -3931,7 +3952,8 @@
      ],
      "sub": "Девять случаев с 2017 года",
      "desc": "Пробковая доска с девятью карточками. Нитка соединяет случаи: UAP, плазма, прогнозы, поле, архив, выступления, кристалл, баннер и заявка.",
-     "reason": "Вы увидели, что уже было. Дальше: с кем ASRP говорит за своими стенами."
+     "reason": "Вы увидели, что уже было. Дальше: с кем ASRP говорит за своими стенами.",
+     "hdesc": "От баннера в статье ASRP.media пунктир ведёт к вопросу о подтверждении платежа. По словам владельца, ASRP получила комиссию за продажу. Запись о выплате не опубликована."
     },
     "en": {
      "head": [
@@ -3940,7 +3962,8 @@
      ],
      "sub": "Nine cases since 2017",
      "desc": "A cork board with nine cards. A thread links the cases: UAP, plasma, forecasts, the field, an archive, public events, the crystal, a banner and an application.",
-     "reason": "You have seen what has happened. Next: who ASRP talks to outside its walls."
+     "reason": "You have seen what has happened. Next: who ASRP talks to outside its walls.",
+     "hdesc": "A dotted line leads from an ASRP.media banner to a question about payment evidence. The owner reported a sales commission. No payment record has been published."
     },
     "facts": [
      {
@@ -3999,7 +4022,8 @@
        "Hyperbolic field pilots"
       ]
      }
-    ]
+    ],
+    "header": "header-track-record"
    },
    "OUTREACH": {
     "icon": "~chat",
@@ -4313,7 +4337,8 @@
      ],
      "sub": "Один аккаунт и общая оплата",
      "desc": "Большой ключ и четыре дома: школа, новостной сайт, журнал и арт-площадка ASRP. Ключ — это аккаунт на пятом сайте, asrp.tech: человек регистрируется один раз и входит с ним на каждый из них.",
-     "reason": "Сайты ASRP соединяет общий аккаунт. А работу над ними и над остальными проектами мы ведём в собственном командном центре, AION: о нём следующая страница."
+     "reason": "Сайты ASRP соединяет общий аккаунт. А работу над ними и над остальными проектами мы ведём в собственном командном центре, AION: о нём следующая страница.",
+     "hdesc": "Две половины разъёма показывают, как новый продукт подключается к asrp.tech. Продукт регистрирует товары и цены, а учётная запись и оплата общие."
     },
     "en": {
      "head": [
@@ -4322,7 +4347,8 @@
      ],
      "sub": "One account and one checkout",
      "desc": "A large key and four houses: ASRP's school, news site, journal and art marketplace. The key is an account on the fifth site, asrp.tech: a person registers once and uses it to enter each of them.",
-     "reason": "A shared account connects ASRP's sites. We run the work on them and on our other projects in our own command centre, AION: the next page is about it."
+     "reason": "A shared account connects ASRP's sites. We run the work on them and on our other projects in our own command centre, AION: the next page is about it.",
+     "hdesc": "Two halves of a connector illustrate how a product integrates with asrp.tech. Each product registers its items and prices and uses shared accounts and payments."
     },
     "facts": [
      {
@@ -4381,7 +4407,8 @@
        "receives 80% and the platform 20%"
       ]
      }
-    ]
+    ],
+    "header": "header-tech-backbone"
    },
    "AION_AND_AGENTS": {
     "icon": "~gear",

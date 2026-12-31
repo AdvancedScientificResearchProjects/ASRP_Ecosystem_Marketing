@@ -7,9 +7,9 @@
 <!-- section-nav:start -->
 <!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-what-asrp-sells-mobile.en.svg"><img src="assets/sections/open-what-asrp-sells.en.svg" width="100%" alt="A long receipt. It lists courses, engineering, art, goods and books, and the colour of the dot shows the stage of each line."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-what-asrp-sells-mobile.en.svg"><img src="assets/sections/header-what-asrp-sells.en.svg" width="100%" alt="A fan of cards illustrates the concept for a Tarot teaching deck. Its launch is planned for June 2027. No price has been set."></picture>
 
-*A long receipt. It lists courses, engineering, art, goods and books, and the colour of the dot shows the stage of each line.*
+*A fan of cards illustrates the concept for a Tarot teaching deck. Its launch is planned for June 2027. No price has been set.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-what-asrp-sells-mobile.en.svg"><img src="assets/sections/facts-what-asrp-sells.en.svg" width="100%" alt="In short. 4 items: available today (running); 3 items: the owner switches on (built); 11 items: being made (in development); 20 items: decided on (planned)"></picture>
 
@@ -26,6 +26,10 @@
 Items in all: 38. Running: 4, built: 3, in development: 11, planned: 20.
 
 ## On sale or on request today
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-what-asrp-sells-mobile.en.svg"><img src="assets/sections/open-what-asrp-sells.en.svg" width="100%" alt="A long receipt. It lists courses, engineering, art, goods and books, and the colour of the dot shows the stage of each line."></picture>
+
+*A long receipt. It lists courses, engineering, art, goods and books, and the colour of the dot shows the stage of each line.*
 
 - **[School courses](SCHOOL.md)**: 14 courses, USD 1,480 to 9,990 (published price); 4 have a finished programme, 10 are still being written
 - **[Courses for a team of three or more](SCHOOL.md)**: the request form is on each course page

@@ -7,9 +7,9 @@
 <!-- section-nav:start -->
 <!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-research-and-ip-mobile.en.svg"><img src="assets/sections/open-research-and-ip.en.svg" width="100%" alt="A mountain with two springs, one under the sign of the moon, one under the sign of curved space. Each stream passes a paper and flows into a lake with a school on its island."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-research-and-ip-mobile.en.svg"><img src="assets/sections/header-research-and-ip.en.svg" width="100%" alt="Two arcs connect GMS and GFS. The 2025 paper describes their architecture and reports no experimental data."></picture>
 
-*A mountain with two springs, one under the sign of the moon, one under the sign of curved space. Each stream passes a paper and flows into a lake with a school on its island.*
+*Two arcs connect GMS and GFS. The 2025 paper describes their architecture and reports no experimental data.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-research-and-ip-mobile.en.svg"><img src="assets/sections/facts-research-and-ip.en.svg" width="100%" alt="In short. 11 publications: and reports; 366 dreams: in the 2024 study; 7 applications: filed, 6 families; 3 US copyrights: registered"></picture>
 
@@ -38,6 +38,10 @@ See [`whitepaper/README.md`](../whitepaper/README.md) for the **complete publica
 Complete publication list: [whitepaper/README.md](../whitepaper/README.md).
 
 ## From a study to a product and a course
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-research-and-ip-mobile.en.svg"><img src="assets/sections/open-research-and-ip.en.svg" width="100%" alt="A mountain with two springs, one under the sign of the moon, one under the sign of curved space. Each stream passes a paper and flows into a lake with a school on its island."></picture>
+
+*A mountain with two springs, one under the sign of the moon, one under the sign of curved space. Each stream passes a paper and flows into a lake with a school on its island.*
 
 Research is the centre of the ecosystem, and the courses and products on this page start from it. It has two main lines: **dreams** and the **hyperbolic field**. In the school, studies become courses. A third subject, the study of unidentified anomalous phenomena (UAP), stands beside them and joins them through the school. A study here is the subject behind a product, not proof that the product works.
 

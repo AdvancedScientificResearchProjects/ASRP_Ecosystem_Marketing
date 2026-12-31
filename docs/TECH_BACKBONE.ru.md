@@ -7,9 +7,9 @@
 <!-- section-nav:start -->
 <!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-tech-backbone-mobile.ru.svg"><img src="assets/sections/open-tech-backbone.ru.svg" width="100%" alt="Большой ключ и четыре дома: школа, новостной сайт, журнал и арт-площадка ASRP. Ключ — это аккаунт на пятом сайте, asrp.tech: человек регистрируется один раз и входит с ним на каждый из них."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-tech-backbone-mobile.ru.svg"><img src="assets/sections/header-tech-backbone.ru.svg" width="100%" alt="Две половины разъёма показывают, как новый продукт подключается к asrp.tech. Продукт регистрирует товары и цены, а учётная запись и оплата общие."></picture>
 
-*Большой ключ и четыре дома: школа, новостной сайт, журнал и арт-площадка ASRP. Ключ — это аккаунт на пятом сайте, asrp.tech: человек регистрируется один раз и входит с ним на каждый из них.*
+*Две половины разъёма показывают, как новый продукт подключается к asrp.tech. Продукт регистрирует товары и цены, а учётная запись и оплата общие.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-tech-backbone-mobile.ru.svg"><img src="assets/sections/facts-tech-backbone.ru.svg" width="100%" alt="Главное. ASRP ID: один вход на пять сайтов (работает); 5 продуктов: уже работают вместе (работает); Общая оплата: через Stripe или PayPal (построено); 80 % — автору: 20 % — платформе (построено)"></picture>
 
@@ -24,6 +24,10 @@
 В [колесе денег](MONEY_WHEEL.ru.md) на asrp.tech приходятся два шага из пяти: один аккаунт и общая оплата экосистемы.
 
 ## Одно правило
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-tech-backbone-mobile.ru.svg"><img src="assets/sections/open-tech-backbone.ru.svg" width="100%" alt="Большой ключ и четыре дома: школа, новостной сайт, журнал и арт-площадка ASRP. Ключ — это аккаунт на пятом сайте, asrp.tech: человек регистрируется один раз и входит с ним на каждый из них."></picture>
+
+*Большой ключ и четыре дома: школа, новостной сайт, журнал и арт-площадка ASRP. Ключ — это аккаунт на пятом сайте, asrp.tech: человек регистрируется один раз и входит с ним на каждый из них.*
 
 asrp.tech отвечает на вопрос «кто этот человек и аккредитован ли он». Что ему можно делать, решает сам продукт.
 

@@ -9,9 +9,9 @@
 
 **Stage:** <img src="assets/sections/stage-0.en.svg" height="24" align="absmiddle" alt="running">
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-journal-mobile.en.svg"><img src="assets/sections/open-product-journal.en.svg" width="100%" alt="Three open papers of the journal. In 001 breathing was measured before and after the training, and the empty dotted boxes are a reminder that there was no comparison group. 002 is an essay: it holds ideas and the links between them, with no experiment. In 003 the dotted bar is what was expected and the solid one is what was measured; the cross means that one of the predictions was not confirmed."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-product-journal-mobile.en.svg"><img src="assets/sections/header-product-journal.en.svg" width="100%" alt="An open journal displays the field report’s DOI. Readers can locate and cite the publication using 10.66082/asrp-2026-003."></picture>
 
-*Three open papers of the journal. In 001 breathing was measured before and after the training, and the empty dotted boxes are a reminder that there was no comparison group. 002 is an essay: it holds ideas and the links between them, with no experiment. In 003 the dotted bar is what was expected and the solid one is what was measured; the cross means that one of the predictions was not confirmed.*
+*An open journal displays the field report’s DOI. Readers can locate and cite the publication using 10.66082/asrp-2026-003.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-product-journal-mobile.en.svg"><img src="assets/sections/facts-product-journal.en.svg" width="100%" alt="In short. 3 articles: each with its own DOI (running); 15 languages: of the site interface (running); 10.66082: ASRP&#x27;s own DOI prefix (running); 38 tools: for authors and their AI (running)"></picture>
 
@@ -24,6 +24,10 @@
 [ASRP.science](https://asrp.science) is the science direction of ASRP: here we carry out research and gain new knowledge. The results are published in our own scientific journal, which we publish ourselves. The journal gives a study a permanent public form: a text, a DOI and a page that anyone can cite. The studies themselves are on [Research and IP](RESEARCH_AND_IP.md) and in the [ASRP Research Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub).
 
 ## What a reader sees in the three papers
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-journal-mobile.en.svg"><img src="assets/sections/open-product-journal.en.svg" width="100%" alt="Three open papers of the journal. In 001 breathing was measured before and after the training, and the empty dotted boxes are a reminder that there was no comparison group. 002 is an essay: it holds ideas and the links between them, with no experiment. In 003 the dotted bar is what was expected and the solid one is what was measured; the cross means that one of the predictions was not confirmed."></picture>
+
+*Three open papers of the journal. In 001 breathing was measured before and after the training, and the empty dotted boxes are a reminder that there was no comparison group. 002 is an essay: it holds ideas and the links between them, with no experiment. In 003 the dotted bar is what was expected and the solid one is what was measured; the cross means that one of the predictions was not confirmed.*
 
 The journal exists so that readers can open a work themselves and see where the measurements end and the authors' explanation begins. The three published papers show this in different ways.
 

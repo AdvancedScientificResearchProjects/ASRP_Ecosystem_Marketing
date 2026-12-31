@@ -210,6 +210,11 @@
    "header": "header-market-markets-cognitive-wearables-crystals",
    "ru": "В обзоре указаны цены трёх разных предложений на дату сбора данных. Повязка и гарнитура продаются отдельно, третья цена относится к комплекту устройств.",
    "en": "The three prices reflect different offers at the time of data collection. The headband and headset are priced individually, while the third price covers a bundle."
+  },
+  "docs/market/markets/ecommerce_crowdfunding": {
+   "header": "header-market-markets-ecommerce-crowdfunding",
+   "ru": "Кольцо обозначает кампанию Oura на Kickstarter. В 2015 году она собрала 650 000 долларов. Результат одной кампании не позволяет прогнозировать сборы ASRP.",
+   "en": "The ring represents Oura’s Kickstarter campaign, which raised 650,000 US dollars in 2015. A single campaign cannot predict the proceeds of an ASRP campaign."
   }
  }
 }

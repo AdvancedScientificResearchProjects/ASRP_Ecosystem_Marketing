@@ -9,9 +9,9 @@
 
 **Stage:** <img src="assets/sections/stage-0.en.svg" height="24" align="absmiddle" alt="running">
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-media-mobile.en.svg"><img src="assets/sections/open-product-media.en.svg" width="100%" alt="On the left are a microphone and a journalist&#x27;s question: the interview came out in 2023. On the right is the reference list of a 2024 scientific paper, where this interview is number 27. The reference shows where a thought came from; it does not prove it."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-product-media-mobile.en.svg"><img src="assets/sections/header-product-media.en.svg" width="100%" alt="A schematic atom appears alongside the symbol for moscovium. Asked about potential uses of element 115, a researcher in Dubna describes the short lifetimes of the atoms produced."></picture>
 
-*On the left are a microphone and a journalist's question: the interview came out in 2023. On the right is the reference list of a 2024 scientific paper, where this interview is number 27. The reference shows where a thought came from; it does not prove it.*
+*A schematic atom appears alongside the symbol for moscovium. Asked about potential uses of element 115, a researcher in Dubna describes the short lifetimes of the atoms produced.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-product-media-mobile.en.svg"><img src="assets/sections/facts-product-media.en.svg" width="100%" alt="In short. Media licence: Kazakhstan, 2024 (running); 18 interviews: 9 articles in catalogue (running); 20 pieces: on lucid dreams (running); 29 tools: for authors and their AI (running)"></picture>
 
@@ -24,6 +24,10 @@
 [ASRP.media](https://asrp.media) is ASRP's own media outlet: interviews and articles about dreams, technology, health and science, written for a general reader. It has held a Kazakhstan media licence since 2024.
 
 ## Why researchers need their own media
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-media-mobile.en.svg"><img src="assets/sections/open-product-media.en.svg" width="100%" alt="On the left are a microphone and a journalist&#x27;s question: the interview came out in 2023. On the right is the reference list of a 2024 scientific paper, where this interview is number 27. The reference shows where a thought came from; it does not prove it."></picture>
+
+*On the left are a microphone and a journalist's question: the interview came out in 2023. On the right is the reference list of a 2024 scientific paper, where this interview is number 27. The reference shows where a thought came from; it does not prove it.*
 
 **How it began.** The first two interviews about dreams came out on 10 March 2023, earlier than the [ASRP paper on the lucid dream method](https://doi.org/10.15761/JBN.1000134). The editorial team was not retelling a finished work. It was asking questions of people who already study the subject.
 

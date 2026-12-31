@@ -7,9 +7,9 @@
 <!-- section-nav:start -->
 <!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-chains-mobile.en.svg"><img src="assets/sections/open-chains.en.svg" width="100%" alt="A garland of seven lanterns. Each one stands for a chain: dreams, the dream market, the hyperbolic field, UAP, Inspira-X, crystals and Tarot."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-chains-mobile.en.svg"><img src="assets/sections/header-chains.en.svg" width="100%" alt="Eleven sectors of a stylised sky chart represent the strands of the UAP study. School essays appeared in 2021. By 2026 the open study included archives, analysis and records from a session conducted by ASRP."></picture>
 
-*A garland of seven lanterns. Each one stands for a chain: dreams, the dream market, the hyperbolic field, UAP, Inspira-X, crystals and Tarot.*
+*Eleven sectors of a stylised sky chart represent the strands of the UAP study. School essays appeared in 2021. By 2026 the open study included archives, analysis and records from a session conducted by ASRP.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-chains-mobile.en.svg"><img src="assets/sections/facts-chains.en.svg" width="100%" alt="In short. 7 chains: step by step; 20 pieces: on dreams, 2023 (running); USD 3,740: the dream course (running); Open memory: by fact number (running)"></picture>
 
@@ -22,6 +22,10 @@
 Some links between the projects already work, and there are records of it: a paper came out, the media wrote about the subject, articles pointed readers to the bot, and a course went on sale. This page follows seven such chains step by step and says what each one still needs. Where the chains are meant to lead, once every link is in place, is drawn as eight contours in [From a course to a product and a role](PRODUCT_LINES.md).
 
 ## How to read the chains
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-chains-mobile.en.svg"><img src="assets/sections/open-chains.en.svg" width="100%" alt="A garland of seven lanterns. Each one stands for a chain: dreams, the dream market, the hyperbolic field, UAP, Inspira-X, crystals and Tarot."></picture>
+
+*A garland of seven lanterns. Each one stands for a chain: dreams, the dream market, the hyperbolic field, UAP, Inspira-X, crystals and Tarot.*
 
 Most steps end with a fact id, such as `gfs.idea-first-text-2024-10-06`. Each id can be looked up in ASRP's open memory, [ASRP_All_Memory](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory), where the fact is stored with its source, date and status. The card is at `docs/facts/<neuron>.md#<id>`, where the neuron is the part of the id before the first dot.
 

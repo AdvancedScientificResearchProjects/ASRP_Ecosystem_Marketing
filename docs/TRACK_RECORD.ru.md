@@ -7,9 +7,9 @@
 <!-- section-nav:start -->
 <!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-track-record-mobile.ru.svg"><img src="assets/sections/open-track-record.ru.svg" width="100%" alt="Пробковая доска с девятью карточками. Нитка соединяет случаи: UAP, плазма, прогнозы, поле, архив, выступления, кристалл, баннер и заявка."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-track-record-mobile.ru.svg"><img src="assets/sections/header-track-record.ru.svg" width="100%" alt="От баннера в статье ASRP.media пунктир ведёт к вопросу о подтверждении платежа. По словам владельца, ASRP получила комиссию за продажу. Запись о выплате не опубликована."></picture>
 
-*Пробковая доска с девятью карточками. Нитка соединяет случаи: UAP, плазма, прогнозы, поле, архив, выступления, кристалл, баннер и заявка.*
+*От баннера в статье ASRP.media пунктир ведёт к вопросу о подтверждении платежа. По словам владельца, ASRP получила комиссию за продажу. Запись о выплате не опубликована.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-track-record-mobile.ru.svg"><img src="assets/sections/facts-track-record.ru.svg" width="100%" alt="Главное. 9 случаев: удачных и нет; С 2017 года: компания во Флориде; 2023–2024: статьи о снах; 2025–2026: опыты и журнал"></picture>
 
@@ -33,6 +33,10 @@
 Здесь названо то, что строили и изучали в каждый период. Это не означает, что работа шла без перерывов.
 
 ## Кейсы и доказательства
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-track-record-mobile.ru.svg"><img src="assets/sections/open-track-record.ru.svg" width="100%" alt="Пробковая доска с девятью карточками. Нитка соединяет случаи: UAP, плазма, прогнозы, поле, архив, выступления, кристалл, баннер и заявка."></picture>
+
+*Пробковая доска с девятью карточками. Нитка соединяет случаи: UAP, плазма, прогнозы, поле, архив, выступления, кристалл, баннер и заявка.*
 
 > События, о которых сообщает проект. Большинство — со слов владельца и независимо не проверены; см. статус подтверждений ниже.
 

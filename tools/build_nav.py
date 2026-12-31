@@ -17,7 +17,6 @@ tools/market_nav.py writes; if it is named in the registry (docs/MARKET_ANALYSIS
 Every icon is a link: GitHub turns a picture without a link into a link to its own file, which leads a reader nowhere.
 Standard library only.
 """
-import html
 import json
 import os
 import re
@@ -146,29 +145,13 @@ def managed(path):
     return stem in SECTION and stem not in MAP["frozen"] and stem not in FRAMED
 
 
-def original_figure(path):
-    """Keep the explanatory image in the generated body after a custom header replaces it."""
-    lang = "ru" if path.endswith(".ru.md") else "en"
-    key = os.path.basename(path).split(".")[0]
-    with open(os.path.join(ROOT, "docs/data/doors.json"), encoding="utf-8") as handle:
-        doors = json.load(handle)["doors"]
-    page = next((section[key] for section in doors.values() if key in section), {})
-    if not page.get("header"):
-        return ""
-    desc = page[lang]["desc"]
-    src = "assets/sections/open-" + key.lower().replace("_", "-")
-    return (f'<picture><source media="(max-width: 600px)" srcset="{src}-mobile.{lang}.svg">'
-            f'<img src="{src}.{lang}.svg" width="100%" alt="{html.escape(desc)}"></picture>\n\n'
-            f'*{desc}*\n\n')
-
-
 def keep_frame(path, text):
     """For a generator of a whole page: its new text, set into the frame that tools/build_doors.py keeps in that page."""
     page = open(os.path.join(ROOT, path), encoding="utf-8").read()
     if page.count(M_END) != 1 or page.count(P_START) != 1:
         sys.exit(path + ": the frame of tools/build_doors.py is missing")
     # The legacy directory and memory register both start their data at the first H2.
-    figure = original_figure(path)
+    figure = build_ecosystem.original_figure(path)
     if figure:
         text = re.sub(r"^## .+\n\n", lambda m: m.group() + figure, text, count=1, flags=re.M)
     return page.split(M_END)[0] + "\n\n".join([M_END, text.split("</div>\n", 1)[1].strip(), P_START]) + page.split(P_START)[1]

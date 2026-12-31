@@ -7,9 +7,9 @@
 <!-- section-nav:start -->
 <!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-roles-mobile.en.svg"><img src="assets/sections/open-roles.en.svg" width="100%" alt="A coat rack and a mirror. On the hooks are a beret, a helmet, a graduate&#x27;s cap and a journalist&#x27;s hat, and the last hook is waiting for you."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-roles-mobile.en.svg"><img src="assets/sections/header-roles.en.svg" width="100%" alt="Sections of an illustrative object show an engineering problem in UAP research. Its visible shape alone cannot reveal its construction. The training programme is in development."></picture>
 
-*A coat rack and a mirror. On the hooks are a beret, a helmet, a graduate's cap and a journalist's hat, and the last hook is waiting for you.*
+*Sections of an illustrative object show an engineering problem in UAP research. Its visible shape alone cannot reveal its construction. The training programme is in development.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-roles-mobile.en.svg"><img src="assets/sections/facts-roles.en.svg" width="100%" alt="In short. Author: 80% of each sale (built); Student: a course, a diploma (running); Dreamer: a diary in the bot (running); Journalist: 1,274 facts (running)"></picture>
 
@@ -20,6 +20,10 @@
 > Statuses and figures on this page are as of 29 December 2026. Each money figure is given with its basis: signed documents, a published price, the owner's statement or a model; none is bank-confirmed.
 
 ASRP connects research, a journal, a media outlet, a school, an art marketplace and goods through one account and one payment system. Other money comes from orders, gifts and, as planned, grants: [How ASRP earns](MONEY_WHEEL.md). The first roles in the list can be taken up from outside; the roles in the middle grow from the school, and the road to them starts with a course. Find yourself in the list, then read your section: what works today, where your money or work goes, and what to read next.
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-roles-mobile.en.svg"><img src="assets/sections/open-roles.en.svg" width="100%" alt="A coat rack and a mirror. On the hooks are a beret, a helmet, a graduate&#x27;s cap and a journalist&#x27;s hat, and the last hook is waiting for you."></picture>
+
+*A coat rack and a mirror. On the hooks are a beret, a helmet, a graduate's cap and a journalist's hat, and the last hook is waiting for you.*
 
 <sub>Role · What you get · what you give · start here</sub>
 
