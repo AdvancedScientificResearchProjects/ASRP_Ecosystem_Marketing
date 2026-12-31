@@ -11,6 +11,9 @@ Case, emphasis, punctuation, link targets, images, alt texts and HTML tags are i
 changed text. Pieces shorter than three words are compared too, when they stand alone in a table cell. The table cells of a
 page and the same cells written as a list ("*Focus:* ...") are the same words, so a label and its value are compared
 separately. An entry of the json covers the sentence whose words equal its `was`; there are no other exceptions.
+
+An entry with `since` records a change made before origin/main (the pages of 2 December 2026, commit 284ece3): origin/main no
+longer has its `was`, so the entry answers for no sentence of the base. It is kept as long as the `was` is on no current page.
 """
 import glob
 import json
@@ -90,6 +93,9 @@ def missing(changes, base=None):
     """[(page, sentence)] of the base that no current page has and the list does not name; and the entries nothing needed."""
     pages, used, out, seen = {x: current(x) for x in ("en", "ru")}, set(), [], set()
     listed = {(c["lang"], norm(c["was"])): i for i, c in enumerate(changes)}
+    for i, c in enumerate(changes):          # a change older than the base: needed while its words are on no current page
+        if c.get("since") and not any(" %s " % norm(c["was"]) in p for p in pages[c["lang"]].values()):
+            used.add(i)
     for name, text in (base or base_pages()).items():
         lang = lang_of(name)
         for s in sentences(text):

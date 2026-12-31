@@ -69,6 +69,21 @@
    "id": "voice",
    "title": "Голос команды",
    "why": "30 декабря 2026 года владелец репозитория попросил говорить на страницах от лица команды. Во фразах вида «со слов проекта», «проект заявляет», «собственный список проекта» слово «проект» заменено на «мы» и «наши данные». Даты, источники и оговорки о том, что независимо это не проверено, остались на месте."
+  },
+  {
+   "id": "tz-restored",
+   "title": "ТЗ основателя: возвращены его слова",
+   "why": "31 декабря 2026 года владелец репозитория попросил вернуть в схемы контуров слова технического задания от 1 декабря. Точная запись о заказах кристаллов стоит в примечании к странице и на странице «Коротко о главном»."
+  },
+  {
+   "id": "tz-earlier",
+   "title": "ТЗ основателя: что изменили между 2 и 24 декабря",
+   "why": "Эти правки сделаны до нынешней работы: уточнены статусы продаж и вводная фраза, таблицы стали списками, суммы записаны по-русски. Строка «было» — текст от 2 декабря 2026 года (коммит 284ece3)."
+  },
+  {
+   "id": "earlier",
+   "title": "Другие страницы: что изменили между 2 и 24 декабря",
+   "why": "Правки сделаны до нынешней работы. Строка «было» — текст от 2 декабря 2026 года (коммит 284ece3). Список пока неполный: записаны только строки, которые мы уже сверили."
   }
  ],
  "open": [
@@ -2524,6 +2539,142 @@
    "is": "\"ev-tg-forbes\": \"Broadcast-пост основателя (просмотры:288 · форварды:2) · названы индивидуальные носители DAAT Crystal из списка Forbes (имена не раскрыты; не проверено, ссылки на пост нет)\" — На странице TRACK_RECORD то же утверждение помечено «не проверено»; в данных графа пометки не было",
    "page": "graph/README",
    "reason": "status"
+  },
+  {
+   "lang": "ru",
+   "was": "цензором → контур замкнулся",
+   "is": "цензором → цикл замкнулся",
+   "page": "docs/MONEY_ENGINE_TZ",
+   "reason": "tz-restored"
+  },
+  {
+   "lang": "ru",
+   "was": "(публичный, NDA-уровень)",
+   "is": "(публичный, NDA-тир)",
+   "page": "docs/MONEY_ENGINE_TZ",
+   "reason": "tz-restored"
+  },
+  {
+   "lang": "ru",
+   "was": "Экосистема ASRP генерирует выручку не по одной линии, а по восьми замкнутым контурам.",
+   "is": "Экосистема ASRP задумана так, чтобы приносить выручку не по одной линии, а по восьми замкнутым контурам (это модель; признанная выручка не публикуется)",
+   "page": "docs/MONEY_ENGINE_TZ",
+   "reason": "tz-earlier",
+   "since": "284ece3"
+  },
+  {
+   "lang": "ru",
+   "was": "Сводная таблица всех потоков денег",
+   "is": "Сводка всех потоков денег: таблица записана списком, чтобы помещалась на экране телефона",
+   "page": "docs/MONEY_ENGINE_TZ",
+   "reason": "tz-earlier",
+   "since": "284ece3"
+  },
+  {
+   "lang": "ru",
+   "was": "CPM/CPC + affiliate % + ASRP.shop",
+   "is": "CPM/CPC + партнёрский % + ASRP.shop",
+   "page": "docs/MONEY_ENGINE_TZ",
+   "reason": "tz-earlier",
+   "since": "284ece3"
+  },
+  {
+   "lang": "ru",
+   "was": "(DARPA BAA, DoD primes, VA — $5–25M коридор за программу)",
+   "is": "(DARPA BAA, DoD primes, VA — $5–25 млн коридор за программу): суммы записаны по-русски, то же сделано со строками «$5–25M за программу», «$1–10M», «$50K–$5M» и суммами первого года в сводке",
+   "page": "docs/MONEY_ENGINE_TZ",
+   "reason": "tz-earlier",
+   "since": "284ece3"
+  },
+  {
+   "lang": "en",
+   "was": "The ASRP ecosystem generates revenue not along one line but through eight closed loops.",
+   "is": "The ASRP ecosystem is designed to generate revenue not along one line but through eight closed loops (a model; no recognised revenue is published)",
+   "page": "docs/MONEY_ENGINE_TZ",
+   "reason": "tz-earlier",
+   "since": "284ece3"
+  },
+  {
+   "lang": "ru",
+   "was": "Конкретные события, доказывающие, что экосистема не на бумаге.",
+   "is": "Вводная фраза снята; сами события перечислены на странице без неё",
+   "page": "docs/TRACK_RECORD",
+   "reason": "earlier",
+   "since": "284ece3"
+  },
+  {
+   "lang": "ru",
+   "was": "🧪 Этап 1 · 0–3 месяца · Фиксация эффекта",
+   "is": "🧪 Этап 1 · 0–3 месяца — Проверка эффекта",
+   "page": "docs/ROADMAP",
+   "reason": "earlier",
+   "since": "284ece3"
+  },
+  {
+   "lang": "ru",
+   "was": "→ 10 заказано (контракты/предоплаты,",
+   "is": "→ 10 продано (заявлено, $35,000) — как в ТЗ от 1 декабря; сегодняшнее состояние заказов сказано в примечании к странице",
+   "page": "docs/MONEY_ENGINE_TZ",
+   "reason": "tz-restored"
+  },
+  {
+   "lang": "ru",
+   "was": "≤$35,000; отгрузка не произведена;",
+   "is": "→ 10 продано (заявлено, $35,000) — как в ТЗ от 1 декабря; сегодняшнее состояние заказов сказано в примечании к странице",
+   "page": "docs/MONEY_ENGINE_TZ",
+   "reason": "tz-restored"
+  },
+  {
+   "lang": "ru",
+   "was": "→ контур замкнулся: каждая публикация",
+   "is": "→ цикл замкнулся: каждая публикация",
+   "page": "docs/MONEY_ENGINE_TZ",
+   "reason": "tz-restored"
+  },
+  {
+   "lang": "ru",
+   "was": "→ выручка реинвестируется в",
+   "is": "→ доход реинвестируется в",
+   "page": "docs/MONEY_ENGINE_TZ",
+   "reason": "tz-restored"
+  },
+  {
+   "lang": "en",
+   "was": "→ 10 ordered (contracts/prepayments,",
+   "is": "→ 10 sold (stated, $35,000), as in the specification of 1 December; today's state of the orders is given in the note on the page",
+   "page": "docs/MONEY_ENGINE_TZ",
+   "reason": "tz-restored"
+  },
+  {
+   "lang": "en",
+   "was": "≤$35,000; shipment pending;",
+   "is": "→ 10 sold (stated, $35,000), as in the specification of 1 December; today's state of the orders is given in the note on the page",
+   "page": "docs/MONEY_ENGINE_TZ",
+   "reason": "tz-restored"
+  },
+  {
+   "lang": "ru",
+   "was": "1 | Кристалл DAAT | Гиперболическое поле | Продажа $3,500 + курс + сертификация | 10 продано | $35K stated",
+   "is": "Статус: 10 заказано, отгрузка не произведена (со слов владельца, не проверено). Год-1 EV: ≤$35 тыс. заказов, не выручка",
+   "page": "docs/MONEY_ENGINE_TZ",
+   "reason": "tz-earlier",
+   "since": "284ece3"
+  },
+  {
+   "lang": "ru",
+   "was": "7 | Шоколад 19-канал | Гиперболическое поле | Продажа €50/плитка | 60 продано | $3,2K stated",
+   "is": "Статус: 60 заявлены как проданные (со слов владельца, не проверено). Год-1 EV: $3,2 тыс., не признанная выручка",
+   "page": "docs/MONEY_ENGINE_TZ",
+   "reason": "tz-earlier",
+   "since": "284ece3"
+  },
+  {
+   "lang": "en",
+   "was": "1 | DAAT Crystal | Hyperbolic field | Sale $3,500 + course + certification | 10 sold | $35K stated",
+   "is": "Status: 10 ordered, shipment pending (owner-reported, not verified). Year-1 EV: ≤$35K of orders, not revenue",
+   "page": "docs/MONEY_ENGINE_TZ",
+   "reason": "tz-earlier",
+   "since": "284ece3"
   }
  ]
 }

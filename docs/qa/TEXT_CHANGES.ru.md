@@ -564,3 +564,58 @@
 | - Tactical nuclear weapon use — the project states an early flag matched subsequent public events (no dated forecast published). | The same sentence in the team's voice: “we”, “our own” in place of “the project”<br>*[TRACK RECORD](../TRACK_RECORD.ru.md)* |
 
 </details>
+
+## ТЗ основателя: возвращены его слова
+
+**Почему.** 31 декабря 2026 года владелец репозитория попросил вернуть в схемы контуров слова технического задания от 1 декабря. Точная запись о заказах кристаллов стоит в примечании к странице и на странице «Коротко о главном».
+
+**Русские страницы**
+
+| Было | Стало |
+|---|---|
+| цензором → контур замкнулся | цензором → цикл замкнулся<br>*[MONEY ENGINE TZ](../MONEY_ENGINE_TZ.ru.md)* |
+| (публичный, NDA-уровень) | (публичный, NDA-тир)<br>*[MONEY ENGINE TZ](../MONEY_ENGINE_TZ.ru.md)* |
+| → 10 заказано (контракты/​предоплаты, | → 10 продано (заявлено, $35,000) — как в ТЗ от 1 декабря; сегодняшнее состояние заказов сказано в примечании к странице<br>*[MONEY ENGINE TZ](../MONEY_ENGINE_TZ.ru.md)* |
+| ≤$35,000; отгрузка не произведена; | → 10 продано (заявлено, $35,000) — как в ТЗ от 1 декабря; сегодняшнее состояние заказов сказано в примечании к странице<br>*[MONEY ENGINE TZ](../MONEY_ENGINE_TZ.ru.md)* |
+| → контур замкнулся: каждая публикация | → цикл замкнулся: каждая публикация<br>*[MONEY ENGINE TZ](../MONEY_ENGINE_TZ.ru.md)* |
+| → выручка реинвестируется в | → доход реинвестируется в<br>*[MONEY ENGINE TZ](../MONEY_ENGINE_TZ.ru.md)* |
+
+**Английские страницы**
+
+| Было | Стало |
+|---|---|
+| → 10 ordered (contracts/​prepayments, | → 10 sold (stated, $35,000), as in the specification of 1 December; today's state of the orders is given in the note on the page<br>*[MONEY ENGINE TZ](../MONEY_ENGINE_TZ.ru.md)* |
+| ≤$35,000; shipment pending; | → 10 sold (stated, $35,000), as in the specification of 1 December; today's state of the orders is given in the note on the page<br>*[MONEY ENGINE TZ](../MONEY_ENGINE_TZ.ru.md)* |
+
+## ТЗ основателя: что изменили между 2 и 24 декабря
+
+**Почему.** Эти правки сделаны до нынешней работы: уточнены статусы продаж и вводная фраза, таблицы стали списками, суммы записаны по-русски. Строка «было» — текст от 2 декабря 2026 года (коммит 284ece3).
+
+**Русские страницы**
+
+| Было | Стало |
+|---|---|
+| Экосистема ASRP генерирует выручку не по одной линии, а по восьми замкнутым контурам. | Экосистема ASRP задумана так, чтобы приносить выручку не по одной линии, а по восьми замкнутым контурам (это модель; признанная выручка не публикуется)<br>*[MONEY ENGINE TZ](../MONEY_ENGINE_TZ.ru.md)* |
+| Сводная таблица всех потоков денег | Сводка всех потоков денег: таблица записана списком, чтобы помещалась на экране телефона<br>*[MONEY ENGINE TZ](../MONEY_ENGINE_TZ.ru.md)* |
+| CPM/​CPC + affiliate % + ASRP.shop | CPM/​CPC + партнёрский % + ASRP.shop<br>*[MONEY ENGINE TZ](../MONEY_ENGINE_TZ.ru.md)* |
+| (DARPA BAA, DoD primes, VA — $5–25M коридор за программу) | (DARPA BAA, DoD primes, VA — $5–25 млн коридор за программу): суммы записаны по-русски, то же сделано со строками «$5–25M за программу», «$1–10M», «$50K–$5M» и суммами первого года в сводке<br>*[MONEY ENGINE TZ](../MONEY_ENGINE_TZ.ru.md)* |
+| 1 \| Кристалл DAAT \| Гиперболическое поле \| Продажа $3,500 + курс + сертификация \| 10 продано \| $35K stated | Статус: 10 заказано, отгрузка не произведена (со слов владельца, не проверено). Год-1 EV: ≤$35 тыс. заказов, не выручка<br>*[MONEY ENGINE TZ](../MONEY_ENGINE_TZ.ru.md)* |
+| 7 \| Шоколад 19-канал \| Гиперболическое поле \| Продажа €50/​плитка \| 60 продано \| $3,2K stated | Статус: 60 заявлены как проданные (со слов владельца, не проверено). Год-1 EV: $3,2 тыс., не признанная выручка<br>*[MONEY ENGINE TZ](../MONEY_ENGINE_TZ.ru.md)* |
+
+**Английские страницы**
+
+| Было | Стало |
+|---|---|
+| The ASRP ecosystem generates revenue not along one line but through eight closed loops. | The ASRP ecosystem is designed to generate revenue not along one line but through eight closed loops (a model; no recognised revenue is published)<br>*[MONEY ENGINE TZ](../MONEY_ENGINE_TZ.ru.md)* |
+| 1 \| DAAT Crystal \| Hyperbolic field \| Sale $3,500 + course + certification \| 10 sold \| $35K stated | Status: 10 ordered, shipment pending (owner-reported, not verified). Year-1 EV: ≤$35K of orders, not revenue<br>*[MONEY ENGINE TZ](../MONEY_ENGINE_TZ.ru.md)* |
+
+## Другие страницы: что изменили между 2 и 24 декабря
+
+**Почему.** Правки сделаны до нынешней работы. Строка «было» — текст от 2 декабря 2026 года (коммит 284ece3). Список пока неполный: записаны только строки, которые мы уже сверили.
+
+**Русские страницы**
+
+| Было | Стало |
+|---|---|
+| Конкретные события, доказывающие, что экосистема не на бумаге. | Вводная фраза снята; сами события перечислены на странице без неё<br>*[TRACK RECORD](../TRACK_RECORD.ru.md)* |
+| 🧪 Этап 1 · 0–3 месяца · Фиксация эффекта | 🧪 Этап 1 · 0–3 месяца — Проверка эффекта<br>*[ROADMAP](../ROADMAP.ru.md)* |

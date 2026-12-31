@@ -17,7 +17,9 @@
 
 <!-- section-nav:end -->
 
-> **Note of 29 December 2026.** The eight contours below are the founder's, from his specification of 1 December 2026. Since then only the layout and notes on evidence have changed.
+> **Note of 31 December 2026.** The eight contours below are the founder's, from his specification of 1 December 2026. The contour diagrams in section 1 stand in his words. The opening sentence of section 1 and the summary in section 2 were made more exact after 1 December: each such change is recorded in the list [What was changed in the source text](qa/TEXT_CHANGES.ru.md) (in Russian).
+>
+> - **"10 sold (stated, $35,000)" in contour 1 is the record of 1 December.** Today we say it more exactly: 10 crystals are ordered under contracts and prepayments, three of them below full price, and none has been shipped. This is owner-reported and not verified; there is no recognised revenue.
 >
 > - **Where the contours are drawn now.** All eight, with today's stage of each step, are on [From a course to a product and a role](PRODUCT_LINES.md); the circle they turn is on the [Money wheel](MONEY_WHEEL.md) page. Those two pages also give the current stages; the statuses in section 2 are older.
 > - **"Censor" is now "certified operator".** This is the person trained at the school who is to check the crystals.
@@ -51,9 +53,7 @@ crystal grown
       verification
   → crystal sold as an artwork
     ($3,500)
-    → 10 ordered (contracts/prepayments,
-      ≤$35,000; shipment pending;
-      owner-reported, not verified)
+    → 10 sold (stated, $35,000)
   → buyer receives a discount on the
     Arcanum12th course (referral
     programme)
