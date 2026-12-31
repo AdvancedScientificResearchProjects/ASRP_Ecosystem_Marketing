@@ -159,7 +159,7 @@ UTM-метки — короткие пометки в ссылке, по кот�
 
 ## Куда дальше
 
-Сайты ASRP соединяет общий аккаунт. А команде, которая их строит, помогает собственная программа, AION: о ней следующая страница. **[AION и 915 агентов →](AION_AND_AGENTS.ru.md)**
+Сайты ASRP соединяет общий аккаунт. А работу над ними и над остальными проектами мы ведём в собственном командном центре, AION: о нём следующая страница. **[AION и 915 агентов →](AION_AND_AGENTS.ru.md)**
 
 <a href="AION_AND_AGENTS.ru.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/go-aion-and-agents-mobile.ru.svg"><img src="assets/sections/go-aion-and-agents.ru.svg" width="100%" alt="AION и 915 агентов"></picture></a>
 

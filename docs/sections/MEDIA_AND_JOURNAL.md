@@ -64,7 +64,7 @@ The outlet's income is meant to come from advertising and partner links: a story
 
 ## The newsroom and authors
 
-In the newsroom 30 [AI agents](../AION_AND_AGENTS.md) prepare drafts, and every publication passes through two different people. When preparing material the agents check it against [ASRP's open memory](REPOSITORIES.md); it is open to outside AI assistants as well.
+In the newsroom 30 [AI agents](../AION_AND_AGENTS.md) prepare drafts, and every publication passes through two different people. When preparing material the agents check it against [ASRP's open memory](REPOSITORIES.md).
 
 An author needs one accreditation on asrp.tech, and the journal, the media outlet, the school and the art marketplace all accept it. Publications already come out; the intake of new authors is still in development. When we open paid reading, under our model 80% of the reader's payment will be due to the author. More on the author's role: [Your role in the ecosystem](../ROLES.md#author).
 

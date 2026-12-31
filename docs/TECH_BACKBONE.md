@@ -159,7 +159,7 @@ The other parts of the wheel are described in [Money wheel](MONEY_WHEEL.md), and
 
 ## Where next
 
-A shared account connects ASRP's sites. The team that builds them has a helper of its own, a program called AION: the next page is about it. **[AION and 915 agents →](AION_AND_AGENTS.md)**
+A shared account connects ASRP's sites. We run the work on them and on our other projects in our own command centre, AION: the next page is about it. **[AION and 915 agents →](AION_AND_AGENTS.md)**
 
 <a href="AION_AND_AGENTS.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/go-aion-and-agents-mobile.en.svg"><img src="assets/sections/go-aion-and-agents.en.svg" width="100%" alt="AION and 915 agents"></picture></a>
 

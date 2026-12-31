@@ -11362,7 +11362,7 @@
     {
       "path": "docs/assets/sections/facts-aion-and-agents-mobile.en.svg",
       "format": "SVG",
-      "bytes": 7370,
+      "bytes": 7366,
       "xml_valid": true,
       "width": "358",
       "height": "306",
@@ -11387,7 +11387,7 @@
     {
       "path": "docs/assets/sections/facts-aion-and-agents-mobile.ru.svg",
       "format": "SVG",
-      "bytes": 7605,
+      "bytes": 7597,
       "xml_valid": true,
       "width": "358",
       "height": "306",
@@ -11412,7 +11412,7 @@
     {
       "path": "docs/assets/sections/facts-aion-and-agents.en.svg",
       "format": "SVG",
-      "bytes": 7362,
+      "bytes": 7358,
       "xml_valid": true,
       "width": "766",
       "height": "192",
@@ -11437,7 +11437,7 @@
     {
       "path": "docs/assets/sections/facts-aion-and-agents.ru.svg",
       "format": "SVG",
-      "bytes": 7601,
+      "bytes": 7593,
       "xml_valid": true,
       "width": "766",
       "height": "192",
@@ -47501,7 +47501,7 @@
     {
       "path": "docs/assets/sections/open-aion-and-agents-mobile.en.svg",
       "format": "SVG",
-      "bytes": 5984,
+      "bytes": 5969,
       "xml_valid": true,
       "width": "358",
       "height": "318",
@@ -47525,7 +47525,7 @@
     {
       "path": "docs/assets/sections/open-aion-and-agents-mobile.ru.svg",
       "format": "SVG",
-      "bytes": 6062,
+      "bytes": 6044,
       "xml_valid": true,
       "width": "358",
       "height": "318",
@@ -47549,7 +47549,7 @@
     {
       "path": "docs/assets/sections/open-aion-and-agents.en.svg",
       "format": "SVG",
-      "bytes": 6587,
+      "bytes": 6572,
       "xml_valid": true,
       "width": "766",
       "height": "262",
@@ -47573,7 +47573,7 @@
     {
       "path": "docs/assets/sections/open-aion-and-agents.ru.svg",
       "format": "SVG",
-      "bytes": 6661,
+      "bytes": 6643,
       "xml_valid": true,
       "width": "766",
       "height": "262",

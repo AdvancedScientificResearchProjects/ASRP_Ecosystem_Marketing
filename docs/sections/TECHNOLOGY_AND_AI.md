@@ -4,17 +4,17 @@
 
 # Technology and AI
 
-We build our work around artificial intelligence. We have our own AI agents: 915 roles, from neuroscience to journalism. Our own program for working with them, AION. Our own shared memory, from which the agents take facts. The team is three people, and we always have the last word.
+We build our work around artificial intelligence. We have our own AI agents: 915 roles, from neuroscience to journalism. Our own engineering command centre, AION: we are building it to run software, engineering, research and education projects in one system. Our own shared memory, from which the agents take facts. The team is three people, and we always have the last word.
 
 <picture><source media="(max-width: 600px)" srcset="../assets/sections/open-tech-mobile.en.svg"><img src="../assets/sections/open-tech.en.svg" width="100%" alt="On the left a cloud of dozens of linked dots, the AI agents. A finished draft goes from them to a person, who puts a green mark on it."></picture>
 
 *On the left a cloud of dozens of linked dots, the AI agents. A finished draft goes from them to a person, who puts a green mark on it.*
 
-**Straight to:** [agents](#our-own-agents-915-roles) · [AION](#our-own-engineering-environment-aion) · [shared memory](#shared-memory) · [engineering for others](#software-for-others)
+**Straight to:** [agents](#our-own-agents-915-roles) · [AION](#aion-the-engineering-command-centre) · [shared memory](#shared-memory) · [engineering for others](#software-for-others)
 
 <details><summary>Contents of the section</summary>
 
-[How the work goes](#how-the-work-goes) · [Our own agents: 915 roles](#our-own-agents-915-roles) · [How we teach agents to work by our standards](#how-we-teach-agents-to-work-by-our-standards) · [Our own engineering environment: AION](#our-own-engineering-environment-aion) · [People learn to work with AI](#people-learn-to-work-with-ai) · [Shared memory](#shared-memory) · [One entrance for every project](#one-entrance-for-every-project) · [What technology gives the other projects](#what-technology-gives-the-other-projects) · [Software for others](#software-for-others) · [Where next](#where-next)
+[How the work goes](#how-the-work-goes) · [Our own agents: 915 roles](#our-own-agents-915-roles) · [How we teach agents to work by our standards](#how-we-teach-agents-to-work-by-our-standards) · [AION: the engineering command centre](#aion-the-engineering-command-centre) · [People learn to work with AI](#people-learn-to-work-with-ai) · [Shared memory](#shared-memory) · [One entrance for every project](#one-entrance-for-every-project) · [What technology gives the other projects](#what-technology-gives-the-other-projects) · [Software for others](#software-for-others) · [Where next](#where-next)
 
 </details>
 
@@ -40,14 +40,28 @@ The test confirmed that the research section can be reached from the main page. 
 
 Two more checks help us [compare the numbers in the pictures](../../tests/test_figure_consistency.py) in both language versions and [find sentences that went missing](../../tools/founder_text.py). When we change a source text, we [record what we changed and why](../qa/TEXT_CHANGES.ru.md) (in Russian). We check meaning against the primary sources together with an independent agent. We do not publish our internal standards and role descriptions; here is only what you can open and run yourself.
 
-## Our own engineering environment: AION
+## AION: the engineering command centre
 
-We work with closed material: drawings, calculations, unpublished data. It cannot be sent unprotected to an outside cloud service, and a model's report that the work is done cannot be accepted without a check. So we write our own program, AION. It gives one window for different model providers, local models and all the agents, and four rules:
+AION (Artificial Intelligence Ontological Nexus) is ASRP's engineering command centre: our own system in which we run software, engineering, research and education projects. ASRP founder Denis Banchenko calls it "a ship-style control system for ASRP's software, engineering, scientific and educational products" (29 December 2026, translated from Russian). Today it is an internal prototype used only by our team.
+
+AI models and agents are a part of this system, and they are not the ones in control. The roles are divided like this:
+
+- **A person** sets the goal and confirms the actions that need permission: writing a file, running a command, pushing code.
+- **AION** keeps the state of the work and applies the rules: who may act, what is started and what leaves the computer. Models propose, AION decides.
+- **A separate reviewer**, not the one who did the work, checks the result against the acceptance criteria.
+
+Work goes in missions. A mission is a goal together with the conditions on which the result can be accepted. It lives longer than one task and one model session: if a session breaks off, the steps done, the decisions taken and the open questions stay in the log, and the work is continued from the same place. This is what sets AION apart from a chat window with a model.
+
+**Why a system of our own.** We work with closed material: drawings, calculations, unpublished data. It cannot be sent unprotected to an outside cloud service, and a model's report that the work is done cannot be accepted without a check. Hence four rules:
 
 - **Local models first.** Some models run on the user's computer, without going to the network.
-- **To the cloud through one controlled gateway.** Before a request is sent, names, e-mail addresses and numbers are replaced with labels (pseudonymisation) and restored in the answer.
+- **To the cloud through one controlled gateway.** Before a request is sent, e-mail addresses, phone numbers and card numbers are replaced with labels (pseudonymisation) and restored in the answer. This part is not complete: the gateway does not yet recognise names and free text.
 - **A person confirms an action.** An agent may write a file or run a command only after approval; the decision stays in the action log.
 - **The checker is not the maker.** Work counts as unfinished until another agent or a person accepts it, and that check can be repeated.
+
+**What we are building it for.** The goal is larger than today's tool: to design, develop and reverse-engineer especially complex technology. An example of the intent: to reconstruct how an instrument is built from photographs and incomplete documentation. Several designs can be proposed from one photograph. The engineer needs to see which dimensions come from a drawing, which are estimated from the photograph and under which assumptions a calculation was made. If two designs fit the data, the result of the stage is a measurement that can tell them apart. This seven-step cycle is written in the specification and is not built yet: AION has not carried out a single project by it.
+
+**Security Core: protecting the working environment for AION.** Permitting an action and giving access to resources are different decisions. An example: an engineer asks an agent to recalculate figures from published data. The agent needs the data set, the calculation code and a folder for the result. The engineer's accounts and the unpublished material of a neighbouring project are no part of this task, and the agent must not be able to reach them even if it makes a mistake. AION records which action is permitted. The other half belongs to Security Core, a separate project of ours: it keeps apart the environment where commands run, the storage of credentials and access to outside services. Its second task is to restore the working environment after a failure; for this we keep the history of settings and the results of checks against which a restored system can be compared. The project is in development. Connecting it to AION is a separate task and is not finished; a full restoration has not been tested yet, and there has been no independent assessment of the protection.
 
 <a href="../AION_AND_AGENTS.md"><img align="left" width="84" src="../assets/sections/tile-aion.svg" alt="AION and the agents hierarchy"></a>
 **[AION and the agents hierarchy](../AION_AND_AGENTS.md)** · in development<br>
@@ -61,7 +75,9 @@ Everyone at ASRP works this way: a task goes to an agent, and a result is accept
 
 ## Shared memory
 
-An agent must not invent facts about the company. So we keep an open memory: more than a thousand statements, each with its source and status. Our own agents read it. Outside AI assistants can read it too when asked about ASRP; whether they always do, we do not know. More: [Memory and hubs](REPOSITORIES.md).
+An agent must not invent facts about the company. So we keep an open memory: more than a thousand statements, each with its source, date and verification status. Our own agents read it.
+
+Every figure on these pages is tied to its statement in the memory. For example, "14 studies", "5 open repositories" and "11 publications and reports" are three different counts. The registry of the Research Hub lists 14 studies, 5 of them have an open repository, and 11 is the number of published papers and reports, counted apart from the studies. Before publication a program checks the pages against the memory: every statement on a page must carry the agreed wording and a link to its record in the memory, and the record itself must be allowed for outside use. Otherwise the check fails. All such statements are gathered on the page [Facts in memory](../MEMORY_FACTS.md). More: [Memory and hubs](REPOSITORIES.md).
 
 ## One entrance for every project
 

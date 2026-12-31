@@ -7,11 +7,11 @@
 <!-- section-nav:start -->
 <!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-aion-and-agents-mobile.en.svg"><img src="assets/sections/open-aion-and-agents.en.svg" width="100%" alt="An ancient vase being put together from pieces: some are in place, the rest is a dotted outline. This is how ASRP explains the goal of AION, its own AI program: to work out from documents and photographs how complex machines are built. Today it is an internal prototype."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-aion-and-agents-mobile.en.svg"><img src="assets/sections/open-aion-and-agents.en.svg" width="100%" alt="An ancient vase being put together from pieces: some are in place, the rest is a dotted outline. This is how we show one of the goals of AION, our engineering command centre: to work out from documents and photographs how complex machines are built. Today it is an internal prototype."></picture>
 
-*An ancient vase being put together from pieces: some are in place, the rest is a dotted outline. This is how ASRP explains the goal of AION, its own AI program: to work out from documents and photographs how complex machines are built. Today it is an internal prototype.*
+*An ancient vase being put together from pieces: some are in place, the rest is a dotted outline. This is how we show one of the goals of AION, our engineering command centre: to work out from documents and photographs how complex machines are built. Today it is an internal prototype.*
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/facts-aion-and-agents-mobile.en.svg"><img src="assets/sections/facts-aion-and-agents.en.svg" width="100%" alt="In short. The goal: study complex machines (planned); A prototype: helps the ASRP team (running); 915 AI agents: each with its own role (running); 204 tools: for authors who use AI (running)"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/facts-aion-and-agents-mobile.en.svg"><img src="assets/sections/facts-aion-and-agents.en.svg" width="100%" alt="In short. The goal: run complex projects (planned); A prototype: helps the ASRP team (running); 915 AI agents: each with its own role (running); 204 tools: for authors who use AI (running)"></picture>
 
 **On this page:** [What AION is being built for](#what-aion-is-being-built-for) · [The everyday side](#the-everyday-side) · [Why it works this way](#why-it-works-this-way) · [How the parts fit together](#how-the-parts-fit-together) · [What AION is today](#what-aion-is-today) · [The hierarchy in numbers](#the-hierarchy-in-numbers) · [Forms of access to ASRP products](#forms-of-access-to-asrp-products) · ["Replacing the staff": what is meant](#replacing-the-staff-what-is-meant) · [Capitalisation](#capitalisation) · [How they help ASRP earn](#how-they-help-asrp-earn) · [What is left to do](#what-is-left-to-do) · [Where next](#where-next)
 
@@ -19,9 +19,11 @@
 
 > Statuses and figures on this page are as of 29 December 2026. Every money figure here is a modelled estimate; none of them is income.
 
-**AION** is our own program for working with AI. Today it is an internal prototype: from one window we work with several models and agents. When a model is about to write a file or run a command, the program asks for permission, and the decision stays in the action log. As an everyday tool for the team AION already works. The name stands for Artificial Intelligence Ontological Nexus.
+**AION** (Artificial Intelligence Ontological Nexus) is ASRP's engineering command centre: our own system in which we run software, engineering, research and education projects. ASRP founder Denis Banchenko calls it "a ship-style control system for ASRP's software, engineering, scientific and educational products" (29 December 2026, translated from Russian). In it a person sets the goal and confirms actions, AION keeps the state of the work and applies the rules, and a separate reviewer checks the result against the acceptance criteria. Work goes in missions: the goal and the acceptance conditions live longer than one task and one model session.
 
-**What we are building it for.** The goal is wider than today's tool. We are building AION to design, develop and reverse-engineer especially complex technology: advanced aerospace transport, hyperbolic field technology, frontier and interdisciplinary science. ASRP founder Denis Banchenko also calls it "a ship-style control system for ASRP's software, engineering, scientific and educational products" (29 December 2026, translated from Russian). The design cycle we are building AION for is written down and not built yet.
+Today it is an internal prototype: from one window we work with several models and agents. When a model is about to write a file or run a command, the system asks for permission, and the decision stays in the action log. As an everyday tool for the team AION already works.
+
+**What we are building it for.** The goal is wider than today's tool. We are building AION to design, develop and reverse-engineer especially complex technology: advanced aerospace transport, hyperbolic field technology, frontier and interdisciplinary science. The design cycle we are building AION for is written down and not built yet.
 
 The **agents hierarchy** is a registry of 915 roles of AI specialists: each has a profession, tools and a reviewer.
 
@@ -113,9 +115,11 @@ AION is a working **internal prototype** (release line 0.1.0-alpha): a desktop a
 
 <img align="left" width="64" src="assets/sections/in-wheel-tech.svg" alt=""> **What is not built yet.**<br>The design cycle above. One short request cannot yet run a whole engineering project.<br clear="left">
 
-### The planned protection layer
+### Security Core: protecting the working environment for AION
 
-**Security Core** is ASRP's project for protecting the work of AI assistants, being developed as a protection layer for AION. Its purpose is to let an assistant do its job while the company's accounts and confidential materials stay out of its reach; it is an internal project in development, and it has not had an independent review.
+When an engineer approves a calculation, they permit one specific action, and AION records that decision. Which material and outside services the tool carrying out the action can reach is decided by the way the working environment is built. That is the job of **Security Core**, ASRP's project for protecting the work of AI assistants, being developed as a protection layer for AION. Its purpose is to let an assistant do its job while the company's accounts and confidential materials stay out of its reach. To do this the project keeps apart the environment where commands run, the storage of credentials and access to outside services. Its second task is to restore the working environment after a failure from the saved history of settings and the results of checks.
+
+It is an internal project in development. Connecting it to AION is a separate engineering task and is not finished; a full restoration has not been tested yet, and it has not had an independent review. The example of a recalculation from published data is worked through in the section [Technology and AI](sections/TECHNOLOGY_AND_AI.md#aion-the-engineering-command-centre).
 
 ## The hierarchy in numbers
 

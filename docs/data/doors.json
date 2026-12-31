@@ -4196,7 +4196,7 @@
      ],
      "sub": "Один аккаунт и общая оплата",
      "desc": "Большой ключ и четыре дома: школа, новостной сайт, журнал и арт-площадка ASRP. Ключ — это аккаунт на пятом сайте, asrp.tech: человек регистрируется один раз и входит с ним на каждый из них.",
-     "reason": "Сайты ASRP соединяет общий аккаунт. А команде, которая их строит, помогает собственная программа, AION: о ней следующая страница."
+     "reason": "Сайты ASRP соединяет общий аккаунт. А работу над ними и над остальными проектами мы ведём в собственном командном центре, AION: о нём следующая страница."
     },
     "en": {
      "head": [
@@ -4205,7 +4205,7 @@
      ],
      "sub": "One account and one checkout",
      "desc": "A large key and four houses: ASRP's school, news site, journal and art marketplace. The key is an account on the fifth site, asrp.tech: a person registers once and uses it to enter each of them.",
-     "reason": "A shared account connects ASRP's sites. The team that builds them has a helper of its own, a program called AION: the next page is about it."
+     "reason": "A shared account connects ASRP's sites. We run the work on them and on our other projects in our own command centre, AION: the next page is about it."
     },
     "facts": [
      {
@@ -4273,20 +4273,20 @@
     "next": "CONTRACT_ENGINEERING",
     "ru": {
      "head": [
-      "Своя среда для работы",
-      "с ИИ-агентами."
+      "Инженерный",
+      "командный центр ASRP."
      ],
      "sub": "AION: внутренний прототип",
-     "desc": "Древняя ваза, которую собирают по осколкам: часть уже на месте, остальное намечено пунктиром. Так ASRP объясняет цель AION, своей программы с ИИ: по документам и фотографиям восстанавливать, как устроена сложная техника. Сегодня это внутренний прототип.",
+     "desc": "Древняя ваза, которую собирают по осколкам: часть уже на месте, остальное намечено пунктиром. Так мы показываем одну из целей AION, нашего инженерного командного центра: по документам и фотографиям восстанавливать, как устроена сложная техника. Сегодня это внутренний прототип.",
      "reason": "AION и агенты пока работают только на саму ASRP. Но её инженеры пишут программы и для других компаний: какие, рассказывает следующая страница."
     },
     "en": {
      "head": [
-      "Our own environment",
-      "for work with AI agents."
+      "ASRP's engineering",
+      "command centre."
      ],
      "sub": "AION: an internal prototype",
-     "desc": "An ancient vase being put together from pieces: some are in place, the rest is a dotted outline. This is how ASRP explains the goal of AION, its own AI program: to work out from documents and photographs how complex machines are built. Today it is an internal prototype.",
+     "desc": "An ancient vase being put together from pieces: some are in place, the rest is a dotted outline. This is how we show one of the goals of AION, our engineering command centre: to work out from documents and photographs how complex machines are built. Today it is an internal prototype.",
      "reason": "AION and the agents work only for ASRP itself so far. Its engineers also write software for other companies: the next page shows what kind."
     },
     "facts": [
@@ -4295,12 +4295,12 @@
       "stage": "plan",
       "ru": [
        "Цель",
-       "изучать сложную технику",
+       "вести сложные проекты",
        "записан в спецификации, не построен"
       ],
       "en": [
        "The goal",
-       "study complex machines",
+       "run complex projects",
        "written in the specification, not built"
       ]
      },
