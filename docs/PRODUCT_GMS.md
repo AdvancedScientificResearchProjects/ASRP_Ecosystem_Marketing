@@ -9,9 +9,9 @@
 
 **Stage:** <img src="assets/sections/stage-3.en.svg" height="24" align="absmiddle" alt="planned">
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-gms-mobile.en.svg"><img src="assets/sections/open-product-gms.en.svg" width="100%" alt="A record of a work, here a drawing. Three tags are tied to it: the author, a number and a key, that is, permission to use it. The record itself is solid, because recording is possible already: the diary in the bot works. The tags are dotted: the network that will issue them is still planned."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-product-gms-mobile.en.svg"><img src="assets/sections/header-product-gms.en.svg" width="100%" alt="A head in profile drawn with glowing lines and a sheet of a record with a picture and a protection mark; a thin arc joins them. We plan to link each GMS record with its author and terms of access."></picture>
 
-*A record of a work, here a drawing. Three tags are tied to it: the author, a number and a key, that is, permission to use it. The record itself is solid, because recording is possible already: the diary in the bot works. The tags are dotted: the network that will issue them is still planned.*
+*A head in profile drawn with glowing lines and a sheet of a record with a picture and a protection mark; a thin arc joins them. We plan to link each GMS record with its author and terms of access.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-product-gms-mobile.en.svg"><img src="assets/sections/facts-product-gms.en.svg" width="100%" alt="In short. Dream diary: the way in (running); The network: database and rights (planned); The author decides: to keep or pass on (planned); Five papers: from 2023 to 2025"></picture>
 
@@ -54,6 +54,10 @@ Global Mental System (GMS): a network of people and their states of mind. A map 
 **What can be checked already now.** The main thing needs neither a blockchain nor a neurointerface. One real deal is enough: someone buys the right to a record, for example to a drawing from a dream or to the description of an idea. There has been no such deal yet.
 
 ## How it works: four parts and a reward
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-gms-mobile.en.svg"><img src="assets/sections/open-product-gms.en.svg" width="100%" alt="A record of a work, here a drawing. Three tags are tied to it: the author, a number and a key, that is, permission to use it. The record itself is solid, because recording is possible already: the diary in the bot works. The tags are dotted: the network that will issue them is still planned."></picture>
+
+*A record of a work, here a drawing. Three tags are tied to it: the author, a number and a key, that is, permission to use it. The record itself is solid, because recording is possible already: the diary in the bot works. The tags are dotted: the network that will issue them is still planned.*
 
 <sub>Part · What happens · stage</sub>
 

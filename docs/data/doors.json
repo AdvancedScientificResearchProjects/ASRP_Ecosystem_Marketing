@@ -2016,7 +2016,8 @@
      ],
      "sub": "Так задумана Global Mental System",
      "desc": "Запись работы, здесь это рисунок. К ней привязаны три бирки: автор, номер и ключ, то есть разрешение на использование. Сама запись сплошная, потому что записывать уже можно: дневник в боте работает. Бирки пунктирные: сеть, которая будет их выдавать, пока в планах.",
-     "reason": "Вы узнали, как задумана сеть. Дальше: как её часть, GFS, должна сравнивать сны с событиями."
+     "reason": "Вы узнали, как задумана сеть. Дальше: как её часть, GFS, должна сравнивать сны с событиями.",
+     "hdesc": "Профиль головы из светящихся линий и лист записи с рисунком и знаком защиты; их соединяет тонкая дуга. В GMS мы планируем связать запись с её автором и условиями доступа."
     },
     "en": {
      "head": [
@@ -2025,7 +2026,8 @@
      ],
      "sub": "The Global Mental System as planned",
      "desc": "A record of a work, here a drawing. Three tags are tied to it: the author, a number and a key, that is, permission to use it. The record itself is solid, because recording is possible already: the diary in the bot works. The tags are dotted: the network that will issue them is still planned.",
-     "reason": "You have seen how the network is designed. Next: how its part, GFS, is meant to compare dreams with events."
+     "reason": "You have seen how the network is designed. Next: how its part, GFS, is meant to compare dreams with events.",
+     "hdesc": "A head in profile drawn with glowing lines and a sheet of a record with a picture and a protection mark; a thin arc joins them. We plan to link each GMS record with its author and terms of access."
     },
     "facts": [
      {
@@ -2150,7 +2152,8 @@
        ]
       ]
      ]
-    }
+    },
+    "header": "header-product-gms"
    },
    "PRODUCT_GFS": {
     "icon": "gfs",
