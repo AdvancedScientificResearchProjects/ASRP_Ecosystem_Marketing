@@ -14,7 +14,7 @@ We build our work around artificial intelligence. We have our own AI agents: 915
 
 <details><summary>Contents of the section</summary>
 
-[How the work goes](#how-the-work-goes) · [Our own agents: 915 roles](#our-own-agents-915-roles) · [How we teach agents to work by our standards](#how-we-teach-agents-to-work-by-our-standards) · [AION: the engineering command centre](#aion-the-engineering-command-centre) · [People learn to work with AI](#people-learn-to-work-with-ai) · [Shared memory](#shared-memory) · [One entrance for every project](#one-entrance-for-every-project) · [What technology gives the other projects](#what-technology-gives-the-other-projects) · [Engineering by contract](#engineering-by-contract) · [Where next](#where-next)
+[How the work goes](#how-the-work-goes) · [Our own agents: 915 roles](#our-own-agents-915-roles) · [How we prepare software systems for work with AI agents](#how-we-prepare-software-systems-for-work-with-ai-agents) · [AION: the engineering command centre](#aion-the-engineering-command-centre) · [People learn to work with AI](#people-learn-to-work-with-ai) · [Shared memory](#shared-memory) · [One entrance for every project](#one-entrance-for-every-project) · [What technology gives the other projects](#what-technology-gives-the-other-projects) · [Engineering by contract](#engineering-by-contract) · [Where next](#where-next)
 
 </details>
 
@@ -32,13 +32,27 @@ Another example, from the laboratory. The program in which several AI models sco
 
 The roles form a hierarchy, like departments in an institute: medicine, neuroscience, physics, electronics, biology, statistics, law, design, journalism. Each role has a written description: what the agent can do, which tools it uses and to whom it hands the work. If the right specialist is missing, the system says so, and we describe a new role. 866 of the 915 roles have passed an internal check in use; there has been no outside review.
 
-## How we teach agents to work by our standards
+<a name="how-we-teach-agents-to-work-by-our-standards"></a>
 
-When we give an agent a new page, we explain how a reader should find it. In this repository we allow no more than two clicks from the main page to any page in the contents. We turned this rule into a [navigation test](../../tests/test_hub.py).
+## How we prepare software systems for work with AI agents
 
-The test confirmed that the research section can be reached from the main page. But at first reading we ourselves missed the link to the full list of studies. So we gathered [all 14 studies](RESEARCH.md#projects-and-their-stages) right in the section and added a link to the list at the very top. A program does not see this: whether the road is clear we check ourselves, reading the page as a new reader would.
+We wrote ASRP's software over several years: the school platform, the news outlet, the journal, the art marketplace and the single sign-in for them. Now we are adapting it for work by agents. Being able to write code is not enough for an agent: it has to know which part of the system it is in and which rules hold there. So the knowledge about the system is laid out on three levels.
 
-Two more checks help us [compare the numbers in the pictures](../../tests/test_figure_consistency.py) in both language versions and [find sentences that went missing](../../tools/founder_text.py). When we change a source text, we [record what we changed and why](../qa/TEXT_CHANGES.ru.md) (in Russian). We check meaning against the primary sources together with an independent agent. We do not publish our internal standards and role descriptions; here is only what you can open and run yourself.
+- **The common core.** Knowledge about the ecosystem as a whole: which products exist, how they are connected, the shared standards and the glossary.
+- **The product core.** How the parts of one product work together: user roles, the subject area, the link to the shared services.
+- **The application.** A site, an API or another module with its own technologies and methods: how it is built and how it is checked.
+
+A task is done on the lowest level that holds it; a question wider than the level goes up. Take one lesson of the school and look at it at three scales.
+
+- **How the lesson is shown in the browser** is a question for one application, the school's site.
+- **How the site and the API work consistently with the course programme** is a question for the school's core: it touches several of its parts at once.
+- **How a person signs in to the school and to other ASRP services with one account** is a question for the common core: it touches every product.
+
+The agent does not receive all the source texts at once. AION assembles its working context from three parts: the agent's role, the instruction of the nearest level in full, and a map of the upper levels that shows where to raise a question. In the AION prototype this is done and passes internal tests; there has been no independent review. The code and the instructions are closed, so this is our description, not a link.
+
+Some work is of another kind, for example preparing the content of a course. It needs not code but knowledge of the subject and the rules of the school. For such kinds of work we make subject packages; they and their stages are described in the block on AION.
+
+**What you can check yourself.** In this open repository rules are turned into checks too: the [navigation test](../../tests/test_hub.py) holds the rule "no more than two clicks from the main page to any page in the contents", and [another test](../../tests/test_figure_consistency.py) compares the numbers in the pictures in the two language versions. They run with `python3 -m unittest discover -s tests`. Every change to a source text is [recorded](../qa/TEXT_CHANGES.ru.md) (in Russian). We do not publish our internal standards and role descriptions.
 
 ## AION: the engineering command centre
 
@@ -51,6 +65,8 @@ AI models and agents are a part of this system, and they are not the ones in con
 - **A separate reviewer**, not the one who did the work, checks the result against the acceptance criteria.
 
 Work goes in missions. A mission is a goal together with the conditions on which the result can be accepted. It lives longer than one task and one model session: if a session breaks off, the steps done, the decisions taken and the open questions stay in the log, and the work is continued from the same place. This is what sets AION apart from a chat window with a model.
+
+**Knowledge of the project.** Three things are kept in different places. The craft of an agent is written in the description of its role. Knowledge about the project lies next to the code, on three levels: the common core, the product core, the application. The state of the work — what is done, what is decided, what is open — is kept by AION. So the same agent can be put on another project: its role stays, and it receives new project knowledge.
 
 **Why a system of our own.** We work with closed material: drawings, calculations, unpublished data. It cannot be sent unprotected to an outside cloud service, and a model's report that the work is done cannot be accepted without a check. Hence four rules:
 
@@ -67,7 +83,12 @@ Work goes in missions. A mission is a goal together with the conditions on which
 **[AION and the agents hierarchy](../AION_AND_AGENTS.md)** · in development<br>
 Today AION is an internal prototype. The aim is larger: to carry projects of especially complex technology from gathering documents to calculation and review. The same page has the hierarchy's figures and what is still to be done.<br clear="left">
 
-AION is fitted to a kind of work with packages. Two are ready: IT, for repositories and plans, and Course, which compares a course with its version on the school's site. Packages for the newsroom and for course authors are planned in the same way.
+**Subject packages.** A package is the screens, checks and rules of one kind of work; choosing an agent is a separate step. There are two packages today, at different stages.
+
+- **In an experimental build of AION: the IT package.** It holds work plans, repositories and work with GitHub on a person's behalf. A finished plan can be published only after a person confirms it, and the pull request opens as a draft.
+- **A separate prototype: the Course package.** It only reads. It puts a course from our repository next to the version on the school platform and compares the structure and the titles of the lessons: it will notice a lesson that is missing or renamed. It cannot yet confirm that the text of the lessons is intact: the texts of the school version do not reach the comparison, and to the question "is nothing lost?" the check answers "not verified". A person proposes a release; the package itself publishes nothing.
+
+The work of joining packages to AION is not yet accepted into its main version. A catalogue of admitted releases has been set up for separate packages; it holds no admitted release yet. Packages for the newsroom, the journal and electronics are named as the next ones; a separate package for engineering tasks is only an idea so far. We do not promise automatic choice of a package or an agent. There has been no outside review.
 
 ## People learn to work with AI
 

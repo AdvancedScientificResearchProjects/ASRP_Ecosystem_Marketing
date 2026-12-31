@@ -100,14 +100,14 @@ There are three forms of access to the products:
 
 <img align="left" width="64" src="assets/sections/in-key-school-92.svg" alt=""> **Personal-key servers**<br>Your own AI assistant prepares drafts and submits them for review in the journal, media, school or art marketplace<br>*Stage:* <img src="assets/sections/stage-0.en.svg" height="24" align="absmiddle" alt="running"><br clear="left">
 
-<img align="left" width="64" src="assets/sections/in-box-school.svg" alt=""> **AION packages**<br>A desktop workplace for ASRP's own team<br>*Stage:* IT and Course: <img src="assets/sections/stage-1.en.svg" height="24" align="absmiddle" alt="built">; media, journal, electronics: <img src="assets/sections/stage-3.en.svg" height="24" align="absmiddle" alt="planned"><br clear="left">
+<img align="left" width="64" src="assets/sections/in-box-school.svg" alt=""> **AION packages**<br>A desktop workplace for ASRP's own team<br>*Stage:* IT (in an experimental build) and Course (a prototype): <img src="assets/sections/stage-2.en.svg" height="24" align="absmiddle" alt="in development">; media, journal, electronics: <img src="assets/sections/stage-3.en.svg" height="24" align="absmiddle" alt="planned"><br clear="left">
 
 **Publication stays with people.** No server or package can publish. It sends a draft for review, and a person decides.
 
 ## Employee
 
 - **Place in the ecosystem.** You keep it turning: you review, publish, build and record payouts.
-- **Stage today.** Web panels are running. The newsroom of 30 agents is running: agents draft, and two different people publish. AION is in development, an internal prototype; its IT and Course packages are built.
+- **Stage today.** Web panels are running. The newsroom of 30 agents is running: agents draft, and two different people publish. AION is in development, an internal prototype; its IT package is built into an experimental build, and its Course package is a read-only prototype.
 - **Money.** Salaries and vacancies are not published here. The agents hierarchy's "staffing equivalent" is a model, not a payroll or a budget.
 - **Read next.** [AION and the agents hierarchy](AION_AND_AGENTS.md), [The backbone](TECH_BACKBONE.md), [Leadership team](TEAM.md).
 

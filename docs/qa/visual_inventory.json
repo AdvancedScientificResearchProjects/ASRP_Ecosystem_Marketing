@@ -2888,7 +2888,7 @@
     {
       "path": "docs/assets/diagrams/20-line-author-mobile.en.svg",
       "format": "SVG",
-      "bytes": 39675,
+      "bytes": 39687,
       "xml_valid": true,
       "width": "480",
       "height": "3224",
@@ -2910,7 +2910,7 @@
     {
       "path": "docs/assets/diagrams/20-line-author-mobile.ru.svg",
       "format": "SVG",
-      "bytes": 43308,
+      "bytes": 43318,
       "xml_valid": true,
       "width": "480",
       "height": "3308",
@@ -2932,7 +2932,7 @@
     {
       "path": "docs/assets/diagrams/20-line-author.en.svg",
       "format": "SVG",
-      "bytes": 43032,
+      "bytes": 43044,
       "xml_valid": true,
       "width": "1200",
       "height": "1365",
@@ -2954,7 +2954,7 @@
     {
       "path": "docs/assets/diagrams/20-line-author.ru.svg",
       "format": "SVG",
-      "bytes": 47203,
+      "bytes": 47213,
       "xml_valid": true,
       "width": "1200",
       "height": "1450",

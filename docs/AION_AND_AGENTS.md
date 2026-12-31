@@ -103,7 +103,7 @@ Each principle of AION answers a practical need.
 
 <img align="left" width="64" src="assets/sections/in-shelf-tech.svg" alt=""> **Company memory**<br>Knowledge: facts about ASRP with their sources and status<br clear="left">
 
-The rule of thumb: **knowledge lives in repositories, craft in agents, control and state in AION.** AION reads the hierarchy where it is kept and makes no copy, so there is no second version to fall out of date. The memory, [ASRP_All_Memory](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory), is public and gives every copy of AION the same company context; see [The knowledge layer](KNOWLEDGE_LAYER.md). AION, the hierarchy and the vault are closed repositories.
+The rule of thumb: **knowledge lives in repositories, craft in agents, control and state in AION.** Knowledge about our software is laid out on three levels: the common core (the ecosystem as a whole), the product core and the application. An agent receives its role, the instruction of the nearest level and a map of the upper levels; how this works is told in the [Technology and AI](sections/TECHNOLOGY_AND_AI.md#how-we-prepare-software-systems-for-work-with-ai-agents) section. AION reads the hierarchy where it is kept and makes no copy, so there is no second version to fall out of date. The memory, [ASRP_All_Memory](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory), is public and gives every copy of AION the same company context; see [The knowledge layer](KNOWLEDGE_LAYER.md). AION, the hierarchy and the vault are closed repositories.
 
 ## What AION is today
 
@@ -149,13 +149,13 @@ AION is becoming one more way to work with the products, next to the ones author
 
 <img align="left" width="64" src="assets/sections/in-key-tech-116.svg" alt=""> **Authors' personal-key servers**<br>An author connects an AI assistant to a product with a personal key. Journal: 38 tools; media: 29; school: 88; art: 49. The assistant drafts, uploads and submits for review<br>*Stage:* <img src="assets/sections/stage-0.en.svg" height="24" align="absmiddle" alt="running"><br clear="left">
 
-<img align="left" width="64" src="assets/sections/in-box-tech-92.svg" alt=""> **AION packages: IT and Course**<br>IT covers plans, repositories, campaigns and review. Course compares a course repository with the school version so that nothing is lost<br>*Stage:* <img src="assets/sections/stage-1.en.svg" height="24" align="absmiddle" alt="built"><br clear="left">
+<img align="left" width="64" src="assets/sections/in-box-tech-92.svg" alt=""> **AION packages: IT and Course**<br>IT covers plans, repositories, campaigns and review; it is built into an experimental build of AION. Course is a separate prototype that only reads: it compares the structure and the lesson titles of a course repository with the school version. It cannot yet confirm that the text of the lessons is intact<br>*Stage:* <img src="assets/sections/stage-2.en.svg" height="24" align="absmiddle" alt="in development"><br clear="left">
 
 <img align="left" width="64" src="assets/sections/in-play-tech.svg" alt=""> **AION packages: media, journal, electronics**<br>Named as the next ones<br>*Stage:* <img src="assets/sections/stage-3.en.svg" height="24" align="absmiddle" alt="planned"><br clear="left">
 
 Author servers already run for four products: 204 tools that let an author's AI assistant prepare drafts; people publish.
 
-A package is installed like a plug-in. It adapts AION to one department by adding pages, checks and tools, and calls on roles from the hierarchy instead of bringing its own agents.
+In the experimental build a package is connected like a plug-in; this work is not yet accepted into the main version of AION. A package adapts AION to one department by adding pages, checks and tools, and calls on roles from the hierarchy instead of bringing its own agents.
 
 **Publication stays with people.** None of the author servers can publish, and neither can a package: it sends a draft for review, and a person publishes under their own rights.
 
@@ -194,7 +194,7 @@ The estimate for the whole ecosystem is on the [Valuation](VALUATION.md) page. I
 
 AION and the agents are not sold. They help in two ways:
 
-- **They are meant to make the work cheaper.** Agents already draft for the newsroom, and the Course package checks courses before review. The saving has not been measured yet.
+- **They are meant to make the work cheaper.** Agents already draft for the newsroom, and the prototype of the Course package compares the structure of a course with the school version before a person reviews it. The saving has not been measured yet.
 - **They are assets in their own right,** with the estimated value shown above.
 
 They also link to the [Arcanum12th school](SCHOOL.md): its AI Agents course covers the same field; it is already on sale, and its programme is still being written.
@@ -205,7 +205,7 @@ They also link to the [Arcanum12th school](SCHOOL.md): its AI Agents course cove
 
 <img align="left" width="64" src="assets/sections/in-wheel-tech-92.svg" alt=""> **The design cycle**<br>A specification; one window, approvals, agents and receipts; a quadcopter demonstration<br>*What is left:* Build the seven steps and try them on the UAP study<br clear="left">
 
-<img align="left" width="64" src="assets/sections/in-box-tech.svg" alt=""> **AION packages**<br>IT and Course are built<br>*What is left:* Media, journal and electronics<br clear="left">
+<img align="left" width="64" src="assets/sections/in-box-tech.svg" alt=""> **AION packages**<br>IT is built into the experimental build, Course is a read-only prototype<br>*What is left:* accepting packages into the main version of AION, admitting the first releases to the catalogue, comparing the texts of lessons and not only their titles; then media, journal and electronics<br clear="left">
 
 <img align="left" width="64" src="assets/sections/in-code-tech.svg" alt=""> **Platforms**<br>Linux reference build, Windows port<br>*What is left:* Finish the macOS client<br clear="left">
 

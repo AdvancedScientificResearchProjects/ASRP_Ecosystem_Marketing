@@ -3105,8 +3105,8 @@
      "stage": "dev",
      "en": "AION package",
      "ru": "Пакет AION",
-     "fact_en": "Course package is built for internal work; media and journal packages are planned",
-     "fact_ru": "пакет «Курс» построен для внутренней работы; пакеты для СМИ и журнала — в планах",
+     "fact_en": "Course package is a prototype for internal work; media and journal packages are planned",
+     "fact_ru": "пакет «Курс» — прототип для внутренней работы; пакеты для СМИ и журнала — в планах",
      "link": {
       "stage": "dev",
       "kind": "product",

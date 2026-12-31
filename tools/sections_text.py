@@ -554,17 +554,42 @@ P["tech"] = dict(file="TECHNOLOGY_AND_AI", col="#22d3ee", t=("Технологи
  h("Свои агенты: 915 ролей", "Our own agents: 915 roles"),
  p("Роли собраны в иерархию, как отделы в институте: медицина, нейронаука, физика, электроника, биология, статистика, право, дизайн, журналистика. У каждой роли есть письменное описание: что агент умеет, какими инструментами пользуется и кому передаёт работу. Если нужного специалиста нет, система так и отвечает, и тогда мы описываем новую роль. Внутреннюю проверку в работе прошли 866 ролей из 915; внешней проверки не было.",
    "The roles form a hierarchy, like departments in an institute: medicine, neuroscience, physics, electronics, biology, statistics, law, design, journalism. Each role has a written description: what the agent can do, which tools it uses and to whom it hands the work. If the right specialist is missing, the system says so, and we describe a new role. 866 of the 915 roles have passed an internal check in use; there has been no outside review."),
- h("Как мы учим агентов работать по нашим стандартам", "How we teach agents to work by our standards"),
- p("""Когда мы поручаем агенту новую страницу, мы объясняем, как читатель должен её найти. В этом репозитории мы отвели на путь с главной до любой страницы из оглавления не больше двух переходов. Это правило мы превратили в [тест навигации](../../tests/test_hub.py).
+ p('<a name="как-мы-учим-агентов-работать-по-нашим-стандартам"></a>', '<a name="how-we-teach-agents-to-work-by-our-standards"></a>'),
+ h("Как мы готовим программные системы к работе с ИИ-агентами", "How we prepare software systems for work with AI agents"),
+ p("""Программы ASRP мы писали несколько лет: платформу школы, издание, журнал, площадку искусства и общий вход для них. Теперь мы приспосабливаем их к работе агентов. Агенту мало уметь писать код: ему нужно знать, в какой части системы он находится и какие правила здесь действуют. Поэтому знания о системе разложены по трём уровням.
 
-Тест подтвердил, что в раздел исследований можно попасть с главной. А ссылку на полный список работ мы сами при первом чтении пропустили. Поэтому мы собрали {@RESEARCH#проекты-и-их-стадии~projects-and-their-stages|все 14 исследований~all 14 studies} прямо в разделе и добавили ссылку на список в самом начале. Программа такого не видит: понятен ли путь, мы проверяем сами, читая страницу как новый читатель.
+- **Общее ядро.** Знания об экосистеме целиком: какие есть продукты, как они связаны, общие стандарты и словарь терминов.
+- **Ядро продукта.** Как части одного продукта работают вместе: роли пользователей, предметная область, связь с общими сервисами.
+- **Приложение.** Сайт, API или другой модуль со своими технологиями и методами: как он устроен и как его проверять.
 
-Ещё две проверки помогают нам [сверять числа на рисунках](../../tests/test_figure_consistency.py) в обеих языковых версиях и [находить пропавшие фразы](../../tools/founder_text.py). Если мы меняем исходный текст, то [записываем, что изменили и почему](../qa/TEXT_CHANGES.ru.md). Смысл сверяем с первоисточниками вместе с независимым агентом. Внутренние стандарты и описания ролей мы не публикуем; здесь только то, что можно открыть и запустить самому.""",
-   """When we give an agent a new page, we explain how a reader should find it. In this repository we allow no more than two clicks from the main page to any page in the contents. We turned this rule into a [navigation test](../../tests/test_hub.py).
+Задача выполняется на самом нижнем уровне, который её вмещает; вопрос шире уровня поднимается выше. Возьмём один урок школы и посмотрим на него в трёх масштабах.
 
-The test confirmed that the research section can be reached from the main page. But at first reading we ourselves missed the link to the full list of studies. So we gathered {@RESEARCH#проекты-и-их-стадии~projects-and-their-stages|все 14 исследований~all 14 studies} right in the section and added a link to the list at the very top. A program does not see this: whether the road is clear we check ourselves, reading the page as a new reader would.
+- **Как урок показан в браузере** — вопрос одного приложения, сайта школы.
+- **Как сайт и API согласованно работают с программой курса** — вопрос ядра школы: он касается нескольких её частей сразу.
+- **Как человек входит в школу и в другие сервисы ASRP под одной учётной записью** — вопрос общего ядра: он касается всех продуктов.
 
-Two more checks help us [compare the numbers in the pictures](../../tests/test_figure_consistency.py) in both language versions and [find sentences that went missing](../../tools/founder_text.py). When we change a source text, we [record what we changed and why](../qa/TEXT_CHANGES.ru.md) (in Russian). We check meaning against the primary sources together with an independent agent. We do not publish our internal standards and role descriptions; here is only what you can open and run yourself."""),
+Агент при этом не получает все исходные тексты разом. AION собирает ему рабочий контекст из трёх частей: роль агента, инструкция ближайшего уровня целиком и карта верхних уровней, по которой видно, куда поднять вопрос. В прототипе AION это сделано и проходит внутренние тесты; независимой проверки не было. Код и инструкции закрыты, поэтому здесь наше описание, а не ссылка.
+
+Есть работа другого рода, например подготовить содержание курса. Здесь нужен не код, а знания предмета и правила школы. Для таких видов работ мы делаем предметные пакеты; о них и об их стадиях сказано в блоке об AION.
+
+**Что можно проверить самому.** В этом открытом репозитории правила тоже превращены в проверки: [тест навигации](../../tests/test_hub.py) держит правило «с главной до любой страницы оглавления не больше двух переходов», а [другой тест](../../tests/test_figure_consistency.py) сверяет числа на рисунках в двух языковых версиях. Запустить их можно командой `python3 -m unittest discover -s tests`. Каждое изменение исходного текста [записано](../qa/TEXT_CHANGES.ru.md). Внутренние стандарты и описания ролей мы не публикуем.""",
+   """We wrote ASRP's software over several years: the school platform, the news outlet, the journal, the art marketplace and the single sign-in for them. Now we are adapting it for work by agents. Being able to write code is not enough for an agent: it has to know which part of the system it is in and which rules hold there. So the knowledge about the system is laid out on three levels.
+
+- **The common core.** Knowledge about the ecosystem as a whole: which products exist, how they are connected, the shared standards and the glossary.
+- **The product core.** How the parts of one product work together: user roles, the subject area, the link to the shared services.
+- **The application.** A site, an API or another module with its own technologies and methods: how it is built and how it is checked.
+
+A task is done on the lowest level that holds it; a question wider than the level goes up. Take one lesson of the school and look at it at three scales.
+
+- **How the lesson is shown in the browser** is a question for one application, the school's site.
+- **How the site and the API work consistently with the course programme** is a question for the school's core: it touches several of its parts at once.
+- **How a person signs in to the school and to other ASRP services with one account** is a question for the common core: it touches every product.
+
+The agent does not receive all the source texts at once. AION assembles its working context from three parts: the agent's role, the instruction of the nearest level in full, and a map of the upper levels that shows where to raise a question. In the AION prototype this is done and passes internal tests; there has been no independent review. The code and the instructions are closed, so this is our description, not a link.
+
+Some work is of another kind, for example preparing the content of a course. It needs not code but knowledge of the subject and the rules of the school. For such kinds of work we make subject packages; they and their stages are described in the block on AION.
+
+**What you can check yourself.** In this open repository rules are turned into checks too: the [navigation test](../../tests/test_hub.py) holds the rule "no more than two clicks from the main page to any page in the contents", and [another test](../../tests/test_figure_consistency.py) compares the numbers in the pictures in the two language versions. They run with `python3 -m unittest discover -s tests`. Every change to a source text is [recorded](../qa/TEXT_CHANGES.ru.md) (in Russian). We do not publish our internal standards and role descriptions."""),
  h("AION: инженерный командный центр", "AION: the engineering command centre"),
  p("""AION (Artificial Intelligence Ontological Nexus) — инженерный командный центр ASRP: собственная система, в которой мы ведём программные, инженерные, научные и образовательные проекты. Основатель ASRP Денис Банченко называет её «корабельной системой управления программными, инженерными, научными и образовательными продуктами ASRP» (29 декабря 2026 года). Сегодня это внутренний прототип, им пользуется только наша команда.
 
@@ -575,6 +600,8 @@ Two more checks help us [compare the numbers in the pictures](../../tests/test_f
 - **Отдельный проверяющий**, не тот, кто делал работу, сверяет результат с критериями приёмки.
 
 Работа идёт миссиями. Миссия — это цель вместе с условиями, по которым результат можно принять. Она живёт дольше одной задачи и одного сеанса модели: если сеанс прервался, сделанные шаги, принятые решения и открытые вопросы остаются в журнале, и работу продолжают с того же места. Этим AION отличается от окна чата с моделью.
+
+**Знания проекта.** Три вещи хранятся в разных местах. Ремесло агента записано в описании его роли. Знания о проекте лежат рядом с кодом, на трёх уровнях: общее ядро, ядро продукта, приложение. Состояние работы — что сделано, что решено, что открыто — ведёт AION. Поэтому одного и того же агента можно поставить на другой проект: роль у него прежняя, знания проекта он получает новые.
 
 **Почему своя система.** Мы работаем с закрытыми материалами: чертежами, расчётами, неопубликованными данными. Отправлять их во внешний облачный сервис без защиты нельзя, а отчёт модели о сделанной работе нельзя принимать без проверки. Отсюда четыре правила:
 
@@ -596,6 +623,8 @@ AI models and agents are a part of this system, and they are not the ones in con
 
 Work goes in missions. A mission is a goal together with the conditions on which the result can be accepted. It lives longer than one task and one model session: if a session breaks off, the steps done, the decisions taken and the open questions stay in the log, and the work is continued from the same place. This is what sets AION apart from a chat window with a model.
 
+**Knowledge of the project.** Three things are kept in different places. The craft of an agent is written in the description of its role. Knowledge about the project lies next to the code, on three levels: the common core, the product core, the application. The state of the work — what is done, what is decided, what is open — is kept by AION. So the same agent can be put on another project: its role stays, and it receives new project knowledge.
+
 **Why a system of our own.** We work with closed material: drawings, calculations, unpublished data. It cannot be sent unprotected to an outside cloud service, and a model's report that the work is done cannot be accepted without a check. Hence four rules:
 
 - **Local models first.** Some models run on the user's computer, without going to the network.
@@ -607,8 +636,18 @@ Work goes in missions. A mission is a goal together with the conditions on which
 
 **Security Core: protecting the working environment for AION.** Permitting an action and giving access to resources are different decisions. An example: an engineer asks an agent to recalculate figures from published data. The agent needs the data set, the calculation code and a folder for the result. The engineer's accounts and the unpublished material of a neighbouring project are no part of this task, and the agent must not be able to reach them even if it makes a mistake. AION records which action is permitted. The other half belongs to Security Core, a separate project of ours: it keeps apart the environment where commands run, the storage of credentials and access to outside services. Its second task is to restore the working environment after a failure; for this we keep the history of settings and the results of checks against which a restored system can be compared. The project is in development. Connecting it to AION is a separate task and is not finished; a full restoration has not been tested yet, and there has been no independent assessment of the protection."""),
  e("aion", "~gear", "AION_AND_AGENTS", "AION и иерархия агентов", "AION and the agents hierarchy", "dev", "Сегодня AION — внутренний прототип. Цель больше: вести проекты особенно сложной техники от сбора документов до расчёта и проверки. Там же цифры иерархии и то, что ещё не сделано.", "Today AION is an internal prototype. The aim is larger: to carry projects of especially complex technology from gathering documents to calculation and review. The same page has the hierarchy's figures and what is still to be done."),
- p("AION настраивают под вид работы пакетами. Готовы два: «ИТ» для репозиториев и планов и «Курс», который сверяет курс с его версией на сайте школы. Так же задуманы пакеты для редакции и для авторов курсов.",
-   "AION is fitted to a kind of work with packages. Two are ready: IT, for repositories and plans, and Course, which compares a course with its version on the school's site. Packages for the newsroom and for course authors are planned in the same way."),
+ p("""**Предметные пакеты.** Пакет — это экраны, проверки и правила одного вида работ; выбор агента — отдельный шаг. Пакетов сегодня два, и стадии у них разные.
+
+- **В экспериментальной сборке AION: пакет «ИТ».** В нём планы работ, репозитории и работа с GitHub от имени человека. Опубликовать готовый план можно только после подтверждения человека, и запрос на слияние открывается как черновик.
+- **Отдельный прототип: пакет «Курс».** Он только читает. Курс из нашего репозитория он ставит рядом с версией на платформе школы и сравнивает структуру и названия уроков: пропавший или переименованный урок он заметит. Сохранность текста уроков он пока подтвердить не может: тексты школьной версии в сверку не попадают, и на вопрос «ничего не потеряно?» проверка отвечает «не проверено». Выпуск предлагает человек; сам пакет ничего не публикует.
+
+Работа по соединению пакетов с AION ещё не принята в его основную версию. Для отдельных пакетов заведён каталог допущенных выпусков; допущенных выпусков в нём пока нет. Следующими названы пакеты для редакции, журнала и электроники; отдельный пакет для инженерных задач пока только идея. Автоматического выбора пакета или агента мы не обещаем. Внешней проверки не было.""",
+   """**Subject packages.** A package is the screens, checks and rules of one kind of work; choosing an agent is a separate step. There are two packages today, at different stages.
+
+- **In an experimental build of AION: the IT package.** It holds work plans, repositories and work with GitHub on a person's behalf. A finished plan can be published only after a person confirms it, and the pull request opens as a draft.
+- **A separate prototype: the Course package.** It only reads. It puts a course from our repository next to the version on the school platform and compares the structure and the titles of the lessons: it will notice a lesson that is missing or renamed. It cannot yet confirm that the text of the lessons is intact: the texts of the school version do not reach the comparison, and to the question "is nothing lost?" the check answers "not verified". A person proposes a release; the package itself publishes nothing.
+
+The work of joining packages to AION is not yet accepted into its main version. A catalogue of admitted releases has been set up for separate packages; it holds no admitted release yet. Packages for the newsroom, the journal and electronics are named as the next ones; a separate package for engineering tasks is only an idea so far. We do not promise automatic choice of a package or an agent. There has been no outside review."""),
  h("Люди учатся работать с ИИ", "People learn to work with AI"),
  p("У нас так работают все: задачу ставят агенту, а результат принимают только с записью о проверке. Этому учат сотрудников и подрядчиков. Для остальных в {SCHOOL|школе Arcanum12th} есть курс «ИИ-агенты»: он в продаже, программа ещё пишется.",
    "Everyone at ASRP works this way: a task goes to an agent, and a result is accepted only with a record of its review. Staff and contractors are taught this. For everyone else the {SCHOOL|Arcanum12th school} has the course AI Agents: it is on sale, and its programme is still being written."),
