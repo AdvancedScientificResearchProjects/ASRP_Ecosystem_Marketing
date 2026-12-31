@@ -8,6 +8,10 @@
 
 </div>
 
+<picture><source media="(max-width: 600px)" srcset="../../assets/sections/header-market-markets-readme-mobile.en.svg"><img src="../../assets/sections/header-market-markets-readme.en.svg" width="100%" alt="Seeds, vertical farm tiers and microalgae cells represent three separate market reviews."></picture>
+
+*Seeds, vertical farm tiers and microalgae cells represent three separate market reviews.*
+
 This page lists the market pages of the folder, grouped into target verticals and ecosystem directions. Each row links to the market's page; ecosystem directions also link to their section of the direction debates. It is for readers who want one market and know its name.
 
 **On this page**

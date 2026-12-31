@@ -7,9 +7,9 @@
 <!-- section-nav:start -->
 <!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-money-engine-tz-mobile.ru.svg"><img src="assets/sections/open-money-engine-tz.ru.svg" width="100%" alt="Синий чертёж с циркулем и карандашом. На нём восемь пронумерованных кругов, а в центре знак монеты."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-money-engine-tz-mobile.ru.svg"><img src="assets/sections/header-money-engine-tz.ru.svg" width="100%" alt="Две петли соединяют исследование и разработку. В модели ASRP продолжить исследования помогают новые данные, специалисты, репутация и заказы."></picture>
 
-*Синий чертёж с циркулем и карандашом. На нём восемь пронумерованных кругов, а в центре знак монеты.*
+*Две петли соединяют исследование и разработку. В модели ASRP продолжить исследования помогают новые данные, специалисты, репутация и заказы.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-money-engine-tz-mobile.ru.svg"><img src="assets/sections/facts-money-engine-tz.ru.svg" width="100%" alt="Главное. 8 контуров: это модель; Денис Банченко: автор задания; 1 декабря 2026: дата задания"></picture>
 
@@ -34,6 +34,10 @@
 ---
 
 ## 1. Суть: 8 контуров генерации денег
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-money-engine-tz-mobile.ru.svg"><img src="assets/sections/open-money-engine-tz.ru.svg" width="100%" alt="Синий чертёж с циркулем и карандашом. На нём восемь пронумерованных кругов, а в центре знак монеты."></picture>
+
+*Синий чертёж с циркулем и карандашом. На нём восемь пронумерованных кругов, а в центре знак монеты.*
 
 Экосистема ASRP задумана так, чтобы приносить выручку не по одной линии, а по **восьми замкнутым контурам** (это модель; признанная выручка не публикуется — см. [Как считаются деньги](FUNDING.ru.md#как-на-этих-страницах-считаются-деньги)). Каждый
 контур начинается с источника ценности (исследование, публикация, продукт, событие, состояние

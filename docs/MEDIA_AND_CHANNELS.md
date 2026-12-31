@@ -7,9 +7,9 @@
 <!-- section-nav:start -->
 <!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-media-and-channels-mobile.en.svg"><img src="assets/sections/open-media-and-channels.en.svg" width="100%" alt="A glass prism. A scientific article goes in, and four coloured beams come out: an article, a post, an image and a video."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-media-and-channels-mobile.en.svg"><img src="assets/sections/header-media-and-channels.en.svg" width="100%" alt="A transmitter sends out three signals. The editorial team chooses text, video or audio to suit the research topic and audience."></picture>
 
-*A glass prism. A scientific article goes in, and four coloured beams come out: an article, a post, an image and a video.*
+*A transmitter sends out three signals. The editorial team chooses text, video or audio to suit the research topic and audience.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-media-and-channels-mobile.en.svg"><img src="assets/sections/facts-media-and-channels.en.svg" width="100%" alt="In short. 16 channels: links checked; 6,014 followers: TikTok, June 2026; 27K views: on YouTube; 5 YouTube channels: lectures, art, fashion"></picture>
 
@@ -20,6 +20,10 @@
 > Statuses and figures on this page are as of 2026-Q2 unless a date is given. They are our own data; they have not been independently re-verified. Lines dated 29 December 2026 were updated on that day; undated lines still describe Q2 2026.
 
 ## Frequency Ladder
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-media-and-channels-mobile.en.svg"><img src="assets/sections/open-media-and-channels.en.svg" width="100%" alt="A glass prism. A scientific article goes in, and four coloured beams come out: an article, a post, an image and a video."></picture>
+
+*A glass prism. A scientific article goes in, and four coloured beams come out: an article, a post, an image and a video.*
 
 **Same research, different complexity, different audience.**
 

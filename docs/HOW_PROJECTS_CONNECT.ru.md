@@ -7,9 +7,9 @@
 <!-- section-nav:start -->
 <!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-how-projects-connect-mobile.ru.svg"><img src="assets/sections/open-how-projects-connect.ru.svg" width="100%" alt="Схема метро. Исследования — в центре, сплошные линии ведут к школе, журналу и дневнику снов. Точечные линии в планах или строятся."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-how-projects-connect-mobile.ru.svg"><img src="assets/sections/header-how-projects-connect.ru.svg" width="100%" alt="Вокруг исследовательского центра на схеме расположены шесть проектов. Их связывают публикации, данные и разработки ASRP."></picture>
 
-*Схема метро. Исследования — в центре, сплошные линии ведут к школе, журналу и дневнику снов. Точечные линии в планах или строятся.*
+*Вокруг исследовательского центра на схеме расположены шесть проектов. Их связывают публикации, данные и разработки ASRP.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-how-projects-connect-mobile.ru.svg"><img src="assets/sections/facts-how-projects-connect.ru.svg" width="100%" alt="Главное. Исследования: становятся курсами (работает); Исследования: публикует журнал (работает); Бот школы: ведёт дневник снов (работает); 72 связи: в планах или строятся"></picture>
 
@@ -33,6 +33,10 @@
 <!-- projects-picture:end -->
 
 ## Все связи по разделам
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-how-projects-connect-mobile.ru.svg"><img src="assets/sections/open-how-projects-connect.ru.svg" width="100%" alt="Схема метро. Исследования — в центре, сплошные линии ведут к школе, журналу и дневнику снов. Точечные линии в планах или строятся."></picture>
+
+*Схема метро. Исследования — в центре, сплошные линии ведут к школе, журналу и дневнику снов. Точечные линии в планах или строятся.*
 
 Проекты ASRP помогают друг другу: опыт становится статьёй, метод из статьи иногда преподают на курсе, а сон из дневника может стать картиной или прогнозом. Всего 92 связи: **20 есть сегодня**, ещё 72 в планах или строятся.
 

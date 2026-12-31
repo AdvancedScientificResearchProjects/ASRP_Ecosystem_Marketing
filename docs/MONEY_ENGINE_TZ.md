@@ -7,9 +7,9 @@
 <!-- section-nav:start -->
 <!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-money-engine-tz-mobile.en.svg"><img src="assets/sections/open-money-engine-tz.en.svg" width="100%" alt="A blueprint with a pair of compasses and a pencil. It shows eight numbered circles with a coin sign in the middle."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-money-engine-tz-mobile.en.svg"><img src="assets/sections/header-money-engine-tz.en.svg" width="100%" alt="Two loops link research and development. In the ASRP model, data, people, reputation and orders can support further research."></picture>
 
-*A blueprint with a pair of compasses and a pencil. It shows eight numbered circles with a coin sign in the middle.*
+*Two loops link research and development. In the ASRP model, data, people, reputation and orders can support further research.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-money-engine-tz-mobile.en.svg"><img src="assets/sections/facts-money-engine-tz.en.svg" width="100%" alt="In short. 8 contours: this is a model; Denis Banchenko: wrote the brief; 1 December 2026: date of the brief"></picture>
 
@@ -34,6 +34,10 @@ where every money flow is visually traced through the ecosystem.
 ---
 
 ## 1. Eight money-generation contours
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-money-engine-tz-mobile.en.svg"><img src="assets/sections/open-money-engine-tz.en.svg" width="100%" alt="A blueprint with a pair of compasses and a pencil. It shows eight numbered circles with a coin sign in the middle."></picture>
+
+*A blueprint with a pair of compasses and a pencil. It shows eight numbered circles with a coin sign in the middle.*
 
 The ASRP ecosystem is designed to generate revenue not along one line but through **eight closed loops** (a model; no recognised revenue is published — see [How money is counted](FUNDING.md#how-money-is-counted-on-these-pages)). Each
 loop starts from a source of value (research, publication, product, event, consciousness state),

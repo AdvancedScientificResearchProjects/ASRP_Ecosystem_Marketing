@@ -130,6 +130,56 @@
    "header": "header-market-markets-premium-chocolate",
    "ru": "На графике 47 среднемесячных цен Всемирного банка за килограмм какао. В январе 2025 года цена достигла 10,75 доллара за килограмм.",
    "en": "The chart uses 47 monthly cocoa prices from the World Bank. The January 2025 average reached $10.75 per kilogram."
+  },
+  "docs/market/markets/README": {
+   "header": "header-market-markets-readme",
+   "ru": "Семена, ярусы вертикальной фермы и клетки микроводорослей обозначают три самостоятельных обзора рынка.",
+   "en": "Seeds, vertical farm tiers and microalgae cells represent three separate market reviews."
+  },
+  "docs/market/data/README": {
+   "header": "header-market-data-readme",
+   "ru": "В реестре у каждого значения указаны единица измерения, период, источник и статус проверки.",
+   "en": "Each entry in the register includes the value, unit, period, source and verification status."
+  },
+  "docs/market/markets/mushrooms_mycoprotein": {
+   "header": "header-market-markets-mushrooms-mycoprotein",
+   "ru": "В сезоне 2025–2026 годов на специальные виды грибов пришлось 8,13 % стоимости продаж грибов производителями в США. Это доля в деньгах.",
+   "en": "Specialty mushrooms accounted for 8.13% of the value of US growers’ mushroom sales in the 2025–26 season."
+  },
+  "docs/market/markets/pharma": {
+   "header": "header-market-markets-pharma",
+   "ru": "На двух блистерах 46 отметок. Каждая обозначает один новый препарат, который CDER одобрил в 2025 году.",
+   "en": "The two blister packs contain 46 marks, one for each novel drug approved by CDER in 2025."
+  },
+  "docs/market/markets/probiotics": {
+   "header": "header-market-markets-probiotics",
+   "ru": "Две оценки учитывают только добавки, третья включает и продукты питания. Оценки охватывают разные категории и не показывают динамику одного рынка.",
+   "en": "Two estimates cover supplements alone and the third also covers foods. The categories differ, so the figures do not form a time series."
+  },
+  "docs/market/markets/education_online": {
+   "header": "header-market-markets-education-online",
+   "ru": "Из ста кресел затемнены 52. В выборке edX 52 % записавшихся ни разу не открыли материалы курса.",
+   "en": "Of 100 seats, 52 are dark. In the edX sample, 52% of registrants never opened the course materials."
+  },
+  "docs/market/markets/scholarly_publishing": {
+   "header": "header-market-markets-scholarly-publishing",
+   "ru": "Один доллар по тарифу Crossref стоит регистрация статьи текущего выпуска. Издательство отдельно платит ежегодный взнос.",
+   "en": "Crossref charges one dollar to register a current journal article. Publishers also pay an annual membership fee."
+  },
+  "docs/market/markets/digital_media_ads": {
+   "header": "header-market-markets-digital-media-ads",
+   "ru": "На YouTube автор получает 55 % чистой выручки от рекламы на странице просмотра обычного видео. Для Shorts доля составляет 45 % суммы, выделенной автору из общего фонда.",
+   "en": "On YouTube, creators receive 55% of net watch page ad revenue. For Shorts, they receive 45% of their allocation from the creator pool."
+  },
+  "docs/market/markets/forecasting_prediction": {
+   "header": "header-market-markets-forecasting-prediction",
+   "ru": "Момент фиксации прогноза отделён от момента проверки. В исследовании ФРС прогнозы Kalshi сопоставляют с другими оценками. Точность GFS здесь не измеряли.",
+   "en": "The forecast is recorded before it is evaluated. A Federal Reserve study compares Kalshi forecasts with benchmarks. The study did not evaluate GFS."
+  },
+  "docs/market/markets/tokens_nft_crypto": {
+   "header": "header-market-markets-tokens-nft-crypto",
+   "ru": "Одна картина и шесть миниатюр иллюстрируют два формата выпуска NFT. В обзоре отдельно рассматриваются уникальные работы и серии.",
+   "en": "A painting and six thumbnails illustrate two types of NFT issuance. The review considers individual works and series separately."
   }
  }
 }

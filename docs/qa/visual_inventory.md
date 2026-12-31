@@ -6,13 +6,13 @@ Generated: `deterministic build (tools/gate0_inventory.py); see git log for the 
 
 ## Summary
 
-- **svg:** 2559
-- **png:** 2562
+- **svg:** 2611
+- **png:** 2614
 - **xml_invalid:** 0
 - **png_twin_missing:** 0
 - **language_twin_missing:** 5
-- **animation_missing:** 2401
-- **review_required:** 2559
+- **animation_missing:** 2453
+- **review_required:** 2611
 
 ## Files
 
@@ -1019,6 +1019,10 @@ Generated: `deterministic build (tools/gate0_inventory.py); see git log for the 
 | `docs/assets/sections/header-history-2026q2-mobile.ru.svg` | PASS | `0 0 480 839` | 10 | 0 | 16.6 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-history-2026q2.en.svg` | PASS | `0 0 1200 560` | 9 | 0 | 16.7 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-history-2026q2.ru.svg` | PASS | `0 0 1200 560` | 9 | 0 | 16.7 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-how-projects-connect-mobile.en.svg` | PASS | `0 0 480 812` | 8 | 0 | 16.6 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-how-projects-connect-mobile.ru.svg` | PASS | `0 0 480 812` | 8 | 0 | 16.6 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-how-projects-connect.en.svg` | PASS | `0 0 1200 560` | 8 | 0 | 16.7 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-how-projects-connect.ru.svg` | PASS | `0 0 1200 560` | 8 | 0 | 16.7 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-knowledge-layer-mobile.en.svg` | PASS | `0 0 480 812` | 8 | 0 | 16.6 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-knowledge-layer-mobile.ru.svg` | PASS | `0 0 480 839` | 9 | 0 | 16.6 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-knowledge-layer.en.svg` | PASS | `0 0 1200 560` | 8 | 0 | 16.7 | yes | no_svg_animation_tag |
@@ -1047,6 +1051,10 @@ Generated: `deterministic build (tools/gate0_inventory.py); see git log for the 
 | `docs/assets/sections/header-market-cultured-meat-mobile.ru.svg` | PASS | `0 0 480 812` | 9 | 0 | 16.6 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-market-cultured-meat.en.svg` | PASS | `0 0 1200 560` | 9 | 0 | 16.7 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-market-cultured-meat.ru.svg` | PASS | `0 0 1200 560` | 9 | 0 | 16.7 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-market-data-readme-mobile.en.svg` | PASS | `0 0 480 812` | 13 | 0 | 16.6 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-market-data-readme-mobile.ru.svg` | PASS | `0 0 480 812` | 13 | 0 | 16.6 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-market-data-readme.en.svg` | PASS | `0 0 1200 560` | 13 | 0 | 16.7 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-market-data-readme.ru.svg` | PASS | `0 0 1200 560` | 13 | 0 | 16.7 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-market-dietary-supplements-mobile.en.svg` | PASS | `0 0 480 812` | 8 | 0 | 16.6 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-market-dietary-supplements-mobile.ru.svg` | PASS | `0 0 480 812` | 8 | 0 | 16.6 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-market-dietary-supplements.en.svg` | PASS | `0 0 1200 560` | 8 | 0 | 16.7 | yes | no_svg_animation_tag |
@@ -1087,10 +1095,22 @@ Generated: `deterministic build (tools/gate0_inventory.py); see git log for the 
 | `docs/assets/sections/header-market-markets-defense-rd-mobile.ru.svg` | PASS | `0 0 480 839` | 9 | 0 | 16.6 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-market-markets-defense-rd.en.svg` | PASS | `0 0 1200 560` | 8 | 0 | 16.7 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-market-markets-defense-rd.ru.svg` | PASS | `0 0 1200 560` | 8 | 0 | 16.7 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-market-markets-digital-media-ads-mobile.en.svg` | PASS | `0 0 480 812` | 10 | 0 | 16.6 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-market-markets-digital-media-ads-mobile.ru.svg` | PASS | `0 0 480 839` | 11 | 0 | 16.6 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-market-markets-digital-media-ads.en.svg` | PASS | `0 0 1200 560` | 10 | 0 | 16.7 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-market-markets-digital-media-ads.ru.svg` | PASS | `0 0 1200 560` | 10 | 0 | 16.7 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-market-markets-education-online-mobile.en.svg` | PASS | `0 0 480 812` | 9 | 0 | 16.6 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-market-markets-education-online-mobile.ru.svg` | PASS | `0 0 480 812` | 9 | 0 | 16.6 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-market-markets-education-online.en.svg` | PASS | `0 0 1200 560` | 9 | 0 | 16.7 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-market-markets-education-online.ru.svg` | PASS | `0 0 1200 560` | 9 | 0 | 16.7 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-market-markets-fermentation-yeast-mobile.en.svg` | PASS | `0 0 480 812` | 9 | 0 | 16.6 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-market-markets-fermentation-yeast-mobile.ru.svg` | PASS | `0 0 480 812` | 9 | 0 | 16.6 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-market-markets-fermentation-yeast.en.svg` | PASS | `0 0 1200 560` | 9 | 0 | 16.7 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-market-markets-fermentation-yeast.ru.svg` | PASS | `0 0 1200 560` | 9 | 0 | 16.7 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-market-markets-forecasting-prediction-mobile.en.svg` | PASS | `0 0 480 812` | 10 | 0 | 16.6 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-market-markets-forecasting-prediction-mobile.ru.svg` | PASS | `0 0 480 812` | 10 | 0 | 16.6 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-market-markets-forecasting-prediction.en.svg` | PASS | `0 0 1200 560` | 10 | 0 | 16.7 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-market-markets-forecasting-prediction.ru.svg` | PASS | `0 0 1200 560` | 10 | 0 | 16.7 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-market-markets-gut-health-beverages-mobile.en.svg` | PASS | `0 0 480 812` | 9 | 0 | 16.6 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-market-markets-gut-health-beverages-mobile.ru.svg` | PASS | `0 0 480 812` | 9 | 0 | 16.6 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-market-markets-gut-health-beverages.en.svg` | PASS | `0 0 1200 560` | 9 | 0 | 16.7 | yes | no_svg_animation_tag |
@@ -1099,14 +1119,34 @@ Generated: `deterministic build (tools/gate0_inventory.py); see git log for the 
 | `docs/assets/sections/header-market-markets-microalgae-mobile.ru.svg` | PASS | `0 0 480 812` | 9 | 0 | 16.6 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-market-markets-microalgae.en.svg` | PASS | `0 0 1200 560` | 9 | 0 | 16.7 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-market-markets-microalgae.ru.svg` | PASS | `0 0 1200 560` | 9 | 0 | 16.7 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-market-markets-mushrooms-mycoprotein-mobile.en.svg` | PASS | `0 0 480 812` | 10 | 0 | 16.6 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-market-markets-mushrooms-mycoprotein-mobile.ru.svg` | PASS | `0 0 480 812` | 10 | 0 | 16.6 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-market-markets-mushrooms-mycoprotein.en.svg` | PASS | `0 0 1200 560` | 10 | 0 | 16.7 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-market-markets-mushrooms-mycoprotein.ru.svg` | PASS | `0 0 1200 560` | 10 | 0 | 16.7 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-market-markets-personalized-nutrition-mobile.en.svg` | PASS | `0 0 480 812` | 12 | 0 | 16.6 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-market-markets-personalized-nutrition-mobile.ru.svg` | PASS | `0 0 480 812` | 12 | 0 | 16.6 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-market-markets-personalized-nutrition.en.svg` | PASS | `0 0 1200 560` | 12 | 0 | 16.7 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-market-markets-personalized-nutrition.ru.svg` | PASS | `0 0 1200 560` | 12 | 0 | 16.7 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-market-markets-pharma-mobile.en.svg` | PASS | `0 0 480 812` | 8 | 0 | 16.6 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-market-markets-pharma-mobile.ru.svg` | PASS | `0 0 480 812` | 8 | 0 | 16.6 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-market-markets-pharma.en.svg` | PASS | `0 0 1200 560` | 8 | 0 | 16.7 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-market-markets-pharma.ru.svg` | PASS | `0 0 1200 560` | 8 | 0 | 16.7 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-market-markets-premium-chocolate-mobile.en.svg` | PASS | `0 0 480 812` | 11 | 0 | 16.6 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-market-markets-premium-chocolate-mobile.ru.svg` | PASS | `0 0 480 812` | 11 | 0 | 16.6 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-market-markets-premium-chocolate.en.svg` | PASS | `0 0 1200 560` | 11 | 0 | 16.7 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-market-markets-premium-chocolate.ru.svg` | PASS | `0 0 1200 560` | 11 | 0 | 16.7 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-market-markets-probiotics-mobile.en.svg` | PASS | `0 0 480 812` | 15 | 0 | 16.6 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-market-markets-probiotics-mobile.ru.svg` | PASS | `0 0 480 812` | 15 | 0 | 16.6 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-market-markets-probiotics.en.svg` | PASS | `0 0 1200 560` | 15 | 0 | 16.7 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-market-markets-probiotics.ru.svg` | PASS | `0 0 1200 560` | 15 | 0 | 16.7 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-market-markets-readme-mobile.en.svg` | PASS | `0 0 480 812` | 11 | 0 | 16.6 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-market-markets-readme-mobile.ru.svg` | PASS | `0 0 480 812` | 11 | 0 | 16.6 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-market-markets-readme.en.svg` | PASS | `0 0 1200 560` | 11 | 0 | 16.7 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-market-markets-readme.ru.svg` | PASS | `0 0 1200 560` | 11 | 0 | 16.7 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-market-markets-scholarly-publishing-mobile.en.svg` | PASS | `0 0 480 812` | 10 | 0 | 16.6 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-market-markets-scholarly-publishing-mobile.ru.svg` | PASS | `0 0 480 812` | 10 | 0 | 16.6 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-market-markets-scholarly-publishing.en.svg` | PASS | `0 0 1200 560` | 10 | 0 | 16.7 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-market-markets-scholarly-publishing.ru.svg` | PASS | `0 0 1200 560` | 10 | 0 | 16.7 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-market-markets-sleep-dream-economy-mobile.en.svg` | PASS | `0 0 480 812` | 8 | 0 | 16.6 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-market-markets-sleep-dream-economy-mobile.ru.svg` | PASS | `0 0 480 812` | 8 | 0 | 16.6 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-market-markets-sleep-dream-economy.en.svg` | PASS | `0 0 1200 560` | 8 | 0 | 16.7 | yes | no_svg_animation_tag |
@@ -1115,6 +1155,10 @@ Generated: `deterministic build (tools/gate0_inventory.py); see git log for the 
 | `docs/assets/sections/header-market-markets-sports-nutrition-mobile.ru.svg` | PASS | `0 0 480 812` | 9 | 0 | 16.6 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-market-markets-sports-nutrition.en.svg` | PASS | `0 0 1200 560` | 9 | 0 | 16.7 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-market-markets-sports-nutrition.ru.svg` | PASS | `0 0 1200 560` | 9 | 0 | 16.7 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-market-markets-tokens-nft-crypto-mobile.en.svg` | PASS | `0 0 480 812` | 8 | 0 | 16.6 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-market-markets-tokens-nft-crypto-mobile.ru.svg` | PASS | `0 0 480 812` | 8 | 0 | 16.6 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-market-markets-tokens-nft-crypto.en.svg` | PASS | `0 0 1200 560` | 8 | 0 | 16.7 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-market-markets-tokens-nft-crypto.ru.svg` | PASS | `0 0 1200 560` | 8 | 0 | 16.7 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-market-markets-wound-care-mobile.en.svg` | PASS | `0 0 480 812` | 8 | 0 | 16.6 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-market-markets-wound-care-mobile.ru.svg` | PASS | `0 0 480 839` | 9 | 0 | 16.6 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-market-markets-wound-care.en.svg` | PASS | `0 0 1200 560` | 8 | 0 | 16.7 | yes | no_svg_animation_tag |
@@ -1135,6 +1179,10 @@ Generated: `deterministic build (tools/gate0_inventory.py); see git log for the 
 | `docs/assets/sections/header-market-verticals-mobile.ru.svg` | PASS | `0 0 480 812` | 13 | 0 | 16.6 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-market-verticals.en.svg` | PASS | `0 0 1200 560` | 13 | 0 | 16.7 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-market-verticals.ru.svg` | PASS | `0 0 1200 560` | 13 | 0 | 16.7 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-media-and-channels-mobile.en.svg` | PASS | `0 0 480 812` | 8 | 0 | 16.6 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-media-and-channels-mobile.ru.svg` | PASS | `0 0 480 812` | 8 | 0 | 16.6 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-media-and-channels.en.svg` | PASS | `0 0 1200 560` | 8 | 0 | 16.7 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-media-and-channels.ru.svg` | PASS | `0 0 1200 560` | 8 | 0 | 16.7 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-media-mobile.en.svg` | PASS | `0 0 480 839` | 9 | 0 | 16.6 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-media-mobile.ru.svg` | PASS | `0 0 480 812` | 8 | 0 | 16.6 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-media.en.svg` | PASS | `0 0 1200 560` | 8 | 0 | 16.7 | yes | no_svg_animation_tag |
@@ -1143,6 +1191,10 @@ Generated: `deterministic build (tools/gate0_inventory.py); see git log for the 
 | `docs/assets/sections/header-memory-facts-mobile.ru.svg` | PASS | `0 0 480 812` | 8 | 0 | 16.6 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-memory-facts.en.svg` | PASS | `0 0 1200 560` | 8 | 0 | 16.7 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-memory-facts.ru.svg` | PASS | `0 0 1200 560` | 8 | 0 | 16.7 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-money-engine-tz-mobile.en.svg` | PASS | `0 0 480 812` | 8 | 0 | 16.6 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-money-engine-tz-mobile.ru.svg` | PASS | `0 0 480 812` | 8 | 0 | 16.6 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-money-engine-tz.en.svg` | PASS | `0 0 1200 560` | 8 | 0 | 16.7 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-money-engine-tz.ru.svg` | PASS | `0 0 1200 560` | 8 | 0 | 16.7 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-money-wheel-mobile.en.svg` | PASS | `0 0 480 812` | 9 | 0 | 16.6 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-money-wheel-mobile.ru.svg` | PASS | `0 0 480 839` | 10 | 0 | 16.6 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-money-wheel.en.svg` | PASS | `0 0 1200 560` | 9 | 0 | 16.7 | yes | no_svg_animation_tag |

@@ -7,9 +7,9 @@
 <!-- section-nav:start -->
 <!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-how-projects-connect-mobile.en.svg"><img src="assets/sections/open-how-projects-connect.en.svg" width="100%" alt="A metro map. Research is in the centre, solid lines lead to the school, the journal and the dream diary. Dotted lines are planned or being built."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-how-projects-connect-mobile.en.svg"><img src="assets/sections/header-how-projects-connect.en.svg" width="100%" alt="Six projects surround a research hub. They share ASRP publications, data and technology."></picture>
 
-*A metro map. Research is in the centre, solid lines lead to the school, the journal and the dream diary. Dotted lines are planned or being built.*
+*Six projects surround a research hub. They share ASRP publications, data and technology.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-how-projects-connect-mobile.en.svg"><img src="assets/sections/facts-how-projects-connect.en.svg" width="100%" alt="In short. Studies: become courses (running); Studies: are published (running); The school&#x27;s bot: keeps a dream diary (running); 72 links: planned or being built"></picture>
 
@@ -33,6 +33,10 @@ Research stands in the centre: consciousness and dreams, the hyperbolic field, U
 <!-- projects-picture:end -->
 
 ## All links, group by group
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-how-projects-connect-mobile.en.svg"><img src="assets/sections/open-how-projects-connect.en.svg" width="100%" alt="A metro map. Research is in the centre, solid lines lead to the school, the journal and the dream diary. Dotted lines are planned or being built."></picture>
+
+*A metro map. Research is in the centre, solid lines lead to the school, the journal and the dream diary. Dotted lines are planned or being built.*
 
 ASRP's projects feed one another: an experiment becomes a paper, a paper becomes a course, and a dream from the diary may become a painting or a forecast. There are 92 links: **20 exist today**, the other 72 are planned or being built.
 

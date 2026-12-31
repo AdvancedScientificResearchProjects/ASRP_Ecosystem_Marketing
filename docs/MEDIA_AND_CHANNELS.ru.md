@@ -7,9 +7,9 @@
 <!-- section-nav:start -->
 <!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-media-and-channels-mobile.ru.svg"><img src="assets/sections/open-media-and-channels.ru.svg" width="100%" alt="Стеклянная призма. В неё входит научная статья, а выходят четыре цветных луча: статья, пост, картинка и видео."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-media-and-channels-mobile.ru.svg"><img src="assets/sections/header-media-and-channels.ru.svg" width="100%" alt="От передатчика расходятся три сигнала. Редакция подбирает текст, видео или аудио в зависимости от темы исследования и аудитории."></picture>
 
-*Стеклянная призма. В неё входит научная статья, а выходят четыре цветных луча: статья, пост, картинка и видео.*
+*От передатчика расходятся три сигнала. Редакция подбирает текст, видео или аудио в зависимости от темы исследования и аудитории.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-media-and-channels-mobile.ru.svg"><img src="assets/sections/facts-media-and-channels.ru.svg" width="100%" alt="Главное. 16 каналов: ссылки проверены; 6 014 человек: TikTok, июнь 2026; 27 тыс.: просмотров на YouTube; 5 каналов YouTube: лекции, искусство, мода"></picture>
 
@@ -20,6 +20,10 @@
 > Статусы и цифры на этой странице приведены на 2 квартал 2026, если не указана другая дата. Это наши собственные данные; независимо они не перепроверялись. Строки с датой 29 декабря 2026 обновлены в этот день; строки без даты по-прежнему описывают 2 квартал 2026.
 
 ## Частотная лестница контента
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-media-and-channels-mobile.ru.svg"><img src="assets/sections/open-media-and-channels.ru.svg" width="100%" alt="Стеклянная призма. В неё входит научная статья, а выходят четыре цветных луча: статья, пост, картинка и видео."></picture>
+
+*Стеклянная призма. В неё входит научная статья, а выходят четыре цветных луча: статья, пост, картинка и видео.*
 
 **Одно и то же исследование, разная сложность, разная аудитория.**
 

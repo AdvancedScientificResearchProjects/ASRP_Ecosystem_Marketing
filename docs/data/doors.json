@@ -269,7 +269,8 @@
      ],
      "sub": "92 связи, 20 есть сегодня",
      "desc": "Схема метро. Исследования — в центре, сплошные линии ведут к школе, журналу и дневнику снов. Точечные линии в планах или строятся.",
-     "reason": "Вы увидели связи между проектами. Дальше: каждый проект по отдельности."
+     "reason": "Вы увидели связи между проектами. Дальше: каждый проект по отдельности.",
+     "hdesc": "Вокруг исследовательского центра на схеме расположены шесть проектов. Их связывают публикации, данные и разработки ASRP."
     },
     "en": {
      "head": [
@@ -278,7 +279,8 @@
      ],
      "sub": "92 links, 20 exist today",
      "desc": "A metro map. Research is in the centre, solid lines lead to the school, the journal and the dream diary. Dotted lines are planned or being built.",
-     "reason": "You have seen the links between the projects. Next: each project on its own."
+     "reason": "You have seen the links between the projects. Next: each project on its own.",
+     "hdesc": "Six projects surround a research hub. They share ASRP publications, data and technology."
     },
     "facts": [
      {
@@ -337,7 +339,8 @@
        "92 links"
       ]
      }
-    ]
+    ],
+    "header": "header-how-projects-connect"
    },
    "ECOSYSTEM": {
     "icon": "~graph",
@@ -1668,7 +1671,8 @@
      ],
      "sub": "От статьи до короткого видео",
      "desc": "Стеклянная призма. В неё входит научная статья, а выходят четыре цветных луча: статья, пост, картинка и видео.",
-     "reason": "Вы увидели, где ASRP ведёт каналы. Дальше: какой фильм сейчас готовится."
+     "reason": "Вы увидели, где ASRP ведёт каналы. Дальше: какой фильм сейчас готовится.",
+     "hdesc": "От передатчика расходятся три сигнала. Редакция подбирает текст, видео или аудио в зависимости от темы исследования и аудитории."
     },
     "en": {
      "head": [
@@ -1677,7 +1681,8 @@
      ],
      "sub": "From an article to a short video",
      "desc": "A glass prism. A scientific article goes in, and four coloured beams come out: an article, a post, an image and a video.",
-     "reason": "You have seen where ASRP runs its channels. Next: the film that is being made."
+     "reason": "You have seen where ASRP runs its channels. Next: the film that is being made.",
+     "hdesc": "A transmitter sends out three signals. The editorial team chooses text, video or audio to suit the research topic and audience."
     },
     "facts": [
      {
@@ -1736,7 +1741,8 @@
        "5 YouTube"
       ]
      }
-    ]
+    ],
+    "header": "header-media-and-channels"
    },
    "VIDEO": {
     "icon": "~play",
@@ -4952,7 +4958,8 @@
      ],
      "sub": "Техзадание от 1 декабря 2026",
      "desc": "Синий чертёж с циркулем и карандашом. На нём восемь пронумерованных кругов, а в центре знак монеты.",
-     "reason": "Вы увидели задание основателя. Как всё это собирается и обновляется, описано на следующей странице."
+     "reason": "Вы увидели задание основателя. Как всё это собирается и обновляется, описано на следующей странице.",
+     "hdesc": "Две петли соединяют исследование и разработку. В модели ASRP продолжить исследования помогают новые данные, специалисты, репутация и заказы."
     },
     "en": {
      "head": [
@@ -4961,7 +4968,8 @@
      ],
      "sub": "Task of 1 December 2026",
      "desc": "A blueprint with a pair of compasses and a pencil. It shows eight numbered circles with a coin sign in the middle.",
-     "reason": "You have seen the founder's task. The next page describes how it is all put together and kept up to date."
+     "reason": "You have seen the founder's task. The next page describes how it is all put together and kept up to date.",
+     "hdesc": "Two loops link research and development. In the ASRP model, data, people, reputation and orders can support further research."
     },
     "facts": [
      {
@@ -5006,7 +5014,8 @@
        "2026-12-01"
       ]
      }
-    ]
+    ],
+    "header": "header-money-engine-tz"
    },
    "MAINTAINERS": {
     "icon": "~wrench",
