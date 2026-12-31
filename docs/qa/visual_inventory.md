@@ -6,13 +6,13 @@ Generated: `deterministic build (tools/gate0_inventory.py); see git log for the 
 
 ## Summary
 
-- **svg:** 2299
-- **png:** 2302
+- **svg:** 2303
+- **png:** 2306
 - **xml_invalid:** 0
 - **png_twin_missing:** 0
 - **language_twin_missing:** 5
-- **animation_missing:** 2141
-- **review_required:** 2299
+- **animation_missing:** 2145
+- **review_required:** 2303
 
 ## Files
 
@@ -1007,6 +1007,10 @@ Generated: `deterministic build (tools/gate0_inventory.py); see git log for the 
 | `docs/assets/sections/header-product-gms-mobile.ru.svg` | PASS | `0 0 480 812` | 8 | 0 | 16.6 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-product-gms.en.svg` | PASS | `0 0 1200 560` | 8 | 0 | 16.7 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-product-gms.ru.svg` | PASS | `0 0 1200 560` | 8 | 0 | 16.7 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-product-kapusta-mobile.en.svg` | PASS | `0 0 480 812` | 8 | 0 | 16.6 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-product-kapusta-mobile.ru.svg` | PASS | `0 0 480 839` | 9 | 0 | 16.6 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-product-kapusta.en.svg` | PASS | `0 0 1200 560` | 8 | 0 | 16.7 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-product-kapusta.ru.svg` | PASS | `0 0 1200 560` | 8 | 0 | 16.7 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-quarterly-reports-mobile.en.svg` | PASS | `0 0 480 812` | 9 | 0 | 16.6 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-quarterly-reports-mobile.ru.svg` | PASS | `0 0 480 812` | 9 | 0 | 16.6 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-quarterly-reports.en.svg` | PASS | `0 0 1200 560` | 9 | 0 | 16.7 | yes | no_svg_animation_tag |

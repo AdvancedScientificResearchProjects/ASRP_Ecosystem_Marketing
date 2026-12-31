@@ -9,9 +9,9 @@
 
 **Стадия:** <img src="assets/sections/stage-1.ru.svg" height="24" align="absmiddle" alt="построено">
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-kapusta-mobile.ru.svg"><img src="assets/sections/open-product-kapusta.ru.svg" width="100%" alt="Первый росток уже поливают: это баланс в боте. Два кочана рядом обведены пунктиром: это будущие слои."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-product-kapusta-mobile.ru.svg"><img src="assets/sections/header-product-kapusta.ru.svg" width="100%" alt="Три светящиеся пластины одна над другой, над верхней — круг со знаком листа. За активность в боте участникам школы начисляют единицы внутреннего баланса."></picture>
 
-*Первый росток уже поливают: это баланс в боте. Два кочана рядом обведены пунктиром: это будущие слои.*
+*Три светящиеся пластины одна над другой, над верхней — круг со знаком листа. За активность в боте участникам школы начисляют единицы внутреннего баланса.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-product-kapusta-mobile.ru.svg"><img src="assets/sections/facts-product-kapusta.ru.svg" width="100%" alt="Главное. Баланс: за активность в боте (построено); Оплата подписок: тем же балансом (в разработке); Награда: автору за вклад (план); Рейтинг: за точный вклад (план)"></picture>
 
@@ -40,6 +40,10 @@
 Для тех, кто пользуется ботом школы и ведёт дневник снов. Позже — для всех, кто вносит вклад в сеть: сновидцев, художников, прогнозистов, исследователей.
 
 ## Слои и их стадии
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-kapusta-mobile.ru.svg"><img src="assets/sections/open-product-kapusta.ru.svg" width="100%" alt="Первый росток уже поливают: это баланс в боте. Два кочана рядом обведены пунктиром: это будущие слои."></picture>
+
+*Первый росток уже поливают: это баланс в боте. Два кочана рядом обведены пунктиром: это будущие слои.*
 
 <sub>Слой · Что это значит · Стадия</sub>
 

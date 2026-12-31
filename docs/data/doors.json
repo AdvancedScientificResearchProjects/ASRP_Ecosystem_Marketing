@@ -2334,7 +2334,8 @@
      ],
      "sub": "Сегодня баланс в боте, позже рейтинг",
      "desc": "Первый росток уже поливают: это баланс в боте. Два кочана рядом обведены пунктиром: это будущие слои.",
-     "reason": "Вы узнали, как благодарят одного человека. Дальше: что могут делать сны целой команды."
+     "reason": "Вы узнали, как благодарят одного человека. Дальше: что могут делать сны целой команды.",
+     "hdesc": "Три светящиеся пластины одна над другой, над верхней — круг со знаком листа. За активность в боте участникам школы начисляют единицы внутреннего баланса."
     },
     "en": {
      "head": [
@@ -2343,7 +2344,8 @@
      ],
      "sub": "A balance in the bot today, a rating later",
      "desc": "The first sprout is already being watered: it is the balance in the bot. Two cabbages beside it are dotted: layers still to come.",
-     "reason": "You have seen how one person is thanked. Next: what the dreams of a whole team could do."
+     "reason": "You have seen how one person is thanked. Next: what the dreams of a whole team could do.",
+     "hdesc": "Three glowing plates one above another, and over the top one a circle with the sign of a leaf. The school credits an internal balance for participation in its bot."
     },
     "facts": [
      {
@@ -2402,7 +2404,8 @@
        "Accurate contributions raise a person's status"
       ]
      }
-    ]
+    ],
+    "header": "header-product-kapusta"
    },
    "PRODUCT_DRIFT": {
     "icon": "drift",

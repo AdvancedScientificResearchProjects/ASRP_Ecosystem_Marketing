@@ -9,9 +9,9 @@
 
 **Stage:** <img src="assets/sections/stage-1.en.svg" height="24" align="absmiddle" alt="built">
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-kapusta-mobile.en.svg"><img src="assets/sections/open-product-kapusta.en.svg" width="100%" alt="The first sprout is already being watered: it is the balance in the bot. Two cabbages beside it are dotted: layers still to come."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-product-kapusta-mobile.en.svg"><img src="assets/sections/header-product-kapusta.en.svg" width="100%" alt="Three glowing plates one above another, and over the top one a circle with the sign of a leaf. The school credits an internal balance for participation in its bot."></picture>
 
-*The first sprout is already being watered: it is the balance in the bot. Two cabbages beside it are dotted: layers still to come.*
+*Three glowing plates one above another, and over the top one a circle with the sign of a leaf. The school credits an internal balance for participation in its bot.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-product-kapusta-mobile.en.svg"><img src="assets/sections/facts-product-kapusta.en.svg" width="100%" alt="In short. Balance: for activity in the bot (built); Subscriptions: paid from the balance (in development); Reward: for a contribution (planned); Rating: for accuracy (planned)"></picture>
 
@@ -40,6 +40,10 @@
 For people who use the school bot and keep a dream diary. Later, for everyone who contributes to the network: dreamers, artists, forecasters, researchers.
 
 ## Layers and their stages
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-kapusta-mobile.en.svg"><img src="assets/sections/open-product-kapusta.en.svg" width="100%" alt="The first sprout is already being watered: it is the balance in the bot. Two cabbages beside it are dotted: layers still to come."></picture>
+
+*The first sprout is already being watered: it is the balance in the bot. Two cabbages beside it are dotted: layers still to come.*
 
 <sub>Layer · What it means · Stage</sub>
 
