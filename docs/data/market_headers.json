@@ -15,6 +15,16 @@
    "header": "header-market-vertical-farming",
    "ru": "Четыре яруса с растениями под лампами соединены с электросчётчиком, показаний на нём нет. Урожай на киловатт-час — критерий, по которому стоит оценивать технологию для таких ферм: энергия задаёт нижний предел себестоимости. Экономия энергии не установлена, данных испытаний у ASRP нет.",
    "en": "Four tiers of plants under lamps are connected to an electricity meter that shows no reading. Yield per kilowatt-hour is the criterion by which a technology for such farms should be judged: energy sets the floor of the production cost. No energy saving has been established, and ASRP has no trial data."
+  },
+  "docs/market/markets/dietary_supplements": {
+   "header": "header-market-dietary-supplements",
+   "ru": "Витрина с рядами банок, одна банка выдвинута вперёд для проверки документов. Страница на примере Amazon показывает, что канал продаж требует от добавки до появления на витрине: сертификат cGMP, регистрацию FDA и, с апреля 2024 года, проверку сторонней организацией. Это условия одного канала на дату обзора, а не допуск ASRP к продаже.",
+   "en": "A shop window with rows of jars; one jar is moved forward for a check of its documents. Using Amazon as the example, the page shows what a sales channel requires of a supplement before the listing goes live: cGMP certification, FDA registration and, since April 2024, verification by a third party. These are the terms of one channel at the date of the review, not a clearance for ASRP to sell."
+  },
+  "docs/market/markets/neurotech_bci": {
+   "header": "header-market-neurotech-bci",
+   "ru": "Наушники, повязка и электронный компонент показаны раздельно. Это условные категории техники, которые обзоры рынка учитывают по-разному, а не оборудование ASRP: собственный прибор здесь не заявляется. Оценки рынка BCI (нейроинтерфейсов) расходятся, потому что источники определяют рынок по-разному и относят цифры к разным годам; сравнивать их как оценки одной величины нельзя.",
+   "en": "Headphones, a headband and an electronic component are shown apart. They are schematic categories of equipment that market reviews count in different ways, not ASRP equipment: no device of our own is claimed here. Estimates of the BCI (brain-computer interface) market differ because sources define the market differently and refer to different years; they cannot be compared as estimates of one quantity."
   }
  }
 }
