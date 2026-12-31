@@ -74,7 +74,7 @@ Every line has a stage. It says how far the mechanism is built, not how much mon
 
 <img align="left" width="64" src="assets/sections/in-gear-earn.svg" alt=""> **In development**<br>Being made, not ready yet<br clear="left">
 
-<img align="left" width="64" src="assets/sections/in-clock-earn.svg" alt=""> **Planned**<br>Decided on but not being <img src="assets/sections/stage-1.en.svg" height="24" align="absmiddle" alt="built"> yet; preparation such as applications or drafts may exist<br clear="left">
+<img align="left" width="64" src="assets/sections/in-clock-earn.svg" alt=""> **Planned**<br>Decided on but not being built yet; preparation such as applications or drafts may exist<br clear="left">
 
 Every amount has its evidence. It says how the number is known.
 

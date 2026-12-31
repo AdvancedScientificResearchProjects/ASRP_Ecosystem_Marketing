@@ -100,6 +100,12 @@ Who pays ASRP, for what, and where the money goes. As of 29 December 2026. Cards
 
 ## Component Status
 
+First all the projects in one picture, then each in detail below: what it is, how it earns and what had changed by 29 December 2026.
+
+<picture><source media="(max-width: 600px)" srcset="assets/links/all-projects-mobile.en.svg"><img src="assets/links/all-projects.en.svg" width="100%" alt="All ASRP projects in eight areas, the stage of each shown by colour"></picture>
+
+*The colour of the dot is the stage: green works, blue is built, a violet outline is in development, a dotted line is planned. As of 30 December 2026.*
+
 ### Live & Ready to Scale
 
 - 🤖 **Arcanum12th_BOT** — [@Arcanum12th_BOT](https://t.me/Arcanum12th_BOT)<br><!-- claim:eco-bot-lead-biosensor -->*Purpose:* Dreams journal → lead & biosensor data for GFS<!-- /claim:eco-bot-lead-biosensor --><br>*Monetization:* Lead gen, tripwire
