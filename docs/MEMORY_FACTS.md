@@ -23,9 +23,9 @@ Every statement of this repository about counts, patents, people and money is ma
 
 ## Claims
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-memory-facts-mobile.en.svg"><img src="assets/sections/open-memory-facts.en.svg" width="100%" alt="Four balloons with figures, each tied to a stone. A figure is something ASRP says about itself; the stone is the record that shows where the figure comes from."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-memory-facts-mobile.en.svg"><img src="assets/sections/open-memory-facts.en.svg" width="100%" alt="Linking a page claim to its memory record lets readers check the wording and source."></picture>
 
-*Four balloons with figures, each tied to a stone. A figure is something ASRP says about itself; the stone is the record that shows where the figure comes from.*
+*Linking a page claim to its memory record lets readers check the wording and source.*
 
 | Claim · status | How we say it · fact |
 |---|---|

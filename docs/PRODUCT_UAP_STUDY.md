@@ -27,9 +27,9 @@ UAP stands for unidentified anomalous phenomena. ASRP studies them in the open: 
 
 **The question:** what can honestly be learned about a strange object if nobody is taken at their word? The study puts together three kinds of information: people's accounts, machine analysis of images, and archives. Then it looks at which claims stand up to checking.
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-uap-study-mobile.en.svg"><img src="assets/sections/open-product-uap-study.en.svg" width="100%" alt="On a workbench lies an object that looks like a fossil sea urchin, with a ruler and a label with a question mark: its origin is not established. Above it are the three kinds of evidence being collected: people's reports, compared photographs and archives."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-uap-study-mobile.en.svg"><img src="assets/sections/open-product-uap-study.en.svg" width="100%" alt="Two viewpoints and lines of sight illustrate a comparison. The geometry is hypothetical."></picture>
 
-*On a workbench lies an object that looks like a fossil sea urchin, with a ruler and a label with a question mark: its origin is not established. Above it are the three kinds of evidence being collected: people's reports, compared photographs and archives.*
+*Two viewpoints and lines of sight illustrate a comparison. The geometry is hypothetical.*
 
 **There is one experiment of its own.** The object of the study is a small find that looks like a fossil sea urchin.
 

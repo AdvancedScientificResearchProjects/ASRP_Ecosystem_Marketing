@@ -25,9 +25,9 @@
 
 ## What a reader sees in the three papers
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-journal-mobile.en.svg"><img src="assets/sections/open-product-journal.en.svg" width="100%" alt="Three open papers of the journal. In 001 breathing was measured before and after the training, and the empty dotted boxes are a reminder that there was no comparison group. 002 is an essay: it holds ideas and the links between them, with no experiment. In 003 the dotted bar is what was expected and the solid one is what was measured; the cross means that one of the predictions was not confirmed."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-journal-mobile.en.svg"><img src="assets/sections/open-product-journal.en.svg" width="100%" alt="001 covers the breathing pilot, 002 a theoretical model and 003 the hyperbolic field studies."></picture>
 
-*Three open papers of the journal. In 001 breathing was measured before and after the training, and the empty dotted boxes are a reminder that there was no comparison group. 002 is an essay: it holds ideas and the links between them, with no experiment. In 003 the dotted bar is what was expected and the solid one is what was measured; the cross means that one of the predictions was not confirmed.*
+*001 covers the breathing pilot, 002 a theoretical model and 003 the hyperbolic field studies.*
 
 The journal exists so that readers can open a work themselves and see where the measurements end and the authors' explanation begins. The three published papers show this in different ways.
 

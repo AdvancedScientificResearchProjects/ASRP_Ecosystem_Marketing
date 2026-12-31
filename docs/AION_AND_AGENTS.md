@@ -33,9 +33,9 @@ The two sell nothing themselves; they let a small team do more work and check it
 
 Today AION supports work with several models and control of their actions. The next task is the study of technology that the researcher does not have at hand: to set documents, photographs, descriptions and testimony against competing hypotheses about how it is built, and to lead this work from the first fragment to a design that others can check. It is a purpose, not a claim: we do not say that we have such technology.
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-aion-and-agents-mobile.en.svg"><img src="assets/sections/open-aion-and-agents.en.svg" width="100%" alt="An ancient vase being put together from pieces: some are in place, the rest is a dotted outline. This is how we show one of the goals of AION, our engineering command centre: to work out from documents and photographs how complex machines are built. Today it is an internal prototype."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-aion-and-agents-mobile.en.svg"><img src="assets/sections/open-aion-and-agents.en.svg" width="100%" alt="A person sets the goal, AION applies the rules and a separate reviewer checks the result."></picture>
 
-*An ancient vase being put together from pieces: some are in place, the rest is a dotted outline. This is how we show one of the goals of AION, our engineering command centre: to work out from documents and photographs how complex machines are built. Today it is an internal prototype.*
+*A person sets the goal, AION applies the rules and a separate reviewer checks the result.*
 
 The intended cycle has seven steps:
 

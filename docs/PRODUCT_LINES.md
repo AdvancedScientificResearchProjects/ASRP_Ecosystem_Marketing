@@ -51,9 +51,9 @@ The contours show the founder's design in full, including the parts that do not 
 
 ## Part 1. The eight contours
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-lines-mobile.en.svg"><img src="assets/sections/open-product-lines.en.svg" width="100%" alt="An octopus holds eight signs, one for each contour: the crystal, the journal, banners, dreams, UAP, the economy of consciousness, chocolate and grants."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-lines-mobile.en.svg"><img src="assets/sections/open-product-lines.en.svg" width="100%" alt="Eight loops connect to research. Dashed paths indicate incomplete cycles."></picture>
 
-*An octopus holds eight signs, one for each contour: the crystal, the journal, banners, dreams, UAP, the economy of consciousness, chocolate and grants.*
+*Eight loops connect to research. Dashed paths indicate incomplete cycles.*
 
 Each contour ends where it began, and each round is meant to be stronger than the last. No contour is fully closed today: in each one the link that closes the circle is still planned.
 

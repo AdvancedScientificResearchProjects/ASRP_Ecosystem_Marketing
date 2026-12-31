@@ -40,16 +40,16 @@ Outside these 8 streams (29 December 2026): contract engineering for outside cli
 
 ## 3. Per-project revenue route
 
-The marks at the end of the lines are the Q2 2026 ones. On 29 December 2026 ASRP.drift, ASRP.dance, ASRP.fashion, the Global Mental System and ASRP.exchange are planned, ASRP.art is built, and GFS and ASRPshop are in development.
+These routes describe prospective customers and terms in the ASRP model. They do not establish that any payments took place. The marks at the end of the lines are the Q2 2026 ones. On 29 December 2026 ASRP.drift, ASRP.dance, ASRP.fashion, the Global Mental System and ASRP.exchange are planned, ASRP.art is built, and GFS and ASRPshop are in development.
 
 - 🛸 **UAP Reverse Engineering** — DoD primes + DARPA + DoE + VA pay for reverse-engineering subcontracts via LinkedIn + open-repo timing · target ~$2M/yr entry R&D · 🎯 target
 - 🩸 **Blood Plasma / Hyperbolic Biomed** — biocomputing (Cortical Labs Q2 2026) + medcentres + pharma license hyperbolic-field plasma protocols via the LinkedIn engagement playbook · 🔄 talks with one company, no agreement
 - 🌱 **Agricultural Study** — UA/MD post-conflict soil-restoration grants + agri-holdings pay for hyperbolic-field germination/yield protocols via grant proposals → pilots → royalty · 🔄 pipeline
 - 🌐 **GFS — Global Forecasting System**<!-- /claim:s-flow-gfs-name --> — governments + private desks + B2C bettors pay for forecasts via B2G direct + B2B API + ASRP.exchange UI · 🟡 active-dev
-- 🎨 **ASRP.art** — artists → galleries → collectors → auction houses buy works with a passport and an assessment certificate, 20% to the platform ([ASRP.art](../docs/PRODUCT_ART.md)); Q2 2026 plan: paid SPR scoring, bottom-up to top-tier auction houses (Phase-4 targets, names withheld pre-contact) · 🟡 active-dev
+- 🎨 **ASRP.art** — artists → galleries → collectors → auction houses. The model allocates 20% to the platform when a work with a passport and an assessment certificate sells. No sales are documented ([ASRP.art](../docs/PRODUCT_ART.md)); Q2 2026 plan: paid SPR scoring, bottom-up to top-tier auction houses (Phase-4 targets, names withheld pre-contact) · 🟡 active-dev
 - 🧠 **ASRP.drift (PlayOne)** — clinical research + sports science + defense augmentation pay for resonant neurointegration via institutional partnerships post-validation · 🟡 active-dev
 - 📰 **ASRP.media** — advertisers + Amazon affiliates pay via CPM/CPC banners + deep-links; one neurointerface affiliate sale (owner-reported) · 🔄 in development, no advertiser on record ([ASRP.media](../docs/PRODUCT_MEDIA.md))
-- 🎓 **Arcanum12th** — B2C learners pay USD 1,480–9,990 per course, 14 on sale, 80% to the author (29 December 2026, [School](../docs/SCHOOL.md)); the Q2 2026 plan listed $9–499 courses + $5–50/mo subs + $29–99 certs and a 30–70% author share · ✅ on sale
+- 🎓 **Arcanum12th** — B2C learners pay USD 1,480–9,990 per course, 14 in-house courses on sale. External authors would receive 80% of the price once third-party sales open (29 December 2026, [School](../docs/SCHOOL.md)); the Q2 2026 plan listed $9–499 courses + $5–50/mo subs + $29–99 certs and a 30–70% author share · ✅ on sale
 - 💃 **ASRP.dance** — neuro/rehab clinics + high-perf sports + wellness studios + cog-neuro labs pay for movement-cortex protocols via institutional pilots → whitelabel + Arcanum12th cert · 🟡 active-dev
 - 👗 **ASRP.fashion** — premium fashion + wellness retail + medical textiles + space/defense R&D pay for living biocompatible textiles via designer pilots → bio-fabric licensing · 🟡 active-dev
 - 💎 **DAAT Crystals** — buyers pay USD 3,500 for a numbered crystal, no cognitive or health effect claimed; the crystal+Inspira-X+neurointerface+ASRP.drift stack is a research plan · crowdfunding, then asrp.tech / ASRPshop / Arcanum12th community · 🟡 orders/prepayments, shipment pending (owner-reported, not verified)

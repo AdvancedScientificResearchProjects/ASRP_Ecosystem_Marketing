@@ -45,9 +45,9 @@ The faint light itself is well documented. In 2009 researchers in Japan imaged i
 
 ## The test that would answer the question
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-biophotonic-mobile.en.svg"><img src="assets/sections/open-product-biophotonic.en.svg" width="100%" alt="Three records on one time line: how much light the device counted, what the electrodes on the head showed, and when the person blinked. The burst of light falls on a blink, so it cannot be taken for a brain rhythm. This is only an illustration: no such experiment has been done yet."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-biophotonic-mobile.en.svg"><img src="assets/sections/open-product-biophotonic.en.svg" width="100%" alt="Concept for detecting ultraweak light from the eye. A relationship with brain rhythms remains to be tested."></picture>
 
-*Three records on one time line: how much light the device counted, what the electrodes on the head showed, and when the person blinked. The burst of light falls on a blink, so it cannot be taken for a brain rhythm. This is only an illustration: no such experiment has been done yet.*
+*Concept for detecting ultraweak light from the eye. A relationship with brain rhythms remains to be tested.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/strip-product-biophotonic-mobile.en.svg"><img src="assets/sections/strip-product-biophotonic.en.svg" width="100%" alt="How a first test could run: A dark room, no other light; A counter, counts photons; An EEG, at the same moment; Comparison, with an artificial eye"></picture>
 

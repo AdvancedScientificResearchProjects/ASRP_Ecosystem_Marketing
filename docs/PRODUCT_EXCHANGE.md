@@ -29,9 +29,9 @@
 
 ## What is meant to be sold here
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-exchange-mobile.en.svg"><img src="assets/sections/open-product-exchange.en.svg" width="100%" alt="A dotted stall with jars on it: a dream, an insight, a painting, an idea. Dotted lines mean the exchange is planned."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-exchange-mobile.en.svg"><img src="assets/sections/open-product-exchange.en.svg" width="100%" alt="In the proposed model, authors can retain a record, transfer rights or grant a licence."></picture>
 
-*A dotted stall with jars on it: a dream, an insight, a painting, an idea. Dotted lines mean the exchange is planned.*
+*In the proposed model, authors can retain a record, transfer rights or grant a licence.*
 
 Not the dream itself and not the idea itself, but the right to a record of it. The [2025 paper](https://doi.org/10.33140/JIBF.03.01.03) describes two kinds of deal:
 

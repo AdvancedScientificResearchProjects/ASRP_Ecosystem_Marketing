@@ -65,9 +65,9 @@ On 21 October 2020 the school published a [text](https://github.com/AdvancedScie
 
 ## Where it stands
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-daat-crystal-mobile.en.svg"><img src="assets/sections/open-product-daat-crystal.en.svg" width="100%" alt="A disc of blue copper sulphate crystals on a stand. The tag shows its number in the series: 1 of 32."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-daat-crystal-mobile.en.svg"><img src="assets/sections/open-product-daat-crystal.en.svg" width="100%" alt="The proposed comparison uses crystals grown with the emitter switched on and off."></picture>
 
-*A disc of blue copper sulphate crystals on a stand. The tag shows its number in the series: 1 of 32.*
+*The proposed comparison uses crystals grown with the emitter switched on and off.*
 
 <sub>Step · Stage</sub>
 

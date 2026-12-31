@@ -19,9 +19,9 @@
 
 > **This page is a record, not the current state.** It keeps the nine figures that described ASRP in Q2 2026, unchanged. Their statuses were stated by the project and were not independently verified. The current picture, as of 29 December 2026, is on the pages linked under each figure and on the [Money wheel](MONEY_WHEEL.md) page.
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-history-2026q2-mobile.en.svg"><img src="assets/sections/open-history-2026q2.en.svg" width="100%" alt="Old snapshots on a line, marked Q2 2026. Under each figure the page says what has changed since."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-history-2026q2-mobile.en.svg"><img src="assets/sections/open-history-2026q2.en.svg" width="100%" alt="Nine diagrams preserve the state of the ecosystem and its plans at the end of Q2 2026."></picture>
 
-*Old snapshots on a line, marked Q2 2026. Under each figure the page says what has changed since.*
+*Nine diagrams preserve the state of the ecosystem and its plans at the end of Q2 2026.*
 
 <a id="ecosystem-flow"></a>
 ## How the parts feed each other

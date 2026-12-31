@@ -69,9 +69,9 @@ ASRP превращает свои исследования, курсы и ис�
 
 ## Календарь запусков на 2027 год
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-goods-and-crowdfunding-mobile.ru.svg"><img src="assets/sections/open-goods-and-crowdfunding.ru.svg" width="100%" alt="Календарь на год. Открыты пять окошек: в январе кристалл, в марте картина, в апреле дыхательный тренажёр, в июне карты Таро, в сентябре набор электроники."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-goods-and-crowdfunding-mobile.ru.svg"><img src="assets/sections/open-goods-and-crowdfunding.ru.svg" width="100%" alt="В плане запусков — кристалл DAAT, принты, Inspira-X, учебные карты и инженерный набор."></picture>
 
-*Календарь на год. Открыты пять окошек: в январе кристалл, в марте картина, в апреле дыхательный тренажёр, в июне карты Таро, в сентябре набор электроники.*
+*В плане запусков — кристалл DAAT, принты, Inspira-X, учебные карты и инженерный набор.*
 
 <sub>Плановая дата · Товар · Путь</sub>
 

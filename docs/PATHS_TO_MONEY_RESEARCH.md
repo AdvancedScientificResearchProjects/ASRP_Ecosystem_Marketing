@@ -13,15 +13,19 @@
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-paths-to-money-research-mobile.en.svg"><img src="assets/sections/facts-paths-to-money-research.en.svg" width="100%" alt="In short. UAP: an open repository (running); Blood plasma: an open repository (running); Plants: an open repository (running); GFS forecasts: in the making (in development)"></picture>
 
+**On this page:** [Paths to Money](#paths-to-money) · [Evidence status](#evidence-status) · [Where next](#where-next)
+
+**In “Paths to Money”:** [UAP Reverse Engineering → Defense Contracts](#uap-reverse-engineering--defense-contracts) · [Blood Plasma / Hyperbolic Biomed → Medical Centers](#blood-plasma--hyperbolic-biomed--medical-centers) · [Agricultural Study → Agri Grants & Food Security](#agricultural-study--agri-grants--food-security) · [GFS — Global Forecasting System → Forecast Sales](#gfs--global-forecasting-system--forecast-sales)
+
 <!-- section-nav:end -->
 
 > Statuses and figures on this page are as of 2026-Q2 unless a date is given. They are our own data; they have not been independently re-verified. Lines dated 29 December 2026 were updated on that day; undated lines still describe Q2 2026.
 
 ## Paths to Money
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-paths-to-money-research-mobile.en.svg"><img src="assets/sections/open-paths-to-money-research.en.svg" width="100%" alt="A laboratory station with four tracks leading out of it: UAP, blood plasma, agriculture and forecasts. The carriage has only just set off."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-paths-to-money-research-mobile.en.svg"><img src="assets/sections/open-paths-to-money-research.en.svg" width="100%" alt="UAP, plasma, crops and forecasting. Dashed lines indicate potential contracts."></picture>
 
-*A laboratory station with four tracks leading out of it: UAP, blood plasma, agriculture and forecasts. The carriage has only just set off.*
+*UAP, plasma, crops and forecasting. Dashed lines indicate potential contracts.*
 
 **Each direction has a concrete monetization funnel — not theory, but a documented route from research to revenue.**
 

@@ -19,9 +19,9 @@
 
 ## Headline — what the ecosystem may be worth
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-valuation-mobile.en.svg"><img src="assets/sections/open-valuation.en.svg" width="100%" alt="A white model of a town on a table, with a ruler and a pencil. It is for measuring and counting; it is not the town itself."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-valuation-mobile.en.svg"><img src="assets/sections/open-valuation.en.svg" width="100%" alt="Known assets form the base. Higher levels depend on future events. These are scenarios rather than market prices."></picture>
 
-*A white model of a town on a table, with a ruler and a pencil. It is for measuring and counting; it is not the town itself.*
+*Known assets form the base. Higher levels depend on future events. These are scenarios rather than market prices.*
 
 **What this page is.** A transparent, methodology-based estimate of what the whole ASRP ecosystem could be
 worth — every subsystem, computed where a live valuation model exists and ranged where only methods apply —

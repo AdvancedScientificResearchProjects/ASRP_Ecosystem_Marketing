@@ -27,9 +27,9 @@ Some mathematicians describe space and time with a geometry in which distance wo
 
 ## What exactly is being tested
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-fbhfs-mobile.en.svg"><img src="assets/sections/open-product-fbhfs.en.svg" width="100%" alt="On the left is the emitter; on the right, dotted, a dummy of the same shape that creates no field. Between them is what the hypothesis is tested on: a drop of blood plasma on glass, a dish of yeast and a sprout. In place of an answer there is a question mark: the first trials have not established an effect, and the comparison with such a dummy is still ahead. The look of the device is only illustrative."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-fbhfs-mobile.en.svg"><img src="assets/sections/open-product-fbhfs.en.svg" width="100%" alt="A schematic surface and three subjects of study — plasma, yeast and plants. A field effect has not been established."></picture>
 
-*On the left is the emitter; on the right, dotted, a dummy of the same shape that creates no field. Between them is what the hypothesis is tested on: a drop of blood plasma on glass, a dish of yeast and a sprout. In place of an answer there is a question mark: the first trials have not established an effect, and the comparison with such a dummy is still ahead. The look of the device is only illustrative.*
+*A schematic surface and three subjects of study — plasma, yeast and plants. A field effect has not been established.*
 
 **One hypothesis for three experiments.** The field changes not the sample itself but the pace of what happens in it. The authors call this chrono-regulation and add at once that they mean the speed of processes in the sample, not time as such. The emitter has programmes, called channels. The developer labelled channel 19 as "acceleration" and channel 21 as "slowing down".
 

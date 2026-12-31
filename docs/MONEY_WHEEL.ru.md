@@ -52,9 +52,9 @@ ASRP продаёт или готовит к продаже 38 позиций, �
 
 ## Путь продажи: колесо денег
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-money-wheel-mobile.ru.svg"><img src="assets/sections/open-money-wheel.ru.svg" width="100%" alt="Четыре крана над бочкой: четыре вида сделки. Из двух уже капает: это курсы школы и заказы на разработку. Продажа чужих работ и платный доступ пока закрыты."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-money-wheel-mobile.ru.svg"><img src="assets/sections/open-money-wheel.ru.svg" width="100%" alt="Собственные курсы и заказы на разработку действуют. Продажи внешних авторов и подписка на прогнозы предусмотрены моделью."></picture>
 
-*Четыре крана над бочкой: четыре вида сделки. Из двух уже капает: это курсы школы и заказы на разработку. Продажа чужих работ и платный доступ пока закрыты.*
+*Собственные курсы и заказы на разработку действуют. Продажи внешних авторов и подписка на прогнозы предусмотрены моделью.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/diagrams/19-money-wheel-mobile.ru.svg"><img src="assets/diagrams/19-money-wheel.ru.svg" width="100%" alt="Колесо денег ASRP: внимание, один аккаунт, точки продажи, общая оплата, исследования"></picture>
 

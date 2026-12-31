@@ -96,9 +96,9 @@ revenue. Details: [Ecosystem map and component status](ECOSYSTEM.md).
 
 ## Proof points
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-at-a-glance-mobile.en.svg"><img src="assets/sections/open-at-a-glance.en.svg" width="100%" alt="Three sheets with statements: verified, stated with a link, not verified."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-at-a-glance-mobile.en.svg"><img src="assets/sections/open-at-a-glance.en.svg" width="100%" alt="A magnified link connects a claim to the document a reader can check."></picture>
 
-*Three sheets with statements: verified, stated with a link, not verified.*
+*A magnified link connects a claim to the document a reader can check.*
 
 Check status legend: **VERIFIED** = checked by an automated request on 17 November 2026;
 **STATED** = taken from the source documents with a public link you can follow, not re-checked;

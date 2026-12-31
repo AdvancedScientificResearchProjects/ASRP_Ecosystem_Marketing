@@ -13,6 +13,22 @@
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-track-record-mobile.en.svg"><img src="assets/sections/facts-track-record.en.svg" width="100%" alt="In short. 9 cases: good and bad; Since 2017: a Florida company; 2023–2024: papers on dreams; 2025–2026: pilots and a journal"></picture>
 
+**On this page:** [A short history](#a-short-history) · [Track Record & Case Studies](#track-record--case-studies) · [Evidence status](#evidence-status) · [Where next](#where-next)
+
+<details><summary><b>In “Track Record & Case Studies”</b> (9)</summary>
+
+- [1. UAP repo → U.S. Department of Energy first-reader](#1-uap-repo--us-department-of-energy-first-reader)
+- [2. Blood-plasma study → Cortical Labs contact](#2-blood-plasma-study--cortical-labs-contact)
+- [3. GFS — early flags on major events](#3-gfs--early-flags-on-major-events)
+- [4. Agricultural study: no results yet](#4-agricultural-study-no-results-yet)
+- [5. Kosmopoisk / Chernobrov archival cross-reference + Lazar lineage](#5-kosmopoisk--chernobrov-archival-cross-reference--lazar-lineage)
+- [6. Public events — GFS presentations](#6-public-events--gfs-presentations)
+- [7. DAAT Crystal pilots — bank executives + Forbes-list wearers](#7-daat-crystal-pilots--bank-executives--forbes-list-wearers)
+- [8. Neurointerface affiliate sale — proof-of-mechanism for cross-promotion](#8-neurointerface-affiliate-sale--proof-of-mechanism-for-cross-promotion)
+- [9. NCI SBIR FY26 — Pediatric & Rare Cancers application (Aug 2025 → Oct 2025 systemic cancellation)](#9-nci-sbir-fy26--pediatric--rare-cancers-application-aug-2025--oct-2025-systemic-cancellation)
+
+</details>
+
 <!-- section-nav:end -->
 
 > Statuses and figures on this page are as of 2026-Q2 unless a date is given. They are our own data; they have not been independently re-verified. Lines dated 29 December 2026 were updated on that day; undated lines still describe Q2 2026.
@@ -34,9 +50,9 @@ This list names what was built and studied in each period. It does not mean unbr
 
 ## Track Record & Case Studies
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-track-record-mobile.en.svg"><img src="assets/sections/open-track-record.en.svg" width="100%" alt="A cork board with nine cards. A thread links the cases: UAP, plasma, forecasts, the field, an archive, public events, the crystal, a banner and an application."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-track-record-mobile.en.svg"><img src="assets/sections/open-track-record.en.svg" width="100%" alt="Nine markers represent nine cases. Spacing is schematic."></picture>
 
-*A cork board with nine cards. A thread links the cases: UAP, plasma, forecasts, the field, an archive, public events, the crystal, a banner and an application.*
+*Nine markers represent nine cases. Spacing is schematic.*
 
 > Events reported by the project. Most are owner-reported and not independently verified; see the evidence status below.
 
@@ -45,6 +61,7 @@ Nine documented cases, including the ones that did not work out. None of the ext
 ### 1. UAP repo → U.S. Department of Energy first-reader
 - By our own observation, within hours of publishing `UAP_Reverse_Engineering_Study` it observed access from a U.S. federal IP range<!-- /claim:s-tr-doe-first-reader -->, which it attributes to the **Department of Energy (DoE) / Los Alamos National Laboratory** segment (the same institutional track that historically commissioned IBM-supercomputer simulations on UAP-adjacent research). On that reading, DoE was **the first federal reader**. This is an inference, not a confirmed visit: GitHub does not show repository owners who reads a repository, and DoE has not confirmed it.
 
+<a name="2-blood-plasma-study--cortical-labs-negotiations"></a>
 ### 2. Blood-plasma study → Cortical Labs contact
 - V. Ovseannicova reproduced the hyperbolic-field protocol on blood plasma; raw data passed to analysis → unified public repo.<!-- /claim:s-tr-plasma-protocol-reproduced --> By our own account this is a repeat of the protocol by an ASRP team member; the study repository does not document a separate repeat run. It is not a confirmed effect: the study did not measure clotting directly, and there is no independent replication.
 - Repo initially sent to Cortical Labs (Australian biocomputing company) — no response at first.
@@ -55,6 +72,7 @@ Nine documented cases, including the ones that did not work out. None of the ext
 - Additional disclosure-class signals under observation.<br>*29 December 2026:* our own unverified statement.
 - The flow of GFS forecasts is in development, their sale is planned, and no accuracy is claimed (29 December 2026); see [GFS](PRODUCT_GFS.md).
 
+<a name="4-agricultural-day-4-signal"></a>
 ### 4. Agricultural study: no results yet
 - No quantitative results yet: the trial is designed, and the pilot photo reports are preliminary and do not prove a treatment effect.<!-- /claim:s-tr-agri-no-results-yet -->
 - Projected scale (an estimate, not based on study data): +10% soybean yield → food for an additional ~100 k people per 1 M-person baseline.<!-- /claim:s-tr-agri-soy-yield-projection -->

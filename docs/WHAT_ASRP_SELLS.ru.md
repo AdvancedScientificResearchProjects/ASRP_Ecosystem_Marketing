@@ -27,9 +27,9 @@
 
 ## В продаже или по заявке уже сегодня
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-what-asrp-sells-mobile.ru.svg"><img src="assets/sections/open-what-asrp-sells.ru.svg" width="100%" alt="Длинный чек. На нём курсы, разработка, искусство, вещи и книги, а цвет точки показывает стадию каждой строки."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-what-asrp-sells-mobile.ru.svg"><img src="assets/sections/open-what-asrp-sells.ru.svg" width="100%" alt="Работают 4 позиции, построены 3, в разработке 11, запланированы 20."></picture>
 
-*Длинный чек. На нём курсы, разработка, искусство, вещи и книги, а цвет точки показывает стадию каждой строки.*
+*Работают 4 позиции, построены 3, в разработке 11, запланированы 20.*
 
 - **[Курсы школы](SCHOOL.ru.md)**: 14 курсов, от 1 480 до 9 990 долларов (опубликованная цена); у 4 программа готова, у 10 ещё пишется
 - **[Обучение команды от трёх человек](SCHOOL.ru.md)**: форма заявки есть на странице каждого курса

@@ -52,9 +52,9 @@ Today sales are open at one place of this road: at the school, where a course ca
 
 ## The path of a sale: the money wheel
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-money-wheel-mobile.en.svg"><img src="assets/sections/open-money-wheel.en.svg" width="100%" alt="Four taps above a barrel: four kinds of deal. Two are running: school courses and engineering orders. Sales of other authors&#x27; work and paid access are still closed."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-money-wheel-mobile.en.svg"><img src="assets/sections/open-money-wheel.en.svg" width="100%" alt="Course sales and commissioned work are active. External sales and forecast subscriptions are proposed."></picture>
 
-*Four taps above a barrel: four kinds of deal. Two are running: school courses and engineering orders. Sales of other authors' work and paid access are still closed.*
+*Course sales and commissioned work are active. External sales and forecast subscriptions are proposed.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/diagrams/19-money-wheel-mobile.en.svg"><img src="assets/diagrams/19-money-wheel.en.svg" width="100%" alt="ASRP money wheel: attention, one account, points of sale, ecosystem payment, research"></picture>
 

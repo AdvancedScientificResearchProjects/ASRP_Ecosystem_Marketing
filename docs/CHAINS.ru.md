@@ -23,9 +23,9 @@
 
 ## Как читать цепочки
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-chains-mobile.ru.svg"><img src="assets/sections/open-chains.ru.svg" width="100%" alt="Гирлянда из семи фонариков. Каждый обозначает одну цепочку: сны, рынок снов, гиперболическое поле, UAP, Inspira-X, кристаллы и Таро."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-chains-mobile.ru.svg"><img src="assets/sections/open-chains.ru.svg" width="100%" alt="Каждое звено обозначает отдельный разбор. Связь между событиями требует подтверждения."></picture>
 
-*Гирлянда из семи фонариков. Каждый обозначает одну цепочку: сны, рынок снов, гиперболическое поле, UAP, Inspira-X, кристаллы и Таро.*
+*Каждое звено обозначает отдельный разбор. Связь между событиями требует подтверждения.*
 
 Почти у каждого шага указан номер факта, например `gfs.idea-first-text-2024-10-06`. Любой номер можно найти в открытой памяти ASRP — [ASRP_All_Memory](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory): там факт хранится с источником, датой и статусом. Адрес карточки — `docs/facts/<нейрон>.ru.md#<номер>`, где нейрон — часть номера до первой точки.
 

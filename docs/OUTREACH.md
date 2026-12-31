@@ -13,15 +13,19 @@
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-outreach-mobile.en.svg"><img src="assets/sections/facts-outreach.en.svg" width="100%" alt="In short. 3 cases: step by step; Open data: a repository first; Private people: are not named"></picture>
 
+**On this page:** [Outreach Dynamics](#outreach-dynamics) · [Evidence status](#evidence-status) · [Where next](#where-next)
+
+**In “Outreach Dynamics”:** [Engagement strategy](#engagement-strategy) · [1. NSWCIHD (U.S. Navy) — April 2026](#1-nswcihd-us-navy--april-2026) · [2. Cortical Labs — ongoing since 2025](#2-cortical-labs--ongoing-since-2025) · [3. Stanford University laboratory — LinkedIn message → letter to the lab office (Feb 2026)](#3-stanford-university-laboratory--linkedin-message--letter-to-the-lab-office-feb-2026) · [4. Investor outreach log — pending source list](#4-investor-outreach-log--pending-source-list)
+
 <!-- section-nav:end -->
 
 > Statuses and figures on this page are as of 2026-Q2 unless a date is given. They are our own data; they have not been independently re-verified.
 
 ## Outreach Dynamics
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-outreach-mobile.en.svg"><img src="assets/sections/open-outreach.en.svg" width="100%" alt="A night sea and three bottles with letters inside: this is how a study is sent to those who may answer."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-outreach-mobile.en.svg"><img src="assets/sections/open-outreach.en.svg" width="100%" alt="Three records of responses to ASRP material. The open ends indicate that no agreements were signed."></picture>
 
-*A night sea and three bottles with letters inside: this is how a study is sent to those who may answer.*
+*Three records of responses to ASRP material. The open ends indicate that no agreements were signed.*
 
 External reactions to ASRP publications and the engagement funnel behind them (none confirmed publicly).
 

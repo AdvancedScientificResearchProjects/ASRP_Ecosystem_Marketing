@@ -41,9 +41,9 @@ For people who use the school bot and keep a dream diary. Later, for everyone wh
 
 ## Layers and their stages
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-kapusta-mobile.en.svg"><img src="assets/sections/open-product-kapusta.en.svg" width="100%" alt="The first sprout is already being watered: it is the balance in the bot. Two cabbages beside it are dotted: layers still to come."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-kapusta-mobile.en.svg"><img src="assets/sections/open-product-kapusta.en.svg" width="100%" alt="Activity entries contribute to a balance in the school bot. The units have no exchange rate."></picture>
 
-*The first sprout is already being watered: it is the balance in the bot. Two cabbages beside it are dotted: layers still to come.*
+*Activity entries contribute to a balance in the school bot. The units have no exchange rate.*
 
 <sub>Layer · What it means · Stage</sub>
 

@@ -19,9 +19,9 @@
 
 ## Юр. лица и публичная верификация
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-legal-entities-mobile.ru.svg"><img src="assets/sections/open-legal-entities.ru.svg" width="100%" alt="Слева — пальма Флориды, справа — юрта в казахской степи. Между ними — регистрационные листы двух компаний."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-legal-entities-mobile.ru.svg"><img src="assets/sections/open-legal-entities.ru.svg" width="100%" alt="Метки US и KZ обозначают страны регистрации двух компаний ASRP."></picture>
 
-*Слева — пальма Флориды, справа — юрта в казахской степи. Между ними — регистрационные листы двух компаний.*
+*Метки US и KZ обозначают страны регистрации двух компаний ASRP.*
 
 **ASRP — мультиюрисдикционная группа.** В текущий периметр входят два юрлица: операционный US LLC **ASRP LLC** (Флорида, с 2017) и <!-- claim:s-legal-pnir-2024 -->**ТОО ПНИР** в Казахстане (Байконур, 2024)<!-- /claim:s-legal-pnir-2024 --> — адрес для патентной переписки. Florida LLC и ТОО проверяются через публичные реестры. <!-- claim:s-legal-uk-dissolved -->Бывшая компания в **Великобритании** ликвидирована в 2019 году; её восстановление не задокументировано.<!-- /claim:s-legal-uk-dissolved -->
 

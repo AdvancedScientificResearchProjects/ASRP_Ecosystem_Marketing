@@ -57,9 +57,9 @@ The PDFs are not committed to this repository<!-- /claim:wp-pdfs-not-committed -
 <a name="-complete-publication-list--полный-список-публикаций"></a>
 ## Complete publication list
 
-<picture><source media="(max-width: 600px)" srcset="../docs/assets/sections/open-whitepaper-readme-mobile.en.svg"><img src="../docs/assets/sections/open-whitepaper-readme.en.svg" width="100%" alt="Five paper planes take off from a sheet of paper. Above them are the signs of their subjects: a moon, a coin, a network, a wave and a star."></picture>
+<picture><source media="(max-width: 600px)" srcset="../docs/assets/sections/open-whitepaper-readme-mobile.en.svg"><img src="../docs/assets/sections/open-whitepaper-readme.en.svg" width="100%" alt="Eight papers from the original list, with their authors and available versions."></picture>
 
-*Five paper planes take off from a sheet of paper. Above them are the signs of their subjects: a moon, a coin, a network, a wave and a star.*
+*Eight papers from the original list, with their authors and available versions.*
 
 Every canonical ASRP publication on ResearchGate, deduplicated across preprint / extended / journal-published versions — the **ResearchGate subset** (8 works). <!-- claim:s-wp-publications-11-3-imprint -->The [ASRP Research Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/publications/README.md) lists **11 publications and reports** in total (10 with a DOI; 3 under ASRP's own 10.66082 imprint).<!-- /claim:s-wp-publications-11-3-imprint --> Sorted by publication date (newest first). All published **except the BCI / Neural-Interfaces Technical Report**, which is currently issued as a report (a journal article is in preparation); <!-- claim:s-wp-inspira-doi -->the Inspira-X article is self-published by ASRP Science (DOI 10.66082/asrp-2026-001)<!-- /claim:s-wp-inspira-doi -->.
 

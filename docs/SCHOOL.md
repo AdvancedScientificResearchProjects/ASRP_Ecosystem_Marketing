@@ -25,9 +25,9 @@ Arcanum12th is ASRP's online school: 15 courses, from microelectronics to lucid 
 
 ## Three streams
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-page-school-mobile.en.svg"><img src="assets/sections/open-page-school.en.svg" width="100%" alt="Six signs show what the school teaches: a microchip, a robot, code, a Tarot card, breathing and the moon of lucid dreams. Each has its own line to a diploma with a seal. There are 14 courses on sale: the picture shows the range of subjects, not the whole list, and so far four of them have a finished programme."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-page-school-mobile.en.svg"><img src="assets/sections/open-page-school.en.svg" width="100%" alt="Of the 14 courses on sale, four have complete programmes and ten are being released in stages."></picture>
 
-*Six signs show what the school teaches: a microchip, a robot, code, a Tarot card, breathing and the moon of lucid dreams. Each has its own line to a diploma with a seal. There are 14 courses on sale: the picture shows the range of subjects, not the whole list, and so far four of them have a finished programme.*
+*Of the 14 courses on sale, four have complete programmes and ten are being released in stages.*
 
 **Engineering.** Seven practical courses, from digital circuits to robots and AI agents, plus Finsler geometry, a course in mathematics and physics. A UAP (unidentified anomalous phenomena) reverse engineering course is being prepared alongside them.
 

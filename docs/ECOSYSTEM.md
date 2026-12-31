@@ -56,9 +56,9 @@ ASRP's public surface is fragmented across sites, repos, papers and social chann
 
 ## Ecosystem Map
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-ecosystem-mobile.en.svg"><img src="assets/sections/open-ecosystem.en.svg" width="100%" alt="A tree. The roots are studies; the branches are the school, media, art, software, dreams and goods."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-ecosystem-mobile.en.svg"><img src="assets/sections/open-ecosystem.en.svg" width="100%" alt="Research and applied projects share the ASRP infrastructure."></picture>
 
-*A tree. The roots are studies; the branches are the school, media, art, software, dreams and goods.*
+*Research and applied projects share the ASRP infrastructure.*
 
 > Sourced figures for the ecosystem directions: [Ecosystem directions — index](market/ECOSYSTEM_DIRECTIONS.md)
 
@@ -109,6 +109,8 @@ First all the projects in one picture, then each in detail below: what it is, ho
 <picture><source media="(max-width: 600px)" srcset="assets/links/all-projects-mobile.en.svg"><img src="assets/links/all-projects.en.svg" width="100%" alt="All ASRP projects in eight areas, the stage of each shown by colour"></picture>
 
 *The colour of the dot is the stage: green works, blue is built, a violet outline is in development, a dotted line is planned. As of 30 December 2026.*
+
+The three groups below follow our Q2 2026 classification. The labels beside each project and the [current status page](STATUS_TODAY.md) give the December update. For example, we listed the school under active development in Q2. By December, 14 programmes were on sale.
 
 ### Live & Ready to Scale
 

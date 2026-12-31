@@ -38,35 +38,35 @@ As AI and robotics progressively displace mid-skill labour (accounting, law, tra
 
 ## What is inside
 
-<a href="docs/sections/COMPANY.md"><img src="docs/assets/cards/company.en.svg" width="376" alt="About ASRP"></a>
-<a href="docs/sections/RESEARCH.md"><img src="docs/assets/cards/research.en.svg" width="376" alt="Research and patents"></a>
-<a href="docs/sections/MEDIA_AND_JOURNAL.md"><img src="docs/assets/cards/media.en.svg" width="376" alt="Media"></a>
+<a name="about"></a><a name="team"></a><a name="legal-entities"></a><a name="roadmap"></a><a href="docs/sections/COMPANY.md"><img src="docs/assets/cards/company.en.svg" width="376" alt="About ASRP"></a>
+<a name="research-and-patents"></a><a name="accreditations-and-timeline"></a><a href="docs/sections/RESEARCH.md"><img src="docs/assets/cards/research.en.svg" width="376" alt="Research and patents"></a>
+<a name="media-and-channels"></a><a href="docs/sections/MEDIA_AND_JOURNAL.md"><img src="docs/assets/cards/media.en.svg" width="376" alt="Media"></a>
 <a href="docs/sections/SCHOOL.md"><img src="docs/assets/cards/school.en.svg" width="376" alt="The school"></a>
 <a href="docs/sections/GMS_AND_GFS.md"><img src="docs/assets/cards/gms.en.svg" width="376" alt="Consciousness economy"></a>
 <a href="docs/sections/ART_AND_GOODS.md"><img src="docs/assets/cards/art.en.svg" width="376" alt="Art, devices, objects"></a>
-<a href="docs/sections/HOW_ASRP_EARNS.md"><img src="docs/assets/cards/money.en.svg" width="376" alt="How ASRP earns"></a>
-<a href="docs/sections/PARTNERS_AND_PATRONS.md"><img src="docs/assets/cards/partners.en.svg" width="376" alt="For partners"></a>
+<a name="paths-to-money"></a><a href="docs/sections/HOW_ASRP_EARNS.md"><img src="docs/assets/cards/money.en.svg" width="376" alt="How ASRP earns"></a>
+<a name="ecosystem-valuation-potential-not-realized"></a><a name="outreach"></a><a href="docs/sections/PARTNERS_AND_PATRONS.md"><img src="docs/assets/cards/partners.en.svg" width="376" alt="For partners"></a>
 <a href="docs/sections/TECHNOLOGY_AND_AI.md"><img src="docs/assets/cards/tech.en.svg" width="376" alt="Technology and AI"></a>
-<a href="docs/sections/REPOSITORIES.md"><img src="docs/assets/cards/hubs.en.svg" width="376" alt="Memory and hubs"></a>
+<a name="interactive-graph"></a><a href="docs/sections/REPOSITORIES.md"><img src="docs/assets/cards/hubs.en.svg" width="376" alt="Memory and hubs"></a>
 
 <a name="quick-navigation"></a><a name="who-this-is-for"></a><a name="where-to-go"></a>
 ## Start here
 
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Way in |
 |---|---|
-| <picture><img src="docs/assets/icons/terms.svg" width="44" alt=""></picture> | **[Partner](docs/PARTNERSHIPS_AND_TERMS.md)**<br>co-operation models without share transfer (no equity round is described here); paths to money for [research](docs/PATHS_TO_MONEY_RESEARCH.md) and [products](docs/PATHS_TO_MONEY_PRODUCTS.md); write to `info@asrp.tech` |
-| <picture><img src="docs/assets/icons/funding.svg" width="44" alt=""></picture> | **[Support](https://asrp.tech/en/patrons)**<br>patron tiers on asrp.tech; funding streams in [Funding](docs/FUNDING.md); one-off donations: <https://asrp.tech/en/donate/asrp> · <https://asrp.tech/ru/donate/asrp> |
+| <a name="partnerships"></a><picture><img src="docs/assets/icons/terms.svg" width="44" alt=""></picture> | **[Partner](docs/PARTNERSHIPS_AND_TERMS.md)**<br>co-operation models without share transfer (no equity round is described here); paths to money for [research](docs/PATHS_TO_MONEY_RESEARCH.md) and [products](docs/PATHS_TO_MONEY_PRODUCTS.md); write to `info@asrp.tech` |
+| <picture><img src="docs/assets/icons/funding.svg" width="44" alt=""></picture> | **[Support](https://asrp.tech/en/patrons)**<br>patron tiers on asrp.tech; funding streams in <a name="funding"></a>[Funding](docs/FUNDING.md); one-off donations: <https://asrp.tech/en/donate/asrp> · <https://asrp.tech/ru/donate/asrp> |
 | <picture><img src="docs/assets/icons/whitepaper.svg" width="44" alt=""></picture> | **[Study](https://arcanum12th.education)** · [ASRP_Courses_Catalog](https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog)<br>the school's courses and its free texts ([ASRP_Arcanum12th_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents)) |
 | <picture><img src="docs/assets/icons/research.svg" width="44" alt=""></picture> | **[Read](docs/RESEARCH_AND_IP.md)** · [whitepapers](whitepaper/README.md)<br>5 public studies and 7 patent applications (not granted); the registry is the [ASRP Research Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub) |
-| <picture><img src="docs/assets/icons/ecosystem.svg" width="44" alt=""></picture> | **[Ecosystem map](docs/ECOSYSTEM.md)**<br>clusters, component status, money flow; [interactive graph](https://asrp-graph.surge.sh/preview.html) |
+| <a name="ecosystem-map"></a><a name="component-status"></a><picture><img src="docs/assets/icons/ecosystem.svg" width="44" alt=""></picture> | **[Ecosystem map](docs/ECOSYSTEM.md)**<br>clusters, component status, money flow; [interactive graph](https://asrp-graph.surge.sh/preview.html) |
 | <picture><img src="docs/assets/icons/network.svg" width="44" alt=""></picture> | **[How the projects connect](docs/HOW_PROJECTS_CONNECT.md)**<br>which project gives what to which |
 | <picture><img src="docs/assets/icons/chip.svg" width="44" alt=""></picture> | **[Memory and hubs](docs/KNOWLEDGE_LAYER.md)**<br>the open repositories that hold ASRP's knowledge, for people and for AI assistants |
 | <picture><img src="docs/assets/icons/archive.svg" width="44" alt=""></picture> | **[All pages](docs/README.md)**<br>every page of this repository, in English and Russian |
 
 **Who this is for**
 
-- **Investor:** [at a glance](docs/AT_A_GLANCE.md) · [how ASRP earns](docs/MONEY_WHEEL.md)
-- **Partner:** [target markets](docs/TARGET_MARKETS.md) · [track record](docs/TRACK_RECORD.md)
+- **Investor:** <a name="at-a-glance"></a><a name="proof-points"></a>[at a glance](docs/AT_A_GLANCE.md) · [how ASRP earns](docs/MONEY_WHEEL.md)
+- **Partner:** <a name="target-markets"></a>[target markets](docs/TARGET_MARKETS.md) · <a name="track-record"></a>[track record](docs/TRACK_RECORD.md)
 - **Patron:** [funding](docs/FUNDING.md) · [one-off donation](https://asrp.tech/en/donate/asrp)
 - **Researcher:** [research and IP](docs/RESEARCH_AND_IP.md) · [papers](whitepaper/README.md)
 - **Student:** [courses and prices](docs/SCHOOL.md) · [roles](docs/ROLES.md)
@@ -74,7 +74,6 @@ As AI and robotics progressively displace mid-skill labour (accounting, law, tra
 - **Journalist:** [media and channels](docs/MEDIA_AND_CHANNELS.md)
 
 
-<a name="component-status"></a>
 ## License
 
 Proprietary, all rights reserved: see [LICENSE](LICENSE), which lists the exceptions. It covers the text, figures, data and tools of this repository; publication grants no licence. © 2023–2026 ASRP LLC + ТОО «Перспективные Научно-Исследовательские Разработки».

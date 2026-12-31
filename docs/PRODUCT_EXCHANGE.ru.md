@@ -29,9 +29,9 @@
 
 ## Что здесь предполагается продавать
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-exchange-mobile.ru.svg"><img src="assets/sections/open-product-exchange.ru.svg" width="100%" alt="Пунктирный прилавок, на нём — банки: сон, озарение, картина, идея. Пунктир означает, что биржа в планах."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-exchange-mobile.ru.svg"><img src="assets/sections/open-product-exchange.ru.svg" width="100%" alt="По замыслу автор сможет сохранить запись, передать права или выдать лицензию."></picture>
 
-*Пунктирный прилавок, на нём — банки: сон, озарение, картина, идея. Пунктир означает, что биржа в планах.*
+*По замыслу автор сможет сохранить запись, передать права или выдать лицензию.*
 
 Не сам сон и не саму идею, а право на их запись. В [статье 2025 года](https://doi.org/10.33140/JIBF.03.01.03) описаны два вида сделки:
 

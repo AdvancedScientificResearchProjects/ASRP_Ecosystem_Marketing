@@ -19,9 +19,9 @@
 
 ## Reports
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-quarterly-reports-mobile.en.svg"><img src="assets/sections/open-quarterly-reports.en.svg" width="100%" alt="Four sheets of one year: Q1, Q2, Q3 and Q4. The Q2 sheet is written on, it is the only report; the other three are dotted outlines so far."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-quarterly-reports-mobile.en.svg"><img src="assets/sections/open-quarterly-reports.en.svg" width="100%" alt="The calendar highlights Q2 2026, the period covered by the first report."></picture>
 
-*Four sheets of one year: Q1, Q2, Q3 and Q4. The Q2 sheet is written on, it is the only report; the other three are dotted outlines so far.*
+*The calendar highlights Q2 2026, the period covered by the first report.*
 
 - **[Q2 2026: an archive review of nine figures](HISTORY_2026Q2.md).** The first report: Q2 2026. It keeps unchanged the nine figures with which ASRP described itself at that time: how the parts feed each other, the status of components, the flow of money, funding, goods. Under each of the nine figures it says what has changed since and links to the current one.
 - **Q1 2026.** No report.

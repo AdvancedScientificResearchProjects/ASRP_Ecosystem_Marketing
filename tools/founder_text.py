@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""The project's own words are still here: every sentence of the main page and the docs/*.md pages of origin/main.
+"""The project's own words are still here: all public Markdown pages of origin/main, including nested directories.
 
   python3 tools/founder_text.py --check    exit 1 if a sentence is neither on a current page nor in docs/data/text_changes.json,
                                            or if docs/qa/TEXT_CHANGES.ru.md is stale
@@ -71,16 +71,20 @@ def git(*a):
     return r.stdout
 
 
+def included(name):
+    return name.endswith(".md") and not name.startswith(("archive/", "CHANGELOG", "docs/qa/", ".github/"))
+
+
 def base_pages():
-    names = [n for n in git("ls-tree", "--name-only", BASE, "README.md", "README.ru.md", "docs/").split("\n") if n.endswith(".md")]
-    return {n: git("show", "%s:%s" % (BASE, n)) for n in names}
+    names = git("ls-tree", "-r", "--name-only", BASE).splitlines()
+    return {n: git("show", "%s:%s" % (BASE, n)) for n in names if included(n)}
 
 
 def current(lang):
     out = {}
     for f in sorted(glob.glob(os.path.join(ROOT, "**/*.md"), recursive=True)):
         n = os.path.relpath(f, ROOT).replace(os.sep, "/")
-        if not n.startswith(("archive/", "CHANGELOG", "docs/qa/TEXT_CHANGES")) and n.endswith(".ru.md") == (lang == "ru"):
+        if included(n) and n.endswith(".ru.md") == (lang == "ru"):
             out[n] = " " + norm(open(f, encoding="utf-8").read()) + " "
     return out
 
@@ -92,6 +96,15 @@ def lang_of(name):
 def missing(changes, base=None):
     """[(page, sentence)] of the base that no current page has and the list does not name; and the entries nothing needed."""
     pages, used, out, seen = {x: current(x) for x in ("en", "ru")}, set(), [], set()
+    # Rare words restrict the full phrase search to a small subset of pages.
+    index = {}
+    for lang, documents in pages.items():
+        words = {}
+        for path, text in documents.items():
+            for word in set(text.split()):
+                words.setdefault(word, []).append(path)
+        index[lang] = words
+
     listed = {(c["lang"], norm(c["was"])): i for i, c in enumerate(changes)}
     for i, c in enumerate(changes):          # a change older than the base: needed while its words are on no current page
         if c.get("since") and not any(" %s " % norm(c["was"]) in p for p in pages[c["lang"]].values()):
@@ -100,7 +113,8 @@ def missing(changes, base=None):
         lang = lang_of(name)
         for s in sentences(text):
             k = norm(s)
-            if (lang, k) in seen or any(" %s " % k in p for p in pages[lang].values()):
+            candidates = min((index[lang].get(w, ()) for w in k.split()), key=len)
+            if (lang, k) in seen or any(" %s " % k in pages[lang][p] for p in candidates):
                 continue
             seen.add((lang, k))
             if (lang, k) in listed:
@@ -115,7 +129,7 @@ def page(d):
     cell = lambda t: re.sub(r"(?<=\w)([_/])(?=\w)", "\\1\u200b", re.sub(r"\s+", " ", t).replace("\\|", "|").replace("|", "\\|")) or "—"
     place = lambda p: re.sub(r"docs/(\w+)", lambda m: "[%s](../%s.ru.md)" % (m[1].replace("_", " "), m[1]), p)   # spaces: long names do not fit a phone
     out = ["# Что изменено в исходном тексте", "",
-           "Каждая фраза прежних страниц, которой теперь нет слово в слово. Всё остальное стоит на страницах без изменений.", "",
+           "Сравниваем текст с основной веткой по всем каталогам, включая рынки, граф и научные публикации. Отдельно отмечаем ряд правок с 2 декабря 2026 года. Проверка ищет совпадения слов в пределах одного языка по всему репозиторию. Перенос фразы или изменение её смысла в новом контексте требуют редакторской проверки.", "",
            "Страницу создаёт `tools/founder_text.py` из `docs/data/text_changes.json`; вручную её не правят.", ""]
     if d.get("open"):
         out += ["## Вопросы к автору", "", *["- " + x for x in d["open"]], ""]
@@ -129,7 +143,7 @@ def page(d):
                 part = [c for c in rows if c["lang"] == lang]
                 if part:
                     out += ["**%s**" % title, "", "| Было | Стало |", "|---|---|"]
-                    out += ["| %s | %s<br>*%s* |" % (cell(clean(c["was"])), cell(clean(c["is"])), place(c["page"])) for c in part] + [""]
+                    out += ["| %s | %s<br>*%s* |" % (cell(clean(c["was"])), cell(clean(c["is"])), (c["page"] if c["page"].startswith("docs/market/") else place(c["page"]))) for c in part] + [""]
             out += ["</details>", ""] if fold else []
     return "\n".join(out).rstrip("\n") + "\n"
 

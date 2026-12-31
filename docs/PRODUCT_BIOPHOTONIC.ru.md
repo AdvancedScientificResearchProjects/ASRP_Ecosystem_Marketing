@@ -45,9 +45,9 @@
 
 ## Какой опыт дал бы ответ
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-biophotonic-mobile.ru.svg"><img src="assets/sections/open-product-biophotonic.ru.svg" width="100%" alt="Три записи на одной линии времени: сколько света насчитал прибор, что показали электроды на голове и когда человек моргнул. Всплеск света совпал с морганием, поэтому принять его за ритм мозга нельзя. Рисунок условный: такого опыта ещё не было."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-biophotonic-mobile.ru.svg"><img src="assets/sections/open-product-biophotonic.ru.svg" width="100%" alt="Предложенная схема регистрации сверхслабого излучения глаза. Связь с ритмами мозга предстоит проверить."></picture>
 
-*Три записи на одной линии времени: сколько света насчитал прибор, что показали электроды на голове и когда человек моргнул. Всплеск света совпал с морганием, поэтому принять его за ритм мозга нельзя. Рисунок условный: такого опыта ещё не было.*
+*Предложенная схема регистрации сверхслабого излучения глаза. Связь с ритмами мозга предстоит проверить.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/strip-product-biophotonic-mobile.ru.svg"><img src="assets/sections/strip-product-biophotonic.ru.svg" width="100%" alt="Как мог бы пройти первый опыт: Тёмная комната, без лишнего света; Счётчик, считает фотоны; ЭЭГ, в тот же момент; Сравнение, с искусственным глазом"></picture>
 

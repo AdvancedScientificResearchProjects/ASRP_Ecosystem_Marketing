@@ -21,9 +21,9 @@
 
 Research-driven paths (UAP reverse engineering, blood plasma / hyperbolic biomed, agricultural study, GFS) are in [Paths to Money: Research Tracks](PATHS_TO_MONEY_RESEARCH.md).
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-paths-to-money-products-mobile.en.svg"><img src="assets/sections/open-paths-to-money-products.en.svg" width="100%" alt="A departures board, as in an airport. Its rows are courses, art, the crystal, the media and dreams, and the colour of the light shows how ready each flight is."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-paths-to-money-products-mobile.en.svg"><img src="assets/sections/open-paths-to-money-products.en.svg" width="100%" alt="The transaction is at the centre. Nine examples illustrate how it varies by product and buyer."></picture>
 
-*A departures board, as in an airport. Its rows are courses, art, the crystal, the media and dreams, and the colour of the light shows how ready each flight is.*
+*The transaction is at the centre. Nine examples illustrate how it varies by product and buyer.*
 
 ## ASRP.art → Art Marketplace with Expert Assessment
 

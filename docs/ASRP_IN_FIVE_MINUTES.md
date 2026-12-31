@@ -27,9 +27,9 @@ From the research we make things that others can use: courses, devices, painting
 
 ## What the research has shown so far
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-asrp-in-five-minutes-mobile.en.svg"><img src="assets/sections/open-asrp-in-five-minutes.en.svg" width="100%" alt="A researcher compares three things: a sensor signal, a written observation and a model's result. Question marks stand between them: whether they agree is what a study checks."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-asrp-in-five-minutes-mobile.en.svg"><img src="assets/sections/open-asrp-in-five-minutes.en.svg" width="100%" alt="A beam crosses an iris and an instrument scale. Which aspects of subjective experience can we measure?"></picture>
 
-*A researcher compares three things: a sensor signal, a written observation and a model's result. Question marks stand between them: whether they agree is what a study checks.*
+*A beam crosses an iris and an instrument scale. Which aspects of subjective experience can we measure?*
 
 - **Dreams.** Eight people kept dream diaries; the [paper](https://doi.org/10.33140/IIMJ.02.01.06) counts 366 records. Then the group began to watch and discuss one series together, and the dreams in which the group or one of its members appeared became more frequent: 55 of 202 against 21 of 164. Lucid dreams did not become more frequent: 48 against the earlier 62. This is an observation. One of the explanations is simple: in the second month the group recorded more dreams altogether. A comparison group will help to check whether the change is linked to the exercise. A separate work on forecasts from dreams found no significant link.
 - **Breathing.** In the [pilot](https://doi.org/10.66082/asrp-2026-001) 77 people trained for four weeks with two belts that show chest and belly breathing. At the start they made 16.6 breaths a minute on average, at the end 12.5. There was no comparison group, so it is not known what made the difference: the belts, the exercises themselves or daily attention to oneself. These are baseline numbers for the next experiment. The [Inspira-X](PRODUCT_INSPIRA_X.md) trainer is in development today.

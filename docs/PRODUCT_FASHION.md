@@ -25,9 +25,9 @@
 
 ## What question it asks
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-fashion-mobile.en.svg"><img src="assets/sections/open-product-fashion.en.svg" width="100%" alt="A T-shirt grows from a flowerpot. Mushrooms and bacteria are beside it: ASRP wants to make fabric from them and from plants."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-fashion-mobile.en.svg"><img src="assets/sections/open-product-fashion.en.svg" width="100%" alt="A branching structure becomes a weave in this concept for a future material."></picture>
 
-*A T-shirt grows from a flowerpot. Mushrooms and bacteria are beside it: ASRP wants to make fabric from them and from plants.*
+*A branching structure becomes a weave in this concept for a future material.*
 
 Ordinary eco-fabric is good because it breaks down after wear. ASRP.fashion asks something else: can a fabric stay alive when a garment has already been sewn from it? The main thing is not named yet: which part of the finished garment should be alive, for how long, and by what sign this will be judged.
 

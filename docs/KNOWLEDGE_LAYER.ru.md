@@ -31,9 +31,9 @@
 
 ## Девять хабов
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-knowledge-layer-mobile.ru.svg"><img src="assets/sections/open-knowledge-layer.ru.svg" width="100%" alt="Соты из девяти ячеек, рядом пчела-робот. Каждая ячейка — открытый архив ASRP: память, исследования, заявки, пресса и другие. Их читают люди и ИИ-помощники, которые потом отвечают на вопросы об ASRP."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-knowledge-layer-mobile.ru.svg"><img src="assets/sections/open-knowledge-layer.ru.svg" width="100%" alt="Девять хабов связаны с общей памятью. Человек и ИИ могут обратиться к одним и тем же материалам."></picture>
 
-*Соты из девяти ячеек, рядом пчела-робот. Каждая ячейка — открытый архив ASRP: память, исследования, заявки, пресса и другие. Их читают люди и ИИ-помощники, которые потом отвечают на вопросы об ASRP.*
+*Девять хабов связаны с общей памятью. Человек и ИИ могут обратиться к одним и тем же материалам.*
 
 <sub>Хаб · Что в нём · цифры и дата</sub>
 

@@ -25,9 +25,9 @@
 
 ## Why researchers need their own media
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-media-mobile.en.svg"><img src="assets/sections/open-product-media.en.svg" width="100%" alt="On the left are a microphone and a journalist&#x27;s question: the interview came out in 2023. On the right is the reference list of a 2024 scientific paper, where this interview is number 27. The reference shows where a thought came from; it does not prove it."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-media-mobile.en.svg"><img src="assets/sections/open-product-media.en.svg" width="100%" alt="The editorial team turns a recorded interview into a citable text."></picture>
 
-*On the left are a microphone and a journalist's question: the interview came out in 2023. On the right is the reference list of a 2024 scientific paper, where this interview is number 27. The reference shows where a thought came from; it does not prove it.*
+*The editorial team turns a recorded interview into a citable text.*
 
 **How it began.** The first two interviews about dreams came out on 10 March 2023, earlier than the [ASRP paper on the lucid dream method](https://doi.org/10.15761/JBN.1000134). The editorial team was not retelling a finished work. It was asking questions of people who already study the subject.
 

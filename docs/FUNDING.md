@@ -19,9 +19,9 @@
 
 ## Funding Sources
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-funding-mobile.en.svg"><img src="assets/sections/open-funding.en.svg" width="100%" alt="Seven streams run down from the mountains to a lake of research. Patronage is already open, and the other six are dotted: they are still being laid."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-funding-mobile.en.svg"><img src="assets/sections/open-funding.en.svg" width="100%" alt="The original model lists seven sources. Active patron support is highlighted. Other routes are at different stages."></picture>
 
-*Seven streams run down from the mountains to a lake of research. Patronage is already open, and the other six are dotted: they are still being laid.*
+*The original model lists seven sources. Active patron support is highlighted. Other routes are at different stages.*
 
 > **If this work is useful to you — support us:** **<https://asrp.tech/en/patrons>** · 7 patron tiers from
 > Principal Philanthropist to Individual Contributor.
@@ -84,6 +84,14 @@ Terms used for ASRP's own product money:
 Projected contracts, tender envelopes and potential grants are targets, not clients and not income.
 
 ### Funding stack
+
+Our original model distinguished seven sources of funding. The [Q2 diagram](HISTORY_2026Q2.md#06-funding-stack) lists investors, government contracts and licensing separately.
+
+The [money flow map](../graph/MONEY_FLOW.md#2-income-streams) lists eight categories. It includes direct sales alongside funding sources and groups advertising and affiliate commissions together. It records donations separately from sales revenue.
+
+The 29 December diagram shows how funds could support research, initial production runs and editorial work. It groups government contracts and licensing together and covers [non-equity investment](#ways-of-working-with-an-investor) separately. Contract engineering and the platform’s prospective share of third-party sales have been added. Both diagrams have seven entries, but their categories differ.
+
+Government contracts remain a target. We reported preliminary contacts about licensing. Neither route has led to a signed agreement. The diagram covers only prospective commissions on sales through banners. Displaying a banner does not establish advertising income.
 
 <picture><source media="(max-width: 600px)" srcset="assets/diagrams/06-funding-stack-2026q4-mobile.en.svg"><img src="assets/diagrams/06-funding-stack-2026q4.en.svg" width="100%" alt="Funding stack: where the money comes from, 29 December 2026"></picture>
 

@@ -21,9 +21,9 @@
 
 Исследовательские пути (реверс-инжиниринг UAP, плазма крови / гиперболическая биомедицина, сельскохозяйственное исследование, GFS) — на странице [Пути к деньгам: исследовательские треки](PATHS_TO_MONEY_RESEARCH.ru.md).
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-paths-to-money-products-mobile.ru.svg"><img src="assets/sections/open-paths-to-money-products.ru.svg" width="100%" alt="Табло, как в аэропорту. В строках курсы, искусство, кристалл, СМИ и сны, а цвет огонька показывает, насколько готов каждый рейс."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-paths-to-money-products-mobile.ru.svg"><img src="assets/sections/open-paths-to-money-products.ru.svg" width="100%" alt="В центре — предмет сделки. Девять примеров показывают, как он зависит от продукта и покупателя."></picture>
 
-*Табло, как в аэропорту. В строках курсы, искусство, кристалл, СМИ и сны, а цвет огонька показывает, насколько готов каждый рейс.*
+*В центре — предмет сделки. Девять примеров показывают, как он зависит от продукта и покупателя.*
 
 ## ASRP.art → Арт-площадка с экспертной оценкой
 

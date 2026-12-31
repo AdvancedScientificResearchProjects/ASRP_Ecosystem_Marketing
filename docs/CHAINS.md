@@ -23,9 +23,9 @@ Some links between the projects already work, and there are records of it: a pap
 
 ## How to read the chains
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-chains-mobile.en.svg"><img src="assets/sections/open-chains.en.svg" width="100%" alt="A garland of seven lanterns. Each one stands for a chain: dreams, the dream market, the hyperbolic field, UAP, Inspira-X, crystals and Tarot."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-chains-mobile.en.svg"><img src="assets/sections/open-chains.en.svg" width="100%" alt="Each link represents a separate case. Connections between events require evidence."></picture>
 
-*A garland of seven lanterns. Each one stands for a chain: dreams, the dream market, the hyperbolic field, UAP, Inspira-X, crystals and Tarot.*
+*Each link represents a separate case. Connections between events require evidence.*
 
 Most steps end with a fact id, such as `gfs.idea-first-text-2024-10-06`. Each id can be looked up in ASRP's open memory, [ASRP_All_Memory](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory), where the fact is stored with its source, date and status. The card is at `docs/facts/<neuron>.md#<id>`, where the neuron is the part of the id before the first dot.
 

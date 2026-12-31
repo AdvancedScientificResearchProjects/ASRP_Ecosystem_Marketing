@@ -21,9 +21,9 @@
 
 ## Repository structure
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-maintainers-mobile.en.svg"><img src="assets/sections/open-maintainers.en.svg" width="100%" alt="An open clock: its wheels stand for texts, programs and finished pages. When a text or a figure changes, the programs put together again the pages that show it. You do not need this page to read about ASRP."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-maintainers-mobile.en.svg"><img src="assets/sections/open-maintainers.en.svg" width="100%" alt="The build checks source data, page links and generated material."></picture>
 
-*An open clock: its wheels stand for texts, programs and finished pages. When a text or a figure changes, the programs put together again the pages that show it. You do not need this page to read about ASRP.*
+*The build checks source data, page links and generated material.*
 
 ```
 ASRP_Ecosystem_Marketing/

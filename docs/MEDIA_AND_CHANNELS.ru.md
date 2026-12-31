@@ -21,9 +21,9 @@
 
 ## Частотная лестница контента
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-media-and-channels-mobile.ru.svg"><img src="assets/sections/open-media-and-channels.ru.svg" width="100%" alt="Стеклянная призма. В неё входит научная статья, а выходят четыре цветных луча: статья, пост, картинка и видео."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-media-and-channels-mobile.ru.svg"><img src="assets/sections/open-media-and-channels.ru.svg" width="100%" alt="Призма разделяет одну тему на форматы для разных аудиторий."></picture>
 
-*Стеклянная призма. В неё входит научная статья, а выходят четыре цветных луча: статья, пост, картинка и видео.*
+*Призма разделяет одну тему на форматы для разных аудиторий.*
 
 **Одно и то же исследование, разная сложность, разная аудитория.**
 

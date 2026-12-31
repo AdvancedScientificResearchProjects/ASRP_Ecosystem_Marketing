@@ -35,35 +35,35 @@
 
 ## Что внутри
 
-<a href="docs/sections/COMPANY.ru.md"><img src="docs/assets/cards/company.ru.svg" width="376" alt="Об ASRP"></a>
-<a href="docs/sections/RESEARCH.ru.md"><img src="docs/assets/cards/research.ru.svg" width="376" alt="Исследования и патенты"></a>
-<a href="docs/sections/MEDIA_AND_JOURNAL.ru.md"><img src="docs/assets/cards/media.ru.svg" width="376" alt="Медиа"></a>
+<a name="о-проекте"></a><a name="команда"></a><a name="юридические-лица"></a><a name="дорожная-карта"></a><a href="docs/sections/COMPANY.ru.md"><img src="docs/assets/cards/company.ru.svg" width="376" alt="Об ASRP"></a>
+<a name="исследования-и-патенты"></a><a name="аккредитации-и-хронология"></a><a href="docs/sections/RESEARCH.ru.md"><img src="docs/assets/cards/research.ru.svg" width="376" alt="Исследования и патенты"></a>
+<a name="медиа-и-каналы"></a><a href="docs/sections/MEDIA_AND_JOURNAL.ru.md"><img src="docs/assets/cards/media.ru.svg" width="376" alt="Медиа"></a>
 <a href="docs/sections/SCHOOL.ru.md"><img src="docs/assets/cards/school.ru.svg" width="376" alt="Школа"></a>
 <a href="docs/sections/GMS_AND_GFS.ru.md"><img src="docs/assets/cards/gms.ru.svg" width="376" alt="Экономика сознания"></a>
 <a href="docs/sections/ART_AND_GOODS.ru.md"><img src="docs/assets/cards/art.ru.svg" width="376" alt="Искусство, приборы, вещи"></a>
-<a href="docs/sections/HOW_ASRP_EARNS.ru.md"><img src="docs/assets/cards/money.ru.svg" width="376" alt="Как мы зарабатываем"></a>
-<a href="docs/sections/PARTNERS_AND_PATRONS.ru.md"><img src="docs/assets/cards/partners.ru.svg" width="376" alt="Партнёрам"></a>
+<a name="пути-к-деньгам"></a><a href="docs/sections/HOW_ASRP_EARNS.ru.md"><img src="docs/assets/cards/money.ru.svg" width="376" alt="Как мы зарабатываем"></a>
+<a name="оценка-экосистемы-потенциал-не-реализовано"></a><a name="аутрич"></a><a href="docs/sections/PARTNERS_AND_PATRONS.ru.md"><img src="docs/assets/cards/partners.ru.svg" width="376" alt="Партнёрам"></a>
 <a href="docs/sections/TECHNOLOGY_AND_AI.ru.md"><img src="docs/assets/cards/tech.ru.svg" width="376" alt="Технологии и ИИ"></a>
-<a href="docs/sections/REPOSITORIES.ru.md"><img src="docs/assets/cards/hubs.ru.svg" width="376" alt="Память и хабы"></a>
+<a name="интерактивный-граф"></a><a href="docs/sections/REPOSITORIES.ru.md"><img src="docs/assets/cards/hubs.ru.svg" width="376" alt="Память и хабы"></a>
 
 <a name="быстрая-навигация"></a><a name="для-кого-это"></a><a name="куда-пойти"></a>
 ## С чего начать
 
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Как подключиться |
 |---|---|
-| <picture><img src="docs/assets/icons/terms.svg" width="44" alt=""></picture> | **[Партнёрство](docs/PARTNERSHIPS_AND_TERMS.ru.md)**<br>модели сотрудничества без передачи долей (раунд с продажей долей здесь не описан); пути к деньгам по [исследованиям](docs/PATHS_TO_MONEY_RESEARCH.ru.md) и [продуктам](docs/PATHS_TO_MONEY_PRODUCTS.ru.md); пишите на `info@asrp.tech` |
-| <picture><img src="docs/assets/icons/funding.svg" width="44" alt=""></picture> | **[Поддержать](https://asrp.tech/ru/patrons)**<br>уровни меценатства на asrp.tech; потоки финансирования — в разделе [Финансирование](docs/FUNDING.ru.md); разовые пожертвования: <https://asrp.tech/ru/donate/asrp> |
+| <a name="партнёрство"></a><picture><img src="docs/assets/icons/terms.svg" width="44" alt=""></picture> | **[Партнёрство](docs/PARTNERSHIPS_AND_TERMS.ru.md)**<br>модели сотрудничества без передачи долей (раунд с продажей долей здесь не описан); пути к деньгам по [исследованиям](docs/PATHS_TO_MONEY_RESEARCH.ru.md) и [продуктам](docs/PATHS_TO_MONEY_PRODUCTS.ru.md); пишите на `info@asrp.tech` |
+| <picture><img src="docs/assets/icons/funding.svg" width="44" alt=""></picture> | **[Поддержать](https://asrp.tech/ru/patrons)**<br>уровни меценатства на asrp.tech; потоки финансирования — в разделе <a name="финансирование"></a>[Финансирование](docs/FUNDING.ru.md); разовые пожертвования: <https://asrp.tech/ru/donate/asrp> |
 | <picture><img src="docs/assets/icons/whitepaper.svg" width="44" alt=""></picture> | **[Учиться](https://arcanum12th.education)** · [ASRP_Courses_Catalog](https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog)<br>курсы школы и её бесплатные тексты ([ASRP_Arcanum12th_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents)) |
 | <picture><img src="docs/assets/icons/research.svg" width="44" alt=""></picture> | **[Читать](docs/RESEARCH_AND_IP.ru.md)** · [научные статьи](whitepaper/README.ru.md)<br>5 открытых исследований и 7 патентных заявок (не выданы); реестр — [Научный хаб ASRP](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/README.ru.md) |
-| <picture><img src="docs/assets/icons/ecosystem.svg" width="44" alt=""></picture> | **[Карта экосистемы](docs/ECOSYSTEM.ru.md)**<br>кластеры, статус компонентов, потоки денег; [интерактивный граф](https://asrp-graph.surge.sh/preview.html) |
+| <a name="карта-экосистемы"></a><a name="статус-компонентов"></a><picture><img src="docs/assets/icons/ecosystem.svg" width="44" alt=""></picture> | **[Карта экосистемы](docs/ECOSYSTEM.ru.md)**<br>кластеры, статус компонентов, потоки денег; [интерактивный граф](https://asrp-graph.surge.sh/preview.html) |
 | <picture><img src="docs/assets/icons/network.svg" width="44" alt=""></picture> | **[Как связаны проекты](docs/HOW_PROJECTS_CONNECT.ru.md)**<br>что один проект даёт другому |
 | <picture><img src="docs/assets/icons/chip.svg" width="44" alt=""></picture> | **[Память и хабы](docs/KNOWLEDGE_LAYER.ru.md)**<br>открытые репозитории со знаниями ASRP, для людей и для ИИ-ассистентов |
 | <picture><img src="docs/assets/icons/archive.svg" width="44" alt=""></picture> | **[Все страницы](docs/README.ru.md)**<br>все страницы этого репозитория на русском и английском |
 
 **Для кого это**
 
-- **Инвестор:** [коротко](docs/AT_A_GLANCE.ru.md) · [способы заработка](docs/MONEY_WHEEL.ru.md)
-- **Партнёр:** [целевые рынки](docs/TARGET_MARKETS.ru.md) · [кейсы](docs/TRACK_RECORD.ru.md)
+- **Инвестор:** <a name="коротко"></a><a name="подтверждения"></a>[коротко](docs/AT_A_GLANCE.ru.md) · [способы заработка](docs/MONEY_WHEEL.ru.md)
+- **Партнёр:** <a name="целевые-рынки"></a>[целевые рынки](docs/TARGET_MARKETS.ru.md) · <a name="кейсы"></a>[кейсы](docs/TRACK_RECORD.ru.md)
 - **Меценат:** [меценаты](docs/FUNDING.ru.md) · [пожертвование](https://asrp.tech/ru/donate/asrp)
 - **Исследователь:** [исследования](docs/RESEARCH_AND_IP.ru.md) · [статьи](whitepaper/README.ru.md)
 - **Ученик:** [курсы и цены](docs/SCHOOL.ru.md) · [роли](docs/ROLES.ru.md)
@@ -71,7 +71,6 @@
 - **Журналист:** [медиа и каналы](docs/MEDIA_AND_CHANNELS.ru.md)
 
 
-<a name="статус-компонентов"></a>
 ## Лицензия
 
 Проприетарная, все права защищены: см. [LICENSE](LICENSE), там же перечислены исключения. Она распространяется на тексты, рисунки, данные и инструменты этого репозитория; публикация не даёт лицензии. © 2023–2026 ASRP LLC + ТОО «Перспективные Научно-Исследовательские Разработки».

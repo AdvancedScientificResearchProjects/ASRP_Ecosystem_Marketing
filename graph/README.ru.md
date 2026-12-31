@@ -37,9 +37,9 @@ README.md          — этот файл
 
 ## Вариант 1 — Открыть живую версию
 
-<picture><source media="(max-width: 600px)" srcset="../docs/assets/sections/open-graph-readme-mobile.ru.svg"><img src="../docs/assets/sections/open-graph-readme.ru.svg" width="100%" alt="Паутина, в узлах которой люди, исследования, статьи и сайты. На настоящей карте узлов 147: нажмите на любой, и она покажет, с чем он связан. Данные карты описывают весну 2026 года."></picture>
+<picture><source media="(max-width: 600px)" srcset="../docs/assets/sections/open-graph-readme-mobile.ru.svg"><img src="../docs/assets/sections/open-graph-readme.ru.svg" width="100%" alt="Условный фрагмент показывает принцип группировки узлов. Полный граф доступен в интерактивном просмотрщике."></picture>
 
-*Паутина, в узлах которой люди, исследования, статьи и сайты. На настоящей карте узлов 147: нажмите на любой, и она покажет, с чем он связан. Данные карты описывают весну 2026 года.*
+*Условный фрагмент показывает принцип группировки узлов. Полный граф доступен в интерактивном просмотрщике.*
 
 **<https://asrp-graph.surge.sh/preview.html>**
 

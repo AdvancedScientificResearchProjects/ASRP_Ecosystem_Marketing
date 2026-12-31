@@ -65,9 +65,9 @@
 
 ## На какой он стадии
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-daat-crystal-mobile.ru.svg"><img src="assets/sections/open-product-daat-crystal.ru.svg" width="100%" alt="Диск из синих кристаллов медного купороса на подставке. На бирке стоит его номер в серии: 1 из 32."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-daat-crystal-mobile.ru.svg"><img src="assets/sections/open-product-daat-crystal.ru.svg" width="100%" alt="Для сравнения отклика планируют использовать два кристалла, выращенных при включённом и выключенном излучателе."></picture>
 
-*Диск из синих кристаллов медного купороса на подставке. На бирке стоит его номер в серии: 1 из 32.*
+*Для сравнения отклика планируют использовать два кристалла, выращенных при включённом и выключенном излучателе.*
 
 <sub>Шаг · Стадия</sub>
 

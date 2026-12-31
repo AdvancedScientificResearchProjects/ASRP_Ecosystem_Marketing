@@ -21,9 +21,9 @@
 
 ## Партнёрство и контакты
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-partnerships-and-terms-mobile.ru.svg"><img src="assets/sections/open-partnerships-and-terms.ru.svg" width="100%" alt="Пазл из пяти деталей: курсы, наука, бизнес, медиа и государство. Одна ещё ждёт своего места, и она подходит к остальным."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-partnerships-and-terms-mobile.ru.svg"><img src="assets/sections/open-partnerships-and-terms.ru.svg" width="100%" alt="Пять групп участников — авторы, учёные, компании и инвесторы, медиа и госсектор."></picture>
 
-*Пазл из пяти деталей: курсы, наука, бизнес, медиа и государство. Одна ещё ждёт своего места, и она подходит к остальным.*
+*Пять групп участников — авторы, учёные, компании и инвесторы, медиа и госсектор.*
 
 <sub>Тип партнёрства · Предлагаем · Ищем</sub>
 

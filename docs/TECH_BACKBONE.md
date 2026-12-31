@@ -25,9 +25,9 @@ In the [money wheel](MONEY_WHEEL.md), asrp.tech holds two of the five steps: the
 
 ## The one rule
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-tech-backbone-mobile.en.svg"><img src="assets/sections/open-tech-backbone.en.svg" width="100%" alt="A large key and four houses: ASRP&#x27;s school, news site, journal and art marketplace. The key is an account on the fifth site, asrp.tech: a person registers once and uses it to enter each of them."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-tech-backbone-mobile.en.svg"><img src="assets/sections/open-tech-backbone.en.svg" width="100%" alt="Five sites share an ASRP ID account."></picture>
 
-*A large key and four houses: ASRP's school, news site, journal and art marketplace. The key is an account on the fifth site, asrp.tech: a person registers once and uses it to enter each of them.*
+*Five sites share an ASRP ID account.*
 
 asrp.tech answers "who is this person, and are they accredited?" The product decides what that person may do.
 

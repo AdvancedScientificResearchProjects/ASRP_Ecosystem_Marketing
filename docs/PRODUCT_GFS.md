@@ -36,9 +36,9 @@ GFS is one part of the **[Global Mental System](PRODUCT_GMS.md)** (GMS), the net
 3. after the time limit the record is checked against an independent source;
 4. both hits and misses are counted.
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-gfs-mobile.en.svg"><img src="assets/sections/open-product-gfs.en.svg" width="100%" alt="A time line. First the forecast is written down and the time is noted, then the event happens, then the news reports it. Below are two signs of equal size: both hits and misses must be counted. The dotted lines mean that such a log of forecasts does not exist yet."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-gfs-mobile.en.svg"><img src="assets/sections/open-product-gfs.en.svg" width="100%" alt="A timestamp separates the original forecast from the later event record."></picture>
 
-*A time line. First the forecast is written down and the time is noted, then the event happens, then the news reports it. Below are two signs of equal size: both hits and misses must be counted. The dotted lines mean that such a log of forecasts does not exist yet.*
+*A timestamp separates the original forecast from the later event record.*
 
 There is also a simple control check: shuffle the dates of the dreams at random. If just as many similar "dream and event" pairs remain, the correct date adds nothing.
 

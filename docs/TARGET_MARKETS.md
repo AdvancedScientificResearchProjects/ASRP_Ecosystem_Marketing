@@ -13,15 +13,19 @@
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-target-markets-mobile.en.svg"><img src="assets/sections/facts-target-markets.en.svg" width="100%" alt="In short. 9 directions: from food to sport; Companies: with links to their sites; Market figures: with sources"></picture>
 
+**On this page:** [Target Markets & Outreach](#target-markets--outreach) · [Evidence status](#evidence-status) · [Where next](#where-next)
+
+**In “Target Markets & Outreach”:** [Cultured meat & cell-based nutrition](#cultured-meat--cell-based-nutrition) · [Agri-holdings, seeds & mushroom verticals](#agri-holdings-seeds--mushroom-verticals) · [Bioreactors — spirulina, chlorella, microalgae](#bioreactors--spirulina-chlorella-microalgae) · [Pharma, supplements & probiotics](#pharma-supplements--probiotics) · [Neurogenesis & biohybrid compute](#neurogenesis--biohybrid-compute) · [Gut-healing functional beverages](#gut-healing-functional-beverages) · [Military & defense wound-healing](#military--defense-wound-healing) · [Sports nutrition — protein + recovery](#sports-nutrition--protein--recovery) · [Body Food System synergy](#body-food-system-synergy)
+
 <!-- section-nav:end -->
 
 > Statuses and figures on this page are as of 2026-Q2 unless a date is given. They are our own data; they have not been independently re-verified.
 
 ## Target Markets & Outreach
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-target-markets-mobile.en.svg"><img src="assets/sections/open-target-markets.en.svg" width="100%" alt="A compass with nine signs around it: food, fields, algae, medicine, computing, drinks, defence, sport and personal nutrition."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-target-markets-mobile.en.svg"><img src="assets/sections/open-target-markets.en.svg" width="100%" alt="Eight sectors and their connection to Body Food System. The companies are prospective clients."></picture>
 
-*A compass with nine signs around it: food, fields, algae, medicine, computing, drinks, defence, sport and personal nutrition.*
+*Eight sectors and their connection to Body Food System. The companies are prospective clients.*
 
 Companies ASRP intends to approach, by vertical. These are outreach targets, not partners or clients.
 

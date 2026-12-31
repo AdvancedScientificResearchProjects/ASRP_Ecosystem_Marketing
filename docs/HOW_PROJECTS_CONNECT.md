@@ -34,9 +34,9 @@ Research stands in the centre: consciousness and dreams, the hyperbolic field, U
 
 ## All links, group by group
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-how-projects-connect-mobile.en.svg"><img src="assets/sections/open-how-projects-connect.en.svg" width="100%" alt="A metro map. Research is in the centre, solid lines lead to the school, the journal and the dream diary. Dotted lines are planned or being built."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-how-projects-connect-mobile.en.svg"><img src="assets/sections/open-how-projects-connect.en.svg" width="100%" alt="Research, education and art intersect. Dashed lines indicate plans."></picture>
 
-*A metro map. Research is in the centre, solid lines lead to the school, the journal and the dream diary. Dotted lines are planned or being built.*
+*Research, education and art intersect. Dashed lines indicate plans.*
 
 ASRP's projects feed one another: an experiment becomes a paper, a paper becomes a course, and a dream from the diary may become a painting or a forecast. There are 92 links: **20 exist today**, the other 72 are planned or being built.
 

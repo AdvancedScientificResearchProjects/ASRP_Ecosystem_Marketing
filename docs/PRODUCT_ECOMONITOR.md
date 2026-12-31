@@ -27,9 +27,9 @@ Smoke does not stop at a border, and neither does a polluted river. Information 
 
 ## Who it is for
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-ecomonitor-mobile.en.svg"><img src="assets/sections/open-product-ecomonitor.en.svg" width="100%" alt="Smoke and a river cross a border. By design, a satellite, an instrument and a resident&#x27;s phone will send their records to one map."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-ecomonitor-mobile.en.svg"><img src="assets/sections/open-product-ecomonitor.en.svg" width="100%" alt="A river crosses a boundary. Coordinates allow observations on either side to be compared."></picture>
 
-*Smoke and a river cross a border. By design, a satellite, an instrument and a resident's phone will send their records to one map.*
+*A river crosses a boundary. Coordinates allow observations on either side to be compared.*
 
 <img align="left" width="64" src="assets/sections/in-person-research.svg" alt=""> **Residents**<br>report what they see: a dump, smoke, a dead fish.<br clear="left">
 

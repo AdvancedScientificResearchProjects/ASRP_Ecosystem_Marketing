@@ -38,9 +38,24 @@ def low(pg):
 
 # ---------- pictures: drawn into a temporary folder; only changed ones reach docs/assets/sections
 def opening(n, d, t, col, X):
-    a, b = t["head"]; s = getattr(inner_art, "sc_" + d["scene"])(col); ti = html.escape(f"{a} {b} {t['sub']}"); m = max(wid(a, 34), wid(b, 34)); fs, fm = min(34, 34 * 322 / m), min(27, 27 * 316 / wid(max(a, b, key=len), 27)); su = min(20, 20 * 322 / wid(t["sub"], 20))
-    save(f"{n}.{X}", 766, 262, ti, stars(766, 150, 46, n) + f"<g transform='translate(356 14)'>{s}</g>" + T(32, 74, a, round(fs, 1), w=700) + T(32, 114, b, round(fs, 1), w=700) + T(32, 158, t["sub"], round(su, 1), "#e8eef8"), col=col)
-    save(f"{n}-mobile.{X}", 358, 318, ti, stars(358, 200, 36, n) + f"<g transform='translate(14 114) scale(.85)'>{s}</g>" + T(20, 42, a, round(fm, 1), w=700) + T(20, 74, b, round(fm, 1), w=700) + T(20, 104, t["sub"], round(min(18, 18 * 318 / (HV.getlength(t["sub"]) / 140 * 18)), 1), "#e8eef8"), col=col)
+    """Use the same illustration for desktop and mobile, with a separate title layout."""
+    a, b = t["head"]
+    art = inner_art.scene(d["scene"])
+    ti = html.escape(f"{a} {b}. {t['sub']}")
+    for mobile, w, h in [(False, 766, 262), (True, 358, 318)]:
+        x, y, size, step = (20, 41, 27, 31) if mobile else (32, 92, 34, 41)
+        limit = 316 if mobile else 314
+        fs = min(size, size * limit / max(wid(a, size), wid(b, size)))
+        su = min(17, 17 * limit / wid(t["sub"], 17))
+        transform = "translate(15 117) scale(.82)" if mobile else "translate(355 14)"
+        g = stars(w, h, 72, n) + f"<g transform='{transform}'>{art}</g>"
+        g += T(x, y, html.escape(a), round(fs, 1), "#eef3ff", 700)
+        g += T(x, y + step, html.escape(b), round(fs, 1), "#b9ccff", 700)
+        g += T(x, y + 2 * step, html.escape(t["sub"]), round(su, 1), "#e8eef8")
+        if not mobile:
+            g += "<path d='M32 49h74' stroke='url(#edge)' stroke-width='3' stroke-linecap='round'/>"
+        save(n + ("-mobile" if mobile else "") + "." + X, w, h, ti, g, col=col)
+
 def strip(n, st, col, X, label="", arrows=False, cols=None):
     """Row of signs with two lines each; st: (icon, stage or None, word, line)."""
     wi = 766; w = wi / len(st); t = 26 if label else 0; H = t + (166 if any(x[1] for x in st) else 138); g = stars(wi, H, 26, n) + (T(24, 28, label, 17, col, 700) if label else ""); al = html.escape("; ".join(f"{x[2]}: {x[3]}" for x in st))
@@ -114,7 +129,7 @@ def page(pg, X, text):
     title, body = split(text); short = lambda q: SHORT[q][i]; kids = [q for q, _ in kin(k)]; ST_ = {v: n for n, v in reversed(WORDS[X].items())}
     facts = "; ".join(f"{x[X][0]}: {x[X][1]}" + (f" ({ST_[x['stage']]})" if x["stage"] else "") for x in d["facts"])
     heads = [x for x in re.findall(r"^## (.+)$", re.sub(r"^```.*?^```", "", body, flags=re.S | re.M), re.M)] + [w["next"]]
-    top = ([f"**{w['stage']}:** " + f'<img src="{a}assets/sections/stage-{list(WORDS[X]).index(ST_[d["stage"]])}.{X}.svg" height="24" align="absmiddle" alt="{ST_[d["stage"]]}">'] if d["stage"] else []) + ([picture(d["header"], t["hdesc"], X, a), f"*{t['hdesc']}*"] if d.get("header") else [picture("open-" + s, t["desc"], X, a), f"*{t['desc']}*"]) + [picture("facts-" + s, f"{w['main']}. {facts}", X, a), *contents(heads, X)]
+    top = ([f"**{w['stage']}:** " + f'<img src="{a}assets/sections/stage-{list(WORDS[X]).index(ST_[d["stage"]])}.{X}.svg" height="24" align="absmiddle" alt="{ST_[d["stage"]]}">'] if d["stage"] else []) + ([picture(d["header"], t["hdesc"], X, a), f"*{t['hdesc']}*"] if d.get("header") else [picture("open-" + s, t["desc"], X, a), f"*{t['desc']}*"]) + [picture("facts-" + s, f"{w['main']}. {facts}", X, a), *(deep_contents(body, heads, X) if pg in DEEP else contents(heads, X))]
     nx = d["next"]; q = nx[5:] if nx[:5] == "door:" else None; nt = P[q]["t"][i] if q else short(nx); nu = door(q, X, f) if q else link_to(nx, X, f)
     sis = [(("here-" if p == pg else "mini-") + low(p), short(p), None if p == pg else link_to(p, X, f)) for p in kids]; dn, du = P[k]["t"][i], door(k, X, f)
     foot = ["## " + w["next"], f"{t['reason']} **[{nt} →]({nu})**", picture(("gate-" + q) if q else "go-" + low(nx), nt, X, a, nu), f"**{w['also']}**", tiles(sis, X, a), names(sis)]
@@ -124,6 +139,19 @@ def page(pg, X, text):
              *[x for x in market_nav.ending(str(f.relative_to(ROOT)), "#" + slug(plain(title))) if x]]
     return "\n\n".join([w["twin"].format(f.name.removesuffix(".ru.md").removesuffix(".md")), f"[{w['root']}]({rel(f, 'README' + ext(X) + '.md')}) → [{dn}]({du}) → **{re.sub(r'^(Экосистема ASRP|ASRP Ecosystem) — ', '', plain(title))}**", f"# {title}", block("section-nav", top), body, block("page-nav", foot)]) + "\n"
 
+DEEP = {"PATHS_TO_MONEY_RESEARCH", "TARGET_MARKETS", "OUTREACH", "TRACK_RECORD"}   # their blocks are third-level headings: each gets a direct link
+def deep_contents(body, heads, X):
+    """Contents of a page whose blocks stand one level down: the line of its sections, then the blocks of every section that has
+    three or more of them. A long list is folded, so that it stays short on a phone."""
+    en = X == "en"; text = re.sub(r"^```.*?^```", "", body, flags=re.S | re.M); ln = lambda x: f"[{plain(x)}](#{slug(plain(x))})"
+    rows = [("**On this page:** " if en else "**На этой странице:** ") + " · ".join(ln(x) for x in heads)]
+    for sec in re.split(r"^(?=## )", text, flags=re.M):
+        m = re.match(r"## (.+)$", sec, re.M); sub = re.findall(r"^### (.+)$", sec, re.M)
+        if not m or len(sub) < 3: continue
+        name = ("In “%s”" if en else "В разделе «%s»") % plain(m[1])
+        if sum(len(plain(x)) for x in sub) <= 400: rows.append(f"**{name}:** " + " · ".join(ln(x) for x in sub))
+        else: rows.append(f"<details><summary><b>{name}</b> ({len(sub)})</summary>\n\n" + "\n".join("- " + ln(x) for x in sub) + "\n\n</details>")
+    return rows
 def flat(t): return re.sub(r"\s+", " ", re.sub(r'<img [^>]*alt="([^"]*)"[^>]*>', r"\1", re.sub(r"<!--.*?-->", "", t, flags=re.S)))
 def problems(pg, X, t):
     f = file(pg, X); say = []; body = flat(split(t)[1]); d = DATA[pg]

@@ -56,9 +56,9 @@
 
 ## Карта экосистемы
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-ecosystem-mobile.ru.svg"><img src="assets/sections/open-ecosystem.ru.svg" width="100%" alt="Дерево: корни — это исследования, на ветвях — школа, медиа, искусство, программы, сны и товары."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-ecosystem-mobile.ru.svg"><img src="assets/sections/open-ecosystem.ru.svg" width="100%" alt="Научные и прикладные проекты опираются на общую инфраструктуру ASRP."></picture>
 
-*Дерево: корни — это исследования, на ветвях — школа, медиа, искусство, программы, сны и товары.*
+*Научные и прикладные проекты опираются на общую инфраструктуру ASRP.*
 
 > Цифры из источников по направлениям экосистемы: [Направления экосистемы — указатель](market/ECOSYSTEM_DIRECTIONS.ru.md)
 
@@ -109,6 +109,8 @@
 <picture><source media="(max-width: 600px)" srcset="assets/links/all-projects-mobile.ru.svg"><img src="assets/links/all-projects.ru.svg" width="100%" alt="Все проекты ASRP по восьми областям, у каждого цветом показана стадия"></picture>
 
 *Цвет точки — стадия: зелёная работает, синяя построена, фиолетовый контур в разработке, пунктир в планах. На 30 декабря 2026 года.*
+
+Группировка проектов соответствует перечню за II квартал 2026 года. Стадии на конец декабря указаны у названий проектов и на [странице текущих статусов](STATUS_TODAY.ru.md). Например, во II квартале мы относили школу к разработкам, а в декабре в каталоге уже продавались 14 программ.
 
 ### Работает и готово к масштабированию
 

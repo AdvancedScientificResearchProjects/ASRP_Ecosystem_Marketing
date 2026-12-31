@@ -21,9 +21,9 @@
 
 ## Frequency Ladder
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-media-and-channels-mobile.en.svg"><img src="assets/sections/open-media-and-channels.en.svg" width="100%" alt="A glass prism. A scientific article goes in, and four coloured beams come out: an article, a post, an image and a video."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-media-and-channels-mobile.en.svg"><img src="assets/sections/open-media-and-channels.en.svg" width="100%" alt="A prism separates one research topic into formats for different audiences."></picture>
 
-*A glass prism. A scientific article goes in, and four coloured beams come out: an article, a post, an image and a video.*
+*A prism separates one research topic into formats for different audiences.*
 
 **Same research, different complexity, different audience.**
 

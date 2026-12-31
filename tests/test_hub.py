@@ -39,10 +39,34 @@ SVG = "{http://www.w3.org/2000/svg}"
 
 
 def read(rel):
-    return open(os.path.join(ROOT, rel), encoding="utf-8").read()
+    with open(os.path.join(ROOT, rel), encoding="utf-8") as f:
+        return f.read()
 
 
 class HubTest(unittest.TestCase):
+    def test_inner_illustrations_have_matching_captions_and_distinct_scenes(self):
+        import inner_art
+
+        scenes = set()
+        for pages in json.loads(read("docs/data/doors.json"))["doors"].values():
+            for page, item in pages.items():
+                key = item["scene"]
+                self.assertNotIn(key, scenes, page)
+                scenes.add(key)
+                base = page if "/" in page else "docs/" + page
+                for lang, suffix in (("ru", ".ru.md"), ("en", ".md")):
+                    body = read(base + suffix)
+                    self.assertIn(item[lang]["desc"], body, base + suffix)
+                    images = re.findall(r'assets/sections/(open-[^"]+?\.svg)"', body)
+                    self.assertEqual(len(images), 2, base + suffix)
+                    for name in images:
+                        root = ET.fromstring(read("docs/assets/sections/" + name))
+                        labels = [node.text for node in root.iter(SVG + "text")]
+                        for line in item[lang]["head"] + [item[lang]["sub"]]:
+                            self.assertIn(line, labels, name)
+        self.assertEqual(scenes, set(inner_art.DRAW))
+        self.assertEqual(len({inner_art.scene(key) for key in scenes}), len(scenes))
+
     def test_current_team_order(self):
         # Leadership profiles follow the order in whitepaper/README.ru.md.
         # Author credits on individual papers and the Q2 graph are historical records.

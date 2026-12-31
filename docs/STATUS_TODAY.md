@@ -21,9 +21,9 @@
 
 ## The stage words
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-status-today-mobile.en.svg"><img src="assets/sections/open-status-today.en.svg" width="100%" alt="A street of four houses: the first has its lights on, the second is ready but dark, the third is under a crane, the fourth is still a plot with a flag."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-status-today-mobile.en.svg"><img src="assets/sections/open-status-today.en.svg" width="100%" alt="Four structures distinguish a plan, work in progress, a completed build and a live service."></picture>
 
-*A street of four houses: the first has its lights on, the second is ready but dark, the third is under a crane, the fourth is still a plot with a flag.*
+*Four structures distinguish a plan, work in progress, a completed build and a live service.*
 
 "Running" means the mechanism works now; "built" that it is done in code and switched on by the owner's decision;
 "in development" that it is being made; "planned" that it is decided on but not being built yet. The figure lists parts of the system and gives no totals. "Long-term vision" is a direction without a date: not a product, not a forecast, not an offer.

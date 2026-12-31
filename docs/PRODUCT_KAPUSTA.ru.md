@@ -41,9 +41,9 @@
 
 ## Слои и их стадии
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-kapusta-mobile.ru.svg"><img src="assets/sections/open-product-kapusta.ru.svg" width="100%" alt="Первый росток уже поливают: это баланс в боте. Два кочана рядом обведены пунктиром: это будущие слои."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-kapusta-mobile.ru.svg"><img src="assets/sections/open-product-kapusta.ru.svg" width="100%" alt="Записи об активности участника связаны с балансом в боте школы. Денежного курса у единиц нет."></picture>
 
-*Первый росток уже поливают: это баланс в боте. Два кочана рядом обведены пунктиром: это будущие слои.*
+*Записи об активности участника связаны с балансом в боте школы. Денежного курса у единиц нет.*
 
 <sub>Слой · Что это значит · Стадия</sub>
 

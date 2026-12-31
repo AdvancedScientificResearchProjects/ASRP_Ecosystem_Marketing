@@ -18,7 +18,7 @@
   {
    "id": "team",
    "title": "Состав команды",
-   "why": "Состав команды на 30 декабря 2026 года. Соавторы статей по-прежнему названы у своих публикаций."
+   "why": "На странице отдельно представлены руководство на 30 декабря 2026 года и состав команды по редакции 2 декабря. Соавторы указаны у своих публикаций."
   },
   {
    "id": "status",
@@ -89,6 +89,16 @@
    "id": "team-profile",
    "title": "Порядок представления команды и научная работа Валерии Овсянниковой",
    "why": "Валерия Овсянникова открывает список руководителей, Денис Банченко завершает его. Роль Валерии в исследованиях плазмы и дрожжей уточнена по описаниям самих работ. Для аграрной серии указано соавторство сводного отчёта. Авторство методики и воспроизведение всех трёх протоколов — разные утверждения. Порядок авторов публикаций сохранён."
+  },
+  {
+   "id": "archive-model",
+   "title": "Карта денежных потоков и каталог публикаций",
+   "why": "Мы отделили планы II квартала от действующих условий, уточнили стадии работ, роли участников и авторство оценок."
+  },
+  {
+   "id": "market-path",
+   "title": "Навигация в анализе рынков",
+   "why": "Ссылка на раздел для партнёров заменила общий указатель в пути к обзору. Заголовки и маршруты можно сверить постранично."
   }
  ],
  "open": [
@@ -461,63 +471,7 @@
   },
   {
    "lang": "en",
-   "was": "**SAIE**",
-   "is": "Valeria Ovseannicova (Founder, CBE), Mykhailo Kapustin (co-founder, CTO) and Denis Banchenko (Founder, CEO)",
-   "page": "docs/TEAM",
-   "reason": "team"
-  },
-  {
-   "lang": "en",
-   "was": "Kyryl Zmiienko",
-   "is": "Valeria Ovseannicova (Founder, CBE), Mykhailo Kapustin (co-founder, CTO) and Denis Banchenko (Founder, CEO)",
-   "page": "docs/TEAM",
-   "reason": "team"
-  },
-  {
-   "lang": "en",
    "was": "Senior AI Engineer — research analysis, repositories, AI pipelines",
-   "is": "Valeria Ovseannicova (Founder, CBE), Mykhailo Kapustin (co-founder, CTO) and Denis Banchenko (Founder, CEO)",
-   "page": "docs/TEAM",
-   "reason": "team"
-  },
-  {
-   "lang": "en",
-   "was": "**LFED**",
-   "is": "Valeria Ovseannicova (Founder, CBE), Mykhailo Kapustin (co-founder, CTO) and Denis Banchenko (Founder, CEO)",
-   "page": "docs/TEAM",
-   "reason": "team"
-  },
-  {
-   "lang": "en",
-   "was": "Andrii Kryliuk",
-   "is": "Valeria Ovseannicova (Founder, CBE), Mykhailo Kapustin (co-founder, CTO) and Denis Banchenko (Founder, CEO)",
-   "page": "docs/TEAM",
-   "reason": "team"
-  },
-  {
-   "lang": "en",
-   "was": "Lead Front-End Developer",
-   "is": "Valeria Ovseannicova (Founder, CBE), Mykhailo Kapustin (co-founder, CTO) and Denis Banchenko (Founder, CEO)",
-   "page": "docs/TEAM",
-   "reason": "team"
-  },
-  {
-   "lang": "en",
-   "was": "**LBED**",
-   "is": "Valeria Ovseannicova (Founder, CBE), Mykhailo Kapustin (co-founder, CTO) and Denis Banchenko (Founder, CEO)",
-   "page": "docs/TEAM",
-   "reason": "team"
-  },
-  {
-   "lang": "en",
-   "was": "Aleksandr Gromyko",
-   "is": "Valeria Ovseannicova (Founder, CBE), Mykhailo Kapustin (co-founder, CTO) and Denis Banchenko (Founder, CEO)",
-   "page": "docs/TEAM",
-   "reason": "team"
-  },
-  {
-   "lang": "en",
-   "was": "Lead Backend Developer",
    "is": "Valeria Ovseannicova (Founder, CBE), Mykhailo Kapustin (co-founder, CTO) and Denis Banchenko (Founder, CEO)",
    "page": "docs/TEAM",
    "reason": "team"
@@ -958,27 +912,6 @@
   },
   {
    "lang": "ru",
-   "was": "**CSO**",
-   "is": "Валерия Овсянникова (основатель, CBE), Михаил Капустин (сооснователь, CTO) и Денис Банченко (основатель, CEO)",
-   "page": "docs/TEAM",
-   "reason": "team"
-  },
-  {
-   "lang": "ru",
-   "was": "**SAIE**",
-   "is": "Валерия Овсянникова (основатель, CBE), Михаил Капустин (сооснователь, CTO) и Денис Банченко (основатель, CEO)",
-   "page": "docs/TEAM",
-   "reason": "team"
-  },
-  {
-   "lang": "ru",
-   "was": "Кирилл Змиенко",
-   "is": "Валерия Овсянникова (основатель, CBE), Михаил Капустин (сооснователь, CTO) и Денис Банченко (основатель, CEO)",
-   "page": "docs/TEAM",
-   "reason": "team"
-  },
-  {
-   "lang": "ru",
    "was": "Старший AI-инженер — анализ исследований, репозитории, AI-пайплайны",
    "is": "Валерия Овсянникова (основатель, CBE), Михаил Капустин (сооснователь, CTO) и Денис Банченко (основатель, CEO)",
    "page": "docs/TEAM",
@@ -986,35 +919,7 @@
   },
   {
    "lang": "ru",
-   "was": "**LFED**",
-   "is": "Валерия Овсянникова (основатель, CBE), Михаил Капустин (сооснователь, CTO) и Денис Банченко (основатель, CEO)",
-   "page": "docs/TEAM",
-   "reason": "team"
-  },
-  {
-   "lang": "ru",
-   "was": "Андрей Крылюк",
-   "is": "Валерия Овсянникова (основатель, CBE), Михаил Капустин (сооснователь, CTO) и Денис Банченко (основатель, CEO)",
-   "page": "docs/TEAM",
-   "reason": "team"
-  },
-  {
-   "lang": "ru",
    "was": "Ведущий Front-End разработчик",
-   "is": "Валерия Овсянникова (основатель, CBE), Михаил Капустин (сооснователь, CTO) и Денис Банченко (основатель, CEO)",
-   "page": "docs/TEAM",
-   "reason": "team"
-  },
-  {
-   "lang": "ru",
-   "was": "**LBED**",
-   "is": "Валерия Овсянникова (основатель, CBE), Михаил Капустин (сооснователь, CTO) и Денис Банченко (основатель, CEO)",
-   "page": "docs/TEAM",
-   "reason": "team"
-  },
-  {
-   "lang": "ru",
-   "was": "Александр Громыко",
    "is": "Валерия Овсянникова (основатель, CBE), Михаил Капустин (сооснователь, CTO) и Денис Банченко (основатель, CEO)",
    "page": "docs/TEAM",
    "reason": "team"
@@ -2746,13 +2651,6 @@
   },
   {
    "lang": "en",
-   "was": "**CTO, Co-Founder**",
-   "page": "docs/TEAM",
-   "reason": "team-profile",
-   "is": "Mykhailo Kapustin, co-founder and CTO of ASRP"
-  },
-  {
-   "lang": "en",
    "was": "Founder, strategic direction",
    "page": "docs/TEAM",
    "reason": "team-profile",
@@ -2795,13 +2693,6 @@
   },
   {
    "lang": "ru",
-   "was": "**CTO, сооснователь**",
-   "page": "docs/TEAM",
-   "reason": "team-profile",
-   "is": "Михаил Капустин, сооснователь и технический директор ASRP"
-  },
-  {
-   "lang": "ru",
    "was": "Основатель, стратегия",
    "page": "docs/TEAM",
    "reason": "team-profile",
@@ -2834,6 +2725,804 @@
    "page": "docs/TEAM",
    "reason": "team-profile",
    "is": "Валерия Овсянникова (основатель, CBE), Михаил Капустин (сооснователь, CTO) и Денис Банченко (основатель, CEO)"
+  },
+  {
+   "lang": "en",
+   "was": "← ASRP Ecosystem · Documentation index · Market analysis hub · **Beyond market size**",
+   "page": "docs/market/BEYOND_MARKET_SIZE",
+   "reason": "market-path",
+   "is": "ASRP ecosystem → For partners and patrons → Market analysis hub → **Beyond market size**"
+  },
+  {
+   "lang": "ru",
+   "was": "← Экосистема ASRP · Указатель документации · Хаб анализа рынков · **За пределами размера рынка**",
+   "page": "docs/market/BEYOND_MARKET_SIZE",
+   "reason": "market-path",
+   "is": "Экосистема ASRP → Партнёрам и меценатам → Хаб анализа рынков → **За пределами размера рынка**"
+  },
+  {
+   "lang": "en",
+   "was": "← ASRP Ecosystem · Documentation index · Market analysis hub · **Claim checks and scenarios**",
+   "page": "docs/market/CLAIM_CHECKS_AND_SCENARIOS",
+   "reason": "market-path",
+   "is": "ASRP ecosystem → For partners and patrons → Market analysis hub → **Claim checks and scenarios**"
+  },
+  {
+   "lang": "ru",
+   "was": "← Экосистема ASRP · Указатель документации · Хаб анализа рынков · **Проверка утверждений и сценарии**",
+   "page": "docs/market/CLAIM_CHECKS_AND_SCENARIOS",
+   "reason": "market-path",
+   "is": "Экосистема ASRP → Партнёрам и меценатам → Хаб анализа рынков → **Проверка утверждений и сценарии**"
+  },
+  {
+   "lang": "en",
+   "was": "← ASRP Ecosystem · Documentation index · Market analysis hub · **Direction debates**",
+   "page": "docs/market/DIRECTION_DEBATES",
+   "reason": "market-path",
+   "is": "ASRP ecosystem → For partners and patrons → Market analysis hub → **Direction debates**"
+  },
+  {
+   "lang": "ru",
+   "was": "← Экосистема ASRP · Указатель документации · Хаб анализа рынков · **Дебаты по направлениям**",
+   "page": "docs/market/DIRECTION_DEBATES",
+   "reason": "market-path",
+   "is": "Экосистема ASRP → Партнёрам и меценатам → Хаб анализа рынков → **Дебаты по направлениям**"
+  },
+  {
+   "lang": "en",
+   "was": "← ASRP Ecosystem · Documentation index · Market analysis hub · **Ecosystem directions**",
+   "page": "docs/market/ECOSYSTEM_DIRECTIONS",
+   "reason": "market-path",
+   "is": "ASRP ecosystem → For partners and patrons → Market analysis hub → **Ecosystem directions**"
+  },
+  {
+   "lang": "ru",
+   "was": "← Экосистема ASRP · Указатель документации · Хаб анализа рынков · **Направления экосистемы**",
+   "page": "docs/market/ECOSYSTEM_DIRECTIONS",
+   "reason": "market-path",
+   "is": "Экосистема ASRP → Партнёрам и меценатам → Хаб анализа рынков → **Направления экосистемы**"
+  },
+  {
+   "lang": "en",
+   "was": "← ASRP Ecosystem · Documentation index · Market analysis hub · **Sixteen findings**",
+   "page": "docs/market/FINDINGS",
+   "reason": "market-path",
+   "is": "ASRP ecosystem → For partners and patrons → Market analysis hub → **Sixteen findings**"
+  },
+  {
+   "lang": "ru",
+   "was": "← Экосистема ASRP · Указатель документации · Хаб анализа рынков · **Шестнадцать выводов**",
+   "page": "docs/market/FINDINGS",
+   "reason": "market-path",
+   "is": "Экосистема ASRP → Партнёрам и меценатам → Хаб анализа рынков → **Шестнадцать выводов**"
+  },
+  {
+   "lang": "en",
+   "was": "← ASRP Ecosystem · Documentation index · Market analysis hub · **Methodology**",
+   "page": "docs/market/MARKET_METHODOLOGY",
+   "reason": "market-path",
+   "is": "ASRP ecosystem → For partners and patrons → Market analysis hub → **Methodology**"
+  },
+  {
+   "lang": "ru",
+   "was": "← Экосистема ASRP · Указатель документации · Хаб анализа рынков · **Методология**",
+   "page": "docs/market/MARKET_METHODOLOGY",
+   "reason": "market-path",
+   "is": "Экосистема ASRP → Партнёрам и меценатам → Хаб анализа рынков → **Методология**"
+  },
+  {
+   "lang": "en",
+   "was": "← ASRP Ecosystem · Documentation index · Market analysis hub · **Product segments**",
+   "page": "docs/market/PRODUCT_SEGMENTS",
+   "reason": "market-path",
+   "is": "ASRP ecosystem → For partners and patrons → Market analysis hub → **Product segments**"
+  },
+  {
+   "lang": "ru",
+   "was": "← Экосистема ASRP · Указатель документации · Хаб анализа рынков · **Сегменты продуктов**",
+   "page": "docs/market/PRODUCT_SEGMENTS",
+   "reason": "market-path",
+   "is": "Экосистема ASRP → Партнёрам и меценатам → Хаб анализа рынков → **Сегменты продуктов**"
+  },
+  {
+   "lang": "en",
+   "was": "← ASRP Ecosystem · Documentation index · Market analysis hub · **Folder map**",
+   "page": "docs/market/README",
+   "reason": "market-path",
+   "is": "ASRP ecosystem → For partners and patrons → Market analysis hub → **Folder map**"
+  },
+  {
+   "lang": "ru",
+   "was": "← Экосистема ASRP · Указатель документации · Хаб анализа рынков · **Карта папки**",
+   "page": "docs/market/README",
+   "reason": "market-path",
+   "is": "Экосистема ASRP → Партнёрам и меценатам → Хаб анализа рынков → **Карта папки**"
+  },
+  {
+   "lang": "en",
+   "was": "← ASRP Ecosystem · Documentation index · Market analysis hub · **Valuation reconciliation**",
+   "page": "docs/market/VALUATION_RECONCILIATION",
+   "reason": "market-path",
+   "is": "ASRP ecosystem → For partners and patrons → Market analysis hub → **Valuation reconciliation**"
+  },
+  {
+   "lang": "ru",
+   "was": "← Экосистема ASRP · Указатель документации · Хаб анализа рынков · **Оценка стоимости и реестры**",
+   "page": "docs/market/VALUATION_RECONCILIATION",
+   "reason": "market-path",
+   "is": "Экосистема ASRP → Партнёрам и меценатам → Хаб анализа рынков → **Оценка стоимости и реестры**"
+  },
+  {
+   "lang": "en",
+   "was": "← ASRP Ecosystem · Documentation index · Market analysis hub · **Target verticals**",
+   "page": "docs/market/VERTICALS",
+   "reason": "market-path",
+   "is": "ASRP ecosystem → For partners and patrons → Market analysis hub → **Target verticals**"
+  },
+  {
+   "lang": "ru",
+   "was": "← Экосистема ASRP · Указатель документации · Хаб анализа рынков · **Целевые вертикали**",
+   "page": "docs/market/VERTICALS",
+   "reason": "market-path",
+   "is": "Экосистема ASRP → Партнёрам и меценатам → Хаб анализа рынков → **Целевые вертикали**"
+  },
+  {
+   "lang": "en",
+   "was": "← ASRP Ecosystem · Documentation index · Market analysis hub · **Data registers**",
+   "page": "docs/market/data/README",
+   "reason": "market-path",
+   "is": "ASRP ecosystem → For partners and patrons → Market analysis hub → **Data registers**"
+  },
+  {
+   "lang": "ru",
+   "was": "← Экосистема ASRP · Указатель документации · Хаб анализа рынков · **Реестры данных**",
+   "page": "docs/market/data/README",
+   "reason": "market-path",
+   "is": "Экосистема ASRP → Партнёрам и меценатам → Хаб анализа рынков → **Реестры данных**"
+  },
+  {
+   "lang": "en",
+   "was": "← ASRP Ecosystem · Documentation index · Market analysis hub · Folder map · **Market pages**",
+   "page": "docs/market/markets/README",
+   "reason": "market-path",
+   "is": "ASRP ecosystem → For partners and patrons → Market analysis hub → Folder map → **Market pages**"
+  },
+  {
+   "lang": "ru",
+   "was": "← Экосистема ASRP · Указатель документации · Хаб анализа рынков · Карта папки · **Страницы рынков**",
+   "page": "docs/market/markets/README",
+   "reason": "market-path",
+   "is": "Экосистема ASRP → Партнёрам и меценатам → Хаб анализа рынков → Карта папки → **Страницы рынков**"
+  },
+  {
+   "lang": "en",
+   "was": "← ASRP Ecosystem · Documentation index · Market analysis hub · Target verticals · **Agri-holdings: seeds, crop protection, biostimulants**",
+   "page": "docs/market/markets/agri_inputs",
+   "reason": "market-path",
+   "is": "ASRP ecosystem → For partners and patrons → Market analysis hub → Target verticals → **Agri-holdings: seeds, crop protection, biostimulants**"
+  },
+  {
+   "lang": "ru",
+   "was": "← Экосистема ASRP · Указатель документации · Хаб анализа рынков · Целевые вертикали · **Агрохолдинги: семена, защита растений, биостимуляторы**",
+   "page": "docs/market/markets/agri_inputs",
+   "reason": "market-path",
+   "is": "Экосистема ASRP → Партнёрам и меценатам → Хаб анализа рынков → Целевые вертикали → **Агрохолдинги: семена, защита растений, биостимуляторы**"
+  },
+  {
+   "lang": "en",
+   "was": "← ASRP Ecosystem · Documentation index · Market analysis hub · Ecosystem directions · **Artificial intelligence**",
+   "page": "docs/market/markets/ai",
+   "reason": "market-path",
+   "is": "ASRP ecosystem → For partners and patrons → Market analysis hub → Ecosystem directions → **Artificial intelligence**"
+  },
+  {
+   "lang": "ru",
+   "was": "← Экосистема ASRP · Указатель документации · Хаб анализа рынков · Направления экосистемы · **Искусственный интеллект**",
+   "page": "docs/market/markets/ai",
+   "reason": "market-path",
+   "is": "Экосистема ASRP → Партнёрам и меценатам → Хаб анализа рынков → Направления экосистемы → **Искусственный интеллект**"
+  },
+  {
+   "lang": "en",
+   "was": "← ASRP Ecosystem · Documentation index · Market analysis hub · Ecosystem directions · **Aquaculture and caviar**",
+   "page": "docs/market/markets/aquaculture_caviar",
+   "reason": "market-path",
+   "is": "ASRP ecosystem → For partners and patrons → Market analysis hub → Ecosystem directions → **Aquaculture and caviar**"
+  },
+  {
+   "lang": "ru",
+   "was": "← Экосистема ASRP · Указатель документации · Хаб анализа рынков · Направления экосистемы · **Аквакультура и икра**",
+   "page": "docs/market/markets/aquaculture_caviar",
+   "reason": "market-path",
+   "is": "Экосистема ASRP → Партнёрам и меценатам → Хаб анализа рынков → Направления экосистемы → **Аквакультура и икра**"
+  },
+  {
+   "lang": "en",
+   "was": "← ASRP Ecosystem · Documentation index · Market analysis hub · Ecosystem directions · **Art market**",
+   "page": "docs/market/markets/art_market",
+   "reason": "market-path",
+   "is": "ASRP ecosystem → For partners and patrons → Market analysis hub → Ecosystem directions → **Art market**"
+  },
+  {
+   "lang": "ru",
+   "was": "← Экосистема ASRP · Указатель документации · Хаб анализа рынков · Направления экосистемы · **Арт-рынок**",
+   "page": "docs/market/markets/art_market",
+   "reason": "market-path",
+   "is": "Экосистема ASRP → Партнёрам и меценатам → Хаб анализа рынков → Направления экосистемы → **Арт-рынок**"
+  },
+  {
+   "lang": "en",
+   "was": "← ASRP Ecosystem · Documentation index · Market analysis hub · Ecosystem directions · **Bio-based materials and fashion**",
+   "page": "docs/market/markets/biomaterials_fashion",
+   "reason": "market-path",
+   "is": "ASRP ecosystem → For partners and patrons → Market analysis hub → Ecosystem directions → **Bio-based materials and fashion**"
+  },
+  {
+   "lang": "ru",
+   "was": "← Экосистема ASRP · Указатель документации · Хаб анализа рынков · Направления экосистемы · **Биоматериалы и мода**",
+   "page": "docs/market/markets/biomaterials_fashion",
+   "reason": "market-path",
+   "is": "Экосистема ASRP → Партнёрам и меценатам → Хаб анализа рынков → Направления экосистемы → **Биоматериалы и мода**"
+  },
+  {
+   "lang": "en",
+   "was": "← ASRP Ecosystem · Documentation index · Market analysis hub · Ecosystem directions · **Blood plasma products and haemostasis**",
+   "page": "docs/market/markets/blood_plasma_biomed",
+   "reason": "market-path",
+   "is": "ASRP ecosystem → For partners and patrons → Market analysis hub → Ecosystem directions → **Blood plasma products and haemostasis**"
+  },
+  {
+   "lang": "ru",
+   "was": "← Экосистема ASRP · Указатель документации · Хаб анализа рынков · Направления экосистемы · **Препараты плазмы крови и гемостаз**",
+   "page": "docs/market/markets/blood_plasma_biomed",
+   "reason": "market-path",
+   "is": "Экосистема ASRP → Партнёрам и меценатам → Хаб анализа рынков → Направления экосистемы → **Препараты плазмы крови и гемостаз**"
+  },
+  {
+   "lang": "en",
+   "was": "← ASRP Ecosystem · Documentation index · Market analysis hub · Ecosystem directions · **Wellness wearables and crystals**",
+   "page": "docs/market/markets/cognitive_wearables_crystals",
+   "reason": "market-path",
+   "is": "ASRP ecosystem → For partners and patrons → Market analysis hub → Ecosystem directions → **Wellness wearables and crystals**"
+  },
+  {
+   "lang": "ru",
+   "was": "← Экосистема ASRP · Указатель документации · Хаб анализа рынков · Направления экосистемы · **Велнес-носимые устройства и кристаллы**",
+   "page": "docs/market/markets/cognitive_wearables_crystals",
+   "reason": "market-path",
+   "is": "Экосистема ASRP → Партнёрам и меценатам → Хаб анализа рынков → Направления экосистемы → **Велнес-носимые устройства и кристаллы**"
+  },
+  {
+   "lang": "en",
+   "was": "← ASRP Ecosystem · Documentation index · Market analysis hub · Target verticals · **Cultured meat and cell-based nutrition**",
+   "page": "docs/market/markets/cultured_meat",
+   "reason": "market-path",
+   "is": "ASRP ecosystem → For partners and patrons → Market analysis hub → Target verticals → **Cultured meat and cell-based nutrition**"
+  },
+  {
+   "lang": "ru",
+   "was": "← Экосистема ASRP · Указатель документации · Хаб анализа рынков · Целевые вертикали · **Культивируемое мясо и клеточное питание**",
+   "page": "docs/market/markets/cultured_meat",
+   "reason": "market-path",
+   "is": "Экосистема ASRP → Партнёрам и меценатам → Хаб анализа рынков → Целевые вертикали → **Культивируемое мясо и клеточное питание**"
+  },
+  {
+   "lang": "en",
+   "was": "← ASRP Ecosystem · Documentation index · Market analysis hub · Target verticals · **Defense R&D funding**",
+   "page": "docs/market/markets/defense_rd",
+   "reason": "market-path",
+   "is": "ASRP ecosystem → For partners and patrons → Market analysis hub → Target verticals → **Defense R&D funding**"
+  },
+  {
+   "lang": "ru",
+   "was": "← Экосистема ASRP · Указатель документации · Хаб анализа рынков · Целевые вертикали · **Оборонные НИОКР**",
+   "page": "docs/market/markets/defense_rd",
+   "reason": "market-path",
+   "is": "Экосистема ASRP → Партнёрам и меценатам → Хаб анализа рынков → Целевые вертикали → **Оборонные НИОКР**"
+  },
+  {
+   "lang": "en",
+   "was": "← ASRP Ecosystem · Documentation index · Market analysis hub · Target verticals · **Dietary supplements and nutrition ingredients**",
+   "page": "docs/market/markets/dietary_supplements",
+   "reason": "market-path",
+   "is": "ASRP ecosystem → For partners and patrons → Market analysis hub → Target verticals → **Dietary supplements and nutrition ingredients**"
+  },
+  {
+   "lang": "ru",
+   "was": "← Экосистема ASRP · Указатель документации · Хаб анализа рынков · Целевые вертикали · **БАД и нутриентные ингредиенты**",
+   "page": "docs/market/markets/dietary_supplements",
+   "reason": "market-path",
+   "is": "Экосистема ASRP → Партнёрам и меценатам → Хаб анализа рынков → Целевые вертикали → **БАД и нутриентные ингредиенты**"
+  },
+  {
+   "lang": "en",
+   "was": "← ASRP Ecosystem · Documentation index · Market analysis hub · Ecosystem directions · **Digital media and advertising**",
+   "page": "docs/market/markets/digital_media_ads",
+   "reason": "market-path",
+   "is": "ASRP ecosystem → For partners and patrons → Market analysis hub → Ecosystem directions → **Digital media and advertising**"
+  },
+  {
+   "lang": "ru",
+   "was": "← Экосистема ASRP · Указатель документации · Хаб анализа рынков · Направления экосистемы · **Цифровые медиа и реклама**",
+   "page": "docs/market/markets/digital_media_ads",
+   "reason": "market-path",
+   "is": "Экосистема ASRP → Партнёрам и меценатам → Хаб анализа рынков → Направления экосистемы → **Цифровые медиа и реклама**"
+  },
+  {
+   "lang": "en",
+   "was": "← ASRP Ecosystem · Documentation index · Market analysis hub · Ecosystem directions · **E-commerce and crowdfunding**",
+   "page": "docs/market/markets/ecommerce_crowdfunding",
+   "reason": "market-path",
+   "is": "ASRP ecosystem → For partners and patrons → Market analysis hub → Ecosystem directions → **E-commerce and crowdfunding**"
+  },
+  {
+   "lang": "ru",
+   "was": "← Экосистема ASRP · Указатель документации · Хаб анализа рынков · Направления экосистемы · **Электронная коммерция и краудфандинг**",
+   "page": "docs/market/markets/ecommerce_crowdfunding",
+   "reason": "market-path",
+   "is": "Экосистема ASRP → Партнёрам и меценатам → Хаб анализа рынков → Направления экосистемы → **Электронная коммерция и краудфандинг**"
+  },
+  {
+   "lang": "en",
+   "was": "← ASRP Ecosystem · Documentation index · Market analysis hub · Ecosystem directions · **Online education**",
+   "page": "docs/market/markets/education_online",
+   "reason": "market-path",
+   "is": "ASRP ecosystem → For partners and patrons → Market analysis hub → Ecosystem directions → **Online education**"
+  },
+  {
+   "lang": "ru",
+   "was": "← Экосистема ASRP · Указатель документации · Хаб анализа рынков · Направления экосистемы · **Онлайн-образование**",
+   "page": "docs/market/markets/education_online",
+   "reason": "market-path",
+   "is": "Экосистема ASRP → Партнёрам и меценатам → Хаб анализа рынков → Направления экосистемы → **Онлайн-образование**"
+  },
+  {
+   "lang": "en",
+   "was": "← ASRP Ecosystem · Documentation index · Market analysis hub · Ecosystem directions · **Yeast and industrial fermentation**",
+   "page": "docs/market/markets/fermentation_yeast",
+   "reason": "market-path",
+   "is": "ASRP ecosystem → For partners and patrons → Market analysis hub → Ecosystem directions → **Yeast and industrial fermentation**"
+  },
+  {
+   "lang": "ru",
+   "was": "← Экосистема ASRP · Указатель документации · Хаб анализа рынков · Направления экосистемы · **Дрожжи и промышленная ферментация**",
+   "page": "docs/market/markets/fermentation_yeast",
+   "reason": "market-path",
+   "is": "Экосистема ASRP → Партнёрам и меценатам → Хаб анализа рынков → Направления экосистемы → **Дрожжи и промышленная ферментация**"
+  },
+  {
+   "lang": "en",
+   "was": "← ASRP Ecosystem · Documentation index · Market analysis hub · Ecosystem directions · **Forecasting and prediction markets**",
+   "page": "docs/market/markets/forecasting_prediction",
+   "reason": "market-path",
+   "is": "ASRP ecosystem → For partners and patrons → Market analysis hub → Ecosystem directions → **Forecasting and prediction markets**"
+  },
+  {
+   "lang": "ru",
+   "was": "← Экосистема ASRP · Указатель документации · Хаб анализа рынков · Направления экосистемы · **Прогнозирование и рынки предсказаний**",
+   "page": "docs/market/markets/forecasting_prediction",
+   "reason": "market-path",
+   "is": "Экосистема ASRP → Партнёрам и меценатам → Хаб анализа рынков → Направления экосистемы → **Прогнозирование и рынки предсказаний**"
+  },
+  {
+   "lang": "en",
+   "was": "← ASRP Ecosystem · Documentation index · Market analysis hub · Target verticals · **Gut-health functional beverages**",
+   "page": "docs/market/markets/gut_health_beverages",
+   "reason": "market-path",
+   "is": "ASRP ecosystem → For partners and patrons → Market analysis hub → Target verticals → **Gut-health functional beverages**"
+  },
+  {
+   "lang": "ru",
+   "was": "← Экосистема ASRP · Указатель документации · Хаб анализа рынков · Целевые вертикали · **Функциональные напитки для ЖКТ**",
+   "page": "docs/market/markets/gut_health_beverages",
+   "reason": "market-path",
+   "is": "Экосистема ASRP → Партнёрам и меценатам → Хаб анализа рынков → Целевые вертикали → **Функциональные напитки для ЖКТ**"
+  },
+  {
+   "lang": "en",
+   "was": "← ASRP Ecosystem · Documentation index · Market analysis hub · Target verticals · **Bioreactors: spirulina, chlorella, microalgae**",
+   "page": "docs/market/markets/microalgae",
+   "reason": "market-path",
+   "is": "ASRP ecosystem → For partners and patrons → Market analysis hub → Target verticals → **Bioreactors: spirulina, chlorella, microalgae**"
+  },
+  {
+   "lang": "ru",
+   "was": "← Экосистема ASRP · Указатель документации · Хаб анализа рынков · Целевые вертикали · **Биореакторы: спирулина, хлорелла, микроводоросли**",
+   "page": "docs/market/markets/microalgae",
+   "reason": "market-path",
+   "is": "Экосистема ASRP → Партнёрам и меценатам → Хаб анализа рынков → Целевые вертикали → **Биореакторы: спирулина, хлорелла, микроводоросли**"
+  },
+  {
+   "lang": "en",
+   "was": "← ASRP Ecosystem · Documentation index · Market analysis hub · Target verticals · **Mushrooms and mycoprotein**",
+   "page": "docs/market/markets/mushrooms_mycoprotein",
+   "reason": "market-path",
+   "is": "ASRP ecosystem → For partners and patrons → Market analysis hub → Target verticals → **Mushrooms and mycoprotein**"
+  },
+  {
+   "lang": "ru",
+   "was": "← Экосистема ASRP · Указатель документации · Хаб анализа рынков · Целевые вертикали · **Грибы и микопротеин**",
+   "page": "docs/market/markets/mushrooms_mycoprotein",
+   "reason": "market-path",
+   "is": "Экосистема ASRP → Партнёрам и меценатам → Хаб анализа рынков → Целевые вертикали → **Грибы и микопротеин**"
+  },
+  {
+   "lang": "en",
+   "was": "← ASRP Ecosystem · Documentation index · Market analysis hub · Target verticals · **Neurotechnology, BCI and biohybrid compute**",
+   "page": "docs/market/markets/neurotech_bci",
+   "reason": "market-path",
+   "is": "ASRP ecosystem → For partners and patrons → Market analysis hub → Target verticals → **Neurotechnology, BCI and biohybrid compute**"
+  },
+  {
+   "lang": "ru",
+   "was": "← Экосистема ASRP · Указатель документации · Хаб анализа рынков · Целевые вертикали · **Нейротехнологии, нейроинтерфейсы и биогибридные вычисления**",
+   "page": "docs/market/markets/neurotech_bci",
+   "reason": "market-path",
+   "is": "Экосистема ASRP → Партнёрам и меценатам → Хаб анализа рынков → Целевые вертикали → **Нейротехнологии, нейроинтерфейсы и биогибридные вычисления**"
+  },
+  {
+   "lang": "en",
+   "was": "← ASRP Ecosystem · Documentation index · Market analysis hub · Target verticals · **Personalised nutrition**",
+   "page": "docs/market/markets/personalized_nutrition",
+   "reason": "market-path",
+   "is": "ASRP ecosystem → For partners and patrons → Market analysis hub → Target verticals → **Personalised nutrition**"
+  },
+  {
+   "lang": "ru",
+   "was": "← Экосистема ASRP · Указатель документации · Хаб анализа рынков · Целевые вертикали · **Персонализированное питание**",
+   "page": "docs/market/markets/personalized_nutrition",
+   "reason": "market-path",
+   "is": "Экосистема ASRP → Партнёрам и меценатам → Хаб анализа рынков → Целевые вертикали → **Персонализированное питание**"
+  },
+  {
+   "lang": "en",
+   "was": "← ASRP Ecosystem · Documentation index · Market analysis hub · Target verticals · **Pharma and bioprocess**",
+   "page": "docs/market/markets/pharma",
+   "reason": "market-path",
+   "is": "ASRP ecosystem → For partners and patrons → Market analysis hub → Target verticals → **Pharma and bioprocess**"
+  },
+  {
+   "lang": "ru",
+   "was": "← Экосистема ASRP · Указатель документации · Хаб анализа рынков · Целевые вертикали · **Фарма и биопроизводство**",
+   "page": "docs/market/markets/pharma",
+   "reason": "market-path",
+   "is": "Экосистема ASRP → Партнёрам и меценатам → Хаб анализа рынков → Целевые вертикали → **Фарма и биопроизводство**"
+  },
+  {
+   "lang": "en",
+   "was": "← ASRP Ecosystem · Documentation index · Market analysis hub · Ecosystem directions · **Premium chocolate and cocoa**",
+   "page": "docs/market/markets/premium_chocolate",
+   "reason": "market-path",
+   "is": "ASRP ecosystem → For partners and patrons → Market analysis hub → Ecosystem directions → **Premium chocolate and cocoa**"
+  },
+  {
+   "lang": "ru",
+   "was": "← Экосистема ASRP · Указатель документации · Хаб анализа рынков · Направления экосистемы · **Премиальный шоколад и какао**",
+   "page": "docs/market/markets/premium_chocolate",
+   "reason": "market-path",
+   "is": "Экосистема ASRP → Партнёрам и меценатам → Хаб анализа рынков → Направления экосистемы → **Премиальный шоколад и какао**"
+  },
+  {
+   "lang": "en",
+   "was": "← ASRP Ecosystem · Documentation index · Market analysis hub · Target verticals · **Probiotics**",
+   "page": "docs/market/markets/probiotics",
+   "reason": "market-path",
+   "is": "ASRP ecosystem → For partners and patrons → Market analysis hub → Target verticals → **Probiotics**"
+  },
+  {
+   "lang": "ru",
+   "was": "← Экосистема ASRP · Указатель документации · Хаб анализа рынков · Целевые вертикали · **Пробиотики**",
+   "page": "docs/market/markets/probiotics",
+   "reason": "market-path",
+   "is": "Экосистема ASRP → Партнёрам и меценатам → Хаб анализа рынков → Целевые вертикали → **Пробиотики**"
+  },
+  {
+   "lang": "en",
+   "was": "← ASRP Ecosystem · Documentation index · Market analysis hub · Ecosystem directions · **Scholarly publishing**",
+   "page": "docs/market/markets/scholarly_publishing",
+   "reason": "market-path",
+   "is": "ASRP ecosystem → For partners and patrons → Market analysis hub → Ecosystem directions → **Scholarly publishing**"
+  },
+  {
+   "lang": "ru",
+   "was": "← Экосистема ASRP · Указатель документации · Хаб анализа рынков · Направления экосистемы · **Научное издательство**",
+   "page": "docs/market/markets/scholarly_publishing",
+   "reason": "market-path",
+   "is": "Экосистема ASRP → Партнёрам и меценатам → Хаб анализа рынков → Направления экосистемы → **Научное издательство**"
+  },
+  {
+   "lang": "en",
+   "was": "← ASRP Ecosystem · Documentation index · Market analysis hub · Ecosystem directions · **Sleep economy and lucid dreaming**",
+   "page": "docs/market/markets/sleep_dream_economy",
+   "reason": "market-path",
+   "is": "ASRP ecosystem → For partners and patrons → Market analysis hub → Ecosystem directions → **Sleep economy and lucid dreaming**"
+  },
+  {
+   "lang": "ru",
+   "was": "← Экосистема ASRP · Указатель документации · Хаб анализа рынков · Направления экосистемы · **Экономика сна и осознанные сновидения**",
+   "page": "docs/market/markets/sleep_dream_economy",
+   "reason": "market-path",
+   "is": "Экосистема ASRP → Партнёрам и меценатам → Хаб анализа рынков → Направления экосистемы → **Экономика сна и осознанные сновидения**"
+  },
+  {
+   "lang": "en",
+   "was": "← ASRP Ecosystem · Documentation index · Market analysis hub · Target verticals · **Sports nutrition**",
+   "page": "docs/market/markets/sports_nutrition",
+   "reason": "market-path",
+   "is": "ASRP ecosystem → For partners and patrons → Market analysis hub → Target verticals → **Sports nutrition**"
+  },
+  {
+   "lang": "ru",
+   "was": "← Экосистема ASRP · Указатель документации · Хаб анализа рынков · Целевые вертикали · **Спортивное питание**",
+   "page": "docs/market/markets/sports_nutrition",
+   "reason": "market-path",
+   "is": "Экосистема ASRP → Партнёрам и меценатам → Хаб анализа рынков → Целевые вертикали → **Спортивное питание**"
+  },
+  {
+   "lang": "en",
+   "was": "← ASRP Ecosystem · Documentation index · Market analysis hub · Ecosystem directions · **NFTs, tokenised assets and token issuance**",
+   "page": "docs/market/markets/tokens_nft_crypto",
+   "reason": "market-path",
+   "is": "ASRP ecosystem → For partners and patrons → Market analysis hub → Ecosystem directions → **NFTs, tokenised assets and token issuance**"
+  },
+  {
+   "lang": "ru",
+   "was": "← Экосистема ASRP · Указатель документации · Хаб анализа рынков · Направления экосистемы · **NFT, токенизированные активы и выпуск токенов**",
+   "page": "docs/market/markets/tokens_nft_crypto",
+   "reason": "market-path",
+   "is": "Экосистема ASRP → Партнёрам и меценатам → Хаб анализа рынков → Направления экосистемы → **NFT, токенизированные активы и выпуск токенов**"
+  },
+  {
+   "lang": "en",
+   "was": "← ASRP Ecosystem · Documentation index · Market analysis hub · Target verticals · **Vertical farming**",
+   "page": "docs/market/markets/vertical_farming",
+   "reason": "market-path",
+   "is": "ASRP ecosystem → For partners and patrons → Market analysis hub → Target verticals → **Vertical farming**"
+  },
+  {
+   "lang": "ru",
+   "was": "← Экосистема ASRP · Указатель документации · Хаб анализа рынков · Целевые вертикали · **Вертикальные фермы**",
+   "page": "docs/market/markets/vertical_farming",
+   "reason": "market-path",
+   "is": "Экосистема ASRP → Партнёрам и меценатам → Хаб анализа рынков → Целевые вертикали → **Вертикальные фермы**"
+  },
+  {
+   "lang": "en",
+   "was": "← ASRP Ecosystem · Documentation index · Market analysis hub · Ecosystem directions · **Wellness economy, workplace wellness, neurofeedback**",
+   "page": "docs/market/markets/wellness_corporate",
+   "reason": "market-path",
+   "is": "ASRP ecosystem → For partners and patrons → Market analysis hub → Ecosystem directions → **Wellness economy, workplace wellness, neurofeedback**"
+  },
+  {
+   "lang": "ru",
+   "was": "← Экосистема ASRP · Указатель документации · Хаб анализа рынков · Направления экосистемы · **Экономика велнеса, корпоративный велнес, нейрообратная связь**",
+   "page": "docs/market/markets/wellness_corporate",
+   "reason": "market-path",
+   "is": "Экосистема ASRP → Партнёрам и меценатам → Хаб анализа рынков → Направления экосистемы → **Экономика велнеса, корпоративный велнес, нейрообратная связь**"
+  },
+  {
+   "lang": "en",
+   "was": "← ASRP Ecosystem · Documentation index · Market analysis hub · Target verticals · **Wound care (military and civilian)**",
+   "page": "docs/market/markets/wound_care",
+   "reason": "market-path",
+   "is": "ASRP ecosystem → For partners and patrons → Market analysis hub → Target verticals → **Wound care (military and civilian)**"
+  },
+  {
+   "lang": "ru",
+   "was": "← Экосистема ASRP · Указатель документации · Хаб анализа рынков · Целевые вертикали · **Заживление ран (военное и гражданское)**",
+   "page": "docs/market/markets/wound_care",
+   "reason": "market-path",
+   "is": "Экосистема ASRP → Партнёрам и меценатам → Хаб анализа рынков → Целевые вертикали → **Заживление ран (военное и гражданское)**"
+  },
+  {
+   "lang": "en",
+   "was": "Kickstarter-class campaign on Inspira-X; donate link live at `asrp.tech/ru/donate/asrp`",
+   "page": "graph/MONEY_FLOW",
+   "reason": "archive-model",
+   "is": "The campaign plan dates both DAAT and Inspira-X."
+  },
+  {
+   "lang": "en",
+   "was": "Talks, no agreement: Cortical Labs (blood plasma) Q2 2026, owner-reported; long-tail to neurointerface vendors, premium fashion brands, agri-holdings",
+   "page": "graph/MONEY_FLOW",
+   "reason": "archive-model",
+   "is": "Talks were last reported in Q2. No agreement."
+  },
+  {
+   "lang": "en",
+   "was": "- 🎨 **ASRP.art** — artists → galleries → collectors → auction houses pay for SPR scoring; bottom-up to top-tier auction houses (Phase-4 targets, names withheld pre-contact) · 🟡 active-dev",
+   "page": "graph/MONEY_FLOW",
+   "reason": "archive-model",
+   "is": "Paid SPR scoring remains a Q2 proposal. The model separately allocates a 20% commission on sales. No sales are documented."
+  },
+  {
+   "lang": "en",
+   "was": "- 📰 **ASRP.media** — advertisers + Amazon affiliates pay via CPM/CPC banners + deep-links; one neurointerface affiliate sale (owner-reported) · ✅ active (stated)",
+   "page": "graph/MONEY_FLOW",
+   "reason": "archive-model",
+   "is": "One owner-reported affiliate sale. No record of payments by advertisers."
+  },
+  {
+   "lang": "en",
+   "was": "- 🎓 **Arcanum12th** — B2C learners pay $9–499 courses + $5–50/mo subs + $29–99 certs;",
+   "page": "graph/MONEY_FLOW",
+   "reason": "archive-model",
+   "is": "Current prices for 14 in-house courses. Q2 prices retained as plans."
+  },
+  {
+   "lang": "en",
+   "was": "30–70% rev-share with authors · 🟡 active-dev",
+   "page": "graph/MONEY_FLOW",
+   "reason": "archive-model",
+   "is": "The Q2 plan specified 30–70%. The new model allocates 80% to external authors once sales open."
+  },
+  {
+   "lang": "en",
+   "was": "- 💎 **DAAT Crystals** — premium B2C + B2B corporate-wellness pay for crystal+Inspira-X+neurointerface+ASRP.drift stack via asrp.tech / ASRPshop / Arcanum12th community · 🟡 orders/prepayments, shipment pending (owner-reported, not verified)",
+   "page": "graph/MONEY_FLOW",
+   "reason": "archive-model",
+   "is": "Orders, no shipment. The proposed study is identified as such."
+  },
+  {
+   "lang": "en",
+   "was": "- 🧘 **Global Mental System / Banchenko-Market** — end-users + content platforms + GMS-program enterprises pay tx fees on Kapusta.money + exchange commissions + Arcanum12th cert fees + premium subs · 🟡 active-dev",
+   "page": "graph/MONEY_FLOW",
+   "reason": "archive-model",
+   "is": "Kapusta transaction fees remain a long-term proposal."
+  },
+  {
+   "lang": "en",
+   "was": "- 🔁 **ASRP.exchange / ASRP Market** — bettors + Mental-Object holders + governments pay forecast/stake fees + listing/cert + B2G subscriptions; settled in Kapusta.money · 🟡 active-dev",
+   "page": "graph/MONEY_FLOW",
+   "reason": "archive-model",
+   "is": "Settlement in Kapusta is a long-term proposal."
+  },
+  {
+   "lang": "en",
+   "was": "Tx fees on Kapusta + exchange commissions + cert fees",
+   "page": "graph/MONEY_FLOW",
+   "reason": "archive-model",
+   "is": "The status of settlement and transaction fees is qualified."
+  },
+  {
+   "lang": "en",
+   "was": "Inspira-X Kickstarter campaign launch",
+   "page": "graph/MONEY_FLOW",
+   "reason": "archive-model",
+   "is": "The dates refer to planned launches."
+  },
+  {
+   "lang": "ru",
+   "was": "Кампания Kickstarter-уровня под Inspira-X; донат-линк уже работает на `asrp.tech/ru/donate/asrp`",
+   "page": "graph/MONEY_FLOW",
+   "reason": "archive-model",
+   "is": "В плане запусков указаны DAAT и Inspira-X с датами."
+  },
+  {
+   "lang": "ru",
+   "was": "Переговоры, соглашения нет: Cortical Labs (плазма крови) Q2 2026, со слов владельца; long-tail — производители нейроинтерфейсов, премиум-fashion-бренды, агрохолдинги",
+   "page": "graph/MONEY_FLOW",
+   "reason": "archive-model",
+   "is": "Последние сведения о переговорах относятся ко II кварталу. Соглашения нет."
+  },
+  {
+   "lang": "ru",
+   "was": "- 🎨 **ASRP.art** — художники → галереи → коллекционеры → аукционные дома платят за SPR-оценку; bottom-up к аукционным домам высшего эшелона (Phase-4, имена не раскрываются до контакта) · 🟡 active-dev",
+   "page": "graph/MONEY_FLOW",
+   "reason": "archive-model",
+   "is": "Платная SPR-оценка сохранена как план II квартала. Отдельно описана комиссия платформы 20% за продажу работы. Продажи не подтверждены."
+  },
+  {
+   "lang": "ru",
+   "was": "- 📰 **ASRP.media** — рекламодатели + Amazon-партнёрки платят через CPM/CPC-баннеры и deep-link; одна партнёрская продажа нейроинтерфейса (со слов владельца) · ✅ активно (заявлено)",
+   "page": "graph/MONEY_FLOW",
+   "reason": "archive-model",
+   "is": "О партнёрской продаже сообщил владелец. Сведений об оплате рекламы нет."
+  },
+  {
+   "lang": "ru",
+   "was": "- 🎓 **Arcanum12th** — B2C-ученики платят $9–499 за курсы + $5–50/мес подписки + $29–99 сертификаты;",
+   "page": "graph/MONEY_FLOW",
+   "reason": "archive-model",
+   "is": "Указаны нынешние цены 14 собственных курсов. Цены II квартала сохранены как план."
+  },
+  {
+   "lang": "ru",
+   "was": "30–70% rev-share с авторами · 🟡 active-dev",
+   "page": "graph/MONEY_FLOW",
+   "reason": "archive-model",
+   "is": "30–70% в плане II квартала. В новой модели внешнему автору полагается 80% после открытия продаж."
+  },
+  {
+   "lang": "ru",
+   "was": "- 💎 **DAAT Crystals** — премиум B2C + корпоративный wellness платят за стек кристалл+Inspira-X+нейроинтерфейс+ASRP.drift через asrp.tech / ASRPshop / сообщество Arcanum12th · 🟡 заказы/предоплаты, отгрузка не произведена (со слов владельца, не проверено)",
+   "page": "graph/MONEY_FLOW",
+   "reason": "archive-model",
+   "is": "Указаны заказы без отгрузки и план исследования."
+  },
+  {
+   "lang": "ru",
+   "was": "- 🧘 **Global Mental System / Banchenko-Market** — конечные пользователи + контент-платформы + корпорации с GMS-программами платят комиссии транзакций Kapusta.money + комиссии биржи + сертификации Arcanum12th + премиум-подписки · 🟡 active-dev",
+   "page": "graph/MONEY_FLOW",
+   "reason": "archive-model",
+   "is": "Комиссии «Капусты» описаны как долгосрочный замысел."
+  },
+  {
+   "lang": "ru",
+   "was": "- 🔁 **ASRP.exchange / ASRP Market** — ставочники + держатели Ментальных Объектов + государства платят за прогнозы/ставки + листинг/сертификацию + B2G-подписки; расчёты в Kapusta.money · 🟡 active-dev",
+   "page": "graph/MONEY_FLOW",
+   "reason": "archive-model",
+   "is": "Расчёты через «Капусту» в планах."
+  },
+  {
+   "lang": "ru",
+   "was": "Tx-комиссии Kapusta + комиссии биржи + сертификации",
+   "page": "graph/MONEY_FLOW",
+   "reason": "archive-model",
+   "is": "Статус расчётов и комиссий уточнён."
+  },
+  {
+   "lang": "ru",
+   "was": "Запуск кампании Inspira-X на Kickstarter",
+   "page": "graph/MONEY_FLOW",
+   "reason": "archive-model",
+   "is": "Даты относятся к плану запусков."
+  },
+  {
+   "lang": "en",
+   "was": "Leadership team (Ovseannicova, Kapustin, Bilovodenko, Savelev, Sepehri, Grivtsova, Banchenko)",
+   "page": "graph/README",
+   "reason": "archive-model",
+   "is": "Current leaders, co-authors and past team members are distinguished in the graph."
+  },
+  {
+   "lang": "ru",
+   "was": "Руководящая команда (Ovseannicova, Kapustin, Bilovodenko, Savelev, Sepehri, Grivtsova, Banchenko)",
+   "page": "graph/README",
+   "reason": "archive-model",
+   "is": "В графе разделены действующее руководство, соавторы и участники прежнего состава."
+  },
+  {
+   "lang": "en",
+   "was": "Licences: the published articles in rows 3, 4, 5, 6 and 8 are under **CC BY**; for the others the project states **CC BY-NC-ND 4.0**, not checked against the publisher.",
+   "page": "whitepaper/README",
+   "reason": "archive-model",
+   "is": "“We state” identifies ASRP as the source of the licence statement."
+  },
+  {
+   "lang": "en",
+   "was": "Quantum-resistant settlement layer; pegs SPR-valued works to a tradeable crypto unit.",
+   "page": "whitepaper/README",
+   "reason": "archive-model",
+   "is": "Identified as a concept. No token has been issued."
+  },
+  {
+   "lang": "en",
+   "was": "**Relevance to ASRP (the project's own interpretation, not verified):** ASRP uses the 3D-time formalism as a mathematical analogy for its **temporal-desynchronization hypothesis** in UAP-adjacent oncology and for the T₊ / T₋ / Δt kinetics notation (acceleration / deceleration channels; see Primary pathogenic-factor hypothesis in the main README).",
+   "page": "whitepaper/README",
+   "reason": "archive-model",
+   "is": "“Our own interpretation” with the verification caveat."
+  },
+  {
+   "lang": "ru",
+   "was": "Большинство канонических работ до принятия прошли несколько отказов журналов (обычно 4–5, по словам проекта); все опубликованы в журналах, кроме статьи об Inspira-X, **опубликованной под собственным импринтом ASRP (ASRP Science)**, и **технического отчёта по BCI / нейроинтерфейсам**, выпущенного как отчёт (журнальная статья готовится).",
+   "page": "whitepaper/README",
+   "reason": "archive-model",
+   "is": "Число отказов журналов приведено по нашему опыту."
+  },
+  {
+   "lang": "ru",
+   "was": "Квантово-устойчивый расчётный слой; привязывает SPR-оценённые работы к торгуемой крипто-единице.",
+   "page": "whitepaper/README",
+   "reason": "archive-model",
+   "is": "Уточнено, что это концепция. Токен не выпущен."
+  },
+  {
+   "lang": "ru",
+   "was": "**Релевантность для ASRP (собственная интерпретация проекта, не проверено):** ASRP берёт формализм 3D-времени как математическую аналогию для своей **гипотезы темпоральной десинхронизации** в UAP-adjacent онкологии и для нотации кинетик T₊ / T₋ / Δt (каналы ускорения / замедления; см. раздел гипотезы в основном README).",
+   "page": "whitepaper/README",
+   "reason": "archive-model",
+   "is": "«Наша собственная интерпретация» с оговоркой об отсутствии проверки."
   }
  ]
 }

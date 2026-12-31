@@ -23,9 +23,9 @@
 
 ## Утверждения
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-memory-facts-mobile.ru.svg"><img src="assets/sections/open-memory-facts.ru.svg" width="100%" alt="Четыре воздушных шара с цифрами, и каждый привязан к камню. Цифра — это то, что ASRP говорит о себе, а камень — запись, в которой видно, откуда эта цифра взята."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-memory-facts-mobile.ru.svg"><img src="assets/sections/open-memory-facts.ru.svg" width="100%" alt="Связь утверждения на странице с записью в памяти помогает сверить формулировку и источник."></picture>
 
-*Четыре воздушных шара с цифрами, и каждый привязан к камню. Цифра — это то, что ASRP говорит о себе, а камень — запись, в которой видно, откуда эта цифра взята.*
+*Связь утверждения на странице с записью в памяти помогает сверить формулировку и источник.*
 
 | Утверждение · статус | Как мы это говорим · факт |
 |---|---|

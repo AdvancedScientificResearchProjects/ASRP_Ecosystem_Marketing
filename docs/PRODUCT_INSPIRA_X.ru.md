@@ -29,9 +29,9 @@
 
 На экране Inspira-X одновременно отображаются две кривые: один пояс надевают на грудь, второй на живот. По ним во время упражнения можно сопоставить движения грудной клетки и живота и скорректировать дыхание. Так в тренажёре устроена биологическая обратная связь. Полное название прибора: Intelligent Neural Specialized Programmatic Instrument for Respiratory Analysis — eXtended Functionality.
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-inspira-x-mobile.ru.svg"><img src="assets/sections/open-product-inspira-x.ru.svg" width="100%" alt="Манекен с двумя поясами и датчиком. На экране рядом три линии: одна от сердца, две от дыхания."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-inspira-x-mobile.ru.svg"><img src="assets/sections/open-product-inspira-x.ru.svg" width="100%" alt="Датчики на груди и животе регистрируют движения при дыхании. Линии иллюстрируют принцип измерения."></picture>
 
-*Манекен с двумя поясами и датчиком. На экране рядом три линии: одна от сердца, две от дыхания.*
+*Датчики на груди и животе регистрируют движения при дыхании. Линии иллюстрируют принцип измерения.*
 
 ## Что показал первый опыт
 

@@ -37,9 +37,9 @@ README.md          — this file
 
 ## Option 1 — Open the live deploy
 
-<picture><source media="(max-width: 600px)" srcset="../docs/assets/sections/open-graph-readme-mobile.en.svg"><img src="../docs/assets/sections/open-graph-readme.en.svg" width="100%" alt="A cobweb with people, studies, papers and websites at its knots. The real map has 147 of them: click one and it shows what it is connected to. The map describes spring 2026."></picture>
+<picture><source media="(max-width: 600px)" srcset="../docs/assets/sections/open-graph-readme-mobile.en.svg"><img src="../docs/assets/sections/open-graph-readme.en.svg" width="100%" alt="An illustrative fragment shows how nodes form clusters. The interactive viewer contains the full graph."></picture>
 
-*A cobweb with people, studies, papers and websites at its knots. The real map has 147 of them: click one and it shows what it is connected to. The map describes spring 2026.*
+*An illustrative fragment shows how nodes form clusters. The interactive viewer contains the full graph.*
 
 **<https://asrp-graph.surge.sh/preview.html>**
 

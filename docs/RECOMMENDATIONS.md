@@ -25,9 +25,9 @@ to build, and how each fix affects the valuation. Priorities: 🔴 high (blocks 
 
 ## Priority findings
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-recommendations-mobile.en.svg"><img src="assets/sections/open-recommendations.en.svg" width="100%" alt="A robot shines a torch on boxes with ASRP&#x27;s archives. Four are full and one is still empty: places like that are what the AI agents were looking for. An AI agent is a program given one role, such as checking files."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-recommendations-mobile.en.svg"><img src="assets/sections/open-recommendations.en.svg" width="100%" alt="Seventeen archives were reviewed. The three priority groups contain six, five and three recommendations."></picture>
 
-*A robot shines a torch on boxes with ASRP's archives. Four are full and one is still empty: places like that are what the AI agents were looking for. An AI agent is a program given one role, such as checking files.*
+*Seventeen archives were reviewed. The three priority groups contain six, five and three recommendations.*
 
 **1.** **ASRP_Time_Machine** · Priority: 🔴 high
 

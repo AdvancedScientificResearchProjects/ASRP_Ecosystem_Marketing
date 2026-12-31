@@ -29,9 +29,9 @@ Breathing is one of the few physiological processes a person controls voluntaril
 
 The Inspira-X screen shows two curves at once: one belt goes on the chest, the other on the abdomen. During an exercise they let a person compare the movements of the chest and the abdomen and correct the breathing. This is how biofeedback works in the trainer. The full name of the device: Intelligent Neural Specialized Programmatic Instrument for Respiratory Analysis — eXtended Functionality.
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-inspira-x-mobile.en.svg"><img src="assets/sections/open-product-inspira-x.en.svg" width="100%" alt="A mannequin with two belts and a sensor. The screen beside it shows three lines: one from the heart and two from the breathing."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-inspira-x-mobile.en.svg"><img src="assets/sections/open-product-inspira-x.en.svg" width="100%" alt="Chest and abdominal sensors track breathing movements. The traces illustrate the measurement principle."></picture>
 
-*A mannequin with two belts and a sensor. The screen beside it shows three lines: one from the heart and two from the breathing.*
+*Chest and abdominal sensors track breathing movements. The traces illustrate the measurement principle.*
 
 ## What the first trial showed
 

@@ -21,9 +21,9 @@
 
 ## Repositories
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-where-things-are-mobile.en.svg"><img src="assets/sections/open-where-things-are.en.svg" width="100%" alt="A post with five signs: research, patent applications, media, shared memory and software. Each subject has its own repository, an open folder on the GitHub website that anyone can read."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-where-things-are-mobile.en.svg"><img src="assets/sections/open-where-things-are.en.svg" width="100%" alt="The index leads to research materials, papers, courses, engineering work and shared memory."></picture>
 
-*A post with five signs: research, patent applications, media, shared memory and software. Each subject has its own repository, an open folder on the GitHub website that anyone can read.*
+*The index leads to research materials, papers, courses, engineering work and shared memory.*
 
 This repository is the entry point to the ASRP ecosystem, not a registry, press archive or offer: research records live in the Research Hub, patent records in the Patents Hub, and this repository links them.
 

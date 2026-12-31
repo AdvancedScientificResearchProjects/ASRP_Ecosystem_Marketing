@@ -25,9 +25,9 @@
 
 ## Одно правило
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-tech-backbone-mobile.ru.svg"><img src="assets/sections/open-tech-backbone.ru.svg" width="100%" alt="Большой ключ и четыре дома: школа, новостной сайт, журнал и арт-площадка ASRP. Ключ — это аккаунт на пятом сайте, asrp.tech: человек регистрируется один раз и входит с ним на каждый из них."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-tech-backbone-mobile.ru.svg"><img src="assets/sections/open-tech-backbone.ru.svg" width="100%" alt="Пять сайтов используют единую учётную запись ASRP ID."></picture>
 
-*Большой ключ и четыре дома: школа, новостной сайт, журнал и арт-площадка ASRP. Ключ — это аккаунт на пятом сайте, asrp.tech: человек регистрируется один раз и входит с ним на каждый из них.*
+*Пять сайтов используют единую учётную запись ASRP ID.*
 
 asrp.tech отвечает на вопрос «кто этот человек и аккредитован ли он». Что ему можно делать, решает сам продукт.
 

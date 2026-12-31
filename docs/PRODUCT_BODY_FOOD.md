@@ -25,9 +25,9 @@ Body Food System is an idea for personal nutrition: a person's genetic data woul
 
 ## The idea behind it
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-body-food-mobile.en.svg"><img src="assets/sections/open-product-body-food.en.svg" width="100%" alt="A menu, the make-up of a dish and a card with one person&#x27;s data are joined by dotted lines to a single plate. The idea is to choose a dish by looking at all of them together. The dotted lines mean that this is still an idea: there is no menu and no app yet."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-body-food-mobile.en.svg"><img src="assets/sections/open-product-body-food.en.svg" width="100%" alt="The project asks how individual data might inform a diet. The method has yet to be tested."></picture>
 
-*A menu, the make-up of a dish and a card with one person's data are joined by dotted lines to a single plate. The idea is to choose a dish by looking at all of them together. The dotted lines mean that this is still an idea: there is no menu and no app yet.*
+*The project asks how individual data might inform a diet. The method has yet to be tested.*
 
 **Where it comes from.** ASRP's founder Denis Banchenko [has told](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/article.en.md) how he noticed a simple thing: how a team works depends on what people eat and how. Later, while working on an electronic menu for a restaurant chain in Finland, he learned about a programme that changed the diet of a whole region. This led to the question: what if nutrition were chosen not for a region but for one person, by their genetic data and the composition of their microflora?
 

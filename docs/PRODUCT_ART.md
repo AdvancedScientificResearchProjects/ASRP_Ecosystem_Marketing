@@ -27,9 +27,9 @@
 
 ## The idea behind the marketplace
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-art-mobile.en.svg"><img src="assets/sections/open-product-art.en.svg" width="100%" alt="A painting under three lamps. Its passport is beside it, and three marks below stand for the three experts who check the documents."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-art-mobile.en.svg"><img src="assets/sections/open-product-art.en.svg" width="100%" alt="Three experts review one work. Their assessments form part of its record."></picture>
 
-*A painting under three lamps. Its passport is beside it, and three marks below stand for the three experts who check the documents.*
+*Three experts review one work. Their assessments form part of its record.*
 
 **A painting as a carrier of a state.** In an [ASRP.media interview of 2024](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/main/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md) Denis Banchenko explained the idea like this: a painting can keep the state in which it was painted and pass it to the viewer. He gives two examples. A monk contemplates a mandala for years, and for him it becomes the carrier of a certain state. The original of the "Mona Lisa" acts on people differently from reproductions. From this comes the measure of value: "You can make a few blots and yet capture a state of consciousness in them, or you can draw a completely symmetrical picture of photographic quality, but an empty one". This is the authors' conviction, not an established fact.
 

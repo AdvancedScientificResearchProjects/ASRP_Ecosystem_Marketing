@@ -21,9 +21,9 @@
 
 ASRP connects research, a journal, a media outlet, a school, an art marketplace and goods through one account and one payment system. Other money comes from orders, gifts and, as planned, grants: [How ASRP earns](MONEY_WHEEL.md). The first roles in the list can be taken up from outside; the roles in the middle grow from the school, and the road to them starts with a course. Find yourself in the list, then read your section: what works today, where your money or work goes, and what to read next.
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-roles-mobile.en.svg"><img src="assets/sections/open-roles.en.svg" width="100%" alt="A coat rack and a mirror. On the hooks are a beret, a helmet, a graduate&#x27;s cap and a journalist&#x27;s hat, and the last hook is waiting for you."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-roles-mobile.en.svg"><img src="assets/sections/open-roles.en.svg" width="100%" alt="Sixteen markers represent participant roles. Eligibility depends on the project."></picture>
 
-*A coat rack and a mirror. On the hooks are a beret, a helmet, a graduate's cap and a journalist's hat, and the last hook is waiting for you.*
+*Sixteen markers represent participant roles. Eligibility depends on the project.*
 
 <sub>Role · What you get · what you give · start here</sub>
 

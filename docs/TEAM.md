@@ -35,13 +35,27 @@ For [ASRP.art](PRODUCT_ART.md), Valeria created three paintings inspired by her 
 
 [Team on the ASRP website](https://asrp.tech/ru/team)
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-team-mobile.en.svg"><img src="assets/sections/open-team.en.svg" width="100%" alt="Three desks: a route map, a flask with a sprout, a laptop with code. These are signs of the work, not portraits."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-team-mobile.en.svg"><img src="assets/sections/open-team.en.svg" width="100%" alt="Three responsibilities meet here — biomedical research, technology and strategy."></picture>
 
-*Three desks: a route map, a flask with a sprout, a laptop with code. These are signs of the work, not portraits.*
+*Three responsibilities meet here — biomedical research, technology and strategy.*
 
 > **Relocation-ready.** Core team members are open to relocation contingent on partnership/funding outcomes — possible routes include Australia (if the Cortical Labs contact develops), United States (DARPA BAA solicitations / Tesla / DoE; none is a contract), United Kingdom, and Canada. *(As of Q2 2026; not updated since.)*
 >
 > **Whitepaper authorship differs.** The GMS/GFS whitepaper credits seven co-authors — the three team members listed here, Ivan Savelev, and also Vlada Bilovodenko (CRO, per preprint credit), Alireza Sepehri (CPO, Iran, per preprint credit) and Irina Grivtsova (Stress Relief Center "Strategy", Tomsk). The economic whitepaper has six authors and a different list. See [`whitepaper/README.md → Complete publication list`](../whitepaper/README.md#-complete-publication-list--полный-список-публикаций) for every ASRP paper with authors and publication status.
+
+## ASRP team on 2 December 2026
+
+The [2 December edition](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/284ece38dccbe66ae58b2f65ec7cbcb69ecc51a4/README.md#team) listed the scientific and engineering leads alongside the developers. This roster retains the roles and order of that edition. It listed Valeria Ovseannicova as co-founder. The current leadership profile above identifies her as founder.
+
+| Team member | Role on 2 December |
+|---|---|
+| **Valeria Ovseannicova** | CBE, Co-Founder · Chief Biomedical Engineer |
+| **Mykhailo Kapustin** | CTO, Co-Founder · Chief Technology Officer |
+| **Ivan Savelyev** | CSO · Chief Scientific Officer |
+| **Kyryl Zmiienko** | SAIE · Senior AI Engineer. Research analysis, repositories and AI pipelines |
+| **Andrii Kryliuk** | LFED · Lead Front-End Developer |
+| **Aleksandr Gromyko** | LBED · Lead Backend Developer |
+| **Denis Banchenko** | CEO, Founder · Chief Executive Officer. Strategic direction |
 
 ## Evidence status
 

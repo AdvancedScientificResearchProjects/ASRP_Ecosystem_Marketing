@@ -39,9 +39,9 @@ Complete publication list: [whitepaper/README.md](../whitepaper/README.md).
 
 ## From a study to a product and a course
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-research-and-ip-mobile.en.svg"><img src="assets/sections/open-research-and-ip.en.svg" width="100%" alt="A mountain with two springs, one under the sign of the moon, one under the sign of curved space. Each stream passes a paper and flows into a lake with a school on its island."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-research-and-ip-mobile.en.svg"><img src="assets/sections/open-research-and-ip.en.svg" width="100%" alt="A paper reports findings. An application describes what its inventors claim."></picture>
 
-*A mountain with two springs, one under the sign of the moon, one under the sign of curved space. Each stream passes a paper and flows into a lake with a school on its island.*
+*A paper reports findings. An application describes what its inventors claim.*
 
 Research is the centre of the ecosystem, and the courses and products on this page start from it. It has two main lines: **dreams** and the **hyperbolic field**. In the school, studies become courses. A third subject, the study of unidentified anomalous phenomena (UAP), stands beside them and joins them through the school. A study here is the subject behind a product, not proof that the product works.
 
@@ -151,6 +151,8 @@ The [ASRP Research Hub](https://github.com/AdvancedScientificResearchProjects/AS
 **Inventors on the patent applications:** Ovseannicova V.A. (MD), Kapustin M.M. (DE), Banchenko D.Y. (KZ).<!-- /claim:rip-inventors-individuals -->
 
 ## Accreditations & Credentials
+
+Before discussing a joint project, a prospective partner can check what we have published, which applications we have filed and which programmes we can access. The entries below explain what each record establishes.
 
 **External registrations and accounts we hold. None is an award, certification, contract or endorsement.** They are **DARPA BAA proposal-portal access (an account to submit proposals to U.S. defense R&D solicitations; no ASRP proposal has been funded)** and a **Tesla Business Program registration (a business-customer programme, not an accreditation or partnership)** — plus patent-office, copyright and peer-review signals below. The DARPA item grants authenticated access to submit and track Broad Agency Announcement proposals; it is not a merit-based award and should not be presented as one.
 

@@ -19,9 +19,9 @@
 
 ## Legal Entities & Registry Verification
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-legal-entities-mobile.en.svg"><img src="assets/sections/open-legal-entities.en.svg" width="100%" alt="A Florida palm on the left, a yurt in the Kazakh steppe on the right. Between them, the registration papers of the two companies."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-legal-entities-mobile.en.svg"><img src="assets/sections/open-legal-entities.en.svg" width="100%" alt="US and KZ mark the two countries where ASRP companies are registered."></picture>
 
-*A Florida palm on the left, a yurt in the Kazakh steppe on the right. Between them, the registration papers of the two companies.*
+*US and KZ mark the two countries where ASRP companies are registered.*
 
 **ASRP operates as a multi-jurisdiction group.** The two legal entities currently in scope are: the U.S. operational **ASRP LLC** (Florida, active since 2017), and <!-- claim:s-legal-pnir-2024 -->**ТОО ПНИР** in Kazakhstan (Baikonur, 2024)<!-- /claim:s-legal-pnir-2024 -->, which serves as the address for patent correspondence. The Florida and Kazakhstan entities are verifiable through public registries. <!-- claim:s-legal-uk-dissolved -->The former **United Kingdom entity** was dissolved in 2019; no reinstatement is documented.<!-- /claim:s-legal-uk-dissolved -->
 

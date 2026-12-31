@@ -69,9 +69,9 @@ The "Readiness" line describes the product itself, not its sales. "To be set" me
 
 ## 2027 launch calendar
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-goods-and-crowdfunding-mobile.en.svg"><img src="assets/sections/open-goods-and-crowdfunding.en.svg" width="100%" alt="A calendar of the year. Five windows are open: a crystal in January, a painting in March, a breathing trainer in April, Tarot cards in June and an electronics kit in September."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-goods-and-crowdfunding-mobile.en.svg"><img src="assets/sections/open-goods-and-crowdfunding.en.svg" width="100%" alt="Planned launches include the DAAT crystal, prints, Inspira-X, learning cards and an engineering kit."></picture>
 
-*A calendar of the year. Five windows are open: a crystal in January, a painting in March, a breathing trainer in April, Tarot cards in June and an electronics kit in September.*
+*Planned launches include the DAAT crystal, prints, Inspira-X, learning cards and an engineering kit.*
 
 <sub>Planned date · Product · Route</sub>
 

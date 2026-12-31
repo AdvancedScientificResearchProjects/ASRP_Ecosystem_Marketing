@@ -67,9 +67,9 @@ Below is the plan of Q2 2026 as it was drawn up.
 
 ## Product & R&D Rollout
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-roadmap-mobile.en.svg"><img src="assets/sections/open-roadmap.en.svg" width="100%" alt="A mountain trail with five flags. A tent already stands at the first one, the other four are dotted."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-roadmap-mobile.en.svg"><img src="assets/sections/open-roadmap.en.svg" width="100%" alt="The steps show the intended sequence. Each project’s current status is reported separately."></picture>
 
-*A mountain trail with five flags. A tent already stands at the first one, the other four are dotted.*
+*The steps show the intended sequence. Each project’s current status is reported separately.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/strip-roadmap-mobile.en.svg"><img src="assets/sections/strip-roadmap.en.svg" width="100%" alt="Five phases of the Q2 2026 plan: 0–3 months, test the effect; 3–9 months, target: revenue; 6–18 months, nutrition MVP; 12–24 months, neurosystems; 2+ years, pharma, clinics"></picture>
 

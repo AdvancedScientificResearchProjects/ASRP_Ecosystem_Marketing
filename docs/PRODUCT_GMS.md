@@ -55,9 +55,9 @@ Global Mental System (GMS): a network of people and their states of mind. A map 
 
 ## How it works: four parts and a reward
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-gms-mobile.en.svg"><img src="assets/sections/open-product-gms.en.svg" width="100%" alt="A record of a work, here a drawing. Three tags are tied to it: the author, a number and a key, that is, permission to use it. The record itself is solid, because recording is possible already: the diary in the bot works. The tags are dotted: the network that will issue them is still planned."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-gms-mobile.en.svg"><img src="assets/sections/open-product-gms.en.svg" width="100%" alt="The GMS model distinguishes an experience, its description and the identity of its author."></picture>
 
-*A record of a work, here a drawing. Three tags are tied to it: the author, a number and a key, that is, permission to use it. The record itself is solid, because recording is possible already: the diary in the bot works. The tags are dotted: the network that will issue them is still planned.*
+*The GMS model distinguishes an experience, its description and the identity of its author.*
 
 <sub>Part · What happens · stage</sub>
 

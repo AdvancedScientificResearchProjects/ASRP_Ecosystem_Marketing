@@ -19,9 +19,9 @@
 
 Новый фильм готовится. Он покажет ASRP такой, какая она сегодня: в центре исследования, вокруг них проекты.
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-video-mobile.ru.svg"><img src="assets/sections/open-video.ru.svg" width="100%" alt="Хлопушка и доска с планом фильма. В центре доски колба, вокруг неё школа, медиа, сны и искусство."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-video-mobile.ru.svg"><img src="assets/sections/open-video.ru.svg" width="100%" alt="Эскиз раскадровки будущего фильма. Изображения условные, монтаж ещё предстоит."></picture>
 
-*Хлопушка и доска с планом фильма. В центре доски колба, вокруг неё школа, медиа, сны и искусство.*
+*Эскиз раскадровки будущего фильма. Изображения условные, монтаж ещё предстоит.*
 
 Пока фильм не готов, то же самое можно прочитать:
 

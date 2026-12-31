@@ -102,9 +102,9 @@ $164,1 тыс.; пожертвования, не выручка). Подтвер
 
 ## Подтверждения
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-at-a-glance-mobile.ru.svg"><img src="assets/sections/open-at-a-glance.ru.svg" width="100%" alt="Три листа с утверждениями: проверено, заявлено со ссылкой, не проверено."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-at-a-glance-mobile.ru.svg"><img src="assets/sections/open-at-a-glance.ru.svg" width="100%" alt="Под увеличением — связь утверждения с документом, по которому его можно проверить."></picture>
 
-*Три листа с утверждениями: проверено, заявлено со ссылкой, не проверено.*
+*Под увеличением — связь утверждения с документом, по которому его можно проверить.*
 
 За каждой цифрой на этой странице стоит источник. Ниже видно, что можно открыть и проверить самому, а что пока известно только с наших слов.
 

@@ -67,9 +67,9 @@
 
 ## Продуктовая и R&D дорожная карта
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-roadmap-mobile.ru.svg"><img src="assets/sections/open-roadmap.ru.svg" width="100%" alt="Горная тропа с пятью флажками. У первого уже стоит палатка, остальные четыре обведены пунктиром."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-roadmap-mobile.ru.svg"><img src="assets/sections/open-roadmap.ru.svg" width="100%" alt="Ступени исходного плана обозначают последовательность целей. Текущая стадия каждого проекта указана отдельно."></picture>
 
-*Горная тропа с пятью флажками. У первого уже стоит палатка, остальные четыре обведены пунктиром.*
+*Ступени исходного плана обозначают последовательность целей. Текущая стадия каждого проекта указана отдельно.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/strip-roadmap-mobile.ru.svg"><img src="assets/sections/strip-roadmap.ru.svg" width="100%" alt="Пять этапов плана 2 квартала 2026: 0–3 месяца, проверка эффекта; 3–9 месяцев, цель: выручка; 6–18 месяцев, питание, MVP; 12–24 месяца, нейросистемы; 2+ года, фарма, клиника"></picture>
 

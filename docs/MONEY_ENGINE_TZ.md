@@ -35,9 +35,9 @@ where every money flow is visually traced through the ecosystem.
 
 ## 1. Eight money-generation contours
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-money-engine-tz-mobile.en.svg"><img src="assets/sections/open-money-engine-tz.en.svg" width="100%" alt="A blueprint with a pair of compasses and a pencil. It shows eight numbered circles with a coin sign in the middle."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-money-engine-tz-mobile.en.svg"><img src="assets/sections/open-money-engine-tz.en.svg" width="100%" alt="Eight loops illustrate Denis Banchenko’s proposal. Returning resources to research is an objective."></picture>
 
-*A blueprint with a pair of compasses and a pencil. It shows eight numbered circles with a coin sign in the middle.*
+*Eight loops illustrate Denis Banchenko’s proposal. Returning resources to research is an objective.*
 
 The ASRP ecosystem is designed to generate revenue not along one line but through **eight closed loops** (a model; no recognised revenue is published — see [How money is counted](FUNDING.md#how-money-is-counted-on-these-pages)). Each
 loop starts from a source of value (research, publication, product, event, consciousness state),

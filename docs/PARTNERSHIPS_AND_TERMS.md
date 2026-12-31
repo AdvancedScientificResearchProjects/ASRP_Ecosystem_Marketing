@@ -21,9 +21,9 @@
 
 ## Partnerships & Contacts
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-partnerships-and-terms-mobile.en.svg"><img src="assets/sections/open-partnerships-and-terms.en.svg" width="100%" alt="A puzzle of five pieces: courses, science, business, media and government. One is still waiting for its place, and it fits the others."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-partnerships-and-terms-mobile.en.svg"><img src="assets/sections/open-partnerships-and-terms.en.svg" width="100%" alt="Five groups include authors, scientists, business and investors, media and the public sector."></picture>
 
-*A puzzle of five pieces: courses, science, business, media and government. One is still waiting for its place, and it fits the others.*
+*Five groups include authors, scientists, business and investors, media and the public sector.*
 
 <sub>Partnership Type · We Offer · We Seek</sub>
 

@@ -31,9 +31,9 @@ For clients A and B there are documents signed for each period of work.
 
 ## Engagements
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-contract-engineering-mobile.en.svg"><img src="assets/sections/open-contract-engineering.en.svg" width="100%" alt="An old telephone wired to a laptop, with two &quot;done&quot; marks above them. ASRP&#x27;s engineers have finished two projects for clients: a program for phone calls and a platform with AI agents. The clients are not named."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-contract-engineering-mobile.en.svg"><img src="assets/sections/open-contract-engineering.en.svg" width="100%" alt="Call software and an AI agent platform. Both clients signed acceptance documents."></picture>
 
-*An old telephone wired to a laptop, with two "done" marks above them. ASRP's engineers have finished two projects for clients: a program for phone calls and a platform with AI agents. The clients are not named.*
+*Call software and an AI agent platform. Both clients signed acceptance documents.*
 
 Clients are not named, for confidentiality.
 

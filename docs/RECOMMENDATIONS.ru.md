@@ -25,9 +25,9 @@
 
 ## Ключевые находки
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-recommendations-mobile.ru.svg"><img src="assets/sections/open-recommendations.ru.svg" width="100%" alt="Робот светит фонариком на ящики с архивами ASRP. Четыре полны, один ещё пуст: такие места ИИ-агенты и искали. ИИ-агент — это программа, которой поручена одна роль, например проверять файлы."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-recommendations-mobile.ru.svg"><img src="assets/sections/open-recommendations.ru.svg" width="100%" alt="Изучены 17 архивов. Три группы срочности включают 6, 5 и 3 рекомендации."></picture>
 
-*Робот светит фонариком на ящики с архивами ASRP. Четыре полны, один ещё пуст: такие места ИИ-агенты и искали. ИИ-агент — это программа, которой поручена одна роль, например проверять файлы.*
+*Изучены 17 архивов. Три группы срочности включают 6, 5 и 3 рекомендации.*
 
 **1.** **ASRP_Time_Machine** · Приоритет: 🔴 высокий
 

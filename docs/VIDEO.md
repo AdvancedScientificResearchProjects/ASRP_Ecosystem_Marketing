@@ -19,9 +19,9 @@
 
 A new film is being made. It will show ASRP as it is today: research at the centre and the projects around it.
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-video-mobile.en.svg"><img src="assets/sections/open-video.en.svg" width="100%" alt="A clapperboard and a board with the plan of the film. A flask is in the middle, with the school, media, dreams and art around it."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-video-mobile.en.svg"><img src="assets/sections/open-video.en.svg" width="100%" alt="A storyboard concept for the proposed film. These are illustrative frames."></picture>
 
-*A clapperboard and a board with the plan of the film. A flask is in the middle, with the school, media, dreams and art around it.*
+*A storyboard concept for the proposed film. These are illustrative frames.*
 
 Until the new film is ready, read the same story:
 

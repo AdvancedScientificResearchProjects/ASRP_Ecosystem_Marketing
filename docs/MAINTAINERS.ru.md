@@ -21,9 +21,9 @@
 
 ## Структура репозитория
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-maintainers-mobile.ru.svg"><img src="assets/sections/open-maintainers.ru.svg" width="100%" alt="Открытый часовой механизм: шестерёнки обозначают тексты, программы и готовые страницы. Меняется текст или цифра — программы заново собирают страницы, где они стоят. Чтобы читать об ASRP, эта страница не нужна."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-maintainers-mobile.ru.svg"><img src="assets/sections/open-maintainers.ru.svg" width="100%" alt="При сборке проверяются исходные данные, связи страниц и итоговые материалы."></picture>
 
-*Открытый часовой механизм: шестерёнки обозначают тексты, программы и готовые страницы. Меняется текст или цифра — программы заново собирают страницы, где они стоят. Чтобы читать об ASRP, эта страница не нужна.*
+*При сборке проверяются исходные данные, связи страниц и итоговые материалы.*
 
 ```
 ASRP_Ecosystem_Marketing/

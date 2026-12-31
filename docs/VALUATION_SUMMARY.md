@@ -23,9 +23,9 @@
 
 ## In plain words
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-valuation-summary-mobile.en.svg"><img src="assets/sections/open-valuation-summary.en.svg" width="100%" alt="Four magnifying glasses on one stand: what has been built, what the research is worth, what it may become and what is sold."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-valuation-summary-mobile.en.svg"><img src="assets/sections/open-valuation-summary.en.svg" width="100%" alt="Each lens represents a different valuation basis. The amounts cannot be added together."></picture>
 
-*Four magnifying glasses on one stand: what has been built, what the research is worth, what it may become and what is sold.*
+*Each lens represents a different valuation basis. The amounts cannot be added together.*
 
 This page answers a question that investors and partners ask: what could ASRP be worth? The honest answer is that **ASRP has no market price**. Nobody has bought the company and no outside party has valued it. There is an internal calculation, and it answers four different questions:
 
