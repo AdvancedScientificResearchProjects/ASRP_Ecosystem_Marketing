@@ -101,7 +101,8 @@ class ThemeTokens(unittest.TestCase):
         bad, seen = set(), 0
         for d in ("cards", "sections", "links"):
             for f in sorted(os.listdir(os.path.join(ASSETS, d))):
-                if not f.endswith(".svg") or (d == "links" and not DRAWN_LINKS.match(f)):
+                # a section or page header drawn with tools/build_header.py keeps the palette of the main cover, like hero-banner
+                if not f.endswith(".svg") or (d == "links" and not DRAWN_LINKS.match(f)) or (d == "sections" and f.startswith("header-")):
                     continue
                 seen += 1
                 with open(os.path.join(ASSETS, d, f), encoding="utf-8") as fh:

@@ -4,150 +4,91 @@
 
 # Consciousness economy
 
-When a machine takes over routine thinking, what stays valuable is what a person experiences and what comes of it: a painting, a movement, a forecast, an idea, a dream. We ask two questions. What of this can be recorded so that the record has an author and a date? And how can such a record be checked? There are two ways to check: measure the person's state with a device, or compare the result with what actually happened. What people will want to pay for and what the author will allow is a third question, and exchange is still in our plans. Together we call this the consciousness economy. Today the dream diary is running and the art platform is built.
+If AI can reproduce a painter’s style, what gives the artist’s own experience its value? At ASRP we expect the experience behind a work of art, a discovery or a decision to become increasingly valuable as more intellectual work is automated. We study how to establish the connection between that experience and its outcome, and on what terms creators could share it.
 
-<picture><source media="(max-width: 600px)" srcset="../assets/sections/open-gms-mobile.en.svg"><img src="../assets/sections/open-gms.en.svg" width="100%" alt="In the centre is a record with a number and its author&#x27;s name. Two checks lead from it. On the left a device measures a person&#x27;s state: this is in development, there are no data yet. On the right the result is compared with what happened: the rule is written, there is no series of checks yet. At the top right exchange is shown dotted; it is planned."></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/sections/header-gms-mobile.en.svg"><img src="../assets/sections/header-gms.en.svg" width="100%" alt="Two profiles face each other with a figure of light between them: two people perceive the same image. Can their accounts and measurements reveal what they experience in common? This is a metaphor: state transfer remains a hypothesis. Around them are six projects of the section: Arcanum12th is running, ASRP.art is built, GFS is in development, GMS, ASRP.dance and ASRP.exchange are planned."></picture>
 
-*In the centre is a record with a number and its author's name. Two checks lead from it. On the left a device measures a person's state: this is in development, there are no data yet. On the right the result is compared with what happened: the rule is written, there is no series of checks yet. At the top right exchange is shown dotted; it is planned.*
+*Two profiles face each other with a figure of light between them: two people perceive the same image. Can their accounts and measurements reveal what they experience in common? This is a metaphor: state transfer remains a hypothesis. Around them are six projects of the section: Arcanum12th is running, ASRP.art is built, GFS is in development, GMS, ASRP.dance and ASRP.exchange are planned.*
 
-**Straight to:** [what we record](#what-we-can-record) · [value](#what-the-value-of-a-mental-object-depends-on) · [checking](#how-to-check-it-two-ways) · [rights and exchange](#what-the-buyer-acquires)
+**On this page:** [The artist’s intention and the viewer’s experience](#the-artists-intention-and-the-viewers-experience) · [Mental capital and the Global Mental System](#mental-capital-and-the-global-mental-system) · [How to assess a person’s contribution](#how-to-assess-a-persons-contribution) · [Creators’ rights and research funding](#creators-rights-and-research-funding) · [Where next](#where-next)
 
-<details><summary>Contents of the section</summary>
+People can already record dreams in the diary. We have built [ASRP.art](../PRODUCT_ART.md) and the internal Kapusta balance system. We are developing the [GFS](../PRODUCT_GFS.md) forecasting system. The [GMS](../PRODUCT_GMS.md) network and [ASRP.exchange](../PRODUCT_EXCHANGE.md) are planned.
 
-[Why we came up with it](#why-we-came-up-with-it) · [What we can record](#what-we-can-record) · [What the value of a mental object depends on](#what-the-value-of-a-mental-object-depends-on) · [How to check it: two ways](#how-to-check-it-two-ways) · [What it includes](#what-it-includes) · [How it will work](#how-it-will-work) · [What the buyer acquires](#what-the-buyer-acquires) · [An example: the road of one image](#an-example-the-road-of-one-image) · [What helps a person](#what-helps-a-person) · [What comes into the network and what goes out](#what-comes-into-the-network-and-what-goes-out) · [Where next](#where-next)
+<a name="an-example-the-road-of-one-image"></a>
+
+## The artist’s intention and the viewer’s experience
+
+In *The Watcher*, a single eye occupies the robot’s face. In [an ASRP.media interview in Russian](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/049c5a0e51f8cdf35f26bed9a879d30a579c995f/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.ru.md#L103-L111), ASRP founder and artist Valeria Ovseannicova described what struck her in the dream. The entire machine depended on an apparently fragile eye. She wanted the viewer to share her urge to understand how biology and technology could form a single whole.
+
+In [the same interview](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/049c5a0e51f8cdf35f26bed9a879d30a579c995f/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.ru.md#L55-L65) we outlined an experiment. We would record the artist’s physiology during sleep, brain activity while painting and visitors’ responses in a gallery. The painting and the artist’s account exist. We have not published comparable recordings across all three stages.
+
+We could start by asking viewers to describe their impressions independently, before reading the artist’s account. Who sees curiosity in that gaze, and who sees a threat? Agreement would tell us something about how people interpret an image. To compare the artist’s state with a viewer’s, we would need to identify which features to measure and how consistently they recur.
+
+<a href="../PRODUCT_ART.md"><img align="left" width="84" src="../assets/sections/tile-p-art.svg" alt="ASRP.art"></a>
+**[ASRP.art](../PRODUCT_ART.md)** · built<br>
+Three experts check the documentation for a work. Its record traces its provenance. It cannot establish that a state passed from artist to viewer. Sales are in development.<br clear="left">
+
+<a name="what-we-can-record"></a><a name="what-it-includes"></a><a name="how-it-will-work"></a>
+
+## Mental capital and the Global Mental System
+
+The [ASRP.exchange proposal in Russian](https://asrp.tech/ru/projects/asrp.exchange) outlines a model of mental capital in which creative and intellectual work produced in altered states of consciousness could become exchangeable assets. A collector might buy a painting, a publisher might license its reproduction, and a researcher could ask the artist for permission to compare her account with viewers’ responses. We use the term consciousness economy to describe the relationships between the people who create such works, those who study them and those who acquire rights to use them.
+
+Our [2025 paper](https://doi.org/10.33140/JIBF.03.01.03) describes a **mental object** as a creation of the mind whose form and content persist and which another person can perceive. In *The Watcher* we might identify it as the idea of a machine whose eye is a vital organ. The narrative and the painting give that idea different forms.
+
+In our [April 2026 proposal](../PATHS_TO_MONEY_PRODUCTS.md#gms--banchenko-market) we went further, suggesting that a state of consciousness itself might become an asset. This would require identifying stable features in physiological signals, recognising them in new recordings and testing whether another person can reproduce the state. Direct transfer remains hypothetical.
+
+In the [discussion of our paper](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/knowledge/files/gms-gfs-architectural-whitepaper/paper.txt#L1477-L1495) we raised an objection to our own model. Digitising an experience may strip away precisely what made it valuable. A token can identify a particular record. How much of the experience another person can recover from that record remains an open question.
+
+With the [Global Mental System (GMS)](../PRODUCT_GMS.md) we aim to link a work to its creator, the circumstances of its creation and the terms of use. The artist and the rights holder may be different people or organisations. We distinguish permission to exhibit a painting from permission to publish a private diary or access a study participant’s physiological recordings. The [GMS network described on our site in Russian](https://asrp.tech/ru/projects/gms) will need a shared registry. We plan to give each record an identifier and retain its date, creator and permissions.
+
+<a name="what-the-value-of-a-mental-object-depends-on"></a><a name="how-to-check-it-two-ways"></a><a name="what-helps-a-person"></a>
+
+## How to assess a person’s contribution
+
+Our [GMS paper](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/knowledge/files/gms-gfs-architectural-whitepaper/paper.txt#L742-L748) proposes three criteria for assessing value — uniqueness, emotional significance and predictive power. We have no universal scale. For a painting we can study its origins and the audience’s response. For movement we ask about reproducibility, for forecasts about accuracy across independent tests. None of these criteria alone sets a price.
+
+<a href="../PRODUCT_DANCE.md"><img align="left" width="84" src="../assets/sections/tile-p-dance.svg" alt="ASRP.dance · Reproducing a movement"></a>
+**[ASRP.dance · Reproducing a movement](../PRODUCT_DANCE.md)** · planned<br>
+In the [programme described in 2023](https://doi.org/10.15761/JBN.1000134), participants performed a finger ladder and a finger lock with both hands. We hypothesised that these exercises involved interaction between the hemispheres. We did not record an electroencephalogram (EEG).<br clear="left">
+
+Two performers may reproduce a gesture precisely. Will a distinctive pattern of brain activity recur? We plan to compare movement with EEG and test whether a brain–computer interface (BCI) can give performers feedback on that pattern. We intend to align several performers’ recordings in [ASRP.drift](../PRODUCT_DRIFT.md). A contributor might devise an original sequence and a way to teach it. The previously described exercises remain publicly available.
+
+**Linking physiology to performance.** With [Inspira-X](../PRODUCT_INSPIRA_X.md) we are interested in the relationship between breathing and a person’s state. In [DAAT](../PRODUCT_DAAT_CRYSTAL.md) we ask whether the conditions in which a crystal grew affect physiological responses. The [proposed crystal study](../PRODUCT_DAAT_CRYSTAL.md) compares specimens grown with the emitter on and off. We plan to use ASRP.drift to relate breathing, heart rhythm and EEG recordings to performance on a working memory task.
+
+<a href="../PRODUCT_GFS.md"><img align="left" width="84" src="../assets/sections/tile-p-gfs.svg" alt="GFS · Forecasts from multiple observations"></a>
+**[GFS · Forecasts from multiple observations](../PRODUCT_GFS.md)** · in development<br>
+With the [Global Forecasting System](https://asrp.tech/ru/projects/global_foresight_system) we aim to extract descriptions of events from participants’ accounts, identify similar reports and formulate testable forecasts. The project page in Russian outlines three potential fields of application — social change, geopolitics and economics.<br clear="left">
+
+In our [2024 study](https://doi.org/10.33425/2690-8077.1119) we classified 16 of 158 dreams as referring to the supposed near future. This category tells us nothing about the number of correct forecasts. None of the five factors examined showed a statistically significant association in the analysis.
+
+A contributor who reports an observation and an analyst who combines many reports make different contributions. To assess the analyst’s work, we must specify the event, time window and criterion for a hit in advance. We can then check every attempt against an independent source, count misses and compare performance with a benchmark chosen beforehand. We do not yet have such a series of forecasts.
+
+<a name="why-we-came-up-with-it"></a><a name="what-the-buyer-acquires"></a><a name="what-comes-into-the-network-and-what-goes-out"></a>
+
+## Creators’ rights and research funding
+
+Our [2023 paper on the Banchenko Market](https://doi.org/10.55186/2413046X_2023_8_8_414) asked whether a research group could fund fundamental science by selling its own digital work. We explored NFTs issued by creators, using a market for lucid dreams as the example. The [GMS/GFS preprint](https://doi.org/10.31219/osf.io/yq5wt) of 7 October 2024 outlined the architecture of the exchange. The journal article followed in January 2025.
+
+**From buyer to creator.** In [figures 4 and 5](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/knowledge/files/gms-gfs-architectural-whitepaper/paper.txt#L1297-L1356) creators decide what to keep private and what to offer through [ASRP.exchange](../PRODUCT_EXCHANGE.md). Suppose a publisher needs an illustration for a book on perception. The exchange queries GMS for matching works. The rights holder could transfer all rights or license a single edition. This hypothetical example concerns a different work. We discuss The Watcher as a research example. The exchange is planned and has handled no transactions.
+
+Other categories on the [exchange website in Russian](https://asrp.tech/ru/projects/asrp.exchange) include accounts of insights and Tarot readings. We have yet to define what the author would offer in a Tarot reading. One possibility is an interpretation of symbols. Publication alone says nothing about predictive accuracy.
+
+**From platform to contributor.** Today people can keep a dream diary in the [school bot](https://t.me/Arcanum12th_BOT) and earn [Kapusta](../PRODUCT_KAPUSTA.md) for activity. This is an internal balance. The 2024 paper and the GFS application describe a reward for data and a bonus for a confirmed match. We have separately proposed a rating for forecasting accuracy. We have yet to design the rating rules. No token has been issued.
+
+**Research funding.** We plan to fund research from transaction fees on [ASRP.exchange](../PRODUCT_EXCHANGE.md). We have yet to set the fee or the share allocated to research. The exchange is planned and no trades have taken place. For *The Watcher*, one possible study would compare viewers’ responses before and after reading the artist’s account. This remains a proposal. Estimating how much of that study the market could fund would require both a research budget and actual transaction data.
+
+<details><summary>School and related projects</summary>
+
+ [Arcanum12th](../SCHOOL.md) offers training in lucid dreaming. Tuition pays for the programme. Diary entries do not automatically flow into GMS. Two related proposals are [Body Food System](../PRODUCT_BODY_FOOD.md) for individual nutrition programmes and [EcoMonitor](../PRODUCT_ECOMONITOR.md) as a possible independent source of information on natural events. Their links to the school and forecasting are planned.
 
 </details>
 
-## Why we came up with it
-
-Fundamental science struggles to find money: its results often show only years later. In [a 2023 paper](https://doi.org/10.55186/2413046X_2023_8_8_414) we proposed paying for research by selling their own digital works and described a market around lucid dreams. An exchange with a fee appeared in the plans later. The paper calls it Banchenko-Market. A person is paid for what they made, and science gets its next experiment. The market is still planned.
-
-Why now. Programs already keep the books, translate texts and write code. What they find hardest is what a person does in a dream, in a flash of insight and in art. We believe this is the work that will grow in value, and we want to build in advance what it lacks: a record, an author's name and a price.
-
-## What we can record
-
-What can be recorded is not the experience itself but its trace: a text, a drawing, a video of a movement and, in the future, brain signals taken by a BCI (neural interface). We call such a record a **mental object**. Each will have an author, a description, a category and a number.
-
-A [2025 paper](https://doi.org/10.33140/JIBF.03.01.03) defines a mental object as something that is made by the mind, keeps a stable form and content, like a painting, and, in the authors' view, can be perceived by other people, even in a dream. The last point has not been shown. In the April 2026 concept of ASRP we supposed: a state can be taken by a BCI, described as a stable neural pattern (EEG, MEG, fMRI), classified with AI and entered in a register; the mental object is named there a proposed new class of assets ([the concept in full](../PATHS_TO_MONEY_PRODUCTS.md#gms--banchenko-market)). In the GMS as designed, a record receives an author and a number. Writing down the story of a dream, measuring a signal and passing on an experience are three different tasks. Between them lies one more question: can the same state be recognised in a new recording. The first can be done today. We plan to study the second; the third remains a distant goal, and we cannot show it yet.
-
-## What the value of a mental object depends on
-
-In the [2025 paper](https://doi.org/10.33140/JIBF.03.01.03) we named three criteria by which a record of a state can be valued: uniqueness, predictive value and emotional significance. Which of them matters depends on the buyer's task. We have no measurements and no agreed scales for any of them yet. Below is how each question can be put in practice.
-
-- **Uniqueness.** How does an author's sequence of movements differ from those already known? In [ASRP.dance](../PRODUCT_DANCE.md) this means separating the author's contribution from the elements of a shared tradition.
-- **Predictive value.** The paper names it with dreams as the example. The question is: does the method give an advantage over a way of comparison chosen in advance? It can be answered only by the rule of [GFS](../PRODUCT_GFS.md): the forecast, the term and the condition of a hit are written down before the event, and every attempt is counted, misses included. There is no series of such checks yet.
-- **Emotional significance.** Which features of a painting call forth a similar response in different viewers? We propose to compare independent descriptions by viewers, made before they hear the artist's account. The document check on [ASRP.art](../PRODUCT_ART.md) does not include this today, and a similarity of responses does not by itself mean that the viewers lived through the author's state.
-
-The same paper ties the value of a state to the possibility of passing it to another person: a person → reading → an objective record → transmission → another person. Direct transmission remains a distant hypothesis. A narrower question can be asked already: if two people repeat one movement exactly, what else will coincide, the record of signals, the description of the experience, both or neither?
-
-## How to check it: two ways
-
-A record proves nothing by itself. We see two ways to check it, and they are not equally ready.
-
-- **Compare the result with what happened.** This way needs no sensors. A forecast is written down before the event together with a time limit and the condition for a hit, then checked against an independent source, counting both hits and misses; this is how [GFS](../PRODUCT_GFS.md) is meant to work. For a painting the experts of [ASRP.art](../PRODUCT_ART.md) check the documents. Dancers will be able to repeat a movement with sensors on; this is the plan of [ASRP.dance](../PRODUCT_DANCE.md). The rules are clear today, but we have no series of checked forecasts yet.
-- **Measure the state itself.** This way needs devices: [Inspira-X](../PRODUCT_INSPIRA_X.md) records breathing, a BCI (neural interface) takes brain signals. Here we are at the very beginning. We have no data on how viewers react to a painting. And even when we do, a viewer's response will say nothing about the author's state and will not tell a person's work from a program's. So for us measurement is a hypothesis so far, not a method of valuation.
-
-A check gives grounds for valuation, but it sets no price. A device's signal does not say what a work is worth: the author and the buyer decide that.
-
-## What it includes
-
-<a href="../PRODUCT_GFS.md"><img align="left" width="84" src="../assets/sections/tile-p-dream.svg" alt="Dream diary"></a>
-**[Dream diary](../PRODUCT_GFS.md)** · running<br>
-A dream can be written into the diary in the [school's bot](https://t.me/Arcanum12th_BOT). The plan is to give each record a number and its author's name.<br clear="left">
-
-<a href="../PRODUCT_ART.md"><img align="left" width="84" src="../assets/sections/tile-p-art.svg" alt="Paintings and other works"></a>
-**[Paintings and other works](../PRODUCT_ART.md)** · built<br>
-On the ASRP.art platform an artist files a work with its description, and three experts check the documents. Sales are in development.<br clear="left">
-
-<a href="../PRODUCT_DANCE.md"><img align="left" width="84" src="../assets/sections/tile-p-dance.svg" alt="Movement and dance"></a>
-**[Movement and dance](../PRODUCT_DANCE.md)** · planned<br>
-A person will record a movement of their own, dancers will repeat it with sensors on, and the school will teach it under the author's name. This is the task of ASRP.dance.<br clear="left">
-
-<a href="../PRODUCT_GFS.md"><img align="left" width="84" src="../assets/sections/tile-p-gfs.svg" alt="Forecasts"></a>
-**[Forecasts](../PRODUCT_GFS.md)** · in development<br>
-The GFS system will compare the records of many people with news and events. As its authors intend, people act as its sensors; that this works is still to be shown. So the dream diary in the bot is not an extra for it but the entrance: without daily records it has nothing to compare. Companies may become the buyers of forecasts.<br clear="left">
-
-<a href="../PRODUCT_EXCHANGE.md"><img align="left" width="84" src="../assets/sections/tile-p-tarot.svg" alt="Tarot spreads, ideas and insights"></a>
-**[Tarot spreads, ideas and insights](../PRODUCT_EXCHANGE.md)** · planned<br>
-A spread, a solution to a problem or a sudden insight will also become a record with an author. Tarot here is a practice and a language of images, not a way to learn the future.<br clear="left">
-
-## How it will work
-
-<picture><source media="(max-width: 600px)" srcset="../assets/sections/story-gms-mobile.en.svg"><img src="../assets/sections/story-gms.en.svg" width="100%" alt="Create, record, check, decide, be rewarded"></picture>
-
-Every step has a project behind it:
-
-- **Record.** [Global Mental System (GMS)](../PRODUCT_GMS.md) is the shared network that keeps the works and shows who the author is.
-- **Check.** Experts of [ASRP.art](../PRODUCT_ART.md) look at a painting's documents, and sensors in [ASRP.dance](../PRODUCT_DANCE.md) will check a movement. Dreams and forecasts are the job of [GFS](../PRODUCT_GFS.md). One dream proves nothing, and a match found after the news is not yet a forecast; the rule of the check is described above. No log of forecasts exists yet; it has to be set up. The idea is that those who are accurate more often will gain a higher rating.
-- **Decide.** The author chooses: keep the work, sell it, or let others use it for a fee. The [ASRP.exchange](../PRODUCT_EXCHANGE.md) is meant for this.
-- **Be rewarded.** Besides payment the author will get [Kapusta](../PRODUCT_KAPUSTA.md). Today it is an internal balance in the bot; later a reward and a rating.
-
-## What the buyer acquires
-
-In the scheme of the [2025 paper](https://doi.org/10.33140/JIBF.03.01.03) the decisions belong to the author. The first: keep the record or offer it to others. The second: pass the rights in full or grant a licence to use it. The chosen kind of rights is assigned to the author in their account. When a buyer comes, [ASRP.exchange](../PRODUCT_EXCHANGE.md) asks [GMS](../PRODUCT_GMS.md) for the records that fit the buyer's task and, once the choice is made, arranges the transfer of the rights or the licence. This is a design: there is no database and no exchange yet, and no deals have been made.
-
-Suppose a dance studio wants to include in its classes an author's sequence of movements for the fingers of both hands, and by then [ASRP.dance](../PRODUCT_DANCE.md) has established which changes in brain activity are reproducibly linked to it. Today there is neither such a result nor such a buyer. The author grants the studio a licence for their protocol and for the recording of its performance. Nobody thereby gains exclusive rights to the exercises from the 2023 paper or to traditional gestures. Whether to open the performers' own signal recordings to researchers is a separate decision: permission to teach a movement gives no access to personal data.
-
-A token in the paper is a way to write an object and the terms of a deal into a register. An entry in a register does not confirm that a state has been measured or reproduced. In the studio example the subject of the contract is clear already at the level of teaching materials. Whether information about a performer's state has a value of its own remains to be found out.
-
-## An example: the road of one image
-
-Suppose that for several nights you dream of a whale over a city. You write these dreams into the diary, and then you paint the whale. The image is one, the records are two: the lines in the diary and the painting. Below is the road of the first, step by step; for the painting it starts at [ASRP.art](../PRODUCT_ART.md).
-
-<a href="../SCHOOL.md"><picture><source media="(max-width: 600px)" srcset="../assets/sections/step-1-bot-mobile.en.svg"><img src="../assets/sections/step-1-bot.en.svg" width="100%" alt="Tell the bot your dream. Write it into the dream diary in the school&#x27;s bot."></picture></a>
-
-Open the [school's bot](https://t.me/Arcanum12th_BOT) and write the dream into the diary. For activity the bot gives [Kapusta](../PRODUCT_KAPUSTA.md), an internal balance that pays for a dream interpretation or a comic. The [Arcanum12th school](../SCHOOL.md) teaches people to remember and steer their dreams.
-
-<a href="../PRODUCT_GMS.md"><picture><source media="(max-width: 600px)" srcset="../assets/sections/step-2-gms-mobile.en.svg"><img src="../assets/sections/step-2-gms.en.svg" width="100%" alt="GMS will name the author. In this network the dream gets a number and your name."></picture></a>
-
-The **[Global Mental System (GMS)](../PRODUCT_GMS.md)** is meant to be a network of people, their states of mind and the rights to them. A record will enter the base and get a category and a number, and the author's account will show who owns what. [A 2025 paper](https://doi.org/10.33140/JIBF.03.01.03) describes the design; the base is still to be built.
-
-<a href="../PRODUCT_GFS.md"><picture><source media="(max-width: 600px)" srcset="../assets/sections/step-3-gfs-mobile.en.svg"><img src="../assets/sections/step-3-gfs.en.svg" width="100%" alt="GFS will check the news. The forecasting system matches the dream with real events."></picture></a>
-
-The **[Global Forecasting System (GFS)](../PRODUCT_GFS.md)** is the forecasting part of the network. An algorithm will pick places, people and objects out of the dream and match them with the news. If two texts share places, people and objects, a researcher compares them. But if the news is already out, this is only a likeness of texts. A forecast needs a dated record about a future event, a deadline and a rule for what counts as a hit; after the deadline the misses are counted too. For events in nature, [EcoMonitor](../PRODUCT_ECOMONITOR.md) is planned as the source to check against. The way to connect a client's program is ready; there are no regular forecasts yet.
-
-<a href="../PRODUCT_EXCHANGE.md"><picture><source media="(max-width: 600px)" srcset="../assets/sections/step-4-exchange-mobile.en.svg"><img src="../assets/sections/step-4-exchange.en.svg" width="100%" alt="You decide what is next. Sell the dream or license it on ASRP.exchange."></picture></a>
-
-**[ASRP.exchange](../PRODUCT_EXCHANGE.md)** will be the place where a buyer describes what they are looking for and the exchange finds matching records: dreams, forecasts, art, Tarot spreads. The author can keep the dream, sell it outright or license it.
-
-<a href="../PRODUCT_KAPUSTA.md"><picture><source media="(max-width: 600px)" srcset="../assets/sections/step-5-kapusta-mobile.en.svg"><img src="../assets/sections/step-5-kapusta.en.svg" width="100%" alt="Kapusta marks your part. Today a balance in the bot, later a reward and a rating."></picture></a>
-
-**[Kapusta](../PRODUCT_KAPUSTA.md)** is an internal balance today: people earn and spend it in the bot. The plan is to make it a reward for a contribution, a bigger one when an event confirms the dream, and the author's rating.
-
-## What helps a person
-
-To create, a person needs skill, strength and understanding with others. The [school](../SCHOOL.md) teaches the skill; two more projects are planned.
-
-<a href="../PRODUCT_DRIFT.md"><img align="left" width="84" src="../assets/sections/tile-p-drift.svg" alt="ASRP.drift"></a>
-**[ASRP.drift](../PRODUCT_DRIFT.md)** · planned<br>
-The project's question: can one measure how attuned a team is, and is that linked with its shared result. Its second role: to collect records from several people at once, for example viewers of one painting.<br clear="left">
-
-<a href="../PRODUCT_BODY_FOOD.md"><img align="left" width="84" src="../assets/sections/tile-p-food.svg" alt="Body Food System"></a>
-**[Body Food System](../PRODUCT_BODY_FOOD.md)** · planned<br>
-A personal food plan that takes a person's genetic data into account. It is meant as a shared part of the courses on dreams, extrasensory perception and bodybuilding.<br clear="left">
-
-## What comes into the network and what goes out
-
-<picture><source media="(max-width: 600px)" srcset="../assets/sections/story-links-gms-mobile.en.svg"><img src="../assets/sections/story-links-gms.en.svg" width="100%" alt="By plan, dreams from the diary, paintings and movements will come into the GMS network; records for GFS and works for the exchange will go out. One thing works today: the bot gives Kapusta for a recorded dream"></picture>
-
-**Exists today**
-
-- **Dream → Kapusta.** The school bot gives [Kapusta](../PRODUCT_KAPUSTA.md) for a recorded dream.
-
-**Being built or planned**
-
-- **Diary → GMS.** A dream from the bot will be kept in [GMS](../PRODUCT_GMS.md) under its author's name.
-- **GMS → GFS.** With the author's permission [GFS](../PRODUCT_GFS.md) will compare the dream with events.
-- **GFS → exchange.** Forecasts will appear on [ASRP.exchange](../PRODUCT_EXCHANGE.md), and a forecast that came true will raise the rating of the person who made it.
-- **Painting and dance → GMS.** Works of [ASRP.art](../PRODUCT_ART.md) and movements of [ASRP.dance](../PRODUCT_DANCE.md) will join the network with the author's name.
-
-[All links of this section in a diagram](../HOW_PROJECTS_CONNECT.md#rights-and-forecasts).
-
-Who passes what to whom across the ecosystem is drawn on the page [How the projects connect](../HOW_PROJECTS_CONNECT.md).
+[GMS connections](../HOW_PROJECTS_CONNECT.md#rights-and-forecasts) · [Revenue models](../PRODUCT_LINES.md) · [Market proposal](../PATHS_TO_MONEY_PRODUCTS.md#gms--banchenko-market)
 
 ## Where next
 
-You have seen how work of the mind gets an author. Next: how such ideas become paintings and devices. **[Art, devices, objects →](ART_AND_GOODS.md)**
+You have seen how we approach the value of personal experience. Next: the related projects — art, instruments and the objects we make. **[Art, devices, objects →](ART_AND_GOODS.md)**
 
 <a href="ART_AND_GOODS.md"><picture><source media="(max-width: 600px)" srcset="../assets/sections/gate-art-mobile.en.svg"><img src="../assets/sections/gate-art.en.svg" width="100%" alt="Art, devices, objects"></picture></a>
 

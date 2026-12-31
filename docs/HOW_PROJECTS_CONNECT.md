@@ -13,7 +13,7 @@
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-how-projects-connect-mobile.en.svg"><img src="assets/sections/facts-how-projects-connect.en.svg" width="100%" alt="In short. Studies: become courses (running); Studies: are published (running); The school&#x27;s bot: keeps a dream diary (running); 72 links: planned or being built"></picture>
 
-**On this page:** [All links, group by group](#all-links-group-by-group) · [Research](#research) · [School](#school) · [Devices, teams and nature](#devices-teams-and-nature) · [Rights and forecasts](#rights-and-forecasts) · [Art and movement](#art-and-movement) · [Goods and nutrition](#goods-and-nutrition) · [Media and journal](#media-and-journal) · [Shared base](#shared-base) · [Pages of the projects](#pages-of-the-projects) · [Where next](#where-next)
+**On this page:** [All links, group by group](#all-links-group-by-group) · [Research](#research) · [School](#school) · [Devices, teams and nature](#devices-teams-and-nature) · [Rights and forecasts](#rights-and-forecasts) · [Art and movement](#art-and-movement) · [Goods and nutrition](#goods-and-nutrition) · [Media](#media) · [Shared base](#shared-base) · [Pages of the projects](#pages-of-the-projects) · [Where next](#where-next)
 
 <!-- section-nav:end -->
 
@@ -66,8 +66,10 @@ A picture shows who is linked with whom. The table under it explains each link i
 | 17. field emitter → [DAAT crystal](PRODUCT_DAAT_CRYSTAL.md) | The crystal study plans to use the same emitter.<br>*Stage:* planned or being built |
 | 18. field emitter → [“Channel 19” chocolate](GOODS_AND_CROWDFUNDING.md) | The chocolate is named after channel 19 of the emitter; it is a name only, no effect is claimed.<br>*Stage:* planned or being built |
 | 19. plasma, yeast, plants → ASRP.science | The field pilots are published as article 003, which calls its result preliminary.<br>*Stage:* **exists today** |
+| 82. ASRP.science → ASRP.media | The media is to retell journal articles in plain words; none has been retold yet.<br>*Stage:* planned or being built |
+| 83. ASRP.science → [asrp.tech](TECH_BACKBONE.md) | ASRP.science uses the common ASRP account.<br>*Stage:* **exists today** |
 
-The other numbers in the picture: [School](#school): 29, 32; [Devices, teams and nature](#devices-teams-and-nature): 45, 52, 55; [Shared base](#shared-base): 88, 92.
+The other numbers in the picture: [School](#school): 29, 32; [Devices, teams and nature](#devices-teams-and-nature): 44, 45, 52, 55; [Shared base](#shared-base): 88, 92.
 
 ## School
 
@@ -96,7 +98,7 @@ The other numbers in the picture: [School](#school): 29, 32; [Devices, teams and
 | 38. engineering courses (6) → neurointerface | Graduates of the engineering courses are to work on ASRP’s own neurointerface.<br>*Stage:* planned or being built |
 | 39. engineering courses (6) → shop | A kit for the embedded systems course is planned for September 2027.<br>*Stage:* planned or being built |
 
-The other numbers in the picture: [Research](#research): 2, 9, 13; [Devices, teams and nature](#devices-teams-and-nature): 40, 41, 46, 47; [Goods and nutrition](#goods-and-nutrition): 76, 78, 79, 80, 81; [Media and journal](#media-and-journal): 84, 85; [Shared base](#shared-base): 89.
+The other numbers in the picture: [Research](#research): 2, 9, 13; [Devices, teams and nature](#devices-teams-and-nature): 40, 41, 46, 47; [Goods and nutrition](#goods-and-nutrition): 76, 78, 79, 80, 81; [Media](#media): 84, 85; [Shared base](#shared-base): 89.
 
 ## Devices, teams and nature
 
@@ -174,22 +176,20 @@ The other numbers in the picture: [Research](#research): 6, 7; [School](#school)
 | 80. Body Food System → [Extrasensory Perception](SCHOOL.md) | Body Food System is to become the nutrition part of the Extrasensory Perception course.<br>*Stage:* planned or being built |
 | 81. Body Food System → [Bodybuilding](SCHOOL.md) | Body Food System is to become the nutrition part of the bodybuilding course.<br>*Stage:* planned or being built |
 
-The other numbers in the picture: [Research](#research): 16, 17, 18; [School](#school): 31, 34, 35, 39; [Devices, teams and nature](#devices-teams-and-nature): 43; [Art and movement](#art-and-movement): 72; [Media and journal](#media-and-journal): 86.
+The other numbers in the picture: [Research](#research): 16, 17, 18; [School](#school): 31, 34, 35, 39; [Devices, teams and nature](#devices-teams-and-nature): 43; [Art and movement](#art-and-movement): 72; [Media](#media): 86.
 
-## Media and journal
+## Media
 
-<picture><source media="(max-width: 600px)" srcset="assets/links/region-7-media-mobile.en.svg"><img src="assets/links/region-7-media.en.svg" width="100%" alt="Links of the group “Media and journal”: a project on the left, those it is linked with on the right, and what links them on the line."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/links/region-7-media-mobile.en.svg"><img src="assets/links/region-7-media.en.svg" width="100%" alt="Links of the group “Media”: a project on the left, those it is linked with on the right, and what links them on the line."></picture>
 
 | Who with whom | What links them |
 |---|---|
-| 82. [ASRP.science](PRODUCT_JOURNAL.md) → [ASRP.media](PRODUCT_MEDIA.md) | The media is to retell journal articles in plain words; none has been retold yet.<br>*Stage:* planned or being built |
-| 83. ASRP.science → [asrp.tech](TECH_BACKBONE.md) | ASRP.science uses the common ASRP account.<br>*Stage:* **exists today** |
-| 84. ASRP.media → [Arcanum12th](SCHOOL.md) | Articles link to the school; the readers who followed were not counted.<br>*Stage:* **exists today** |
+| 84. [ASRP.media](PRODUCT_MEDIA.md) → [Arcanum12th](SCHOOL.md) | Articles link to the school; the readers who followed were not counted.<br>*Stage:* **exists today** |
 | 85. ASRP.media → [bot with a dream diary](SCHOOL.md) | Articles invite readers to the bot with the dream diary.<br>*Stage:* **exists today** |
 | 86. ASRP.media → [shop](GOODS_AND_CROWDFUNDING.md) | Banners in articles are to lead to goods of the shop.<br>*Stage:* planned or being built |
-| 87. ASRP.media → asrp.tech | ASRP.media uses the common ASRP account.<br>*Stage:* **exists today** |
+| 87. ASRP.media → [asrp.tech](TECH_BACKBONE.md) | ASRP.media uses the common ASRP account.<br>*Stage:* **exists today** |
 
-The other numbers in the picture: [Research](#research): 1, 8, 19; [Devices, teams and nature](#devices-teams-and-nature): 44; [Shared base](#shared-base): 91.
+The other numbers in the picture: [Research](#research): 8, 82; [Shared base](#shared-base): 91.
 
 ## Shared base
 
@@ -203,7 +203,7 @@ The other numbers in the picture: [Research](#research): 1, 8, 19; [Devices, tea
 | 91. agents hierarchy → [ASRP.media](PRODUCT_MEDIA.md) | A newsroom of agents prepares drafts; people decide on publication.<br>*Stage:* **exists today** |
 | 92. [work for companies](CONTRACT_ENGINEERING.md) → ASRP research | ASRP intends to put part of the income from engineering orders into research; no such payment is recorded yet.<br>*Stage:* planned or being built |
 
-The other numbers in the picture: [School](#school): 22, 23; [Devices, teams and nature](#devices-teams-and-nature): 54; [Rights and forecasts](#rights-and-forecasts): 62; [Art and movement](#art-and-movement): 66; [Goods and nutrition](#goods-and-nutrition): 73; [Media and journal](#media-and-journal): 83, 87.
+The other numbers in the picture: [School](#school): 22, 23; [Devices, teams and nature](#devices-teams-and-nature): 54; [Rights and forecasts](#rights-and-forecasts): 62; [Art and movement](#art-and-movement): 66; [Goods and nutrition](#goods-and-nutrition): 73; [Research](#research): 83; [Media](#media): 87.
 
 <!-- links:end -->
 

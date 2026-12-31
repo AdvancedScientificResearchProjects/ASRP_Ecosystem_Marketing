@@ -39,8 +39,8 @@
   },
   {
    "id": "media",
-   "en": "Media and journal",
-   "ru": "Медиа и журнал"
+   "en": "Media",
+   "ru": "Медиа"
   },
   {
    "id": "base",
@@ -122,6 +122,16 @@
    "ru": "QTDSA",
    "icon": [],
    "stage": "plan"
+  },
+  {
+   "id": "science",
+   "region": "research",
+   "en": "ASRP.science",
+   "ru": "ASRP.science",
+   "icon": [
+    "science"
+   ],
+   "stage": "on"
   },
   {
    "id": "school",
@@ -390,16 +400,6 @@
     "bfs"
    ],
    "stage": "plan"
-  },
-  {
-   "id": "science",
-   "region": "media",
-   "en": "ASRP.science",
-   "ru": "ASRP.science",
-   "icon": [
-    "science"
-   ],
-   "stage": "on"
   },
   {
    "id": "media",

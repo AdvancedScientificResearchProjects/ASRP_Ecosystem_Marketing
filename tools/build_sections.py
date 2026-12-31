@@ -127,6 +127,7 @@ def pic(n, alt, lang, href=None):
 def cover(k, d, i, lang):
     """The section's opening picture: the drawn SVG, or one raster picture shared by both languages when the section names a `cover`."""
     c = d.get("cover")
+    if d.get("header"): return pic(d["header"], d["desc"][i], lang)      # a drawn header in the style of the main cover, kept as a ready file
     if not c: return pic("open-" + k, d["desc"][i], lang)
     return f'<picture><source media="(max-width: 600px)" srcset="../assets/sections/{c}-mobile.jpg"><img src="../assets/sections/{c}.jpg" width="100%" alt="{html.escape(d["desc"][i])}"></picture>'
 def page(k, lang):
@@ -190,8 +191,7 @@ if "--text" not in sys.argv:
     for k in only:
         d = P[k]
         for lang in ("ru", "en"):
-            if not d.get("cover"): openings(k, d, lang)
-            if k == "gms": steps(lang)
+            if not d.get("cover") and not d.get("header"): openings(k, d, lang)
             for it in d["body"]:
                 if it[0] in ("story", "fan", "road", "links"): globals()[it[0]](it, d["col"], lang)
         for it in d["body"]:

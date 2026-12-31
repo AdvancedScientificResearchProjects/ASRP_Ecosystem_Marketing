@@ -11,7 +11,7 @@ TOUR = {"company": ("Вы познакомились с людьми. Дальш
  "research": ("Вы узнали, как рождается статья. Дальше: кто о ней рассказывает.", "You have seen how a paper is born. Next: who tells the world about it."),
  "media": ("Вы узнали, где об этом читают и смотрят. Дальше: где этому учат.", "You have seen where people read and watch. Next: where they learn."),
  "school": ("Вы узнали, чему здесь учат. Дальше: как у снов, картин и идей появятся автор и цена.", "You have seen what is taught here. Next: how dreams, paintings and ideas can get an author and a price."),
- "gms": ("Вы узнали, как работа ума получает автора. Дальше: как такие идеи становятся картинами и приборами.", "You have seen how work of the mind gets an author. Next: how such ideas become paintings and devices."),
+ "gms": ("Вы узнали, как мы подходим к ценности личного опыта. Дальше: связанные проекты — искусство, измерительные приборы и предметы, которые мы создаём.", "You have seen how we approach the value of personal experience. Next: the related projects — art, instruments and the objects we make."),
  "art": ("Вы узнали об искусстве, приборах и вещах. Дальше: как они и всё остальное приносят деньги.", "You have seen the art, the devices and the objects. Next: how they and everything else bring in money."),
  "earn": ("Вы узнали, откуда приходят деньги. Дальше: как к этому присоединиться.", "You have seen where the money comes from. Next: how to join in."),
  "partners": ("Вы узнали, с чего начать вместе. Дальше: на какой технике всё это держится.", "You have seen how to start together. Next: the technology underneath."),

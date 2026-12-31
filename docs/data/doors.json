@@ -2158,7 +2158,8 @@
      ],
      "sub": "GFS: сны и проверка по фактам",
      "desc": "Линия времени. Сначала прогноз записывают и отмечают время, потом происходит событие, потом о нём пишут в новостях. Внизу два одинаковых знака: считать нужно и попадания, и промахи. Пунктир означает, что такого журнала прогнозов пока нет.",
-     "reason": "Вы узнали, как сон сравнивают с новостями. Дальше: где автор сможет предложить свою запись."
+     "reason": "Вы узнали, как сон сравнивают с новостями. Дальше: где автор сможет предложить свою запись.",
+     "hdesc": "Глобус и люди под ним; от каждого человека к глобусу идёт дуга света. Это образ сети, которую мы проектируем: прогноз строится по записям многих участников, и вклад каждого нужно уметь оценить. Рисунок не показывает реальные данные, проверенный прогноз или выплаты. Вокруг пять проектов: Arcanum12th работает, «Капуста» построена, GFS в разработке, GMS и ASRP.exchange в планах."
     },
     "en": {
      "head": [
@@ -2167,7 +2168,8 @@
      ],
      "sub": "GFS: dreams checked against facts",
      "desc": "A time line. First the forecast is written down and the time is noted, then the event happens, then the news reports it. Below are two signs of equal size: both hits and misses must be counted. The dotted lines mean that such a log of forecasts does not exist yet.",
-     "reason": "You have seen how a dream is set beside the news. Next: where an author could offer a record."
+     "reason": "You have seen how a dream is set beside the news. Next: where an author could offer a record.",
+     "hdesc": "A globe with people beneath it; an arc of light runs from each person to the globe. It is an image of the network we are designing: a forecast is built from the records of many participants, and each contribution has to be assessed. The picture shows no real data, no tested forecast and no payouts. Around it are five projects: Arcanum12th is running, Kapusta is built, GFS is in development, GMS and ASRP.exchange are planned."
     },
     "facts": [
      {
@@ -2226,7 +2228,8 @@
        "an algorithm takes markers out of each text: places, people, objects, companies"
       ]
      }
-    ]
+    ],
+    "header": "header-product-gfs"
    },
    "PRODUCT_EXCHANGE": {
     "icon": "exchange",

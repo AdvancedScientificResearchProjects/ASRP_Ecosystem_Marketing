@@ -33,7 +33,7 @@
   {
    "id": "privacy",
    "title": "Ссылки на репозитории патентных заявок",
-   "why": "Вместо ссылок указаны номера заявок. Номера и стадии заявок остались."
+   "why": "Вместо ссылок на отдельные репозитории указаны номера заявок, а за карточками заявок страницы отсылают в Патентный хаб ASRP: так решил владелец репозитория 31 декабря 2026 года. Номера и стадии заявок остались."
   },
   {
    "id": "review",
@@ -2675,6 +2675,34 @@
    "page": "docs/MONEY_ENGINE_TZ",
    "reason": "tz-earlier",
    "since": "284ece3"
+  },
+  {
+   "lang": "ru",
+   "was": "Публичные репозитории с документацией ниже.",
+   "is": "Карточку каждой заявки ведёт Патентный хаб ASRP: все наши ссылки на патентные материалы ведут туда.",
+   "page": "docs/RESEARCH_AND_IP",
+   "reason": "privacy"
+  },
+  {
+   "lang": "ru",
+   "was": "Заявление проекта; репозитории приведены, содержимое не читалось",
+   "is": "Заявление проекта; карточки заявок ведёт Патентный хаб ASRP, тексты заявок не читались",
+   "page": "docs/RESEARCH_AND_IP",
+   "reason": "privacy"
+  },
+  {
+   "lang": "en",
+   "was": "Public documentation repositories are listed below.",
+   "is": "The card of every application is kept in the ASRP Patents Hub: all our links to patent material lead there.",
+   "page": "docs/RESEARCH_AND_IP",
+   "reason": "privacy"
+  },
+  {
+   "lang": "en",
+   "was": "Project statement; repositories linked, contents not read",
+   "is": "Project statement; the cards of the applications are kept in the ASRP Patents Hub, the texts of the applications were not read",
+   "page": "docs/RESEARCH_AND_IP",
+   "reason": "privacy"
   }
  ]
 }

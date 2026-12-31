@@ -124,7 +124,7 @@
 <a name="портфель-исследований-и-патентов"></a>
 ## Исследования и патентные заявки
 
-**Семь патентных заявок в шести семействах: шесть национальных заявок в Казпатент (Республика Казахстан)<!-- /claim:s-rip-seven-applications --> и одна заявка PCT<!-- /claim:s-rd-seven-applications --> <!-- claim:s-rip-pct-withdrawn -->(PCT/KZ2026/000010, считается отозванной с 12.05.2026)<!-- /claim:s-rip-pct-withdrawn -->; <!-- claim:s-rip-none-granted -->ни одна не выдана.<!-- /claim:s-rip-none-granted -->** <!-- claim:s-rd-filed-by-individuals -->Заявители — сами изобретатели; <!-- claim:s-rip-filed-by-individuals -->уступка прав компании ASRP не задокументирована<!-- /claim:s-rip-filed-by-individuals -->, «ТОО ПНИР» — адрес для патентной переписки.<!-- /claim:s-rd-filed-by-individuals --> Номера и статусы заявок — по [Научному хабу ASRP](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/patents/README.ru.md). Публичные репозитории с документацией ниже.
+**Семь патентных заявок в шести семействах: шесть национальных заявок в Казпатент (Республика Казахстан)<!-- /claim:s-rip-seven-applications --> и одна заявка PCT<!-- /claim:s-rd-seven-applications --> <!-- claim:s-rip-pct-withdrawn -->(PCT/KZ2026/000010, считается отозванной с 12.05.2026)<!-- /claim:s-rip-pct-withdrawn -->; <!-- claim:s-rip-none-granted -->ни одна не выдана.<!-- /claim:s-rip-none-granted -->** <!-- claim:s-rd-filed-by-individuals -->Заявители — сами изобретатели; <!-- claim:s-rip-filed-by-individuals -->уступка прав компании ASRP не задокументирована<!-- /claim:s-rip-filed-by-individuals -->, «ТОО ПНИР» — адрес для патентной переписки.<!-- /claim:s-rd-filed-by-individuals --> Номера и статусы заявок — по [Научному хабу ASRP](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/patents/README.ru.md). Карточку каждой заявки ведёт [Патентный хаб ASRP](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub): все наши ссылки на патентные материалы ведут туда.
 
 <sub># · Патентная заявка · № заявки · Статус</sub>
 
@@ -198,7 +198,7 @@
 
 <img align="left" width="44" src="assets/sections/in-link-proof-134.svg" alt=""> **ЗАЯВЛЕНО** · Методика синхронизации снов: препринт январь 2024, затем опубликованная статья<br>*Подтверждение:* RG 377492383 и 378492219 вернули 403; журнал на странице не назван<br clear="left">
 
-<img align="left" width="44" src="assets/sections/in-check-proof-134.svg" alt=""> **ПРОВЕРЕНО** · <!-- claim:rip-seven-doc-repos -->Для шести патентных заявок и авторского права Body Food System существуют семь публичных репозиториев документации<!-- /claim:rip-seven-doc-repos --><br>*Подтверждение:* Все семь адресов вернули 200 17.11.2026; теперь на странице вместо ссылок даны номера заявок<br clear="left">
+<img align="left" width="44" src="assets/sections/in-check-proof-134.svg" alt=""> **ПРОВЕРЕНО** · <!-- claim:rip-seven-doc-repos -->Для шести патентных заявок и авторского права Body Food System существуют семь публичных репозиториев документации<!-- /claim:rip-seven-doc-repos --><br>*Подтверждение:* Все семь адресов вернули 200 17.11.2026; на этой странице даны номера заявок, а за карточками заявок мы отсылаем в Патентный хаб ASRP<br clear="left">
 
 <img align="left" width="44" src="assets/sections/in-link-proof-205.svg" alt=""> **ЗАЯВЛЕНО** · Все шесть национальных заявок поданы через Kazpatent под указанными номерами заявок (KZ 2025/1096.1, 2026/0347.1, 2025/0592.1, 2025/1097.1, 2025/1095.1, 2025/0914.1); заявка PCT по ASRP.art (PCT/KZ2026/000010) считается отозванной с 12.05.2026<br>*Подтверждение:* Номера совпадают с Научным хабом ASRP; репозитории принадлежат самому проекту; записи реестра Kazpatent не приведены и не проверялись<br clear="left">
 
@@ -206,7 +206,7 @@
 
 <img align="left" width="44" src="assets/sections/in-link-proof-170.svg" alt=""> **ЗАЯВЛЕНО** · Body Food System зарегистрирована как US Copyright TXu002116250 (<!-- claim:s-rip-bfs-date -->дата регистрации 08.09.2018 по Хабу патентов ASRP; раньше здесь стоял 2024<!-- /claim:s-rip-bfs-date -->)<br>*Подтверждение:* Номер указан; репозиторий вернул 200; запись U.S. Copyright Office не приведена и не проверялась<br clear="left">
 
-<img align="left" width="44" src="assets/sections/in-link-proof-134.svg" alt=""> **ЗАЯВЛЕНО** · Изобретатели в патентных заявках — Овсянникова В.А., Капустин М.М., Банченко Д.Ю.<br>*Подтверждение:* Заявление проекта; репозитории приведены, содержимое не читалось<br clear="left">
+<img align="left" width="44" src="assets/sections/in-link-proof-134.svg" alt=""> **ЗАЯВЛЕНО** · Изобретатели в патентных заявках — Овсянникова В.А., Капустин М.М., Банченко Д.Ю.<br>*Подтверждение:* Заявление проекта; карточки заявок ведёт Патентный хаб ASRP, тексты заявок не читались<br clear="left">
 
 <img align="left" width="44" src="assets/sections/in-question-proof-134.svg" alt=""> **НЕ ПРОВЕРЕНО** · Стадии патентных заявок различаются в английской и русской версиях (GFS, Inspira-X)<br>*Подтверждение:* Языковые версии различаются: по-русски для GFS — ответ на формальную экспертизу отправлен, для Inspira-X — ожидает; не устранено<br clear="left">
 

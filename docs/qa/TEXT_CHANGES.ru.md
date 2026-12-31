@@ -193,7 +193,7 @@
 
 ## Ссылки на репозитории патентных заявок
 
-**Почему.** Вместо ссылок указаны номера заявок. Номера и стадии заявок остались.
+**Почему.** Вместо ссылок на отдельные репозитории указаны номера заявок, а за карточками заявок страницы отсылают в Патентный хаб ASRP: так решил владелец репозитория 31 декабря 2026 года. Номера и стадии заявок остались.
 
 **Русские страницы**
 
@@ -204,6 +204,8 @@
 | репозиторий патента | номер заявки или регистрации вместо ссылки на репозиторий<br>*[ECOSYSTEM](../ECOSYSTEM.ru.md)* |
 | репозиторий документации | номер заявки или регистрации вместо ссылки на репозиторий<br>*[ECOSYSTEM](../ECOSYSTEM.ru.md)* |
 | Все семь адресов denisbanchenko/​Kazpatent_* вернули 200 17.11.2026 | Номера, стадии и даты заявок без адресов репозиториев<br>*[RESEARCH AND IP](../RESEARCH_AND_IP.ru.md)* |
+| Публичные репозитории с документацией ниже. | Карточку каждой заявки ведёт Патентный хаб ASRP: все наши ссылки на патентные материалы ведут туда.<br>*[RESEARCH AND IP](../RESEARCH_AND_IP.ru.md)* |
+| Заявление проекта; репозитории приведены, содержимое не читалось | Заявление проекта; карточки заявок ведёт Патентный хаб ASRP, тексты заявок не читались<br>*[RESEARCH AND IP](../RESEARCH_AND_IP.ru.md)* |
 
 **Английские страницы**
 
@@ -214,6 +216,8 @@
 | patent repo | the number of the application or registration instead of a repository link<br>*[ECOSYSTEM](../ECOSYSTEM.ru.md)* |
 | documentation repo | the number of the application or registration instead of a repository link<br>*[ECOSYSTEM](../ECOSYSTEM.ru.md)* |
 | All seven denisbanchenko/​Kazpatent_* URLs returned 200 on 2026-11-17 | Numbers, stages and dates of the applications without repository addresses<br>*[RESEARCH AND IP](../RESEARCH_AND_IP.ru.md)* |
+| Public documentation repositories are listed below. | The card of every application is kept in the ASRP Patents Hub: all our links to patent material lead there.<br>*[RESEARCH AND IP](../RESEARCH_AND_IP.ru.md)* |
+| Project statement; repositories linked, contents not read | Project statement; the cards of the applications are kept in the ASRP Patents Hub, the texts of the applications were not read<br>*[RESEARCH AND IP](../RESEARCH_AND_IP.ru.md)* |
 
 ## Слова о рецензировании
 

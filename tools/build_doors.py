@@ -114,7 +114,7 @@ def page(pg, X, text):
     title, body = split(text); short = lambda q: SHORT[q][i]; kids = [q for q, _ in kin(k)]; ST_ = {v: n for n, v in reversed(WORDS[X].items())}
     facts = "; ".join(f"{x[X][0]}: {x[X][1]}" + (f" ({ST_[x['stage']]})" if x["stage"] else "") for x in d["facts"])
     heads = [x for x in re.findall(r"^## (.+)$", re.sub(r"^```.*?^```", "", body, flags=re.S | re.M), re.M)] + [w["next"]]
-    top = ([f"**{w['stage']}:** " + f'<img src="{a}assets/sections/stage-{list(WORDS[X]).index(ST_[d["stage"]])}.{X}.svg" height="24" align="absmiddle" alt="{ST_[d["stage"]]}">'] if d["stage"] else []) + [picture("open-" + s, t["desc"], X, a), f"*{t['desc']}*", picture("facts-" + s, f"{w['main']}. {facts}", X, a), *contents(heads, X)]
+    top = ([f"**{w['stage']}:** " + f'<img src="{a}assets/sections/stage-{list(WORDS[X]).index(ST_[d["stage"]])}.{X}.svg" height="24" align="absmiddle" alt="{ST_[d["stage"]]}">'] if d["stage"] else []) + ([picture(d["header"], t["hdesc"], X, a), f"*{t['hdesc']}*"] if d.get("header") else [picture("open-" + s, t["desc"], X, a), f"*{t['desc']}*"]) + [picture("facts-" + s, f"{w['main']}. {facts}", X, a), *contents(heads, X)]
     nx = d["next"]; q = nx[5:] if nx[:5] == "door:" else None; nt = P[q]["t"][i] if q else short(nx); nu = door(q, X, f) if q else link_to(nx, X, f)
     sis = [(("here-" if p == pg else "mini-") + low(p), short(p), None if p == pg else link_to(p, X, f)) for p in kids]; dn, du = P[k]["t"][i], door(k, X, f)
     foot = ["## " + w["next"], f"{t['reason']} **[{nt} →]({nu})**", picture(("gate-" + q) if q else "go-" + low(nx), nt, X, a, nu), f"**{w['also']}**", tiles(sis, X, a), names(sis)]

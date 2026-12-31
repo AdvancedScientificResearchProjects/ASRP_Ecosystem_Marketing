@@ -9,9 +9,9 @@
 
 **Stage:** <img src="assets/sections/stage-2.en.svg" height="24" align="absmiddle" alt="in development">
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-gfs-mobile.en.svg"><img src="assets/sections/open-product-gfs.en.svg" width="100%" alt="A time line. First the forecast is written down and the time is noted, then the event happens, then the news reports it. Below are two signs of equal size: both hits and misses must be counted. The dotted lines mean that such a log of forecasts does not exist yet."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-product-gfs-mobile.en.svg"><img src="assets/sections/header-product-gfs.en.svg" width="100%" alt="A globe with people beneath it; an arc of light runs from each person to the globe. It is an image of the network we are designing: a forecast is built from the records of many participants, and each contribution has to be assessed. The picture shows no real data, no tested forecast and no payouts. Around it are five projects: Arcanum12th is running, Kapusta is built, GFS is in development, GMS and ASRP.exchange are planned."></picture>
 
-*A time line. First the forecast is written down and the time is noted, then the event happens, then the news reports it. Below are two signs of equal size: both hits and misses must be counted. The dotted lines mean that such a log of forecasts does not exist yet.*
+*A globe with people beneath it; an arc of light runs from each person to the globe. It is an image of the network we are designing: a forecast is built from the records of many participants, and each contribution has to be assessed. The picture shows no real data, no tested forecast and no payouts. Around it are five projects: Arcanum12th is running, Kapusta is built, GFS is in development, GMS and ASRP.exchange are planned.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-product-gfs-mobile.en.svg"><img src="assets/sections/facts-product-gfs.en.svg" width="100%" alt="In short. Dream diary: in the school&#x27;s bot (running); API keys: plans, subscriptions (built); Forecasts: for firms and people (in development); Marker model: places, people, objects (in development)"></picture>
 
@@ -35,6 +35,10 @@ GFS is one part of the **[Global Mental System](PRODUCT_GMS.md)** (GMS), the net
 2. a time limit is given, and the condition for counting a hit;
 3. after the time limit the record is checked against an independent source;
 4. both hits and misses are counted.
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-gfs-mobile.en.svg"><img src="assets/sections/open-product-gfs.en.svg" width="100%" alt="A time line. First the forecast is written down and the time is noted, then the event happens, then the news reports it. Below are two signs of equal size: both hits and misses must be counted. The dotted lines mean that such a log of forecasts does not exist yet."></picture>
+
+*A time line. First the forecast is written down and the time is noted, then the event happens, then the news reports it. Below are two signs of equal size: both hits and misses must be counted. The dotted lines mean that such a log of forecasts does not exist yet.*
 
 There is also a simple control check: shuffle the dates of the dreams at random. If just as many similar "dream and event" pairs remain, the correct date adds nothing.
 
