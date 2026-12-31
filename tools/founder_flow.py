@@ -54,22 +54,22 @@ T = {
         sub="Где в этом потоке появляются деньги и что уже работает. На 30_декабря 2026_года.",
         stage=dict(on="работает", built="построено", dev="в_разработке", plan="план"),
         research="Исследование ASRP", back="доля платформы предназначена следующему исследованию", branch="Курс Таро → учебные карты в_магазине",
-        money=dict(on="продажа открыта сегодня", dev="деньги: в разработке", plan="деньги: план"),
+        money=dict(on="продажа открыта сегодня", dev="продажи готовятся", plan="продажи в планах"),
         coin="продажа открыта", empty="ещё не открыта",
         names=("Журнал ASRP.science", "ASRP.media", "Школа Arcanum12th", "Сертифицированный оператор", "Магазин", "Общая оплата"),
         rows=(("публикует наши исследования, 3_статьи_с_DOI", "платные публикации других авторов"),
-              ("пересказ исследования простым языком ещё_впереди", "баннер ведёт к_товару, СМИ получает долю с_продажи"),
+              ("материал по_статье из журнала", "баннер ведёт к_товару, СМИ получает долю с_продажи"),
               ("читатель приходит учиться", "14_курсов в_продаже, от_1_480 до_9_990_долларов"),
               ("выпускник школы проверяет каждый кристалл перед продажей и_получает долю",),
               ("кристалл DAAT: сбор средств 12_января 2027", "учебные карты Таро: июнь_2027", "шоколад для сна: без_даты"),
-              ("80_% автору или продавцу, 20_%_платформе",)),
+              ("80_% внешнему автору или продавцу, 20_%_платформе",)),
         desc="Одна дорога с шестью станциями; она начинается у обсерватории «Исследование ASRP» (работает) и возвращается к ней. "
              "1. Журнал ASRP.science публикует наши исследования, 3 статьи с DOI (работает); платные публикации других авторов (план): здесь должны появиться деньги (план). "
-             "2. ASRP.media: пересказ исследования простым языком ещё впереди (план); баннер ведёт к товару, СМИ получает долю с продажи (в разработке): деньги здесь в разработке. "
+             "2. ASRP.media: материал о работе, опубликованной в журнале (план); баннер ведёт к товару, СМИ получает долю с продажи (в разработке): продажи готовятся. "
              "3. Школа Arcanum12th: читатель приходит учиться, 14 курсов в продаже, от 1 480 до 9 990 долларов (работает). Это единственная станция, где продажа уже открыта: только здесь монета полная, на других станциях она пустая. "
              "4. Сертифицированный оператор: выпускник школы проверяет каждый кристалл перед продажей и получает долю (план). "
-             "5. Магазин: кристалл DAAT, сбор средств 12 января 2027; учебные карты Таро, июнь 2027; шоколад для сна, без даты (всё в разработке): деньги здесь в разработке. "
-             "6. Общая оплата: 80 % автору или продавцу, 20 % платформе (построено). "
+             "5. Магазин: кристалл DAAT, сбор средств 12 января 2027; учебные карты Таро, июнь 2027; шоколад для сна, без даты (всё в разработке): продажи готовятся. "
+             "6. Общая оплата: 80 % внешнему автору или продавцу, 20 % платформе (построено). На собственные продажи ASRP это правило не распространяется. "
              "Связи по порядку: исследование – журнал (работает), журнал – ASRP.media (план), ASRP.media – школа (работает), школа – оператор (план), оператор – магазин (план), магазин – общая оплата (в разработке). "
              "Точечная стрелка ведёт от общей оплаты обратно к исследованию: доля платформы предназначена следующему исследованию (план). "
              "Боковая ветка: курс Таро, затем учебные карты в магазине (в разработке). Огоньки движутся только по связям, которые работают."),
@@ -78,22 +78,22 @@ T = {
         sub="Where money appears in this flow and what already works. As of 30_December_2026.",
         stage=dict(on="works", built="built", dev="in_development", plan="planned"),
         research="ASRP study", back="the platform's share is meant for the next study", branch="Tarot course → study cards in_the_shop",
-        money=dict(on="on sale today", dev="money: in development", plan="money: planned"),
+        money=dict(on="on sale today", dev="sales in preparation", plan="sales planned"),
         coin="on sale", empty="not on sale yet",
         names=("ASRP.science journal", "ASRP.media", "Arcanum12th school", "Certified operator", "Shop", "Ecosystem payment"),
         rows=(("publishes our studies, 3_articles_with_DOI", "paid publications by other authors"),
-              ("retelling the study in_plain words is still ahead", "a_banner leads to a_product, the outlet gets a_share_of_the_sale"),
+              ("coverage of a journal article", "a_banner leads to a_product, the outlet gets a_share_of_the_sale"),
               ("readers come to learn", "14_courses on sale, from_1,480 to_9,990_dollars"),
               ("a_school graduate checks every crystal before sale and gets_a_share",),
               ("DAAT crystal: fundraiser on 12_January 2027", "Tarot study cards: June_2027", "chocolate for sleep: no_date"),
-              ("80% to the author or seller, 20%_to_the_platform",)),
+              ("80% to the external creator or seller, 20%_to_the_platform",)),
         desc="One road with six stations; it starts at the observatory 'ASRP study' (works) and comes back to it. "
              "1. ASRP.science journal publishes our studies, 3 articles with DOI (works); paid publications by other authors (planned): money is planned here. "
-             "2. ASRP.media: retelling the study in plain words is still ahead (planned); a banner leads to a product, the outlet gets a share of the sale (in development): money here is in development. "
+             "2. ASRP.media: coverage of a journal article (planned); a banner leads to a product, the outlet gets a share of the sale (in development): sales are in preparation. "
              "3. Arcanum12th school: readers come to learn, 14 courses on sale, from 1,480 to 9,990 dollars (works). This is the only station where sales are already open: the coin is full only here, at the other stations it is empty. "
              "4. Certified operator: a school graduate checks every crystal before sale and gets a share (planned). "
-             "5. Shop: DAAT crystal, fundraiser on 12 January 2027; Tarot study cards, June 2027; chocolate for sleep, no date (all in development): money here is in development. "
-             "6. Ecosystem payment: 80% to the author or seller, 20% to the platform (built). "
+             "5. Shop: DAAT crystal, fundraiser on 12 January 2027; Tarot study cards, June 2027; chocolate for sleep, no date (all in development): sales are in preparation. "
+             "6. Ecosystem payment: 80% to the external creator or seller, 20% to the platform (built). This split excludes ASRP’s own sales. "
              "Links in order: study to journal (works), journal to ASRP.media (planned), ASRP.media to school (works), school to operator (planned), operator to shop (planned), shop to payment (in development). "
              "A dotted arrow leads from the payment back to the study: the platform's share is meant for the next study (planned). "
              "Side branch: the Tarot course, then study cards in the shop (in development). Lights move only along links that work."),

@@ -226,10 +226,10 @@ Generated: `deterministic build (tools/gate0_inventory.py); see git log for the 
 | `docs/assets/diagrams/26-how-asrp-earns-mobile.ru.svg` | PASS | `0 0 480 1056` | 37 | 0 | 16.5 | yes | no_svg_animation_tag |
 | `docs/assets/diagrams/26-how-asrp-earns.en.svg` | PASS | `0 0 1200 720` | 37 | 0 | 16.5 | yes | no_svg_animation_tag |
 | `docs/assets/diagrams/26-how-asrp-earns.ru.svg` | PASS | `0 0 1200 720` | 37 | 0 | 16.5 | yes | no_svg_animation_tag |
-| `docs/assets/diagrams/27-founder-flow-mobile.en.svg` | PASS | `0 0 480 1695` | 52 | 0 | 16.8 | yes | no_svg_animation_tag |
-| `docs/assets/diagrams/27-founder-flow-mobile.ru.svg` | PASS | `0 0 480 1741` | 54 | 0 | 16.8 | yes | no_svg_animation_tag |
+| `docs/assets/diagrams/27-founder-flow-mobile.en.svg` | PASS | `0 0 480 1672` | 51 | 0 | 16.8 | yes | no_svg_animation_tag |
+| `docs/assets/diagrams/27-founder-flow-mobile.ru.svg` | PASS | `0 0 480 1718` | 53 | 0 | 16.8 | yes | no_svg_animation_tag |
 | `docs/assets/diagrams/27-founder-flow.en.svg` | PASS | `0 0 1200 880` | 53 | 0 | 16.8 | yes | no_svg_animation_tag |
-| `docs/assets/diagrams/27-founder-flow.ru.svg` | PASS | `0 0 1200 880` | 58 | 0 | 16.8 | yes | no_svg_animation_tag |
+| `docs/assets/diagrams/27-founder-flow.ru.svg` | PASS | `0 0 1200 880` | 57 | 0 | 16.8 | yes | no_svg_animation_tag |
 | `docs/assets/icons/archive.svg` | PASS | `0 0 64 64` | 0 | 0 | — | yes | no_svg_animation_tag |
 | `docs/assets/icons/chip.svg` | PASS | `0 0 64 64` | 0 | 0 | — | yes | no_svg_animation_tag |
 | `docs/assets/icons/compass.svg` | PASS | `0 0 64 64` | 0 | 0 | — | yes | no_svg_animation_tag |

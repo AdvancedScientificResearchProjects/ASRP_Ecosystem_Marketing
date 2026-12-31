@@ -69,7 +69,7 @@ Patron tiers run from 100 dollars to 100 thousand. A patron is promised a name o
 
 ## Seven sources of money
 
-The funding page says: "ASRP deliberately diversifies funding across 7 streams — this is how we survived 3+ years of research-heavy work and stay independent."
+In its Q2 2026 review the ASRP team explained its funding strategy in these terms: "ASRP deliberately diversifies funding across 7 streams — this is how we survived 3+ years of research-heavy work and stay independent."
 
 - **Patrons.** Running: about 165 thousand dollars (the owner's figure, not verified).
 - **Advertising and affiliate links** in ASRP.media. Banners are live. In 2024 the owner reported a referral sale and a commission. Placement fees from advertisers are a separate source of income.
