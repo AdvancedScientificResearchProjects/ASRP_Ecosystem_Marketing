@@ -10,11 +10,11 @@ We build our work around artificial intelligence. We have our own AI agents: 915
 
 *On the left a cloud of dozens of linked dots, the AI agents. A finished draft goes from them to a person, who puts a green mark on it.*
 
-**Straight to:** [agents](#our-own-agents-915-roles) · [AION](#aion-the-engineering-command-centre) · [shared memory](#shared-memory) · [engineering for others](#software-for-others)
+**Straight to:** [agents](#our-own-agents-915-roles) · [AION](#aion-the-engineering-command-centre) · [shared memory](#shared-memory) · [engineering by contract](#engineering-by-contract)
 
 <details><summary>Contents of the section</summary>
 
-[How the work goes](#how-the-work-goes) · [Our own agents: 915 roles](#our-own-agents-915-roles) · [How we teach agents to work by our standards](#how-we-teach-agents-to-work-by-our-standards) · [AION: the engineering command centre](#aion-the-engineering-command-centre) · [People learn to work with AI](#people-learn-to-work-with-ai) · [Shared memory](#shared-memory) · [One entrance for every project](#one-entrance-for-every-project) · [What technology gives the other projects](#what-technology-gives-the-other-projects) · [Software for others](#software-for-others) · [Where next](#where-next)
+[How the work goes](#how-the-work-goes) · [Our own agents: 915 roles](#our-own-agents-915-roles) · [How we teach agents to work by our standards](#how-we-teach-agents-to-work-by-our-standards) · [AION: the engineering command centre](#aion-the-engineering-command-centre) · [People learn to work with AI](#people-learn-to-work-with-ai) · [Shared memory](#shared-memory) · [One entrance for every project](#one-entrance-for-every-project) · [What technology gives the other projects](#what-technology-gives-the-other-projects) · [Engineering by contract](#engineering-by-contract) · [Where next](#where-next)
 
 </details>
 
@@ -106,7 +106,7 @@ Who has signed in, whether the author is accredited, what is paid for: asrp.tech
 
 [All links of this section in a diagram](../HOW_PROJECTS_CONNECT.md#shared-base).
 
-## Software for others
+## Engineering by contract
 
 <a href="../CONTRACT_ENGINEERING.md"><img align="left" width="84" src="../assets/sections/tile-contract.svg" alt="Contract engineering"></a>
 **[Contract engineering](../CONTRACT_ENGINEERING.md)** · running<br>

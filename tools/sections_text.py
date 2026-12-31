@@ -595,7 +595,7 @@ P["media"] = dict(file="MEDIA_AND_JOURNAL", col="#38bdf8", t=("Медиа", "Med
 
 P["tech"] = dict(file="TECHNOLOGY_AND_AI", col="#22d3ee", t=("Технологии и ИИ", "Technology and AI"), head=(("Три человека", "и 915 ИИ-агентов."), ("Three people", "and 915 AI agents.")), sub=("Как это устроено?", "How does it work?"),
  desc=("Слева облако из десятков связанных точек, это ИИ-агенты. От них к человеку идёт готовый черновик, и человек ставит на нём зелёную отметку.", "On the left a cloud of dozens of linked dots, the AI agents. A finished draft goes from them to a person, who puts a green mark on it."),
- quick=[('агенты', 'agents', ('Свои агенты: 915 ролей', 'Our own agents: 915 roles')), ('AION', 'AION', ('AION: инженерный командный центр', 'AION: the engineering command centre')), ('общая память', 'shared memory', ('Общая память', 'Shared memory')), ('разработка для других', 'engineering for others', ('Разработка для других', 'Software for others'))],
+ quick=[('агенты', 'agents', ('Свои агенты: 915 ролей', 'Our own agents: 915 roles')), ('AION', 'AION', ('AION: инженерный командный центр', 'AION: the engineering command centre')), ('общая память', 'shared memory', ('Общая память', 'Shared memory')), ('разработка на заказ', 'engineering by contract', ('Разработка на заказ', 'Engineering by contract'))],
  lead=("Мы строим работу вокруг искусственного интеллекта. У нас свои ИИ-агенты: 915 ролей, от нейронауки до журналистики. Свой инженерный командный центр, AION: мы строим его, чтобы вести в одной системе программные, инженерные, научные и образовательные проекты. Своя общая память, из которой агенты берут факты. Людей в команде трое, и последнее слово всегда за нами.",
        "We build our work around artificial intelligence. We have our own AI agents: 915 roles, from neuroscience to journalism. Our own engineering command centre, AION: we are building it to run software, engineering, research and education projects in one system. Our own shared memory, from which the agents take facts. The team is three people, and we always have the last word."),
  body=[
@@ -707,7 +707,7 @@ Work goes in missions. A mission is a goal together with the conditions on which
 - **Orders → research.** ASRP wants part of the income from {CONTRACT_ENGINEERING|contract engineering} to go to research.
 
 {HOW_PROJECTS_CONNECT#общая-основа~shared-base|All links of this section in a diagram}."""),
- h("Разработка для других", "Software for others"),
+ h("Разработка на заказ", "Engineering by contract"),
  e("contract", "~wrench", "CONTRACT_ENGINEERING", "Разработка по договору", "Contract engineering", "works", f"Наши инженеры пишут программы и для внешних клиентов: телефонию, голосовой ИИ, платформы для офисной работы. Главная работа там не в соединении программ, а в том, чтобы заранее решить, какая система отвечает за какой факт о звонке. Два примера без имён клиентов лежат в [открытом портфолио]({GH}asrp-portfolio-public).", f"Our engineers also write software for outside clients: telephony, voice AI, platforms for office work. The main work there is not connecting programs but deciding in advance which system answers for which fact about a call. Two examples, clients not named, are in the [open portfolio]({GH}asrp-portfolio-public)."),
 ])
 
