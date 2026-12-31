@@ -159,6 +159,10 @@ AION is becoming one more way to work with the products, next to the ones author
 
 Author servers already run for four products: 204 tools that let an author's AI assistant prepare drafts; people publish.
 
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-aion-packages-mobile.en.svg"><img src="assets/sections/header-aion-packages.en.svg" width="100%" alt="Three nodes around a common centre: a book, a chip and, dotted, a manipulator. The IT package is built into an experimental build of AION. The prototype of the Course package compares the structure and the titles of lessons; it does not confirm that the text is intact. The dotted line shows the idea of an engineering package."></picture>
+
+*Three nodes around a common centre: a book, a chip and, dotted, a manipulator. The IT package is built into an experimental build of AION. The prototype of the Course package compares the structure and the titles of lessons; it does not confirm that the text is intact. The dotted line shows the idea of an engineering package.*
+
 In the experimental build a package is connected like a plug-in; this work is not yet accepted into the main version of AION. A package adapts AION to one department by adding pages, checks and tools, and calls on roles from the hierarchy instead of bringing its own agents.
 
 **Publication stays with people.** None of the author servers can publish, and neither can a package: it sends a draft for review, and a person publishes under their own rights.
