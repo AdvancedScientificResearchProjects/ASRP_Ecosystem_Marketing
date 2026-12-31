@@ -6,9 +6,9 @@
 
 Our knowledge used to be scattered over about 165 repositories, sites and journals; the April 2026 concept says this stood in the way of serious conversations with investors and partners. Now the essentials are gathered in nine open hubs, and every statement names its source. A partner can check a statement without a long correspondence, and an AI assistant can answer a question about ASRP correctly.
 
-<picture><source media="(max-width: 600px)" srcset="../assets/sections/open-repos-mobile.en.svg"><img src="../assets/sections/open-repos.en.svg" width="100%" alt="A shelf with nine glowing books, one for each open hub. On the left a person reads a book; on the right an AI assistant answers the question &#x27;What is ASRP?&#x27;"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/sections/header-repos-mobile.en.svg"><img src="../assets/sections/header-repos.en.svg" width="100%" alt="A tree with nine luminous nodes, one for each open hub. Its roots reach into documents: light rises from the primary sources to the hubs. This is how our archives are built: a statement in a hub rests on a document."></picture>
 
-*A shelf with nine glowing books, one for each open hub. On the left a person reads a book; on the right an AI assistant answers the question 'What is ASRP?'*
+*A tree with nine luminous nodes, one for each open hub. Its roots reach into documents: light rises from the primary sources to the hubs. This is how our archives are built: a statement in a hub rests on a document.*
 
 **On this page:** [What happens to one statement](#what-happens-to-one-statement) · [Why AI assistants need this](#why-ai-assistants-need-this) · [The nine hubs](#the-nine-hubs) · [Find what you need](#find-what-you-need) · [How this archive is kept](#how-this-archive-is-kept) · [Where next](#where-next)
 

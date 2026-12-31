@@ -967,6 +967,10 @@ Generated: `deterministic build (tools/gate0_inventory.py); see git log for the 
 | `docs/assets/sections/header-asrp-in-five-minutes-mobile.ru.svg` | PASS | `0 0 480 838` | 16 | 0 | 15.2 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-asrp-in-five-minutes.en.svg` | PASS | `0 0 1200 560` | 16 | 0 | 16.7 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-asrp-in-five-minutes.ru.svg` | PASS | `0 0 1200 560` | 16 | 0 | 16.7 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-company-mobile.en.svg` | PASS | `0 0 480 812` | 8 | 0 | 16.6 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-company-mobile.ru.svg` | PASS | `0 0 480 812` | 8 | 0 | 16.6 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-company.en.svg` | PASS | `0 0 1200 560` | 8 | 0 | 16.7 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-company.ru.svg` | PASS | `0 0 1200 560` | 8 | 0 | 16.7 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-gms-mobile.en.svg` | PASS | `0 0 480 838` | 17 | 0 | 15.2 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-gms-mobile.ru.svg` | PASS | `0 0 480 865` | 18 | 0 | 15.2 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-gms.en.svg` | PASS | `0 0 1200 560` | 17 | 0 | 16.7 | yes | no_svg_animation_tag |
@@ -975,6 +979,10 @@ Generated: `deterministic build (tools/gate0_inventory.py); see git log for the 
 | `docs/assets/sections/header-product-gfs-mobile.ru.svg` | PASS | `0 0 480 838` | 16 | 0 | 15.2 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-product-gfs.en.svg` | PASS | `0 0 1200 560` | 16 | 0 | 16.7 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-product-gfs.ru.svg` | PASS | `0 0 1200 560` | 16 | 0 | 16.7 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-repos-mobile.en.svg` | PASS | `0 0 480 812` | 8 | 0 | 16.6 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-repos-mobile.ru.svg` | PASS | `0 0 480 812` | 8 | 0 | 16.6 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-repos.en.svg` | PASS | `0 0 1200 560` | 8 | 0 | 16.7 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-repos.ru.svg` | PASS | `0 0 1200 560` | 8 | 0 | 16.7 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-research-mobile.en.svg` | PASS | `0 0 480 812` | 8 | 0 | 16.6 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-research-mobile.ru.svg` | PASS | `0 0 480 812` | 8 | 0 | 16.6 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-research.en.svg` | PASS | `0 0 1200 560` | 8 | 0 | 16.7 | yes | no_svg_animation_tag |
@@ -1873,10 +1881,6 @@ Generated: `deterministic build (tools/gate0_inventory.py); see git log for the 
 | `docs/assets/sections/open-chains-mobile.ru.svg` | PASS | `0 0 358 318` | 3 | 0 | 18.0 | yes | no_svg_animation_tag |
 | `docs/assets/sections/open-chains.en.svg` | PASS | `0 0 766 262` | 3 | 0 | 20.0 | yes | no_svg_animation_tag |
 | `docs/assets/sections/open-chains.ru.svg` | PASS | `0 0 766 262` | 3 | 0 | 20.0 | yes | no_svg_animation_tag |
-| `docs/assets/sections/open-company-mobile.en.svg` | PASS | `0 0 358 318` | 3 | 0 | 18.0 | yes | no_svg_animation_tag |
-| `docs/assets/sections/open-company-mobile.ru.svg` | PASS | `0 0 358 318` | 3 | 0 | 18.0 | yes | no_svg_animation_tag |
-| `docs/assets/sections/open-company.en.svg` | PASS | `0 0 766 262` | 3 | 0 | 20.0 | yes | no_svg_animation_tag |
-| `docs/assets/sections/open-company.ru.svg` | PASS | `0 0 766 262` | 3 | 0 | 20.0 | yes | no_svg_animation_tag |
 | `docs/assets/sections/open-contract-engineering-mobile.en.svg` | PASS | `0 0 358 318` | 3 | 0 | 18.0 | yes | no_svg_animation_tag |
 | `docs/assets/sections/open-contract-engineering-mobile.ru.svg` | PASS | `0 0 358 318` | 3 | 0 | 18.0 | yes | no_svg_animation_tag |
 | `docs/assets/sections/open-contract-engineering.en.svg` | PASS | `0 0 766 262` | 3 | 0 | 20.0 | yes | no_svg_animation_tag |
@@ -2049,10 +2053,6 @@ Generated: `deterministic build (tools/gate0_inventory.py); see git log for the 
 | `docs/assets/sections/open-recommendations-mobile.ru.svg` | PASS | `0 0 358 318` | 3 | 0 | 18.0 | yes | no_svg_animation_tag |
 | `docs/assets/sections/open-recommendations.en.svg` | PASS | `0 0 766 262` | 3 | 0 | 20.0 | yes | no_svg_animation_tag |
 | `docs/assets/sections/open-recommendations.ru.svg` | PASS | `0 0 766 262` | 3 | 0 | 20.0 | yes | no_svg_animation_tag |
-| `docs/assets/sections/open-repos-mobile.en.svg` | PASS | `0 0 358 318` | 4 | 0 | 15.6 | yes | no_svg_animation_tag |
-| `docs/assets/sections/open-repos-mobile.ru.svg` | PASS | `0 0 358 318` | 4 | 0 | 15.6 | yes | no_svg_animation_tag |
-| `docs/assets/sections/open-repos.en.svg` | PASS | `0 0 766 262` | 4 | 0 | 15.6 | yes | no_svg_animation_tag |
-| `docs/assets/sections/open-repos.ru.svg` | PASS | `0 0 766 262` | 4 | 0 | 15.6 | yes | no_svg_animation_tag |
 | `docs/assets/sections/open-research-and-ip-mobile.en.svg` | PASS | `0 0 358 318` | 3 | 0 | 16.3 | yes | no_svg_animation_tag |
 | `docs/assets/sections/open-research-and-ip-mobile.ru.svg` | PASS | `0 0 358 318` | 3 | 0 | 14.5 | yes | font_below_15px; no_svg_animation_tag |
 | `docs/assets/sections/open-research-and-ip.en.svg` | PASS | `0 0 766 262` | 3 | 0 | 15.1 | yes | no_svg_animation_tag |

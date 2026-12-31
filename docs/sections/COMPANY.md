@@ -6,9 +6,9 @@
 
 ASRP (Advanced Scientific Research Projects) is an independent early-stage research group: Denis Banchenko, Valeria Ovseannicova and Mykhailo Kapustin. We do research at the intersection of disciplines and develop technologies, models and systems that are meant to expand the limits of human perception. Behind this door is ASRP as a whole: every project on one map, the people, the papers of the two legal entities, the registrations and the plan of work.
 
-<picture><source media="(max-width: 600px)" srcset="../assets/sections/open-company-mobile.en.svg"><img src="../assets/sections/open-company.en.svg" width="100%" alt="Denis Banchenko, Valeria Ovseannicova and Mykhailo Kapustin hold up the signs of their work: a light bulb, a flask and a line of code."></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/sections/header-company-mobile.en.svg"><img src="../assets/sections/header-company.en.svg" width="100%" alt="Three observers stand on a hill and look at the horizon; above it lines of light form the iris of an eye. The question ASRP starts from: what lies beyond the limits of perception. The team is three people."></picture>
 
-*Denis Banchenko, Valeria Ovseannicova and Mykhailo Kapustin hold up the signs of their work: a light bulb, a flask and a line of code.*
+*Three observers stand on a hill and look at the horizon; above it lines of light form the iris of an eye. The question ASRP starts from: what lies beyond the limits of perception. The team is three people.*
 
 **On this page:** [What we do](#what-we-do) · [Start with five minutes](#start-with-five-minutes) · [The whole picture](#the-whole-picture) · [People and papers](#people-and-papers) · [Where from and where to](#where-from-and-where-to) · [Where next](#where-next)
 
