@@ -16,6 +16,7 @@ tools/build_market_pages.py.
 `check_links()` is the link checker used by tools/market_audit.py and tests/test_market_nav.py: every relative link
 and `#anchor` must resolve (GitHub slug rules, Cyrillic headings included).
 """
+import json
 import os
 import re
 import urllib.parse
@@ -135,6 +136,28 @@ def prev_next_line(path, lang, parent, prev, nxt):
     return " · ".join(parts)
 
 
+MEDIA = "(max-width: 600px)"
+_HEADERS = None
+
+
+def header_picture(path):
+    """The lines of the header picture of a page (picture, its description in italics), or [] when the page has none.
+    The pictures are listed in docs/data/market_headers.json; the description is plain text, shown unfolded."""
+    global _HEADERS
+    if _HEADERS is None:
+        f = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "docs", "data", "market_headers.json")
+        _HEADERS = json.load(open(f, encoding="utf-8"))["pages"] if os.path.exists(f) else {}
+    lang = lang_of(path)
+    h = _HEADERS.get(path[:-6] if lang == "ru" else path[:-3])
+    if not h:
+        return []
+    src = rel(path, "docs/assets/sections/%s.%s.svg" % (h["header"], lang))
+    mob = rel(path, "docs/assets/sections/%s-mobile.%s.svg" % (h["header"], lang))
+    alt = h[lang].replace("&", "&amp;").replace('"', "&quot;").replace("<", "&lt;").replace(">", "&gt;")
+    return ['<picture><source media="%s" srcset="%s"><img src="%s" width="100%%" alt="%s"></picture>' % (MEDIA, mob, src, alt), "",
+            "*%s*" % h[lang], ""]
+
+
 def nav_header(path, title, purpose, h2s, parent=None, prev=None, nxt=None, note=None, crumb_name=None, see_also=None):
     """The header region (without a trailing newline). `path` is the root-relative page path in its own language;
     `parent` is the index stem for pages below VERTICALS / ECOSYSTEM_DIRECTIONS; `crumb_name` is the name shown for the page."""
@@ -148,7 +171,7 @@ def nav_header(path, title, purpose, h2s, parent=None, prev=None, nxt=None, note
         crumbs.append(lnk(path, ext(parent, lang), SHORT[parent][lang == "ru"]))
     crumbs.append(crumb_name or SHORT.get(stem, (title, title))[lang == "ru"])
     o = [s["sw"] % os.path.basename(twin(path)) + " " + START, "", " → ".join(crumbs[:-1]) + " → **" + crumbs[-1] + "**", "",
-         '<div align="center">', "", "# " + title, "", "</div>", "", purpose, ""]
+         '<div align="center">', "", "# " + title, "", "</div>", ""] + header_picture(path) + [purpose, ""]
     if note:
         o += [note, ""]
     if prev is not None or nxt is not None:

@@ -7,9 +7,9 @@
 <!-- section-nav:start -->
 <!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
 
-<picture><source media="(max-width: 600px)" srcset="../docs/assets/sections/open-graph-readme-mobile.en.svg"><img src="../docs/assets/sections/open-graph-readme.en.svg" width="100%" alt="A cobweb with people, studies, papers and websites at its knots. The real map has 147 of them: click one and it shows what it is connected to. The map describes spring 2026."></picture>
+<picture><source media="(max-width: 600px)" srcset="../docs/assets/sections/header-graph-readme-mobile.en.svg"><img src="../docs/assets/sections/header-graph-readme.en.svg" width="100%" alt="A circular drawing of the graph: all 147 nodes and 246 connections come from the graph&#x27;s data file, and each arc groups the nodes of one of 16 types. Light traces the five connections that lead into the Global Mental System (GMS) node. This is an archive as of Q2 2026: the drawing does not claim that these connections operate today."></picture>
 
-*A cobweb with people, studies, papers and websites at its knots. The real map has 147 of them: click one and it shows what it is connected to. The map describes spring 2026.*
+*A circular drawing of the graph: all 147 nodes and 246 connections come from the graph's data file, and each arc groups the nodes of one of 16 types. Light traces the five connections that lead into the Global Mental System (GMS) node. This is an archive as of Q2 2026: the drawing does not claim that these connections operate today.*
 
 <picture><source media="(max-width: 600px)" srcset="../docs/assets/sections/facts-graph-readme-mobile.en.svg"><img src="../docs/assets/sections/facts-graph-readme.en.svg" width="100%" alt="In short. 147 knots: people, projects, papers; 246 links: what connects to what; In the browser: no sign-up (running); 2 languages: English and Russian (running)"></picture>
 
@@ -36,6 +36,10 @@ README.md          — this file
 ```
 
 ## Option 1 — Open the live deploy
+
+<picture><source media="(max-width: 600px)" srcset="../docs/assets/sections/open-graph-readme-mobile.en.svg"><img src="../docs/assets/sections/open-graph-readme.en.svg" width="100%" alt="A cobweb with people, studies, papers and websites at its knots. The real map has 147 of them: click one and it shows what it is connected to. The map describes spring 2026."></picture>
+
+*A cobweb with people, studies, papers and websites at its knots. The real map has 147 of them: click one and it shows what it is connected to. The map describes spring 2026.*
 
 **<https://asrp-graph.surge.sh/preview.html>**
 

@@ -4565,7 +4565,8 @@
      ],
      "sub": "147 узлов, карту можно двигать",
      "desc": "Паутина, в узлах которой люди, исследования, статьи и сайты. На настоящей карте узлов 147: нажмите на любой, и она покажет, с чем он связан. Данные карты описывают весну 2026 года.",
-     "reason": "Карта показывает связи. Откуда взята каждая цифра об ASRP, можно проверить на следующей странице."
+     "reason": "Карта показывает связи. Откуда взята каждая цифра об ASRP, можно проверить на следующей странице.",
+     "hdesc": "Круговая схема графа: все 147 узлов и 246 связей взяты из файла данных графа, каждая дуга объединяет узлы одного из 16 типов. Светом выделены пять связей, входящих в узел Global Mental System (GMS). Это архив на Q2 2026: схема не утверждает, что эти связи действуют сегодня."
     },
     "en": {
      "head": [
@@ -4574,7 +4575,8 @@
      ],
      "sub": "147 nodes, the map can be moved",
      "desc": "A cobweb with people, studies, papers and websites at its knots. The real map has 147 of them: click one and it shows what it is connected to. The map describes spring 2026.",
-     "reason": "The map shows connections. The next page lets you check where each figure about ASRP comes from."
+     "reason": "The map shows connections. The next page lets you check where each figure about ASRP comes from.",
+     "hdesc": "A circular drawing of the graph: all 147 nodes and 246 connections come from the graph's data file, and each arc groups the nodes of one of 16 types. Light traces the five connections that lead into the Global Mental System (GMS) node. This is an archive as of Q2 2026: the drawing does not claim that these connections operate today."
     },
     "facts": [
      {
@@ -4633,7 +4635,8 @@
        "bilingual EN ⇄ RU"
       ]
      }
-    ]
+    ],
+    "header": "header-graph-readme"
    },
    "MEMORY_FACTS": {
     "icon": "~check",

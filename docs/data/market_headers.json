@@ -1,0 +1,20 @@
+{
+ "about": "Header pictures of market-analysis pages. Read by tools/market_nav.py: nav_header() puts the picture and its description under the title of the page named by the key (root-relative, without the extension). Files: docs/assets/sections/<header>(-mobile).(ru|en).svg and their PNG twins.",
+ "pages": {
+  "docs/market/VERTICALS": {
+   "header": "header-market-verticals",
+   "ru": "Четырнадцать столбцов идут в порядке таблицы ниже, по одному на отрасль. Высота столбца — число строк с цифрами в реестре по четырём статусам, а не размер рынка: больше всего строк по БАД (169), меньше всего по вертикальным фермам (25). Бирюзовый цвет — VERIFIED, розовый — SECONDARY, янтарный — THIRD-PARTY ESTIMATE, мятный — прочие статусы.",
+   "en": "Fourteen columns follow the order of the table below, one per sector. The height of a column is the number of figure rows in the register across four statuses, not the size of the market: dietary supplements have the most rows (169) and vertical farms the fewest (25). Teal is VERIFIED, pink is SECONDARY, amber is THIRD-PARTY ESTIMATE, mint is the other statuses."
+  },
+  "docs/market/markets/cultured_meat": {
+   "header": "header-market-cultured-meat",
+   "ru": "Блюдо под крышкой и ресторанный чек со знаком вопроса. Они показывают не отсутствие продаж, а отсутствие сводной выручки отрасли: продажи известны в масштабе ресторанов, первичный источник итоговой выручки не публикует, а две оценки агентств на 2025 год расходятся.",
+   "en": "A dish under a cloche and a restaurant bill with a question mark. They show not that there are no sales but that there is no revenue total for the sector: sales are known at restaurant scale, no primary source publishes a total, and two agency estimates for 2025 disagree."
+  },
+  "docs/market/markets/vertical_farming": {
+   "header": "header-market-vertical-farming",
+   "ru": "Четыре яруса с растениями под лампами соединены с электросчётчиком, показаний на нём нет. Урожай на киловатт-час — критерий, по которому стоит оценивать технологию для таких ферм: энергия задаёт нижний предел себестоимости. Экономия энергии не установлена, данных испытаний у ASRP нет.",
+   "en": "Four tiers of plants under lamps are connected to an electricity meter that shows no reading. Yield per kilowatt-hour is the criterion by which a technology for such farms should be judged: energy sets the floor of the production cost. No energy saving has been established, and ASRP has no trial data."
+  }
+ }
+}

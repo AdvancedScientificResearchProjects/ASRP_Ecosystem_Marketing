@@ -7,9 +7,9 @@
 <!-- section-nav:start -->
 <!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
 
-<picture><source media="(max-width: 600px)" srcset="../docs/assets/sections/open-graph-readme-mobile.ru.svg"><img src="../docs/assets/sections/open-graph-readme.ru.svg" width="100%" alt="Паутина, в узлах которой люди, исследования, статьи и сайты. На настоящей карте узлов 147: нажмите на любой, и она покажет, с чем он связан. Данные карты описывают весну 2026 года."></picture>
+<picture><source media="(max-width: 600px)" srcset="../docs/assets/sections/header-graph-readme-mobile.ru.svg"><img src="../docs/assets/sections/header-graph-readme.ru.svg" width="100%" alt="Круговая схема графа: все 147 узлов и 246 связей взяты из файла данных графа, каждая дуга объединяет узлы одного из 16 типов. Светом выделены пять связей, входящих в узел Global Mental System (GMS). Это архив на Q2 2026: схема не утверждает, что эти связи действуют сегодня."></picture>
 
-*Паутина, в узлах которой люди, исследования, статьи и сайты. На настоящей карте узлов 147: нажмите на любой, и она покажет, с чем он связан. Данные карты описывают весну 2026 года.*
+*Круговая схема графа: все 147 узлов и 246 связей взяты из файла данных графа, каждая дуга объединяет узлы одного из 16 типов. Светом выделены пять связей, входящих в узел Global Mental System (GMS). Это архив на Q2 2026: схема не утверждает, что эти связи действуют сегодня.*
 
 <picture><source media="(max-width: 600px)" srcset="../docs/assets/sections/facts-graph-readme-mobile.ru.svg"><img src="../docs/assets/sections/facts-graph-readme.ru.svg" width="100%" alt="Главное. 147 узлов: люди, проекты, статьи; 246 связей: кто с чем связан; В браузере: без регистрации (работает); 2 языка: русский и английский (работает)"></picture>
 
@@ -36,6 +36,10 @@ README.md          — этот файл
 ```
 
 ## Вариант 1 — Открыть живую версию
+
+<picture><source media="(max-width: 600px)" srcset="../docs/assets/sections/open-graph-readme-mobile.ru.svg"><img src="../docs/assets/sections/open-graph-readme.ru.svg" width="100%" alt="Паутина, в узлах которой люди, исследования, статьи и сайты. На настоящей карте узлов 147: нажмите на любой, и она покажет, с чем он связан. Данные карты описывают весну 2026 года."></picture>
+
+*Паутина, в узлах которой люди, исследования, статьи и сайты. На настоящей карте узлов 147: нажмите на любой, и она покажет, с чем он связан. Данные карты описывают весну 2026 года.*
 
 **<https://asrp-graph.surge.sh/preview.html>**
 
