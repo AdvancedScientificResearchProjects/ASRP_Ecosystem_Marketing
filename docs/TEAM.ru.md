@@ -11,7 +11,7 @@
 
 *Три вершины схемы обозначают руководство альянсом, биомедицинскую инженерию и технологическое развитие ASRP.*
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/facts-team-mobile.ru.svg"><img src="assets/sections/facts-team.ru.svg" width="100%" alt="Главное. Денис Банченко: основатель, CEO; Валерия Овсянникова: основатель, CBE; Михаил Капустин: сооснователь, CTO"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/facts-team-mobile.ru.svg"><img src="assets/sections/facts-team.ru.svg" width="100%" alt="Главное. Валерия Овсянникова: основатель, CBE; Михаил Капустин: сооснователь, CTO; Денис Банченко: основатель, CEO"></picture>
 
 <!-- section-nav:end -->
 
@@ -19,31 +19,33 @@
 
 ## Команда руководства
 
+*Состав команды на 30 декабря 2026 года.*
+
+<img align="left" width="110" src="assets/team/valeria-ovseannicova.png" alt="Валерия Овсянникова"> <!-- claim:s-team-founder-cbe -->**Валерия Овсянникова**<br>Основатель и главный биомедицинский инженер ASRP (CBE)<!-- /claim:s-team-founder-cbe --><br>Руководитель департамента биомедицинских исследований.<br clear="left">
+
+Как главный исследователь Валерия руководит экспериментами с образцами [плазмы крови](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/main/README.ru.md#L341) и культурами [дрожжей](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/main/README.ru.md#L357). Для обеих серий она разработала программу и методику экспериментов и участвовала в создании лабораторных установок.
+
+Валерия — первый автор [статьи об Inspira-X](https://doi.org/10.66082/asrp-2026-001) и соавтор [сводного отчёта о плазме, дрожжах и растениях](https://doi.org/10.66082/asrp-2026-003). Она указана среди изобретателей в [шести национальных патентных заявках ASRP в Казахстане](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub/blob/main/README.ru.md), в том числе на дыхательный тренажёр Inspira-X и систему ASRP.drift.
+
+Для [ASRP.art](PRODUCT_ART.ru.md) Валерия создала три картины по мотивам собственных осознанных сновидений. В [интервью ASRP.media](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/049c5a0e51f8cdf35f26bed9a879d30a579c995f/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.ru.md#L103-L111) она рассказала о замысле *The Watcher* и о том, почему центральным образом картины стал хрупкий глаз механического наблюдателя.
+
+<img align="left" width="110" src="assets/team/mykhailo-kapustin.png" alt="Михаил Капустин"> **Михаил Капустин**<br>Сооснователь и технический директор ASRP (CTO)<br clear="left">
+
+<img align="left" width="110" src="assets/team/denis-banchenko.png" alt="Денис Банченко"> <!-- claim:s-team-founder-ceo -->**Денис Банченко**<br>Основатель и генеральный директор ASRP (CEO)<!-- /claim:s-team-founder-ceo --><br>Отвечает за стратегию развития ASRP.<br clear="left">
+
+[Команда на сайте ASRP](https://asrp.tech/ru/team)
+
 <picture><source media="(max-width: 600px)" srcset="assets/sections/open-team-mobile.ru.svg"><img src="assets/sections/open-team.ru.svg" width="100%" alt="Три рабочих места: карта маршрута, колба с ростком, ноутбук с кодом."></picture>
 
 *Три рабочих места: карта маршрута, колба с ростком, ноутбук с кодом.*
 
-Денис Банченко (основатель и генеральный директор (CEO)), Валерия Овсянникова (основатель), Михаил Капустин (CTO).
-
-*30 декабря 2026:* сейчас в команде эти трое.
-
-> Источник: [asrp.tech/ru/team](https://asrp.tech/ru/team) · Актуальные данные — на сайте.
->
 > **Готовы к релокации.** Основной состав открыт к релокации при соответствующих партнёрствах и финансировании — возможные направления: Австралия (если контакт с Cortical Labs разовьётся), США (конкурсы DARPA BAA / Tesla / DoE; ни одно не контракт), Великобритания, Канада. *(На 2 квартал 2026; с тех пор не обновлялось.)*
 >
 > **Состав авторов статьи отличается.** У статьи GMS/GFS семь соавторов — трое из команды выше, Иван Савельев, а также Влада Биловоденко (CRO по препринту), Алиреза Сепехри (CPO, Иран — по препринту) и Ирина Гривцова (центр «Стратегия», Томск). У экономической статьи шесть авторов, и список другой. Полный список всех статей ASRP с авторами и статусом публикации — в [`whitepaper/README.ru.md → Полный список публикаций`](../whitepaper/README.ru.md#-complete-publication-list--полный-список-публикаций).
 
-<sub>Должность · Имя · Примечания</sub>
-
-<img align="left" width="110" src="assets/team/valeria-ovseannicova.png" alt="Валерия Овсянникова"> <!-- claim:s-team-founder-cbe -->**Основатель, CBE**<br>Валерия Овсянникова<!-- /claim:s-team-founder-cbe --><br>Главный биомедицинский инженер — авторство и воспроизведение протоколов (плазма/агро/дрожжи)<br clear="left">
-
-<img align="left" width="110" src="assets/team/mykhailo-kapustin.png" alt="Михаил Капустин"> **CTO, сооснователь**<br>Михаил Капустин<br>Технический директор<br clear="left">
-
-<img align="left" width="110" src="assets/team/denis-banchenko.png" alt="Денис Банченко"> <!-- claim:s-team-founder-ceo -->**Основатель и генеральный директор (CEO)**<br>Денис Банченко<!-- /claim:s-team-founder-ceo --><br>Основатель, стратегия<br clear="left">
-
 ## Статус подтверждений
 
-Проверено 17 ноября 2026. **ПРОВЕРЕНО** — подтверждено автоматическим запросом или файлом в этом репозитории; **ЗАЯВЛЕНО** — наше собственное утверждение с публичной ссылкой, по которой может пройти читатель, повторно не проверялось; **НЕ ПРОВЕРЕНО** — публичного подтверждения в этом репозитории нет.
+Первоначальная проверка — 17 ноября 2026 года. Сведения о научной работе Валерии Овсянниковой уточнены 31 декабря 2026 года. **ПРОВЕРЕНО** — подтверждено автоматическим запросом или файлом в этом репозитории; **ЗАЯВЛЕНО** — наше собственное утверждение с публичной ссылкой, по которой может пройти читатель, повторно не проверялось; **НЕ ПРОВЕРЕНО** — публичного подтверждения в этом репозитории нет.
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/proof-key-mobile.ru.svg"><img src="assets/sections/proof-key.ru.svg" width="100%" alt="ПРОВЕРЕНО: есть подтверждение; ЗАЯВЛЕНО: есть публичная ссылка; НЕ ПРОВЕРЕНО: подтверждения здесь нет"></picture>
 
@@ -51,7 +53,7 @@
 
 <img align="left" width="44" src="assets/sections/in-check-proof.svg" alt=""> Источник по команде, asrp.tech/ru/team, существует · **ПРОВЕРЕНО**<br>URL вернул 200 17.11.2026<br clear="left">
 
-<img align="left" width="44" src="assets/sections/in-link-proof.svg" alt=""> Сейчас в команде трое: CEO, CBE и CTO · **ЗАЯВЛЕНО**<br>Состав на 30 декабря 2026 года; страница команды на сайте с таблицей не сверялась<br clear="left">
+<img align="left" width="44" src="assets/sections/in-link-proof.svg" alt=""> Сейчас в команде трое: CBE, CTO и CEO · **ЗАЯВЛЕНО**<br>Состав на 30 декабря 2026 года; состав указан по данным ASRP<br clear="left">
 
 <img align="left" width="44" src="assets/sections/in-link-proof-100.svg" alt=""> Валерия Овсянникова — основатель ASRP; Капустин указан как сооснователь · **ЗАЯВЛЕНО**<br>Состав на 19 декабря 2026 года (основатель); страница команды и реестр Флориды повторно не читались<br clear="left">
 
@@ -61,13 +63,13 @@
 
 <img align="left" width="44" src="assets/sections/in-question-proof-134.svg" alt=""> Роли Биловоденко (CRO), Сепехри (CPO) и Гривцовой (Stress Relief Center «Стратегия», Томск) · **НЕ ПРОВЕРЕНО**<br>Указаны по данным препринта; whitepaper/​README.md их повторяет; внешних записей нет<br clear="left">
 
-<img align="left" width="44" src="assets/sections/in-question-proof-100.svg" alt=""> Овсянникова — автор и воспроизводила протоколы по плазме, агро и дрожжам · **НЕ ПРОВЕРЕНО**<br>на странице нет<br clear="left">
+<img align="left" width="44" src="assets/sections/in-check-proof-134.svg" alt=""> Роль Валерии Овсянниковой в исследованиях плазмы крови и дрожжей · **ПРОВЕРЕНО**<br>В описаниях обеих работ она указана как главный исследователь и автор методики. [Плазма крови](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/main/README.ru.md#L341) · [Дрожжи](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/main/README.ru.md#L357)<br clear="left">
 
 <details><summary>Факты этой страницы и их источники</summary>
 
 <!-- memory-facts:start -->
 <!-- generated by tools/check_memory_sync.py --write; do not edit by hand -->
-**Факты в памяти.** Каждая цифра здесь ведёт к своему факту в общей памяти [ASRP_All_Memory](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory), со статусом и источником: [Денис Банченко: основатель и генеральный директор (CEO)](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/denis-banchenko.md#denis-banchenko.role-founder-ceo) · [Михаил Капустин: сооснователь, CTO](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/mykhailo-kapustin.md#mykhailo-kapustin.role-cto) · [Валерия Овсянникова: основатель, CBE](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp.md#asrp.team-cbe-cofounder). Все утверждения и как мы их формулируем: [Факты в памяти](MEMORY_FACTS.ru.md).
+**Факты в памяти.** Каждая цифра здесь ведёт к своему факту в общей памяти [ASRP_All_Memory](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory), со статусом и источником: [Валерия Овсянникова: основатель, CBE](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp.md#asrp.team-cbe-cofounder) · [Михаил Капустин: сооснователь, CTO](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/mykhailo-kapustin.md#mykhailo-kapustin.role-cto) · [Денис Банченко: основатель и генеральный директор (CEO)](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/denis-banchenko.md#denis-banchenko.role-founder-ceo). Все утверждения и как мы их формулируем: [Факты в памяти](MEMORY_FACTS.ru.md).
 <!-- memory-facts:end -->
 
 </details>

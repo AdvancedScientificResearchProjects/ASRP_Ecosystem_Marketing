@@ -1249,9 +1249,9 @@ out = {
         "as_of": "Q2 2026",
         "team_now": {
             "as_of": "2026-12-30",
-            "ids": ["p-db", "p-vo", "p-mk"],
-            "en": "On 30 December 2026 the team is three people: Denis Banchenko (founder, CEO), Valeria Ovseannicova (founder, CBE) and Mykhailo Kapustin (co-founder, CTO). The ten 'person · team' nodes are the participants and co-authors of Q2 2026.",
-            "ru": "На 30 декабря 2026 года в команде три человека: Денис Банченко (основатель, CEO), Валерия Овсянникова (основатель, CBE) и Михаил Капустин (сооснователь, CTO). Десять узлов «person · team» — участники и соавторы Q2 2026.",
+            "ids": ["p-vo", "p-mk", "p-db"],
+            "en": "On 30 December 2026 the team is three people: Valeria Ovseannicova (founder, CBE), Mykhailo Kapustin (co-founder, CTO) and Denis Banchenko (founder, CEO). The ten 'person · team' nodes are the participants and co-authors of Q2 2026.",
+            "ru": "На 30 декабря 2026 года в команде три человека: Валерия Овсянникова (основатель, CBE), Михаил Капустин (сооснователь, CTO) и Денис Банченко (основатель, CEO). Десять узлов «person · team» — участники и соавторы Q2 2026.",
         },
         "en": "Archive: the ASRP ecosystem as it was designed in the second quarter of 2026. Statuses, sums and buyers are the project's own statements of that time and were not independently verified. Hypotheses about health are not findings: no clinical work exists. The current picture is in docs/STATUS_TODAY.md and docs/MONEY_WHEEL.md of this repository.",
         "ru": "Архив: экосистема ASRP, как она была задумана во втором квартале 2026 года. Статусы, суммы и покупатели приведены со слов проекта того времени и независимо не проверялись. Гипотезы о здоровье не являются результатами: клинической работы нет. Текущая картина — в docs/STATUS_TODAY.ru.md и docs/MONEY_WHEEL.ru.md этого репозитория.",

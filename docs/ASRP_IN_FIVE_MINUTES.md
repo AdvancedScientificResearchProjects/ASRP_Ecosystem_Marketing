@@ -119,11 +119,11 @@ More: [how we earn](MONEY_WHEEL.md).
 
 ## Who stands behind it
 
-<img align="left" width="110" src="assets/team/denis-banchenko.png" alt="Denis Banchenko"> **Denis Banchenko**<br>Founder and Chief Executive Officer. Responsible for strategy, author of the model of eight contours.<br clear="left">
-
-<img align="left" width="110" src="assets/team/valeria-ovseannicova.png" alt="Valeria Ovseannicova"> **Valeria Ovseannicova**<br>Founder, Chief Biomedical Engineer. Develops and reproduces the protocols of the experiments with blood plasma, plants and yeast.<br clear="left">
+<img align="left" width="110" src="assets/team/valeria-ovseannicova.png" alt="Valeria Ovseannicova"> **Valeria Ovseannicova**<br>Founder and Chief Biomedical Engineer of ASRP. She leads biomedical research, is first author of the Inspira-X paper and is named as a co-inventor on six ASRP patent applications in Kazakhstan.<br clear="left">
 
 <img align="left" width="110" src="assets/team/mykhailo-kapustin.png" alt="Mykhailo Kapustin"> **Mykhailo Kapustin**<br>Co-founder and Chief Technology Officer.<br clear="left">
+
+<img align="left" width="110" src="assets/team/denis-banchenko.png" alt="Denis Banchenko"> **Denis Banchenko**<br>Founder and Chief Executive Officer. Responsible for strategy, author of the model of eight contours.<br clear="left">
 
 ASRP LLC has been operating in Florida since 2017, the Kazakhstan company ТОО ПНИР since 2024. [Team](TEAM.md) · [company documents](LEGAL_ENTITIES.md)
 

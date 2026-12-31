@@ -1,5 +1,6 @@
 """The main page stays a short hub, and the navigation is generated and current."""
 import importlib.util
+import json
 import os
 import re
 import subprocess
@@ -42,6 +43,28 @@ def read(rel):
 
 
 class HubTest(unittest.TestCase):
+    def test_current_team_order(self):
+        # Leadership profiles follow the order in whitepaper/README.ru.md.
+        # Author credits on individual papers and the Q2 graph are historical records.
+        portraits = ["valeria-ovseannicova", "mykhailo-kapustin", "denis-banchenko"]
+        for lang, names in (("ru", ["Валерия Овсянникова", "Михаил Капустин", "Денис Банченко"]),
+                            ("en", ["Valeria Ovseannicova", "Mykhailo Kapustin", "Denis Banchenko"])):
+            suffix = ".ru.md" if lang == "ru" else ".md"
+            for page in ("TEAM", "ASRP_IN_FIVE_MINUTES"):
+                path = "docs/" + page + suffix
+                self.assertEqual(re.findall(r'assets/team/([a-z-]+)\.png', read(path)), portraits, path)
+            for page in ("sections/COMPANY", "AT_A_GLANCE"):
+                path = "docs/" + page + suffix
+                text = read(path)
+                self.assertEqual(sorted(names, key=text.index), names, path)
+            for size in ("", "-mobile"):
+                path = f"docs/assets/sections/facts-team{size}.{lang}.svg"
+                root = ET.fromstring(read(path))
+                visible = ["".join(node.itertext()) for node in root.iter(SVG + "text")]
+                self.assertEqual([name for name in visible if name in names], names, path)
+        team = json.loads(read("graph/asrp_kumu.json"))["about"]["team_now"]
+        self.assertEqual(team["ids"], ["p-vo", "p-mk", "p-db"])
+
     def test_size_and_figures(self):
         for page in HUBS:
             text = read(page)

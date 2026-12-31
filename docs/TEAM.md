@@ -11,7 +11,7 @@
 
 *The three vertices represent executive leadership, biomedical engineering and technology at ASRP.*
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/facts-team-mobile.en.svg"><img src="assets/sections/facts-team.en.svg" width="100%" alt="In short. Denis Banchenko: Founder &amp; CEO; Valeria Ovseannicova: Founder, CBE; Mykhailo Kapustin: Co-Founder, CTO"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/facts-team-mobile.en.svg"><img src="assets/sections/facts-team.en.svg" width="100%" alt="In short. Valeria Ovseannicova: Founder, CBE; Mykhailo Kapustin: Co-Founder, CTO; Denis Banchenko: Founder &amp; CEO"></picture>
 
 <!-- section-nav:end -->
 
@@ -19,31 +19,33 @@
 
 ## Leadership Team
 
+*Team as of 30 December 2026.*
+
+<img align="left" width="110" src="assets/team/valeria-ovseannicova.png" alt="Valeria Ovseannicova"> <!-- claim:s-team-founder-cbe -->**Valeria Ovseannicova**<br>Founder and Chief Biomedical Engineer of ASRP (CBE)<!-- /claim:s-team-founder-cbe --><br>Director of Biomedical Research.<br clear="left">
+
+Valeria Ovseannicova is the principal investigator and leads the experimental work in ASRP’s [blood plasma](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/main/README.md#L349) and [yeast](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/main/README.md#L368) studies. She designed the experimental programme and methods and helped develop the laboratory equipment.
+
+Valeria is first author of the [Inspira-X paper](https://doi.org/10.66082/asrp-2026-001) and co-author of the [report on plasma, yeast and plants](https://doi.org/10.66082/asrp-2026-003). All [six of ASRP’s national patent applications in Kazakhstan](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub/blob/main/README.md) name her as a co-inventor. The inventions range from the Inspira-X breathing trainer to ASRP.drift.
+
+For [ASRP.art](PRODUCT_ART.md), Valeria created three paintings inspired by her own lucid dreams. In [an interview with ASRP.media](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/049c5a0e51f8cdf35f26bed9a879d30a579c995f/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.ru.md#L103-L111) (in Russian), she explained why the fragile eye of a mechanical observer became the central image in *The Watcher*.
+
+<img align="left" width="110" src="assets/team/mykhailo-kapustin.png" alt="Mykhailo Kapustin"> **Mykhailo Kapustin**<br>Co-founder and Chief Technology Officer of ASRP (CTO)<br clear="left">
+
+<img align="left" width="110" src="assets/team/denis-banchenko.png" alt="Denis Banchenko"> <!-- claim:s-team-founder-ceo -->**Denis Banchenko**<br>Founder and Chief Executive Officer of ASRP (CEO)<!-- /claim:s-team-founder-ceo --><br>Leads ASRP’s strategy.<br clear="left">
+
+[Team on the ASRP website](https://asrp.tech/ru/team)
+
 <picture><source media="(max-width: 600px)" srcset="assets/sections/open-team-mobile.en.svg"><img src="assets/sections/open-team.en.svg" width="100%" alt="Three desks: a route map, a flask with a sprout, a laptop with code. These are signs of the work, not portraits."></picture>
 
 *Three desks: a route map, a flask with a sprout, a laptop with code. These are signs of the work, not portraits.*
 
-Denis Banchenko (Founder & CEO), Valeria Ovseannicova (Founder), Mykhailo Kapustin (CTO).
-
-*30 December 2026:* the team today is these three people.
-
-> Source: [asrp.tech/ru/team](https://asrp.tech/ru/team) · the live site is the source of truth.
->
 > **Relocation-ready.** Core team members are open to relocation contingent on partnership/funding outcomes — possible routes include Australia (if the Cortical Labs contact develops), United States (DARPA BAA solicitations / Tesla / DoE; none is a contract), United Kingdom, and Canada. *(As of Q2 2026; not updated since.)*
 >
 > **Whitepaper authorship differs.** The GMS/GFS whitepaper credits seven co-authors — the three team members listed here, Ivan Savelev, and also Vlada Bilovodenko (CRO, per preprint credit), Alireza Sepehri (CPO, Iran, per preprint credit) and Irina Grivtsova (Stress Relief Center "Strategy", Tomsk). The economic whitepaper has six authors and a different list. See [`whitepaper/README.md → Complete publication list`](../whitepaper/README.md#-complete-publication-list--полный-список-публикаций) for every ASRP paper with authors and publication status.
 
-<sub>Role · Name · Notes</sub>
-
-<img align="left" width="64" src="assets/sections/in-flask-company.svg" alt=""> <!-- claim:s-team-founder-cbe -->**Founder, CBE**<br>Valeria Ovseannicova<!-- /claim:s-team-founder-cbe --><br>Chief Biomedical Engineer — plasma/agri/yeast protocol authorship, reproduction<br clear="left">
-
-<img align="left" width="64" src="assets/sections/in-code-company.svg" alt=""> **CTO, Co-Founder**<br>Mykhailo Kapustin<br>Chief Technology Officer<br clear="left">
-
-<img align="left" width="64" src="assets/sections/in-bulb-company.svg" alt=""> <!-- claim:s-team-founder-ceo -->**Founder & CEO**<br>Denis Banchenko<!-- /claim:s-team-founder-ceo --><br>Founder, strategic direction<br clear="left">
-
 ## Evidence status
 
-Checked on 17 November 2026. **VERIFIED** = confirmed by an automated request or by a file in this repository; **STATED** = our own statement with a public link a reader can follow, not re-checked; **NOT VERIFIED** = no public evidence in this repository.
+First checked on 17 November 2026. Valeria Ovseannicova’s research roles were reviewed on 31 December 2026. **VERIFIED** = confirmed by an automated request or by a file in this repository; **STATED** = our own statement with a public link a reader can follow, not re-checked; **NOT VERIFIED** = no public evidence in this repository.
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/proof-key-mobile.en.svg"><img src="assets/sections/proof-key.en.svg" width="100%" alt="VERIFIED: evidence was found; STATED: there is a public link; NOT VERIFIED: no evidence here"></picture>
 
@@ -51,7 +53,7 @@ Checked on 17 November 2026. **VERIFIED** = confirmed by an automated request or
 
 <img align="left" width="44" src="assets/sections/in-check-proof.svg" alt=""> The source cited for the team, asrp.tech/ru/team, exists · **VERIFIED**<br>The URL returned 200 on 2026-11-17<br clear="left">
 
-<img align="left" width="44" src="assets/sections/in-link-proof.svg" alt=""> The team today is three people: CEO, CBE and CTO · **STATED**<br>As of 30 December 2026; the team page on the site was not compared with this table<br clear="left">
+<img align="left" width="44" src="assets/sections/in-link-proof.svg" alt=""> The team today is three people: CBE, CTO and CEO · **STATED**<br>As of 30 December 2026; team membership as reported by ASRP<br clear="left">
 
 <img align="left" width="44" src="assets/sections/in-link-proof-134.svg" alt=""> Valeria Ovseannicova is the Founder of ASRP; Kapustin is listed as co-founder · **STATED**<br>As of 19 December 2026 (Founder); the team page and the Florida registry were not re-read<br clear="left">
 
@@ -61,13 +63,13 @@ Checked on 17 November 2026. **VERIFIED** = confirmed by an automated request or
 
 <img align="left" width="44" src="assets/sections/in-question-proof-100.svg" alt=""> Roles of Bilovodenko (CRO), Sepehri (CPO) and Grivtsova (Stress Relief Center Strategy, Tomsk) · **NOT VERIFIED**<br>Given per preprint credit; whitepaper/​README.md repeats them; no external record<br clear="left">
 
-<img align="left" width="44" src="assets/sections/in-question-proof-100.svg" alt=""> Ovseannicova authored and reproduced the plasma, agri and yeast protocols · **NOT VERIFIED**<br>none on this page<br clear="left">
+<img align="left" width="44" src="assets/sections/in-check-proof-134.svg" alt=""> Valeria Ovseannicova’s role in the plasma and yeast studies · **VERIFIED**<br>Both studies identify her as the principal investigator and author of the experimental methods. [Blood plasma](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/main/README.md#L349) · [Yeast](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/main/README.md#L368)<br clear="left">
 
 <details><summary>The facts of this page and their sources</summary>
 
 <!-- memory-facts:start -->
 <!-- generated by tools/check_memory_sync.py --write; do not edit by hand -->
-**Memory facts.** Each figure here links to its fact in the shared memory [ASRP_All_Memory](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory), with its status and source: [Denis Banchenko: Founder & CEO](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/denis-banchenko.md#denis-banchenko.role-founder-ceo) · [Mykhailo Kapustin: co-founder, CTO](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/mykhailo-kapustin.md#mykhailo-kapustin.role-cto) · [Valeria Ovseannicova: Founder, CBE](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp.md#asrp.team-cbe-cofounder). All claims and how we word them: [Memory facts](MEMORY_FACTS.md).
+**Memory facts.** Each figure here links to its fact in the shared memory [ASRP_All_Memory](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory), with its status and source: [Valeria Ovseannicova: Founder, CBE](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp.md#asrp.team-cbe-cofounder) · [Mykhailo Kapustin: co-founder, CTO](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/mykhailo-kapustin.md#mykhailo-kapustin.role-cto) · [Denis Banchenko: Founder & CEO](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/denis-banchenko.md#denis-banchenko.role-founder-ceo). All claims and how we word them: [Memory facts](MEMORY_FACTS.md).
 <!-- memory-facts:end -->
 
 </details>

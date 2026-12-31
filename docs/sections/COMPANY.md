@@ -4,7 +4,7 @@
 
 # About ASRP
 
-ASRP (Advanced Scientific Research Projects) is an independent early-stage research group: Denis Banchenko, Valeria Ovseannicova and Mykhailo Kapustin. We do research at the intersection of disciplines and develop technologies, models and systems that are meant to expand the limits of human perception. Behind this door is ASRP as a whole: every project on one map, the people, the papers of the two legal entities, the registrations and the plan of work.
+ASRP (Advanced Scientific Research Projects) is an independent early-stage research group: Valeria Ovseannicova, Mykhailo Kapustin and Denis Banchenko. We do research at the intersection of disciplines and develop technologies, models and systems that are meant to expand the limits of human perception. Behind this door is ASRP as a whole: every project on one map, the people, the papers of the two legal entities, the registrations and the plan of work.
 
 <picture><source media="(max-width: 600px)" srcset="../assets/sections/header-company-mobile.en.svg"><img src="../assets/sections/header-company.en.svg" width="100%" alt="Three observers stand on a hill and look at the horizon; above it lines of light form the iris of an eye. The question ASRP starts from: what lies beyond the limits of perception. The team is three people."></picture>
 
@@ -52,7 +52,7 @@ The fullest page: the strategic thesis, every part of ASRP and the flows of data
 
 <a href="../TEAM.md"><img align="left" width="84" src="../assets/sections/tile-team.svg" alt="Team"></a>
 **[Team](../TEAM.md)**<br>
-Denis Banchenko, founder and CEO. Valeria Ovseannicova, founder and chief biomedical engineer. Mykhailo Kapustin, co-founder and CTO.<br clear="left">
+Valeria Ovseannicova, founder and Chief Biomedical Engineer, leads biomedical research at ASRP. Mykhailo Kapustin is co-founder and CTO. Denis Banchenko is founder and CEO.<br clear="left">
 
 <a href="../LEGAL_ENTITIES.md"><img align="left" width="84" src="../assets/sections/tile-legal.svg" alt="Legal entities"></a>
 **[Legal entities](../LEGAL_ENTITIES.md)**<br>

@@ -82,37 +82,37 @@
 
 | Было | Стало |
 |---|---|
-| **Состав авторов статьи отличается.** У статьи GMS/​GFS семь соавторов — четверо из Leadership Team выше плюс Влада Биловоденко (CRO по препринту), Алиреза Сепехри (CPO, Иран — по препринту) и Ирина Гривцова (центр «Стратегия», Томск). | В команде трое: Денис Банченко (основатель, CEO), Валерия Овсянникова (основатель, CBE), Михаил Капустин (сооснователь, CTO)<br>*[TEAM](../TEAM.ru.md)* |
-| **CSO** | В команде трое: Денис Банченко (основатель, CEO), Валерия Овсянникова (основатель, CBE), Михаил Капустин (сооснователь, CTO)<br>*[TEAM](../TEAM.ru.md)* |
-| **SAIE** | В команде трое: Денис Банченко (основатель, CEO), Валерия Овсянникова (основатель, CBE), Михаил Капустин (сооснователь, CTO)<br>*[TEAM](../TEAM.ru.md)* |
-| Кирилл Змиенко | В команде трое: Денис Банченко (основатель, CEO), Валерия Овсянникова (основатель, CBE), Михаил Капустин (сооснователь, CTO)<br>*[TEAM](../TEAM.ru.md)* |
-| Старший AI-инженер — анализ исследований, репозитории, AI-пайплайны | В команде трое: Денис Банченко (основатель, CEO), Валерия Овсянникова (основатель, CBE), Михаил Капустин (сооснователь, CTO)<br>*[TEAM](../TEAM.ru.md)* |
-| **LFED** | В команде трое: Денис Банченко (основатель, CEO), Валерия Овсянникова (основатель, CBE), Михаил Капустин (сооснователь, CTO)<br>*[TEAM](../TEAM.ru.md)* |
-| Андрей Крылюк | В команде трое: Денис Банченко (основатель, CEO), Валерия Овсянникова (основатель, CBE), Михаил Капустин (сооснователь, CTO)<br>*[TEAM](../TEAM.ru.md)* |
-| Ведущий Front-End разработчик | В команде трое: Денис Банченко (основатель, CEO), Валерия Овсянникова (основатель, CBE), Михаил Капустин (сооснователь, CTO)<br>*[TEAM](../TEAM.ru.md)* |
-| **LBED** | В команде трое: Денис Банченко (основатель, CEO), Валерия Овсянникова (основатель, CBE), Михаил Капустин (сооснователь, CTO)<br>*[TEAM](../TEAM.ru.md)* |
-| Александр Громыко | В команде трое: Денис Банченко (основатель, CEO), Валерия Овсянникова (основатель, CBE), Михаил Капустин (сооснователь, CTO)<br>*[TEAM](../TEAM.ru.md)* |
-| Ведущий Backend разработчик | В команде трое: Денис Банченко (основатель, CEO), Валерия Овсянникова (основатель, CBE), Михаил Капустин (сооснователь, CTO)<br>*[TEAM](../TEAM.ru.md)* |
-| Семь названных руководителей занимают указанные роли (CBE, CTO, CSO, SAIE, LFED, LBED, CEO) | В команде трое: Денис Банченко (основатель, CEO), Валерия Овсянникова (основатель, CBE), Михаил Капустин (сооснователь, CTO)<br>*[TEAM](../TEAM.ru.md)* |
-| Указанная страница команды существует (200); её содержание с таблицей не сверялось | В команде трое: Денис Банченко (основатель, CEO), Валерия Овсянникова (основатель, CBE), Михаил Капустин (сооснователь, CTO)<br>*[TEAM](../TEAM.ru.md)* |
+| **Состав авторов статьи отличается.** У статьи GMS/​GFS семь соавторов — четверо из Leadership Team выше плюс Влада Биловоденко (CRO по препринту), Алиреза Сепехри (CPO, Иран — по препринту) и Ирина Гривцова (центр «Стратегия», Томск). | Валерия Овсянникова (основатель, CBE), Михаил Капустин (сооснователь, CTO) и Денис Банченко (основатель, CEO)<br>*[TEAM](../TEAM.ru.md)* |
+| **CSO** | Валерия Овсянникова (основатель, CBE), Михаил Капустин (сооснователь, CTO) и Денис Банченко (основатель, CEO)<br>*[TEAM](../TEAM.ru.md)* |
+| **SAIE** | Валерия Овсянникова (основатель, CBE), Михаил Капустин (сооснователь, CTO) и Денис Банченко (основатель, CEO)<br>*[TEAM](../TEAM.ru.md)* |
+| Кирилл Змиенко | Валерия Овсянникова (основатель, CBE), Михаил Капустин (сооснователь, CTO) и Денис Банченко (основатель, CEO)<br>*[TEAM](../TEAM.ru.md)* |
+| Старший AI-инженер — анализ исследований, репозитории, AI-пайплайны | Валерия Овсянникова (основатель, CBE), Михаил Капустин (сооснователь, CTO) и Денис Банченко (основатель, CEO)<br>*[TEAM](../TEAM.ru.md)* |
+| **LFED** | Валерия Овсянникова (основатель, CBE), Михаил Капустин (сооснователь, CTO) и Денис Банченко (основатель, CEO)<br>*[TEAM](../TEAM.ru.md)* |
+| Андрей Крылюк | Валерия Овсянникова (основатель, CBE), Михаил Капустин (сооснователь, CTO) и Денис Банченко (основатель, CEO)<br>*[TEAM](../TEAM.ru.md)* |
+| Ведущий Front-End разработчик | Валерия Овсянникова (основатель, CBE), Михаил Капустин (сооснователь, CTO) и Денис Банченко (основатель, CEO)<br>*[TEAM](../TEAM.ru.md)* |
+| **LBED** | Валерия Овсянникова (основатель, CBE), Михаил Капустин (сооснователь, CTO) и Денис Банченко (основатель, CEO)<br>*[TEAM](../TEAM.ru.md)* |
+| Александр Громыко | Валерия Овсянникова (основатель, CBE), Михаил Капустин (сооснователь, CTO) и Денис Банченко (основатель, CEO)<br>*[TEAM](../TEAM.ru.md)* |
+| Ведущий Backend разработчик | Валерия Овсянникова (основатель, CBE), Михаил Капустин (сооснователь, CTO) и Денис Банченко (основатель, CEO)<br>*[TEAM](../TEAM.ru.md)* |
+| Семь названных руководителей занимают указанные роли (CBE, CTO, CSO, SAIE, LFED, LBED, CEO) | Валерия Овсянникова (основатель, CBE), Михаил Капустин (сооснователь, CTO) и Денис Банченко (основатель, CEO)<br>*[TEAM](../TEAM.ru.md)* |
+| Указанная страница команды существует (200); её содержание с таблицей не сверялось | Валерия Овсянникова (основатель, CBE), Михаил Капустин (сооснователь, CTO) и Денис Банченко (основатель, CEO)<br>*[TEAM](../TEAM.ru.md)* |
 | Решение владельца от 19.12.2026 (основатель); страница команды и реестр Флориды повторно не читались | Состав на 19 декабря 2026 года (основатель); страница команды и реестр Флориды повторно не читались<br>*[TEAM](../TEAM.ru.md)* |
 
 **Английские страницы**
 
 | Было | Стало |
 |---|---|
-| **Whitepaper authorship differs.** The GMS/​GFS whitepaper credits seven co-authors — the four Leadership Team members listed here, plus Vlada Bilovodenko (CRO, per preprint credit), Alireza Sepehri (CPO, Iran, per preprint credit) and Irina Grivtsova (Stress Relief Center "Strategy", Tomsk). | The team is three people: Denis Banchenko (Founder, CEO), Valeria Ovseannicova (Founder, CBE), Mykhailo Kapustin (co-founder, CTO)<br>*[TEAM](../TEAM.ru.md)* |
-| **SAIE** | The team is three people: Denis Banchenko (Founder, CEO), Valeria Ovseannicova (Founder, CBE), Mykhailo Kapustin (co-founder, CTO)<br>*[TEAM](../TEAM.ru.md)* |
-| Kyryl Zmiienko | The team is three people: Denis Banchenko (Founder, CEO), Valeria Ovseannicova (Founder, CBE), Mykhailo Kapustin (co-founder, CTO)<br>*[TEAM](../TEAM.ru.md)* |
-| Senior AI Engineer — research analysis, repositories, AI pipelines | The team is three people: Denis Banchenko (Founder, CEO), Valeria Ovseannicova (Founder, CBE), Mykhailo Kapustin (co-founder, CTO)<br>*[TEAM](../TEAM.ru.md)* |
-| **LFED** | The team is three people: Denis Banchenko (Founder, CEO), Valeria Ovseannicova (Founder, CBE), Mykhailo Kapustin (co-founder, CTO)<br>*[TEAM](../TEAM.ru.md)* |
-| Andrii Kryliuk | The team is three people: Denis Banchenko (Founder, CEO), Valeria Ovseannicova (Founder, CBE), Mykhailo Kapustin (co-founder, CTO)<br>*[TEAM](../TEAM.ru.md)* |
-| Lead Front-End Developer | The team is three people: Denis Banchenko (Founder, CEO), Valeria Ovseannicova (Founder, CBE), Mykhailo Kapustin (co-founder, CTO)<br>*[TEAM](../TEAM.ru.md)* |
-| **LBED** | The team is three people: Denis Banchenko (Founder, CEO), Valeria Ovseannicova (Founder, CBE), Mykhailo Kapustin (co-founder, CTO)<br>*[TEAM](../TEAM.ru.md)* |
-| Aleksandr Gromyko | The team is three people: Denis Banchenko (Founder, CEO), Valeria Ovseannicova (Founder, CBE), Mykhailo Kapustin (co-founder, CTO)<br>*[TEAM](../TEAM.ru.md)* |
-| Lead Backend Developer | The team is three people: Denis Banchenko (Founder, CEO), Valeria Ovseannicova (Founder, CBE), Mykhailo Kapustin (co-founder, CTO)<br>*[TEAM](../TEAM.ru.md)* |
-| Seven named leaders hold the listed roles (CBE, CTO, CSO, SAIE, LFED, LBED, CEO) | The team is three people: Denis Banchenko (Founder, CEO), Valeria Ovseannicova (Founder, CBE), Mykhailo Kapustin (co-founder, CTO)<br>*[TEAM](../TEAM.ru.md)* |
-| Cited team page exists (200); its content was not compared with this table | The team is three people: Denis Banchenko (Founder, CEO), Valeria Ovseannicova (Founder, CBE), Mykhailo Kapustin (co-founder, CTO)<br>*[TEAM](../TEAM.ru.md)* |
+| **Whitepaper authorship differs.** The GMS/​GFS whitepaper credits seven co-authors — the four Leadership Team members listed here, plus Vlada Bilovodenko (CRO, per preprint credit), Alireza Sepehri (CPO, Iran, per preprint credit) and Irina Grivtsova (Stress Relief Center "Strategy", Tomsk). | Valeria Ovseannicova (Founder, CBE), Mykhailo Kapustin (co-founder, CTO) and Denis Banchenko (Founder, CEO)<br>*[TEAM](../TEAM.ru.md)* |
+| **SAIE** | Valeria Ovseannicova (Founder, CBE), Mykhailo Kapustin (co-founder, CTO) and Denis Banchenko (Founder, CEO)<br>*[TEAM](../TEAM.ru.md)* |
+| Kyryl Zmiienko | Valeria Ovseannicova (Founder, CBE), Mykhailo Kapustin (co-founder, CTO) and Denis Banchenko (Founder, CEO)<br>*[TEAM](../TEAM.ru.md)* |
+| Senior AI Engineer — research analysis, repositories, AI pipelines | Valeria Ovseannicova (Founder, CBE), Mykhailo Kapustin (co-founder, CTO) and Denis Banchenko (Founder, CEO)<br>*[TEAM](../TEAM.ru.md)* |
+| **LFED** | Valeria Ovseannicova (Founder, CBE), Mykhailo Kapustin (co-founder, CTO) and Denis Banchenko (Founder, CEO)<br>*[TEAM](../TEAM.ru.md)* |
+| Andrii Kryliuk | Valeria Ovseannicova (Founder, CBE), Mykhailo Kapustin (co-founder, CTO) and Denis Banchenko (Founder, CEO)<br>*[TEAM](../TEAM.ru.md)* |
+| Lead Front-End Developer | Valeria Ovseannicova (Founder, CBE), Mykhailo Kapustin (co-founder, CTO) and Denis Banchenko (Founder, CEO)<br>*[TEAM](../TEAM.ru.md)* |
+| **LBED** | Valeria Ovseannicova (Founder, CBE), Mykhailo Kapustin (co-founder, CTO) and Denis Banchenko (Founder, CEO)<br>*[TEAM](../TEAM.ru.md)* |
+| Aleksandr Gromyko | Valeria Ovseannicova (Founder, CBE), Mykhailo Kapustin (co-founder, CTO) and Denis Banchenko (Founder, CEO)<br>*[TEAM](../TEAM.ru.md)* |
+| Lead Backend Developer | Valeria Ovseannicova (Founder, CBE), Mykhailo Kapustin (co-founder, CTO) and Denis Banchenko (Founder, CEO)<br>*[TEAM](../TEAM.ru.md)* |
+| Seven named leaders hold the listed roles (CBE, CTO, CSO, SAIE, LFED, LBED, CEO) | Valeria Ovseannicova (Founder, CBE), Mykhailo Kapustin (co-founder, CTO) and Denis Banchenko (Founder, CEO)<br>*[TEAM](../TEAM.ru.md)* |
+| Cited team page exists (200); its content was not compared with this table | Valeria Ovseannicova (Founder, CBE), Mykhailo Kapustin (co-founder, CTO) and Denis Banchenko (Founder, CEO)<br>*[TEAM](../TEAM.ru.md)* |
 | Owner ruling of 2026-12-19 (Founder); the team page and the Florida registry were not re-read | As of 19 December 2026 (Founder); the team page and the Florida registry were not re-read<br>*[TEAM](../TEAM.ru.md)* |
 
 ## Статусы проверки
@@ -623,3 +623,35 @@
 |---|---|
 | Конкретные события, доказывающие, что экосистема не на бумаге. | Вводная фраза снята; сами события перечислены на странице без неё<br>*[TRACK RECORD](../TRACK_RECORD.ru.md)* |
 | 🧪 Этап 1 · 0–3 месяца · Фиксация эффекта | 🧪 Этап 1 · 0–3 месяца — Проверка эффекта<br>*[ROADMAP](../ROADMAP.ru.md)* |
+
+## Порядок представления команды и научная работа Валерии Овсянниковой
+
+**Почему.** Валерия Овсянникова открывает список руководителей, Денис Банченко завершает его. Роль Валерии в исследованиях плазмы и дрожжей уточнена по описаниям самих работ. Для аграрной серии указано соавторство сводного отчёта. Авторство методики и воспроизведение всех трёх протоколов — разные утверждения. Порядок авторов публикаций сохранён.
+
+**Русские страницы**
+
+| Было | Стало |
+|---|---|
+| - **Кто за этим стоит.** Основатели: Денис Банченко (основатель и генеральный директор (CEO)) и Валерия Овсянникова (основатель). | Валерия Овсянникова (основатель, CBE), Михаил Капустин (сооснователь, CTO) и Денис Банченко (основатель, CEO)<br>*[AT A GLANCE](../AT_A_GLANCE.ru.md)* |
+| CTO: Михаил Капустин. | Михаил Капустин, сооснователь и технический директор ASRP<br>*[AT A GLANCE](../AT_A_GLANCE.ru.md)* |
+| Источник: asrp.tech/​ru/​team · Актуальные данные — на сайте. | Команда на сайте ASRP<br>*[TEAM](../TEAM.ru.md)* |
+| Должность · Имя | Имя и должность указаны рядом с портретом.<br>*[TEAM](../TEAM.ru.md)* |
+| Главный биомедицинский инженер — авторство и воспроизведение протоколов (плазма/​агро/​дрожжи) | Валерия Овсянникова — главный исследователь в работах по плазме и дрожжам и соавтор сводного отчёта о плазме, дрожжах и растениях.<br>*[TEAM](../TEAM.ru.md)* |
+| **CTO, сооснователь** | Михаил Капустин, сооснователь и технический директор ASRP<br>*[TEAM](../TEAM.ru.md)* |
+| Основатель, стратегия | Денис Банченко, основатель и генеральный директор, отвечает за стратегию развития ASRP.<br>*[TEAM](../TEAM.ru.md)* |
+| Овсянникова — автор и воспроизводила протоколы по плазме, агро и дрожжам | Валерия Овсянникова — главный исследователь в работах по плазме и дрожжам и соавтор сводного отчёта о плазме, дрожжах и растениях.<br>*[TEAM](../TEAM.ru.md)* |
+| **Факты в памяти.** Каждая цифра здесь ведёт к своему факту в общей памяти ASRP_​All_​Memory, со статусом и источником: Денис Банченко: основатель и генеральный директор (CEO) · Михаил Капустин: сооснователь, CTO · Валерия Овсянникова: основатель, CBE. | Валерия Овсянникова (основатель, CBE), Михаил Капустин (сооснователь, CTO) и Денис Банченко (основатель, CEO)<br>*[TEAM](../TEAM.ru.md)* |
+
+**Английские страницы**
+
+| Было | Стало |
+|---|---|
+| - **Who is behind it.** Founders: Denis Banchenko (Founder & CEO) and Valeria Ovseannicova (Founder). | Valeria Ovseannicova (Founder, CBE), Mykhailo Kapustin (co-founder, CTO) and Denis Banchenko (Founder, CEO)<br>*[AT A GLANCE](../AT_A_GLANCE.ru.md)* |
+| CTO: Mykhailo Kapustin. | Mykhailo Kapustin, co-founder and CTO of ASRP<br>*[AT A GLANCE](../AT_A_GLANCE.ru.md)* |
+| Source: asrp.tech/​ru/​team · the live site is the source of truth. | Team on the ASRP website<br>*[TEAM](../TEAM.ru.md)* |
+| Role · Name | Name and role appear beside each portrait.<br>*[TEAM](../TEAM.ru.md)* |
+| Chief Biomedical Engineer — plasma/​agri/​yeast protocol authorship, reproduction | Valeria Ovseannicova is principal investigator in the plasma and yeast studies and co-author of the joint report on plasma, yeast and plants.<br>*[TEAM](../TEAM.ru.md)* |
+| **CTO, Co-Founder** | Mykhailo Kapustin, co-founder and CTO of ASRP<br>*[TEAM](../TEAM.ru.md)* |
+| Founder, strategic direction | Denis Banchenko, founder and CEO, leads ASRP’s strategy.<br>*[TEAM](../TEAM.ru.md)* |
+| Ovseannicova authored and reproduced the plasma, agri and yeast protocols | Valeria Ovseannicova is principal investigator in the plasma and yeast studies and co-author of the joint report on plasma, yeast and plants.<br>*[TEAM](../TEAM.ru.md)* |
+| **Memory facts.** Each figure here links to its fact in the shared memory ASRP_​All_​Memory, with its status and source: Denis Banchenko: Founder & CEO · Mykhailo Kapustin: co-founder, CTO · Valeria Ovseannicova: Founder, CBE. | Valeria Ovseannicova (Founder, CBE), Mykhailo Kapustin (co-founder, CTO) and Denis Banchenko (Founder, CEO)<br>*[TEAM](../TEAM.ru.md)* |

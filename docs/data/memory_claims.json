@@ -240,6 +240,46 @@
    ]
   },
   {
+   "id": "C15",
+   "fact": "asrp.team-cbe-cofounder",
+   "claim_en": "Valeria Ovseannicova: Founder, CBE",
+   "claim_ru": "Валерия Овсянникова: основатель, CBE",
+   "pages": [
+    {
+     "en": "docs/AT_A_GLANCE.md",
+     "ru": "docs/AT_A_GLANCE.ru.md",
+     "needle_en": "Valeria Ovseannicova (Founder & CBE)",
+     "needle_ru": "Валерия Овсянникова, основатель"
+    },
+    {
+     "en": "docs/TEAM.md",
+     "ru": "docs/TEAM.ru.md",
+     "needle_en": "**Valeria Ovseannicova**<br>Founder and Chief Biomedical Engineer of ASRP (CBE)",
+     "needle_ru": "**Валерия Овсянникова**<br>Основатель и главный биомедицинский инженер ASRP (CBE)"
+    }
+   ]
+  },
+  {
+   "id": "C14",
+   "fact": "mykhailo-kapustin.role-cto",
+   "claim_en": "Mykhailo Kapustin: co-founder, CTO",
+   "claim_ru": "Михаил Капустин: сооснователь, CTO",
+   "pages": [
+    {
+     "en": "docs/AT_A_GLANCE.md",
+     "ru": "docs/AT_A_GLANCE.ru.md",
+     "needle_en": "Mykhailo Kapustin (Co-founder & CTO)",
+     "needle_ru": "Михаил Капустин, сооснователь и технический директор (CTO)"
+    },
+    {
+     "en": "docs/TEAM.md",
+     "ru": "docs/TEAM.ru.md",
+     "needle_en": "**Mykhailo Kapustin**<br>Co-founder and Chief Technology Officer of ASRP (CTO)",
+     "needle_ru": "**Михаил Капустин**<br>Сооснователь и технический директор ASRP (CTO)"
+    }
+   ]
+  },
+  {
    "id": "C13",
    "fact": "denis-banchenko.role-founder-ceo",
    "claim_en": "Denis Banchenko: Founder & CEO",
@@ -254,48 +294,8 @@
     {
      "en": "docs/TEAM.md",
      "ru": "docs/TEAM.ru.md",
-     "needle_en": "**Founder & CEO**<br>Denis Banchenko",
-     "needle_ru": "**Основатель и генеральный директор (CEO)**<br>Денис Банченко"
-    }
-   ]
-  },
-  {
-   "id": "C14",
-   "fact": "mykhailo-kapustin.role-cto",
-   "claim_en": "Mykhailo Kapustin: co-founder, CTO",
-   "claim_ru": "Михаил Капустин: сооснователь, CTO",
-   "pages": [
-    {
-     "en": "docs/AT_A_GLANCE.md",
-     "ru": "docs/AT_A_GLANCE.ru.md",
-     "needle_en": "CTO: Mykhailo Kapustin",
-     "needle_ru": "CTO: Михаил Капустин"
-    },
-    {
-     "en": "docs/TEAM.md",
-     "ru": "docs/TEAM.ru.md",
-     "needle_en": "**CTO, Co-Founder**<br>Mykhailo Kapustin",
-     "needle_ru": "**CTO, сооснователь**<br>Михаил Капустин"
-    }
-   ]
-  },
-  {
-   "id": "C15",
-   "fact": "asrp.team-cbe-cofounder",
-   "claim_en": "Valeria Ovseannicova: Founder, CBE",
-   "claim_ru": "Валерия Овсянникова: основатель, CBE",
-   "pages": [
-    {
-     "en": "docs/AT_A_GLANCE.md",
-     "ru": "docs/AT_A_GLANCE.ru.md",
-     "needle_en": "Valeria Ovseannicova (Founder)",
-     "needle_ru": "Валерия Овсянникова, основатель"
-    },
-    {
-     "en": "docs/TEAM.md",
-     "ru": "docs/TEAM.ru.md",
-     "needle_en": "**Founder, CBE**<br>Valeria Ovseannicova",
-     "needle_ru": "**Основатель, CBE**<br>Валерия Овсянникова"
+     "needle_en": "**Denis Banchenko**<br>Founder and Chief Executive Officer of ASRP (CEO)",
+     "needle_ru": "**Денис Банченко**<br>Основатель и генеральный директор ASRP (CEO)"
     }
    ]
   },

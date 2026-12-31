@@ -546,6 +546,56 @@
     "Списки ниже — собственные списки проекта на 2 квартал 2026."
    ],
    "reason": "On 30 December 2026 the owner asked that the pages speak in the team's voice. In these lines \"проект\" became \"мы\" / \"наш\" (\"которые мы относим\", \"нашими собственными словами\", \"наш собственный список\"). Dates, numbers, sources and the notes that nothing was independently verified are unchanged; every changed sentence is listed in docs/qa/TEXT_CHANGES.ru.md under \"Голос команды\"."
+  },
+  {
+   "check": "H9_december_en_missing",
+   "matches": [
+    "**Who is behind it.** Founders: Denis Banchenko (Founder & CEO) and Valeria Ovseannicova (Founder). CTO: Mykhailo Kapustin.",
+    "Role · Name",
+    "Founder, CBE** Valeria Ovseannicova",
+    "CTO, Co-Founder** Mykhailo Kapustin",
+    "Founder & CEO** Denis Banchenko",
+    "Founder, strategic direction"
+   ],
+   "reason": "The current team follows the leadership order in whitepaper/README.ru.md and the Dec 31 request. AT_A_GLANCE and TEAM give all three names and roles, with the strategy remit in the CEO profile. Portraits replace the old table headings. tests/test_hub.py checks the order in both languages."
+  },
+  {
+   "check": "H9_december_en_missing",
+   "matches": [
+    "Source: [asrp.tech/ru/team] · the live site is the source of truth."
+   ],
+   "reason": "The ASRP team link remains in TEAM. The dated team roster is maintained in ASRP memory, so the external site is no longer described as the definitive roster."
+  },
+  {
+   "check": "H9_december_en_missing",
+   "matches": [
+    "Chief Biomedical Engineer — plasma/agri/yeast protocol authorship, reproduction"
+   ],
+   "reason": "The former blanket protocol claim was unverified. TEAM links to the plasma and yeast methods and identifies Valeria as co-author of report 003 including agriculture. The archived wording is recorded in docs/qa/TEXT_CHANGES.ru.md."
+  },
+  {
+   "check": "H9_december_ru_missing",
+   "matches": [
+    "**Кто за этим стоит.** Основатели: Денис Банченко (основатель и генеральный директор (CEO)) и Валерия Овсянникова (основатель). CTO: Михаил Капустин.",
+    "Должность · Имя",
+    "CTO, сооснователь** Михаил Капустин",
+    "Основатель, стратегия"
+   ],
+   "reason": "The current team follows the leadership order in whitepaper/README.ru.md and the Dec 31 request. AT_A_GLANCE and TEAM give all three names and roles, with the strategy remit in the CEO profile. Portraits replace the old table headings. tests/test_hub.py checks the order in both languages."
+  },
+  {
+   "check": "H9_december_ru_missing",
+   "matches": [
+    "Источник: [asrp.tech/ru/team] · Актуальные данные — на сайте."
+   ],
+   "reason": "The ASRP team link remains in TEAM. The dated team roster is maintained in ASRP memory, so the external site is no longer described as the definitive roster."
+  },
+  {
+   "check": "H9_december_ru_missing",
+   "matches": [
+    "Главный биомедицинский инженер — авторство и воспроизведение протоколов (плазма/агро/дрожжи)"
+   ],
+   "reason": "The former blanket protocol claim was unverified. TEAM links to the plasma and yeast methods and identifies Valeria as co-author of report 003 including agriculture. The archived wording is recorded in docs/qa/TEXT_CHANGES.ru.md."
   }
  ]
 }

@@ -119,11 +119,11 @@ ASRP (Advanced Scientific Research Projects) — частная исследов
 
 ## Кто за этим стоит
 
-<img align="left" width="110" src="assets/team/denis-banchenko.png" alt="Денис Банченко"> **Денис Банченко**<br>Основатель и генеральный директор. Отвечает за стратегию, автор модели из восьми контуров.<br clear="left">
-
-<img align="left" width="110" src="assets/team/valeria-ovseannicova.png" alt="Валерия Овсянникова"> **Валерия Овсянникова**<br>Основатель, главный биомедицинский инженер. Разрабатывает и воспроизводит протоколы опытов с плазмой крови, растениями и дрожжами.<br clear="left">
+<img align="left" width="110" src="assets/team/valeria-ovseannicova.png" alt="Валерия Овсянникова"> **Валерия Овсянникова**<br>Основатель и главный биомедицинский инженер ASRP. Руководит биомедицинскими исследованиями. Первый автор статьи об Inspira-X и соавтор изобретений по шести заявкам ASRP в Казахстане.<br clear="left">
 
 <img align="left" width="110" src="assets/team/mykhailo-kapustin.png" alt="Михаил Капустин"> **Михаил Капустин**<br>Сооснователь и технический директор.<br clear="left">
+
+<img align="left" width="110" src="assets/team/denis-banchenko.png" alt="Денис Банченко"> **Денис Банченко**<br>Основатель и генеральный директор. Отвечает за стратегию, автор модели из восьми контуров.<br clear="left">
 
 Компания ASRP LLC работает во Флориде с 2017 года, казахстанское ТОО «ПНИР» — с 2024-го. [Команда](TEAM.ru.md) · [документы компаний](LEGAL_ENTITIES.ru.md)
 

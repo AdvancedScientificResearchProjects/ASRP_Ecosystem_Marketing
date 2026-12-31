@@ -605,31 +605,17 @@
     },
     "facts": [
      {
-      "icon": "bulb",
-      "stage": null,
-      "ru": [
-       "Денис Банченко",
-       "основатель, CEO",
-       "Денис Банченко (основатель и генеральный директор (CEO))"
-      ],
-      "en": [
-       "Denis Banchenko",
-       "Founder & CEO",
-       "Denis Banchenko (Founder & CEO)"
-      ]
-     },
-     {
       "icon": "flask",
       "stage": null,
       "ru": [
        "Валерия Овсянникова",
        "основатель, CBE",
-       "**Основатель, CBE**<br>Валерия Овсянникова"
+       "**Валерия Овсянникова**<br>Основатель и главный биомедицинский инженер ASRP (CBE)"
       ],
       "en": [
        "Valeria Ovseannicova",
        "Founder, CBE",
-       "**Founder, CBE**<br>Valeria Ovseannicova"
+       "**Valeria Ovseannicova**<br>Founder and Chief Biomedical Engineer of ASRP (CBE)"
       ]
      },
      {
@@ -638,12 +624,26 @@
       "ru": [
        "Михаил Капустин",
        "сооснователь, CTO",
-       "**CTO, сооснователь**<br>Михаил Капустин"
+       "**Михаил Капустин**<br>Сооснователь и технический директор ASRP (CTO)"
       ],
       "en": [
        "Mykhailo Kapustin",
        "Co-Founder, CTO",
-       "**CTO, Co-Founder**<br>Mykhailo Kapustin"
+       "**Mykhailo Kapustin**<br>Co-founder and Chief Technology Officer of ASRP (CTO)"
+      ]
+     },
+     {
+      "icon": "bulb",
+      "stage": null,
+      "ru": [
+       "Денис Банченко",
+       "основатель, CEO",
+       "**Денис Банченко**<br>Основатель и генеральный директор ASRP (CEO)"
+      ],
+      "en": [
+       "Denis Banchenko",
+       "Founder & CEO",
+       "**Denis Banchenko**<br>Founder and Chief Executive Officer of ASRP (CEO)"
       ]
      }
     ],
