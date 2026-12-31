@@ -51,7 +51,7 @@ The terms and caveats for each offer, the full list of contacts, six working rul
 
 <picture><source media="(max-width: 600px)" srcset="../assets/sections/story-partners-talk-mobile.en.svg"><img src="../assets/sections/story-partners-talk.en.svg" width="100%" alt="An open repository, a publication, a post, a reply, a conversation"></picture>
 
-We do not wait to be found. We put data and method into an open repository, publish a paper and talk about it when the topic is in the air. Most often on LinkedIn, where one can see who works where. Then we answer whoever replied. Three conversations with laboratories and companies began this way. No agreements have come of them yet.
+We do not wait to be found. We put data and method into an open repository, publish a paper and talk about it when the topic is in the air. Most often on LinkedIn, where one can see who works where. Then we answer whoever replied. Three contacts with people from laboratories and companies began this way. They are contacts only: no agreements have come of them, and the other side has confirmed no negotiations.
 
 <a href="../OUTREACH.md"><img align="left" width="84" src="../assets/sections/tile-outreach.svg" alt="Outreach"></a>
 **[Outreach](../OUTREACH.md)**<br>
