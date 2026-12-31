@@ -6,13 +6,13 @@ Generated: `deterministic build (tools/gate0_inventory.py); see git log for the 
 
 ## Summary
 
-- **svg:** 2303
-- **png:** 2306
+- **svg:** 2307
+- **png:** 2310
 - **xml_invalid:** 0
 - **png_twin_missing:** 0
 - **language_twin_missing:** 5
-- **animation_missing:** 2145
-- **review_required:** 2303
+- **animation_missing:** 2149
+- **review_required:** 2307
 
 ## Files
 
@@ -987,6 +987,10 @@ Generated: `deterministic build (tools/gate0_inventory.py); see git log for the 
 | `docs/assets/sections/header-gms-mobile.ru.svg` | PASS | `0 0 480 865` | 18 | 0 | 15.2 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-gms.en.svg` | PASS | `0 0 1200 560` | 17 | 0 | 16.7 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-gms.ru.svg` | PASS | `0 0 1200 560` | 17 | 0 | 16.7 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-goods-and-crowdfunding-mobile.en.svg` | PASS | `0 0 480 812` | 8 | 0 | 16.6 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-goods-and-crowdfunding-mobile.ru.svg` | PASS | `0 0 480 839` | 9 | 0 | 16.6 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-goods-and-crowdfunding.en.svg` | PASS | `0 0 1200 560` | 8 | 0 | 16.7 | yes | no_svg_animation_tag |
+| `docs/assets/sections/header-goods-and-crowdfunding.ru.svg` | PASS | `0 0 1200 560` | 8 | 0 | 16.7 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-media-mobile.en.svg` | PASS | `0 0 480 839` | 9 | 0 | 16.6 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-media-mobile.ru.svg` | PASS | `0 0 480 812` | 8 | 0 | 16.6 | yes | no_svg_animation_tag |
 | `docs/assets/sections/header-media.en.svg` | PASS | `0 0 1200 560` | 8 | 0 | 16.7 | yes | no_svg_animation_tag |

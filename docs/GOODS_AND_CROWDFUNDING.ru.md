@@ -9,9 +9,9 @@
 
 **Стадия:** <img src="assets/sections/stage-5.ru.svg" height="24" align="absmiddle" alt="в разработке">
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-goods-and-crowdfunding-mobile.ru.svg"><img src="assets/sections/open-goods-and-crowdfunding.ru.svg" width="100%" alt="Календарь на год. Открыты пять окошек: в январе кристалл, в марте картина, в апреле дыхательный тренажёр, в июне карты Таро, в сентябре набор электроники."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-goods-and-crowdfunding-mobile.ru.svg"><img src="assets/sections/header-goods-and-crowdfunding.ru.svg" width="100%" alt="Четыре стопки светящихся пластин, над каждой знак товара: кристалл, лёгкие, карта и книга. В портфеле ASRP есть прототипы приборов, учебные материалы и предметы искусства; запуски кампаний запланированы на 2027 год."></picture>
 
-*Календарь на год. Открыты пять окошек: в январе кристалл, в марте картина, в апреле дыхательный тренажёр, в июне карты Таро, в сентябре набор электроники.*
+*Четыре стопки светящихся пластин, над каждой знак товара: кристалл, лёгкие, карта и книга. В портфеле ASRP есть прототипы приборов, учебные материалы и предметы искусства; запуски кампаний запланированы на 2027 год.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-goods-and-crowdfunding-mobile.ru.svg"><img src="assets/sections/facts-goods-and-crowdfunding.ru.svg" width="100%" alt="Главное. Кристалл DAAT: кампания подготовлена (в разработке); Inspira-X: есть рабочий образец (в разработке); Карты Таро: учебные карты готовы (в разработке); 138 файлов: аудиопрограмм (в разработке)"></picture>
 
@@ -68,6 +68,10 @@ ASRP превращает свои исследования, курсы и ис�
 <img align="left" width="64" src="assets/sections/in-chat-art-140.svg" alt=""> **«Та же ночь»**<br>приложение для поиска «двойника по снам», ранний доступ<br>*Готовность:* есть страница<br>*Цена:* не назначена<br>*План запуска:* без даты<br>*Семейство:* Приложения<br clear="left">
 
 ## Календарь запусков на 2027 год
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-goods-and-crowdfunding-mobile.ru.svg"><img src="assets/sections/open-goods-and-crowdfunding.ru.svg" width="100%" alt="Календарь на год. Открыты пять окошек: в январе кристалл, в марте картина, в апреле дыхательный тренажёр, в июне карты Таро, в сентябре набор электроники."></picture>
+
+*Календарь на год. Открыты пять окошек: в январе кристалл, в марте картина, в апреле дыхательный тренажёр, в июне карты Таро, в сентябре набор электроники.*
 
 <sub>Плановая дата · Товар · Путь</sub>
 

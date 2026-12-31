@@ -2663,7 +2663,8 @@
      ],
      "sub": "Первый намечен на 12 января",
      "desc": "Календарь на год. Открыты пять окошек: в январе кристалл, в марте картина, в апреле дыхательный тренажёр, в июне карты Таро, в сентябре набор электроники.",
-     "reason": "Вы увидели календарь запусков. Дальше: вещь, которая открывает его в январе."
+     "reason": "Вы увидели календарь запусков. Дальше: вещь, которая открывает его в январе.",
+     "hdesc": "Четыре стопки светящихся пластин, над каждой знак товара: кристалл, лёгкие, карта и книга. В портфеле ASRP есть прототипы приборов, учебные материалы и предметы искусства; запуски кампаний запланированы на 2027 год."
     },
     "en": {
      "head": [
@@ -2672,7 +2673,8 @@
      ],
      "sub": "The first is set for 12 January",
      "desc": "A calendar of the year. Five windows are open: a crystal in January, a painting in March, a breathing trainer in April, Tarot cards in June and an electronics kit in September.",
-     "reason": "You have seen the launch calendar. Next: the object that opens it in January."
+     "reason": "You have seen the launch calendar. Next: the object that opens it in January.",
+     "hdesc": "Four stacks of glowing plates, each under the sign of a product: a crystal, lungs, a card and a book. Our portfolio spans device prototypes, course materials and art; the campaign launches are planned for 2027."
     },
     "facts": [
      {
@@ -2731,7 +2733,8 @@
        "138 audio files"
       ]
      }
-    ]
+    ],
+    "header": "header-goods-and-crowdfunding"
    },
    "PRODUCT_DAAT_CRYSTAL": {
     "icon": "daat",

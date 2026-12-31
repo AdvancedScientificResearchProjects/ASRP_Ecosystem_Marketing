@@ -9,9 +9,9 @@
 
 **Stage:** <img src="assets/sections/stage-2.en.svg" height="24" align="absmiddle" alt="in development">
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-goods-and-crowdfunding-mobile.en.svg"><img src="assets/sections/open-goods-and-crowdfunding.en.svg" width="100%" alt="A calendar of the year. Five windows are open: a crystal in January, a painting in March, a breathing trainer in April, Tarot cards in June and an electronics kit in September."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-goods-and-crowdfunding-mobile.en.svg"><img src="assets/sections/header-goods-and-crowdfunding.en.svg" width="100%" alt="Four stacks of glowing plates, each under the sign of a product: a crystal, lungs, a card and a book. Our portfolio spans device prototypes, course materials and art; the campaign launches are planned for 2027."></picture>
 
-*A calendar of the year. Five windows are open: a crystal in January, a painting in March, a breathing trainer in April, Tarot cards in June and an electronics kit in September.*
+*Four stacks of glowing plates, each under the sign of a product: a crystal, lungs, a card and a book. Our portfolio spans device prototypes, course materials and art; the campaign launches are planned for 2027.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-goods-and-crowdfunding-mobile.en.svg"><img src="assets/sections/facts-goods-and-crowdfunding.en.svg" width="100%" alt="In short. DAAT crystal: campaign prepared (in development); Inspira-X: a working unit exists (in development); Tarot cards: study cards are ready (in development); 138 files: of audio programs (in development)"></picture>
 
@@ -68,6 +68,10 @@ The "Readiness" line describes the product itself, not its sales. "To be set" me
 <img align="left" width="64" src="assets/sections/in-chat-art-140.svg" alt=""> **"Same Night"**<br>dream-twin app, early access<br>*Readiness:* page exists<br>*Price:* to be set<br>*Planned launch:* no date<br>*Family:* Apps<br clear="left">
 
 ## 2027 launch calendar
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-goods-and-crowdfunding-mobile.en.svg"><img src="assets/sections/open-goods-and-crowdfunding.en.svg" width="100%" alt="A calendar of the year. Five windows are open: a crystal in January, a painting in March, a breathing trainer in April, Tarot cards in June and an electronics kit in September."></picture>
+
+*A calendar of the year. Five windows are open: a crystal in January, a painting in March, a breathing trainer in April, Tarot cards in June and an electronics kit in September.*
 
 <sub>Planned date · Product · Route</sub>
 
