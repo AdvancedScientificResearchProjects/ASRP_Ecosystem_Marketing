@@ -4,7 +4,7 @@
 
 # How ASRP earns
 
-Each ASRP research programme has its own path to revenue. A client may commission a study to test a hypothesis or license a technology once it has proved effective. We are considering both models for future projects. Today we sell our own Arcanum12th courses and take on engineering contracts.
+One of our aims at ASRP is to fund new research with income from applying earlier findings. Today we sell our own Arcanum12th courses and take on engineering contracts. At the school we can already trace the links between a scientific paper, editorial work and a paid programme.
 
 <picture><source media="(max-width: 600px)" srcset="../assets/sections/header-earn-mobile.en.svg"><img src="../assets/sections/header-earn.en.svg" width="100%" alt="Eight contours of the model stand in a circle around research in the centre: the DAAT crystal, the journal, media, forecasts, UAP, the market of mental objects, sleep goods and grants. Colour tells the contours apart. The dotted lines to the centre show that directing income to research is only planned so far: no contour is closed yet."></picture>
 
@@ -14,52 +14,41 @@ Each ASRP research programme has its own path to revenue. A client may commissio
 
 <details><summary>Contents of the section</summary>
 
-[Paths to money](#paths-to-money) · [Products and platforms](#products-and-platforms) · [Money flow — who pays for what](#money-flow--who-pays-for-what) · [What returns to research](#what-returns-to-research) · [How research is funded](#how-research-is-funded) · [The five phases of the plan](#the-five-phases-of-the-plan) · [Where next](#where-next)
+[What returns to research](#what-returns-to-research) · [Money flow — who pays for what](#money-flow--who-pays-for-what) · [Paths to money](#paths-to-money) · [Products and platforms](#products-and-platforms) · [How research is funded](#how-research-is-funded) · [Eight feedback loops in the ASRP model](#eight-feedback-loops-in-the-asrp-model) · [The five phases of the plan](#the-five-phases-of-the-plan) · [Where next](#where-next)
 
 </details>
 
-<a name="what-may-come-next"></a>
+<a name="more-than-money-goes-round"></a><a name="eight-circles-and-one-persons-road"></a>
 
-## Paths to money
+## What returns to research
 
-**Field trials and licensing.** We want to test whether treating seed with a hyperbolic field affects germination and crop yield. A client commissioning a field trial would receive the protocol, data and report even if the trial found no difference against the control. A reproducible effect could then justify discussing a licence and royalties on use.
+In March 2023, *Brain and Nerves* published our [paper on lucid dreaming](https://doi.org/10.15761/JBN.1000134). It describes course exercises and participants’ self-reports. That year ASRP.media published ten interviews and ten articles about dreams. Some directed readers to the school’s bot, where they could start a diary and explore the course.
 
-This is the proposed route for our [agricultural research](../PATHS_TO_MONEY_RESEARCH.md#agricultural-study--agri-grants--food-security). We have published preliminary observations and designed the trial. It has yet to produce results. We plan to apply for soil restoration grants, then run a pilot with a farming company. The third stage, royalties on use, would require a reproducible result and rights we could license.
+The [Arcanum12th](../PATHS_TO_MONEY_PRODUCTS.md#arcanum12th--b2c-learning) catalogue lists the ten-module Lucid Dreaming course at USD 3,740. Students pay for instruction in a practice developed by the authors. The paper describes the sessions but does not establish the method’s effectiveness.
 
-Our other three [research programmes](../PATHS_TO_MONEY_RESEARCH.md) would involve different kinds of work.
+<picture><source media="(max-width: 600px)" srcset="../assets/sections/story-earn-mobile.en.svg"><img src="../assets/sections/story-earn.en.svg" width="100%" alt="A story, an account, a purchase, a payment, research"></picture>
 
-- **[UAP reverse engineering](../PATHS_TO_MONEY_RESEARCH.md#uap-reverse-engineering--defense-contracts).** An engineering contractor could commission an analysis of a specific object. Our open study collects source material and describes observations. A contract would require demonstrating the method on a client’s problem.
-- **[Blood plasma](../PATHS_TO_MONEY_RESEARCH.md#blood-plasma--hyperbolic-biomed--medical-centers).** The model envisages licensing the protocol to laboratories. The next step is independent replication. We compared photographs of samples in the pilot. We did not measure coagulation parameters, and the study has not established a field effect.
-- **[GFS forecasts](../PATHS_TO_MONEY_RESEARCH.md#gfs--global-forecasting-system--forecast-sales).** A company could pay for access to forecasts. Evaluating accuracy requires a series of forecasts recorded before events and a scoring rule set in advance. We have yet to demonstrate that accuracy.
+We can trace the [route from publication to course page](../CHAINS.md#a-dreams-from-a-paper-to-a-course). We have yet to establish how many students enrolled through that route or how much of their tuition funded a subsequent study. Answering those questions requires separate records of how each sale originated and how the proceeds were spent.
 
-For each programme we identify the prospective client, the offer, the evidence behind it and how to reach the client. Our [target markets](../TARGET_MARKETS.md) list the sectors and companies we intend to approach. The [outreach log](../OUTREACH.md) records the responses we received and what followed.
+The diaries could also contribute to research. With participants’ separate consent, we could use their entries to test the [GFS](../PRODUCT_GFS.md) hypothesis that dreams relate to subsequent events. Buying a course does not grant that consent.
 
-## Products and platforms
-
-In the [first edition of 19 April 2026](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/dc62b504c79dbccd6a9d411c4510c74824bcbb4b/README.md#L89-L112), Denis Banchenko identified four ways to earn income. A single study can contribute to several of them.
-
-- **Technology and research.** Contract R&D for corporate clients, technology and patent licensing, royalties on agricultural applications and sales of research equipment and software. We have filed seven patent applications. No patents have been granted or licensing agreements signed. [ASRP.drift](../PATHS_TO_MONEY_PRODUCTS.md#asrpdrift--neurointegrative-platform) would study physiological signals in relation to team performance. [ASRP.dance](../PATHS_TO_MONEY_PRODUCTS.md#asrpdance--movement-neuroscience) would study brain activity in relation to movement. Both questions remain open.
-- **Education.** We sell our own [Arcanum12th](../PATHS_TO_MONEY_PRODUCTS.md#arcanum12th--b2c-learning) courses. The original model also envisaged subscriptions, revenue sharing with external authors and certification fees. We offer 14 of our own courses. Subscriptions and third-party course sales have yet to open.
-- **Media and science.** The proposed sources included banner ads, native advertising and sponsored columns for [ASRP.media](../PATHS_TO_MONEY_PRODUCTS.md#asrpmedia--ads--affiliate), and publication fees and subscriptions for the journal. Banners are live, with no published record of advertiser payments. Paid reading is built but has yet to open. No publication fee has been set. Our [media strategy](../MEDIA_AND_CHANNELS.md) shows how a paper, interview and video address different audiences.
-- **Content and community.** The plan included AdSense and sponsorships on YouTube, affiliate programmes with creators, and sales of digital products and merchandise. We have no verified receipts from these sources. In the [affiliate model](../PATHS_TO_MONEY_PRODUCTS.md#cross-promotion-pattern), commission depends on a purchase through a referral link.
-
-Our [product plans](../PATHS_TO_MONEY_PRODUCTS.md) also distinguish what the buyer acquires. [ASRP.art](../PATHS_TO_MONEY_PRODUCTS.md#asrpart--art-marketplace-with-expert-assessment) pairs an artwork with its documentation. [ASRP.fashion](../PATHS_TO_MONEY_PRODUCTS.md#asrpfashion--living-biocompatible-textiles) and [DAAT](../PATHS_TO_MONEY_PRODUCTS.md#daat-crystals--numbered-crystal-series) concern physical goods. In the proposed [GMS and Banchenko Market](../PATHS_TO_MONEY_PRODUCTS.md#gms--banchenko-market), authors would specify which rights to a record a buyer acquires. The exchange is still planned.
+In the [specification dated 1 December 2026](../MONEY_ENGINE_TZ.md), Denis Banchenko described eight feedback loops. The output of one project can provide the next with data, trained specialists, a reputation that attracts contracts or grants, or funds to continue the work. We have yet to document a complete return of resources to research for any of the eight loops.
 
 <a name="one-turn-of-the-wheel"></a><a name="who-pays-and-who-receives"></a>
 
 ## Money flow — who pays for what
 
-The **[money flow map](../ECOSYSTEM.md#b-money-flow--who-pays-for-what)** connects each payer to a product and a recipient. The [project breakdown](../../graph/MONEY_FLOW.md) traces the proposed transactions back to patent applications.
+The [money flow map](../ECOSYSTEM.md#b-money-flow--who-pays-for-what) shows how a publication could bring a student to the school, a buyer to a shop or a laboratory into a research collaboration. The terms of each transaction determine what ASRP earns.
 
-**Direct sales.** Students pay ASRP for the school’s own courses. Published prices range from $1,480 to $9,990. We are preparing the DAAT crystal, chocolate and breathing trainer for sale.
+**Direct sales.** Arcanum12th offers 14 courses at USD 1,480–9,990. ASRP receives payment for its own courses. Calculating revenue also requires the number of purchases and the amounts actually paid.
 
-**Engineering contracts.** Clients accept deliverables against an agreed specification. Clients signed acceptance documents for [two completed projects](../CONTRACT_ENGINEERING.md). The published records contain no bank confirmation of payment.
+**Contract engineering.** In 2025–2026 we built a cloud telephony system and an AI agent platform. The parties signed nine acceptance records totalling USD 41,666.67 for the first project. Six certificates covering EUR 21,000 document delivery of the second. The [project records](../CONTRACT_ENGINEERING.md) establish acceptance of the work. We do not yet have bank confirmation of payment for either project.
 
-**Platform commission.** When sales by external creators open, a $1,000 sale of a course, article or painting will allocate $800 to its creator and $200 to the platform. The payment system supports this 80/20 split. It does not apply to ASRP’s own courses.
+**Third-party sales.** We built a shared payment system for courses, paid articles and art. Once sales open, the external creator will be entitled to USD 800 of every USD 1,000 and the platform to USD 200. The split does not apply to ASRP’s own courses.
 
-**Paid access.** In the [GFS](../PRODUCT_GFS.md) model, subscribers would pay for regularly updated forecasts. Subscriptions have yet to launch.
+**Paid access.** GFS envisages subscriptions to regularly updated forecasts. We have prepared pricing plans and an API key system. Forecast delivery is still in development.
 
-In an affiliate sale the buyer pays the retailer and the agreement determines our commission. In 2024 the owner reported one sale through an ASRP.media banner and a commission payment. We have not published evidence of payment. Our [track record](../TRACK_RECORD.md) covers this case and eight others.
+In an [affiliate sale](../PATHS_TO_MONEY_PRODUCTS.md#cross-promotion-pattern), the buyer pays a third-party retailer. The retailer may owe ASRP a commission under its contract. In 2024 the owner reported one sale through an ASRP.media banner and a commission payment. No published record confirms that payment. The [case history](../TRACK_RECORD.md) describes the transaction.
 
 <a href="../MONEY_WHEEL.md"><img align="left" width="84" src="../assets/sections/tile-wheel.svg" alt="Four types of transaction"></a>
 **[Four types of transaction](../MONEY_WHEEL.md)**<br>
@@ -69,19 +58,68 @@ How a sale is processed and what evidence supports each amount.<br clear="left">
 **[ASRP products and services](../WHAT_ASRP_SELLS.md)**<br>
 38 entries with development stages and published prices, including training for teams of three or more and support for authors.<br clear="left">
 
-<a name="more-than-money-goes-round"></a><a name="eight-circles-and-one-persons-road"></a>
+<a name="what-may-come-next"></a>
 
-## What returns to research
+## Paths to money
 
-In his [1 December specification](../MONEY_ENGINE_TZ.md), Denis Banchenko described eight feedback loops. A study, publication, product, event or state of consciousness can be a source of value. A loop closes when the next project benefits from new data, trained specialists, a stronger reputation or new orders. None of the eight loops has run a full cycle yet.
+Our [four research programmes](../PATHS_TO_MONEY_RESEARCH.md) have different prospective customers and requirements for a contract. An engineering client needs evidence that the team can solve a technical problem. A laboratory licensing a method needs a reproducible result. A buyer of forecasts needs a record of accuracy.
 
-**From a paper to a course.** A paper on lucid dreaming appeared in 2023. That year ASRP.media published 20 pieces on dreams. Some link to the school’s bot. Arcanum12th now offers a course on the subject. We can trace the [route to the course page](../CHAINS.md#a-dreams-from-a-paper-to-a-course). We have yet to measure how many purchases these publications generated.
+**[Agricultural research](../PATHS_TO_MONEY_RESEARCH.md#agricultural-study--agri-grants--food-security).** We are studying whether treating seeds with a hyperbolic field changes germination and yield. The original plan envisaged a soil restoration grant to fund a trial, followed by a pilot with a farming company. If the effect proves reproducible on farms and the necessary rights can be licensed, the company could pay royalties. We have published preliminary observations and designed the trial. No trial results are available yet.
 
-<picture><source media="(max-width: 600px)" srcset="../assets/sections/story-earn-mobile.en.svg"><img src="../assets/sections/story-earn.en.svg" width="100%" alt="A story, an account, a purchase, a payment, research"></picture>
+**[Blood plasma](../PATHS_TO_MONEY_RESEARCH.md#blood-plasma--hyperbolic-biomed--medical-centers).** The proposed transaction is a licence for a laboratory to use a protocol. In the pilot we compared photographs of samples. We did not measure coagulation parameters. The open data allow others to check the image analysis. Repeating the experiment independently would also require the emitter design, which remains unpublished. Contact with a biocomputing company began in 2025. The owner reported no agreement as of Q2 2026. We have no later update.
 
-Two resources could return to research. We plan to reinvest part of our income. With separate consent, participants’ diary entries could also help test GFS forecasts. The model envisages rewards in [Kapusta](../PRODUCT_KAPUSTA.md) units for accurate forecasts. Writing a diary entry does not grant permission to use it.
+**[UAP reverse engineering](../PATHS_TO_MONEY_RESEARCH.md#uap-reverse-engineering--defense-contracts).** We are developing an engineering course from the [open study](../PRODUCT_UAP_STUDY.md). The plan envisages graduates working on technical analysis and the team competing for research subcontracts with large engineering firms. Tuition and contract payments are separate transactions. The course is not on sale and we have no such subcontract.
 
-For the [UAP study](../PRODUCT_UAP_STUDY.md), the return could be trained specialists. We are developing an engineering course from the project materials. Graduates could help develop instruments.
+**[GFS forecasting](../PATHS_TO_MONEY_RESEARCH.md#gfs--global-forecasting-system--forecast-sales).** The model envisages direct contracts with government clients, API access for corporate analysts and access through ASRP.exchange for individuals. The [study of 158 dreams](https://doi.org/10.33425/2690-8077.1119) found no statistically significant result. Assessing the service would require recording forecasts and matching criteria before events occur, then reporting results for the entire series, including misses.
+
+Our [target markets](../TARGET_MARKETS.md) identify organisations we would like to approach. The [contact log](../OUTREACH.md) records responses and the substance of the discussions.
+
+## Products and platforms
+
+In his [19 April 2026 model](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/dc62b504c79dbccd6a9d411c4510c74824bcbb4b/README.md#L89-L112), Denis Banchenko identified four sources of income across education, media and science, technology and research, and content and community. A research finding can inform a course, guide instrument design or underpin a method licensed to a company. Each transaction confers different rights on the buyer.
+
+**Education and scientific publishing.** The school considered subscriptions to additional material and separate certification fees alongside tuition. The journal envisaged publication fees and subscriptions to selected material. No publication fee has been set. The platform supports paid reading, but sales have yet to open.
+
+**Publishing and audiences.** Advertisers could pay [ASRP.media](../PATHS_TO_MONEY_PRODUCTS.md#asrpmedia--ads--affiliate) for impressions or clicks, commission native advertising or sponsor a column. Banners are live. We have no record of payments by advertisers. The [media strategy](../MEDIA_AND_CHANNELS.md) envisages AdSense, sponsorships and partnerships with video creators. The original plan also included merchandise and digital products. We have no verified income from these sources.
+
+**Engineering and licensing.** We envisage contract R&D, research equipment and software sales, and technology licensing for corporate customers. For example, [ASRP.fashion](../PATHS_TO_MONEY_PRODUCTS.md#asrpfashion--living-biocompatible-textiles) proposes a pilot collection with independent designers to assess whether the material can be made into clothing. A manufacturer might subsequently license the process for growing the fabric. [ASRP.dance](../PATHS_TO_MONEY_PRODUCTS.md#asrpdance--movement-neuroscience) would first study the relationship between movement and brain activity. [ASRP.drift](../PATHS_TO_MONEY_PRODUCTS.md#asrpdrift--neurointegrative-platform) would investigate whether synchrony in physiological signals relates to team performance.
+
+The inventors have filed [seven patent applications](../RESEARCH_AND_IP.md) for ASRP technologies. No patents have been granted and no licensing agreements have been signed for these technologies.
+
+**Art and rights to recordings.** The April plan for [ASRP.art](../PATHS_TO_MONEY_PRODUCTS.md#asrpart--art-marketplace-with-expert-assessment) proposed charging for SPR assessment. The platform as built provides for a different transaction, the sale of a work accompanied by a passport and an assessment certificate. The model allocates 20% of the sale price to the platform. We have no record of completed sales.
+
+Under the proposed [GMS and Banchenko Market](../PATHS_TO_MONEY_PRODUCTS.md#gms--banchenko-market) model, the creator decides whether to keep a recording private, transfer the rights in full or license a specific use. We intend to fund research with a share of the [ASRP.exchange](../PRODUCT_EXCHANGE.md) commission. Neither the commission nor the research allocation has been set. The exchange has not launched or handled any transactions.
+
+Our [product and platform analysis](../PATHS_TO_MONEY_PRODUCTS.md) identifies the prospective buyer, the offer, the supporting evidence and the route to market for each product.
+
+## How research is funded
+
+Patrons support ASRP research. The owner estimates total support at approximately USD 165,000. The 22 donations in the public list add up to USD 164,100. Receipt of the funds has not been independently verified. The list does not show how much of each contribution went to a particular experiment.
+
+We plan to use crowdfunding for initial production runs. Early indications of demand come from the owner. The owner reported orders or prepayments for ten [DAAT crystals](../PATHS_TO_MONEY_PRODUCTS.md#daat-crystals--numbered-crystal-series). Three of the ten were below the USD 3,500 list price or on prepayment terms. None had shipped. The owner also reported sales of 60 chocolate bars at EUR 50 each. We report these figures separately from [verified receipts](../FUNDING.md#how-money-is-counted-on-these-pages).
+
+The [original funding model](../FUNDING.md) distinguishes seven sources. Alongside patronage and crowdfunding, we are considering non-equity investment arrangements, government contracts, research grants, licensing, and advertising and affiliate programmes. The [funding diagram](../FUNDING.md#funding-stack) shows how these resources could support laboratory work, production and publishing.
+
+**The grant cycle.** Publications allow a funder to assess our prior work. A grant could pay for laboratory operations, instruments and researchers’ time. The next publication would document what the funding enabled the team to establish. We have not yet received a research grant.
+
+**Income from research applications.** GFS requires funding to develop and test the method before the first sale. Patron support, investment and grants could finance this stage. Subscription income could later fund broader testing. The model also envisages rewarding participants whose entries lead to forecasts that meet predefined criteria. The proposed unit of account is [Kapusta](../PRODUCT_KAPUSTA.md). No token has been issued.
+
+The [market analysis](../MARKET_ANALYSIS.md) covers demand and constraints by sector. We have also outlined [terms for collaboration](../PARTNERSHIPS_AND_TERMS.md).
+
+## Eight feedback loops in the ASRP model
+
+The eight loops describe how participants work together and what could sustain each project.
+
+1. **DAAT.** The proposed referral programme offers a course discount to a crystal buyer. After selection and training, a graduate could be paid to assess subsequent specimens.
+2. **Scientific publication.** The editorial team brings the findings to readers, the school develops a course and the manufacturer includes the paper with the product. Observations made in use could inform a further study.
+3. **Advertising and affiliate sales.** The publisher earns placement fees or commissions on purchases from partners. Income could fund new editorial work.
+4. **Diaries and GFS.** Participants’ records provide material for testing forecasts. Subscriptions could pay for further analysis and rewards to contributors.
+5. **UAP research.** The course trains engineers. With their help the team could fulfil contracts and finance further development.
+6. **The consciousness economy.** A creator sets the rights to a recording. We plan to direct part of the exchange commission to research on states of consciousness.
+7. **ASRP.shop.** A banner in an article on sleep could link to a partner retailer or our own shop. The former route could earn an affiliate commission and the latter direct sales income from our products.
+8. **Grants.** A funder assesses publications and may support another experimental series. The results expand the research archive.
+
+The specification discusses the shop’s product range in loop seven. Its summary uses Channel 19 chocolate as an example.
 
 <a href="../PRODUCT_LINES.md"><img align="left" width="84" src="../assets/sections/tile-lines.svg" alt="Eight loops and six routes"></a>
 **[Eight loops and six routes](../PRODUCT_LINES.md)**<br>
@@ -91,13 +129,7 @@ Where a payment arises in each loop and how a participant’s role can change.<b
 **[Connections between projects](../CHAINS.md)**<br>
 Seven examples with documents, dates and missing links.<br clear="left">
 
-The [six-stage diagram](../MONEY_WHEEL.md#the-road-of-money-as-the-founder-described-it-six-stations) links the journal, media, school, operator, shop and shared payment system. The [interactive model](https://advancedscientificresearchprojects.github.io/ASRP_Ecosystem_Marketing/) traces all eight loops.
-
-## How research is funded
-
-Patrons and grant providers can support research before a commercial product exists. Patrons already support ASRP. We have yet to receive a research grant. We account for donations and grants separately from sales.
-
-The [funding model](../FUNDING.md) identifies seven sources. The [funding diagram](../FUNDING.md#funding-stack) shows what could support research, product launches and editorial work. Our [market analysis](../MARKET_ANALYSIS.md) and [partnership terms](../PARTNERSHIPS_AND_TERMS.md) describe how we assess demand and whom we hope to work with.
+The [six-station diagram](../MONEY_WHEEL.md#the-road-of-money-as-the-founder-described-it-six-stations) links the journal, media, school, operator, shop and shared payment system. The [interactive model](https://advancedscientificresearchprojects.github.io/ASRP_Ecosystem_Marketing/) traces all eight loops.
 
 ## The five phases of the plan
 
@@ -109,7 +141,7 @@ The Q2 2026 plan sets out five phases from research to deployment.
 4. **Neurotechnology.** Devices and a trial launch of [GMS](../PRODUCT_GMS.md) with its market.
 5. **Demanding markets.** Pharmaceuticals, clinics, defence research.
 
-The [roadmap](../ROADMAP.md) keeps the original schedule and lists current progress and next steps for each project separately.
+The schedule has not been revised. The [roadmap](../ROADMAP.md) retains the original dates and lists current progress and next steps for each project separately.
 
 ## Where next
 

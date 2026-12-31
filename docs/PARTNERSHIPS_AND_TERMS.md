@@ -31,7 +31,7 @@
 
 <img align="left" width="64" src="assets/sections/in-flask-partners-92.svg" alt=""> **🔬 Researchers**<br><!-- claim:s-part-journal-peer-review -->*We Offer:* Self-published journal (peer review not documented), DOI registration under our own Crossref prefix (not indexing)<!-- /claim:s-part-journal-peer-review --><br>*We Seek:* Quality research, reviewers<br clear="left">
 
-<img align="left" width="64" src="assets/sections/in-box-partners-140.svg" alt=""> **💼 Business & Investors**<br>*We Offer:* Pilot projects. <!-- claim:s-part-7-patent-apps -->7 patent applications exist (not granted); they are filed by the individual inventors<!-- /claim:s-part-7-patent-apps -->, and applicants and the authority to dispose of each application are established by that application's documents<br>*We Seek:* Implementation partners, scale<br clear="left">
+<img align="left" width="64" src="assets/sections/in-box-partners-140.svg" alt=""> **💼 Business & Investors**<br>*We Offer:* Pilot projects. <!-- claim:s-part-7-patent-apps -->7 patent applications exist (not granted); they are filed by the individual inventors<!-- /claim:s-part-7-patent-apps -->, and applicants and the authority to dispose of each application are established by that application's documents<br>*We Seek:* Funding for pilot projects and partners to deploy and scale the technologies. [Non-equity arrangements](FUNDING.md#ways-of-working-with-an-investor)<br clear="left">
 
 <img align="left" width="64" src="assets/sections/in-play-partners.svg" alt=""> **📢 Media & Influencers**<br>*We Offer:* Exclusive content, topics<br>*We Seek:* Reach, promotion, cross-collabs<br clear="left">
 

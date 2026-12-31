@@ -784,3 +784,36 @@
 | ← ASRP Ecosystem · Documentation index · Market analysis hub · Target verticals · **Wound care (military and civilian)** | ASRP ecosystem → For partners and patrons → Market analysis hub → Target verticals → **Wound care (military and civilian)**<br>*docs/market/markets/wound_care* |
 
 </details>
+
+## Условия участия в пилотных проектах
+
+**Почему.** В редакции от 2 декабря 2026 года ASRP искала финансирование, помощь с внедрением и масштабированием. В основной ветке остались два последних пункта. Вернули финансирование пилотных проектов и ссылку на условия сотрудничества без передачи долей.
+
+**Русские страницы**
+
+| Было | Стало |
+|---|---|
+| Партнёров по внедрению, масштаб | Финансирование пилотных проектов и партнёров для внедрения и масштабирования технологий.<br>*[PARTNERSHIPS AND TERMS](../PARTNERSHIPS_AND_TERMS.ru.md)* |
+
+**Английские страницы**
+
+| Было | Стало |
+|---|---|
+| Implementation partners, scale | Funding for pilot projects and partners to deploy and scale the technologies.<br>*[PARTNERSHIPS AND TERMS](../PARTNERSHIPS_AND_TERMS.ru.md)* |
+
+## Условия первых заказов DAAT
+
+**Почему.** По сообщению владельца, для трёх из десяти кристаллов указана цена ниже полной или условия предоплаты. Число скидок из этой записи установить нельзя. Источник — факт C19 в общем реестре.
+
+**Русские страницы**
+
+| Было | Стало |
+|---|---|
+| Коммерческая проверка спроса — со слов владельца, не проверено: 10 кристаллов DAAT заказаны по прейскурантной цене $3,5 тыс. (3 из 10 ниже полной цены) по контрактам/​предоплатам, отгрузка не произведена, и 60 плиток шоколада, облучённого 19-каналом, × €50 заявлены как проданные — см. | 3 из 10 ниже полной цены или на условиях предоплаты<br>*[AT A GLANCE](../AT_A_GLANCE.ru.md)* |
+| DAAT Crystal: 10 шт. по прейскурантной цене $3 500 по контрактам/​предоплатам, отгрузка не произведена — не более $35 000, так как 3 из 10 ниже полной цены; шоколад, облучённый 19-каналом: 60 плиток × €50 (€3 000 ≈ $3 240), заявлены как проданные; о повторных покупках не сообщается | 3 из 10 ниже полной цены или на условиях предоплаты<br>*[FUNDING](../FUNDING.ru.md)* |
+
+**Английские страницы**
+
+| Было | Стало |
+|---|---|
+| Commercial validation is owner-reported, not verified: 10 DAAT crystals ordered at the $3,500 list price (3 of 10 below full price) under contracts/​prepayments, shipment pending, and 60 bars of 19-channel irradiated chocolate × €50 reported sold — see Valuation → Stated product sales and how money is counted. | 3 of 10 below full price or on prepayment terms<br>*[AT A GLANCE](../AT_A_GLANCE.ru.md)* |

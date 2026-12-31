@@ -350,8 +350,8 @@
     {
      "en": "docs/AT_A_GLANCE.md",
      "ru": "docs/AT_A_GLANCE.ru.md",
-     "needle_en": "10 DAAT crystals ordered at the $3,500 list price (3 of 10 below full price)",
-     "needle_ru": "10 кристаллов DAAT заказаны по прейскурантной цене $3,5 тыс. (3 из 10 ниже полной цены)"
+     "needle_en": "10 DAAT crystals ordered at the $3,500 list price (3 of 10 below full price or on prepayment terms)",
+     "needle_ru": "10 кристаллов DAAT заказаны по прейскурантной цене $3,5 тыс. (3 из 10 ниже полной цены или на условиях предоплаты)"
     },
     {
      "en": "docs/FUNDING.md",

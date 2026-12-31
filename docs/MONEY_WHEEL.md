@@ -34,7 +34,7 @@ Four kinds of deal: Bought from us (a course or a thing): school courses (runnin
 
 ASRP sells or is preparing to sell 38 items, from courses and a crystal to a forecast subscription ([the full list](WHAT_ASRP_SELLS.md)). They come down to four kinds of deal: people buy from us, buy through us, order from us and, later, pay for access. The first two are meant to pass through one shared payment; that path is the money wheel below. Orders, patronage and grants come from outside it. Research produces a publication, the publication brings a reader, the reader opens one account and buys a course, a product or access, the payment goes through the ecosystem payment, and the platform's share is meant to return to research. This page shows the ways to earn, the path of a sale, the eight contours of the founder's model, and the stage of each part: running, built, in development or planned.
 
-For example, if an author's course sells for USD 3,740, USD 2,992 goes to the author and USD 748 to the platform. The same rule applies to art and to paid reading by other authors. ASRP's own courses are not split this way.
+Once third-party sales open, the author of a USD 1,000 course will be entitled to USD 800 and the platform to USD 200. The model provides for the same split on third-party art and paid articles. ASRP receives the payment for its own courses.
 
 ## The road of money as the founder described it: six stations
 

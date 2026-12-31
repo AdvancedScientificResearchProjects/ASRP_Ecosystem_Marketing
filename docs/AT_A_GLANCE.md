@@ -50,7 +50,7 @@ status per item: [Proof points](#proof-points).<br clear="left">
 <img align="left" width="64" src="assets/sections/in-coin-company-164.svg" alt=""> **Money and contracts today.**<br>No recognised revenue is published (costs, margin and cash flow are
 not published either), no B2B/B2G contract is signed, no clinical or regulatory claims.
 Commercial
-validation is owner-reported, not verified: 10 DAAT crystals ordered at the $3,500 list price (3 of 10 below full price) under contracts/prepayments,
+validation is owner-reported, not verified: 10 DAAT crystals ordered at the $3,500 list price (3 of 10 below full price or on prepayment terms) under contracts/prepayments,
 shipment pending, and 60 bars of 19-channel irradiated chocolate × €50 reported sold —
 see [Valuation → Stated product sales](VALUATION.md#stated-product-sales-owner-disclosure) and
 [how money is counted](FUNDING.md#how-money-is-counted-on-these-pages).

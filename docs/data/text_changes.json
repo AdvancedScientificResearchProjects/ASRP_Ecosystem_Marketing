@@ -99,6 +99,16 @@
    "id": "market-path",
    "title": "Навигация в анализе рынков",
    "why": "Ссылка на раздел для партнёров заменила общий указатель в пути к обзору. Заголовки и маршруты можно сверить постранично."
+  },
+  {
+   "id": "pilot-finance",
+   "title": "Условия участия в пилотных проектах",
+   "why": "В редакции от 2 декабря 2026 года ASRP искала финансирование, помощь с внедрением и масштабированием. В основной ветке остались два последних пункта. Вернули финансирование пилотных проектов и ссылку на условия сотрудничества без передачи долей."
+  },
+  {
+   "id": "daat-terms",
+   "title": "Условия первых заказов DAAT",
+   "why": "По сообщению владельца, для трёх из десяти кристаллов указана цена ниже полной или условия предоплаты. Число скидок из этой записи установить нельзя. Источник — факт C19 в общем реестре."
   }
  ],
  "open": [
@@ -3523,6 +3533,41 @@
    "page": "whitepaper/README",
    "reason": "archive-model",
    "is": "«Наша собственная интерпретация» с оговоркой об отсутствии проверки."
+  },
+  {
+   "lang": "ru",
+   "was": "Партнёров по внедрению, масштаб",
+   "page": "docs/PARTNERSHIPS_AND_TERMS",
+   "reason": "pilot-finance",
+   "is": "Финансирование пилотных проектов и партнёров для внедрения и масштабирования технологий."
+  },
+  {
+   "lang": "en",
+   "was": "Implementation partners, scale",
+   "page": "docs/PARTNERSHIPS_AND_TERMS",
+   "reason": "pilot-finance",
+   "is": "Funding for pilot projects and partners to deploy and scale the technologies."
+  },
+  {
+   "lang": "en",
+   "was": "Commercial validation is owner-reported, not verified: 10 DAAT crystals ordered at the $3,500 list price (3 of 10 below full price) under contracts/prepayments, shipment pending, and 60 bars of 19-channel irradiated chocolate × €50 reported sold — see Valuation → Stated product sales and how money is counted.",
+   "page": "docs/AT_A_GLANCE",
+   "reason": "daat-terms",
+   "is": "3 of 10 below full price or on prepayment terms"
+  },
+  {
+   "lang": "ru",
+   "was": "Коммерческая проверка спроса — со слов владельца, не проверено: 10 кристаллов DAAT заказаны по прейскурантной цене $3,5 тыс. (3 из 10 ниже полной цены) по контрактам/предоплатам, отгрузка не произведена, и 60 плиток шоколада, облучённого 19-каналом, × €50 заявлены как проданные — см.",
+   "page": "docs/AT_A_GLANCE",
+   "reason": "daat-terms",
+   "is": "3 из 10 ниже полной цены или на условиях предоплаты"
+  },
+  {
+   "lang": "ru",
+   "was": "DAAT Crystal: 10 шт. по прейскурантной цене $3 500 по контрактам/предоплатам, отгрузка не произведена — не более $35 000, так как 3 из 10 ниже полной цены; шоколад, облучённый 19-каналом: 60 плиток × €50 (€3 000 ≈ $3 240), заявлены как проданные; о повторных покупках не сообщается",
+   "page": "docs/FUNDING",
+   "reason": "daat-terms",
+   "is": "3 из 10 ниже полной цены или на условиях предоплаты"
   }
  ]
 }

@@ -169,6 +169,8 @@ ASRP researchers have filed seven applications in six families: six in Kazakhsta
 **[Numbers and stages](../RESEARCH_AND_IP.md#research-and-patent-applications)**<br>
 Every application with its number, stage and date, the US copyrights, and how the applications relate to studies and products. The [Patents Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub) keeps the registry.<br clear="left">
 
+For four programmes we outline [potential arrangements with prospective clients](../PATHS_TO_MONEY_RESEARCH.md), from a field trial with a farming company to licensing a laboratory protocol.
+
 ## Where next
 
 You have seen how a paper is born. Next: who tells the world about it. **[Media →](MEDIA_AND_JOURNAL.md)**
