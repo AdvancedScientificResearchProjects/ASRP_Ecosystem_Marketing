@@ -45,6 +45,19 @@
 
 > **Contract engineering (29 December 2026).** One more inflow stands outside these 7 streams: software built for outside clients, USD 41,666.67 (client A) and EUR 21,000 (client B) by signed documents, not bank-confirmed. See [Contract engineering](CONTRACT_ENGINEERING.md). How all the income lines fit together is on the [Money wheel](MONEY_WHEEL.md) page.
 
+### Ways of working with an investor
+
+[Our site](https://asrp.tech/en/investors) describes six options. This is a description of possible terms, not an offer: we promise no return, and our records hold no contracts concluded under these options. The percentages and sums below are the ranges given on the site; the terms of each contract are discussed separately.
+
+- **Revenue-Based Financing.** The investor provides funds, and repayment comes from 2–10% of ASRP's total revenue and only when there is revenue; there are no fixed payments. The reference point named on the site is a repayment of 1.5–2 times the sum invested, with priority access to products. The basis is a revenue loan agreement.
+- **Royalty Financing.** The investor receives 3–15% of the sales of one product until the payments reach twice the sum invested, and a licence to use that product. The basis is a licence agreement.
+- **Venture Debt with Warrants.** A loan at 5–12% a year; the warrant, that is the right to buy shares in the future, is optional. The investor is promised priority deliveries. The basis is a debt agreement.
+- **Convertible Notes with no maturity.** A loan at 4–8% that can be exchanged for a share only at a future funding round, at a discount; the investor sees the development plan earlier than others. The basis is a convertible loan agreement.
+- **Invoice Factoring.** We sell future invoices and receive 70–90% of their sum at once; the investor's fee is 1–5%. The basis is a factoring agreement.
+- **Pre-Sales.** The investor pays in advance for future products at a discount and receives limited editions. This model involves no repayment of money. The basis is a user agreement.
+
+Four options do not touch shares in the company. Two, the warrants and the convertible note, give a right to a share in the future, and only if the parties agree so.
+
 ### How money is counted on these pages
 
 Three separate metrics. They are never added together, and patron gifts are never called revenue.

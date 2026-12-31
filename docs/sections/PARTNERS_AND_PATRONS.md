@@ -31,7 +31,7 @@ For questions of cooperation write to `info@asrp.tech`.
 - **Business and investors**
   - *We offer:* technologies and pilot projects. We hold no patents: [seven applications](RESEARCH.md#patent-applications) have been filed, and none has been granted.
   - *We seek:* funding, implementation, scale.
-  - *Today:* a pilot is one small joint test. We have made first observations on plants and yeast; no effect of the field is established. With those who grow seeds, yeast or microalgae we want to discuss a test on their material. We seek funding for pilot projects, and partners to implement and scale the technologies after such a test. We do not promise a licence under the applications: who may dispose of each one is established by its documents. For investors [our site](https://asrp.tech/en/investors) describes models of cooperation without a transfer of shares; this is not an offer, and no return is promised.
+  - *Today:* a pilot is one small joint test. We have made first observations on plants and yeast; no effect of the field is established. With those who grow seeds, yeast or microalgae we want to discuss a test on their material. We seek funding for pilot projects, and partners to implement and scale the technologies after such a test. We do not promise a licence under the applications: who may dispose of each one is established by its documents. For investors [six ways of working together](../FUNDING.md#ways-of-working-with-an-investor) are described, from repayment out of revenue to pre-sales; this is not an offer, and no return is promised.
 - **Media and influencers**
   - *We offer:* exclusive content, topics.
   - *We seek:* reach, promotion, cross-collabs, that is joint issues.
