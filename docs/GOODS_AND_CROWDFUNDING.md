@@ -121,7 +121,7 @@ The courses are described on the [school page](SCHOOL.md), the art goods on the 
 
 ## Orders the owner reports
 
-Two products already have orders or sales, according to the owner. There is no bank confirmation or outside check yet.
+The owner reports orders for DAAT crystals and sales of chocolate.
 
 <sub>Product · What is reported · Evidence</sub>
 

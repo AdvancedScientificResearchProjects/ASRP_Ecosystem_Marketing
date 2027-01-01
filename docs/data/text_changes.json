@@ -129,6 +129,11 @@
    "id": "market-evidence",
    "title": "Ссылки на исходную оценку и записи о компаниях",
    "why": "Номера строк относятся к английской версии оценки от 2 декабря 2026 года. В обзорах рынка отделили перечень целей ASRP от отраслевого реестра. Для каждого названия сгруппировали записи и сохранили их статусы и источники. Счётчик свёрнутого списка показывает названия, статусы подсчитываются по записям. В русском тексте унифицировали написание дат и денежных единиц."
+  },
+  {
+   "id": "contact-path",
+   "title": "Как связаться с ASRP",
+   "why": "1 января 2027 года прежняя страница контактов вернула HTTP 404. В качестве первого способа связи указываем электронную почту из того же раздела. Бот остаётся вторым способом."
   }
  ],
  "open": [],
@@ -7185,6 +7190,20 @@
    "was": "Advanced Wound Care USD 1,883m в 2025 г.; закрыла приобретение Acera Surgical в Dec 2025 (выдержка из поиска). (источник: solventum.com)",
    "is": "Advanced Wound Care USD 1,883m в 2025 г.; закрыла приобретение Acera Surgical в декабре 2025 (выдержка из поиска). [R6-P09]",
    "reason": "market-evidence"
+  },
+  {
+   "page": "docs/PARTNERSHIPS_AND_TERMS",
+   "lang": "en",
+   "was": "💡 **Contributing:** To suggest improvements, propose a course, or become a partner — contact us via asrp.tech/contacts (link unavailable, checked 2026-12-24) or the Telegram bot.",
+   "is": "To suggest improvements, propose a course, or become a partner — write to [info@asrp.tech](mailto:info@asrp.tech) or use the Telegram bot. The former page at `asrp.tech/contacts` was unavailable on 1 January 2027.",
+   "reason": "contact-path"
+  },
+  {
+   "page": "docs/PARTNERSHIPS_AND_TERMS",
+   "lang": "ru",
+   "was": "💡 **Как внести вклад:** Чтобы предложить улучшения, создать курс или стать партнёром — напишите через asrp.tech/contacts (ссылка недоступна, проверено 2026-12-24) или через Telegram-бот.",
+   "is": "Чтобы предложить улучшения, создать курс или стать партнёром — напишите на [info@asrp.tech](mailto:info@asrp.tech) или в Telegram-бот. Прежняя страница `asrp.tech/contacts` недоступна по состоянию на 1 января 2027 года.",
+   "reason": "contact-path"
   }
  ]
 }

@@ -310,6 +310,8 @@ pending; IONS referral $11,600 pending). The forecast therefore uses playbook-ad
 probabilities, anchored on that 0/12 history. **EV = probability(mid) × envelope(mid)**, per
 12–24-month cycle:
 
+_Viewing the Investment Due Diligence repository requires access._
+
 | Program | Status | p | Envelope | Expected value |
 |---|---|---|---|---:|
 | John Templeton — nature of time | target; $0.5–5M grants documented | 2–5% | ≤$5M | **$96,250** |

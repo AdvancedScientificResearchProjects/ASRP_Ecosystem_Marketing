@@ -1,8 +1,23 @@
 #!/usr/bin/env python3
 """Drawing kit of the section pages: house colours, whale, people, scenes, line icons. Used by build_sections.py."""
 import json, math, pathlib, random, re, subprocess
-from PIL import ImageFont
-HV = ImageFont.truetype('/System/Library/Fonts/Helvetica.ttc', 140)
+from functools import lru_cache
+
+
+class _Helvetica:
+    """Page and link checks do not draw text. Only drawing requires the reference font."""
+
+    @staticmethod
+    @lru_cache(maxsize=1)
+    def font():
+        from PIL import ImageFont
+        return ImageFont.truetype('/System/Library/Fonts/Helvetica.ttc', 140)
+
+    def getlength(self, text):
+        return self.font().getlength(text)
+
+
+HV = _Helvetica()
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 REPO = ROOT if (ROOT / "docs/data/project_icons.json").exists() else ROOT.parents[1] / "marketing-clean-pr"
 OUT = ROOT / "docs/assets/sections"

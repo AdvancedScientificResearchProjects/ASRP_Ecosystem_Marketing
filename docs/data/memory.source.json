@@ -1,10 +1,10 @@
 {
   "repo": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory",
   "path": "docs/data/memory.json",
-  "commit": "5aa8b3b50bc27ba86cdb1734b8b7b929b2ec240b",
-  "commit_short": "5aa8b3b",
-  "commit_date": "2026-12-26T13:45:53+01:00",
-  "sha256": "8f40a1922be0a8293d1a60ebeab48cc565393761e0e975ad8b8732b4c04dcb88",
-  "vendored": "2026-12-29",
-  "how": "git -C <ASRP_All_Memory clone> show 5aa8b3b:docs/data/memory.json > docs/data/memory.json (byte for byte); checked by python3 tools/check_memory_sync.py --check"
+  "commit": "d6b3a0db5a3089eb77a53d4bad5a89e832b051c7",
+  "commit_short": "d6b3a0d",
+  "commit_date": "2027-01-01T18:34:53+01:00",
+  "sha256": "c8d1f6d410e688664176fd263e345e43b1e18cf00124584c726f93911920ca58",
+  "vendored": "2027-01-01",
+  "how": "git -C <ASRP_All_Memory clone> show d6b3a0d:docs/data/memory.json > docs/data/memory.json (byte for byte); checked by python3 tools/check_memory_sync.py --check"
 }

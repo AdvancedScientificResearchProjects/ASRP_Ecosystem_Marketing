@@ -15,7 +15,7 @@
 
 <!-- section-nav:end -->
 
-> Создано `python3 tools/check_memory_sync.py --write` из `docs/data/memory_claims.json` и `docs/data/memory.json` (ASRP_All_Memory, коммит `5aa8b3b`, на 2026-12-29). Не править вручную.
+> Создано `python3 tools/check_memory_sync.py --write` из `docs/data/memory_claims.json` и `docs/data/memory.json` (ASRP_All_Memory, коммит `d6b3a0d`, на 2027-01-01). Не править вручную.
 
 ---
 

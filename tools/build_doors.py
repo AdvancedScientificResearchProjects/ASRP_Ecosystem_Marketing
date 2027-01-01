@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""The frame of the pages behind the ten doors. Usage: build_doors.py [--check] [PAGE ...]
+"""The frame of the pages behind the ten doors. Usage: build_doors.py [--check [--text-only]] [PAGE ...]
 
 Data: docs/data/doors.json (door, order, icon, scene, stage, facts, next page and the reason, RU and EN).
 In every page named there this program writes, in place and nothing else:
@@ -167,6 +167,9 @@ def problems(pg, X, t):
     return [f"{f.relative_to(ROOT)}: {x}" for x in say]
 def main():
     chk = "--check" in sys.argv; bad = []; new = {}
+    text_only = "--text-only" in sys.argv
+    if text_only and not chk:
+        sys.exit("--text-only requires --check")
     for pg in DATA:
         for X in ("en", "ru"):
             f = file(pg, X)
@@ -175,7 +178,7 @@ def main():
             if old != new[f]:
                 if chk: bad.append(f"stale: {f.relative_to(ROOT)}")
                 else: f.write_text(new[f], encoding="utf-8"); print("written:", f.relative_to(ROOT))
-    pics, changed, gone = draw(new.values())
+    pics, changed, gone = ([], [], []) if text_only else draw(new.values())
     if chk: bad += [f"stale picture: {n}" for n in changed] + [f"picture of no page: {p.name}" for p in gone]
     else:
         for p in gone: p.unlink()
@@ -185,5 +188,8 @@ def main():
     for pg in DATA:
         for X in ("en", "ru"):
             if file(pg, X) in new: bad += problems(pg, X, new[file(pg, X)])
-    shutil.rmtree(TMP); print("\n".join(bad) or f"ok: {len(new)} pages, {len(pics)} pictures"); return bool(bad)
+    shutil.rmtree(TMP)
+    pictures = "drawing skipped" if text_only else f"{len(pics)} pictures"
+    print("\n".join(bad) or f"ok: {len(new)} pages, {pictures}")
+    return bool(bad)
 if __name__ == "__main__": sys.exit(main())

@@ -1391,3 +1391,19 @@
 | - **Mölnlycke Health Care** · SE · incumbent · **VERIFIED** | Key players groups the records for Mölnlycke Health Care (R6-P15, R11-P08) with their roles, statuses and sources.<br>*docs/market/markets/wound_care* |
 
 </details>
+
+## Как связаться с ASRP
+
+**Почему.** 1 января 2027 года прежняя страница контактов вернула HTTP 404. В качестве первого способа связи указываем электронную почту из того же раздела. Бот остаётся вторым способом.
+
+**Русские страницы**
+
+| Было | Стало |
+|---|---|
+| 💡 **Как внести вклад:** Чтобы предложить улучшения, создать курс или стать партнёром — напишите через asrp.tech/​contacts (ссылка недоступна, проверено 2026-12-24) или через Telegram-бот. | Чтобы предложить улучшения, создать курс или стать партнёром — напишите на info@asrp.tech или в Telegram-бот. Прежняя страница `asrp.tech/​contacts` недоступна по состоянию на 1 января 2027 года.<br>*[PARTNERSHIPS AND TERMS](../PARTNERSHIPS_AND_TERMS.ru.md)* |
+
+**Английские страницы**
+
+| Было | Стало |
+|---|---|
+| 💡 **Contributing:** To suggest improvements, propose a course, or become a partner — contact us via asrp.tech/​contacts (link unavailable, checked 2026-12-24) or the Telegram bot. | To suggest improvements, propose a course, or become a partner — write to info@asrp.tech or use the Telegram bot. The former page at `asrp.tech/​contacts` was unavailable on 1 January 2027.<br>*[PARTNERSHIPS AND TERMS](../PARTNERSHIPS_AND_TERMS.ru.md)* |

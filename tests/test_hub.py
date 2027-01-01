@@ -1,11 +1,11 @@
 """The main page stays a short hub, and the navigation is generated and current."""
-import importlib.util
 import json
 import os
 import re
 import subprocess
 import sys
 import unittest
+from pathlib import Path
 from xml.etree import ElementTree as ET
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -44,6 +44,14 @@ def read(rel):
 
 
 class HubTest(unittest.TestCase):
+    def test_network_stage_in_machine_summary(self):
+        hub = build_ecosystem.Hub()
+        item = next(x for x in hub.d["parts"] if x["page"] == "docs/PRODUCT_GMS")
+        stage = build_ecosystem.STAGE[hub.stage(item["ref"])][0]
+        text = Path(ROOT, "llms.txt").read_text(encoding="utf-8")
+        self.assertIn(f"(GMS) is the umbrella network ({stage})", text)
+        self.assertNotIn("umbrella network being built", text)
+
     def test_inner_illustrations_have_matching_captions_and_distinct_scenes(self):
         scenes = set()
         drawings = {}
@@ -145,12 +153,9 @@ class HubTest(unittest.TestCase):
                 self.assertEqual(money_wheel.misdrawn(f), ["L29: the to end is not at shop"])
 
     def test_section_and_link_pages_are_current(self):
-        tools = ["build_links_page.py"]
-        # the section pictures are measured with Pillow and a font of macOS; elsewhere only the pages of links are compared
-        if importlib.util.find_spec("PIL") and os.path.exists("/System/Library/Fonts/Helvetica.ttc"):
-            tools.append("build_sections.py")
-        for tool in tools:
-            r = subprocess.run([sys.executable, os.path.join(ROOT, "tools", tool), "--check"], capture_output=True, text=True)
+        for tool in ("build_links_page.py", "build_sections.py", "build_doors.py"):
+            args = ["--check", "--text-only"] if tool == "build_doors.py" else ["--check"]
+            r = subprocess.run([sys.executable, "-S", os.path.join(ROOT, "tools", tool), *args], capture_output=True, text=True)
             self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
 
     def test_navigation_is_current(self):

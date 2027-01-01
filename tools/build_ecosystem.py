@@ -397,12 +397,14 @@ def llms_txt(meta: dict, eco: dict) -> str:
     raw = f"https://raw.githubusercontent.com/{org.rsplit('/', 1)[1]}/{me}/main"
     shown = {h["repo"] for h in visible(eco.get("hubs"))}
     hub = Hub()
+    gms = next(item for item in hub.d["parts"] if item.get("page") == "docs/PRODUCT_GMS")
+    gms_stage = STAGE[hub.stage(gms["ref"])][0]
     out = [f"# {meta.get('title', 'ASRP Ecosystem Map')}", "", "> " + definition(), "",
            "The centre is ASRP's research: everything starts there, and money is meant to return there (planned). One account "
            "and a shared payment connect the projects. ASRP builds a school that trains attention, insight, lucid dreaming and creative states (Arcanum12th, running), "
            "instruments that measure and record such states, and a marketplace where their authors can exchange the results and "
            "decide whether to keep, sell or license them (planned). A passed course gives accreditation and a diploma, which "
-           "opens the way to a role. The Global Mental System (GMS) is the umbrella network being built; the Global Forecasting "
+           f"opens the way to a role. The Global Mental System (GMS) is the umbrella network ({gms_stage}). The Global Forecasting "
            "System (GFS) is one subproject inside it. Founder & CEO: Denis Banchenko. Contact: info@asrp.tech.", "",
            "Stage words: running = works now; built = done in code, switched on by the owner's decision; in development = being "
            "made; planned = decided, not started; long-term vision = a direction without a date.", "",
