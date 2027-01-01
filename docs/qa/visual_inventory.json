@@ -16,7 +16,7 @@
     {
       "path": "docs/assets/banner/hero-banner-mobile.en.svg",
       "format": "SVG",
-      "bytes": 116997,
+      "bytes": 111450,
       "xml_valid": true,
       "width": "480",
       "height": "967",
@@ -41,7 +41,7 @@
     {
       "path": "docs/assets/banner/hero-banner-mobile.ru.svg",
       "format": "SVG",
-      "bytes": 117951,
+      "bytes": 112405,
       "xml_valid": true,
       "width": "480",
       "height": "994",
@@ -66,7 +66,7 @@
     {
       "path": "docs/assets/banner/hero-banner.en.svg",
       "format": "SVG",
-      "bytes": 121708,
+      "bytes": 116215,
       "xml_valid": true,
       "width": "1200",
       "height": "560",
@@ -91,7 +91,7 @@
     {
       "path": "docs/assets/banner/hero-banner.ru.svg",
       "format": "SVG",
-      "bytes": 122441,
+      "bytes": 116948,
       "xml_valid": true,
       "width": "1200",
       "height": "560",

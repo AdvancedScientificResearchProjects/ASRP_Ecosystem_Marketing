@@ -8,7 +8,7 @@ changes the picture, so --check fails until the header is built again. What stan
 PHONE; the build stops if an icon, a name, the beam or the dome would touch.
 
 Panel, colours and type follow the headers of the other ASRP repositories (asrp-core), not tools/theme/asrp-dark.json.
-Motion is CSS only and stops under prefers-reduced-motion; the first frame is complete.
+The main repository header is static for reliable rendering in GitHub Mobile.
 
 Writes docs/assets/banner/hero-banner.{en,ru}.svg (1200 wide), hero-banner-mobile.{en,ru}.svg (480 wide) and PNG twins
 (rsvg-convert, see ZOOM). Stdlib only.
@@ -726,10 +726,19 @@ def draw(lang, phone, stage):
 
 
 # ---------------------------------------------------------------- main
+def static_header(svg):
+    """Keep the complete still frame while removing CSS animation from the main header."""
+    def clean_style(match):
+        style = re.sub(r"@keyframes\s+[\w-]+\s*\{(?:[^{}]|\{[^{}]*\})*\}", "", match.group())
+        return re.sub(r"animation(?:-[\w-]+)?\s*:[^;{}]+;?", "", style)
+    svg = re.sub(r"<style>.*?</style>", clean_style, svg, flags=re.S)
+    return re.sub(r"animation(?:-[\w-]+)?\s*:[^;\"\']+;?", "", svg)
+
+
 def outputs(hub=None):
     """{file name: (SVG, zoom of its PNG twin)}"""
     stage = stages(hub)
-    return {f"hero-banner{'-mobile' if phone else ''}.{lang}.svg": (draw(lang, phone, stage), ZOOM[phone])
+    return {f"hero-banner{'-mobile' if phone else ''}.{lang}.svg": (static_header(draw(lang, phone, stage)), ZOOM[phone])
             for lang in ("en", "ru") for phone in (False, True)}
 
 
