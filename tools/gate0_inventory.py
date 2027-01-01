@@ -15,6 +15,9 @@ ASSETS = ROOT / "docs" / "assets"
 QA = ROOT / "docs" / "qa"
 QA.mkdir(parents=True, exist_ok=True)
 
+# Count repository assets only. Local render previews may exist and are ignored by Git.
+TRACKED_PNG = set(subprocess.check_output(["git", "ls-files", "-z", "--", "docs/assets/**/*.png"], cwd=ROOT).decode().split("\0"))
+
 SVG_RE = re.compile(r"font-size=['\"]([0-9.]+)")
 
 def local_pos(p: Path) -> str:
@@ -36,9 +39,9 @@ def inspect_svg(p: Path) -> dict:
         "animation_count": len(re.findall(r"<animate(?:\s|>)", raw)),
         "animateMotion_count": len(re.findall(r"<animateMotion(?:\s|>)", raw)),
         "min_font_size": min((float(x) for x in SVG_RE.findall(raw)), default=None),
-        "png_twin": local_pos(p.with_suffix(".png")) if p.with_suffix(".png").exists() else None,
+        "png_twin": local_pos(p.with_suffix(".png")) if local_pos(p.with_suffix(".png")) in TRACKED_PNG else None,
         "png_twin_required": p.parent.name == "banner" and p.name.startswith("hero-banner"),
-        "png_twin_missing": (p.parent.name == "banner" and p.name.startswith("hero-banner") and not p.with_suffix(".png").exists()),
+        "png_twin_missing": (p.parent.name == "banner" and p.name.startswith("hero-banner") and local_pos(p.with_suffix(".png")) not in TRACKED_PNG),
         "language": "ru" if ".ru." in p.name else "en" if ".en." in p.name else "unpaired",
         "language_twin": None,
         "generator_candidates": [],
@@ -89,7 +92,7 @@ def main() -> None:
             if ".ru." in p.name and item["language_twin"] is None:
                 item["warnings"].append("missing_en_twin")
             files.append(item)
-    pngs = sorted(local_pos(p) for p in ASSETS.rglob("*.png"))
+    pngs = sorted(p for p in TRACKED_PNG if p)
     inventory = {
         "schema": "asrp.visual_inventory.v1",
         "generated_at": generated,
