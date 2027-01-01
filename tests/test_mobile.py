@@ -18,7 +18,7 @@ def read(rel):
 
 
 class MobileTest(unittest.TestCase):
-    def test_every_figure_has_a_phone_variant_with_png_twin(self):
+    def test_every_figure_has_a_phone_variant(self):
         pages = [os.path.join(ROOT, "README.md"), os.path.join(ROOT, "README.ru.md")] + glob.glob(os.path.join(ROOT, "docs", "**", "*.md"), recursive=True)
         shown = set()
         for page in pages:
@@ -27,8 +27,7 @@ class MobileTest(unittest.TestCase):
             for svg in sorted(glob.glob(os.path.join(ROOT, "docs/assets", folder, "*.svg"))):
                 name = os.path.basename(svg)
                 if "-mobile" in name:
-                    self.assertTrue(os.path.exists(svg[:-4] + ".png"), "missing PNG twin for " + name)
-                    self.assertTrue(os.path.exists(svg.replace("-mobile", "")), "phone variant without desktop figure: " + name)
+                    self.assertTrue(os.path.exists(os.path.join(os.path.dirname(svg), name.replace("-mobile", ""))), "phone variant without desktop figure: " + name)
                 elif name in shown:  # a figure no page shows needs no phone variant
                     twin = mobile_pictures.twin(name)
                     self.assertTrue(os.path.exists(os.path.join(os.path.dirname(svg), twin)), "no phone variant for " + name)

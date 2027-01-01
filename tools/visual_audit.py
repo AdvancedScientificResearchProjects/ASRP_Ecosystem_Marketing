@@ -21,7 +21,6 @@ for p in sorted(ASSETS.rglob('*.svg')):
         if len(nums)==4: row['viewBox']=vb
         else: errors.append(f'{p}: missing/invalid viewBox')
     except Exception as e: errors.append(f'{p}: invalid XML: {e}')
-    if not row['png']: errors.append(f'{p}: missing PNG twin')
     fonts=[float(x) for x in re.findall(r'font-size=["\']([0-9.]+)',raw)]
     row['min_font']=min(fonts) if fonts else None
     if fonts and min(fonts)<15: warnings.append(f'{p.relative_to(ROOT).as_posix()}: font below 15px ({min(fonts)})')

@@ -182,7 +182,6 @@ def check():
                 if not c: bad.append(f"{n}: broken {u}")
                 elif fr and fr not in anchors(c[0]): bad.append(f"{n}: no anchor {u}")
             for u in re.findall(r"assets/sections/([\w.\-]+)\.svg", t):
-                if not (OUT / f"{u}.png").exists(): bad.append(f"{n}: no png {u}")
                 if u.endswith((".ru", ".en")) and not (OUT / (u[:-3] + (".en" if u.endswith(".ru") else ".ru") + ".svg")).exists(): bad.append(f"{n}: no language twin {u}")
             for w in ("клинической валидации", "clinical validation", "Результаты предварительные", "2015", "2016", "2018", "Cortical", "Udemy", "баллы", "points for", "Савельев", "Savelev", "ведущих инженер", "lead engineer", "семь человек", "seven people", "{", "|text"):
                 if w in t: bad.append(f"{n}: word {w!r}")

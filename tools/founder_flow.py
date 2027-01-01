@@ -369,8 +369,6 @@ def main(argv):
         if old != text:
             bad.append(path)
         if check:
-            if not os.path.exists(png):
-                bad.append(path[:-4] + ".png (missing)")
             continue
         if old != text:
             with open(p, "w", encoding="utf-8", newline="\n") as f:

@@ -48,3 +48,6 @@ __pycache__/
 
 # Working reports of repository audits (kept locally, not published)
 reports/
+
+# Rendered PNG previews are local artifacts; referenced files stay tracked.
+docs/assets/**/*.png

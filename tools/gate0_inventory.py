@@ -37,7 +37,8 @@ def inspect_svg(p: Path) -> dict:
         "animateMotion_count": len(re.findall(r"<animateMotion(?:\s|>)", raw)),
         "min_font_size": min((float(x) for x in SVG_RE.findall(raw)), default=None),
         "png_twin": local_pos(p.with_suffix(".png")) if p.with_suffix(".png").exists() else None,
-        "png_twin_missing": not p.with_suffix(".png").exists(),
+        "png_twin_required": p.parent.name == "banner" and p.name.startswith("hero-banner"),
+        "png_twin_missing": (p.parent.name == "banner" and p.name.startswith("hero-banner") and not p.with_suffix(".png").exists()),
         "language": "ru" if ".ru." in p.name else "en" if ".en." in p.name else "unpaired",
         "language_twin": None,
         "generator_candidates": [],
@@ -125,7 +126,7 @@ def main() -> None:
         lines.append("| `{}` | {} | `{}` | {} | {} | {} | {} | {} |".format(
             x["path"], "PASS" if x["xml_valid"] else "FAIL", x["viewBox"] or "—", x["text_count"],
             x["animation_count"] + x["animateMotion_count"], x["min_font_size"] if x["min_font_size"] is not None else "—",
-            "yes" if x["png_twin"] else "NO", "; ".join(x["warnings"]) or "—"))
+            "yes" if x["png_twin"] else ("MISSING" if x["png_twin_required"] else "optional"), "; ".join(x["warnings"]) or "—"))
     (QA / "visual_inventory.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
 
     plan = {
