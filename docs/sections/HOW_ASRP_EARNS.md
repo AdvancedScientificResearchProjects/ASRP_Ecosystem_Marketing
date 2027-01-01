@@ -4,7 +4,7 @@
 
 # How ASRP earns
 
-We earn income from tuition at Arcanum12th and from developing software for companies. Our long-term aim is to fund new research by putting our findings to practical use. The school’s lucid dreaming course illustrates one connection between these activities. A scientific paper describes the classroom exercises. Our plans also include technology licensing and platform fees.
+At ASRP, we aim to fund new research by putting our findings to practical use. Our paper on lucid dreaming describes exercises we teach in a paid Arcanum12th course. Companies can commission engineering work to their specifications. We also plan to license technologies.
 
 <picture><source media="(max-width: 600px)" srcset="../assets/sections/header-earn-mobile.en.svg"><img src="../assets/sections/header-earn.en.svg" width="100%" alt="Eight loops surround the central research programme: the DAAT crystal, the journal, media, forecasts, UAP, the market of mental objects, sleep goods and grants. The dotted lines show how ASRP plans to fund further research."></picture>
 
@@ -22,13 +22,15 @@ We earn income from tuition at Arcanum12th and from developing software for comp
 
 ## Money flow — who pays for what
 
+Today the school sells courses and the engineering team delivers commissioned work. Clients have signed acceptance documents for two projects. Licensing and fees from future platforms are part of our development plan.
+
 What ASRP earns depends on its role in the transaction. When we teach our own course, we receive the tuition fee. When an ASRP.media reader follows a link and buys a device from a partner’s shop, the shop receives the purchase price. ASRP earns the referral fee agreed with the seller.
 
 <picture><source media="(max-width: 600px)" srcset="../assets/diagrams/26-how-asrp-earns-mobile.en.svg"><img src="../assets/diagrams/26-how-asrp-earns.en.svg" width="100%" alt="Four transaction models cover direct sales, commissioned work, third-party sales and paid access. Colours show project stages. Donations and grants are shown separately."></picture>
 
 <details><summary>Figure description</summary>
 
-Four kinds of deal: Bought from us (course or product): school courses (running), DAAT crystal (in development), Inspira-X (in development), shop (in development); Ordered from us (training, engineering): team training (running), engineering (running), EcoMonitor (in development), ASRP.drift (planned), certification (planned); Bought through us (platform fee): ASRP.art (built), paid articles (built), advertising, referrals (planned), ASRP.exchange (planned); Access (subscription, licence): GFS (in development), Body Food System (planned), ASRP.dance (planned). Support: patronage (running), grants (planned). A share of the income is meant for research; no such payment is made today (planned).
+Four kinds of deal: Bought from us (goods and services): school courses (running), ad placement (planned), DAAT crystal (in development), Inspira-X (in development), shop (in development); Ordered from us (training, engineering): team training (running), engineering (running), EcoMonitor (in development), ASRP.drift (planned), certification (planned); Bought through us (platform fee): ASRP.art (built), paid articles (built), referral fees (planned), ASRP.exchange (planned); Access (subscription, licence): GFS (in development), Body Food System (planned), ASRP.dance (planned). Support: patronage (running), grants (planned). A share of the income is meant for research; no such payment is made today (planned).
 
 </details>
 
@@ -43,6 +45,8 @@ Four kinds of deal: Bought from us (course or product): school courses (running)
 **[An affiliate sale](../PATHS_TO_MONEY_PRODUCTS.md#cross-promotion-pattern).** In 2024 ASRP’s owner reported that a reader followed a banner in an ASRP.media article and bought a neural interface from a retailer. According to the owner, the retailer paid ASRP a commission. We have not published its amount. The [case history](../TRACK_RECORD.md) describes the transaction.
 
 The [ASRP money flow diagram](../ECOSYSTEM.md#b-money-flow--who-pays-for-what) identifies the recipient of each payment.
+
+The [project overview](../WHAT_ASRP_SELLS.md#income-by-project) identifies the payer, the terms of each transaction and the services still at the planning stage.
 
 <a href="../MONEY_WHEEL.md"><img align="left" width="84" src="../assets/sections/tile-wheel.svg" alt="Four types of transaction"></a>
 **[Four types of transaction](../MONEY_WHEEL.md)**<br>
@@ -149,11 +153,15 @@ One road with six stations; it starts at the observatory 'ASRP study' (works) an
 
 **Engineering and licensing.** We envisage contract R&D, research equipment and software sales, and technology licensing for corporate customers. For example, [ASRP.fashion](../PATHS_TO_MONEY_PRODUCTS.md#asrpfashion--living-biocompatible-textiles) proposes a pilot collection with independent designers to assess whether the material can be made into clothing. A manufacturer might subsequently license the process for growing the fabric. [ASRP.dance](../PATHS_TO_MONEY_PRODUCTS.md#asrpdance--movement-neuroscience) would first study the relationship between movement and brain activity. [ASRP.drift](../PATHS_TO_MONEY_PRODUCTS.md#asrpdrift--neurointegrative-platform) would investigate whether synchrony in physiological signals relates to team performance.
 
+**Monitoring and team programmes.** We envisage four services for [EcoMonitor](../PRODUCT_ECOMONITOR.md). Agencies could commission deployment and support. Companies could pay for workstation access. Other options include instrument integration and reports where data licences permit. With [ASRP.drift](../PRODUCT_DRIFT.md), a research group or sports organisation could commission a joint study or a team training programme.
+
 The inventors have filed [seven patent applications](../RESEARCH_AND_IP.md) for ASRP technologies. No patents have been granted. We have not published details of any signed licensing agreements for these technologies.
 
 **Art and rights to recordings.** The April plan for [ASRP.art](../PATHS_TO_MONEY_PRODUCTS.md#asrpart--art-marketplace-with-expert-assessment) proposed charging for expert appraisal of an artwork using viewer responses recorded with SPR. The platform as built provides for a different transaction, the sale of a work accompanied by a passport and an assessment certificate. The model allocates 20% of the sale price to the platform. We have no record of completed sales.
 
 Under the proposed [GMS and Banchenko Market](../PATHS_TO_MONEY_PRODUCTS.md#gms--banchenko-market) model, the creator decides whether to keep a recording private, transfer the rights in full or license a specific use. We intend to fund research with a share of the [ASRP.exchange](../PRODUCT_EXCHANGE.md) commission. Neither the commission nor the research allocation has been set. The exchange has not launched or handled any transactions.
+
+**Licensing a method and selling a personal service.** In the [ASRP.dance](../PRODUCT_DANCE.md) model, a studio could pay a creator for permission to teach a movement sequence and use a recording of the performance. ASRP’s terms of participation remain open. With [Body Food System](../PRODUCT_BODY_FOOD.md), we plan to offer customers a personalised nutrition plan. We have yet to set a price.
 
 Our [product and platform analysis](../PATHS_TO_MONEY_PRODUCTS.md) identifies the prospective buyer, the offer, the supporting evidence and the route to market for each product.
 

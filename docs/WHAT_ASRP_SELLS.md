@@ -13,7 +13,7 @@
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-what-asrp-sells-mobile.en.svg"><img src="assets/sections/facts-what-asrp-sells.en.svg" width="100%" alt="In short. 4 items: available today (running); 3 items: the owner switches on (built); 11 items: being made (in development); 20 items: decided on (planned)"></picture>
 
-**On this page:** [On sale or on request today](#on-sale-or-on-request-today) · [Learn](#learn) · [Goods](#goods) · [Art](#art) · [Reading and authors](#reading-and-authors) · [For organisations](#for-organisations) · [Subscriptions and licences](#subscriptions-and-licences) · [Later](#later) · [What is not a sale](#what-is-not-a-sale) · [Where next](#where-next)
+**On this page:** [On sale or on request today](#on-sale-or-on-request-today) · [Learn](#learn) · [Goods](#goods) · [Art](#art) · [Reading and authors](#reading-and-authors) · [For organisations](#for-organisations) · [Subscriptions and licences](#subscriptions-and-licences) · [Later](#later) · [Income by project](#income-by-project) · [What is not a sale](#what-is-not-a-sale) · [Where next](#where-next)
 
 <!-- section-nav:end -->
 
@@ -109,10 +109,187 @@ Items in all: 38. Running: 4, built: 3, in development: 11, planned: 20.
 | **[Paid certification of crystals and operators](ROLES.md)** | *planned*; no date<br>price to be set |
 | **[Recording of a state of mind with ASRP’s own neurointerface](PRODUCT_GMS.md)** | *planned*; no date<br>no price; a plan stated by the owner |
 
+## Income by project
+
+Stages refer to products. Building a payment system does not establish that sales are open. Once sales open, the planned split is 80% to an external creator or seller and 20% to the platform. It does not apply to ASRP’s own goods or courses.
+
+Overview dated 2027-01-01 · [Evidence for amounts and shares](MONEY_WHEEL.md)
+
+### Tuition and engineering contracts
+
+**[Arcanum12th](SCHOOL.md)**. Students pay the school for courses. Companies can request group training. The UAP reverse engineering course is still in development. Diary entries in the school bot generate no income on their own.
+
+<details><summary>Stages and payment terms · Arcanum12th</summary>
+
+- [School courses](SCHOOL.md) · running · on sale now · 14 courses, USD 1,480 to 9,990 (published price); 4 have a finished programme, 10 are still being written
+- [Courses for a team of three or more](SCHOOL.md) · running · on request now · the request form is on each course page
+- [Course on UAP reverse engineering](PRODUCT_UAP_STUDY.md) · in development · no date · not on sale; no price
+
+</details>
+
+**[Contract engineering](CONTRACT_ENGINEERING.md)**. Companies pay ASRP for contracted work. The published amounts for cloud telephony and the AI agent platform cover work accepted by the clients.
+
+<details><summary>Stages and payment terms · Contract engineering</summary>
+
+- [Engineering by contract](CONTRACT_ENGINEERING.md) · running · on request now · agreed for each contract
+
+</details>
+
+**[EcoMonitor](PRODUCT_ECOMONITOR.md)**. We plan to offer deployment and support to public agencies and workstation access to businesses. Customers could also order instrument integration and reports subject to data licences.
+
+<details><summary>Stages and payment terms · EcoMonitor</summary>
+
+- [EcoMonitor, environmental monitoring](PRODUCT_ECOMONITOR.md) · in development · no date · no price; a demo works in the browser, paid services are planned
+
+</details>
+
+**[ASRP.drift](PRODUCT_DRIFT.md)**. A research group or sports organisation could commission a joint study or a team training programme.
+
+<details><summary>Stages and payment terms · ASRP.drift</summary>
+
+- [Team programmes of ASRP.drift](PRODUCT_DRIFT.md) · planned · no date · price to be set
+
+</details>
+
+### Products and services
+
+**[DAAT](PRODUCT_DAAT_CRYSTAL.md)**. The listed price covers one numbered crystal. The owner reports orders awaiting shipment. A paid examination for operators is a separate proposal.
+
+<details><summary>Stages and payment terms · DAAT</summary>
+
+- [DAAT crystal](PRODUCT_DAAT_CRYSTAL.md) · in development · campaign planned for 12 January 2027 · USD 3,500, a numbered object of art, a series of 32 (published price); no effect is claimed
+- [Paid certification of crystals and operators](ROLES.md) · planned · no date · price to be set
+
+</details>
+
+**[Inspira-X](PRODUCT_INSPIRA_X.md)**. We plan to crowdfund production of the breathing trainer and then sell it through the shop.
+
+<details><summary>Stages and payment terms · Inspira-X</summary>
+
+- [Inspira-X breathing trainer](PRODUCT_INSPIRA_X.md) · in development · launch planned for 13 April 2027 · price to be set; not a medical device
+
+</details>
+
+**[ASRP.shop and school products](GOODS_AND_CROWDFUNDING.md)**. Customers pay ASRP for its own products, from study kits to chocolate. The owner reports early chocolate sales. The shop is in development. Paid access terms for the Same Night app remain open.
+
+<details><summary>Stages and payment terms · ASRP.shop and school products</summary>
+
+- [Tarot study cards](GOODS_AND_CROWDFUNDING.md) · in development · launch planned for June 2027 · price to be set
+- [“Channel 19” chocolate](GOODS_AND_CROWDFUNDING.md) · in development · no launch date · price to be set; the first 60 bars at EUR 50, owner-stated, not verified; no effect is claimed
+- [“Thirty Mornings” dream diary](GOODS_AND_CROWDFUNDING.md) · in development · no date · price to be set
+- [Emitter audio programmes](GOODS_AND_CROWDFUNDING.md) · in development · no date · price to be set; 138 files exist; no effect is claimed
+- [Embedded systems kit](GOODS_AND_CROWDFUNDING.md) · planned · launch planned for September 2027 · price to be set
+- [Full Tarot deck](GOODS_AND_CROWDFUNDING.md) · planned · no date · price to be set
+- [“Bench cards” for a laboratory](GOODS_AND_CROWDFUNDING.md) · planned · no date · price to be set; a draft page exists
+- [Four books](GOODS_AND_CROWDFUNDING.md) · planned · no date · price to be set; UAP documents, technology anthology, media season, science reviews
+- [Honey](GOODS_AND_CROWDFUNDING.md) · planned · no date · price to be set; 250 g and 500 g, and a gift set with chocolate
+- [“Same Night” app](GOODS_AND_CROWDFUNDING.md) · planned · no date · price to be set; an early-access page exists
+- [“Living water” drink](GOODS_AND_CROWDFUNDING.md) · planned · no launch date yet · price to be set; no effect is claimed
+
+</details>
+
+**[ASRP.fashion](PRODUCT_FASHION.md)**. The plan envisages two buyers. An individual buys clothing and a manufacturer could license the fabric.
+
+<details><summary>Stages and payment terms · ASRP.fashion</summary>
+
+- [Clothing of ASRP.fashion](PRODUCT_FASHION.md) · planned · no date · price to be set; three lines, draft pages exist, no garment yet
+
+</details>
+
+**[Body Food System](PRODUCT_BODY_FOOD.md)**. Customers could order a personalised nutrition plan. Payment arrangements with restaurants and suppliers remain open.
+
+<details><summary>Stages and payment terms · Body Food System</summary>
+
+- [Body Food System plans](PRODUCT_BODY_FOOD.md) · planned · no date · price to be set; no product yet
+
+</details>
+
+### Publishing and creators’ rights
+
+**[ASRP.media](PRODUCT_MEDIA.md)**. The advertising model charges for placement. A shop pays a referral fee on a sale. The owner reported one such fee. Paid reading is separate from voluntary contributions, which go to the author.
+
+<details><summary>Stages and payment terms · ASRP.media</summary>
+
+- [Support for an author](PRODUCT_MEDIA.md) · running · open now · the reader chooses the amount
+- [Premium articles of ASRP.media](PRODUCT_MEDIA.md) · built · access opens by the owner’s decision · price not listed here
+- [Advertising and referral links](PRODUCT_MEDIA.md) · planned · no date for paid advertising · banners run today, but no advertiser income is on record and no rate is set
+- [Sponsored posts](PATHS_TO_MONEY_PRODUCTS.md) · planned · no date · price to be set
+
+</details>
+
+**[ASRP.science](PRODUCT_JOURNAL.md)**. The journal has built a way for readers to pay for access to article documents. A separate publication fee for authors is under consideration.
+
+<details><summary>Stages and payment terms · ASRP.science</summary>
+
+- [Documents of the journal ASRP.science](PRODUCT_JOURNAL.md) · built · access opens by the owner’s decision · price not listed here
+- [Publication fee for authors of the journal](PRODUCT_JOURNAL.md) · planned · no date · price to be set
+
+</details>
+
+**[ASRP.art](PRODUCT_ART.md)**. Collectors would buy works or prints. The platform would share proceeds with external creators. Another proposal is a paid certificate documenting viewers’ responses.
+
+<details><summary>Stages and payment terms · ASRP.art</summary>
+
+- [Works on ASRP.art](PRODUCT_ART.md) · built · sales open by the owner’s decision · set for each work; 80% to the author or seller, 20% to the platform
+- [Numbered prints with a passport](PRODUCT_ART.md) · in development · launch planned for 2 March 2027 · price to be set
+- [Originals and paintings to order](PRODUCT_ART.md) · in development · launch planned for 2 March 2027 · price to be set
+- [Record of viewers’ reactions to a work](PRODUCT_ART.md) · planned · no date · price to be set; nothing is measured today, and it is not an appraisal of value
+
+</details>
+
+**[ASRP.dance and ASRP.music](PRODUCT_DANCE.md)**. A studio could pay the creator to license a movement protocol and performance recording. ASRP’s share is undecided. No separate paid offering has been specified for ASRP.music.
+
+<details><summary>Stages and payment terms · ASRP.dance and ASRP.music</summary>
+
+- [Licences for ASRP.dance protocols](PRODUCT_DANCE.md) · planned · no date · price to be set
+
+</details>
+
+**[GMS, ASRP.exchange and Kapusta](PRODUCT_EXCHANGE.md)**. Companies could commission custom GMS programmes. On the exchange a buyer would pay the rights holder for use of material. Exchange fees and Kapusta transaction rates remain open.
+
+<details><summary>Stages and payment terms · GMS, ASRP.exchange and Kapusta</summary>
+
+- [Fee on deals of ASRP.exchange](PRODUCT_EXCHANGE.md) · planned · no date · size not set
+
+</details>
+
+### Research and shared infrastructure
+
+**[Dream research and GFS](PRODUCT_GFS.md)**. If forecast accuracy can be demonstrated, we plan to offer subscriptions, API access and institutional contracts. Forecasts are not on sale.
+
+<details><summary>Stages and payment terms · Dream research and GFS</summary>
+
+- [GFS for companies and state bodies](PRODUCT_GFS.md) · planned · no date · no price, no signed contract; no accuracy is claimed
+- [GFS subscription and API keys](PRODUCT_GFS.md) · in development · no date · not on sale; no accuracy is claimed; plans and keys are built, billing and forecasts are not finished
+
+</details>
+
+**[Hyperbolic field](PATHS_TO_MONEY_RESEARCH.md)**. Labs and farms are prospective buyers of protocols and licences if the results hold up. The April plan lists sectors and potential funding for yeast, plants and fish roe without specifying contract terms.
+
+<details><summary>Stages and payment terms · Hyperbolic field</summary>
+
+- [Research protocols and field technology for laboratories and farms](RESEARCH_AND_IP.md) · planned · no date · price to be set; no effect is established, the patent applications are not granted
+
+</details>
+
+**[UAP study](PATHS_TO_MONEY_RESEARCH.md)**. An engineering contractor could subcontract analysis of an unidentified object to ASRP. Payment for that work would be separate from tuition for an engineering course.
+
+**[Biophotonics](PRODUCT_BIOPHOTONIC.md)**. We seek a grant and a laboratory for the first experiment. Detecting a signal could lead to a research instrument. Licensing would require a patent.
+
+**[Neural interface, QTDSA and the stress management method](sections/RESEARCH.md)**. Recording a person’s state is a proposed use of our own neural interface. The payer is undecided. Separate sales terms for the QTDSA sensor array and the stress management method have not been defined.
+
+<details><summary>Stages and payment terms · Neural interface, QTDSA and the stress management method</summary>
+
+- [Recording of a state of mind with ASRP’s own neurointerface](PRODUCT_GMS.md) · planned · no date · no price; a plan stated by the owner
+
+</details>
+
+**[ASRP ID, AION and agents](sections/TECHNOLOGY_AND_AI.md)**. The shared account connects services. AION and agents help the team develop products. The amount a client pays for commissioned work does not establish a licence price for AION.
+
 ## What is not a sale
 
 - **Patronage** and **grants** are not sales; grants have been applied for, none received ([Funding](FUNDING.md)).
-- **Global Mental System, Kapusta, AION with the agents and ASRP ID** earn nothing themselves: they carry the other projects.
+- **Global Mental System, Kapusta, AION and ASRP ID** support other projects. They currently generate no revenue of their own.
 - Offers to investors are not goods and are not listed here.
 
 More: [goods in detail and the launch calendar](GOODS_AND_CROWDFUNDING.md) · [every course with its price](SCHOOL.md) · [the ways ASRP earns](MONEY_WHEEL.md).

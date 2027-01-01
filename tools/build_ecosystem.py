@@ -283,6 +283,42 @@ class Hub:
         return (f"| **{self.link(x, lang, 'docs/')}** | *{STAGE[self.stage(x['ref'])][lang == 'ru']}*; {x['date_' + lang]}<br>"
                 f"{self.fill(x['price_' + lang], lang)} |")
 
+    def income_by_project(self, lang: str) -> list[str]:
+        """Group offers by who pays, retaining the catalogue's dates, prices and stages."""
+        ru = lang == "ru"
+        income = self.d["income"]
+        author, platform = (self.line[key][lang] for key in ("L19", "L20"))
+        offers = {}
+        for _, item, stage in self.items():
+            offers.setdefault(item["income"], []).append((item, stage))
+        out = ["## Доходы по проектам" if ru else "## Income by project", "",
+               ("В каталоге указана стадия разработки продукта. Условия сделки зависят от того, кто продаёт товар или услугу. "
+                f"Когда откроются продажи через платформу, внешний автор или продавец получит {author} суммы, ASRP — {platform}. "
+                "За собственные товары и курсы оплату получает ASRP." if ru else
+                "Stages refer to products. Building a payment system does not establish that sales are open. "
+                f"Once sales open, the planned split is {author} to an external creator or seller and {platform} to the platform. "
+                "It does not apply to ASRP’s own goods or courses."), "",
+               ("Обзор от " if ru else "Overview dated ") + income["as_of"] + " · " +
+               self.link({"page": "docs/MONEY_WHEEL", "ru": "Основания для сумм и долей",
+                          "en": "Evidence for amounts and shares"}, lang, "docs/"), ""]
+        for group in income["groups"]:
+            out += ["### " + group[lang], ""]
+            for entry in group["entries"]:
+                title = self.link(dict(entry, page="docs/" + entry["page"]), lang, "docs/")
+                out += [f"**{title}**. " + entry["model_" + lang], ""]
+                items = offers.pop(entry["projects"][0], [])
+                if not items:
+                    continue
+                caption = "Стадии и условия оплаты" if ru else "Stages and payment terms"
+                out += [f"<details><summary>{caption} · {entry[lang]}</summary>", ""]
+                for item, stage in items:
+                    price = self.fill(item["price_" + lang], lang)
+                    out.append(f"- {self.link(item, lang, 'docs/')} · {STAGE[stage][ru]} · {item['date_' + lang]} · {price}")
+                out += ["", "</details>", ""]
+        if offers:
+            raise ValueError(f"Offers without an income entry: {list(offers)}")
+        return out
+
     def sells_page(self, lang: str) -> str:
         """docs/WHAT_ASRP_SELLS: what can be bought today first, then every item in its group."""
         t, order = HUB_T[lang], list(STAGE)
@@ -299,6 +335,7 @@ class Hub:
         for g in self.d["sells"]:
             rows = sorted(g["items"], key=lambda x: (bool(x.get("last")), order.index(self.stage(x["ref"]))))
             out += ["## " + g[lang], "", t["full"], "|---|---|"] + [self.full_row(x, lang) for x in rows] + [""]
+        out += self.income_by_project(lang)
         out += ["## " + t["none"], ""] + ["- " + x for x in self.d["not_sales"][lang]] + ["", t["more"], ""]
         page = (ROOT / f"docs/WHAT_ASRP_SELLS{'.ru.md' if lang == 'ru' else '.md'}").read_text(encoding="utf-8")
         top, foot = "<!-- section-nav:end -->", "<!-- page-nav:start -->"      # tools/build_doors.py writes what stands before and after

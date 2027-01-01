@@ -151,6 +151,10 @@ Main chain (2026-Q2): Arcanum12th\_BOT (dream ingest; live, stated) feeds the ge
 
 <img align="left" width="64" src="assets/sections/in-globe-earn.svg" alt=""> **Channel:**<br>B2G direct, B2B terminal-style API, and B2C via the ASRP.exchange/Market betting UI.<br clear="left">
 
+**Other applications in the April plan.** The [April 2026 ASRP plan](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/cfd19407c129d2910963085cd9cf8442cdb53192/README.md#L172-L180) lists food and biopharmaceutical companies as prospective clients for yeast research, and aquaculture and biopharmaceutical companies for the fish roe project. It identifies agricultural groups and food security grants for the plant study. The separate plant and fish roe studies remain proposals. The plan names no specific orders from these organisations.
+
+For [DAAT](PRODUCT_DAAT_CRYSTAL.md), the same document identifies individual and corporate buyers of the crystal. Research on human responses to the crystal is a separate undertaking. Buying a specimen does not commission a study.
+
 ## Evidence status
 
 Checked on 17 November 2026. **VERIFIED** = confirmed by an automated request or by a file in this repository; **STATED** = our own statement with a public link a reader can follow, not re-checked; **NOT VERIFIED** = no public evidence in this repository.

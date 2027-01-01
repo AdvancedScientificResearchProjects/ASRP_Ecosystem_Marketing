@@ -53,6 +53,8 @@ The goods catalogue already has draft pages for three clothing lines. They are p
 
 We plan to produce small collections with designers and sell the clothes through the ASRP shop. Later we plan to license the fabric. The shop is still in development.
 
+Our [April 2026 plan](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/cfd19407c129d2910963085cd9cf8442cdb53192/README.md#L143) identified premium fashion and medical textiles as potential applications. Suitability for either use remains to be established. See [collection sales and fabric licensing](PATHS_TO_MONEY_PRODUCTS.md#asrpfashion--living-biocompatible-textiles).
+
 ## What it takes and gives
 
 <img align="left" width="64" src="assets/sections/in-in-art.svg" alt=""> **Takes:**<br>the hypothesis from [our research on hyperbolic fields](RESEARCH_AND_IP.md#root-two-the-hyperbolic-field) and themes from dance and from the dream course. These links are planned.<br clear="left">

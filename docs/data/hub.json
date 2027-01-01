@@ -21,7 +21,8 @@
      "date_ru": "в продаже",
      "main_en": "14 courses, USD {L14.low} to {L14.high}; 4 programmes ready, 10 being written",
      "main_ru": "14 курсов, от {L14.low} до {L14.high} долларов; 4 программы готовы, 10 пишутся",
-     "sale": true
+     "sale": true,
+     "income": "school"
     },
     {
      "en": "Courses for a team of three or more",
@@ -35,7 +36,8 @@
      "date_ru": "по заявке",
      "main_en": "on request",
      "main_ru": "по заявке",
-     "sale": true
+     "sale": true,
+     "income": "school"
     },
     {
      "en": "Course on UAP reverse engineering",
@@ -45,7 +47,8 @@
      "price_en": "not on sale; no price",
      "price_ru": "не продаётся; цены нет",
      "date_en": "no date",
-     "date_ru": "даты нет"
+     "date_ru": "даты нет",
+     "income": "school"
     }
    ],
    "mark_en": "on sale today",
@@ -67,7 +70,8 @@
      "date_en": "campaign planned for 12 January 2027",
      "date_ru": "кампания намечена на 12 января 2027",
      "main_en": "USD {L15.value}, 12 January 2027",
-     "main_ru": "{L15.value} долларов, 12 января 2027"
+     "main_ru": "{L15.value} долларов, 12 января 2027",
+     "income": "daat"
     },
     {
      "en": "Inspira-X breathing trainer",
@@ -80,7 +84,8 @@
      "date_en": "launch planned for 13 April 2027",
      "date_ru": "запуск намечен на 13 апреля 2027",
      "main_en": "13 April 2027",
-     "main_ru": "13 апреля 2027"
+     "main_ru": "13 апреля 2027",
+     "income": "inspira"
     },
     {
      "en": "Tarot study cards",
@@ -92,7 +97,8 @@
      "date_en": "launch planned for June 2027",
      "date_ru": "запуск намечен на июнь 2027",
      "main_en": "June 2027",
-     "main_ru": "июнь 2027"
+     "main_ru": "июнь 2027",
+     "income": "shop"
     },
     {
      "en": "“Channel 19” chocolate",
@@ -102,7 +108,8 @@
      "price_en": "price to be set; the first 60 bars at EUR 50, owner-stated, not verified; no effect is claimed",
      "price_ru": "цена не назначена; первые 60 плиток по 50 евро, со слов владельца, не проверено; никакого эффекта не заявляется",
      "date_en": "no launch date",
-     "date_ru": "даты запуска нет"
+     "date_ru": "даты запуска нет",
+     "income": "shop"
     },
     {
      "en": "“Thirty Mornings” dream diary",
@@ -112,7 +119,8 @@
      "price_en": "price to be set",
      "price_ru": "цена не назначена",
      "date_en": "no date",
-     "date_ru": "даты нет"
+     "date_ru": "даты нет",
+     "income": "shop"
     },
     {
      "en": "Emitter audio programmes",
@@ -123,7 +131,8 @@
      "price_en": "price to be set; 138 files exist; no effect is claimed",
      "price_ru": "цена не назначена; есть 138 файлов; никакого эффекта не заявляется",
      "date_en": "no date",
-     "date_ru": "даты нет"
+     "date_ru": "даты нет",
+     "income": "shop"
     },
     {
      "en": "Embedded systems kit",
@@ -136,7 +145,8 @@
      "date_en": "launch planned for September 2027",
      "date_ru": "запуск намечен на сентябрь 2027",
      "main_en": "September 2027",
-     "main_ru": "сентябрь 2027"
+     "main_ru": "сентябрь 2027",
+     "income": "shop"
     },
     {
      "en": "Full Tarot deck",
@@ -146,7 +156,8 @@
      "price_en": "price to be set",
      "price_ru": "цена не назначена",
      "date_en": "no date",
-     "date_ru": "даты нет"
+     "date_ru": "даты нет",
+     "income": "shop"
     },
     {
      "en": "“Bench cards” for a laboratory",
@@ -157,7 +168,8 @@
      "price_en": "price to be set; a draft page exists",
      "price_ru": "цена не назначена; есть черновая страница",
      "date_en": "no date",
-     "date_ru": "даты нет"
+     "date_ru": "даты нет",
+     "income": "shop"
     },
     {
      "en": "Four books",
@@ -168,7 +180,8 @@
      "price_en": "price to be set; UAP documents, technology anthology, media season, science reviews",
      "price_ru": "цена не назначена; документы по UAP, технологическая антология, сезон СМИ, научные обзоры",
      "date_en": "no date",
-     "date_ru": "даты нет"
+     "date_ru": "даты нет",
+     "income": "shop"
     },
     {
      "en": "Honey",
@@ -179,7 +192,8 @@
      "price_en": "price to be set; 250 g and 500 g, and a gift set with chocolate",
      "price_ru": "цена не назначена; 250 г и 500 г, подарочный набор с шоколадом",
      "date_en": "no date",
-     "date_ru": "даты нет"
+     "date_ru": "даты нет",
+     "income": "shop"
     },
     {
      "en": "Clothing of ASRP.fashion",
@@ -190,7 +204,8 @@
      "price_en": "price to be set; three lines, draft pages exist, no garment yet",
      "price_ru": "цена не назначена; три линии, есть черновые страницы, готовых вещей пока нет",
      "date_en": "no date",
-     "date_ru": "даты нет"
+     "date_ru": "даты нет",
+     "income": "fashion"
     },
     {
      "en": "“Same Night” app",
@@ -201,7 +216,8 @@
      "price_en": "price to be set; an early-access page exists",
      "price_ru": "цена не назначена; есть страница раннего доступа",
      "date_en": "no date",
-     "date_ru": "даты нет"
+     "date_ru": "даты нет",
+     "income": "shop"
     },
     {
      "en": "“Living water” drink",
@@ -213,7 +229,8 @@
      "price_ru": "цена не назначена; никакого эффекта не заявляется",
      "date_en": "no launch date yet",
      "date_ru": "дата запуска не определена",
-     "main_page": false
+     "main_page": false,
+     "income": "shop"
     }
    ]
   },
@@ -233,7 +250,8 @@
      "date_en": "sales open by the owner’s decision",
      "date_ru": "продажи откроются по решению владельца",
      "main_en": "price set for each work",
-     "main_ru": "цена своя у каждой работы"
+     "main_ru": "цена своя у каждой работы",
+     "income": "art"
     },
     {
      "en": "Numbered prints with a passport",
@@ -246,7 +264,8 @@
      "date_en": "launch planned for 2 March 2027",
      "date_ru": "запуск намечен на 2 марта 2027",
      "main_en": "2 March 2027",
-     "main_ru": "2 марта 2027"
+     "main_ru": "2 марта 2027",
+     "income": "art"
     },
     {
      "en": "Originals and paintings to order",
@@ -259,7 +278,8 @@
      "date_en": "launch planned for 2 March 2027",
      "date_ru": "запуск намечен на 2 марта 2027",
      "main_en": "2 March 2027",
-     "main_ru": "2 марта 2027"
+     "main_ru": "2 марта 2027",
+     "income": "art"
     },
     {
      "en": "Record of viewers’ reactions to a work",
@@ -270,7 +290,8 @@
      "price_en": "price to be set; nothing is measured today, and it is not an appraisal of value",
      "price_ru": "цена не назначена; сегодня ничего не измеряется, и это не оценка стоимости",
      "date_en": "no date",
-     "date_ru": "даты нет"
+     "date_ru": "даты нет",
+     "income": "art"
     }
    ]
   },
@@ -288,7 +309,8 @@
      "price_en": "the reader chooses the amount",
      "price_ru": "сумму выбирает читатель",
      "date_en": "open now",
-     "date_ru": "открыта"
+     "date_ru": "открыта",
+     "income": "media"
     },
     {
      "en": "Premium articles of ASRP.media",
@@ -298,7 +320,8 @@
      "price_en": "price not listed here",
      "price_ru": "цена здесь не указана",
      "date_en": "access opens by the owner’s decision",
-     "date_ru": "доступ откроется по решению владельца"
+     "date_ru": "доступ откроется по решению владельца",
+     "income": "media"
     },
     {
      "en": "Documents of the journal ASRP.science",
@@ -308,7 +331,8 @@
      "price_en": "price not listed here",
      "price_ru": "цена здесь не указана",
      "date_en": "access opens by the owner’s decision",
-     "date_ru": "доступ откроется по решению владельца"
+     "date_ru": "доступ откроется по решению владельца",
+     "income": "science"
     },
     {
      "en": "Publication fee for authors of the journal",
@@ -319,7 +343,8 @@
      "price_en": "price to be set",
      "price_ru": "цена не назначена",
      "date_en": "no date",
-     "date_ru": "даты нет"
+     "date_ru": "даты нет",
+     "income": "science"
     }
    ]
   },
@@ -339,7 +364,8 @@
      "date_ru": "даты платной рекламы нет",
      "main_en": "banners run, no advertiser income on record",
      "main_ru": "баннеры работают, дохода от рекламодателей в записях нет",
-     "source": "docs/PRODUCT_MEDIA.md"
+     "source": "docs/PRODUCT_MEDIA.md",
+     "income": "media"
     },
     {
      "en": "EcoMonitor, environmental monitoring",
@@ -350,7 +376,8 @@
      "price_en": "no price; a demo works in the browser, paid services are planned",
      "price_ru": "цены нет; в браузере работает демоверсия, платные услуги в планах",
      "date_en": "no date",
-     "date_ru": "даты нет"
+     "date_ru": "даты нет",
+     "income": "eco"
     },
     {
      "en": "Sponsored posts",
@@ -361,7 +388,8 @@
      "price_en": "price to be set",
      "price_ru": "цена не назначена",
      "date_en": "no date",
-     "date_ru": "даты нет"
+     "date_ru": "даты нет",
+     "income": "media"
     },
     {
      "en": "Team programmes of ASRP.drift",
@@ -372,7 +400,8 @@
      "price_en": "price to be set",
      "price_ru": "цена не назначена",
      "date_en": "no date",
-     "date_ru": "даты нет"
+     "date_ru": "даты нет",
+     "income": "drift"
     },
     {
      "en": "GFS for companies and state bodies",
@@ -382,7 +411,8 @@
      "price_en": "no price, no signed contract; no accuracy is claimed",
      "price_ru": "цены и подписанных договоров нет; точность не заявлена",
      "date_en": "no date",
-     "date_ru": "даты нет"
+     "date_ru": "даты нет",
+     "income": "dreams"
     },
     {
      "en": "Engineering by contract",
@@ -396,7 +426,8 @@
      "main_en": "on request",
      "main_ru": "по заявке",
      "sale": true,
-     "last": true
+     "last": true,
+     "income": "companies"
     }
    ]
   },
@@ -413,7 +444,8 @@
      "price_en": "not on sale; no accuracy is claimed; plans and keys are built, billing and forecasts are not finished",
      "price_ru": "не продаются; точность не заявлена; тарифы и ключи построены, списание оплаты и выдача прогнозов не закончены",
      "date_en": "no date",
-     "date_ru": "даты нет"
+     "date_ru": "даты нет",
+     "income": "dreams"
     },
     {
      "en": "Body Food System plans",
@@ -424,7 +456,8 @@
      "price_en": "price to be set; no product yet",
      "price_ru": "цена не назначена; продукта пока нет",
      "date_en": "no date",
-     "date_ru": "даты нет"
+     "date_ru": "даты нет",
+     "income": "food"
     },
     {
      "en": "Licences for ASRP.dance protocols",
@@ -435,7 +468,8 @@
      "price_en": "price to be set",
      "price_ru": "цена не назначена",
      "date_en": "no date",
-     "date_ru": "даты нет"
+     "date_ru": "даты нет",
+     "income": "dance"
     },
     {
      "en": "Research protocols and field technology for laboratories and farms",
@@ -446,7 +480,8 @@
      "price_en": "price to be set; no effect is established, the patent applications are not granted",
      "price_ru": "цена не назначена; эффект не установлен, патенты по заявкам не выданы",
      "date_en": "no date",
-     "date_ru": "даты нет"
+     "date_ru": "даты нет",
+     "income": "research"
     }
    ]
   },
@@ -463,7 +498,8 @@
      "price_en": "size not set",
      "price_ru": "размер не назначен",
      "date_en": "no date",
-     "date_ru": "даты нет"
+     "date_ru": "даты нет",
+     "income": "gms"
     },
     {
      "en": "Paid certification of crystals and operators",
@@ -473,7 +509,8 @@
      "price_en": "price to be set",
      "price_ru": "цена не назначена",
      "date_en": "no date",
-     "date_ru": "даты нет"
+     "date_ru": "даты нет",
+     "income": "daat"
     },
     {
      "en": "Recording of a state of mind with ASRP’s own neurointerface",
@@ -484,7 +521,8 @@
      "price_ru": "цены нет; план со слов владельца",
      "date_en": "no date",
      "date_ru": "даты нет",
-     "source": "owner, 30 December 2026"
+     "source": "owner, 30 December 2026",
+     "income": "neuro"
     }
    ]
   }
@@ -492,12 +530,12 @@
  "not_sales": {
   "en": [
    "**Patronage** and **grants** are not sales; grants have been applied for, none received ([Funding](FUNDING.md)).",
-   "**Global Mental System, Kapusta, AION with the agents and ASRP ID** earn nothing themselves: they carry the other projects.",
+   "**Global Mental System, Kapusta, AION and ASRP ID** support other projects. They currently generate no revenue of their own.",
    "Offers to investors are not goods and are not listed here."
   ],
   "ru": [
    "**Меценатство** и **гранты** — не продажи; заявки на гранты поданы, ни одного не получено ([Финансирование](FUNDING.ru.md)).",
-   "**Global Mental System, «Капуста», AION с агентами и ASRP ID** сами ничего не зарабатывают: на них держатся остальные проекты.",
+   "**Global Mental System, «Капуста», AION и ASRP ID** поддерживают другие проекты. Собственного дохода у них пока нет.",
    "Предложения инвесторам — не товары, здесь их нет."
   ]
  },
@@ -1177,13 +1215,18 @@
      "id": "own",
      "en": "Bought from us",
      "ru": "Покупка у нас",
-     "sub_en": "course or product",
-     "sub_ru": "курс или товар",
+     "sub_en": "goods and services",
+     "sub_ru": "товары и услуги",
      "items": [
       {
        "en": "school courses",
        "ru": "курсы школы",
        "part": "School courses"
+      },
+      {
+       "en": "ad placement",
+       "ru": "место для рекламы",
+       "part": "Advertising and referral links"
       },
       {
        "en": "DAAT crystal",
@@ -1254,8 +1297,8 @@
        "part": "node:reading"
       },
       {
-       "en": "advertising, referrals",
-       "ru": "реклама, рекомендации",
+       "en": "referral fees",
+       "ru": "продажа по ссылке",
        "part": "Advertising and referral links"
       },
       {
@@ -1316,5 +1359,303 @@
     "ref": "line:L21"
    }
   }
+ },
+ "income": {
+  "as_of": "2027-01-01",
+  "groups": [
+   {
+    "ru": "Обучение и инженерные заказы",
+    "en": "Tuition and engineering contracts",
+    "entries": [
+     {
+      "projects": [
+       "school",
+       "c_eng",
+       "c_ai",
+       "c_dream",
+       "c_extra",
+       "c_tarot",
+       "c_breath",
+       "c_body",
+       "c_artifacts",
+       "c_finsler",
+       "c_uap",
+       "bot"
+      ],
+      "lines": [
+       "L14",
+       "L40"
+      ],
+      "page": "SCHOOL",
+      "ru": "Arcanum12th",
+      "en": "Arcanum12th",
+      "model_ru": "Слушатель оплачивает курс, компания может заказать обучение для группы. Через бот школы участники ведут дневники снов. Платёж возникает при покупке курса. Программа по обратному проектированию UAP ещё в разработке.",
+      "model_en": "Students pay the school for courses. Companies can request group training. The UAP reverse engineering course is still in development. Diary entries in the school bot generate no income on their own."
+     },
+     {
+      "projects": [
+       "companies"
+      ],
+      "lines": [
+       "L28"
+      ],
+      "page": "CONTRACT_ENGINEERING",
+      "ru": "Инженерные заказы",
+      "en": "Contract engineering",
+      "model_ru": "Заказчик оплачивает разработку по договору. По двум проектам мы опубликовали суммы принятых работ. Эти суммы показывают стоимость выполненных этапов, затраты команды в них отдельно не выделены.",
+      "model_en": "Companies pay ASRP for contracted work. The published amounts for cloud telephony and the AI agent platform cover work accepted by the clients."
+     },
+     {
+      "projects": [
+       "eco"
+      ],
+      "lines": [],
+      "page": "PRODUCT_ECOMONITOR",
+      "ru": "EcoMonitor",
+      "en": "EcoMonitor",
+      "model_ru": "Для ведомств мы планируем внедрение и поддержку, для предприятий — доступ к рабочему месту. Отдельно можно будет заказать интеграцию приборов и отчёты в пределах лицензий на данные.",
+      "model_en": "We plan to offer deployment and support to public agencies and workstation access to businesses. Customers could also order instrument integration and reports subject to data licences."
+     },
+     {
+      "projects": [
+       "drift"
+      ],
+      "lines": [],
+      "page": "PRODUCT_DRIFT",
+      "ru": "ASRP.drift",
+      "en": "ASRP.drift",
+      "model_ru": "Исследовательская группа или спортивная организация могла бы заказать совместное исследование или программу подготовки команды.",
+      "model_en": "A research group or sports organisation could commission a joint study or a team training programme."
+     }
+    ]
+   },
+   {
+    "ru": "Товары и услуги",
+    "en": "Products and services",
+    "entries": [
+     {
+      "projects": [
+       "daat"
+      ],
+      "lines": [
+       "L15",
+       "L32"
+      ],
+      "page": "PRODUCT_DAAT_CRYSTAL",
+      "ru": "DAAT",
+      "en": "DAAT",
+      "model_ru": "Покупатель приобретает номерной кристалл. Указана цена экземпляра. По словам владельца, есть заказы, отгрузка впереди. Платный экзамен для операторов предусмотрен отдельно.",
+      "model_en": "The listed price covers one numbered crystal. The owner reports orders awaiting shipment. A paid examination for operators is a separate proposal."
+     },
+     {
+      "projects": [
+       "inspira"
+      ],
+      "lines": [
+       "L29"
+      ],
+      "page": "PRODUCT_INSPIRA_X",
+      "ru": "Inspira-X",
+      "en": "Inspira-X",
+      "model_ru": "Выпуск дыхательного тренажёра планируем финансировать через краудфандинг. Следующий этап — продажа устройства в магазине.",
+      "model_en": "We plan to crowdfund production of the breathing trainer and then sell it through the shop."
+     },
+     {
+      "projects": [
+       "shop",
+       "chocolate",
+       "diary",
+       "emitter"
+      ],
+      "lines": [
+       "L33"
+      ],
+      "page": "GOODS_AND_CROWDFUNDING",
+      "ru": "ASRP.shop и товары школы",
+      "en": "ASRP.shop and school products",
+      "model_ru": "Покупатель платит ASRP за собственные товары, от учебных наборов до шоколада. Первые продажи шоколада известны со слов владельца. Магазин в разработке. Для приложения «Та же ночь» условия платного доступа пока не определены.",
+      "model_en": "Customers pay ASRP for its own products, from study kits to chocolate. The owner reports early chocolate sales. The shop is in development. Paid access terms for the Same Night app remain open."
+     },
+     {
+      "projects": [
+       "fashion"
+      ],
+      "lines": [],
+      "page": "PRODUCT_FASHION",
+      "ru": "ASRP.fashion",
+      "en": "ASRP.fashion",
+      "model_ru": "В плане два покупателя. Частный клиент покупает одежду, а производитель может приобрести лицензию на использование ткани.",
+      "model_en": "The plan envisages two buyers. An individual buys clothing and a manufacturer could license the fabric."
+     },
+     {
+      "projects": [
+       "food"
+      ],
+      "lines": [],
+      "page": "PRODUCT_BODY_FOOD",
+      "ru": "Body Food System",
+      "en": "Body Food System",
+      "model_ru": "Клиент сможет заказать персональный план питания. Формат расчётов с ресторанами и поставщиками пока не установлен.",
+      "model_en": "Customers could order a personalised nutrition plan. Payment arrangements with restaurants and suppliers remain open."
+     }
+    ]
+   },
+   {
+    "ru": "Издания и авторские права",
+    "en": "Publishing and creators’ rights",
+    "entries": [
+     {
+      "projects": [
+       "media"
+      ],
+      "lines": [
+       "L24",
+       "L18"
+      ],
+      "page": "PRODUCT_MEDIA",
+      "ru": "ASRP.media",
+      "en": "ASRP.media",
+      "model_ru": "За размещение рекламы мы планируем брать плату с рекламодателя. Если читатель совершает покупку по партнёрской ссылке, комиссию платит магазин. Владелец сообщил об одном таком случае. Читатель может поддержать автора напрямую. Платный доступ к статье — отдельная услуга.",
+      "model_en": "The advertising model charges for placement. A shop pays a referral fee on a sale. The owner reported one such fee. Paid reading is separate from voluntary contributions, which go to the author."
+     },
+     {
+      "projects": [
+       "science"
+      ],
+      "lines": [
+       "L16"
+      ],
+      "page": "PRODUCT_JOURNAL",
+      "ru": "ASRP.science",
+      "en": "ASRP.science",
+      "model_ru": "Механизм оплаты доступа к документам статьи для читателя подготовлен. Для автора журнал рассматривает отдельный публикационный взнос.",
+      "model_en": "The journal has built a way for readers to pay for access to article documents. A separate publication fee for authors is under consideration."
+     },
+     {
+      "projects": [
+       "art"
+      ],
+      "lines": [
+       "L17",
+       "L19",
+       "L20"
+      ],
+      "page": "PRODUCT_ART",
+      "ru": "ASRP.art",
+      "en": "ASRP.art",
+      "model_ru": "Коллекционер сможет купить работу или принт. Для внешнего автора предусмотрено разделение платежа с платформой. В планах также платный сертификат с описанием реакции зрителей.",
+      "model_en": "Collectors would buy works or prints. The platform would share proceeds with external creators. Another proposal is a paid certificate documenting viewers’ responses."
+     },
+     {
+      "projects": [
+       "dance",
+       "music"
+      ],
+      "lines": [],
+      "page": "PRODUCT_DANCE",
+      "ru": "ASRP.dance и ASRP.music",
+      "en": "ASRP.dance and ASRP.music",
+      "model_ru": "Студия могла бы заплатить автору за лицензию на протокол движений и запись исполнения. Доля ASRP не определена. Для ASRP.music отдельное платное предложение пока не описано.",
+      "model_en": "A studio could pay the creator to license a movement protocol and performance recording. ASRP’s share is undecided. No separate paid offering has been specified for ASRP.music."
+     },
+     {
+      "projects": [
+       "gms",
+       "exchange",
+       "kapusta"
+      ],
+      "lines": [
+       "L39"
+      ],
+      "page": "PRODUCT_EXCHANGE",
+      "ru": "GMS, ASRP.exchange и «Капуста»",
+      "en": "GMS, ASRP.exchange and Kapusta",
+      "model_ru": "В проекте GMS компании смогут заказывать собственные программы. На бирже покупатель будет платить правообладателю за использование материала. Ставки комиссии биржи и платы за операции в «Капусте» ещё не определены.",
+      "model_en": "Companies could commission custom GMS programmes. On the exchange a buyer would pay the rights holder for use of material. Exchange fees and Kapusta transaction rates remain open."
+     }
+    ]
+   },
+   {
+    "ru": "Исследования и общая инфраструктура",
+    "en": "Research and shared infrastructure",
+    "entries": [
+     {
+      "projects": [
+       "dreams",
+       "gfs"
+      ],
+      "lines": [],
+      "page": "PRODUCT_GFS",
+      "ru": "Исследования снов и GFS",
+      "en": "Dream research and GFS",
+      "model_ru": "Если удастся подтвердить точность прогнозов, мы планируем подписку, доступ через API и договоры с организациями. Продажа прогнозов пока не открыта.",
+      "model_en": "If forecast accuracy can be demonstrated, we plan to offer subscriptions, API access and institutional contracts. Forecasts are not on sale."
+     },
+     {
+      "projects": [
+       "research",
+       "fbhfs",
+       "fieldbio"
+      ],
+      "lines": [
+       "L31"
+      ],
+      "page": "PATHS_TO_MONEY_RESEARCH",
+      "ru": "Гиперболическое поле",
+      "en": "Hyperbolic field",
+      "model_ru": "Если эффект подтвердится, лаборатории и хозяйства смогут рассмотреть покупку протоколов и лицензий. В апрельском плане для дрожжей, растений и икры названы потенциальные клиенты и источники финансирования. Условия договоров не указаны.",
+      "model_en": "Labs and farms are prospective buyers of protocols and licences if the results hold up. The April plan lists sectors and potential funding for yeast, plants and fish roe without specifying contract terms."
+     },
+     {
+      "projects": [
+       "uap"
+      ],
+      "lines": [],
+      "page": "PATHS_TO_MONEY_RESEARCH",
+      "ru": "Исследование UAP",
+      "en": "UAP study",
+      "model_ru": "В плане ASRP инженерный подрядчик может передать команде часть работ по анализу неизвестного объекта. Доход по такому договору и оплата обучения инженера учитываются отдельно.",
+      "model_en": "An engineering contractor could subcontract analysis of an unidentified object to ASRP. Payment for that work would be separate from tuition for an engineering course."
+     },
+     {
+      "projects": [
+       "biophotonic"
+      ],
+      "lines": [],
+      "page": "PRODUCT_BIOPHOTONIC",
+      "ru": "Биофотоника",
+      "en": "Biophotonics",
+      "model_ru": "Для первого опыта мы ищем грант и лабораторию. Если удастся зарегистрировать сигнал, рассмотрим прибор для исследователей. Для лицензирования потребуется патент.",
+      "model_en": "We seek a grant and a laboratory for the first experiment. Detecting a signal could lead to a research instrument. Licensing would require a patent."
+     },
+     {
+      "projects": [
+       "neuro",
+       "qtdsa",
+       "stress"
+      ],
+      "lines": [],
+      "page": "sections/RESEARCH",
+      "ru": "Нейроинтерфейс, QTDSA и метод работы со стрессом",
+      "en": "Neural interface, QTDSA and the stress management method",
+      "model_ru": "Для собственного нейроинтерфейса предложена запись состояния человека. Кто будет за неё платить, пока не определено. Для массива датчиков QTDSA и метода работы со стрессом условия отдельной продажи не описаны.",
+      "model_en": "Recording a person’s state is a proposed use of our own neural interface. The payer is undecided. Separate sales terms for the QTDSA sensor array and the stress management method have not been defined."
+     },
+     {
+      "projects": [
+       "tech",
+       "agents",
+       "aion"
+      ],
+      "lines": [],
+      "page": "sections/TECHNOLOGY_AND_AI",
+      "ru": "ASRP ID, AION и агенты",
+      "en": "ASRP ID, AION and agents",
+      "model_ru": "Общий аккаунт связывает сервисы. AION и агенты помогают команде разрабатывать продукты. Стоимость выполненного для клиента проекта не является ценой лицензии на AION.",
+      "model_en": "The shared account connects services. AION and agents help the team develop products. The amount a client pays for commissioned work does not establish a licence price for AION."
+     }
+    ]
+   }
+  ]
  }
 }

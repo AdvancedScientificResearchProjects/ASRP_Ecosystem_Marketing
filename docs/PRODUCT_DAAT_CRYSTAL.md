@@ -57,7 +57,7 @@ Today there is a sample of Inspira-X. The neurointerface, the joint set-up and t
 
 ## Who it is for
 
-Collectors, and students and graduates of the school who know the story behind it.
+Collectors, and students and graduates of the school who know the story behind it. The [April 2026 plan](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/cfd19407c129d2910963085cd9cf8442cdb53192/README.md#L144) also considered corporate programmes for executives. In that scenario the crystal would be part of a package with Inspira-X and a neural interface.
 
 ## One line since 2020
 

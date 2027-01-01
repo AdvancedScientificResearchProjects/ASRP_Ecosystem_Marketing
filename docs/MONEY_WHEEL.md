@@ -26,7 +26,7 @@
 
 <details><summary>Figure description</summary>
 
-Four kinds of deal: Bought from us (course or product): school courses (running), DAAT crystal (in development), Inspira-X (in development), shop (in development); Ordered from us (training, engineering): team training (running), engineering (running), EcoMonitor (in development), ASRP.drift (planned), certification (planned); Bought through us (platform fee): ASRP.art (built), paid articles (built), advertising, referrals (planned), ASRP.exchange (planned); Access (subscription, licence): GFS (in development), Body Food System (planned), ASRP.dance (planned). Support: patronage (running), grants (planned). A share of the income is meant for research; no such payment is made today (planned).
+Four kinds of deal: Bought from us (goods and services): school courses (running), ad placement (planned), DAAT crystal (in development), Inspira-X (in development), shop (in development); Ordered from us (training, engineering): team training (running), engineering (running), EcoMonitor (in development), ASRP.drift (planned), certification (planned); Bought through us (platform fee): ASRP.art (built), paid articles (built), referral fees (planned), ASRP.exchange (planned); Access (subscription, licence): GFS (in development), Body Food System (planned), ASRP.dance (planned). Support: patronage (running), grants (planned). A share of the income is meant for research; no such payment is made today (planned).
 
 </details>
 

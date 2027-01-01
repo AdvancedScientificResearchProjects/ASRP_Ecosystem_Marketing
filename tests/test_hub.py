@@ -265,6 +265,43 @@ class HubTest(unittest.TestCase):
         self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
 
 
+class ProjectIncomeTest(unittest.TestCase):
+    def test_every_project_and_catalogue_offer_has_one_home(self):
+        hub = build_ecosystem.Hub()
+        with open(os.path.join(ROOT, "docs/data/project_links.json"), encoding="utf-8") as f:
+            projects = json.load(f)["projects"]
+        entries = [e for g in hub.d["income"]["groups"] for e in g["entries"]]
+        self.assertCountEqual([p["id"] for p in projects],
+                              [key for e in entries for key in e["projects"]])
+        keys = {e["projects"][0] for e in entries}
+        for e in entries:
+            for line in e["lines"]:
+                self.assertIn(line, hub.line)
+            for lang in ("ru", "en"):
+                self.assertTrue(e["model_" + lang].strip())
+        for lang in ("ru", "en"):
+            overview = hub.income_by_project(lang)
+            offers = list(hub.items())
+            self.assertEqual(len(offers), sum(row.startswith("- ") for row in overview))
+            for _, item, _ in offers:
+                self.assertIn(item["income"], keys)
+                start = "- " + hub.link(item, lang, "docs/") + " · "
+                self.assertEqual(sum(row.startswith(start) for row in overview), 1, start)
+
+    def test_project_terms_follow_the_catalogue_and_payment_model(self):
+        hub = build_ecosystem.Hub()
+        hub.line["L14"]["amount"]["high"] = 12345
+        hub.line["L20"]["ru"] = "test-share"
+        text = "\n".join(hub.income_by_project("ru"))
+        self.assertIn("12 345", text.replace("\u00a0", " "))
+        self.assertIn("test-share", text)
+
+    def test_ad_placement_and_referrals_are_separate(self):
+        groups = {g["id"]: g["items"] for g in build_ecosystem.Hub().d["pictures"]["money"]["ways"]}
+        self.assertIn("ad placement", [x["en"] for x in groups["own"]])
+        self.assertIn("referral fees", [x["en"] for x in groups["through"]])
+
+
 class PicturesTest(unittest.TestCase):
     """The two pictures of connections and earning against docs/data/hub.json."""
 
