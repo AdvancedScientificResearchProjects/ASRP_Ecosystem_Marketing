@@ -363,6 +363,11 @@ class HeaderTest(unittest.TestCase):
     def setUp(self):
         self.svg = {n: read("docs/assets/banner/" + n) for n in ("hero-banner%s.%s.svg" % (m, x) for m in ("", "-mobile") for x in ("en", "ru"))}
 
+    def test_main_header_is_static(self):
+        for name, svg in self.svg.items():
+            self.assertNotRegex(svg, r"@keyframes|animation\s*[:-]|<animate(?:Motion|Transform)?\b", name)
+            ET.fromstring(svg)
+
     def test_header_is_current(self):
         self.assertEqual(build_header.main(["--check"]), 0)
 
