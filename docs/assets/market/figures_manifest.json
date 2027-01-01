@@ -2811,9 +2811,7 @@
    },
    "files": [
     "market-evidence-coverage.en.svg",
-    "market-evidence-coverage.en.png",
-    "market-evidence-coverage.ru.svg",
-    "market-evidence-coverage.ru.png"
+    "market-evidence-coverage.ru.svg"
    ]
   },
   "market-claim-checks": {
@@ -2849,9 +2847,7 @@
    },
    "files": [
     "market-claim-checks.en.svg",
-    "market-claim-checks.en.png",
-    "market-claim-checks.ru.svg",
-    "market-claim-checks.ru.png"
+    "market-claim-checks.ru.svg"
    ]
   },
   "market-cocoa-price": {
@@ -2916,9 +2912,7 @@
    },
    "files": [
     "market-cocoa-price.en.svg",
-    "market-cocoa-price.en.png",
-    "market-cocoa-price.ru.svg",
-    "market-cocoa-price.ru.png"
+    "market-cocoa-price.ru.svg"
    ]
   },
   "market-nft-volume": {
@@ -2942,9 +2936,7 @@
    },
    "files": [
     "market-nft-volume.en.svg",
-    "market-nft-volume.en.png",
-    "market-nft-volume.ru.svg",
-    "market-nft-volume.ru.png"
+    "market-nft-volume.ru.svg"
    ]
   },
   "market-estimate-spread": {
@@ -2980,9 +2972,7 @@
    },
    "files": [
     "market-estimate-spread.en.svg",
-    "market-estimate-spread.en.png",
-    "market-estimate-spread.ru.svg",
-    "market-estimate-spread.ru.png"
+    "market-estimate-spread.ru.svg"
    ]
   },
   "market-scenarios": {
@@ -3010,9 +3000,7 @@
    },
    "files": [
     "market-scenarios.en.svg",
-    "market-scenarios.en.png",
-    "market-scenarios.ru.svg",
-    "market-scenarios.ru.png"
+    "market-scenarios.ru.svg"
    ]
   },
   "market-lucid-dream-research": {
@@ -3052,9 +3040,7 @@
    },
    "files": [
     "market-lucid-dream-research.en.svg",
-    "market-lucid-dream-research.en.png",
-    "market-lucid-dream-research.ru.svg",
-    "market-lucid-dream-research.ru.png"
+    "market-lucid-dream-research.ru.svg"
    ]
   },
   "market-anchor-figures": {
@@ -3096,9 +3082,7 @@
    },
    "files": [
     "market-anchor-figures.en.svg",
-    "market-anchor-figures.en.png",
-    "market-anchor-figures.ru.svg",
-    "market-anchor-figures.ru.png"
+    "market-anchor-figures.ru.svg"
    ],
    "market_id": null
   },
@@ -3129,9 +3113,7 @@
    },
    "files": [
     "market-cultured-meat.en.svg",
-    "market-cultured-meat.en.png",
-    "market-cultured-meat.ru.svg",
-    "market-cultured-meat.ru.png"
+    "market-cultured-meat.ru.svg"
    ],
    "market_id": "cultured_meat"
   },
@@ -3156,9 +3138,7 @@
    },
    "files": [
     "market-wound-care.en.svg",
-    "market-wound-care.en.png",
-    "market-wound-care.ru.svg",
-    "market-wound-care.ru.png"
+    "market-wound-care.ru.svg"
    ],
    "market_id": "wound_care"
   },
@@ -3183,9 +3163,7 @@
    },
    "files": [
     "market-scholarly-publishing.en.svg",
-    "market-scholarly-publishing.en.png",
-    "market-scholarly-publishing.ru.svg",
-    "market-scholarly-publishing.ru.png"
+    "market-scholarly-publishing.ru.svg"
    ],
    "market_id": "scholarly_publishing"
   },
@@ -3218,9 +3196,7 @@
    },
    "files": [
     "market-defense-rd.en.svg",
-    "market-defense-rd.en.png",
-    "market-defense-rd.ru.svg",
-    "market-defense-rd.ru.png"
+    "market-defense-rd.ru.svg"
    ],
    "market_id": "defense_rd"
   },
@@ -3245,9 +3221,7 @@
    },
    "files": [
     "market-wearable-prices.en.svg",
-    "market-wearable-prices.en.png",
-    "market-wearable-prices.ru.svg",
-    "market-wearable-prices.ru.png"
+    "market-wearable-prices.ru.svg"
    ],
    "market_id": "cognitive_wearables_crystals"
   },
@@ -3285,9 +3259,7 @@
    },
    "files": [
     "market-target-companies-1.en.svg",
-    "market-target-companies-1.en.png",
-    "market-target-companies-1.ru.svg",
-    "market-target-companies-1.ru.png"
+    "market-target-companies-1.ru.svg"
    ],
    "market_id": null
   },
@@ -3321,9 +3293,7 @@
    },
    "files": [
     "market-target-companies-2.en.svg",
-    "market-target-companies-2.en.png",
-    "market-target-companies-2.ru.svg",
-    "market-target-companies-2.ru.png"
+    "market-target-companies-2.ru.svg"
    ],
    "market_id": null
   },
@@ -3361,9 +3331,7 @@
    },
    "files": [
     "market-target-companies-3.en.svg",
-    "market-target-companies-3.en.png",
-    "market-target-companies-3.ru.svg",
-    "market-target-companies-3.ru.png"
+    "market-target-companies-3.ru.svg"
    ],
    "market_id": null
   },
@@ -3769,9 +3737,7 @@
    },
    "files": [
     "market-gaps-and-verification.en.svg",
-    "market-gaps-and-verification.en.png",
-    "market-gaps-and-verification.ru.svg",
-    "market-gaps-and-verification.ru.png"
+    "market-gaps-and-verification.ru.svg"
    ],
    "market_id": null
   },
@@ -3959,9 +3925,7 @@
    },
    "files": [
     "market-opposing-views.en.svg",
-    "market-opposing-views.en.png",
-    "market-opposing-views.ru.svg",
-    "market-opposing-views.ru.png"
+    "market-opposing-views.ru.svg"
    ],
    "market_id": null
   },
@@ -3990,9 +3954,7 @@
    },
    "files": [
     "market-opposing-views-positions.en.svg",
-    "market-opposing-views-positions.en.png",
-    "market-opposing-views-positions.ru.svg",
-    "market-opposing-views-positions.ru.png"
+    "market-opposing-views-positions.ru.svg"
    ],
    "market_id": null
   },
@@ -4031,9 +3993,7 @@
    },
    "files": [
     "market-regulatory-gates.en.svg",
-    "market-regulatory-gates.en.png",
-    "market-regulatory-gates.ru.svg",
-    "market-regulatory-gates.ru.png"
+    "market-regulatory-gates.ru.svg"
    ],
    "market_id": null
   },
@@ -4054,9 +4014,7 @@
    },
    "files": [
     "market-russian-market.en.svg",
-    "market-russian-market.en.png",
-    "market-russian-market.ru.svg",
-    "market-russian-market.ru.png"
+    "market-russian-market.ru.svg"
    ],
    "market_id": null
   },
@@ -4094,9 +4052,7 @@
    },
    "files": [
     "market-company-outcomes.en.svg",
-    "market-company-outcomes.en.png",
-    "market-company-outcomes.ru.svg",
-    "market-company-outcomes.ru.png"
+    "market-company-outcomes.ru.svg"
    ],
    "market_id": null
   },
@@ -4134,9 +4090,7 @@
    },
    "files": [
     "market-funding-routes.en.svg",
-    "market-funding-routes.en.png",
-    "market-funding-routes.ru.svg",
-    "market-funding-routes.ru.png"
+    "market-funding-routes.ru.svg"
    ],
    "market_id": null
   },
@@ -4160,9 +4114,7 @@
    },
    "files": [
     "market-adjacent-demand.en.svg",
-    "market-adjacent-demand.en.png",
-    "market-adjacent-demand.ru.svg",
-    "market-adjacent-demand.ru.png"
+    "market-adjacent-demand.ru.svg"
    ],
    "market_id": null
   },
@@ -4243,9 +4195,7 @@
    },
    "files": [
     "market-platform-rules.en.svg",
-    "market-platform-rules.en.png",
-    "market-platform-rules.ru.svg",
-    "market-platform-rules.ru.png"
+    "market-platform-rules.ru.svg"
    ],
    "market_id": null
   },
@@ -4272,9 +4222,7 @@
    },
    "files": [
     "market-deals.en.svg",
-    "market-deals.en.png",
-    "market-deals.ru.svg",
-    "market-deals.ru.png"
+    "market-deals.ru.svg"
    ],
    "market_id": null
   },
@@ -4303,9 +4251,7 @@
    },
    "files": [
     "market-horizon.en.svg",
-    "market-horizon.en.png",
-    "market-horizon.ru.svg",
-    "market-horizon.ru.png"
+    "market-horizon.ru.svg"
    ],
    "market_id": null
   },
@@ -4380,9 +4326,7 @@
    },
    "files": [
     "market-time-series.en.svg",
-    "market-time-series.en.png",
-    "market-time-series.ru.svg",
-    "market-time-series.ru.png"
+    "market-time-series.ru.svg"
    ],
    "market_id": null
   },
@@ -4954,9 +4898,7 @@
    },
    "files": [
     "market-direction-balance.en.svg",
-    "market-direction-balance.en.png",
-    "market-direction-balance.ru.svg",
-    "market-direction-balance.ru.png"
+    "market-direction-balance.ru.svg"
    ],
    "market_id": null
   },
@@ -5503,9 +5445,7 @@
    },
    "files": [
     "market-segment-outcomes.en.svg",
-    "market-segment-outcomes.en.png",
-    "market-segment-outcomes.ru.svg",
-    "market-segment-outcomes.ru.png"
+    "market-segment-outcomes.ru.svg"
    ],
    "market_id": null
   },
@@ -5734,9 +5674,7 @@
    },
    "files": [
     "market-valuation-assumptions.en.svg",
-    "market-valuation-assumptions.en.png",
-    "market-valuation-assumptions.ru.svg",
-    "market-valuation-assumptions.ru.png"
+    "market-valuation-assumptions.ru.svg"
    ],
    "market_id": null
   },
@@ -5792,9 +5730,7 @@
    },
    "files": [
     "market-claim-check-results.en.svg",
-    "market-claim-check-results.en.png",
-    "market-claim-check-results.ru.svg",
-    "market-claim-check-results.ru.png"
+    "market-claim-check-results.ru.svg"
    ],
    "market_id": null
   },
@@ -6227,9 +6163,7 @@
    },
    "files": [
     "market-outcome-coverage.en.svg",
-    "market-outcome-coverage.en.png",
-    "market-outcome-coverage.ru.svg",
-    "market-outcome-coverage.ru.png"
+    "market-outcome-coverage.ru.svg"
    ],
    "market_id": null
   }

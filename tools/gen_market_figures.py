@@ -4740,7 +4740,7 @@ def main():
             if entry["register_ids"] != list(ctx.ids):
                 raise SystemExit("EN and RU read different ids for %s" % stem)
             entry["source_caption"][lang] = cap[lang]
-        entry["files"] = ["%s.%s.%s" % (stem, lg, ext) for lg in LANGS for ext in ("svg", "png")]
+        entry["files"] = ["%s.%s.%s" % (stem, lg, ext) for lg in LANGS for ext in ("svg",)]
         if stem in NEW_MARKET or stem.startswith("market-target-companies"):
             entry["market_id"] = NEW_MARKET.get(stem)
         man["figures"][stem] = entry

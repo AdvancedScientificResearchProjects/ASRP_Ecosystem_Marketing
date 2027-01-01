@@ -380,8 +380,6 @@ def main(argv):
             if "--check" not in argv:
                 with open(p, "w", encoding="utf-8", newline="\n") as f:
                     f.write(text)
-        if png and "--check" in argv and not os.path.exists(p[:-4] + ".png"):
-            bad.append(path[:-4] + ".png (missing)")
         if png and not {"--check", "--no-png"} & set(argv) and (old != text or not os.path.exists(p[:-4] + ".png")):
             if not rsvg:
                 sys.exit("ecosystem_pictures: rsvg-convert not found (use --no-png)")

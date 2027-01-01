@@ -107,7 +107,7 @@ def draw(texts):
     A.OUT, A.subprocess = keep
     new = {p.name: p.read_text(encoding="utf-8") for p in TMP.glob("*.svg")}
     used = {n: s for n, s in new.items() if not n.startswith("stage-") or n in "".join(texts)}
-    changed = [n for n, s in used.items() if not (FINAL / n).exists() or (FINAL / n).read_text(encoding="utf-8") != s or not (FINAL / n).with_suffix(".png").exists()]
+    changed = [n for n, s in used.items() if not (FINAL / n).exists() or (FINAL / n).read_text(encoding="utf-8") != s]
     doors_ = {f"{a}-{k}" for a in ("mini", "here", "open") for k in ORDER}
     old = [p for p in FINAL.glob("*") if p.name.startswith(OWN) and p.with_suffix(".svg").name not in used and p.name.split(".")[0].removesuffix("-mobile") not in doors_]
     return used, changed, old

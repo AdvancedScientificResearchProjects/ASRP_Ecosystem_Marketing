@@ -178,7 +178,7 @@ def main():
                     errs.append("A6 figure %s uses unknown id %s" % (stem, i))
             for lang in ("en", "ru"):
                 base = os.path.join(md.ROOT, "docs", "assets", "market", "%s.%s" % (stem, lang))
-                for ext in (".svg", ".png"):
+                for ext in (".svg",):
                     if not os.path.exists(base + ext):
                         errs.append("A6 missing %s.%s%s" % (stem, lang, ext))
                 if os.path.exists(base + ".svg") and not any(d in open(base + ".svg", encoding="utf-8").read() for d in ("2026-12-07", "2026-12-08")) \

@@ -51,7 +51,6 @@ class MarketTest(unittest.TestCase):
         for n in svgs:
             twin = n.replace(".en.svg", ".ru.svg") if n.endswith(".en.svg") else n.replace(".ru.svg", ".en.svg")
             self.assertIn(twin, names, "missing language twin for " + n)
-            self.assertIn(n[:-4] + ".png", names, "missing PNG twin for " + n)
             svg = read("docs/assets/market/" + n)
             for need in ("<title", "<desc", "viewBox", 'role="img"'):
                 self.assertIn(need, svg, n + " lacks " + need)
