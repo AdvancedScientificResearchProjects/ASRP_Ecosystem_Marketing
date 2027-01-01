@@ -1400,10 +1400,10 @@
 
 | Было | Стало |
 |---|---|
-| 💡 **Как внести вклад:** Чтобы предложить улучшения, создать курс или стать партнёром — напишите через asrp.tech/​contacts (ссылка недоступна, проверено 2026-12-24) или через Telegram-бот. | Чтобы предложить улучшения, создать курс или стать партнёром — напишите на info@asrp.tech или в Telegram-бот. Прежняя страница `asrp.tech/​contacts` недоступна по состоянию на 1 января 2027 года.<br>*[PARTNERSHIPS AND TERMS](../PARTNERSHIPS_AND_TERMS.ru.md)* |
+| 💡 **Как внести вклад:** Чтобы предложить улучшения, создать курс или стать партнёром — напишите через asrp.tech/​contacts (ссылка недоступна, проверено 2026-12-24) или через Telegram-бот. | Чтобы предложить улучшения, создать курс или стать партнёром — напишите на info@asrp.tech или в Telegram-бот. Прежняя страница `https://asrp.tech/​contacts` недоступна по состоянию на 1 января 2027 года.<br>*[PARTNERSHIPS AND TERMS](../PARTNERSHIPS_AND_TERMS.ru.md)* |
 
 **Английские страницы**
 
 | Было | Стало |
 |---|---|
-| 💡 **Contributing:** To suggest improvements, propose a course, or become a partner — contact us via asrp.tech/​contacts (link unavailable, checked 2026-12-24) or the Telegram bot. | To suggest improvements, propose a course, or become a partner — write to info@asrp.tech or use the Telegram bot. The former page at `asrp.tech/​contacts` was unavailable on 1 January 2027.<br>*[PARTNERSHIPS AND TERMS](../PARTNERSHIPS_AND_TERMS.ru.md)* |
+| 💡 **Contributing:** To suggest improvements, propose a course, or become a partner — contact us via asrp.tech/​contacts (link unavailable, checked 2026-12-24) or the Telegram bot. | To suggest improvements, propose a course, or become a partner — write to info@asrp.tech or use the Telegram bot. The former page at `https://asrp.tech/​contacts` was unavailable on 1 January 2027.<br>*[PARTNERSHIPS AND TERMS](../PARTNERSHIPS_AND_TERMS.ru.md)* |

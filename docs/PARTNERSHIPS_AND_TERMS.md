@@ -70,7 +70,7 @@ Every page exists in two language versions: `*.md` (English) and `*.ru.md` (Russ
 Proprietary, all rights reserved: see [LICENSE](../LICENSE), which lists the exceptions. It covers the text, figures, data and tools of this repository; publication grants no licence.
 
 > 💡 **Contributing:**
-> To suggest improvements, propose a course, or become a partner — write to [info@asrp.tech](mailto:info@asrp.tech) or use the Telegram bot. The former page at `asrp.tech/contacts` was unavailable on 1 January 2027.
+> To suggest improvements, propose a course, or become a partner — write to [info@asrp.tech](mailto:info@asrp.tech) or use the Telegram bot. The former page at `https://asrp.tech/contacts` was unavailable on 1 January 2027.
 
 ## Evidence status
 
