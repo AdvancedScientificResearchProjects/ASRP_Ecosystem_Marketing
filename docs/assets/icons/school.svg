@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img">
+<title>school</title>
+<desc>Navigation icon: school.</desc>
+<rect x="2" y="2" width="60" height="60" rx="12" fill="#0f1a2e" stroke="#38bdf8" stroke-width="3"/>
+<g fill='none' stroke='#38bdf8' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'><path d='M32 17l21 9-21 9-21-9z'/><path d='M20 31v10c0 3 6 6 12 6s12-3 12-6V31M53 26v12'/></g>
+</svg>

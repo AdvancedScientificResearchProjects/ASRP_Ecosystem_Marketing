@@ -1,12 +1,16 @@
 **English | [Русский](README.ru.md)** <!-- nav:start -->
 
-[← ASRP Ecosystem](../../../README.md) · [Documentation index](../../README.md) · [Market analysis hub](../../MARKET_ANALYSIS.md) · **Data registers**
+[ASRP ecosystem](../../../README.md) → [For partners and patrons](../../sections/PARTNERS_AND_PATRONS.md) → [Market analysis hub](../../MARKET_ANALYSIS.md) → **Data registers**
 
 <div align="center">
 
 # ASRP Ecosystem — Market Analysis: Data Registers
 
 </div>
+
+<picture><source media="(max-width: 600px)" srcset="../../assets/sections/header-market-data-readme-mobile.en.svg"><img src="../../assets/sections/header-market-data-readme.en.svg" width="100%" alt="Each entry in the register includes the value, unit, period, source and verification status."></picture>
+
+*Each entry in the register includes the value, unit, period, source and verification status.*
 
 This page describes each register file: what one row is, how many rows it holds, its key columns, which script writes it and how to rebuild everything. It is for anyone who wants to read or rebuild the data.
 
@@ -80,5 +84,9 @@ This page is generated too, by `python3 tools/build_market_pages.py`.
 **Related:** [Market analysis hub](../../MARKET_ANALYSIS.md) · [Folder map](../README.md) · [Sixteen findings](../FINDINGS.md) · [Beyond market size](../BEYOND_MARKET_SIZE.md) · [Methodology](../MARKET_METHODOLOGY.md) · [Direction debates](../DIRECTION_DEBATES.md) · [Product segments](../PRODUCT_SEGMENTS.md) · [Valuation reconciliation](../VALUATION_RECONCILIATION.md) · [Data registers](README.md)
 
 [↑ Back to top](#)
+
+**Last updated:** 2026-12-30 · [EN](README.md) · [RU](README.ru.md)
+
+**Support:** if this work is valuable to you — [asrp.tech/en/patrons](https://asrp.tech/en/patrons)
 
 <!-- nav-footer:end -->

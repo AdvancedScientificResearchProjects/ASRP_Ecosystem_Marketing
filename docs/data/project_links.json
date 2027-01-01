@@ -1,0 +1,1743 @@
+{
+ "schema": "asrp.map_full.v1",
+ "as_of": "2026-12-30",
+ "about": "Projects and links shown on docs/HOW_PROJECTS_CONNECT. Link stage: on = exists today, plan = being built or planned.",
+ "title": {
+  "en": "How ASRP projects are connected",
+  "ru": "Как связаны проекты ASRP"
+ },
+ "regions": [
+  {
+   "id": "research",
+   "en": "Research",
+   "ru": "Исследования"
+  },
+  {
+   "id": "school",
+   "en": "School",
+   "ru": "Школа"
+  },
+  {
+   "id": "devices",
+   "en": "Devices, teams and nature",
+   "ru": "Приборы, команды и природа"
+  },
+  {
+   "id": "rights",
+   "en": "Rights and forecasts",
+   "ru": "Права и прогнозы"
+  },
+  {
+   "id": "art",
+   "en": "Art and movement",
+   "ru": "Искусство и движение"
+  },
+  {
+   "id": "goods",
+   "en": "Goods and nutrition",
+   "ru": "Товары и питание"
+  },
+  {
+   "id": "media",
+   "en": "Media",
+   "ru": "Медиа"
+  },
+  {
+   "id": "base",
+   "en": "Shared base",
+   "ru": "Общая основа"
+  }
+ ],
+ "projects": [
+  {
+   "id": "research",
+   "region": "research",
+   "en": "ASRP research",
+   "ru": "Исследования ASRP",
+   "icon": [
+    "researches"
+   ],
+   "stage": "on"
+  },
+  {
+   "id": "dreams",
+   "region": "research",
+   "en": "dream studies",
+   "ru": "исследования снов",
+   "icon": [],
+   "stage": "on"
+  },
+  {
+   "id": "stress",
+   "region": "research",
+   "en": "stress method",
+   "ru": "метод работы со стрессом",
+   "icon": [],
+   "stage": "on"
+  },
+  {
+   "id": "uap",
+   "region": "research",
+   "en": "UAP study",
+   "ru": "исследование UAP",
+   "icon": [
+    "uap"
+   ],
+   "stage": "on"
+  },
+  {
+   "id": "fbhfs",
+   "region": "research",
+   "en": "FBHFS",
+   "ru": "FBHFS",
+   "icon": [
+    "fbhfs"
+   ],
+   "stage": "plan"
+  },
+  {
+   "id": "emitter",
+   "region": "research",
+   "en": "field emitter",
+   "ru": "излучатель поля",
+   "icon": [],
+   "stage": "dev"
+  },
+  {
+   "id": "fieldbio",
+   "region": "research",
+   "en": "plasma, yeast, plants",
+   "ru": "плазма, дрожжи, растения",
+   "icon": [
+    "plasma",
+    "yeast",
+    "plants"
+   ],
+   "stage": "on"
+  },
+  {
+   "id": "qtdsa",
+   "region": "research",
+   "en": "QTDSA",
+   "ru": "QTDSA",
+   "icon": [],
+   "stage": "plan"
+  },
+  {
+   "id": "science",
+   "region": "research",
+   "en": "ASRP.science",
+   "ru": "ASRP.science",
+   "icon": [
+    "science"
+   ],
+   "stage": "on"
+  },
+  {
+   "id": "school",
+   "region": "school",
+   "en": "Arcanum12th",
+   "ru": "Arcanum12th",
+   "icon": [
+    "education"
+   ],
+   "stage": "on"
+  },
+  {
+   "id": "bot",
+   "region": "school",
+   "en": "bot with a dream diary",
+   "ru": "бот с дневником снов",
+   "icon": [],
+   "stage": "on"
+  },
+  {
+   "id": "c_dream",
+   "region": "school",
+   "en": "Lucid Dreams",
+   "ru": "Осознанные сновидения",
+   "icon": [],
+   "stage": "on"
+  },
+  {
+   "id": "c_extra",
+   "region": "school",
+   "en": "Extrasensory Perception",
+   "ru": "Экстрасенсорика",
+   "icon": [],
+   "stage": "on"
+  },
+  {
+   "id": "c_tarot",
+   "region": "school",
+   "en": "Tarot",
+   "ru": "Таро",
+   "icon": [],
+   "stage": "on"
+  },
+  {
+   "id": "c_breath",
+   "region": "school",
+   "en": "Breathing Practices",
+   "ru": "Дыхательные практики",
+   "icon": [],
+   "stage": "on"
+  },
+  {
+   "id": "c_body",
+   "region": "school",
+   "en": "Bodybuilding",
+   "ru": "Бодибилдинг",
+   "icon": [],
+   "stage": "on"
+  },
+  {
+   "id": "c_artifacts",
+   "region": "school",
+   "en": "Artifacts",
+   "ru": "Артефакты",
+   "icon": [],
+   "stage": "on"
+  },
+  {
+   "id": "c_eng",
+   "region": "school",
+   "en": "engineering courses (6)",
+   "ru": "инженерные курсы (6)",
+   "icon": [],
+   "stage": "on"
+  },
+  {
+   "id": "c_ai",
+   "region": "school",
+   "en": "AI Agents",
+   "ru": "ИИ-агенты",
+   "icon": [],
+   "stage": "on"
+  },
+  {
+   "id": "c_finsler",
+   "region": "school",
+   "en": "Finsler Geometry",
+   "ru": "Геометрия Финслера",
+   "icon": [],
+   "stage": "on"
+  },
+  {
+   "id": "c_uap",
+   "region": "school",
+   "en": "UAP Engineering",
+   "ru": "Инжиниринг UAP",
+   "icon": [],
+   "stage": "dev"
+  },
+  {
+   "id": "inspira",
+   "region": "devices",
+   "en": "Inspira-X",
+   "ru": "Inspira-X",
+   "icon": [
+    "inspira"
+   ],
+   "stage": "dev"
+  },
+  {
+   "id": "neuro",
+   "region": "devices",
+   "en": "neurointerface",
+   "ru": "нейроинтерфейс",
+   "icon": [],
+   "stage": "plan"
+  },
+  {
+   "id": "biophotonic",
+   "region": "devices",
+   "en": "biophotonic system",
+   "ru": "биофотонная система",
+   "icon": [
+    "biophotonic"
+   ],
+   "stage": "plan"
+  },
+  {
+   "id": "drift",
+   "region": "devices",
+   "en": "ASRP.drift",
+   "ru": "ASRP.drift",
+   "icon": [
+    "drift"
+   ],
+   "stage": "plan"
+  },
+  {
+   "id": "eco",
+   "region": "devices",
+   "en": "EcoMonitor",
+   "ru": "EcoMonitor",
+   "icon": [
+    "eco"
+   ],
+   "stage": "dev"
+  },
+  {
+   "id": "gms",
+   "region": "rights",
+   "en": "GMS",
+   "ru": "GMS",
+   "icon": [
+    "gms"
+   ],
+   "stage": "plan"
+  },
+  {
+   "id": "gfs",
+   "region": "rights",
+   "en": "GFS",
+   "ru": "GFS",
+   "icon": [
+    "gfs"
+   ],
+   "stage": "dev"
+  },
+  {
+   "id": "exchange",
+   "region": "rights",
+   "en": "ASRP.exchange",
+   "ru": "ASRP.exchange",
+   "icon": [
+    "exchange"
+   ],
+   "stage": "plan"
+  },
+  {
+   "id": "kapusta",
+   "region": "rights",
+   "en": "Kapusta",
+   "ru": "Kapusta",
+   "icon": [
+    "kapusta"
+   ],
+   "stage": "built"
+  },
+  {
+   "id": "art",
+   "region": "art",
+   "en": "ASRP.art",
+   "ru": "ASRP.art",
+   "icon": [
+    "art"
+   ],
+   "stage": "built"
+  },
+  {
+   "id": "dance",
+   "region": "art",
+   "en": "ASRP.dance",
+   "ru": "ASRP.dance",
+   "icon": [
+    "dance"
+   ],
+   "stage": "plan"
+  },
+  {
+   "id": "music",
+   "region": "art",
+   "en": "ASRP.music",
+   "ru": "ASRP.music",
+   "icon": [],
+   "stage": "plan"
+  },
+  {
+   "id": "fashion",
+   "region": "art",
+   "en": "ASRP.fashion",
+   "ru": "ASRP.fashion",
+   "icon": [
+    "fashion"
+   ],
+   "stage": "plan"
+  },
+  {
+   "id": "shop",
+   "region": "goods",
+   "en": "shop",
+   "ru": "магазин",
+   "icon": [],
+   "stage": "dev"
+  },
+  {
+   "id": "daat",
+   "region": "goods",
+   "en": "DAAT crystal",
+   "ru": "кристалл DAAT",
+   "icon": [
+    "daat"
+   ],
+   "stage": "dev"
+  },
+  {
+   "id": "chocolate",
+   "region": "goods",
+   "en": "“Channel 19” chocolate",
+   "ru": "шоколад «Канал 19»",
+   "icon": [],
+   "stage": "dev"
+  },
+  {
+   "id": "diary",
+   "region": "goods",
+   "en": "“Thirty Mornings” diary",
+   "ru": "дневник «Тридцать утр»",
+   "icon": [],
+   "stage": "dev"
+  },
+  {
+   "id": "food",
+   "region": "goods",
+   "en": "Body Food System",
+   "ru": "Body Food System",
+   "icon": [
+    "bfs"
+   ],
+   "stage": "plan"
+  },
+  {
+   "id": "media",
+   "region": "media",
+   "en": "ASRP.media",
+   "ru": "ASRP.media",
+   "icon": [
+    "media"
+   ],
+   "stage": "on"
+  },
+  {
+   "id": "tech",
+   "region": "base",
+   "en": "asrp.tech",
+   "ru": "asrp.tech",
+   "icon": [
+    "asrp"
+   ],
+   "stage": "on"
+  },
+  {
+   "id": "aion",
+   "region": "base",
+   "en": "AION",
+   "ru": "AION",
+   "icon": [
+    "asrp"
+   ],
+   "stage": "dev"
+  },
+  {
+   "id": "agents",
+   "region": "base",
+   "en": "agents hierarchy",
+   "ru": "иерархия агентов",
+   "icon": [],
+   "stage": "on"
+  },
+  {
+   "id": "companies",
+   "region": "base",
+   "en": "work for companies",
+   "ru": "работа для компаний",
+   "icon": [
+    "services"
+   ],
+   "stage": "on"
+  }
+ ],
+ "links": [
+  {
+   "id": "N08",
+   "from": "research",
+   "to": "science",
+   "stage": "on",
+   "main": true,
+   "short": {
+    "en": "studies are published",
+    "ru": "публикация"
+   },
+   "en": "ASRP publishes its studies in its own journal, ASRP.science.",
+   "ru": "ASRP публикует свои исследования в собственном журнале ASRP.science.",
+   "n": 1
+  },
+  {
+   "id": "L05",
+   "from": "dreams",
+   "to": "c_dream",
+   "stage": "on",
+   "main": true,
+   "short": {
+    "en": "became a course",
+    "ru": "стало курсом"
+   },
+   "en": "The published 2023 method is taught in the Lucid Dreams course.",
+   "ru": "Опубликованный метод 2023 года преподают на курсе «Осознанные сновидения».",
+   "n": 2
+  },
+  {
+   "id": "N06",
+   "from": "dreams",
+   "to": "biophotonic",
+   "stage": "plan",
+   "main": false,
+   "short": {
+    "en": "the idea of living light",
+    "ru": "идея живого света"
+   },
+   "en": "The 2024 dream paper discusses the faint light of living cells; the biophotonic system is designed to read such light.",
+   "ru": "Статья о снах 2024 года обсуждает слабый свет живых клеток; биофотонная система задумана, чтобы читать такой свет.",
+   "n": 3
+  },
+  {
+   "id": "L31",
+   "from": "dreams",
+   "to": "drift",
+   "stage": "plan",
+   "main": true,
+   "short": {
+    "en": "group synchrony",
+    "ru": "синхронность группы"
+   },
+   "en": "We set the content of the dream diaries of the 2024 study beside the question of ASRP.drift about how a team works together; the theme they share is synchrony in a group.",
+   "ru": "Содержание дневников снов из исследования 2024 года мы сопоставляем с вопросом ASRP.drift о совместной работе команды; общая тема двух работ — согласованность в группе.",
+   "n": 4
+  },
+  {
+   "id": "N03",
+   "from": "dreams",
+   "to": "gfs",
+   "stage": "plan",
+   "main": false,
+   "short": {
+    "en": "ground for forecasts",
+    "ru": "основа прогнозов"
+   },
+   "en": "The dream studies are the ground for GFS: dreams are to be compared with later events.",
+   "ru": "Исследования снов — основа GFS: сны должны сверяться с последующими событиями.",
+   "n": 5
+  },
+  {
+   "id": "L58",
+   "from": "dreams",
+   "to": "art",
+   "stage": "plan",
+   "main": true,
+   "short": {
+    "en": "art begins with sleep",
+    "ru": "начинается со сна"
+   },
+   "en": "The method of ASRP.art begins with a record of the artist’s sleep.",
+   "ru": "Метод ASRP.art начинается с записи сна художника.",
+   "n": 6
+  },
+  {
+   "id": "L52",
+   "from": "dreams",
+   "to": "dance",
+   "stage": "plan",
+   "main": false,
+   "short": {
+    "en": "hand exercises",
+    "ru": "упражнения для рук"
+   },
+   "en": "The lucid dreaming programme had exercises for the fingers of both hands; in ASRP.dance we want to find out how such a movement is linked to brain activity.",
+   "ru": "В программе осознанных сновидений были упражнения для пальцев обеих рук; в ASRP.dance мы хотим выяснить, как такое движение связано с активностью мозга.",
+   "n": 7
+  },
+  {
+   "id": "L77",
+   "from": "dreams",
+   "to": "media",
+   "stage": "on",
+   "main": false,
+   "short": {
+    "en": "articles about dreams",
+    "ru": "статьи о снах"
+   },
+   "en": "Twenty media pieces of 2023 explain the subject of dreams to readers.",
+   "ru": "Двадцать материалов 2023 года объясняют читателям тему снов.",
+   "n": 8
+  },
+  {
+   "id": "L33",
+   "from": "stress",
+   "to": "c_dream",
+   "stage": "plan",
+   "main": false,
+   "short": {
+    "en": "preparation for dreams",
+    "ru": "подготовка к снам"
+   },
+   "en": "The stress method is meant as preparation for lucid dreaming and its course.",
+   "ru": "Метод работы со стрессом задуман как подготовка к осознанным снам и к курсу.",
+   "n": 9
+  },
+  {
+   "id": "L32",
+   "from": "stress",
+   "to": "drift",
+   "stage": "plan",
+   "main": false,
+   "short": {
+    "en": "a team’s first step",
+    "ru": "первый шаг команды"
+   },
+   "en": "The stress method is the first level of ASRP.drift: a team learns to calm down before the work.",
+   "ru": "Метод работы со стрессом — первый уровень ASRP.drift: команда учится успокаиваться перед работой.",
+   "n": 10
+  },
+  {
+   "id": "N05",
+   "from": "stress",
+   "to": "gms",
+   "stage": "on",
+   "main": false,
+   "short": {
+    "en": "cited in the GMS paper",
+    "ru": "ссылка в статье"
+   },
+   "en": "The published GMS paper cites the stress method.",
+   "ru": "Опубликованная статья о GMS ссылается на метод работы со стрессом.",
+   "n": 11
+  },
+  {
+   "id": "N04",
+   "from": "stress",
+   "to": "gfs",
+   "stage": "plan",
+   "main": false,
+   "short": {
+    "en": "a calm participant",
+    "ru": "спокойный участник"
+   },
+   "en": "The stress method is meant to prepare a person for taking part in GFS.",
+   "ru": "Метод работы со стрессом задуман как подготовка человека к участию в GFS.",
+   "n": 12
+  },
+  {
+   "id": "L71",
+   "from": "uap",
+   "to": "c_uap",
+   "stage": "plan",
+   "main": true,
+   "short": {
+    "en": "becomes a course",
+    "ru": "станет курсом"
+   },
+   "en": "The open UAP study is the material of a course for engineers; the course is not on sale yet.",
+   "ru": "Открытое исследование UAP — материал курса для инженеров; курс пока не продаётся.",
+   "n": 13
+  },
+  {
+   "id": "L59",
+   "from": "fbhfs",
+   "to": "emitter",
+   "stage": "plan",
+   "main": false,
+   "short": {
+    "en": "principle and model",
+    "ru": "принцип и макет"
+   },
+   "en": "The FBHFS application describes the principle, and the bench emitter is its model; the field has not been measured.",
+   "ru": "Заявка FBHFS описывает принцип, а лабораторный излучатель — его макет; поле ещё не измерено.",
+   "n": 14
+  },
+  {
+   "id": "L60",
+   "from": "emitter",
+   "to": "fieldbio",
+   "stage": "on",
+   "main": true,
+   "short": {
+    "en": "used in three pilots",
+    "ru": "три пилота"
+   },
+   "en": "One emitter was used in the pilots with plasma, yeast and plants; no effect has been established.",
+   "ru": "Один излучатель использовали в пилотах с плазмой, дрожжами и растениями; действие не установлено.",
+   "n": 15
+  },
+  {
+   "id": "N26",
+   "from": "emitter",
+   "to": "shop",
+   "stage": "plan",
+   "main": false,
+   "short": {
+    "en": "audio programmes",
+    "ru": "аудиопрограммы"
+   },
+   "en": "Audio programmes of the emitter are to be sold in the shop; no effect is claimed.",
+   "ru": "Аудиопрограммы излучателя будут продаваться в магазине; действие не заявляется.",
+   "n": 16
+  },
+  {
+   "id": "L61",
+   "from": "emitter",
+   "to": "daat",
+   "stage": "plan",
+   "main": false,
+   "short": {
+    "en": "the crystal study",
+    "ru": "опыт для кристалла"
+   },
+   "en": "The crystal study plans to use the same emitter.",
+   "ru": "Исследование кристалла планирует использовать тот же излучатель.",
+   "n": 17
+  },
+  {
+   "id": "L09",
+   "from": "emitter",
+   "to": "chocolate",
+   "stage": "plan",
+   "main": false,
+   "short": {
+    "en": "name of the bar",
+    "ru": "имя плитки"
+   },
+   "en": "The chocolate is named after channel 19 of the emitter; it is a name only, no effect is claimed.",
+   "ru": "Шоколад назван по каналу 19 излучателя; это только имя, действие не заявляется.",
+   "n": 18
+  },
+  {
+   "id": "L64",
+   "from": "fieldbio",
+   "to": "science",
+   "stage": "on",
+   "main": false,
+   "short": {
+    "en": "article 003",
+    "ru": "статья 003"
+   },
+   "en": "The field pilots are published as article 003, which calls its result preliminary.",
+   "ru": "Пилоты с полем опубликованы как статья 003, которая сама называет результат предварительным.",
+   "n": 19
+  },
+  {
+   "id": "L47",
+   "from": "school",
+   "to": "gms",
+   "stage": "plan",
+   "main": false,
+   "short": {
+    "en": "trained people",
+    "ru": "обученные люди"
+   },
+   "en": "The school is to bring trained and accredited people into GMS.",
+   "ru": "Школа должна приводить в GMS обученных и аккредитованных людей.",
+   "n": 20
+  },
+  {
+   "id": "L57",
+   "from": "school",
+   "to": "art",
+   "stage": "plan",
+   "main": false,
+   "short": {
+    "en": "experts for the works",
+    "ru": "эксперты работ"
+   },
+   "en": "A graduate may train to become an expert on ASRP.art; training alone does not give the status.",
+   "ru": "Выпускник может готовиться в эксперты ASRP.art; одно обучение статуса не даёт.",
+   "n": 21
+  },
+  {
+   "id": "L80",
+   "from": "school",
+   "to": "tech",
+   "stage": "on",
+   "main": true,
+   "short": {
+    "en": "account and payment",
+    "ru": "аккаунт и оплата"
+   },
+   "en": "The school uses the common ASRP account and payment.",
+   "ru": "Школа работает с общим аккаунтом и оплатой ASRP.",
+   "n": 22
+  },
+  {
+   "id": "N17",
+   "from": "school",
+   "to": "companies",
+   "stage": "on",
+   "main": false,
+   "short": {
+    "en": "training for teams",
+    "ru": "обучение команд"
+   },
+   "en": "Companies can order a course for a team of three or more people.",
+   "ru": "Компании могут заказать курс для команды от трёх человек.",
+   "n": 23
+  },
+  {
+   "id": "N10",
+   "from": "bot",
+   "to": "school",
+   "stage": "on",
+   "main": false,
+   "short": {
+    "en": "leads to a course",
+    "ru": "ведёт на курс"
+   },
+   "en": "The bot leads a person to a course of the school.",
+   "ru": "Бот ведёт человека на курс школы.",
+   "n": 24
+  },
+  {
+   "id": "L40",
+   "from": "bot",
+   "to": "gms",
+   "stage": "plan",
+   "main": true,
+   "short": {
+    "en": "dreams under a name",
+    "ru": "сны с автором"
+   },
+   "en": "Dreams from the bot are to be stored in GMS under the name of their author.",
+   "ru": "Сны из бота должны храниться в GMS под именем автора.",
+   "n": 25
+  },
+  {
+   "id": "L39",
+   "from": "bot",
+   "to": "kapusta",
+   "stage": "on",
+   "main": false,
+   "short": {
+    "en": "Kapusta for a dream",
+    "ru": "«Капуста» за сон"
+   },
+   "en": "The bot gives Kapusta for a recorded dream; it is an internal balance, not a coin.",
+   "ru": "Бот начисляет «Капусту» за записанный сон; это внутренний баланс, а не монета.",
+   "n": 26
+  },
+  {
+   "id": "L37",
+   "from": "c_dream",
+   "to": "bot",
+   "stage": "on",
+   "main": true,
+   "short": {
+    "en": "keeps the diary",
+    "ru": "бот ведёт дневник"
+   },
+   "en": "The course asks for a dream diary, and the school bot keeps one.",
+   "ru": "Курс просит вести дневник снов, и бот школы его ведёт.",
+   "n": 27
+  },
+  {
+   "id": "L55",
+   "from": "c_dream",
+   "to": "fashion",
+   "stage": "plan",
+   "main": false,
+   "short": {
+    "en": "clothing for sleep",
+    "ru": "одежда для сна"
+   },
+   "en": "ASRP.fashion plans a line for sleep, with students of the course as its first wearers.",
+   "ru": "ASRP.fashion планирует линию для сна, и первыми её будут носить студенты курса.",
+   "n": 28
+  },
+  {
+   "id": "L73",
+   "from": "c_extra",
+   "to": "uap",
+   "stage": "plan",
+   "main": false,
+   "short": {
+    "en": "perception protocol",
+    "ru": "протокол восприятия"
+   },
+   "en": "The course and the study share the subject of perception; the study does not confirm the course.",
+   "ru": "У курса и исследования общая тема — восприятие; исследование курс не подтверждает.",
+   "n": 29
+  },
+  {
+   "id": "N01",
+   "from": "c_extra",
+   "to": "c_uap",
+   "stage": "plan",
+   "main": false,
+   "short": {
+    "en": "comes before UAP",
+    "ru": "ступень перед UAP"
+   },
+   "en": "Extrasensory Perception is meant to come before the UAP course.",
+   "ru": "«Экстрасенсорика» должна идти перед курсом по UAP.",
+   "n": 30
+  },
+  {
+   "id": "N21",
+   "from": "c_extra",
+   "to": "daat",
+   "stage": "plan",
+   "main": false,
+   "short": {
+    "en": "who checks crystals",
+    "ru": "проверка кристаллов"
+   },
+   "en": "Module 8 of Extrasensory Perception may prepare the operator who checks crystals; the choice of course is open.",
+   "ru": "Модуль 8 «Экстрасенсорики» может готовить оператора, который проверяет кристаллы; выбор курса ещё не сделан.",
+   "n": 31
+  },
+  {
+   "id": "N07",
+   "from": "c_tarot",
+   "to": "emitter",
+   "stage": "on",
+   "main": false,
+   "short": {
+    "en": "channel numbers",
+    "ru": "номера каналов"
+   },
+   "en": "The channel numbers of the emitter are taken from the Tarot arcana; a number is a name, not a frequency.",
+   "ru": "Номера каналов излучателя взяты из арканов Таро; номер — это имя, а не частота.",
+   "n": 32
+  },
+  {
+   "id": "L46",
+   "from": "c_tarot",
+   "to": "exchange",
+   "stage": "plan",
+   "main": false,
+   "short": {
+    "en": "Tarot readings",
+    "ru": "расклады на бирже"
+   },
+   "en": "Tarot readings are planned as one category of the exchange.",
+   "ru": "Расклады Таро задуманы как одна из категорий биржи.",
+   "n": 33
+  },
+  {
+   "id": "N24",
+   "from": "c_tarot",
+   "to": "shop",
+   "stage": "plan",
+   "main": false,
+   "short": {
+    "en": "study cards",
+    "ru": "учебные карты"
+   },
+   "en": "Study cards for the Tarot course are planned for June 2027.",
+   "ru": "Учебные карты к курсу Таро намечены на июнь 2027 года.",
+   "n": 34
+  },
+  {
+   "id": "L68",
+   "from": "c_artifacts",
+   "to": "daat",
+   "stage": "plan",
+   "main": true,
+   "short": {
+    "en": "who checks crystals",
+    "ru": "проверка кристаллов"
+   },
+   "en": "The Artifacts course may prepare the operator who checks crystals; the choice of course is open.",
+   "ru": "Курс «Артефакты» может готовить оператора, который проверяет кристаллы; выбор курса ещё не сделан.",
+   "n": 35
+  },
+  {
+   "id": "L74",
+   "from": "c_eng",
+   "to": "c_uap",
+   "stage": "plan",
+   "main": false,
+   "short": {
+    "en": "the ladder leads here",
+    "ru": "ступени к курсу"
+   },
+   "en": "The engineering ladder is meant to end with the UAP course.",
+   "ru": "Инженерная лестница должна завершаться курсом по UAP.",
+   "n": 36
+  },
+  {
+   "id": "L18",
+   "from": "c_eng",
+   "to": "inspira",
+   "stage": "plan",
+   "main": false,
+   "short": {
+    "en": "built by graduates",
+    "ru": "работа выпускников"
+   },
+   "en": "Graduates of the engineering courses are to work on Inspira-X.",
+   "ru": "Выпускники инженерных курсов должны работать над Inspira-X.",
+   "n": 37
+  },
+  {
+   "id": "L28",
+   "from": "c_eng",
+   "to": "neuro",
+   "stage": "plan",
+   "main": false,
+   "short": {
+    "en": "built by graduates",
+    "ru": "работа выпускников"
+   },
+   "en": "Graduates of the engineering courses are to work on ASRP’s own neurointerface.",
+   "ru": "Выпускники инженерных курсов должны работать над собственным нейроинтерфейсом ASRP.",
+   "n": 38
+  },
+  {
+   "id": "N25",
+   "from": "c_eng",
+   "to": "shop",
+   "stage": "plan",
+   "main": false,
+   "short": {
+    "en": "an engineering kit",
+    "ru": "инженерный набор"
+   },
+   "en": "A kit for the embedded systems course is planned for September 2027.",
+   "ru": "Набор к курсу по встроенным системам намечен на сентябрь 2027 года.",
+   "n": 39
+  },
+  {
+   "id": "L12",
+   "from": "inspira",
+   "to": "c_dream",
+   "stage": "plan",
+   "main": false,
+   "short": {
+    "en": "the next step",
+    "ru": "дыхание после курса"
+   },
+   "en": "Breathing is part of the lucid dream method, and the trainer is planned as the next step after the course.",
+   "ru": "Дыхание входит в метод осознанных снов, и тренажёр задуман как следующий шаг после курса.",
+   "n": 40
+  },
+  {
+   "id": "L11",
+   "from": "inspira",
+   "to": "c_breath",
+   "stage": "plan",
+   "main": true,
+   "short": {
+    "en": "the course device",
+    "ru": "прибор для курса"
+   },
+   "en": "Inspira-X is to become the device of the Breathing Practices course.",
+   "ru": "Inspira-X должен стать прибором курса «Дыхательные практики».",
+   "n": 41
+  },
+  {
+   "id": "L14",
+   "from": "inspira",
+   "to": "drift",
+   "stage": "plan",
+   "main": true,
+   "short": {
+    "en": "breathing signal",
+    "ru": "сигнал дыхания"
+   },
+   "en": "Inspira-X is to give ASRP.drift the breathing signal of each person in a team.",
+   "ru": "Inspira-X должен передавать в ASRP.drift сигнал дыхания каждого участника команды.",
+   "n": 42
+  },
+  {
+   "id": "L70",
+   "from": "inspira",
+   "to": "shop",
+   "stage": "plan",
+   "main": false,
+   "short": {
+    "en": "goods for the shop",
+    "ru": "товар для магазина"
+   },
+   "en": "The breathing trainer is to be launched through crowdfunding and sold in the shop.",
+   "ru": "Тренажёр дыхания выйдет через краудфандинг и будет продаваться в магазине.",
+   "n": 43
+  },
+  {
+   "id": "L20",
+   "from": "inspira",
+   "to": "science",
+   "stage": "on",
+   "main": false,
+   "short": {
+    "en": "article 001",
+    "ru": "статья 001"
+   },
+   "en": "The Inspira-X pilot is article 001 of the journal; it had no comparison group.",
+   "ru": "Пилот Inspira-X опубликован в журнале как статья 001; группы сравнения не было.",
+   "n": 44
+  },
+  {
+   "id": "N02",
+   "from": "neuro",
+   "to": "research",
+   "stage": "plan",
+   "main": false,
+   "short": {
+    "en": "a tool for studies",
+    "ru": "запись для опытов"
+   },
+   "en": "ASRP’s own neurointerface is to serve ASRP’s studies.",
+   "ru": "Собственный нейроинтерфейс должен служить исследованиям ASRP.",
+   "n": 45
+  },
+  {
+   "id": "L23",
+   "from": "neuro",
+   "to": "c_dream",
+   "stage": "plan",
+   "main": false,
+   "short": {
+    "en": "course records",
+    "ru": "запись для курса"
+   },
+   "en": "A neurointerface is to help students of the Lucid Dreams course keep records.",
+   "ru": "Нейроинтерфейс должен помочь студентам курса «Осознанные сновидения» вести записи.",
+   "n": 46
+  },
+  {
+   "id": "L22",
+   "from": "neuro",
+   "to": "c_extra",
+   "stage": "plan",
+   "main": false,
+   "short": {
+    "en": "signals in exercises",
+    "ru": "сигнал на занятиях"
+   },
+   "en": "A neurointerface is to give live feedback during exercises of the Extrasensory Perception course.",
+   "ru": "Нейроинтерфейс должен давать обратную связь на упражнениях курса «Экстрасенсорика».",
+   "n": 47
+  },
+  {
+   "id": "L25",
+   "from": "neuro",
+   "to": "drift",
+   "stage": "plan",
+   "main": false,
+   "short": {
+    "en": "brain signal of a team",
+    "ru": "сигнал мозга"
+   },
+   "en": "The brain signal is the first input in the ASRP.drift application.",
+   "ru": "Сигнал мозга — первый из входов в заявке ASRP.drift.",
+   "n": 48
+  },
+  {
+   "id": "L26",
+   "from": "neuro",
+   "to": "gms",
+   "stage": "plan",
+   "main": false,
+   "short": {
+    "en": "a second way into GMS",
+    "ru": "второй вход в GMS"
+   },
+   "en": "A neurointerface is planned as a second entrance to GMS after the dream diary.",
+   "ru": "Нейроинтерфейс задуман как второй вход в GMS после дневника снов.",
+   "n": 49
+  },
+  {
+   "id": "L24",
+   "from": "neuro",
+   "to": "art",
+   "stage": "plan",
+   "main": true,
+   "short": {
+    "en": "signals of the artist",
+    "ru": "сигналы автора"
+   },
+   "en": "ASRP’s own neurointerface is to record signals of the artist and the viewer for ASRP.art.",
+   "ru": "Собственный нейроинтерфейс должен записывать для ASRP.art сигналы художника и зрителя.",
+   "n": 50
+  },
+  {
+   "id": "L29",
+   "from": "biophotonic",
+   "to": "drift",
+   "stage": "plan",
+   "main": false,
+   "short": {
+    "en": "contactless reading",
+    "ru": "чтение без контакта"
+   },
+   "en": "The biophotonic system is described as a contactless reading module of ASRP.drift; no device exists yet.",
+   "ru": "Биофотонная система описана как бесконтактный модуль для ASRP.drift; прибора пока нет.",
+   "n": 51
+  },
+  {
+   "id": "L63",
+   "from": "drift",
+   "to": "fbhfs",
+   "stage": "plan",
+   "main": false,
+   "short": {
+    "en": "signals of a person",
+    "ru": "сигналы человека"
+   },
+   "en": "The FBHFS application accepts signals such as EEG, and ASRP.drift is to be their source.",
+   "ru": "Заявка FBHFS принимает сигналы вроде ЭЭГ, и их источником должен стать ASRP.drift.",
+   "n": 52
+  },
+  {
+   "id": "L34",
+   "from": "drift",
+   "to": "art",
+   "stage": "plan",
+   "main": false,
+   "short": {
+    "en": "reaction of a group",
+    "ru": "реакция группы"
+   },
+   "en": "ASRP.drift is to pass data about a group to ASRP.art, for example how viewers react together.",
+   "ru": "ASRP.drift должен передавать в ASRP.art данные группы, например общую реакцию зрителей.",
+   "n": 53
+  },
+  {
+   "id": "L36",
+   "from": "drift",
+   "to": "companies",
+   "stage": "plan",
+   "main": false,
+   "short": {
+    "en": "team programmes",
+    "ru": "программы командам"
+   },
+   "en": "Sports and work teams are the intended customers of ASRP.drift.",
+   "ru": "Спортивные и рабочие команды — будущие заказчики ASRP.drift.",
+   "n": 54
+  },
+  {
+   "id": "L72",
+   "from": "eco",
+   "to": "uap",
+   "stage": "plan",
+   "main": true,
+   "short": {
+    "en": "sightings and weather",
+    "ru": "наблюдения и погода"
+   },
+   "en": "Reports of sightings are to be compared with weather, lightning and flights, to look for an ordinary explanation first.",
+   "ru": "Сообщения о наблюдениях будут сверять с погодой, молниями и полётами, чтобы сначала искать обычное объяснение.",
+   "n": 55
+  },
+  {
+   "id": "L48",
+   "from": "eco",
+   "to": "gfs",
+   "stage": "plan",
+   "main": true,
+   "short": {
+    "en": "records for checks",
+    "ru": "записи для проверки"
+   },
+   "en": "EcoMonitor is to give GFS dated records of nature to check forecasts against.",
+   "ru": "EcoMonitor должен давать GFS датированные записи о природе для проверки прогнозов.",
+   "n": 56
+  },
+  {
+   "id": "L41",
+   "from": "gms",
+   "to": "gfs",
+   "stage": "plan",
+   "main": true,
+   "short": {
+    "en": "dreams by permission",
+    "ru": "сон с разрешением"
+   },
+   "en": "GMS is to give GFS a dream with permission to process it; the author stays known.",
+   "ru": "GMS должна передавать GFS сон с разрешением на обработку; автор остаётся известен.",
+   "n": 57
+  },
+  {
+   "id": "L42",
+   "from": "gms",
+   "to": "exchange",
+   "stage": "plan",
+   "main": true,
+   "short": {
+    "en": "what may be shown",
+    "ru": "что можно показать"
+   },
+   "en": "The exchange is to ask the GMS rights registry what it may show.",
+   "ru": "Биржа должна спрашивать реестр прав GMS, что ей можно показать.",
+   "n": 58
+  },
+  {
+   "id": "L30",
+   "from": "gfs",
+   "to": "drift",
+   "stage": "plan",
+   "main": false,
+   "short": {
+    "en": "a common team profile",
+    "ru": "профиль команды"
+   },
+   "en": "In the ASRP.drift application GFS builds the common profile of a team.",
+   "ru": "В заявке ASRP.drift система GFS строит общий профиль команды.",
+   "n": 59
+  },
+  {
+   "id": "N18",
+   "from": "gfs",
+   "to": "exchange",
+   "stage": "plan",
+   "main": false,
+   "short": {
+    "en": "forecasts for sale",
+    "ru": "прогнозы на бирже"
+   },
+   "en": "Forecasts of GFS are to be offered on the exchange.",
+   "ru": "Прогнозы GFS должны появляться на бирже.",
+   "n": 60
+  },
+  {
+   "id": "L43",
+   "from": "gfs",
+   "to": "kapusta",
+   "stage": "plan",
+   "main": false,
+   "short": {
+    "en": "rating for a match",
+    "ru": "рейтинг автора"
+   },
+   "en": "A forecast confirmed by GFS is to raise the author’s rating in Kapusta.",
+   "ru": "Прогноз, подтверждённый в GFS, должен повышать рейтинг автора в Kapusta.",
+   "n": 61
+  },
+  {
+   "id": "N15",
+   "from": "gfs",
+   "to": "tech",
+   "stage": "plan",
+   "main": false,
+   "short": {
+    "en": "one account",
+    "ru": "один аккаунт"
+   },
+   "en": "GFS is to be connected to the common ASRP account and payment.",
+   "ru": "GFS должна подключиться к общему аккаунту и оплате ASRP.",
+   "n": 62
+  },
+  {
+   "id": "L44",
+   "from": "exchange",
+   "to": "kapusta",
+   "stage": "plan",
+   "main": false,
+   "short": {
+    "en": "reward and rating",
+    "ru": "награда и рейтинг"
+   },
+   "en": "The exchange is to reward authors in Kapusta and to use their rating.",
+   "ru": "Биржа должна награждать авторов в Kapusta и учитывать их рейтинг.",
+   "n": 63
+  },
+  {
+   "id": "L49",
+   "from": "art",
+   "to": "gms",
+   "stage": "plan",
+   "main": false,
+   "short": {
+    "en": "a work with its author",
+    "ru": "работа с автором"
+   },
+   "en": "An artwork with its record is to enter GMS as an object with an author.",
+   "ru": "Работа вместе с её записью должна войти в GMS как объект с автором.",
+   "n": 64
+  },
+  {
+   "id": "N19",
+   "from": "art",
+   "to": "exchange",
+   "stage": "plan",
+   "main": false,
+   "short": {
+    "en": "works on the exchange",
+    "ru": "работы на бирже"
+   },
+   "en": "Reviewed works of ASRP.art are to be offered on the exchange; the author decides whether to keep, sell or license them.",
+   "ru": "Проверенные работы ASRP.art должны появляться на бирже; автор сам решит, оставить права, продать их или дать лицензию.",
+   "n": 65
+  },
+  {
+   "id": "L81",
+   "from": "art",
+   "to": "tech",
+   "stage": "on",
+   "main": false,
+   "short": {
+    "en": "shared account",
+    "ru": "общий аккаунт"
+   },
+   "en": "ASRP.art uses the same account; its payment is built and not switched on yet.",
+   "ru": "ASRP.art работает с тем же аккаунтом; оплата построена, но пока не включена.",
+   "n": 66
+  },
+  {
+   "id": "N20",
+   "from": "dance",
+   "to": "gms",
+   "stage": "plan",
+   "main": false,
+   "short": {
+    "en": "a movement’s author",
+    "ru": "движение с автором"
+   },
+   "en": "A reviewed movement is to enter GMS under its author’s name.",
+   "ru": "Проверенное движение должно войти в GMS под именем автора.",
+   "n": 67
+  },
+  {
+   "id": "L53",
+   "from": "dance",
+   "to": "exchange",
+   "stage": "plan",
+   "main": false,
+   "short": {
+    "en": "licensed movements",
+    "ru": "права на движение"
+   },
+   "en": "A reviewed movement is to be licensed through the exchange.",
+   "ru": "Проверенное движение должно лицензироваться через биржу.",
+   "n": 68
+  },
+  {
+   "id": "L50",
+   "from": "dance",
+   "to": "art",
+   "stage": "plan",
+   "main": false,
+   "short": {
+    "en": "dance as a work",
+    "ru": "танец как работа"
+   },
+   "en": "The ASRP.art application covers choreography too, so a dance can be recorded the same way.",
+   "ru": "Заявка ASRP.art охватывает и хореографию, поэтому танец можно записать тем же способом.",
+   "n": 69
+  },
+  {
+   "id": "L54",
+   "from": "dance",
+   "to": "fashion",
+   "stage": "plan",
+   "main": false,
+   "short": {
+    "en": "clothing for dance",
+    "ru": "одежда для танца"
+   },
+   "en": "Both projects plan a line of clothing for dance.",
+   "ru": "Оба проекта планируют линию одежды для танца.",
+   "n": 70
+  },
+  {
+   "id": "L51",
+   "from": "music",
+   "to": "dance",
+   "stage": "plan",
+   "main": false,
+   "short": {
+    "en": "music for dance",
+    "ru": "музыка для танца"
+   },
+   "en": "ASRP.music is meant for dance and for dream research.",
+   "ru": "ASRP.music задумана для танца и для исследований снов.",
+   "n": 71
+  },
+  {
+   "id": "N23",
+   "from": "fashion",
+   "to": "shop",
+   "stage": "plan",
+   "main": false,
+   "short": {
+    "en": "clothing for the shop",
+    "ru": "одежда для магазина"
+   },
+   "en": "Clothing of ASRP.fashion is to be sold in the shop.",
+   "ru": "Одежда ASRP.fashion будет продаваться в магазине.",
+   "n": 72
+  },
+  {
+   "id": "N14",
+   "from": "shop",
+   "to": "tech",
+   "stage": "plan",
+   "main": false,
+   "short": {
+    "en": "account and payment",
+    "ru": "аккаунт и оплата"
+   },
+   "en": "The shop is to use the common ASRP account and payment.",
+   "ru": "Магазин будет работать с общим аккаунтом и оплатой ASRP.",
+   "n": 73
+  },
+  {
+   "id": "L69",
+   "from": "daat",
+   "to": "shop",
+   "stage": "plan",
+   "main": false,
+   "short": {
+    "en": "goods for the shop",
+    "ru": "товар для магазина"
+   },
+   "en": "The numbered crystal is to be sold as an object of art; no effect is claimed.",
+   "ru": "Номерной кристалл будет продаваться как предмет искусства; действие не заявляется.",
+   "n": 74
+  },
+  {
+   "id": "L10",
+   "from": "chocolate",
+   "to": "shop",
+   "stage": "plan",
+   "main": false,
+   "short": {
+    "en": "goods for the shop",
+    "ru": "товар для магазина"
+   },
+   "en": "The chocolate is to be sold in the ASRP shop.",
+   "ru": "Шоколад будет продаваться в магазине ASRP.",
+   "n": 75
+  },
+  {
+   "id": "L38",
+   "from": "diary",
+   "to": "c_dream",
+   "stage": "plan",
+   "main": false,
+   "short": {
+    "en": "a paper diary",
+    "ru": "бумажный дневник"
+   },
+   "en": "The Thirty Mornings book is a paper dream diary for the same practice.",
+   "ru": "Книга «Тридцать утр» — бумажный дневник снов для той же практики.",
+   "n": 76
+  },
+  {
+   "id": "N22",
+   "from": "diary",
+   "to": "shop",
+   "stage": "plan",
+   "main": false,
+   "short": {
+    "en": "goods for the shop",
+    "ru": "товар для магазина"
+   },
+   "en": "The Thirty Mornings diary is to be sold in the shop.",
+   "ru": "Дневник «Тридцать утр» будет продаваться в магазине.",
+   "n": 77
+  },
+  {
+   "id": "L03",
+   "from": "food",
+   "to": "school",
+   "stage": "plan",
+   "main": false,
+   "short": {
+    "en": "personal programmes",
+    "ru": "личные программы"
+   },
+   "en": "The school wants to build personal programmes on the principle of Body Food System; no working version exists yet.",
+   "ru": "Школа хочет строить личные программы по принципу Body Food System; работающей версии пока нет.",
+   "n": 78
+  },
+  {
+   "id": "L01",
+   "from": "food",
+   "to": "c_dream",
+   "stage": "plan",
+   "main": true,
+   "short": {
+    "en": "nutrition",
+    "ru": "питание для курса"
+   },
+   "en": "Body Food System is to become the nutrition part of the Lucid Dreams course; the course title already names it.",
+   "ru": "Body Food System должна стать частью курса «Осознанные сновидения» о питании; название курса её уже упоминает.",
+   "n": 79
+  },
+  {
+   "id": "L02",
+   "from": "food",
+   "to": "c_extra",
+   "stage": "plan",
+   "main": false,
+   "short": {
+    "en": "nutrition",
+    "ru": "питание для курса"
+   },
+   "en": "Body Food System is to become the nutrition part of the Extrasensory Perception course.",
+   "ru": "Body Food System должна стать частью курса «Экстрасенсорика» о питании.",
+   "n": 80
+  },
+  {
+   "id": "L04",
+   "from": "food",
+   "to": "c_body",
+   "stage": "plan",
+   "main": false,
+   "short": {
+    "en": "nutrition",
+    "ru": "питание для курса"
+   },
+   "en": "Body Food System is to become the nutrition part of the bodybuilding course.",
+   "ru": "Body Food System должна стать частью курса бодибилдинга о питании.",
+   "n": 81
+  },
+  {
+   "id": "L79",
+   "from": "science",
+   "to": "media",
+   "stage": "plan",
+   "main": true,
+   "short": {
+    "en": "retold in plain words",
+    "ru": "пересказ статей"
+   },
+   "en": "The media is to retell journal articles in plain words; none has been retold yet.",
+   "ru": "Медиа должно пересказывать статьи журнала простыми словами; пока не пересказана ни одна.",
+   "n": 82
+  },
+  {
+   "id": "N13",
+   "from": "science",
+   "to": "tech",
+   "stage": "on",
+   "main": false,
+   "short": {
+    "en": "shared account",
+    "ru": "общий аккаунт"
+   },
+   "en": "ASRP.science uses the common ASRP account.",
+   "ru": "ASRP.science работает с общим аккаунтом ASRP.",
+   "n": 83
+  },
+  {
+   "id": "L78",
+   "from": "media",
+   "to": "school",
+   "stage": "on",
+   "main": true,
+   "short": {
+    "en": "links to the school",
+    "ru": "ссылки в школу"
+   },
+   "en": "Articles link to the school; the readers who followed were not counted.",
+   "ru": "Из статей можно перейти в школу; переходы читателей не подсчитаны.",
+   "n": 84
+  },
+  {
+   "id": "N09",
+   "from": "media",
+   "to": "bot",
+   "stage": "on",
+   "main": false,
+   "short": {
+    "en": "a call to the diary",
+    "ru": "зовёт в дневник"
+   },
+   "en": "Articles invite readers to the bot with the dream diary.",
+   "ru": "Статьи приглашают читателей в бот с дневником снов.",
+   "n": 85
+  },
+  {
+   "id": "N11",
+   "from": "media",
+   "to": "shop",
+   "stage": "plan",
+   "main": false,
+   "short": {
+    "en": "banners lead to goods",
+    "ru": "баннеры к товарам"
+   },
+   "en": "Banners in articles are to lead to goods of the shop.",
+   "ru": "Баннеры в статьях должны вести к товарам магазина.",
+   "n": 86
+  },
+  {
+   "id": "N12",
+   "from": "media",
+   "to": "tech",
+   "stage": "on",
+   "main": false,
+   "short": {
+    "en": "shared account",
+    "ru": "общий аккаунт"
+   },
+   "en": "ASRP.media uses the common ASRP account.",
+   "ru": "ASRP.media работает с общим аккаунтом ASRP.",
+   "n": 87
+  },
+  {
+   "id": "L82",
+   "from": "tech",
+   "to": "research",
+   "stage": "plan",
+   "main": true,
+   "short": {
+    "en": "income for research",
+    "ru": "на исследования"
+   },
+   "en": "A share of the platform’s income is meant to pay for new research; no such payment is recorded yet.",
+   "ru": "Доля дохода платформы должна оплачивать новые исследования; таких выплат пока нет.",
+   "n": 88
+  },
+  {
+   "id": "L87",
+   "from": "aion",
+   "to": "school",
+   "stage": "plan",
+   "main": false,
+   "short": {
+    "en": "lesson comparison",
+    "ru": "сверка уроков"
+   },
+   "en": "The prototype of the Course package compares the structure of a course and the titles of its lessons with the school version. It does not yet confirm that the text is intact.",
+   "ru": "Прототип пакета «Курс» сравнивает структуру курса и названия уроков с версией школы. Сохранность текста он пока не подтверждает.",
+   "n": 89
+  },
+  {
+   "id": "L83",
+   "from": "aion",
+   "to": "agents",
+   "stage": "plan",
+   "main": false,
+   "short": {
+    "en": "a specialist for a task",
+    "ru": "выбор специалиста"
+   },
+   "en": "AION is to pick a specialist from the agents hierarchy for each task.",
+   "ru": "AION должен выбирать под каждую задачу специалиста из иерархии агентов.",
+   "n": 90
+  },
+  {
+   "id": "L84",
+   "from": "agents",
+   "to": "media",
+   "stage": "on",
+   "main": false,
+   "short": {
+    "en": "drafts of articles",
+    "ru": "черновики статей"
+   },
+   "en": "A newsroom of agents prepares drafts; people decide on publication.",
+   "ru": "Редакция из агентов готовит черновики; о публикации решают люди.",
+   "n": 91
+  },
+  {
+   "id": "N16",
+   "from": "companies",
+   "to": "research",
+   "stage": "plan",
+   "main": true,
+   "short": {
+    "en": "share of orders",
+    "ru": "доля с заказов"
+   },
+   "en": "ASRP intends to put part of the income from engineering orders into research; no such payment is recorded yet.",
+   "ru": "Часть дохода от инженерных заказов ASRP хочет направлять на исследования; таких выплат пока нет.",
+   "n": 92
+  }
+ ]
+}

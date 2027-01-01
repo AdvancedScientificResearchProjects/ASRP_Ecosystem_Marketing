@@ -1,24 +1,114 @@
 # ASRP Ecosystem Map
 
-> Entry point to the ASRP ecosystem: what Advanced Scientific Research Projects LLC (ASRP) has built, what it rests on and how to partner, support, study or read. Bilingual (EN/RU). Machine-readable data: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/docs/data/ecosystem.jsonld.
+> Advanced Scientific Research Projects (ASRP) is an early-stage private research group that runs research, education, media and commerce as one cross-linked ecosystem. This page is the entry point: what is built, what it rests on, and how to partner, support, study or read.
+
+The centre is ASRP's research: everything starts there, and money is meant to return there (planned). One account and a shared payment connect the projects. ASRP builds a school that trains attention, insight, lucid dreaming and creative states (Arcanum12th, running), instruments that measure and record such states, and a marketplace where their authors can exchange the results and decide whether to keep, sell or license them (planned). A passed course gives accreditation and a diploma, which opens the way to a role. The Global Mental System (GMS) is the umbrella network (running). The Global Forecasting System (GFS) is one subproject inside it. Founder & CEO: Denis Banchenko. Contact: info@asrp.tech.
+
+Stage words: running = works now; built = done in code, switched on by the owner's decision; in development = being made; planned = decided, not started; long-term vision = a direction without a date.
+
+## What ASRP sells
+
+Learn:
+- School courses: 14 courses, USD 1,480 to 9,990 (published price); 4 have a finished programme, 10 are still being written. Stage: running. Date: on sale now.
+- Courses for a team of three or more: the request form is on each course page. Stage: running. Date: on request now.
+- Course on UAP reverse engineering: not on sale; no price. Stage: in development. Date: no date.
+
+Goods:
+- DAAT crystal: USD 3,500, a numbered object of art, a series of 32 (published price); no effect is claimed. Stage: in development. Date: campaign planned for 12 January 2027.
+- Inspira-X breathing trainer: price to be set; not a medical device. Stage: in development. Date: launch planned for 13 April 2027.
+- Tarot study cards: price to be set. Stage: in development. Date: launch planned for June 2027.
+- “Channel 19” chocolate: price to be set; the first 60 bars at EUR 50, owner-stated, not verified; no effect is claimed. Stage: in development. Date: no launch date.
+- “Thirty Mornings” dream diary: price to be set. Stage: in development. Date: no date.
+- Emitter audio programmes: price to be set; 138 files exist; no effect is claimed. Stage: in development. Date: no date.
+- Embedded systems kit: price to be set. Stage: planned. Date: launch planned for September 2027.
+- Full Tarot deck: price to be set. Stage: planned. Date: no date.
+- “Bench cards” for a laboratory: price to be set; a draft page exists. Stage: planned. Date: no date.
+- Four books: price to be set; UAP documents, technology anthology, media season, science reviews. Stage: planned. Date: no date.
+- Honey: price to be set; 250 g and 500 g, and a gift set with chocolate. Stage: planned. Date: no date.
+- Clothing of ASRP.fashion: price to be set; three lines, draft pages exist, no garment yet. Stage: planned. Date: no date.
+- “Same Night” app: price to be set; an early-access page exists. Stage: planned. Date: no date.
+- “Living water” drink: price to be set; no effect is claimed. Stage: planned. Date: no launch date yet.
+
+Art:
+- Works on ASRP.art: set for each work; 80% to the author or seller, 20% to the platform. Stage: built. Date: sales open by the owner’s decision.
+- Numbered prints with a passport: price to be set. Stage: in development. Date: launch planned for 2 March 2027.
+- Originals and paintings to order: price to be set. Stage: in development. Date: launch planned for 2 March 2027.
+- Record of viewers’ reactions to a work: price to be set; nothing is measured today, and it is not an appraisal of value. Stage: planned. Date: no date.
+
+Reading and authors:
+- Support for an author: the reader chooses the amount. Stage: running. Date: open now.
+- Premium articles of ASRP.media: price not listed here. Stage: built. Date: access opens by the owner’s decision.
+- Documents of the journal ASRP.science: price not listed here. Stage: built. Date: access opens by the owner’s decision.
+- Publication fee for authors of the journal: price to be set. Stage: planned. Date: no date.
+
+For organisations:
+- Advertising and referral links: banners run today, but no advertiser income is on record and no rate is set. Stage: planned. Date: no date for paid advertising.
+- EcoMonitor, environmental monitoring: no price; a demo works in the browser, paid services are planned. Stage: in development. Date: no date.
+- Sponsored posts: price to be set. Stage: planned. Date: no date.
+- Team programmes of ASRP.drift: price to be set. Stage: planned. Date: no date.
+- GFS for companies and state bodies: no price, no signed contract; no accuracy is claimed. Stage: planned. Date: no date.
+- Engineering by contract: agreed for each contract. Stage: running. Date: on request now.
+
+Subscriptions and licences:
+- GFS subscription and API keys: not on sale; no accuracy is claimed; plans and keys are built, billing and forecasts are not finished. Stage: in development. Date: no date.
+- Body Food System plans: price to be set; no product yet. Stage: planned. Date: no date.
+- Licences for ASRP.dance protocols: price to be set. Stage: planned. Date: no date.
+- Research protocols and field technology for laboratories and farms: price to be set; no effect is established, the patent applications are not granted. Stage: planned. Date: no date.
+
+Later:
+- Fee on deals of ASRP.exchange: size not set. Stage: planned. Date: no date.
+- Paid certification of crystals and operators: price to be set. Stage: planned. Date: no date.
+- Recording of a state of mind with ASRP’s own neurointerface: no price; a plan stated by the owner. Stage: planned. Date: no date.
+
+## Stage of each part
+- running: one account (ASRP ID), Arcanum12th school (4 of 14 programmes finished), school bot with a dream diary, ASRP.media, ASRP.science: research and journal, support for authors, open UAP study, agents hierarchy, knowledge layer
+- built: shared payment with the 80/20 split, ASRP.art, paid reading, Kapusta as an internal balance (no token)
+- in development: shop and goods, DAAT crystal, Inspira-X breathing trainer, Global Forecasting System (GFS), course on UAP reverse engineering, ASRP EcoMonitor, environmental monitoring (a demo in the browser), AION, a system for engineering complex technology
+- planned: Global Mental System (GMS) as a network, ASRP.exchange, certified operator, ASRP.drift, hyperbolic field system FBHFS (a hypothesis under test), biophotonic neurodiagnostic system (a design), ASRP.dance, ASRP.fashion, Body Food System, crowdfunding, grants (applications filed, none received), the platform's share returning to research
+- long-term vision: open economy of states of consciousness
+
+## Eight contours (the founder's model; none is fully closed yet)
+- 1. The DAAT crystal: the buyer of a crystal is meant to study and then check the next ones. Stage: crystal: in development; operator's role: planned.
+- 2. From the journal to a product and back: a study becomes an article and a course; a news story and a product are meant to follow. Stage: journal: running; courses on sale: running; retelling in the media: planned.
+- 3. Banners and partners: a banner in an article leads to a product; the media is meant to earn a share of the sale. Stage: banners: running; the media's share: in development.
+- 4. From dreams to forecasts: dreams are meant to go through GMS to GFS and help make forecasts; today only the dream diary runs. Stage: dream diary: running; GMS: planned; GFS: in development; sale of forecasts: planned.
+- 5. From the UAP study to engineers: an open study is meant to train engineers who could take contracts; today only the study runs. Stage: study: running; course: in development; contracts: planned.
+- 6. The economy of states of mind: a market for dreams, insights and art is meant to pay for science; it does not exist yet. Stage: ASRP.exchange: planned; the contour as a whole: long-term vision.
+- 7. Chocolate and goods for sleep: readers of dream stories are meant to buy goods for the night; today only the stories run. Stage: stories: running; chocolate and shop: in development.
+- 8. Grants and funds: open research earns trust, and trust can bring a grant. Stage: work with funds (applications filed, none granted): in development; a grant: planned.
 
 ## Read first
-- [README](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/README.md): what ASRP has built, what backs it, how to partner or support (Russian: [README.ru.md](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/README.ru.md))
-- [Ecosystem](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/docs/ECOSYSTEM.md): clusters, component status, money flow
+- [README](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/README.md): the main page: what ASRP is, the strategic thesis, one menu, all projects, contacts (Russian: [README.ru.md](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/README.ru.md))
+- [ASRP in five minutes](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/docs/ASRP_IN_FIVE_MINUTES.md): the idea in plain words
+- [ASRP products and services](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/docs/WHAT_ASRP_SELLS.md): every item with price, stage and date
+- [At a glance and proof points](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/docs/AT_A_GLANCE.md): what exists, the evidence for each statement, what is not claimed
+- [How ASRP earns](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/docs/MONEY_WHEEL.md): four kinds of deal, support for research, the path of a sale, and the stage of each link
+- [From a course to a product and a role](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/docs/PRODUCT_LINES.md): the eight contours and the roads of one person, step by step
+- [Global Mental System](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/docs/PRODUCT_GMS.md): the umbrella network and its parts
+- [ASRP EcoMonitor](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/docs/PRODUCT_ECOMONITOR.md): environmental monitoring, in development; its links to GFS and to the UAP study are planned, not built
 - [Research and IP](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/docs/RESEARCH_AND_IP.md): publications, patent applications, accreditations
-- [Partnerships and terms](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/docs/PARTNERSHIPS_AND_TERMS.md): what ASRP offers and seeks per partner type
-- [Funding](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/docs/FUNDING.md): funding streams and patrons
-- [Ecosystem as JSON-LD](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/docs/data/ecosystem.jsonld): machine-readable map of the repositories
-- [Ecosystem source](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/metadata.yaml): wins over prose when they disagree
+- [Biophotonic Neurodiagnostic System](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/docs/PRODUCT_BIOPHOTONIC.md): planned; an idea described in a patent application, no measurement
+- [FBHFS, the hyperbolic field system](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/docs/PRODUCT_FBHFS.md): planned; early laboratory pilots, no effect established
+- [AION and the agents hierarchy](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/docs/AION_AND_AGENTS.md): what AION is being built for, the intended design cycle, what works today
+- [Partnerships and terms](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/docs/PARTNERSHIPS_AND_TERMS.md): what ASRP offers and seeks
+- [Site map](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/docs/README.md): every page by subject; each has a Russian twin (`NAME.ru.md`)
+
+## Data (raw files)
+- [money_wheel.json](https://raw.githubusercontent.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/main/docs/data/money_wheel.json): nodes and links of the money wheel with stage, amount and evidence, EN and RU
+- [product_lines.json](https://raw.githubusercontent.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/main/docs/data/product_lines.json): every step of the eight contours and of six roads, EN and RU
+- [ecosystem.jsonld](https://raw.githubusercontent.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/main/docs/data/ecosystem.jsonld): the repositories as schema.org JSON-LD
+- [metadata.yaml](https://raw.githubusercontent.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/main/metadata.yaml): source of the repository map; wins over prose when they disagree
 
 ## ASRP ecosystem
 - [ASRP_Research_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub): registry of ASRP research: studies, publications, their status and links; the source of truth for every research figure here
 - [ASRP_Patents_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub): registry of patent applications filed by ASRP researchers as individuals, and of US copyright records, with dated stages; an application is not a patent
 - [ASRP_All_Memory](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory): shared ASRP memory: curated entities, sourced facts with their status, and the links between them
 - [ASRP_ASRP.press_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents): press archive: what other outlets wrote about ASRP, and what ASRP people published on other platforms
+- [ASRP_ASRP.science_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents): hub of the ASRP.science journal: its articles, their metadata and editorial notes
 - [ASRP_ASRP.media_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents): media catalogue: interviews, articles and research pieces by ASRP media
 - [ASRP_Arcanum12th_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents): free public texts of the Arcanum12th school: lectures, essays, memoirs and articles
 - [ASRP_Courses_Catalog](https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog): catalogue of the Arcanum12th school courses: what each course covers and what it builds on; the courses are sold by the school
+- [asrp-portfolio-public](https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public): public portfolio of software the ASRP team delivered for outside clients; some cases are anonymised
 
 ## Public study repositories
 - [ASRP_Hyperbolic_Field_BloodPlasma_Study](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study): Hyperbolic Field — Blood Plasma; status and findings: https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-blood-plasma.md
@@ -27,13 +117,10 @@
 - [ASRP_UAP_Reverse_Engineering_Study](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study): UAP Reverse Engineering; status and findings: https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/uap-reverse-engineering.md
 - [ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA](https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA): Quantum-Grade Time Deviation Sensor Array (QTDSA); status and findings: https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/qtdsa.md
 
-## Checks
-- Repositories checked on GitHub: 2026-12-21
-
 ## Caveats
-- Research figures and statuses defer to ASRP_Research_Hub.
+- Research figures and statuses defer to ASRP_Research_Hub. Repositories checked on GitHub: 2026-12-29.
 - Patent entries are applications, not granted patents: 7 applications in 6 families (6 national Kazakhstan applications plus PCT/KZ2026/000010, deemed withdrawn 2026-05-12), filed by ASRP researchers as individuals; no assignment to the company is documented. The 3 US copyright registrations cover works, not inventions. Full registry: ASRP_Patents_Hub.
-- Money figures (valuation, sales, patrons) are stated by the project or modelled; none is audited. Investor and money terms only as on https://asrp.tech.
-- No claim here is clinically validated; nothing is medical advice.
+- Amounts for engineering work come from acceptance documents. Sales, patronage and valuation figures have their own sources. Aggregate revenue is not published. Investor and money terms only as on https://asrp.tech.
+- Nothing here is medical advice; no forecast accuracy is claimed.
 - Licence: proprietary, all rights reserved; see LICENSE. Publication grants no licence.
 - Website: https://asrp.tech

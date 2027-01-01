@@ -1,6 +1,6 @@
 **[English](cognitive_wearables_crystals.md) | Русский** <!-- nav:start -->
 
-[← Экосистема ASRP](../../../README.ru.md) · [Указатель документации](../../README.ru.md) · [Хаб анализа рынков](../../MARKET_ANALYSIS.ru.md) · [Направления экосистемы](../ECOSYSTEM_DIRECTIONS.ru.md) · **Велнес-носимые устройства и кристаллы**
+[Экосистема ASRP](../../../README.ru.md) → [Партнёрам и меценатам](../../sections/PARTNERS_AND_PATRONS.ru.md) → [Хаб анализа рынков](../../MARKET_ANALYSIS.ru.md) → [Направления экосистемы](../ECOSYSTEM_DIRECTIONS.ru.md) → **Велнес-носимые устройства и кристаллы**
 
 <div align="center">
 
@@ -8,7 +8,13 @@
 
 </div>
 
-На этой странице собрано то, что реестры содержат по этому рынку: цифры из источников со статусом, ключевые игроки, противоположные точки зрения, зафиксированные пробелы в данных и, где они написаны, выводы для ASRP, помеченные как суждение, а не данные. Страница для тех, кому нужны данные по одному рынку в одном месте; у каждой цифры есть идентификатор строки реестра.
+Цены на носимые устройства дают лишь косвенный ориентир для [кристалла DAAT](../../PRODUCT_DAAT_CRYSTAL.ru.md), который ASRP готовит к продаже как предмет искусства.
+
+<picture><source media="(max-width: 600px)" srcset="../../assets/sections/header-market-markets-cognitive-wearables-crystals-mobile.ru.svg"><img src="../../assets/sections/header-market-markets-cognitive-wearables-crystals.ru.svg" width="100%" alt="В обзоре указаны цены трёх разных предложений на дату сбора данных. Повязка и гарнитура продаются отдельно, третья цена относится к комплекту устройств."></picture>
+
+*В обзоре указаны цены трёх разных предложений на дату сбора данных. Повязка и гарнитура продаются отдельно, третья цена относится к комплекту устройств.*
+
+По коду рядом с числом можно найти запись в реестре данных. Замечания к материалам ASRP и рекомендации относятся к версии репозитория от 8 декабря 2026 года. С тех пор часть страниц обновилась.
 
 > Сгенерировано скриптом [`tools/build_market_pages.py`](../../../tools/build_market_pages.py) из [`data/`](../data/). Вручную не редактировать. Дата обращения записана в каждой строке (2026-12-07 и 2026-12-08).
 
@@ -44,7 +50,7 @@
 
 Мнения делятся по типу доказательств. Регистрационное заявление Oura — это бычий сценарий: оно сообщает о более чем двукратном росте выручки [R12-V07] и доказывает, что экономика аппаратной части окупает затраты на привлечение клиента в момент продажи [R20-V01]; в том же документе предупреждается, что регуляторы могут отвергнуть позицию компании о продукте для велнеса [R12-V08] и что цены могут счесть слишком высокими [R20-V02]. По кристаллам эксперимент Goldsmiths, о котором писал TIME (по сообщению прессы), объяснил схожие ощущения от настоящих и поддельных кристаллов внушением [R12-V05]. NIH NCCIH не находит убедительных доказательств в пользу статических магнитов [R12-V06], а Neurorights Foundation установил, что 29 из 30 проверенных им компаний потребительской нейротехнологии, по-видимому, получают доступ к нейронным данным потребителя без существенных ограничений [R12-V09]. Источников, доказывающих эффективность кристаллов, не найдено.
 
-<picture><source media="(max-width: 600px)" srcset="../../assets/market/market-wearable-prices-mobile.ru.svg"><img src="../../assets/market/market-wearable-prices.ru.svg" alt="Велнес-носимые устройства и кристаллы"></picture>
+<picture><source media="(max-width: 600px)" srcset="../../assets/market/market-wearable-prices-mobile.ru.svg"><img src="../../assets/market/market-wearable-prices.ru.svg" width="100%" alt="Велнес-носимые устройства и кристаллы"></picture>
 
 <details><summary>Описание рисунка</summary>
 
@@ -250,36 +256,36 @@
 
 ## Ключевые игроки
 
-*В каждой записи: игрок · страна · роль · [статус](../MARKET_METHODOLOGY.ru.md#3-словарь-статусов); ниже — один факт с источником.*
+*В обзоре представлены и организации за пределами [перечня целей ASRP](../../TARGET_MARKETS.ru.md). [Статус](../MARKET_METHODOLOGY.ru.md#3-словарь-статусов) относится к отдельной записи. Роль указана на дату источника.*
 
 *По статусам: VERIFIED 22. Остальные записи свёрнуты ниже: нажмите, чтобы открыть.*
 
-- **Oura** · FI · действующий игрок · **VERIFIED**<br>Крупнейший независимый производитель умных колец по собственному заявлению: оценка ~$11B, продано 5.5M+ колец. ([источник: ouraring.com](https://ouraring.com/blog/oura-acquires-doublepoint/))
-- **Garmin** · CH/US · действующий игрок · **VERIFIED**<br>Сегмент фитнеса - самый быстрорастущий; продажи сегмента за FY2025 - в файле показателей. ([источник: garmin.com](https://www8.garmin.com/aboutGarmin/invRelations/reports/2025_Q4_Earnings_Press_Release.pdf))
-- **HeartMath** · US · действующий игрок · **VERIFIED**<br>Продаёт устройства биологической обратной связи по когерентности HRV ($249 и $399 по прайс-листу). ([источник: heartmath.com](https://store.heartmath.com))
-- **Apollo Neuro** · US · претендент · **VERIFIED**<br>Продаёт носимое устройство для вибрационного оздоровления с платной подпиской. ([источник: apolloneuro.com](https://apolloneuro.com))
-- **US FDA (CDRH)** · US · регулятор · **VERIFIED**<br>Политика в отношении общего самочувствия обновлена 6 Jan 2026; только заявления об оздоровлении, низкий риск. ([источник: fda.gov](https://www.fda.gov/media/90652/download))
+- **Oura** · FI · действующий игрок · **VERIFIED** · R5-P11<br>Крупнейший независимый производитель умных колец по собственному заявлению: оценка ~$11B, продано 5.5M+ колец. ([источник: ouraring.com](https://ouraring.com/blog/oura-acquires-doublepoint/))
+- **Garmin** · CH/US · действующий игрок · **VERIFIED** · R5-P12<br>Сегмент фитнеса - самый быстрорастущий; продажи сегмента за FY2025 - в файле показателей. ([источник: garmin.com](https://www8.garmin.com/aboutGarmin/invRelations/reports/2025_Q4_Earnings_Press_Release.pdf))
+- **HeartMath** · US · действующий игрок · **VERIFIED** · R5-P13<br>Продаёт устройства биологической обратной связи по когерентности HRV ($249 и $399 по прайс-листу). ([источник: heartmath.com](https://store.heartmath.com))
+- **Apollo Neuro** · US · претендент · **VERIFIED** · R5-P14<br>Продаёт носимое устройство для вибрационного оздоровления с платной подпиской. ([источник: apolloneuro.com](https://apolloneuro.com))
+- **US FDA (CDRH)** · US · регулятор · **VERIFIED** · R5-P15<br>Политика в отношении общего самочувствия обновлена 6 января 2026; только заявления об оздоровлении, низкий риск. ([источник: fda.gov](https://www.fda.gov/media/90652/download))
+  - US · регулятор · **VERIFIED** · R12-P01<br>Письмо-предупреждение от 14 июл 2025 г. сообщило WHOOP, что функция Blood Pressure Insights является устройством, продаваемым без разрешения; закрывающее письмо от 17 июн 2026 г. гласит, что FDA не намерена применять меры к продукту в изменённом виде. ([источник: fda.gov](https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/whoop-inc-709755-07142025))
 
 <details>
-<summary><b>Ещё 17 игроков</b> — игрок, страна, роль, факт</summary>
+<summary><b>Ещё 13 игроков</b> — игрок, страна, роль, факт</summary>
 
-- **US FDA (CDRH)** · US · регулятор · **VERIFIED**<br>Письмо-предупреждение от 14 июл 2025 г. сообщило WHOOP, что функция Blood Pressure Insights является устройством, продаваемым без разрешения; закрывающее письмо от 17 июн 2026 г. гласит, что FDA не намерена применять меры к продукту в изменённом виде. ([источник: fda.gov](https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/whoop-inc-709755-07142025))
-- **WHOOP** · US · действующий игрок · **VERIFIED**<br>Производитель носимых устройств по подписке; получил и затем закрыл письмо-предупреждение FDA по функции артериального давления. whoop.com отклонил автоматические запросы (HTTP 403), поэтому цены и выручка не прочитаны. ([источник: fda.gov](https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/whoop-inc-709755-06172026))
-- **NeuroField, Inc.** · US · действующий игрок · **VERIFIED**<br>Производитель систем pEMF/нейростимуляции и EEG; письмо-предупреждение FDA от 28 фев 2022 г. признало заявления о лечении стимуляцией выходящими за классификацию биофидбэка. ([источник: fda.gov](https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/neurofield-inc-621767-02282022))
-- **Oura Inc.** · US/Finland · действующий игрок · **VERIFIED**<br>Производитель умных колец; подал Form S-1/A 2026-09-21 с выручкой $907.9m в fiscal 2025; по собственному фактору риска продаёт ряд функций как продукты общего самочувствия вне правил FDA об устройствах. ([источник: sec.gov](https://www.sec.gov/Archives/edgar/data/2133022/000119312526396051/d119865ds1a.htm))
-- **Interaxon (Muse)** · Canada · действующий игрок · **VERIFIED**<br>Производитель потребительских EEG-повязок; Muse 2 по прайс-листу $249.99, только головная повязка. ([источник: choosemuse.com](https://choosemuse.com/products/muse-2))
-- **Hapbee** · Canada/US · претендент · **VERIFIED**<br>Продаёт носимые устройства "signal" с магнитной частотой (коврик для сна, шейная повязка) по прайс-листу $349 и $399 (показаны и более низкие цены). ([источник: hapbee.com](https://hapbee.com/))
-- **Healy (Healy World)** · Germany/Luxembourg network · претендент · **VERIFIED**<br>Частотное/микротоковое "биоэнергетическое" устройство, продаётся в версиях от $799 до $6,400 (комплект) в магазине США. ([источник: healy.shop](https://us.healy.shop/product-category/healy-editions/))
-- **Sens.ai** · Canada/UK · претендент · **VERIFIED**<br>Домашняя нейрофидбэк-гарнитура за $1,500 плюс членство $29-49/месяц. ([источник: sens.ai](https://sens.ai/store/headset))
-- **Neurosity** · US · претендент · **VERIFIED**<br>Продаёт EEG-гарнитуру Crown; загруженная главная страница не показывает цену, поэтому цена по прайс-листу со страницы производителя не прочитана. ([источник: neurosity.co](https://neurosity.co/))
-- **Neurorights Foundation** · US · источник финансирования · **VERIFIED**<br>Некоммерческая организация, изучившая политики конфиденциальности 30 потребительских нейротех-компаний (апрель 2024 г.). ([источник: perseus-strategies.com](https://www.perseus-strategies.com/wp-content/uploads/2024/04/FINAL_Consumer_Neurotechnology_Report_Neurorights_Foundation_April-1.pdf))
-- **Mineral Miners** · US · действующий игрок · **VERIFIED**<br>Онлайн-дилер кристаллов и минералов, предлагает кластеры натурального кварца примерно за $3,100-$3,400 для образцов 20-40 lb и до $11,205. ([источник: mineralminers.com](https://www.mineralminers.com/html/quartz_crystals.stm))
-- **US FTC** · US · регулятор · **VERIFIED**<br>Принимает меры против необоснованных заявлений о здоровье и когнитивных способностях: Lumosity - возмещение $2m (2016), носимое устройство Quell - $4m (2020). ([источник: ftc.gov](https://www.ftc.gov/news-events/news/press-releases/2016/01/lumosity-pay-2-million-settle-ftc-deceptive-advertising-charges-its-brain-training-program))
-- **WHOOP** · US · действующий игрок · **VERIFIED**<br>Только членство: One $199/год, Peak $239/год, Life $359/год, устройство включено. ([источник: whoop.com](https://www.whoop.com/us/en/membership/))
-- **Neurable** · US · претендент · **VERIFIED**<br>Продаёт ЭЭГ-наушники Neurable One за $499; в разделе новостей только публикации в прессе. ([источник: neurable.com](https://www.neurable.com/products/neurable-one))
-- **Garmin Ltd.** · CH · действующий игрок (назван в TARGET_MARKETS) · **VERIFIED**<br>Публичный производитель носимых устройств; годовая отчётность в SEC XBRL. Последняя строка выручки в данных R20: R20-772. ([источник: sec.gov](https://data.sec.gov/api/xbrl/companyfacts/CIK0001121788.json))
-- **WHOOP** · US · претендент (назван в TARGET_MARKETS) · **VERIFIED**<br>Компания, продающая членство вместе с носимым устройством; Series G объявлен 2026-03-31. См. R20-1399. ([источник: whoop.com](https://www.whoop.com/us/en/press-center/whoop-announces-series-g-funding/))
-- **Oura Inc.** · FI/US · действующий игрок (назван в TARGET_MARKETS) · **VERIFIED**<br>Подала Form S-1/A для IPO на Nasdaq (тикер OURA) в сентябре 2026 г.; проспект содержит число участников, удержание, цены и статьи затрат (см. строки R20 по Oura). ([источник: sec.gov](https://www.sec.gov/Archives/edgar/data/2133022/000119312526396051/d119865ds1a.htm))
+- **WHOOP** · US · действующий игрок · **VERIFIED** · R12-P02<br>Производитель носимых устройств по подписке; получил и затем закрыл письмо-предупреждение FDA по функции артериального давления. whoop.com отклонил автоматические запросы (HTTP 403), поэтому цены и выручка не прочитаны. ([источник: fda.gov](https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/whoop-inc-709755-06172026))
+  - US · действующий игрок · **VERIFIED** · R19-P11<br>Только членство: One $199/год, Peak $239/год, Life $359/год, устройство включено. ([источник: whoop.com](https://www.whoop.com/us/en/membership/))
+  - US · претендент (назван в TARGET_MARKETS) · **VERIFIED** · R20-P32<br>Компания, продающая членство вместе с носимым устройством; Series G объявлен 2026-03-31. См. R20-1399. ([источник: whoop.com](https://www.whoop.com/us/en/press-center/whoop-announces-series-g-funding/))
+- **NeuroField, Inc.** · US · действующий игрок · **VERIFIED** · R12-P03<br>Производитель систем pEMF/нейростимуляции и EEG; письмо-предупреждение FDA от 28 фев 2022 г. признало заявления о лечении стимуляцией выходящими за классификацию биофидбэка. ([источник: fda.gov](https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/neurofield-inc-621767-02282022))
+- **Oura Inc.** · US/Finland · действующий игрок · **VERIFIED** · R12-P04<br>Производитель умных колец; подал Form S-1/A 2026-09-21 с выручкой $907.9m в fiscal 2025; по собственному фактору риска продаёт ряд функций как продукты общего самочувствия вне правил FDA об устройствах. ([источник: sec.gov](https://www.sec.gov/Archives/edgar/data/2133022/000119312526396051/d119865ds1a.htm))
+  - FI/US · действующий игрок (назван в TARGET_MARKETS) · **VERIFIED** · R20-P41<br>Подала Form S-1/A для IPO на Nasdaq (тикер OURA) в сентябре 2026 г.; проспект содержит число участников, удержание, цены и статьи затрат (см. строки R20 по Oura). ([источник: sec.gov](https://www.sec.gov/Archives/edgar/data/2133022/000119312526396051/d119865ds1a.htm))
+- **Interaxon (Muse)** · Canada · действующий игрок · **VERIFIED** · R12-P05<br>Производитель потребительских EEG-повязок; Muse 2 по прайс-листу $249.99, только головная повязка. ([источник: choosemuse.com](https://choosemuse.com/products/muse-2))
+- **Hapbee** · Canada/US · претендент · **VERIFIED** · R12-P06<br>Продаёт носимые устройства "signal" с магнитной частотой (коврик для сна, шейная повязка) по прайс-листу $349 и $399 (показаны и более низкие цены). ([источник: hapbee.com](https://hapbee.com/))
+- **Healy (Healy World)** · Germany/Luxembourg network · претендент · **VERIFIED** · R12-P07<br>Частотное/микротоковое "биоэнергетическое" устройство, продаётся в версиях от $799 до $6,400 (комплект) в магазине США. ([источник: healy.shop](https://us.healy.shop/product-category/healy-editions/))
+- **Sens.ai** · Canada/UK · претендент · **VERIFIED** · R12-P08<br>Домашняя нейрофидбэк-гарнитура за $1,500 плюс членство $29-49/месяц. ([источник: sens.ai](https://sens.ai/store/headset))
+- **Neurosity** · US · претендент · **VERIFIED** · R12-P09<br>Продаёт EEG-гарнитуру Crown; загруженная главная страница не показывает цену, поэтому цена по прайс-листу со страницы производителя не прочитана. ([источник: neurosity.co](https://neurosity.co/))
+- **Neurorights Foundation** · US · источник финансирования · **VERIFIED** · R12-P10<br>Некоммерческая организация, изучившая политики конфиденциальности 30 потребительских нейротех-компаний (апрель 2024 г.). ([источник: perseus-strategies.com](https://www.perseus-strategies.com/wp-content/uploads/2024/04/FINAL_Consumer_Neurotechnology_Report_Neurorights_Foundation_April-1.pdf))
+- **Mineral Miners** · US · действующий игрок · **VERIFIED** · R12-P11<br>Онлайн-дилер кристаллов и минералов, предлагает кластеры натурального кварца примерно за $3,100-$3,400 для образцов 20-40 lb и до $11,205. ([источник: mineralminers.com](https://www.mineralminers.com/html/quartz_crystals.stm))
+- **US FTC** · US · регулятор · **VERIFIED** · R12-P12<br>Принимает меры против необоснованных заявлений о здоровье и когнитивных способностях: Lumosity - возмещение $2m (2016), носимое устройство Quell - $4m (2020). ([источник: ftc.gov](https://www.ftc.gov/news-events/news/press-releases/2016/01/lumosity-pay-2-million-settle-ftc-deceptive-advertising-charges-its-brain-training-program))
+- **Neurable** · US · претендент · **VERIFIED** · R19-P12<br>Продаёт ЭЭГ-наушники Neurable One за $499; в разделе новостей только публикации в прессе. ([источник: neurable.com](https://www.neurable.com/products/neurable-one))
+- **Garmin Ltd.** · CH · действующий игрок (назван в TARGET_MARKETS) · **VERIFIED** · R20-P23<br>Публичный производитель носимых устройств; годовая отчётность в SEC XBRL. Последняя строка выручки в данных R20: R20-772. ([источник: sec.gov](https://data.sec.gov/api/xbrl/companyfacts/CIK0001121788.json))
 
 </details>
 
@@ -371,5 +377,9 @@
 [← Назад: Экономика велнеса, корпоративный велнес, нейрообратная связь](wellness_corporate.ru.md) · [Все направления экосистемы](../ECOSYSTEM_DIRECTIONS.ru.md) · [Дальше: NFT, токенизированные активы и выпуск токенов →](tokens_nft_crypto.ru.md)
 
 [↑ Наверх](#)
+
+**Последнее обновление:** 2026-12-30 · [EN](cognitive_wearables_crystals.md) · [RU](cognitive_wearables_crystals.ru.md)
+
+**Поддержать:** если эта работа для вас ценна — [asrp.tech/ru/patrons](https://asrp.tech/ru/patrons)
 
 <!-- nav-footer:end -->

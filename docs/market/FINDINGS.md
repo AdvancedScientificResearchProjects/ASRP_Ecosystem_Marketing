@@ -1,12 +1,16 @@
 **English | [Русский](FINDINGS.ru.md)** <!-- nav:start -->
 
-[← ASRP Ecosystem](../../README.md) · [Documentation index](../README.md) · [Market analysis hub](../MARKET_ANALYSIS.md) · **Sixteen findings**
+[ASRP ecosystem](../../README.md) → [For partners and patrons](../sections/PARTNERS_AND_PATRONS.md) → [Market analysis hub](../MARKET_ANALYSIS.md) → **Sixteen findings**
 
 <div align="center">
 
 # ASRP Ecosystem — Market Analysis: Sixteen Findings
 
 </div>
+
+<picture><source media="(max-width: 600px)" srcset="../assets/sections/header-market-findings-mobile.en.svg"><img src="../assets/sections/header-market-findings.en.svg" width="100%" alt="The painting and gavel illustrate finding four. Art Basel and UBS estimated global art sales across all channels at $59.6 billion in 2025."></picture>
+
+*The painting and gavel illustrate finding four. Art Basel and UBS estimated global art sales across all channels at $59.6 billion in 2025.*
 
 This page holds the sixteen findings: what the sources show about the repository's figures, which figures they correct and which conditions apply. It is for readers who want the full text and register ids behind each finding listed on the hub.
 
@@ -91,5 +95,9 @@ Each finding states what the sources show. Where the repository's figure is cont
 **Related:** [Market analysis hub](../MARKET_ANALYSIS.md) · [Folder map](README.md) · [Sixteen findings](FINDINGS.md) · [Beyond market size](BEYOND_MARKET_SIZE.md) · [Methodology](MARKET_METHODOLOGY.md) · [Direction debates](DIRECTION_DEBATES.md) · [Product segments](PRODUCT_SEGMENTS.md) · [Valuation reconciliation](VALUATION_RECONCILIATION.md) · [Data registers](data/README.md)
 
 [↑ Back to top](#)
+
+**Last updated:** 2026-12-30 · [EN](FINDINGS.md) · [RU](FINDINGS.ru.md)
+
+**Support:** if this work is valuable to you — [asrp.tech/en/patrons](https://asrp.tech/en/patrons)
 
 <!-- nav-footer:end -->

@@ -1,12 +1,16 @@
 **English | [Русский](README.ru.md)** <!-- nav:start -->
 
-[← ASRP Ecosystem](../../../README.md) · [Documentation index](../../README.md) · [Market analysis hub](../../MARKET_ANALYSIS.md) · [Folder map](../README.md) · **Market pages**
+[ASRP ecosystem](../../../README.md) → [For partners and patrons](../../sections/PARTNERS_AND_PATRONS.md) → [Market analysis hub](../../MARKET_ANALYSIS.md) → [Folder map](../README.md) → **Market pages**
 
 <div align="center">
 
 # ASRP Ecosystem — Market Analysis: Market Pages
 
 </div>
+
+<picture><source media="(max-width: 600px)" srcset="../../assets/sections/header-market-markets-readme-mobile.en.svg"><img src="../../assets/sections/header-market-markets-readme.en.svg" width="100%" alt="Seeds, vertical farm tiers and microalgae cells represent three separate market reviews."></picture>
+
+*Seeds, vertical farm tiers and microalgae cells represent three separate market reviews.*
 
 This page lists the market pages of the folder, grouped into target verticals and ecosystem directions. Each row links to the market's page; ecosystem directions also link to their section of the direction debates. It is for readers who want one market and know its name.
 
@@ -68,5 +72,9 @@ This page lists the market pages of the folder, grouped into target verticals an
 **Related:** [Market analysis hub](../../MARKET_ANALYSIS.md) · [Folder map](../README.md) · [Sixteen findings](../FINDINGS.md) · [Beyond market size](../BEYOND_MARKET_SIZE.md) · [Methodology](../MARKET_METHODOLOGY.md) · [Direction debates](../DIRECTION_DEBATES.md) · [Product segments](../PRODUCT_SEGMENTS.md) · [Valuation reconciliation](../VALUATION_RECONCILIATION.md) · [Data registers](../data/README.md)
 
 [↑ Back to top](#)
+
+**Last updated:** 2026-12-30 · [EN](README.md) · [RU](README.ru.md)
+
+**Support:** if this work is valuable to you — [asrp.tech/en/patrons](https://asrp.tech/en/patrons)
 
 <!-- nav-footer:end -->

@@ -1,12 +1,16 @@
 **English | [Русский](VERTICALS.ru.md)** <!-- nav:start -->
 
-[← ASRP Ecosystem](../../README.md) · [Documentation index](../README.md) · [Market analysis hub](../MARKET_ANALYSIS.md) · **Target verticals**
+[ASRP ecosystem](../../README.md) → [For partners and patrons](../sections/PARTNERS_AND_PATRONS.md) → [Market analysis hub](../MARKET_ANALYSIS.md) → **Target verticals**
 
 <div align="center">
 
 # ASRP Ecosystem — Market Analysis: Target Verticals
 
 </div>
+
+<picture><source media="(max-width: 600px)" srcset="../assets/sections/header-market-verticals-mobile.en.svg"><img src="../assets/sections/header-market-verticals.en.svg" width="100%" alt="Fourteen columns follow the order of the table below, one per sector. The height of a column is the number of figure rows in the register across four statuses, not the size of the market: dietary supplements have the most rows (169) and vertical farms the fewest (25). Teal is VERIFIED, pink is SECONDARY, amber is THIRD-PARTY ESTIMATE, mint is the other statuses."></picture>
+
+*Fourteen columns follow the order of the table below, one per sector. The height of a column is the number of figure rows in the register across four statuses, not the size of the market: dietary supplements have the most rows (169) and vertical farms the fewest (25). Teal is VERIFIED, pink is SECONDARY, amber is THIRD-PARTY ESTIMATE, mint is the other statuses.*
 
 This is the index of the 14 target verticals. Each row links to the market's own page with its figures, players, opposing views and data gaps. It is for readers who want to find one market quickly.
 
@@ -26,20 +30,20 @@ Each market has a page of its own; the table gives the anchor figure with its [s
 
 | Market | Anchor figure, status and counts |
 |---|---|
-| [Cultured meat and cell-based nutrition](markets/cultured_meat.md)<br>core<br>*Gaps:* 18 · *Players:* 23 | $73.9 million (2025) `R1-001`<br>investment flow: GFI / global cultivated meat sector<br>**THIRD-PARTY ESTIMATE**<br>*Figure rows:* 65 verified · 6 secondary · 14 third-party · 0 other |
-| [Agri-holdings: seeds, crop protection, biostimulants](markets/agri_inputs.md)<br>core<br>*Gaps:* 11 · *Players:* 10 | $28.4 billion (FY2025) `R1-016`<br>company revenue: Syngenta Group<br>**VERIFIED**<br>*Figure rows:* 51 verified · 4 secondary · 17 third-party · 1 other |
-| [Vertical farming](markets/vertical_farming.md)<br>context<br>*Gaps:* 5 · *Players:* 8 | USD 6.27 billion (2025) `R10-022`<br>market size estimate: Mordor Intelligence / global vertical farming market<br>**THIRD-PARTY ESTIMATE**<br>*Figure rows:* 10 verified · 11 secondary · 4 third-party · 0 other |
-| [Mushrooms and mycoprotein](markets/mushrooms_mycoprotein.md)<br>context<br>*Gaps:* 8 · *Players:* 8 | $922 million (2025-2026 season) `R1-026`<br>market size estimate: USDA NASS / US mushroom crop<br>**VERIFIED**<br>*Figure rows:* 30 verified · 3 secondary · 4 third-party · 0 other |
-| [Bioreactors: spirulina, chlorella, microalgae](markets/microalgae.md)<br>core<br>*Gaps:* 13 · *Players:* 11 | approximately 64 000 tonnes (2020) `R2-007`<br>production: FAO / world microalgae cultivation<br>**VERIFIED**<br>*Figure rows:* 47 verified · 6 secondary · 9 third-party · 1 other |
-| [Pharma and bioprocess](markets/pharma.md)<br>context<br>*Gaps:* 5 · *Players:* 4 | $2.6Tn (by 2030 (forecast)) `R3-001`<br>forecast: IQVIA Institute / global medicines<br>**VERIFIED**<br>*Figure rows:* 33 verified · 2 secondary · 6 third-party · 0 other |
-| [Dietary supplements and nutrition ingredients](markets/dietary_supplements.md)<br>core<br>*Gaps:* 16 · *Players:* 14 | USD 209.5 billion (2025) `R3-010`<br>market size estimate: Grand View Research / global dietary supplements<br>**THIRD-PARTY ESTIMATE**<br>*Figure rows:* 156 verified · 7 secondary · 6 third-party · 0 other |
-| [Probiotics](markets/probiotics.md)<br>core<br>*Gaps:* 14 · *Players:* 17 | USD 76.59 billion (2025) `R3-020`<br>market size estimate: MarketsandMarkets / global probiotics<br>**THIRD-PARTY ESTIMATE**<br>*Figure rows:* 93 verified · 12 secondary · 2 third-party · 1 other |
-| [Neurotechnology, BCI and biohybrid compute](markets/neurotech_bci.md)<br>core<br>*Gaps:* 19 · *Players:* 28 | $7.3 billion (2020) `R5-001`<br>investment flow: UNESCO (counter not named) / global neurotech sector<br>**SECONDARY**<br>*Figure rows:* 94 verified · 10 secondary · 10 third-party · 3 other |
-| [Gut-health functional beverages](markets/gut_health_beverages.md)<br>core<br>*Gaps:* 8 · *Players:* 13 | USD 4.8 billion (2025) `R3-036`<br>market size estimate: Grand View Research / global kombucha<br>**THIRD-PARTY ESTIMATE**<br>*Figure rows:* 29 verified · 11 secondary · 5 third-party · 0 other |
-| [Defense R&D funding](markets/defense_rd.md)<br>core<br>*Gaps:* 17 · *Players:* 18 | $143.7 billion (FY2025) `R6-001`<br>budget: US DoD (all components)<br>**VERIFIED**<br>*Figure rows:* 100 verified · 9 secondary · 0 third-party · 0 other |
-| [Wound care (military and civilian)](markets/wound_care.md)<br>core<br>*Gaps:* 12 · *Players:* 18 | 1,793 million USD (FY2025 (year ended 31 Dec 2025)) `R6-008`<br>segment revenue: Smith+Nephew plc<br>**VERIFIED**<br>*Figure rows:* 123 verified · 5 secondary · 6 third-party · 0 other |
-| [Sports nutrition](markets/sports_nutrition.md)<br>core<br>*Gaps:* 14 · *Players:* 15 | USD 71.6 billion (2025) `R4-015`<br>market size estimate: Grand View Research<br>**THIRD-PARTY ESTIMATE**<br>*Figure rows:* 92 verified · 3 secondary · 9 third-party · 0 other |
-| [Personalised nutrition](markets/personalized_nutrition.md)<br>core<br>*Gaps:* 12 · *Players:* 18 | USD 16.32 billion (2025) `R4-032`<br>market size estimate: Mordor Intelligence<br>**THIRD-PARTY ESTIMATE**<br>*Figure rows:* 44 verified · 8 secondary · 7 third-party · 0 other |
+| [Cultured meat and cell-based nutrition](markets/cultured_meat.md)<br>core<br>*Gaps:* 18 · *Player records:* 23 | $73.9 million (2025) `R1-001`<br>investment flow: GFI / global cultivated meat sector<br>**THIRD-PARTY ESTIMATE**<br>*Figure rows:* 65 verified · 6 secondary · 14 third-party · 0 other |
+| [Agri-holdings: seeds, crop protection, biostimulants](markets/agri_inputs.md)<br>core<br>*Gaps:* 11 · *Player records:* 10 | $28.4 billion (FY2025) `R1-016`<br>company revenue: Syngenta Group<br>**VERIFIED**<br>*Figure rows:* 51 verified · 4 secondary · 17 third-party · 1 other |
+| [Vertical farming](markets/vertical_farming.md)<br>context<br>*Gaps:* 5 · *Player records:* 8 | USD 6.27 billion (2025) `R10-022`<br>market size estimate: Mordor Intelligence / global vertical farming market<br>**THIRD-PARTY ESTIMATE**<br>*Figure rows:* 10 verified · 11 secondary · 4 third-party · 0 other |
+| [Mushrooms and mycoprotein](markets/mushrooms_mycoprotein.md)<br>context<br>*Gaps:* 8 · *Player records:* 8 | $922 million (2025-2026 season) `R1-026`<br>market size estimate: USDA NASS / US mushroom crop<br>**VERIFIED**<br>*Figure rows:* 30 verified · 3 secondary · 4 third-party · 0 other |
+| [Bioreactors: spirulina, chlorella, microalgae](markets/microalgae.md)<br>core<br>*Gaps:* 13 · *Player records:* 11 | approximately 64 000 tonnes (2020) `R2-007`<br>production: FAO / world microalgae cultivation<br>**VERIFIED**<br>*Figure rows:* 47 verified · 6 secondary · 9 third-party · 1 other |
+| [Pharma and bioprocess](markets/pharma.md)<br>context<br>*Gaps:* 5 · *Player records:* 4 | $2.6Tn (by 2030 (forecast)) `R3-001`<br>forecast: IQVIA Institute / global medicines<br>**VERIFIED**<br>*Figure rows:* 33 verified · 2 secondary · 6 third-party · 0 other |
+| [Dietary supplements and nutrition ingredients](markets/dietary_supplements.md)<br>core<br>*Gaps:* 16 · *Player records:* 14 | USD 209.5 billion (2025) `R3-010`<br>market size estimate: Grand View Research / global dietary supplements<br>**THIRD-PARTY ESTIMATE**<br>*Figure rows:* 156 verified · 7 secondary · 6 third-party · 0 other |
+| [Probiotics](markets/probiotics.md)<br>core<br>*Gaps:* 14 · *Player records:* 17 | USD 76.59 billion (2025) `R3-020`<br>market size estimate: MarketsandMarkets / global probiotics<br>**THIRD-PARTY ESTIMATE**<br>*Figure rows:* 93 verified · 12 secondary · 2 third-party · 1 other |
+| [Neurotechnology, BCI and biohybrid compute](markets/neurotech_bci.md)<br>core<br>*Gaps:* 19 · *Player records:* 28 | $7.3 billion (2020) `R5-001`<br>investment flow: UNESCO (counter not named) / global neurotech sector<br>**SECONDARY**<br>*Figure rows:* 94 verified · 10 secondary · 10 third-party · 3 other |
+| [Gut-health functional beverages](markets/gut_health_beverages.md)<br>core<br>*Gaps:* 8 · *Player records:* 13 | USD 4.8 billion (2025) `R3-036`<br>market size estimate: Grand View Research / global kombucha<br>**THIRD-PARTY ESTIMATE**<br>*Figure rows:* 29 verified · 11 secondary · 5 third-party · 0 other |
+| [Defense R&D funding](markets/defense_rd.md)<br>core<br>*Gaps:* 17 · *Player records:* 18 | $143.7 billion (FY2025) `R6-001`<br>budget: US DoD (all components)<br>**VERIFIED**<br>*Figure rows:* 100 verified · 9 secondary · 0 third-party · 0 other |
+| [Wound care (military and civilian)](markets/wound_care.md)<br>core<br>*Gaps:* 12 · *Player records:* 18 | 1,793 million USD (FY2025 (year ended 31 Dec 2025)) `R6-008`<br>segment revenue: Smith+Nephew plc<br>**VERIFIED**<br>*Figure rows:* 123 verified · 5 secondary · 6 third-party · 0 other |
+| [Sports nutrition](markets/sports_nutrition.md)<br>core<br>*Gaps:* 14 · *Player records:* 15 | USD 71.6 billion (2025) `R4-015`<br>market size estimate: Grand View Research<br>**THIRD-PARTY ESTIMATE**<br>*Figure rows:* 92 verified · 3 secondary · 9 third-party · 0 other |
+| [Personalised nutrition](markets/personalized_nutrition.md)<br>core<br>*Gaps:* 12 · *Player records:* 18 | USD 16.32 billion (2025) `R4-032`<br>market size estimate: Mordor Intelligence<br>**THIRD-PARTY ESTIMATE**<br>*Figure rows:* 44 verified · 8 secondary · 7 third-party · 0 other |
 
 <!-- nav-footer:start -->
 
@@ -48,5 +52,9 @@ Each market has a page of its own; the table gives the anchor figure with its [s
 **Related:** [Market analysis hub](../MARKET_ANALYSIS.md) · [Folder map](README.md) · [Sixteen findings](FINDINGS.md) · [Beyond market size](BEYOND_MARKET_SIZE.md) · [Methodology](MARKET_METHODOLOGY.md) · [Direction debates](DIRECTION_DEBATES.md) · [Product segments](PRODUCT_SEGMENTS.md) · [Valuation reconciliation](VALUATION_RECONCILIATION.md) · [Data registers](data/README.md)
 
 [↑ Back to top](#)
+
+**Last updated:** 2026-12-30 · [EN](VERTICALS.md) · [RU](VERTICALS.ru.md)
+
+**Support:** if this work is valuable to you — [asrp.tech/en/patrons](https://asrp.tech/en/patrons)
 
 <!-- nav-footer:end -->

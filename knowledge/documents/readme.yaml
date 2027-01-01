@@ -2,7 +2,7 @@ standard: asrp-knowledge/1.2
 corner: ecosystem-map
 document:
   id: d-readme-at-a-glance-and-proof-points
-  path: README.md
+  path: docs/AT_A_GLANCE.md
   title_en: 'ASRP Ecosystem README: At a glance and Proof points'
   title_ru: 'README экосистемы ASRP: «At a glance» и «Proof points»'
   genre: reference
@@ -47,12 +47,12 @@ document:
     relation: cites
     note_en: Component status and evidence table the counts come from.
     note_ru: Статус компонентов и таблица доказательств, откуда взяты цифры.
-    evidence: README.md:81
+    evidence: docs/AT_A_GLANCE.md:72
   - document: docs/RESEARCH_AND_IP.md
     relation: cites
     note_en: Patent table and accreditations.
     note_ru: Таблица патентов и аккредитации.
-    evidence: README.md:65
+    evidence: docs/AT_A_GLANCE.md:86
   links_research:
   - target: closed
     key: g-af855532f0c4

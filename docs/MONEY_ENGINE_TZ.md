@@ -1,12 +1,30 @@
 **English | [Русский](MONEY_ENGINE_TZ.ru.md)**
 
-[← ASRP Ecosystem](README.md)
-
-<div align="center">
+[ASRP ecosystem](../README.md) → [Memory and hubs](sections/REPOSITORIES.md) → **TZ: ASRP Money Engine Diagram Specification**
 
 # TZ: ASRP Money Engine Diagram Specification
 
-</div>
+<!-- section-nav:start -->
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-money-engine-tz-mobile.en.svg"><img src="assets/sections/header-money-engine-tz.en.svg" width="100%" alt="Two loops link research and development. In the ASRP model, data, people, reputation and orders can support further research."></picture>
+
+*Two loops link research and development. In the ASRP model, data, people, reputation and orders can support further research.*
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/facts-money-engine-tz-mobile.en.svg"><img src="assets/sections/facts-money-engine-tz.en.svg" width="100%" alt="In short. 8 contours: this is a model; Denis Banchenko: wrote the brief; 1 December 2026: date of the brief"></picture>
+
+**On this page:** [1. Eight money-generation contours](#1-eight-money-generation-contours) · [2. Summary of all money flows](#2-summary-of-all-money-flows) · [3. Visual diagram requirements](#3-visual-diagram-requirements) · [4. Acceptance criteria](#4-acceptance-criteria) · [5. Repository integration](#5-repository-integration) · [6. Sources](#6-sources) · [Where next](#where-next)
+
+<!-- section-nav:end -->
+
+> **Note of 31 December 2026.** The eight contours below are the founder's, from his specification of 1 December 2026. The contour diagrams in section 1 stand in his words. The opening sentence of section 1 and the summary in section 2 were made more exact after 1 December: each such change is recorded in the list [What was changed in the source text](qa/TEXT_CHANGES.ru.md) (in Russian).
+>
+> - **"10 sold (stated, $35,000)" in contour 1 is the record of 1 December.** Today we say it more exactly: 10 crystals are ordered under contracts and prepayments, three of them below full price, and none has been shipped. This is owner-reported and not verified; there is no recognised revenue.
+>
+> - **Where the contours are drawn now.** All eight, with today's stage of each step, are on [From a course to a product and a role](PRODUCT_LINES.md); the circle they turn is on the [Money wheel](MONEY_WHEEL.md) page. Those two pages also give the current stages; the statuses in section 2 are older.
+> - **"Censor" is now "certified operator".** This is the person trained at the school who is to check the crystals.
+> - **Numbering.** Contour 7 is the market of goods for sleep, as section 1 describes it; the "Channel 19" chocolate named in section 2 is its first own product. GFS belongs to contour 4; section 3.3 places it in contour 5 by mistake.
+> - **Year-one figures** in section 2, the defence and grant amounts included, are the founder's model. They are not income and not a promise. No token has been issued, and this page offers none.
 
 **Status:** Specification for an animated interactive diagram "how the ASRP money engine works".
 **Author:** Denis Banchenko (Founder & CEO) + visual agent team (art direction, UX/UI, infographics, QA).
@@ -16,6 +34,10 @@ where every money flow is visually traced through the ecosystem.
 ---
 
 ## 1. Eight money-generation contours
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-money-engine-tz-mobile.en.svg"><img src="assets/sections/open-money-engine-tz.en.svg" width="100%" alt="Eight loops illustrate Denis Banchenko’s proposal. Returning resources to research is an objective."></picture>
+
+*Eight loops illustrate Denis Banchenko’s proposal. Returning resources to research is an objective.*
 
 The ASRP ecosystem is designed to generate revenue not along one line but through **eight closed loops** (a model; no recognised revenue is published — see [How money is counted](FUNDING.md#how-money-is-counted-on-these-pages)). Each
 loop starts from a source of value (research, publication, product, event, consciousness state),
@@ -35,9 +57,7 @@ crystal grown
       verification
   → crystal sold as an artwork
     ($3,500)
-    → 10 ordered (contracts/prepayments,
-      ≤$35,000; shipment pending;
-      owner-reported, not verified)
+    → 10 sold (stated, $35,000)
   → buyer receives a discount on the
     Arcanum12th course (referral
     programme)
@@ -300,7 +320,8 @@ Publications and open research = trust
 ## 6. Sources
 
 - Banchenko et al. (2023), МЭЖ, DOI 10.55186/2413046X_2023_8_8_414<br>*Used for:* Banchenko Market concept, 4 NFT models, 5.6%/yr growth
-- Banchenko et al. (2025), RG 388438082<br>*Used for:* GMS/GFS architecture, consciousness-state tokens<!-- /claim:s-tz-paper-gmsgfs-rg -->
+- <!-- claim:s-tz-paper-gmsgfs-rg -->
+  Banchenko et al. (2025), RG 388438082<br>*Used for:* GMS/GFS architecture, consciousness-state tokens<!-- /claim:s-tz-paper-gmsgfs-rg -->
 - AiF Samara (10 Jun 2024), "Dream Economy"<br>*Used for:* Public market description, <!-- claim:s-tz-aif-cocoa -->cocoa +90%<!-- /claim:s-tz-aif-cocoa -->, stress correction, OS diet
 - FINANCIAL_LEDGER.csv (DD repo)<br>*Used for:* DARPA 3×$1,999,000, NCI $300,500 — calibration for contour 5
 - docs/VALUATION.md v2.6<br>*Used for:* All measured values, scenarios, revenue lines
@@ -310,3 +331,34 @@ Publications and open research = trust
 
 **End of TZ.** Implementation: `tools/money_engine.py` (data + SVG generator) → diagram → acceptance →
 integration into VALUATION + front page + RECOMMENDATIONS → tests → commit.
+
+<!-- page-nav:start -->
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+## Where next
+
+You have seen the founder's task. The next page describes how it is all put together and kept up to date. **[For maintainers →](MAINTAINERS.md)**
+
+<a href="MAINTAINERS.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/go-maintainers-mobile.en.svg"><img src="assets/sections/go-maintainers.en.svg" width="100%" alt="For maintainers"></picture></a>
+
+**More behind this door**
+
+<a href="WHERE_THINGS_ARE.md"><img src="assets/sections/mini-where-things-are.en.svg" width="148" alt="Every public repository"></a> <a href="../graph/README.md"><img src="assets/sections/mini-graph-readme.en.svg" width="148" alt="Interactive graph"></a> <a href="MEMORY_FACTS.md"><img src="assets/sections/mini-memory-facts.en.svg" width="148" alt="Figures and their sources"></a> <a href="OLD_README_LINKS.md"><img src="assets/sections/mini-old-readme-links.en.svg" width="148" alt="Old links"></a> <a href="RECOMMENDATIONS.md"><img src="assets/sections/mini-recommendations.en.svg" width="148" alt="Repository review"></a> <img src="assets/sections/here-money-engine-tz.en.svg" width="148" alt="Founder&#x27;s specification (you are here)"> <a href="MAINTAINERS.md"><img src="assets/sections/mini-maintainers.en.svg" width="148" alt="For maintainers"></a> <a href="KNOWLEDGE_LAYER.md"><img src="assets/sections/mini-knowledge-layer.en.svg" width="148" alt="Open knowledge for AI"></a>
+
+[Every public repository](WHERE_THINGS_ARE.md) · [Interactive graph](../graph/README.md) · [Figures and their sources](MEMORY_FACTS.md) · [Old links](OLD_README_LINKS.md) · [Repository review](RECOMMENDATIONS.md) · **Founder's specification** · [For maintainers](MAINTAINERS.md) · [Open knowledge for AI](KNOWLEDGE_LAYER.md)
+
+**Back to the door:** [Memory and hubs](sections/REPOSITORIES.md)
+
+<a href="sections/REPOSITORIES.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/gate-repos-mobile.en.svg"><img src="assets/sections/gate-repos.en.svg" width="100%" alt="Memory and hubs"></picture></a>
+
+**All ten doors:** [About ASRP](sections/COMPANY.md) · [Research and patents](sections/RESEARCH.md) · [Media](sections/MEDIA_AND_JOURNAL.md) · [School](sections/SCHOOL.md) · [Consciousness economy](sections/GMS_AND_GFS.md) · [Art, devices, objects](sections/ART_AND_GOODS.md) · [How ASRP earns](sections/HOW_ASRP_EARNS.md) · [For partners and patrons](sections/PARTNERS_AND_PATRONS.md) · [Technology and AI](sections/TECHNOLOGY_AND_AI.md) · [Memory and hubs](sections/REPOSITORIES.md)
+
+[Main page](../README.md) · [All pages](README.md)
+
+---
+
+**Last updated:** 2026-12-30 · [↑ Back to top](#tz-asrp-money-engine-diagram-specification) · [EN](MONEY_ENGINE_TZ.md) · [RU](MONEY_ENGINE_TZ.ru.md)
+
+**Support:** if this work is valuable to you — [asrp.tech/en/patrons](https://asrp.tech/en/patrons)
+
+<!-- page-nav:end -->

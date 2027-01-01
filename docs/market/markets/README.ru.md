@@ -1,12 +1,16 @@
 **[English](README.md) | Русский** <!-- nav:start -->
 
-[← Экосистема ASRP](../../../README.ru.md) · [Указатель документации](../../README.ru.md) · [Хаб анализа рынков](../../MARKET_ANALYSIS.ru.md) · [Карта папки](../README.ru.md) · **Страницы рынков**
+[Экосистема ASRP](../../../README.ru.md) → [Партнёрам и меценатам](../../sections/PARTNERS_AND_PATRONS.ru.md) → [Хаб анализа рынков](../../MARKET_ANALYSIS.ru.md) → [Карта папки](../README.ru.md) → **Страницы рынков**
 
 <div align="center">
 
 # Экосистема ASRP — анализ рынков: страницы рынков
 
 </div>
+
+<picture><source media="(max-width: 600px)" srcset="../../assets/sections/header-market-markets-readme-mobile.ru.svg"><img src="../../assets/sections/header-market-markets-readme.ru.svg" width="100%" alt="Семена, ярусы вертикальной фермы и клетки микроводорослей обозначают три самостоятельных обзора рынка."></picture>
+
+*Семена, ярусы вертикальной фермы и клетки микроводорослей обозначают три самостоятельных обзора рынка.*
 
 На этой странице перечислены страницы рынков, сгруппированные в целевые вертикали и направления экосистемы. Каждая строка ведёт на страницу рынка; у направлений экосистемы есть ещё ссылка на их раздел в дебатах по направлениям. Страница для тех, кому нужен один рынок и известно его название.
 
@@ -68,5 +72,9 @@
 **Связанные страницы:** [Хаб анализа рынков](../../MARKET_ANALYSIS.ru.md) · [Карта папки](../README.ru.md) · [Шестнадцать выводов](../FINDINGS.ru.md) · [За пределами размера рынка](../BEYOND_MARKET_SIZE.ru.md) · [Методология](../MARKET_METHODOLOGY.ru.md) · [Дебаты по направлениям](../DIRECTION_DEBATES.ru.md) · [Сегменты продуктов](../PRODUCT_SEGMENTS.ru.md) · [Оценка стоимости и реестры](../VALUATION_RECONCILIATION.ru.md) · [Реестры данных](../data/README.ru.md)
 
 [↑ Наверх](#)
+
+**Последнее обновление:** 2026-12-30 · [EN](README.md) · [RU](README.ru.md)
+
+**Поддержать:** если эта работа для вас ценна — [asrp.tech/ru/patrons](https://asrp.tech/ru/patrons)
 
 <!-- nav-footer:end -->

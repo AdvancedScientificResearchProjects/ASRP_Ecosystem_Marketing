@@ -576,11 +576,11 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: docs/ECOSYSTEM.md:156
+    locator: docs/ECOSYSTEM.md:196
     quote: asrp.media, asrp.science, asrp.tech, Arcanum12th_BOT, Arcanum12th.education and YouTube @ASRPtech are live
     relation: supports
   - source: self
-    locator: docs/ECOSYSTEM.md:92
+    locator: docs/ECOSYSTEM.md:98
     quote: Live & Ready to Scale
     relation: supports
   independence:
@@ -629,7 +629,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: docs/ECOSYSTEM.md:94
+    locator: docs/ECOSYSTEM.md:100
     quote: Dreams journal → lead & biosensor data for GFS
     relation: supports
   independence:
@@ -677,7 +677,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: docs/ECOSYSTEM.md:95
+    locator: docs/ECOSYSTEM.md:101
     quote: Official media, science-popularising content
     relation: supports
   independence:
@@ -722,7 +722,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: docs/ECOSYSTEM.md:96
+    locator: docs/ECOSYSTEM.md:102
     quote: Self-published scientific journal (peer review not documented)
     relation: supports
   independence:
@@ -859,9 +859,9 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: docs/ECOSYSTEM.md:107
-    quote: Neurophysiological art valuation
-    relation: supports
+    locator: docs/ECOSYSTEM.md:113
+    quote: neurophysiological reaction measurement is a separate research idea
+    relation: qualifies
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -908,7 +908,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: docs/ECOSYSTEM.md:108
+    locator: docs/ECOSYSTEM.md:114
     quote: Neurointegration for team synchronization
     relation: supports
   independence:
@@ -950,11 +950,11 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: docs/ECOSYSTEM.md:109
+    locator: docs/ECOSYSTEM.md:115
     quote: source code private for security
     relation: supports
   - source: self
-    locator: docs/ECOSYSTEM.md:109
+    locator: docs/ECOSYSTEM.md:115
     quote: Dream + biosensor analysis → forecasts
     relation: supports
   independence:
@@ -1001,7 +1001,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: docs/ECOSYSTEM.md:110
+    locator: docs/ECOSYSTEM.md:116
     quote: Cognitive process synchronization
     relation: supports
   independence:
@@ -1090,7 +1090,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: docs/ECOSYSTEM.md:112
+    locator: docs/ECOSYSTEM.md:118
     quote: Dual-channel pneumograph + ECG, 22 breathing methodics
     relation: supports
   independence:
@@ -1138,11 +1138,11 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: docs/ECOSYSTEM.md:114
+    locator: docs/ECOSYSTEM.md:120
     quote: Living biocompatible textiles grown from plants/bacteria/fungi under hyperbolic + quantum field exposure
     relation: supports
   - source: self
-    locator: docs/ECOSYSTEM.md:113
+    locator: docs/ECOSYSTEM.md:119
     quote: cortical activation via ritual/complex motion sequences
     relation: supports
   independence:
@@ -1227,7 +1227,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: docs/ECOSYSTEM.md:116
+    locator: docs/ECOSYSTEM.md:122
     quote: Consciousness-state marketplace (`/stock` subdomain = Mental Objects DB)
     relation: supports
   independence:
@@ -1269,7 +1269,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: docs/ECOSYSTEM.md:120
+    locator: docs/ECOSYSTEM.md:126
     quote: Domains acquired and product scope defined; technical launch pending
     relation: supports
   independence:
@@ -1322,12 +1322,12 @@ findings:
   design: n/a
   evidence:
   - source: kz-2025-1096-1-gfs-application
-    locator: docs/ECOSYSTEM.md:134
-    quote: mechanism documented in the GFS patent
-    relation: supports
+    locator: docs/ECOSYSTEM.md:78
+    quote: the text of the GFS patent application, not granted, documents only a reward in Kapusta for data
+    relation: qualifies
   - source: self
-    locator: docs/ECOSYSTEM.md:74
-    quote: rating substrate** closes the loop
+    locator: docs/ECOSYSTEM.md:78
+    quote: closes the loop by filtering low-quality forecasts
     relation: supports
   - source: kz-2025-1096-1-gfs-application
     locator: https://github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent (applicants' repository, description
@@ -1389,7 +1389,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: docs/ECOSYSTEM.md:168
+    locator: docs/ECOSYSTEM.md:172
     quote: 'Four study repositories are public: UAP Reverse Engineering, Blood Plasma, Agricultural, Yeast'
     relation: supports
   independence:
@@ -1483,11 +1483,11 @@ findings:
   design: n/a
   evidence:
   - source: study-hyperbolic-blood-plasma
-    locator: docs/ECOSYSTEM.md:141
+    locator: docs/ECOSYSTEM.md:179
     quote: Exploratory pilot; best result suggestive but inconclusive
     relation: supports
   - source: study-hyperbolic-blood-plasma
-    locator: docs/ECOSYSTEM.md:171
+    locator: docs/ECOSYSTEM.md:210
     quote: 'Blood plasma study: exploratory pilot, best result suggestive but inconclusive'
     relation: supports
   independence:
@@ -1532,7 +1532,7 @@ findings:
   design: n/a
   evidence:
   - source: study-hyperbolic-agricultural
-    locator: docs/ECOSYSTEM.md:142
+    locator: docs/ECOSYSTEM.md:180
     quote: Planned, no results (randomized trial designed; pilot material preliminary)
     relation: supports
   independence:
@@ -1577,7 +1577,7 @@ findings:
   design: n/a
   evidence:
   - source: study-hyperbolic-saccharomyces
-    locator: docs/ECOSYSTEM.md:143
+    locator: docs/ECOSYSTEM.md:181
     quote: "OSF project, registration not confirmed"
     relation: supports
   independence:
@@ -1667,11 +1667,11 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: docs/ECOSYSTEM.md:145
+    locator: docs/ECOSYSTEM.md:184
     quote: OSF preregistration was planned for 2026-04-22, no registration is linked
     relation: supports
   - source: self
-    locator: docs/ECOSYSTEM.md:146
+    locator: docs/ECOSYSTEM.md:184
     quote: OSF preregistration was planned for 2026-04-22, no registration is linked
     relation: supports
   independence:
@@ -1716,7 +1716,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: docs/ECOSYSTEM.md:148
+    locator: docs/ECOSYSTEM.md:188
     quote: Some materials require NDA.
     relation: supports
   independence:
@@ -1800,7 +1800,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: docs/ECOSYSTEM.md:154
+    locator: docs/ECOSYSTEM.md:194
     quote: VERIFIED** = confirmed by an automated request or by a file in this repository
     relation: supports
   independence:
@@ -1850,11 +1850,11 @@ findings:
     quote: Русская и английская версии этого места в исходнике расходятся.
     relation: undermines
   - source: self
-    locator: docs/ECOSYSTEM.md:99
+    locator: docs/ECOSYSTEM.md:37
     quote: The English and Russian versions of this passage differ in the source.
     relation: supports
   - source: self
-    locator: docs/ECOSYSTEM.md:146
+    locator: docs/ECOSYSTEM.md:37
     quote: The English and Russian versions of this passage differ in the source.
     relation: supports
   independence:

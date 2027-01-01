@@ -1,6 +1,6 @@
 **[English](mushrooms_mycoprotein.md) | Русский** <!-- nav:start -->
 
-[← Экосистема ASRP](../../../README.ru.md) · [Указатель документации](../../README.ru.md) · [Хаб анализа рынков](../../MARKET_ANALYSIS.ru.md) · [Целевые вертикали](../VERTICALS.ru.md) · **Грибы и микопротеин**
+[Экосистема ASRP](../../../README.ru.md) → [Партнёрам и меценатам](../../sections/PARTNERS_AND_PATRONS.ru.md) → [Хаб анализа рынков](../../MARKET_ANALYSIS.ru.md) → [Целевые вертикали](../VERTICALS.ru.md) → **Грибы и микопротеин**
 
 <div align="center">
 
@@ -8,7 +8,13 @@
 
 </div>
 
-На этой странице собрано то, что реестры содержат по этому рынку: цифры из источников со статусом, ключевые игроки, противоположные точки зрения, зафиксированные пробелы в данных и, где они написаны, выводы для ASRP, помеченные как суждение, а не данные. Страница для тех, кому нужны данные по одному рынку в одном месте; у каждой цифры есть идентификатор строки реестра.
+Среди возможных партнёров ASRP по [исследованию гиперболического поля](../../PRODUCT_FBHFS.ru.md) есть и грибные фермы, и производители микопротеина, поэтому их рынки стоит рассматривать отдельно.
+
+<picture><source media="(max-width: 600px)" srcset="../../assets/sections/header-market-markets-mushrooms-mycoprotein-mobile.ru.svg"><img src="../../assets/sections/header-market-markets-mushrooms-mycoprotein.ru.svg" width="100%" alt="В сезоне 2025–2026 годов на специальные виды грибов пришлось 8,13 % стоимости продаж грибов производителями в США. Это доля в деньгах."></picture>
+
+*В сезоне 2025–2026 годов на специальные виды грибов пришлось 8,13 % стоимости продаж грибов производителями в США. Это доля в деньгах.*
+
+По коду рядом с числом можно найти запись в реестре данных. Замечания к материалам ASRP и рекомендации относятся к версии репозитория от 8 декабря 2026 года. С тех пор часть страниц обновилась.
 
 > Сгенерировано скриптом [`tools/build_market_pages.py`](../../../tools/build_market_pages.py) из [`data/`](../data/). Вручную не редактировать. Дата обращения записана в каждой строке (2026-12-07 и 2026-12-08).
 
@@ -92,16 +98,18 @@
 
 ## Ключевые игроки
 
-*В каждой записи: игрок · страна · роль · [статус](../MARKET_METHODOLOGY.ru.md#3-словарь-статусов); ниже — один факт с источником.*
+*В обзоре представлены и организации за пределами [перечня целей ASRP](../../TARGET_MARKETS.ru.md). [Статус](../MARKET_METHODOLOGY.ru.md#3-словарь-статусов) относится к отдельной записи. Роль указана на дату источника.*
 
-- **Monterey Mushrooms** · US · цель аутрича · **VERIFIED**<br>Называет себя «a leading mushroom grower in North America»; «vertical mushroom leader» не является формулировкой компании. ([источник: montereymushrooms.com](https://www.montereymushrooms.com/about-monterey-mushrooms))
-- **Promyc (Naplasol, VEOS Group; ex-Mycorena)** · BE · цель аутрича · **SECONDARY**<br>Mycorena обанкротилась в 2024 г. и была приобретена Naplasol (VEOS Group); Promyc теперь производится в Bree, Бельгия. В TARGET_MARKETS это названо «reorganisation». ([источник: vegconomist.com](https://vegconomist.com/company-news/mycorena-acquired-by-naplasol-member-veos-group/))
-- **MycoTechnology** · US · цель аутрича · **UNKNOWN**<br>Текущий статус в рамках этой работы по источнику не проверялся.
-- **Marlow Foods (Quorn)** · UK · действующий игрок · **VERIFIED**<br>Крупнейший в Великобритании владелец бренда продуктов без мяса; выручка группы 2025 г. 184.5 GBP млн, операционный убыток 14.5 GBP млн; дочерняя компания Monde Nissin. ([источник: service.gov.uk](https://find-and-update.company-information.service.gov.uk/company/01752242/filing-history/MzUxNzUwMTc0NWFkaXF6a2N4/document?format=pdf&download=0))
-- **ENOUGH (ABUNDA)** · UK/Netherlands · претендент · **SECONDARY**<br>Рассматривает стратегические варианты, включая продажу завода в Sas van Gent после трёх лет операционных проблем (ноя 2026 г.). ([источник: agfundernews.com](https://agfundernews.com/exclusive-enough-food-weighs-future-of-mycoprotein-plant-as-production-challenges-force-rethink))
-- **MycoTechnology** · US · цель аутрича · **SECONDARY**<br>Series E на $85M закрыт в марте 2022 г. (всего более $200M); новостей за 2025-2026 гг. не найдено; сайт компании не ответил. ([источник: vegconomist.com](https://vegconomist.com/fungi-mushrooms-mycelium/mycotechnology-closes-85m-series-e/))
-- **Monde Nissin (Quorn)** · PH · действующий игрок (назван в TARGET_MARKETS) · **VERIFIED**<br>Владелец бренда микопротеина Quorn; отражает обесценение в основном по бизнесу Meat Alternative. См. R20-1386. ([источник: mondenissin.com](https://mondenissin.com/wp-content/uploads/2025/04/Monde-Nissin-Corporation_2024-Annual-Report-17A-with-Annexes_15April2025-1.pdf))
-- **Marlow Foods Limited (Quorn)** · GB · действующий игрок (назван в TARGET_MARKETS) · **VERIFIED**<br>Владелец Quorn; компания заявляет, что базовый операционный убыток сократился вдвое в 2025 г. и погашен заём £30m; результат loss_making. См. R27-117. ([источник: quorn.co.uk](https://www.quorn.co.uk/company/press/marlow-foods-2025-accounts))
+*По статусам: VERIFIED 4 · SECONDARY 3 · UNKNOWN 1.*
+
+- **Monterey Mushrooms** · US · цель аутрича · **VERIFIED** · R1-P17<br>Называет себя «a leading mushroom grower in North America»; «vertical mushroom leader» не является формулировкой компании. ([источник: montereymushrooms.com](https://www.montereymushrooms.com/about-monterey-mushrooms))
+- **Promyc (Naplasol, VEOS Group; ex-Mycorena)** · BE · Роль в период наблюдения — цель аутрича · **SECONDARY** · R1-P18<br>Mycorena обанкротилась в 2024 г. и была приобретена Naplasol (VEOS Group); Promyc теперь производится в Bree, Бельгия. В TARGET_MARKETS это названо «reorganisation». ([источник: vegconomist.com](https://vegconomist.com/company-news/mycorena-acquired-by-naplasol-member-veos-group/))
+- **MycoTechnology** · US · цель аутрича · **UNKNOWN** · R1-P19<br>Текущий статус в рамках этой работы по источнику не проверялся.
+  - US · цель аутрича · **SECONDARY** · R10-P23<br>Series E на $85M закрыт в марте 2022 г. (всего более $200M); новостей за 2025-2026 гг. не найдено; сайт компании не ответил. ([источник: vegconomist.com](https://vegconomist.com/fungi-mushrooms-mycelium/mycotechnology-closes-85m-series-e/))
+- **Marlow Foods (Quorn)** · UK · действующий игрок · **VERIFIED** · R10-P21<br>Крупнейший в Великобритании владелец бренда продуктов без мяса; выручка группы 2025 г. 184.5 GBP млн, операционный убыток 14.5 GBP млн; дочерняя компания Monde Nissin. ([источник: service.gov.uk](https://find-and-update.company-information.service.gov.uk/company/01752242/filing-history/MzUxNzUwMTc0NWFkaXF6a2N4/document?format=pdf&download=0))
+- **ENOUGH (ABUNDA)** · UK/Netherlands · претендент · **SECONDARY** · R10-P22<br>Рассматривает стратегические варианты, включая продажу завода в Sas van Gent после трёх лет операционных проблем (ноя 2026 г.). ([источник: agfundernews.com](https://agfundernews.com/exclusive-enough-food-weighs-future-of-mycoprotein-plant-as-production-challenges-force-rethink))
+- **Monde Nissin (Quorn)** · PH · действующий игрок (назван в TARGET_MARKETS) · **VERIFIED** · R20-P38<br>Владелец бренда микопротеина Quorn; отражает обесценение в основном по бизнесу Meat Alternative. См. R20-1386. ([источник: mondenissin.com](https://mondenissin.com/wp-content/uploads/2025/04/Monde-Nissin-Corporation_2024-Annual-Report-17A-with-Annexes_15April2025-1.pdf))
+- **Marlow Foods Limited (Quorn)** · GB · действующий игрок (назван в TARGET_MARKETS) · **VERIFIED** · R27-P06<br>Владелец Quorn; компания заявляет, что базовый операционный убыток сократился вдвое в 2025 г. и погашен заём £30m; результат loss_making. См. R27-117. ([источник: quorn.co.uk](https://www.quorn.co.uk/company/press/marlow-foods-2025-accounts))
 
 ## Рассчитано скриптом
 
@@ -145,5 +153,9 @@
 [← Назад: Вертикальные фермы](vertical_farming.ru.md) · [Все целевые вертикали](../VERTICALS.ru.md) · [Дальше: Биореакторы: спирулина, хлорелла, микроводоросли →](microalgae.ru.md)
 
 [↑ Наверх](#)
+
+**Последнее обновление:** 2026-12-30 · [EN](mushrooms_mycoprotein.md) · [RU](mushrooms_mycoprotein.ru.md)
+
+**Поддержать:** если эта работа для вас ценна — [asrp.tech/ru/patrons](https://asrp.tech/ru/patrons)
 
 <!-- nav-footer:end -->

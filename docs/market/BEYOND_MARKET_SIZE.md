@@ -1,12 +1,16 @@
 **English | [Русский](BEYOND_MARKET_SIZE.ru.md)** <!-- nav:start -->
 
-[← ASRP Ecosystem](../../README.md) · [Documentation index](../README.md) · [Market analysis hub](../MARKET_ANALYSIS.md) · **Beyond market size**
+[ASRP ecosystem](../../README.md) → [For partners and patrons](../sections/PARTNERS_AND_PATRONS.md) → [Market analysis hub](../MARKET_ANALYSIS.md) → **Beyond market size**
 
 <div align="center">
 
 # ASRP Ecosystem — Market Analysis: Beyond Market Size
 
 </div>
+
+<picture><source media="(max-width: 600px)" srcset="../assets/sections/header-market-beyond-market-size-mobile.en.svg"><img src="../assets/sections/header-market-beyond-market-size.en.svg" width="100%" alt="Six dimensions cover demand, sales channels, audiences, capital, legal risks and the outlook through 2030."></picture>
+
+*Six dimensions cover demand, sales channels, audiences, capital, legal risks and the outlook through 2030.*
 
 This page holds six parts that go beyond market size: demand, platform rules and channels, audiences, capital, legal risk and the scheduled events up to 2030. It is for readers who want the sourced detail behind the hub's list of those parts.
 
@@ -28,7 +32,7 @@ The hub's section on what the evidence supports and the [sixteen findings](FINDI
 
 ### A. Demand: what people already do and pay for
 
-<picture><source media="(max-width: 600px)" srcset="../assets/market/market-adjacent-demand-mobile.en.svg"><img src="../assets/market/market-adjacent-demand.en.svg" alt="Shares of adults who already do the adjacent thing"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/market/market-adjacent-demand-mobile.en.svg"><img src="../assets/market/market-adjacent-demand.en.svg" width="100%" alt="Shares of adults who already do the adjacent thing"></picture>
 
 <details><summary>Figure description</summary>
 
@@ -60,7 +64,7 @@ Not found: official category sizes for probiotics, gut-health drinks, sports nut
 
 ### B. Reaching buyers: platform rules, marketplaces, crowdfunding and the cost of acquisition
 
-<picture><source media="(max-width: 600px)" srcset="../assets/market/market-platform-rules-mobile.en.svg"><img src="../assets/market/market-platform-rules.en.svg" alt="Platform rules by product category"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/market/market-platform-rules-mobile.en.svg"><img src="../assets/market/market-platform-rules.en.svg" width="100%" alt="Platform rules by product category"></picture>
 
 <details><summary>Figure description</summary>
 
@@ -116,7 +120,7 @@ Not found: member counts of Reddit communities (not shown to visitors) and sever
 
 ### D. Capital: grants, venture money, deal prices and unit economics
 
-<picture><source media="(max-width: 600px)" srcset="../assets/market/market-funding-routes-mobile.en.svg"><img src="../assets/market/market-funding-routes.en.svg" alt="Funding routes by jurisdiction"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/market/market-funding-routes-mobile.en.svg"><img src="../assets/market/market-funding-routes.en.svg" width="100%" alt="Funding routes by jurisdiction"></picture>
 
 <details><summary>Figure description</summary>
 
@@ -124,7 +128,7 @@ Funding routes: odds and ceilings. Between 2% and 27.7% of applications get mone
 
 </details>
 
-<picture><source media="(max-width: 600px)" srcset="../assets/market/market-deals-mobile.en.svg"><img src="../assets/market/market-deals.en.svg" alt="Acquisition prices in the registers"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/market/market-deals-mobile.en.svg"><img src="../assets/market/market-deals.en.svg" width="100%" alt="Acquisition prices in the registers"></picture>
 
 <details><summary>Figure description</summary>
 
@@ -132,7 +136,7 @@ Acquisition prices on a log axis: Danaher Corporation → Abcam plc \~\$5.6 B (R
 
 </details>
 
-<picture><source media="(max-width: 600px)" srcset="../assets/market/market-time-series-mobile.en.svg"><img src="../assets/market/market-time-series.en.svg" alt="Series from primary sources"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/market/market-time-series-mobile.en.svg"><img src="../assets/market/market-time-series.en.svg" width="100%" alt="Series from primary sources"></picture>
 
 <details><summary>Figure description</summary>
 
@@ -188,7 +192,7 @@ Not found: product-liability and clinical-trial insurance prices [R26-G01]; Russ
 
 ### F. Horizon 2027–2030: scheduled events and labelled forecasts
 
-<picture><source media="(max-width: 600px)" srcset="../assets/market/market-horizon-mobile.en.svg"><img src="../assets/market/market-horizon.en.svg" alt="Dated rules and programme deadlines"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/market/market-horizon-mobile.en.svg"><img src="../assets/market/market-horizon.en.svg" width="100%" alt="Dated rules and programme deadlines"></picture>
 
 <details><summary>Figure description</summary>
 
@@ -223,5 +227,9 @@ Not found: the application date of the Digital Services Act duties for small pla
 **Related:** [Market analysis hub](../MARKET_ANALYSIS.md) · [Folder map](README.md) · [Sixteen findings](FINDINGS.md) · [Beyond market size](BEYOND_MARKET_SIZE.md) · [Methodology](MARKET_METHODOLOGY.md) · [Direction debates](DIRECTION_DEBATES.md) · [Product segments](PRODUCT_SEGMENTS.md) · [Valuation reconciliation](VALUATION_RECONCILIATION.md) · [Data registers](data/README.md)
 
 [↑ Back to top](#)
+
+**Last updated:** 2026-12-30 · [EN](BEYOND_MARKET_SIZE.md) · [RU](BEYOND_MARKET_SIZE.ru.md)
+
+**Support:** if this work is valuable to you — [asrp.tech/en/patrons](https://asrp.tech/en/patrons)
 
 <!-- nav-footer:end -->

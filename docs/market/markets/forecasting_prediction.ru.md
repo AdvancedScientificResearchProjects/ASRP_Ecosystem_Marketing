@@ -1,6 +1,6 @@
 **[English](forecasting_prediction.md) | Русский** <!-- nav:start -->
 
-[← Экосистема ASRP](../../../README.ru.md) · [Указатель документации](../../README.ru.md) · [Хаб анализа рынков](../../MARKET_ANALYSIS.ru.md) · [Направления экосистемы](../ECOSYSTEM_DIRECTIONS.ru.md) · **Прогнозирование и рынки предсказаний**
+[Экосистема ASRP](../../../README.ru.md) → [Партнёрам и меценатам](../../sections/PARTNERS_AND_PATRONS.ru.md) → [Хаб анализа рынков](../../MARKET_ANALYSIS.ru.md) → [Направления экосистемы](../ECOSYSTEM_DIRECTIONS.ru.md) → **Прогнозирование и рынки предсказаний**
 
 <div align="center">
 
@@ -8,7 +8,13 @@
 
 </div>
 
-На этой странице собрано то, что реестры содержат по этому рынку: цифры из источников со статусом, ключевые игроки, противоположные точки зрения, зафиксированные пробелы в данных и, где они написаны, выводы для ASRP, помеченные как суждение, а не данные. Страница для тех, кому нужны данные по одному рынку в одном месте; у каждой цифры есть идентификатор строки реестра.
+Для будущих пользователей [системы прогнозирования GFS](../../PRODUCT_GFS.ru.md) важно, можно ли проверить, что ASRP зафиксировала прогноз до события, и затем сравнить его с результатом.
+
+<picture><source media="(max-width: 600px)" srcset="../../assets/sections/header-market-markets-forecasting-prediction-mobile.ru.svg"><img src="../../assets/sections/header-market-markets-forecasting-prediction.ru.svg" width="100%" alt="Момент фиксации прогноза отделён от момента проверки. В исследовании ФРС прогнозы Kalshi сопоставляют с другими оценками. Точность GFS здесь не измеряли."></picture>
+
+*Момент фиксации прогноза отделён от момента проверки. В исследовании ФРС прогнозы Kalshi сопоставляют с другими оценками. Точность GFS здесь не измеряли.*
+
+По коду рядом с числом можно найти запись в реестре данных. Замечания к материалам ASRP и рекомендации относятся к версии репозитория от 8 декабря 2026 года. С тех пор часть страниц обновилась.
 
 > Сгенерировано скриптом [`tools/build_market_pages.py`](../../../tools/build_market_pages.py) из [`data/`](../data/). Вручную не редактировать. Дата обращения записана в каждой строке (2026-12-07 и 2026-12-08).
 
@@ -101,33 +107,33 @@
 
 ## Ключевые игроки
 
-*В каждой записи: игрок · страна · роль · [статус](../MARKET_METHODOLOGY.ru.md#3-словарь-статусов); ниже — один факт с источником.*
+*В обзоре представлены и организации за пределами [перечня целей ASRP](../../TARGET_MARKETS.ru.md). [Статус](../MARKET_METHODOLOGY.ru.md#3-словарь-статусов) относится к отдельной записи. Роль указана на дату источника.*
 
 *По статусам: VERIFIED 11 · SECONDARY 5 · UNKNOWN 3. Остальные записи свёрнуты ниже: нажмите, чтобы открыть.*
 
-- **Kalshi** · US · платформа · **VERIFIED**<br>Контрактный рынок, назначенный CFTC, с 2020-11-03; оценка $22bn в May 2026. ([источник: cftc.gov](https://cftc.gov/IndustryOversight/IndustryFilings/TradingOrganizations/42993))
-- **Polymarket** · US/global · платформа · **SECONDARY**<br>ICE объявила об инвестициях до $2bn в Oct 2025 ($9bn post-money, пресса). ([источник: yahoo.com](https://finance.yahoo.com/news/polymarket-valued-9-billion-nyse-143641371.html))
-- **Robinhood** · US · платформа · **SECONDARY**<br>Выручка от рынков предсказаний $156m в Q2 2026 (пресса). ([источник: fortune.com](https://fortune.com/2026/07/29/robinhood-q2-prediction-markets/))
-- **CFTC** · US · регулятор · **VERIFIED**<br>Предложила (12 Jun 2026) поправки о том, какие контракты на события могут противоречить общественным интересам; приём комментариев закрыт 27 Jul 2026. ([источник: govinfo.gov](https://www.govinfo.gov/content/pkg/FR-2026-06-12/html/2026-11854.htm))
-- **IARPA (ACE, HFC)** · US · источник финансирования · **VERIFIED**<br>HFC завершила почти трёхлетнее исследование в May 2020. ([источник: iarpa.gov](https://www.iarpa.gov/research-programs/hfc))
+- **Kalshi** · US · платформа · **VERIFIED** · R6-P16<br>Контрактный рынок, назначенный CFTC, с 2020-11-03; оценка $22 млрд в мае 2026. ([источник: cftc.gov](https://cftc.gov/IndustryOversight/IndustryFilings/TradingOrganizations/42993))
+  - US · действующий игрок · **VERIFIED** · R14-P17<br>Описана в работе Федрезерва как крупнейший федерально регулируемый рынок предсказаний под надзором CFTC. ([источник: federalreserve.gov](https://www.federalreserve.gov/econres/feds/kalshi-and-the-rise-of-macro-markets.htm))
+  - US · претендент (назван в TARGET_MARKETS) · **VERIFIED** · R20-P31<br>Биржа рынков предсказаний; по её собственной странице новостей в октябре 2026 г. привлекла Series G. См. R20-1388. ([источник: kalshi.com](https://news.kalshi.com/p/kalshi-series-g-40-billion-valuation))
+- **Polymarket** · US/global · платформа · **SECONDARY** · R6-P17<br>ICE объявила об инвестициях до $2 млрд в октябре 2025 ($9bn post-money, пресса). ([источник: yahoo.com](https://finance.yahoo.com/news/polymarket-valued-9-billion-nyse-143641371.html))
+- **Robinhood** · US · платформа · **SECONDARY** · R6-P18<br>Выручка от рынков предсказаний $156m в Q2 2026 (пресса). ([источник: fortune.com](https://fortune.com/2026/07/29/robinhood-q2-prediction-markets/))
+- **CFTC** · US · регулятор · **VERIFIED** · R6-P19<br>Предложила (12 июня 2026) поправки о том, какие контракты на события могут противоречить общественным интересам; приём комментариев закрыт 27 июля 2026. ([источник: govinfo.gov](https://www.govinfo.gov/content/pkg/FR-2026-06-12/html/2026-11854.htm))
+  - US · регулятор · **VERIFIED** · R14-P16<br>Предложила в июне 2026 г. определить факторы запрета контрактов на события как противоречащих общественным интересам. ([источник: govinfo.gov](https://www.govinfo.gov/content/pkg/FR-2026-06-12/html/2026-11854.htm))
+- **IARPA (ACE, HFC)** · US · источник финансирования · **VERIFIED** · R6-P20<br>HFC завершила почти трёхлетнее исследование в мае 2020. ([источник: iarpa.gov](https://www.iarpa.gov/research-programs/hfc))
 
 <details>
-<summary><b>Ещё 14 игроков</b> — игрок, страна, роль, факт</summary>
+<summary><b>Ещё 8 игроков</b> — игрок, страна, роль, факт</summary>
 
-- **Metaculus** · US · платформа · **SECONDARY**<br>Финансируется грантами Open Philanthropy (выдержка из поиска); юридический статус не подтверждён. ([источник: openphilanthropy.org](https://www.openphilanthropy.org/grants/metaculus-platform-development-2024))
-- **Gartner** · US · действующий игрок · **SECONDARY**<br>Действующий поставщик платных исследований/консалтинга; выручка 2025 г. $6.5bn (ориентир только для закупок B2B-исследований). ([источник: financialcontent.com](https://www.financialcontent.com/article/bizwire-2026-2-3-gartner-reports-fourth-quarter-2025-financial-results))
-- **Good Judgment Inc** · US · действующий игрок · **UNKNOWN**<br>Коммерческая фирма суперпрогнозирования; источник не открывался.
-- **PredictIt** · US · платформа · **UNKNOWN**<br>Не изучалось.
-- **CFTC** · US · регулятор · **VERIFIED**<br>Предложила в июне 2026 г. определить факторы запрета контрактов на события как противоречащих общественным интересам. ([источник: govinfo.gov](https://www.govinfo.gov/content/pkg/FR-2026-06-12/html/2026-11854.htm))
-- **Kalshi** · US · действующий игрок · **VERIFIED**<br>Описана в работе Федрезерва как крупнейший федерально регулируемый рынок предсказаний под надзором CFTC. ([источник: federalreserve.gov](https://www.federalreserve.gov/econres/feds/kalshi-and-the-rise-of-macro-markets.htm))
-- **Good Judgment** · US · действующий игрок · **UNKNOWN**<br>Платный сервис суперпрогнозирования; официальный сайт отказал в загрузке (403), здесь ничего не проверено. ([источник: goodjudgment.com](https://goodjudgment.com/services/))
-- **Metaculus** · US · действующий игрок · **SECONDARY**<br>Платформа прогнозирования, чьи вопросы используются в академическом сравнении LLM; официальный сайт отказал в загрузке (403). ([источник: arxiv.org](https://arxiv.org/abs/2507.04562))
-- **Robinhood Markets** · US · претендент (назван в TARGET_MARKETS) · **VERIFIED**<br>Публичный брокер; годовая отчётность в SEC XBRL. Последняя строка выручки в данных R20: R20-720. ([источник: sec.gov](https://data.sec.gov/api/xbrl/companyfacts/CIK0001783879.json))
-- **Kalshi** · US · претендент (назван в TARGET_MARKETS) · **VERIFIED**<br>Биржа рынков предсказаний; по её собственной странице новостей в октябре 2026 г. привлекла Series G. См. R20-1388. ([источник: kalshi.com](https://news.kalshi.com/p/kalshi-series-g-40-billion-valuation))
-- **Robinhood Markets** · US · платформа · **VERIFIED**<br>Сообщает выручку и объёмы по контрактам на события; в июне 2026 г. запустила Rothera - биржу с лицензией CFTC, совместное предприятие с Susquehanna. ([источник: robinhood.com](https://investors.robinhood.com/news-releases/news-release-details/robinhood-reports-second-quarter-2026-results))
-- **Polymarket / Intercontinental Exchange** · US · действующий игрок (назван в TARGET_MARKETS) · **VERIFIED**<br>ICE согласилась инвестировать до $2bn в Polymarket при оценке ~$8bn до инвестиций (октябрь 2025 г.). ([источник: sec.gov](https://www.sec.gov/Archives/edgar/data/1571949/000094787125000890/ss5432176_ex9901.htm))
-- **Metaculus** · US · цель аутрича · **VERIFIED**<br>Действующая платформа прогнозирования и Public Benefit Corporation; финансируется грантами. ([источник: metaculus.com](https://www.metaculus.com/about/))
-- **Good Judgment Inc.** · US · цель аутрича · **VERIFIED**<br>Действующая; продаёт подписку на прогнозы FutureFirst, индивидуальные Superforecasts и обучение; цены не публикуются; указан грант Coefficient Giving от января 2026 г. ([источник: goodjudgment.com](https://goodjudgment.com/services/))
+- **Metaculus** · US · платформа · **SECONDARY** · R6-P21<br>Финансируется грантами Open Philanthropy (выдержка из поиска); юридический статус не подтверждён. ([источник: openphilanthropy.org](https://www.openphilanthropy.org/grants/metaculus-platform-development-2024))
+  - US · действующий игрок · **SECONDARY** · R14-P19<br>Платформа прогнозирования, чьи вопросы используются в академическом сравнении LLM; официальный сайт отказал в загрузке (403). ([источник: arxiv.org](https://arxiv.org/abs/2507.04562))
+  - US · цель аутрича · **VERIFIED** · R18-P03<br>Действующая платформа прогнозирования и Public Benefit Corporation; финансируется грантами. ([источник: metaculus.com](https://www.metaculus.com/about/))
+- **Gartner** · US · действующий игрок · **SECONDARY** · R6-P22<br>Действующий поставщик платных исследований/консалтинга; выручка 2025 г. $6.5bn (ориентир только для закупок B2B-исследований). ([источник: financialcontent.com](https://www.financialcontent.com/article/bizwire-2026-2-3-gartner-reports-fourth-quarter-2025-financial-results))
+- **Good Judgment Inc** · US · действующий игрок · **UNKNOWN** · R6-P23<br>Коммерческая фирма суперпрогнозирования; источник не открывался.
+- **PredictIt** · US · платформа · **UNKNOWN** · R6-P24<br>Не изучалось.
+- **Good Judgment** · US · действующий игрок · **UNKNOWN** · R14-P18<br>Платный сервис суперпрогнозирования; официальный сайт отказал в загрузке (403), здесь ничего не проверено. ([источник: goodjudgment.com](https://goodjudgment.com/services/))
+- **Robinhood Markets** · US · претендент (назван в TARGET_MARKETS) · **VERIFIED** · R20-P29<br>Публичный брокер; годовая отчётность в SEC XBRL. Последняя строка выручки в данных R20: R20-720. ([источник: sec.gov](https://data.sec.gov/api/xbrl/companyfacts/CIK0001783879.json))
+  - US · платформа · **VERIFIED** · R18-P01<br>Сообщает выручку и объёмы по контрактам на события; в июне 2026 г. запустила Rothera - биржу с лицензией CFTC, совместное предприятие с Susquehanna. ([источник: robinhood.com](https://investors.robinhood.com/news-releases/news-release-details/robinhood-reports-second-quarter-2026-results))
+- **Polymarket / Intercontinental Exchange** · US · действующий игрок (назван в TARGET_MARKETS) · **VERIFIED** · R18-P02<br>ICE согласилась инвестировать до $2 млрд в Polymarket при оценке ~$8bn до инвестиций (октябрь 2025 г.). ([источник: sec.gov](https://www.sec.gov/Archives/edgar/data/1571949/000094787125000890/ss5432176_ex9901.htm))
+- **Good Judgment Inc.** · US · цель аутрича · **VERIFIED** · R18-P04<br>Действующая; продаёт подписку на прогнозы FutureFirst, индивидуальные Superforecasts и обучение; цены не публикуются; указан грант Coefficient Giving от января 2026 г. ([источник: goodjudgment.com](https://goodjudgment.com/services/))
 
 </details>
 
@@ -190,5 +196,9 @@
 [← Назад: Цифровые медиа и реклама](digital_media_ads.ru.md) · [Все направления экосистемы](../ECOSYSTEM_DIRECTIONS.ru.md) · [Дальше: Препараты плазмы крови и гемостаз →](blood_plasma_biomed.ru.md)
 
 [↑ Наверх](#)
+
+**Последнее обновление:** 2026-12-30 · [EN](forecasting_prediction.md) · [RU](forecasting_prediction.ru.md)
+
+**Поддержать:** если эта работа для вас ценна — [asrp.tech/ru/patrons](https://asrp.tech/ru/patrons)
 
 <!-- nav-footer:end -->

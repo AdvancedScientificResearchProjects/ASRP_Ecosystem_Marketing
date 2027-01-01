@@ -104,6 +104,498 @@
    "check": "H3_numbers_missing",
    "match": "2024–2026",
    "reason": "fact correction: the first Kazpatent filing is 20 Jun 2025 (ASRP Patents Hub), so the Kazpatent range is 2025–2026, not 2024–2026."
+  },
+  {
+   "check": "H9_december_en_missing",
+   "matches": [
+    ": New here?** [ASRP in five minutes]\"",
+    ": Watch it in four minutes: **[The film]** · every contour and road step by step: **[From a course to a product and a role]** · how the dream projects fit together: **[the GMS map]** · what the picture was in the second qu\"",
+    ": Full page: **[The money wheel]** · find yourself in it: **[Your role in the ecosystem]** · the parts that already work, step by step: **[The wheel in action]**.\"",
+    ": [Ecosystem map]** clusters, component status, money flow; [interactive graph]\"",
+    ": [Site map]** every page of this repository, in English and Russian\"",
+    ":   Who this is for: investor, partner, patron, researcher, media \"",
+    ":   All detail pages (44) \"",
+    ": [Market analysis]** sourced figures for 30 markets and the pages behind them; entry points in [Market analysis] below\"",
+    ": [Interactive graph]** browser map of entities and connections, money-flow notes, source data\"",
+    ": Full list: [documentation index].\"",
+    ": On this page:** [How the ecosystem earns] · [At a glance] · [Where things are] · [Proof points] · [Component status] · [Research and patents] · [Partnerships] · [Paths to money] · [Funding] · [More detail] · [Contact]\"",
+    ":   Details: what lives where \"",
+    ": What ASRP is, how its parts reinforce each other, the strategic thesis and why this entry point exists, in the project's own words.\"",
+    ":   About ASRP: the main idea, one account, GMS, strategic thesis \"",
+    ":   Component lists (project's own, 2026-Q2; the GMS section is of 29 December 2026): live, in development, planned, GMS, research repositories \"",
+    ":   Taxonomy and money-flow diagrams \"",
+    ": Full page: [Ecosystem map and component status].\"",
+    ": Research and patents\"",
+    ": Patent applications and copyright\"",
+    ": Complete publication list: [whitepaper/README.md].\"",
+    ": Accreditations and timeline\"",
+    ":   Accreditations, registrations and the chronology of filings \"",
+    ": Contacts are [below]; the important notes and the license are in\"",
+    ": Each direction has its own funnel from research to revenue. The diagrams below are the project's own; click\"",
+    ": one to open the section with client, offer, proof and channel. Research tracks:\"",
+    ":   Research funnels (4 diagrams) \"",
+    ": [Agricultural Study → Agri Grants & Food Security]\"",
+    ":   Product funnels (4 diagrams) \"",
+    ": [ASRP.art → Objective Art Valuation]\"",
+    ": [DAAT Crystals → Premium Cognitive Enhancement]\"",
+    ":   Funding streams, how money is counted, funding stack \"",
+    ": Patron tiers, current patrons and ways to support: [Funding sources and patrons].\"",
+    ": Each block below opens in place and links to its full page.\"",
+    ":   Engagement strategy and logged cases \"",
+    ": [4. Investor outreach log — pending source list]\"",
+    ": Content-factory pipeline, channel inventory with reach figures and press topics:\"",
+    ":   Frequency ladder and content factory \"",
+    ":   Roadmap phases \"",
+    ": Sourced figures for 30 markets: start at the [Market analysis hub].\"",
+    ":   Entry points of the market analysis \"",
+    ": Sourced figures for 30 markets; every figure has a quote in a register. This block only points to the pages and says nothing about their conclusions.\"",
+    ": [Market analysis hub (start here)]** map of the analysis: what it covers, where to start, a table of every market\"",
+    ": Folder map: [docs/market/].\"",
+    ": Registry numbers are in [Proof points]. The ownership, UBO and corporate-affiliation disclaimer is on the full page: [Legal entities and registry verification].\"",
+    ":   Registry data of both entities \"",
+    ": Ecosystem valuation (potential, not realized)\"",
+    ":   Ecosystem valuation: methods, ranges and caveats \"",
+    ":   For maintainers: repository structure and rebuild \"",
+    ": │     # this showcase, two languages\"",
+    ": The badge row before 2026-12-21 (replaced by the six family-style badges at the top; kept here for the record and the no-loss check):\""
+   ],
+   "reason": "Label of a folded block, a heading, or a sentence that only pointed at a page or a figure of the long main page of 30 December 2026. The blocks and copies it introduced left the short hub; the pages it pointed at are linked from README, docs/README and docs/OLD_README_LINKS, and the headings have rows there."
+  },
+  {
+   "check": "H9_december_en_missing",
+   "matches": [
+    ": All projects earn through one circle, the money wheel. Part of it already runs, part is built and waiting to be switched on, part is planned; the figure says which is which.\"",
+    ": 1. **Attention.** The journal, ASRP.media, social channels, press and AI answers bring a reader.\"",
+    ": 2. **One account.** The reader registers once (ASRP ID) and is recognised in every connected product.\"",
+    ": 3. **Points of sale.** School courses, goods, paid reading, ASRP.art, support for authors.\"",
+    ": 5. **Research.** The platform's share is meant for research, which produces the next publications, courses and goods.\"",
+    ": open research earns trust, and trust brings a grant *Applications filed, no grant received yet\"",
+    ": Every detail page ends with its own \\\"Evidence status\\\" section that does the same for the statements on that\"",
+    ": **If this work is useful to you — support us:** ** ** · 7 patron tiers from\"",
+    ": Denis Banchenko (Founder & CEO), Valeria Ovseannicova (Founder), Mykhailo Kapustin (CTO): [Team].\"",
+    ": Potential, not realized; owner-stated sales; caveats inside →\"",
+    ": The four lenses are never summed. Methods, ranges, sources and caveats: [docs/VALUATION.md] · [Caveats].\"",
+    ": ТОО «Перспективные Научно-Исследовательские Разработки» (ТОО ПНИР)\"",
+    ": \\\"Evidence status\\\" section at the end of each page says where. Some defense-facing\"",
+    ": materials require an NDA. The full notes are in\"",
+    ": Last updated:** 2026-12-29 · [↑ Back to top] · [EN] · [RU]\"",
+    ": Support:** if this work is valuable to you — [asrp.tech/en/patrons]\""
+   ],
+   "reason": "Reworded on purpose for the short hub of 30 December 2026: the same statement stands in shorter or newer words on README (wheel steps, contacts, licence, patron line) or on docs/MONEY_WHEEL, docs/FUNDING, docs/PARTNERSHIPS_AND_TERMS, docs/VALUATION_SUMMARY."
+  },
+  {
+   "check": "H9_december_ru_missing",
+   "matches": [
+    ": Впервые здесь?** [ASRP за пять минут]\"",
+    ": Посмотреть за четыре минуты: **[Фильм]** · каждый контур и каждая дорога по шагам: **[От курса до товара и роли]** · как связаны проекты о снах: **[карта GMS]** · как всё выглядело во втором квартале: **[2 квартал 2026]\"",
+    ": Вся страница: **[Колесо денег]** · найти в нём себя: **[Ваша роль в экосистеме]** · какие части уже действуют, по шагам: **[Колесо в действии]**.\"",
+    ": Как подключиться\"",
+    ": [Карта экосистемы]** кластеры, статус компонентов, потоки денег; [интерактивный граф]\"",
+    ": [Карта сайта]** все страницы этого репозитория на русском и английском\"",
+    ":   Для кого это: инвестор, партнёр, меценат, исследователь, медиа \"",
+    ":   Все подробные страницы (44) \"",
+    ": [Анализ рынков]** цифры из источников по 30 рынкам и страницы за ними; точки входа — в разделе [Анализ рынков] ниже\"",
+    ": [Интерактивный граф]** карта сущностей и связей в браузере, заметки о потоках денег, исходные данные\"",
+    ": Полный список: [указатель документации].\"",
+    ": На этой странице:** [Как экосистема зарабатывает] · [Коротко] · [Где что лежит] · [Подтверждения] · [Статус компонентов] · [Исследования и патенты] · [Партнёрство] · [Пути к деньгам] · [Финансирование] · [Подробнее] · [К\"",
+    ": Что такое ASRP, как её части усиливают друг друга, стратегический тезис и зачем нужна эта точка входа — словами самого проекта.\"",
+    ":   О проекте: главная мысль, один аккаунт, GMS, стратегический тезис \"",
+    ":   Списки компонентов (собственные списки проекта, 2026-Q2; раздел о GMS — на 29 декабря 2026): работает, в разработке, в планах, GMS, исследовательские репозитории \"",
+    ":   Схемы таксономии и потоков денег \"",
+    ": Полная страница: [Карта экосистемы и статус компонентов].\"",
+    ": Исследования и патенты\"",
+    ": Патентные заявки и авторское право\"",
+    ": Аккредитации и хронология\"",
+    ":   Аккредитации, регистрации и хронология подач \"",
+    ": Контакты — [ниже]; важные примечания и лицензия — на странице\"",
+    ": У каждого направления своя воронка от исследования к выручке. Схемы ниже — собственные схемы проекта; по\"",
+    ": клику открывается раздел с клиентом, оффером, доказательством и каналом. Исследовательские направления:\"",
+    ":   Воронки исследований (4 схемы) \"",
+    ": [Агро-исследование → Агро-гранты и продовольственная безопасность]\"",
+    ":   Воронки продуктов (4 схемы) \"",
+    ": [ASRP.art → Объективная оценка искусства]\"",
+    ": [DAAT-кристаллы → Премиум когнитивное усиление]\"",
+    ":   Потоки финансирования, как считаются деньги, стек финансирования \"",
+    ": Уровни меценатства, текущие меценаты и способы поддержать:\"",
+    ": Каждый блок ниже раскрывается на месте и ведёт на свою полную страницу.\"",
+    ":   Стратегия аутрича и журнал случаев \"",
+    ": Записанные случаи:\"",
+    ": [4. Журнал аутрича к инвесторам — ожидает исходного списка]\"",
+    ": Конвейер контент-завода, перечень каналов с охватами и темы в прессе:\"",
+    ":   Частотная лестница и контент-завод \"",
+    ":   Этапы дорожной карты \"",
+    ": Цифры из источников по 30 рынкам: начните с [хаба анализа рынков].\"",
+    ":   Точки входа в анализ рынков \"",
+    ": Цифры из источников по 30 рынкам; у каждой цифры в реестре есть цитата. Блок только указывает на страницы и ничего не говорит об их выводах.\"",
+    ": [Хаб анализа рынков (начать здесь)]** карта анализа: что он охватывает, с чего начать, таблица всех рынков\"",
+    ": Номера в реестрах — в разделе [Подтверждения]. Оговорка о структуре владения, бенефициарном контроле и корпоративной принадлежности — на полной странице: [Юридические лица и публичная верификация].\"",
+    ":   Данные реестров по обоим юрлицам \"",
+    ": Оценка экосистемы (потенциал, не реализовано)\"",
+    ":   Оценка экосистемы: методы, диапазоны и оговорки \"",
+    ":   Для сопровождающих: структура репозитория и пересборка \"",
+    ": │     # эта витрина на двух языках\"",
+    ": Строка значков до 2026-12-21 (заменена шестью значками в стиле семейства вверху; сохранена здесь для истории и проверки на потери):\""
+   ],
+   "reason": "Label of a folded block, a heading, or a sentence that only pointed at a page or a figure of the long main page of 30 December 2026. The blocks and copies it introduced left the short hub; the pages it pointed at are linked from README, docs/README and docs/OLD_README_LINKS, and the headings have rows there."
+  },
+  {
+   "check": "H9_december_ru_missing",
+   "matches": [
+    ": Все проекты зарабатывают одним кругом — это колесо денег. Часть круга уже работает, часть построена и ждёт включения, часть в планах; на схеме видно, что есть что.\"",
+    ": 1. **Внимание.** Журнал, ASRP.media, соцсети, пресса и ответы ИИ приводят читателя.\"",
+    ": 2. **Один аккаунт.** Читатель регистрируется один раз (ASRP ID), и его узнаёт каждый подключённый продукт.\"",
+    ": 3. **Точки продажи.** Курсы школы, товары, платное чтение, ASRP.art, поддержка авторов.\"",
+    ": 4. **Общая оплата экосистемы.** Одна оплата через asrp.tech: 80 % автору или продавцу, 20 % платформе.\"",
+    ": открытые исследования создают доверие, а доверие приводит грант *Заявки поданы, грантов пока нет\"",
+    ": Каждая подробная страница заканчивается своим разделом «Статус подтверждений», который делает то же самое\"",
+    ": для утверждений этой страницы.\"",
+    ": **Если эта работа вам полезна — поддержите нас:** ** ** · 7 уровней\"",
+    ": Информация для инвесторов (модели сотрудничества без передачи долей; не оферта, доходность не обещается):  \"",
+    ": Потенциал, не реализовано; продажи со слов владельца; оговорки внутри →\"",
+    ": ТОО «Перспективные Научно-Исследовательские Разработки» (ТОО ПНИР)\"",
+    ": «Статус подтверждений» в конце каждой страницы. Часть оборонных материалов требует NDA. Полный текст примечаний — в разделе\"",
+    ": Поддержать:** если эта работа для вас ценна — [asrp.tech/ru/patrons]\""
+   ],
+   "reason": "Reworded on purpose for the short hub of 30 December 2026: the same statement stands in shorter or newer words on README (wheel steps, contacts, licence, patron line) or on docs/MONEY_WHEEL, docs/FUNDING, docs/PARTNERSHIPS_AND_TERMS, docs/VALUATION_SUMMARY."
+  },
+  {
+   "check": "H9_december_en_missing",
+   "matches": [
+    ": an article brings a buyer, and the media earns a share",
+    ": dreams go through GMS to GFS and become forecasts",
+    ": an open study trains engineers who can take contracts",
+    ": a market for dreams, insights and art pays for science",
+    ": readers of dream stories buy goods for the night"
+   ],
+   "reason": "Acceptance review of 30 December 2026: the old sentence voiced a plan as a fact. The same contour stands in the table of README with 'is meant to' and the stage of each part (docs/data/hub.json); no fact was dropped."
+  },
+  {
+   "check": "H9_december_ru_missing",
+   "matches": [
+    ": статья приводит покупателя, и СМИ получает долю",
+    ": сны идут через GMS в GFS и становятся прогнозами",
+    ": открытое исследование готовит инженеров, которые могут брать контракты",
+    ": рынок снов, озарений и искусства оплачивает науку",
+    ": читатели материалов о снах покупают товары для ночи"
+   ],
+   "reason": "Acceptance review of 30 December 2026: the old sentence voiced a plan as a fact. The same contour stands in the table of README.ru with «по замыслу» and the stage of each part (docs/data/hub.json); no fact was dropped."
+  },
+  {
+   "check": "H9_december_ru_missing",
+   "match": ": Искусственный интеллект забирает рутинную умственную работу",
+   "reason": "Acceptance review of 30 December 2026: plainer Russian for the same sentence on README.ru («приборы» for «инструменты», «люди смогут обмениваться результатами»)."
+  },
+  {
+   "check": "H9_december_en_missing",
+   "match": ": ASRP Ecosystem header drawn as a building in section.",
+   "reason": "Text equivalent of a banner that is no longer shown (a building; since 30 December 2026 the header is an observatory). Its Q2 counts 4, 12 and 3 stand on docs/STATUS_TODAY, docs/AT_A_GLANCE and docs/HISTORY_2026Q2; studies, publications, applications and legal entities stand on docs/RESEARCH_AND_IP and docs/LEGAL_ENTITIES. The old banner itself is kept in archive/docs/assets/banner/."
+  },
+  {
+   "check": "H9_december_ru_missing",
+   "match": ": Шапка «Экосистема ASRP» нарисована как здание в разрезе.",
+   "reason": "Text equivalent of a banner that is no longer shown (a building; since 30 December 2026 the header is an observatory). Its Q2 counts 4, 12 and 3 stand on docs/STATUS_TODAY.ru, docs/AT_A_GLANCE.ru and docs/HISTORY_2026Q2.ru; studies, publications, applications and legal entities stand on docs/RESEARCH_AND_IP.ru and docs/LEGAL_ENTITIES.ru. The old banner itself is kept in archive/docs/assets/banner/."
+  },
+  {
+   "check": "H2_urls_missing",
+   "match": "github.com/denisbanchenko/Kazpatent_",
+   "reason": "Corrected fact, 30 December 2026: the links to the Kazpatent repositories of a personal account were removed, because they lead to a private person's account; every application number, title and examination status stays on docs/RESEARCH_AND_IP, now without the column and the link label that led there."
+  },
+  {
+   "check": "H9_december_en_missing",
+   "matches": [
+    "url: https://github.com/denisbanchenko/Kazpatent_",
+    " · Status · Public Repo",
+    "KZ 2025/1096.1 ✅ Formal exam done",
+    "KZ 2025/1097.1 ✅ Formal exam done",
+    "KZ 2025/1095.1 ✅ Formal exam done",
+    "KZ 2025/0914.1 (399693) ✅ Formal exam done",
+    "no patent application ✅ Registered (US) [documentation repo]"
+   ],
+   "reason": "Corrected fact, 30 December 2026: the links to the Kazpatent repositories of a personal account were removed, because they lead to a private person's account; every application number, title and examination status stays on docs/RESEARCH_AND_IP, now without the column and the link label that led there."
+  },
+  {
+   "check": "H9_december_en_missing",
+   "matches": [
+    "how all projects earn through one circle",
+    "How the income lines close into one circle"
+   ],
+   "reason": "Corrected fact, 30 December 2026: not every project earns through one circle (contract engineering, gifts, grants and orders go past the shared payment). docs/MONEY_WHEEL now says that the wheel is only the path of a sale through the shared payment; the steps, contours and inflows are all kept there."
+  },
+  {
+   "check": "H9_december_en_missing",
+   "matches": [
+    "8. Neurointerface affiliate sale"
+   ],
+   "reason": "Corrected fact, 30 December 2026: the owner reports one sale through a partner's referral programme, which proves no mechanism. docs/TRACK_RECORD keeps the case under the title that says so; the old anchor still leads there."
+  },
+  {
+   "check": "H9_december_ru_missing",
+   "matches": [
+    "url: https://github.com/denisbanchenko/Kazpatent_",
+    " · Статус · Публичный репо",
+    "KZ 2025/1096.1 Ответ на формальную экспертизу",
+    "KZ 2025/1097.1 ✅ Формальная",
+    "KZ 2025/1095.1 ✅ Формальная",
+    "KZ 2025/0914.1 (399693) Ожидает",
+    "патентной заявки нет ✅ Зарегистрировано (США) [репозиторий документации]"
+   ],
+   "reason": "Corrected fact, 30 December 2026: the links to the Kazpatent repositories of a personal account were removed, because they lead to a private person's account; every application number, title and examination status stays on docs/RESEARCH_AND_IP, now without the column and the link label that led there."
+  },
+  {
+   "check": "H9_december_ru_missing",
+   "matches": [
+    "как все проекты зарабатывают одним кругом",
+    "Как линии дохода сходятся в один круг"
+   ],
+   "reason": "Corrected fact, 30 December 2026: not every project earns through one circle (contract engineering, gifts, grants and orders go past the shared payment). docs/MONEY_WHEEL now says that the wheel is only the path of a sale through the shared payment; the steps, contours and inflows are all kept there."
+  },
+  {
+   "check": "H9_december_ru_missing",
+   "matches": [
+    "8. Партнёрская продажа нейроинтерфейса"
+   ],
+   "reason": "Corrected fact, 30 December 2026: the owner reports one sale through a partner's referral programme, which proves no mechanism. docs/TRACK_RECORD keeps the case under the title that says so; the old anchor still leads there."
+  },
+  {
+   "check": "H9_december_en_missing",
+   "matches": [
+    "All results are preliminary, and no clinical validation exists"
+   ],
+   "reason": "a general sentence added on 19-21 December, removed on 30 December 2026; what is said about one particular experiment stays"
+  },
+  {
+   "check": "H9_december_ru_missing",
+   "matches": [
+    "репозиторий. Все результаты предварительные, клинической валидации нет"
+   ],
+   "reason": "a general sentence added on 19-21 December, removed on 30 December 2026; what is said about one particular experiment stays"
+  },
+  {
+   "check": "H9_december_en_missing",
+   "matches": [
+    "[How ASRP earns: the film]"
+   ],
+   "reason": "The old film is no longer shown and a new one is being made (30 December 2026); docs/VIDEO says so."
+  },
+  {
+   "check": "H9_december_ru_missing",
+   "matches": [
+    "[Как зарабатывает ASRP: фильм]"
+   ],
+   "reason": "The old film is no longer shown and a new one is being made (30 December 2026); docs/VIDEO says so."
+  },
+  {
+   "check": "H9_december_en_missing",
+   "matches": [
+    "[ASRP.science journal]"
+   ],
+   "reason": "ASRP.science carries out research and publishes it (owner, 30 December 2026); the description of its page says both."
+  },
+  {
+   "check": "H9_december_en_missing",
+   "matches": [
+    "[Ecosystem]** strategic thesis"
+   ],
+   "reason": "The original description of the page came back first (docs/data/site_map.json); the words added in December follow it."
+  },
+  {
+   "check": "H9_december_en_missing",
+   "matches": [
+    "shipment pending, and 60 bars"
+   ],
+   "reason": "The original sentence of the front page came back word for word on docs/AT_A_GLANCE; the December addition about the name of the chocolate follows it."
+  },
+  {
+   "check": "H9_december_ru_missing",
+   "matches": [
+    "заявлены как проданные («Канал 19»",
+    "и [как считаются деньги]. Затратные"
+   ],
+   "reason": "The original sentence of the front page came back word for word on docs/AT_A_GLANCE; the December addition about the name of the chocolate follows it."
+  },
+  {
+   "check": "H9_december_en_missing",
+   "matches": [
+    "(12), see the lists below",
+    "components with a working prototype, a patent application"
+   ],
+   "reason": "The original explanation of the labels came back word for word on docs/STATUS_TODAY instead of the shortened December one."
+  },
+  {
+   "check": "H9_december_ru_missing",
+   "matches": [
+    "В активной разработке (12)",
+    "проекта для компонентов с работающим прототипом"
+   ],
+   "reason": "The original explanation of the labels came back word for word on docs/STATUS_TODAY instead of the shortened December one."
+  },
+  {
+   "check": "H9_december_en_missing",
+   "matches": [
+    "How the ecosystem earns",
+    "**Research and evidence:**",
+    "**School:** [School texts]",
+    "**Press and media:**",
+    "**Shared knowledge:**",
+    "**Engineering work:**",
+    "*You are here:*"
+   ],
+   "reason": "Navigation of the long December front page; the same repositories with their links stand on docs/WHERE_THINGS_ARE."
+  },
+  {
+   "check": "H9_december_ru_missing",
+   "matches": [
+    "Как экосистема зарабатывает",
+    "**Исследования и доказательная база:**",
+    "**Школа:** [Тексты школы]",
+    "**Пресса и медиа:**",
+    "**Общие знания:**",
+    "**Инженерная работа:**",
+    "*Вы здесь:*",
+    "Подробно: что где лежит"
+   ],
+   "reason": "Navigation of the long December front page; the same repositories with their links stand on docs/WHERE_THINGS_ARE."
+  },
+  {
+   "check": "H9_december_en_missing",
+   "matches": [
+    "the buyer studies and is meant to check the next crystals",
+    "recognised revenue, costs, margin, cash flow not published"
+   ],
+   "reason": "the words stand in the same row; the table is two columns wide for the phone, so a column label now stands between the cells"
+  },
+  {
+   "check": "H9_december_ru_missing",
+   "matches": [
+    "признанная выручка, расходы, маржа, денежный поток не публикуются"
+   ],
+   "reason": "the words stand in the same row; the table is two columns wide for the phone, so a column label now stands between the cells"
+  },
+  {
+   "check": "H9_december_en_missing",
+   "matches": [
+    "CSO** Ivan Savelev",
+    "Chief Scientific Officer",
+    "SAIE** Kyryl Zmiienko",
+    "Senior AI Engineer — research analysis, repositories, AI pipelines",
+    "LFED** Andrii Kryliuk",
+    "Lead Front-End Developer",
+    "LBED** Aleksandr Gromyko",
+    "Lead Backend Developer"
+   ],
+   "reason": "the team today is three people as of 30 December 2026; the co-authors stay named at their papers"
+  },
+  {
+   "check": "H9_december_ru_missing",
+   "matches": [
+    "CSO** Иван Савельев",
+    "Научный директор",
+    "SAIE** Кирилл Змиенко",
+    "Старший AI-инженер — анализ исследований, репозитории, AI-пайплайны",
+    "LFED** Андрей Крылюк",
+    "Ведущий Front-End разработчик",
+    "LBED** Александр Громыко"
+   ],
+   "reason": "the team today is three people as of 30 December 2026; the co-authors stay named at their papers"
+  },
+  {
+   "check": "H9_december_en_missing",
+   "matches": [
+    "Advanced Scientific Research Projects (ASRP)** is an early-stage private research group"
+   ],
+   "reason": "a general sentence added on 19-21 December, removed on 30 December 2026; what is said about one particular experiment stays"
+  },
+  {
+   "check": "H9_december_ru_missing",
+   "matches": [
+    "5. **Исследования.** Доля платформы предназначена для исследований, а они дают"
+   ],
+   "reason": "docs/MONEY_WHEEL, step 5, says the same in full: the platform share is meant for research, and research gives new publications, courses and goods"
+  },
+  {
+   "check": "H9_december_ru_missing",
+   "matches": [
+    ": **Чего эта страница не утверждает.** Признанная выручка не публикуется (расходы, маржа и денежный поток"
+   ],
+   "reason": "The label was changed on 30 December 2026: docs/AT_A_GLANCE now says \"Деньги и договоры сегодня\"; every fact under it stays"
+  },
+  {
+   "check": "H9_december_ru_missing",
+   "match": "Главная мысль простыми словами.** Искусственный интеллект забирает рутинную умственную работу",
+   "reason": "Our own December paragraph on docs/ECOSYSTEM.ru.md was rewritten on 30 December 2026 after the owner's ruling that research, not the school, is the centre: it now says that ASRP studies where new ideas and images come from, teaches people to notice and record them, and wants to secure them for the author. The stages named (school and dream-diary bot work; recording of rights and the exchange are planned) are kept. The old wording remains in archive/README_2026-12-30_pre-hub.ru.md."
+  },
+  {
+   "check": "H9_december_ru_missing",
+   "matches": [
+    "[Экосистема на 2 квартал 2026 года]** история: девять рисунков 2 квартала 2026",
+    "На 29 декабря 2026. Рисунок 2 квартала 2026 — в [истории]."
+   ],
+   "reason": "On 30 December 2026 the owner asked for a section \"Quarterly reports\" and for the format Q2 2026 in both languages. The former page keeps its address and anchors (docs/HISTORY_2026Q2) and is now titled \"Q2 2026: an archive review of nine figures\"; the caption under each current figure now reads \"The Q2 2026 figure is in the quarterly report\" and leads to the same anchor. No fact is removed."
+  },
+  {
+   "check": "H9_december_en_missing",
+   "match": "[The ecosystem as of Q2 2026]** history: the nine Q2 2026 figures",
+   "reason": "On 30 December 2026 the owner asked for a section \"Quarterly reports\" and for the format Q2 2026 in both languages. The former page keeps its address and anchors (docs/HISTORY_2026Q2) and is now titled \"Q2 2026: an archive review of nine figures\"; the caption under each current figure now reads \"The Q2 2026 figure is in the quarterly report\" and leads to the same anchor. No fact is removed."
+  },
+  {
+   "check": "H9_december_ru_missing",
+   "matches": [
+    "**Что есть сегодня.** 4 публичных сервиса в сети, 12 компонентов, которые проект относит к активной",
+    "страницы написаны словами самого проекта, на 2 квартал 2026.",
+    "Во 2 квартале 2026 собственный список проекта был таким.",
+    "Списки ниже — собственные списки проекта на 2 квартал 2026."
+   ],
+   "reason": "On 30 December 2026 the owner asked that the pages speak in the team's voice. In these lines \"проект\" became \"мы\" / \"наш\" (\"которые мы относим\", \"нашими собственными словами\", \"наш собственный список\"). Dates, numbers, sources and the notes that nothing was independently verified are unchanged; every changed sentence is listed in docs/qa/TEXT_CHANGES.ru.md under \"Голос команды\"."
+  },
+  {
+   "check": "H9_december_en_missing",
+   "matches": [
+    "**Who is behind it.** Founders: Denis Banchenko (Founder & CEO) and Valeria Ovseannicova (Founder). CTO: Mykhailo Kapustin.",
+    "Role · Name",
+    "Founder, CBE** Valeria Ovseannicova",
+    "CTO, Co-Founder** Mykhailo Kapustin",
+    "Founder & CEO** Denis Banchenko",
+    "Founder, strategic direction"
+   ],
+   "reason": "The current team follows the leadership order in whitepaper/README.ru.md and the Dec 31 request. AT_A_GLANCE and TEAM give all three names and roles, with the strategy remit in the CEO profile. Portraits replace the old table headings. tests/test_hub.py checks the order in both languages."
+  },
+  {
+   "check": "H9_december_en_missing",
+   "matches": [
+    "Source: [asrp.tech/ru/team] · the live site is the source of truth."
+   ],
+   "reason": "The ASRP team link remains in TEAM. The dated team roster is maintained in ASRP memory, so the external site is no longer described as the definitive roster."
+  },
+  {
+   "check": "H9_december_en_missing",
+   "matches": [
+    "Chief Biomedical Engineer — plasma/agri/yeast protocol authorship, reproduction"
+   ],
+   "reason": "The former blanket protocol claim was unverified. TEAM links to the plasma and yeast methods and identifies Valeria as co-author of report 003 including agriculture. The archived wording is recorded in docs/qa/TEXT_CHANGES.ru.md."
+  },
+  {
+   "check": "H9_december_ru_missing",
+   "matches": [
+    "**Кто за этим стоит.** Основатели: Денис Банченко (основатель и генеральный директор (CEO)) и Валерия Овсянникова (основатель). CTO: Михаил Капустин.",
+    "Должность · Имя",
+    "CTO, сооснователь** Михаил Капустин",
+    "Основатель, стратегия"
+   ],
+   "reason": "The current team follows the leadership order in whitepaper/README.ru.md and the Dec 31 request. AT_A_GLANCE and TEAM give all three names and roles, with the strategy remit in the CEO profile. Portraits replace the old table headings. tests/test_hub.py checks the order in both languages."
+  },
+  {
+   "check": "H9_december_ru_missing",
+   "matches": [
+    "Источник: [asrp.tech/ru/team] · Актуальные данные — на сайте."
+   ],
+   "reason": "The ASRP team link remains in TEAM. The dated team roster is maintained in ASRP memory, so the external site is no longer described as the definitive roster."
+  },
+  {
+   "check": "H9_december_ru_missing",
+   "matches": [
+    "Главный биомедицинский инженер — авторство и воспроизведение протоколов (плазма/агро/дрожжи)"
+   ],
+   "reason": "The former blanket protocol claim was unverified. TEAM links to the plasma and yeast methods and identifies Valeria as co-author of report 003 including agriculture. The archived wording is recorded in docs/qa/TEXT_CHANGES.ru.md."
   }
  ]
 }

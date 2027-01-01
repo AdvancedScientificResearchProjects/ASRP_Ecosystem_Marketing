@@ -1,12 +1,16 @@
 **English | [Русский](MARKET_METHODOLOGY.ru.md)** <!-- nav:start -->
 
-[← ASRP Ecosystem](../../README.md) · [Documentation index](../README.md) · [Market analysis hub](../MARKET_ANALYSIS.md) · **Methodology**
+[ASRP ecosystem](../../README.md) → [For partners and patrons](../sections/PARTNERS_AND_PATRONS.md) → [Market analysis hub](../MARKET_ANALYSIS.md) → **Methodology**
 
 <div align="center">
 
-# validate the registers
+# ASRP Ecosystem — Market Analysis: Methodology and Comparability Rules
 
 </div>
+
+<picture><source media="(max-width: 600px)" srcset="../assets/sections/header-market-market-methodology-mobile.en.svg"><img src="../assets/sections/header-market-market-methodology.en.svg" width="100%" alt="The period and unit are known. Before comparing the figures, we also need to establish what each figure covers."></picture>
+
+*The period and unit are known. Before comparing the figures, we also need to establish what each figure covers.*
 
 This page states the rules of the analysis: the evidence rule, the register files, the status vocabulary and the steps that rebuild every page. It is for reviewers who want to check how a figure reached a page. Each register file is described in [data/README.md](data/README.md).
 
@@ -229,5 +233,9 @@ The outputs are the [cross-market evidence matrix](data/MARKET_MATRIX.csv), one 
 **Related:** [Market analysis hub](../MARKET_ANALYSIS.md) · [Folder map](README.md) · [Sixteen findings](FINDINGS.md) · [Beyond market size](BEYOND_MARKET_SIZE.md) · [Methodology](MARKET_METHODOLOGY.md) · [Direction debates](DIRECTION_DEBATES.md) · [Product segments](PRODUCT_SEGMENTS.md) · [Valuation reconciliation](VALUATION_RECONCILIATION.md) · [Data registers](data/README.md)
 
 [↑ Back to top](#)
+
+**Last updated:** 2026-12-30 · [EN](MARKET_METHODOLOGY.md) · [RU](MARKET_METHODOLOGY.ru.md)
+
+**Support:** if this work is valuable to you — [asrp.tech/en/patrons](https://asrp.tech/en/patrons)
 
 <!-- nav-footer:end -->

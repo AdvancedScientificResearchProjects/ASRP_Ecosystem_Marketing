@@ -16,6 +16,7 @@ tools/build_market_pages.py.
 `check_links()` is the link checker used by tools/market_audit.py and tests/test_market_nav.py: every relative link
 and `#anchor` must resolve (GitHub slug rules, Cyrillic headings included).
 """
+import json
 import os
 import re
 import urllib.parse
@@ -38,6 +39,7 @@ MAP = "docs/market/README"
 MKTS = "docs/market/markets/README"
 ROOT_README = "README"
 DOCS_README = "docs/README"
+SECTION = "docs/sections/PARTNERS_AND_PATRONS"      # the section of docs/data/site_map.json that holds the market pages
 
 SHORT = {
     HUB: ("Market analysis hub", "Хаб анализа рынков"), METH: ("Methodology", "Методология"),
@@ -49,11 +51,11 @@ SHORT = {
     FIND: ("Sixteen findings", "Шестнадцать выводов"), BEYOND: ("Beyond market size", "За пределами размера рынка"),
 }
 S = {
-    "en": dict(sw="**English | [Русский](%s)**", root="ASRP Ecosystem", docs="Documentation index", on="On this page",
+    "en": dict(sw="**English | [Русский](%s)**", root="ASRP ecosystem", docs="For partners and patrons", on="On this page",
                related="Related", prev="Previous", nxt="Next", allm="All markets", allv="All target verticals",
                alle="All ecosystem directions", hub="Market analysis hub", missing="none",
                see="See also", top="Back to top", deb="Direction debates"),
-    "ru": dict(sw="**[English](%s) | Русский**", root="Экосистема ASRP", docs="Указатель документации", on="На этой странице",
+    "ru": dict(sw="**[English](%s) | Русский**", root="Экосистема ASRP", docs="Партнёрам и меценатам", on="На этой странице",
                related="Связанные страницы", prev="Назад", nxt="Дальше", allm="Все рынки", allv="Все целевые вертикали",
                alle="Все направления экосистемы", hub="Хаб анализа рынков", missing="нет",
                see="См. также", top="Наверх", deb="Дебаты по направлениям"),
@@ -134,20 +136,45 @@ def prev_next_line(path, lang, parent, prev, nxt):
     return " · ".join(parts)
 
 
-def nav_header(path, title, purpose, h2s, parent=None, prev=None, nxt=None, note=None, crumb_name=None, see_also=None):
+MEDIA = "(max-width: 600px)"
+_HEADERS = None
+
+
+def header_picture(path):
+    """The lines of the header picture of a page (picture, its description in italics), or [] when the page has none.
+    The pictures are listed in docs/data/market_headers.json; the description is plain text, shown unfolded."""
+    global _HEADERS
+    if _HEADERS is None:
+        f = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "docs", "data", "market_headers.json")
+        _HEADERS = json.load(open(f, encoding="utf-8"))["pages"] if os.path.exists(f) else {}
+    lang = lang_of(path)
+    h = _HEADERS.get(path[:-6] if lang == "ru" else path[:-3])
+    if not h:
+        return []
+    src = rel(path, "docs/assets/sections/%s.%s.svg" % (h["header"], lang))
+    mob = rel(path, "docs/assets/sections/%s-mobile.%s.svg" % (h["header"], lang))
+    alt = h[lang].replace("&", "&amp;").replace('"', "&quot;").replace("<", "&lt;").replace(">", "&gt;")
+    return ['<picture><source media="%s" srcset="%s"><img src="%s" width="100%%" alt="%s"></picture>' % (MEDIA, mob, src, alt), "",
+            "*%s*" % h[lang], ""]
+
+
+def nav_header(path, title, purpose, h2s, parent=None, prev=None, nxt=None, note=None, crumb_name=None, see_also=None, intro=None):
     """The header region (without a trailing newline). `path` is the root-relative page path in its own language;
     `parent` is the index stem for pages below VERTICALS / ECOSYSTEM_DIRECTIONS; `crumb_name` is the name shown for the page."""
     lang = lang_of(path)
     s = S[lang]
     stem = path[:-6] if lang == "ru" else path[:-3]
-    crumbs = [lnk(path, ext(ROOT_README, lang), "← " + s["root"]), lnk(path, ext(DOCS_README, lang), s["docs"])]
+    crumbs = [lnk(path, ext(ROOT_README, lang), s["root"]), lnk(path, ext(SECTION, lang), s["docs"])]
     if stem != HUB:
         crumbs.append(lnk(path, ext(HUB, lang), SHORT[HUB][lang == "ru"]))
     if parent:
         crumbs.append(lnk(path, ext(parent, lang), SHORT[parent][lang == "ru"]))
     crumbs.append(crumb_name or SHORT.get(stem, (title, title))[lang == "ru"])
-    o = [s["sw"] % os.path.basename(twin(path)) + " " + START, "", " · ".join(crumbs[:-1]) + " · **" + crumbs[-1] + "**", "",
-         '<div align="center">', "", "# " + title, "", "</div>", "", purpose, ""]
+    o = [s["sw"] % os.path.basename(twin(path)) + " " + START, "", " → ".join(crumbs[:-1]) + " → **" + crumbs[-1] + "**", "",
+         '<div align="center">', "", "# " + title, "", "</div>", ""]
+    if intro:
+        o += [intro, ""]
+    o += header_picture(path) + [purpose, ""]
     if note:
         o += [note, ""]
     if prev is not None or nxt is not None:
@@ -160,6 +187,20 @@ def nav_header(path, title, purpose, h2s, parent=None, prev=None, nxt=None, note
     return "\n".join(o)
 
 
+UPDATED = "2026-12-30"
+ENDING = {"en": ("Last updated", "Back to top", "Support", "if this work is valuable to you"),
+          "ru": ("Последнее обновление", "Наверх", "Поддержать", "если эта работа для вас ценна")}
+
+
+def ending(path, top="#", with_top=True):
+    """The two last lines of a page, the same as on README and in the other ASRP hubs."""
+    lang = lang_of(path)
+    upd, back, sup, why = ENDING[lang]
+    name = os.path.basename(path)[:-6 if lang == "ru" else -3]
+    line = ["**%s:** %s" % (upd, UPDATED)] + (["[↑ %s](%s)" % (back, top)] if with_top else []) + ["[EN](%s.md)" % name, "[RU](%s.ru.md)" % name]
+    return [" · ".join(line), "", "**%s:** %s — [asrp.tech/%s/patrons](https://asrp.tech/%s/patrons)" % (sup, why, lang, lang)]
+
+
 def nav_footer(path, parent=None, prev=None, nxt=None):
     lang = lang_of(path)
     s = S[lang]
@@ -167,7 +208,10 @@ def nav_footer(path, parent=None, prev=None, nxt=None):
     o = [FSTART, "", "---", "", "**%s:** %s" % (s["related"], " · ".join(rel_)), ""]
     if prev is not None or nxt is not None:
         o += [prev_next_line(path, lang, parent, prev, nxt), ""]
-    o += ["[↑ %s](#)" % s["top"], "", FEND]
+    o += ["[↑ %s](#)" % s["top"], ""]
+    if not path.startswith(HUB):          # the hub gets its ending from tools/build_nav.py
+        o += ending(path, with_top=False) + [""]
+    o += [FEND]
     return "\n".join(o)
 
 
@@ -176,15 +220,24 @@ def assemble(path, header, body, footer):
     return header + "\n\n" + body.strip("\n") + "\n\n" + footer + "\n"
 
 
+def page_title(text):
+    """The H1 of a page: the one in its header region, else the first H1 of the body. Lines inside code fences are not
+    headings: a shell comment `# ...` in a code block of the body must never become the title."""
+    head = re.search(r"%s(.*?)%s" % (re.escape(START), re.escape(END)), text, re.S)
+    for part in ([head.group(1)] if head else []) + [strip_nav(text)]:
+        h1 = [t for lv, t, _ in headings(part) if lv == 1]
+        if h1:
+            return h1[0]
+    return None
+
+
 def refresh_file(root, path, header_fn):
     """Refresh the nav regions of a hand-written page; `header_fn(h2s, title)` returns (header, footer).
     The body is left as it is. A file without markers gets them: its old header (everything up to the first `</div>`,
     that is the language switch, breadcrumbs and title block) is replaced by the header region and the footer is appended."""
     p = os.path.join(root, path)
     text = open(p, encoding="utf-8").read()
-    body = strip_nav(text)
-    m = re.search(r"(?m)^# (.+)$", body) or re.search(r"(?m)^# (.+)$", text)
-    title = m.group(1).strip() if m else os.path.basename(path)
+    title = page_title(text) or os.path.basename(path)
     h2s = h2_list(text)
     header, footer = header_fn(h2s, title)
     hpat = re.compile(r"(?m)^[^\n]*%s.*?%s" % (re.escape(START), re.escape(END)), re.S)

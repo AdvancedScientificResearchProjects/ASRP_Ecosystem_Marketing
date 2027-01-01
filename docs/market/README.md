@@ -1,12 +1,16 @@
 **English | [Русский](README.ru.md)** <!-- nav:start -->
 
-[← ASRP Ecosystem](../../README.md) · [Documentation index](../README.md) · [Market analysis hub](../MARKET_ANALYSIS.md) · **Folder map**
+[ASRP ecosystem](../../README.md) → [For partners and patrons](../sections/PARTNERS_AND_PATRONS.md) → [Market analysis hub](../MARKET_ANALYSIS.md) → **Folder map**
 
 <div align="center">
 
 # ASRP Ecosystem — Market Analysis: Folder Map
 
 </div>
+
+<picture><source media="(max-width: 600px)" srcset="../assets/sections/header-market-readme-mobile.en.svg"><img src="../assets/sections/header-market-readme.en.svg" width="100%" alt="Two fans represent 30 market reviews. The left groups 14 target sectors and the right groups 16 areas of the ASRP ecosystem."></picture>
+
+*Two fans represent 30 market reviews. The left groups 14 target sectors and the right groups 16 areas of the ASRP ecosystem.*
 
 This page lists what the market-analysis folder holds and in which order to open it. It only points to pages; it does not summarise them. It is for readers who opened the folder on GitHub and want a route.
 
@@ -97,5 +101,9 @@ All 30 market pages: [list with depth and component](markets/README.md).
 **Related:** [Market analysis hub](../MARKET_ANALYSIS.md) · [Folder map](README.md) · [Sixteen findings](FINDINGS.md) · [Beyond market size](BEYOND_MARKET_SIZE.md) · [Methodology](MARKET_METHODOLOGY.md) · [Direction debates](DIRECTION_DEBATES.md) · [Product segments](PRODUCT_SEGMENTS.md) · [Valuation reconciliation](VALUATION_RECONCILIATION.md) · [Data registers](data/README.md)
 
 [↑ Back to top](#)
+
+**Last updated:** 2026-12-30 · [EN](README.md) · [RU](README.ru.md)
+
+**Support:** if this work is valuable to you — [asrp.tech/en/patrons](https://asrp.tech/en/patrons)
 
 <!-- nav-footer:end -->

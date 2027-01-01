@@ -1,6 +1,6 @@
 **[English](premium_chocolate.md) | Русский** <!-- nav:start -->
 
-[← Экосистема ASRP](../../../README.ru.md) · [Указатель документации](../../README.ru.md) · [Хаб анализа рынков](../../MARKET_ANALYSIS.ru.md) · [Направления экосистемы](../ECOSYSTEM_DIRECTIONS.ru.md) · **Премиальный шоколад и какао**
+[Экосистема ASRP](../../../README.ru.md) → [Партнёрам и меценатам](../../sections/PARTNERS_AND_PATRONS.ru.md) → [Хаб анализа рынков](../../MARKET_ANALYSIS.ru.md) → [Направления экосистемы](../ECOSYSTEM_DIRECTIONS.ru.md) → **Премиальный шоколад и какао**
 
 <div align="center">
 
@@ -8,7 +8,13 @@
 
 </div>
 
-На этой странице собрано то, что реестры содержат по этому рынку: цифры из источников со статусом, ключевые игроки, противоположные точки зрения, зафиксированные пробелы в данных и, где они написаны, выводы для ASRP, помеченные как суждение, а не данные. Страница для тех, кому нужны данные по одному рынку в одном месте; у каждой цифры есть идентификатор строки реестра.
+Цена [шоколада ASRP](../../GOODS_AND_CROWDFUNDING.ru.md) ещё не установлена, но по котировкам какао уже можно проследить, как менялась стоимость одного из основных ингредиентов.
+
+<picture><source media="(max-width: 600px)" srcset="../../assets/sections/header-market-markets-premium-chocolate-mobile.ru.svg"><img src="../../assets/sections/header-market-markets-premium-chocolate.ru.svg" width="100%" alt="На графике 47 среднемесячных цен Всемирного банка за килограмм какао. В январе 2025 года цена достигла 10,75 доллара за килограмм."></picture>
+
+*На графике 47 среднемесячных цен Всемирного банка за килограмм какао. В январе 2025 года цена достигла 10,75 доллара за килограмм.*
+
+По коду рядом с числом можно найти запись в реестре данных. Замечания к материалам ASRP и рекомендации относятся к версии репозитория от 8 декабря 2026 года. С тех пор часть страниц обновилась.
 
 > Сгенерировано скриптом [`tools/build_market_pages.py`](../../../tools/build_market_pages.py) из [`data/`](../data/). Вручную не редактировать. Дата обращения записана в каждой строке (2026-12-07 и 2026-12-08).
 
@@ -119,26 +125,26 @@
 
 ## Ключевые игроки
 
-*В каждой записи: игрок · страна · роль · [статус](../MARKET_METHODOLOGY.ru.md#3-словарь-статусов); ниже — один факт с источником.*
+*В обзоре представлены и организации за пределами [перечня целей ASRP](../../TARGET_MARKETS.ru.md). [Статус](../MARKET_METHODOLOGY.ru.md#3-словарь-статусов) относится к отдельной записи. Роль указана на дату источника.*
 
 *По статусам: VERIFIED 6 · SECONDARY 2 · UNKNOWN 4. Остальные записи свёрнуты ниже: нажмите, чтобы открыть.*
 
-- **Barry Callebaut** · CH · действующий игрок · **SECONDARY**<br>Крупнейший B2B-переработчик какао/шоколада; объём в FY2024/25 упал, а выручка выросла вслед за ценами на какао. ([источник: barry-callebaut.com](https://www.barry-callebaut.com/en/about-us/media/news-stories/barry-callebaut-group-full-year-results-fiscal-year-2024-25))
-- **Lindt & Sprüngli** · CH · действующий игрок · **SECONDARY**<br>Группа премиального шоколада; органический рост в 2025 г. 12.4%. ([источник: rttnews.com](https://www.rttnews.com/3609831/lindt-spr-ngli-2025-organic-sales-growth-at-12-4.aspx))
-- **To'ak Chocolate** · EC · претендент · **VERIFIED**<br>Ультрапремиальный производитель bean-to-bar, продающий напрямую онлайн. ([источник: toakchocolate.com](https://www.toakchocolate.com/products/amazonian-vanilla-aged-harvest-2022-73-5-signature))
-- **International Cocoa Organization (ICCO)** · intergovernmental · регулятор · **VERIFIED**<br>Публикует статистику по какао и ежедневную цену ICCO, используемую рядом данных Всемирного банка. ([источник: icco.org](https://www.icco.org/august-2024-quarterly-bulletin-of-cocoa-statistics/))
-- **Mondelez** · US · действующий игрок · **UNKNOWN**<br>Не изучалось по первичному источнику в этой сессии.
+- **Barry Callebaut** · CH · действующий игрок · **SECONDARY** · R4-P24<br>Крупнейший B2B-переработчик какао/шоколада; объём в FY2024/25 упал, а выручка выросла вслед за ценами на какао. ([источник: barry-callebaut.com](https://www.barry-callebaut.com/en/about-us/media/news-stories/barry-callebaut-group-full-year-results-fiscal-year-2024-25))
+  - Switzerland · действующий игрок · **UNKNOWN** · R12-P24<br>Страницы официальных релизов снова вернули HTTP 403; остаётся SECONDARY с раунда 1 (R4-104/105). ([источник: barry-callebaut.com](https://www.barry-callebaut.com/en/group/investors/results-and-presentations))
+- **Lindt & Sprüngli** · CH · действующий игрок · **SECONDARY** · R4-P25<br>Группа премиального шоколада; органический рост в 2025 г. 12.4%. ([источник: rttnews.com](https://www.rttnews.com/3609831/lindt-spr-ngli-2025-organic-sales-growth-at-12-4.aspx))
+  - Switzerland · действующий игрок · **VERIFIED** · R12-P22<br>Лидер премиального шоколада: продажи 2025 г. CHF 5.92 млрд, EBIT CHF 971.0 млн, цена +19.0% и объём/ассортимент -6.6% в рамках органического роста 12.4%. ([источник: lindt-spruengli.com](https://www.lindt-spruengli.com/investors))
+- **To'ak Chocolate** · EC · претендент · **VERIFIED** · R4-P26<br>Ультрапремиальный производитель bean-to-bar, продающий напрямую онлайн. ([источник: toakchocolate.com](https://www.toakchocolate.com/products/amazonian-vanilla-aged-harvest-2022-73-5-signature))
+- **International Cocoa Organization (ICCO)** · intergovernmental · регулятор · **VERIFIED** · R4-P27<br>Публикует статистику по какао и ежедневную цену ICCO, используемую рядом данных Всемирного банка. ([источник: icco.org](https://www.icco.org/august-2024-quarterly-bulletin-of-cocoa-statistics/))
+  - UK/intergovernmental · регулятор · **VERIFIED** · R12-P23<br>Последний прочитанный баланс: профицит 2024/25 37,000 тонн (бюллетень авг 2026 г.); данные о производстве и помоле 2025/26 временно не публикуются. ([источник: icco.org](https://www.icco.org/august-2026-quarterly-bulletin-of-cocoa-statistics/))
+- **Mondelez** · US · действующий игрок · **UNKNOWN** · R4-P28<br>Не изучалось по первичному источнику в этой сессии.
 
 <details>
-<summary><b>Ещё 7 игроков</b> — игрок, страна, роль, факт</summary>
+<summary><b>Ещё 4 игрока</b> — игрок, страна, роль, факт</summary>
 
-- **Hershey** · US · действующий игрок · **UNKNOWN**<br>Не изучалось по первичному источнику в этой сессии.
-- **Ferrero** · IT · действующий игрок · **UNKNOWN**<br>Не изучалось по первичному источнику в этой сессии.
-- **Lindt & Sprüngli** · Switzerland · действующий игрок · **VERIFIED**<br>Лидер премиального шоколада: продажи 2025 г. CHF 5.92 млрд, EBIT CHF 971.0 млн, цена +19.0% и объём/ассортимент -6.6% в рамках органического роста 12.4%. ([источник: lindt-spruengli.com](https://www.lindt-spruengli.com/investors))
-- **International Cocoa Organization (ICCO)** · UK/intergovernmental · регулятор · **VERIFIED**<br>Последний прочитанный баланс: профицит 2024/25 37,000 тонн (бюллетень авг 2026 г.); данные о производстве и помоле 2025/26 временно не публикуются. ([источник: icco.org](https://www.icco.org/august-2026-quarterly-bulletin-of-cocoa-statistics/))
-- **Barry Callebaut** · Switzerland · действующий игрок · **UNKNOWN**<br>Страницы официальных релизов снова вернули HTTP 403; остаётся SECONDARY с раунда 1 (R4-104/105). ([источник: barry-callebaut.com](https://www.barry-callebaut.com/en/group/investors/results-and-presentations))
-- **The Hershey Company** · US · действующий игрок (назван в TARGET_MARKETS) · **VERIFIED**<br>Публичная кондитерская компания; годовая отчётность в SEC XBRL. Последняя строка выручки в данных R20: R20-096. ([источник: sec.gov](https://data.sec.gov/api/xbrl/companyfacts/CIK0001702744.json))
-- **Mondelez International** · US · действующий игрок (назван в TARGET_MARKETS) · **VERIFIED**<br>Публичная компания, выпускающая снеки и шоколад; годовая отчётность в SEC XBRL. Последняя строка выручки в данных R20: R20-926. ([источник: sec.gov](https://data.sec.gov/api/xbrl/companyfacts/CIK0001103982.json))
+- **Hershey** · US · действующий игрок · **UNKNOWN** · R4-P29<br>Не изучалось по первичному источнику в этой сессии.
+- **Ferrero** · IT · действующий игрок · **UNKNOWN** · R4-P30<br>Не изучалось по первичному источнику в этой сессии.
+- **The Hershey Company** · US · действующий игрок (назван в TARGET_MARKETS) · **VERIFIED** · R20-P26<br>Публичная кондитерская компания; годовая отчётность в SEC XBRL. Последняя строка выручки в данных R20: R20-096. ([источник: sec.gov](https://data.sec.gov/api/xbrl/companyfacts/CIK0001702744.json))
+- **Mondelez International** · US · действующий игрок (назван в TARGET_MARKETS) · **VERIFIED** · R20-P27<br>Публичная компания, выпускающая снеки и шоколад; годовая отчётность в SEC XBRL. Последняя строка выручки в данных R20: R20-926. ([источник: sec.gov](https://data.sec.gov/api/xbrl/companyfacts/CIK0001103982.json))
 
 </details>
 
@@ -203,5 +209,9 @@
 [← Назад: Электронная коммерция и краудфандинг](ecommerce_crowdfunding.ru.md) · [Все направления экосистемы](../ECOSYSTEM_DIRECTIONS.ru.md) · Дальше: нет →
 
 [↑ Наверх](#)
+
+**Последнее обновление:** 2026-12-30 · [EN](premium_chocolate.md) · [RU](premium_chocolate.ru.md)
+
+**Поддержать:** если эта работа для вас ценна — [asrp.tech/ru/patrons](https://asrp.tech/ru/patrons)
 
 <!-- nav-footer:end -->

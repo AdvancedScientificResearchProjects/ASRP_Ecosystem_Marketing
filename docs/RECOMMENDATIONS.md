@@ -1,20 +1,31 @@
 **English | [Русский](RECOMMENDATIONS.ru.md)**
 
-[← ASRP Ecosystem](README.md)
-
-<div align="center">
+[ASRP ecosystem](../README.md) → [Memory and hubs](sections/REPOSITORIES.md) → **Agents Sweep — Repository Recommendations**
 
 # Agents Sweep — Repository Recommendations
 
-</div>
+<!-- section-nav:start -->
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
 
-**What this page is.** The result of an agents-hierarchy sweep across every repository of the
-ecosystem (17 local clones measured on 2026-12-01, see [Valuation → Repo map](VALUATION.md#measured-repository-by-repository-valuation)):
-analysis corps walked each repository and produced improvement recommendations — what to fix, what
-to build, and how each fix affects the valuation. Priorities: 🔴 high (blocks value), 🟡 medium
-(raises value), 🟢 low (hygiene).
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-recommendations-mobile.en.svg"><img src="assets/sections/header-recommendations.en.svg" width="100%" alt="The columns group 14 recommendations by priority. Six rank high, five medium and three low."></picture>
+
+*The columns group 14 recommendations by priority. Six rank high, five medium and three low.*
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/facts-recommendations-mobile.en.svg"><img src="assets/sections/facts-recommendations.en.svg" width="100%" alt="In short. 17 archives: checked on 1 December; 14 pieces of advice: what to fix and why; 3 levels: from urgent to minor"></picture>
+
+**On this page:** [Priority findings](#priority-findings) · [Money engine implementation status](#money-engine-implementation-status) · [What the sweep did NOT find](#what-the-sweep-did-not-find) · [Method](#method) · [Where next](#where-next)
+
+<!-- section-nav:end -->
+
+ASRP’s AI agents reviewed all repositories in the ecosystem. They examined 17 local clones as of 2026-12-01 for the [repository-by-repository valuation](VALUATION.md#measured-repository-by-repository-valuation). The recommendations below describe proposed fixes and additions and their potential impact on the valuation.
+
+🔴 High priority marks issues that prevent a project from realising its value. 🟡 Medium priority marks improvements that could raise the valuation. 🟢 Low priority covers routine repository maintenance.
 
 ## Priority findings
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-recommendations-mobile.en.svg"><img src="assets/sections/open-recommendations.en.svg" width="100%" alt="Seventeen archives were reviewed. The three priority groups contain six, five and three recommendations."></picture>
+
+*Seventeen archives were reviewed. The three priority groups contain six, five and three recommendations.*
 
 **1.** **ASRP_Time_Machine** · Priority: 🔴 high
 
@@ -33,12 +44,14 @@ to build, and how each fix affects the valuation. Priorities: 🔴 high (blocks 
 - *Finding:* The flagship forecasting system is invisible to this valuation because its code is private
 - *Recommendation:* Publish a sanitized public docs page (architecture, method, sample outputs) — code can stay private
 - *Valuation impact:* A public GFS page converts the "not measurable" line into a measured asset
+- *Update, 29 December 2026:* Partly addressed: the public page [GFS](PRODUCT_GFS.md) describes the product and its stage; architecture, method and sample outputs are still to be published
 
 **4.** **ASRP.shop / ASRP.market** · Priority: 🔴 high
 
 - *Finding:* Store is planned but has no repository or product pages
 - *Recommendation:* Create the storefront repo: product pages for DAAT Crystal ($3,500) and chocolate (€50), units-sold counter, order flow
 - *Valuation impact:* Store is the year-1 sales channel of the model ($61K–$595K modelled scenarios, not revenue); without a repo it does not exist for investors
+- *Update, 29 December 2026:* Partly addressed: [Goods and crowdfunding](GOODS_AND_CROWDFUNDING.md) describes the goods, prices and launch dates, and [Money wheel](MONEY_WHEEL.md) shows how a sale is paid; the storefront is still in development
 
 **5.** **Hypercomplexs repo** · Priority: 🟡 medium
 
@@ -69,6 +82,7 @@ to build, and how each fix affects the valuation. Priorities: 🔴 high (blocks 
 - *Finding:* Campaign plans exist but Inspira-X is not launched
 - *Recommendation:* Ship the campaign: the research is done ($85K measured), the storefront is recommendation #4
 - *Valuation impact:* Launch converts research into the modelled base line ($50–250K goal — a target, not income)
+- *Update, 29 December 2026:* Launch dates are set: the DAAT crystal on 12 January 2027, Inspira-X on 13 April 2027; see [Goods and crowdfunding](GOODS_AND_CROWDFUNDING.md)
 
 **10.** **ASRP_The_Hypercomplexs_Numbers_and_Hyperbolic_Fields** · Priority: 🟢 low
 
@@ -102,7 +116,7 @@ to build, and how each fix affects the valuation. Priorities: 🔴 high (blocks 
 
 ## Money engine implementation status
 
-The accepted direction is now an evidence-linked graph rather than the rejected flat poster:
+The team chose an interactive graph for the Money Engine in place of a static poster. It lets readers trace the links between projects, financial flows and supporting documents.
 
 - [Open official GitHub Pages WebGL app](https://advancedscientificresearchprojects.github.io/ASRP_Ecosystem_Marketing/) · [source files](assets/interactive/money-engine/index.html)
 - [EN system SVG](assets/infographics/money-engine-v2.en.svg) · [financial-flow SVG](assets/infographics/money-engine-financial.en.svg) · [PNG](assets/infographics/money-engine-financial.en.png)
@@ -122,7 +136,36 @@ read as a realized-revenue statement.
 
 ## Method
 
-Sweep produced by the ASRP agents hierarchy: per-repository analysis corps walked the local clones
-(sizes, git history, structure, content classes), the valuation corps priced each finding's impact,
-and the review corps approved the list. The measurements behind every number live in
+One group of ASRP agents examined the size, Git history, structure and types of content in each local repository. A second group assessed how each finding affected the valuation. A third reviewed and approved the list. The underlying measurements are available in
 [docs/valuation/data/](valuation/data/manifest.json).
+
+<!-- page-nav:start -->
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+## Where next
+
+You have seen what the agents advise. Next: the founder's task from which the money scheme was drawn. **[Founder's specification →](MONEY_ENGINE_TZ.md)**
+
+<a href="MONEY_ENGINE_TZ.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/go-money-engine-tz-mobile.en.svg"><img src="assets/sections/go-money-engine-tz.en.svg" width="100%" alt="Founder&#x27;s specification"></picture></a>
+
+**More behind this door**
+
+<a href="WHERE_THINGS_ARE.md"><img src="assets/sections/mini-where-things-are.en.svg" width="148" alt="Every public repository"></a> <a href="../graph/README.md"><img src="assets/sections/mini-graph-readme.en.svg" width="148" alt="Interactive graph"></a> <a href="MEMORY_FACTS.md"><img src="assets/sections/mini-memory-facts.en.svg" width="148" alt="Figures and their sources"></a> <a href="OLD_README_LINKS.md"><img src="assets/sections/mini-old-readme-links.en.svg" width="148" alt="Old links"></a> <img src="assets/sections/here-recommendations.en.svg" width="148" alt="Repository review (you are here)"> <a href="MONEY_ENGINE_TZ.md"><img src="assets/sections/mini-money-engine-tz.en.svg" width="148" alt="Founder&#x27;s specification"></a> <a href="MAINTAINERS.md"><img src="assets/sections/mini-maintainers.en.svg" width="148" alt="For maintainers"></a> <a href="KNOWLEDGE_LAYER.md"><img src="assets/sections/mini-knowledge-layer.en.svg" width="148" alt="Open knowledge for AI"></a>
+
+[Every public repository](WHERE_THINGS_ARE.md) · [Interactive graph](../graph/README.md) · [Figures and their sources](MEMORY_FACTS.md) · [Old links](OLD_README_LINKS.md) · **Repository review** · [Founder's specification](MONEY_ENGINE_TZ.md) · [For maintainers](MAINTAINERS.md) · [Open knowledge for AI](KNOWLEDGE_LAYER.md)
+
+**Back to the door:** [Memory and hubs](sections/REPOSITORIES.md)
+
+<a href="sections/REPOSITORIES.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/gate-repos-mobile.en.svg"><img src="assets/sections/gate-repos.en.svg" width="100%" alt="Memory and hubs"></picture></a>
+
+**All ten doors:** [About ASRP](sections/COMPANY.md) · [Research and patents](sections/RESEARCH.md) · [Media](sections/MEDIA_AND_JOURNAL.md) · [School](sections/SCHOOL.md) · [Consciousness economy](sections/GMS_AND_GFS.md) · [Art, devices, objects](sections/ART_AND_GOODS.md) · [How ASRP earns](sections/HOW_ASRP_EARNS.md) · [For partners and patrons](sections/PARTNERS_AND_PATRONS.md) · [Technology and AI](sections/TECHNOLOGY_AND_AI.md) · [Memory and hubs](sections/REPOSITORIES.md)
+
+[Main page](../README.md) · [All pages](README.md)
+
+---
+
+**Last updated:** 2026-12-30 · [↑ Back to top](#agents-sweep--repository-recommendations) · [EN](RECOMMENDATIONS.md) · [RU](RECOMMENDATIONS.ru.md)
+
+**Support:** if this work is valuable to you — [asrp.tech/en/patrons](https://asrp.tech/en/patrons)
+
+<!-- page-nav:end -->

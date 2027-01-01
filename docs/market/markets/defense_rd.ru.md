@@ -1,6 +1,6 @@
 **[English](defense_rd.md) | Русский** <!-- nav:start -->
 
-[← Экосистема ASRP](../../../README.ru.md) · [Указатель документации](../../README.ru.md) · [Хаб анализа рынков](../../MARKET_ANALYSIS.ru.md) · [Целевые вертикали](../VERTICALS.ru.md) · **Оборонные НИОКР**
+[Экосистема ASRP](../../../README.ru.md) → [Партнёрам и меценатам](../../sections/PARTNERS_AND_PATRONS.ru.md) → [Хаб анализа рынков](../../MARKET_ANALYSIS.ru.md) → [Целевые вертикали](../VERTICALS.ru.md) → **Оборонные НИОКР**
 
 <div align="center">
 
@@ -8,7 +8,13 @@
 
 </div>
 
-На этой странице собрано то, что реестры содержат по этому рынку: цифры из источников со статусом, ключевые игроки, противоположные точки зрения, зафиксированные пробелы в данных и, где они написаны, выводы для ASRP, помеченные как суждение, а не данные. Страница для тех, кому нужны данные по одному рынку в одном месте; у каждой цифры есть идентификатор строки реестра.
+Чтобы оценить возможности финансирования [исследования ASRP о неопознанных явлениях](../../PRODUCT_UAP_STUDY.ru.md), важно выяснить, какие работы допускают к конкурсу и как отбирают заявки.
+
+<picture><source media="(max-width: 600px)" srcset="../../assets/sections/header-market-markets-defense-rd-mobile.ru.svg"><img src="../../assets/sections/header-market-markets-defense-rd.ru.svg" width="100%" alt="Здание и узкая проходная иллюстрируют разницу между масштабом программы и условиями участия в конкурсе. На рисунке нет решения по заявке ASRP."></picture>
+
+*Здание и узкая проходная иллюстрируют разницу между масштабом программы и условиями участия в конкурсе. На рисунке нет решения по заявке ASRP.*
+
+По коду рядом с числом можно найти запись в реестре данных. Замечания к материалам ASRP и рекомендации относятся к версии репозитория от 8 декабря 2026 года. С тех пор часть страниц обновилась.
 
 > Сгенерировано скриптом [`tools/build_market_pages.py`](../../../tools/build_market_pages.py) из [`data/`](../data/). Вручную не редактировать. Дата обращения записана в каждой строке (2026-12-07 и 2026-12-08).
 
@@ -42,7 +48,7 @@
 
 Позиции в реестре неоднозначны. AARO заявляет, что не нашло свидетельств того, что какое-либо расследование, исследование или экспертная комиссия правительства США подтвердили наблюдение внеземного UAP [R17-V01], а Генеральный инспектор Минобороны обнаружил, что у Минобороны нет всеобъемлющей политики по UAP [R17-V02]. Со стороны программ комитет National Academies пришёл к выводу, что программа SBIR/STTR Минобороны была успешной в достижении своих целей [R23-V01], тогда как GAO говорит, что результаты коммерциализации нельзя надёжно оценить, потому что получатели подают неполные данные [R22-V02], и что большинство агентств выявили риски безопасности среди заявителей [R22-V03]. DARPA говорит, что неамериканские источники могут подавать предложения [R29-V01]; правило SBA о владении и рабочая программа EDF означают, что внешние организации не могут быть там прямыми получателями [R11-V02]. Растущий запрос DARPA — позитивный сигнал по поисковой сводке [R11-V03]. Источника, утверждающего существование финансируемой линии обратного инжиниринга, не найдено.
 
-<picture><source media="(max-width: 600px)" srcset="../../assets/market/market-defense-rd-mobile.ru.svg"><img src="../../assets/market/market-defense-rd.ru.svg" alt="Оборонные НИОКР"></picture>
+<picture><source media="(max-width: 600px)" srcset="../../assets/market/market-defense-rd-mobile.ru.svg"><img src="../../assets/market/market-defense-rd.ru.svg" width="100%" alt="Оборонные НИОКР"></picture>
 
 <details><summary>Описание рисунка</summary>
 
@@ -174,32 +180,32 @@
 
 ## Ключевые игроки
 
-*В каждой записи: игрок · страна · роль · [статус](../MARKET_METHODOLOGY.ru.md#3-словарь-статусов); ниже — один факт с источником.*
+*В обзоре представлены и организации за пределами [перечня целей ASRP](../../TARGET_MARKETS.ru.md). [Статус](../MARKET_METHODOLOGY.ru.md#3-словарь-статусов) относится к отдельной записи. Роль указана на дату источника.*
 
 *По статусам: VERIFIED 11 · SECONDARY 4 · UNKNOWN 3. Остальные записи свёрнуты ниже: нажмите, чтобы открыть.*
 
-- **DARPA** · US · источник финансирования (назван в TARGET_MARKETS) · **SECONDARY**<br>Владелец программы BETR; в репозитории утверждается, что доступ к порталу DARPA BAA «already active» (не подтверждено). ([источник: darpa.mil](https://www.darpa.mil/research/programs/bioelectronics-for-tissue-regeneration))
-- **AARO (All-domain Anomaly Resolution Office)** · US · регулятор · **SECONDARY**<br>Исторический отчёт AARO, том I (8 Mar 2024), не выявил доказательств обратного инжиниринга инопланетных технологий или программ обратного инжиниринга UAP. ([источник: space.com](https://www.space.com/pentagon-ufo-office-aaro-historical-report-no-emprical-evidence-alien-technology))
-- **CDMRP / USAMRDC** · US · источник финансирования · **VERIFIED**<br>Конгресс выделяет средства на линии CDMRP внутри RDT&E Defense Health Program; не входят в бюджетный запрос Президента. ([источник: everycrsreport.com](https://www.everycrsreport.com/reports/IF10349.html))
-- **DCSA (Defense Counterintelligence and Security Agency) / NISP FOCI rule** · US · регулятор · **VERIFIED**<br>Американская организация под иностранной собственностью, контролем или влиянием не допускается к секретной информации, пока FOCI не смягчено (32 CFR 117.11). ([источник: cornell.edu](https://www.law.cornell.edu/cfr/text/32/117.11))
-- **NATO DIANA** · NATO · источник финансирования · **VERIFIED**<br>Акселератор, отбирающий 150 фирм из 24 стран NATO на 2026 г. ([источник: nato.int](https://www.diana.nato.int/connect/nato-diana-announces-largestever-cohort-150-innovators-selected-across-ten-challenge-areas-for-2026-challenge-programme.html))
+- **DARPA** · US · источник финансирования (назван в TARGET_MARKETS) · **SECONDARY** · R6-P01<br>Владелец программы BETR; в репозитории утверждается, что доступ к порталу DARPA BAA «already active» (не подтверждено). ([источник: darpa.mil](https://www.darpa.mil/research/programs/bioelectronics-for-tissue-regeneration))
+  - US · источник финансирования (назван в TARGET_MARKETS) · **SECONDARY** · R11-P01<br>Владелец программ для BAA; darpa.mil здесь недоступен, утверждённый бюджет FY2026 и запрос FY2027 только по сводке поиска [R11-007, R11-008]. ([источник: darpa.mil](https://www.darpa.mil/about-us/mission))
+- **AARO (All-domain Anomaly Resolution Office)** · US · регулятор · **SECONDARY** · R6-P02<br>Исторический отчёт AARO, том I (8 марта 2024), не выявил доказательств обратного инжиниринга инопланетных технологий или программ обратного инжиниринга UAP. ([источник: space.com](https://www.space.com/pentagon-ufo-office-aaro-historical-report-no-emprical-evidence-alien-technology))
+  - US · регулятор · **VERIFIED** · R17-P01<br>Подразделение DoD создано 2022-07-20 при OUSD(I&S) для работы с сообщениями о UAP; в феврале 2024 г. опубликовало Historical Record Report Vol. I. ([источник: defense.gov](https://media.defense.gov/2024/Mar/08/2003409233/-1/-1/0/DOPSR-CLEARED-508-COMPLIANT-HRRV1-08-MAR-2024-FINAL.PDF))
+- **CDMRP / USAMRDC** · US · источник финансирования · **VERIFIED** · R6-P03<br>Конгресс выделяет средства на линии CDMRP внутри RDT&E Defense Health Program; не входят в бюджетный запрос Президента. ([источник: everycrsreport.com](https://www.everycrsreport.com/reports/IF10349.html))
+  - US · источник финансирования · **VERIFIED** · R11-P07<br>Общие ассигнования FY2026 в RDT&E [R11-005]; статья Toxic Exposures (сводка поиска) [R11-006]. ([источник: congress.gov](https://www.congress.gov/crs_external_products/IF/HTML/IF10349.html))
+- **DCSA (Defense Counterintelligence and Security Agency) / NISP FOCI rule** · US · регулятор · **VERIFIED** · R6-P04<br>Американская организация под иностранной собственностью, контролем или влиянием не допускается к секретной информации, пока FOCI не смягчено (32 CFR 117.11). ([источник: cornell.edu](https://www.law.cornell.edu/cfr/text/32/117.11))
+- **NATO DIANA** · NATO · источник финансирования · **VERIFIED** · R6-P05<br>Акселератор, отбирающий 150 фирм из 24 стран NATO на 2026 г. ([источник: nato.int](https://www.diana.nato.int/connect/nato-diana-announces-largestever-cohort-150-innovators-selected-across-ten-challenge-areas-for-2026-challenge-programme.html))
+  - NATO · источник финансирования · **VERIFIED** · R11-P05<br>€100,000 на одного новатора в одной задаче 2026 г. [R11-009]; допуск ограничен компаниями стран NATO, только по сводке поиска. ([источник: nato.int](https://www.diana.nato.int/challenges/decision-superiority-for-nato-warfighters.html))
 
 <details>
-<summary><b>Ещё 13 игроков</b> — игрок, страна, роль, факт</summary>
+<summary><b>Ещё 9 игроков</b> — игрок, страна, роль, факт</summary>
 
-- **Bigelow Aerospace Advanced Space Studies (BAASS)** · US · действующий игрок · **VERIFIED**<br>Единственный подрядчик исследования DIA AAWSAP (контракт HHM402-08-C-0072); единственный найденный документированный контракт Минобороны, смежный с UAP. ([источник: theblackvault.com](https://documents2.theblackvault.com/documents/dia/AAWSAP/Contract_Status_Briefing.pdf))
-- **Boeing** · US · действующий игрок (назван в TARGET_MARKETS) · **UNKNOWN**<br>В репозитории Boeing назван направлением взаимодействия «DoD reverse-engineering spend»; источник не найден.
-- **DARPA** · US · источник финансирования (назван в TARGET_MARKETS) · **SECONDARY**<br>Владелец программ для BAA; darpa.mil здесь недоступен, утверждённый бюджет FY2026 и запрос FY2027 только по сводке поиска [R11-007, R11-008]. ([источник: darpa.mil](https://www.darpa.mil/about-us/mission))
-- **SBA / SBIR.gov** · US · регулятор · **VERIFIED**<br>Задаёт потолки грантов SBIR/STTR и правила владения [R11-001..003]. ([источник: sbir.gov](https://www.sbir.gov/about))
-- **AARO** · US · регулятор · **SECONDARY**<br>Сообщила об отсутствии свидетельств программ обратного инжиниринга UAP (через прессу, PDF отчёта недоступен) [R11-014]. ([источник: space.com](https://www.space.com/pentagon-ufo-office-aaro-historical-report-no-emprical-evidence-alien-technology))
-- **DoD Inspector General** · US · регулятор · **UNKNOWN**<br>Оценка DODIG-2023-109 действий DoD по UAP: несекретное резюме опубликовано в янв 2024 г.; ответ DoD признан несогласованным (только сводка поиска; dodig.mil и media.defense.gov отказали в доступе). ([источник: dodig.mil](https://www.dodig.mil/In-the-Spotlight/Article/3656428/))
-- **NATO DIANA** · NATO · источник финансирования · **VERIFIED**<br>€100,000 на одного новатора в одной задаче 2026 г. [R11-009]; допуск ограничен компаниями стран NATO, только по сводке поиска. ([источник: nato.int](https://www.diana.nato.int/challenges/decision-superiority-for-nato-warfighters.html))
-- **European Defence Fund (European Commission)** · EU · источник финансирования · **VERIFIED**<br>Рабочая программа 2026 г. на €1 млрд; организации из неассоциированных третьих стран могут участвовать только без финансирования EDF [R11-011, R11-012]. ([источник: europa.eu](https://defence-industry-space.ec.europa.eu/eu-defence-industry/european-defence-fund-edf-official-webpage-european-commission_en))
-- **CDMRP / USAMRDC** · US · источник финансирования · **VERIFIED**<br>Общие ассигнования FY2026 в RDT&E [R11-005]; статья Toxic Exposures (сводка поиска) [R11-006]. ([источник: congress.gov](https://www.congress.gov/crs_external_products/IF/HTML/IF10349.html))
-- **European Defence Fund (DG DEFIS)** · EU · источник финансирования · **VERIFIED**<br>Финансирует совместные оборонные НИОКР; по конкурсам 2025 г. отобрано 57 проектов. ([источник: europa.eu](https://defence-industry-space.ec.europa.eu/commission-invest-eur107-billion-57-defence-projects-supporting-european-readiness-flagships-2026-04-15_en))
-- **Kazakhstan Committee of Science (MNVO)** · KZ · источник финансирования · **VERIFIED**<br>Проводит национальные конкурсы грантов; руководители должны быть резидентами Казахстана; проекты должны выполняться в Казахстане. ([источник: gov.kz](https://www.gov.kz/uploads/2025/9/23/7df6e917a7a975abb0f95bc6300a9cfb_original.134904.docx))
-- **Russian Science Foundation (RSF)** · RU · источник финансирования · **UNKNOWN**<br>Официальные отчёты есть на rscf.ru (отчёт за 2024 г., сведения о деятельности за 2025 г.), но сайт не ответил из этой сети, поэтому ни одна цифра не прочитана. ([источник: rscf.ru](https://www.rscf.ru/fondfiles/documents/otchet-RSF-2024.pdf))
-- **AARO (All-domain Anomaly Resolution Office)** · US · регулятор · **VERIFIED**<br>Подразделение DoD создано 2022-07-20 при OUSD(I&S) для работы с сообщениями о UAP; в феврале 2024 г. опубликовало Historical Record Report Vol. I. ([источник: defense.gov](https://media.defense.gov/2024/Mar/08/2003409233/-1/-1/0/DOPSR-CLEARED-508-COMPLIANT-HRRV1-08-MAR-2024-FINAL.PDF))
+- **Bigelow Aerospace Advanced Space Studies (BAASS)** · US · действующий игрок · **VERIFIED** · R6-P06<br>Единственный подрядчик исследования DIA AAWSAP (контракт HHM402-08-C-0072); единственный найденный документированный контракт Минобороны, смежный с UAP. ([источник: theblackvault.com](https://documents2.theblackvault.com/documents/dia/AAWSAP/Contract_Status_Briefing.pdf))
+- **Boeing** · US · действующий игрок (назван в TARGET_MARKETS) · **UNKNOWN** · R6-P07<br>В репозитории Boeing назван направлением взаимодействия «DoD reverse-engineering spend»; источник не найден.
+- **SBA / SBIR.gov** · US · регулятор · **VERIFIED** · R11-P02<br>Задаёт потолки грантов SBIR/STTR и правила владения [R11-001..003]. ([источник: sbir.gov](https://www.sbir.gov/about))
+- **AARO** · US · регулятор · **SECONDARY** · R11-P03<br>Сообщила об отсутствии свидетельств программ обратного инжиниринга UAP (через прессу, PDF отчёта недоступен) [R11-014]. ([источник: space.com](https://www.space.com/pentagon-ufo-office-aaro-historical-report-no-emprical-evidence-alien-technology))
+- **DoD Inspector General** · US · регулятор · **UNKNOWN** · R11-P04<br>Оценка DODIG-2023-109 действий DoD по UAP: несекретное резюме опубликовано в янв 2024 г.; ответ DoD признан несогласованным (только сводка поиска; dodig.mil и media.defense.gov отказали в доступе). ([источник: dodig.mil](https://www.dodig.mil/In-the-Spotlight/Article/3656428/))
+- **European Defence Fund (European Commission)** · EU · источник финансирования · **VERIFIED** · R11-P06<br>Рабочая программа 2026 г. на €1 млрд; организации из неассоциированных третьих стран могут участвовать только без финансирования EDF [R11-011, R11-012]. ([источник: europa.eu](https://defence-industry-space.ec.europa.eu/eu-defence-industry/european-defence-fund-edf-official-webpage-european-commission_en))
+- **European Defence Fund (DG DEFIS)** · EU · источник финансирования · **VERIFIED** · R22-P06<br>Финансирует совместные оборонные НИОКР; по конкурсам 2025 г. отобрано 57 проектов. ([источник: europa.eu](https://defence-industry-space.ec.europa.eu/commission-invest-eur107-billion-57-defence-projects-supporting-european-readiness-flagships-2026-04-15_en))
+- **Kazakhstan Committee of Science (MNVO)** · KZ · источник финансирования · **VERIFIED** · R22-P10<br>Проводит национальные конкурсы грантов; руководители должны быть резидентами Казахстана; проекты должны выполняться в Казахстане. ([источник: gov.kz](https://www.gov.kz/uploads/2025/9/23/7df6e917a7a975abb0f95bc6300a9cfb_original.134904.docx))
+- **Russian Science Foundation (RSF)** · RU · источник финансирования · **UNKNOWN** · R22-P11<br>Официальные отчёты есть на rscf.ru (отчёт за 2024 г., сведения о деятельности за 2025 г.), но сайт не ответил из этой сети, поэтому ни одна цифра не прочитана. ([источник: rscf.ru](https://www.rscf.ru/fondfiles/documents/otchet-RSF-2024.pdf))
 
 </details>
 
@@ -287,5 +293,9 @@
 [← Назад: Функциональные напитки для ЖКТ](gut_health_beverages.ru.md) · [Все целевые вертикали](../VERTICALS.ru.md) · [Дальше: Заживление ран (военное и гражданское) →](wound_care.ru.md)
 
 [↑ Наверх](#)
+
+**Последнее обновление:** 2026-12-30 · [EN](defense_rd.md) · [RU](defense_rd.ru.md)
+
+**Поддержать:** если эта работа для вас ценна — [asrp.tech/ru/patrons](https://asrp.tech/ru/patrons)
 
 <!-- nav-footer:end -->

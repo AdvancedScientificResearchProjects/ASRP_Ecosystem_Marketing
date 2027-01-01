@@ -1,6 +1,6 @@
 **[English](agri_inputs.md) | Русский** <!-- nav:start -->
 
-[← Экосистема ASRP](../../../README.ru.md) · [Указатель документации](../../README.ru.md) · [Хаб анализа рынков](../../MARKET_ANALYSIS.ru.md) · [Целевые вертикали](../VERTICALS.ru.md) · **Агрохолдинги: семена, защита растений, биостимуляторы**
+[Экосистема ASRP](../../../README.ru.md) → [Партнёрам и меценатам](../../sections/PARTNERS_AND_PATRONS.ru.md) → [Хаб анализа рынков](../../MARKET_ANALYSIS.ru.md) → [Целевые вертикали](../VERTICALS.ru.md) → **Агрохолдинги: семена, защита растений, биостимуляторы**
 
 <div align="center">
 
@@ -8,7 +8,13 @@
 
 </div>
 
-На этой странице собрано то, что реестры содержат по этому рынку: цифры из источников со статусом, ключевые игроки, противоположные точки зрения, зафиксированные пробелы в данных и, где они написаны, выводы для ASRP, помеченные как суждение, а не данные. Страница для тех, кому нужны данные по одному рынку в одном месте; у каждой цифры есть идентификатор строки реестра.
+Чтобы производители семян могли оценить [наблюдения ASRP за ростом растений](../../PRODUCT_FBHFS.ru.md), нужны сопоставимые данные об урожайности с разных полей.
+
+<picture><source media="(max-width: 600px)" srcset="../../assets/sections/header-market-markets-agri-inputs-mobile.ru.svg"><img src="../../assets/sections/header-market-markets-agri-inputs.ru.svg" width="100%" alt="Колос и размеченные делянки иллюстрируют замысел полевого испытания. Результаты испытаний ASRP здесь не показаны."></picture>
+
+*Колос и размеченные делянки иллюстрируют замысел полевого испытания. Результаты испытаний ASRP здесь не показаны.*
+
+По коду рядом с числом можно найти запись в реестре данных. Замечания к материалам ASRP и рекомендации относятся к версии репозитория от 8 декабря 2026 года. С тех пор часть страниц обновилась.
 
 > Сгенерировано скриптом [`tools/build_market_pages.py`](../../../tools/build_market_pages.py) из [`data/`](../data/). Вручную не редактировать. Дата обращения записана в каждой строке (2026-12-07 и 2026-12-08).
 
@@ -132,26 +138,20 @@
 
 ## Ключевые игроки
 
-*В каждой записи: игрок · страна · роль · [статус](../MARKET_METHODOLOGY.ru.md#3-словарь-статусов); ниже — один факт с источником.*
+*В обзоре представлены и организации за пределами [перечня целей ASRP](../../TARGET_MARKETS.ru.md). [Статус](../MARKET_METHODOLOGY.ru.md#3-словарь-статусов) относится к отдельной записи. Роль указана на дату источника.*
 
-*По статусам: VERIFIED 7 · SECONDARY 3. Остальные записи свёрнуты ниже: нажмите, чтобы открыть.*
+*По статусам: VERIFIED 7 · SECONDARY 3.*
 
-- **Syngenta Group** · CH/CN · цель аутрича · **VERIFIED**<br>Чистые продажи группы $28.4B в 2025 г.; биопрепараты (включая биостимуляторы) растут на двузначные проценты. ([источник: syngentagroup.com](https://www.syngentagroup.com/sites/default/files/2026-03/260331-Syngenta-Group-FYR-Q4-EN_1e822b2f.pdf))
-- **Bayer Crop Science** · DE · цель аутрича · **SECONDARY**<br>Продажи подразделения EUR 21.6B в 2025 г., крупнейшее среди названных целевых компаний. ([источник: chemeurope.com](https://www.chemeurope.com/en/news/1188215/))
-- **Corteva Agriscience** · US · цель аутрича · **SECONDARY**<br>Объявила 1 Oct 2025 о намерении разделить направления Seed и Crop Protection на две компании. ([источник: sec.gov](https://www.sec.gov/Archives/edgar/data/1755672/000175567226000004/ctva-20251231.htm))
-- **Limagrain** · FR · цель аутрича · **VERIFIED**<br>Фермерский кооператив; называет себя 4-й по величине семенной компанией в мире. У «поставщика семенного фонда» в TARGET_MARKETS нет оснований на сайте компании. ([источник: limagrain.com](https://www.limagrain.com/en/news/key-figures-for-limagrain-s-2024-2025-financial-year-and-our-businesses))
-- **BASF Agricultural Solutions** · DE · действующий игрок · **VERIFIED**<br>Продажи сегмента EUR 9.6B в 2025 г. ([источник: basf.com](https://report.basf.com/2025/en/combined-managements-report/basf-groups-business-year/segments/agricultural-solutions.html))
-
-<details>
-<summary><b>Ещё 5 игроков</b> — игрок, страна, роль, факт</summary>
-
-- **Bayer Crop Science** · Germany · действующий игрок (назван в TARGET_MARKETS) · **VERIFIED**<br>Продажи подразделения Crop Science составили EUR 21.622 млрд в 2025 г.; чистая прибыль группы отрицательна из-за особых судебных расходов. ([источник: bayer.com](https://www.bayer.com/media/en-us/bayer-delivers-upgraded-2025-ambition-projects-solid-2026-focused-on-strategic-priorities/))
-- **Corteva Agriscience** · US · действующий игрок (назван в TARGET_MARKETS) · **SECONDARY**<br>Чистые продажи Seed за FY2025 составили $9,898 млн, Crop Protection - $7,503 млн (зеркало пресс-релиза). ([источник: seekingalpha.com](https://seekingalpha.com/pr/20386889))
-- **Limagrain / Vilmorin & Cie** · France · действующий игрок (назван в TARGET_MARKETS) · **VERIFIED**<br>Продажи Vilmorin & Cie (публичное семенное подразделение) в FY2024-25 составили 1,949 млн евро; Vegetable Seeds выросли, Field Seeds снизились. ([источник: vilmorincie.com](https://api.vilmorincie.com/uploads/2024_2025_Annual_results_VCO_EN_5951b9b7f2.pdf))
-- **Corteva, Inc.** · US · действующий игрок (назван в TARGET_MARKETS) · **VERIFIED**<br>Публичная компания в сфере семян и защиты растений; купила Stoller и Symborg (биологические препараты). Последняя строка выручки в данных R20: R20-258. ([источник: sec.gov](https://data.sec.gov/api/xbrl/companyfacts/CIK0001755672.json))
-- **FMC Corporation** · US · действующий игрок (назван в TARGET_MARKETS) · **VERIFIED**<br>Публичная компания в сфере защиты растений; годовая отчётность в SEC XBRL. Последняя строка выручки в данных R20: R20-268. ([источник: sec.gov](https://data.sec.gov/api/xbrl/companyfacts/CIK0000037785.json))
-
-</details>
+- **Syngenta Group** · CH/CN · цель аутрича · **VERIFIED** · R1-P09<br>Чистые продажи группы $28.4B в 2025 г.; биопрепараты (включая биостимуляторы) растут на двузначные проценты. ([источник: syngentagroup.com](https://www.syngentagroup.com/sites/default/files/2026-03/260331-Syngenta-Group-FYR-Q4-EN_1e822b2f.pdf))
+- **Bayer Crop Science** · DE · цель аутрича · **SECONDARY** · R1-P10<br>Продажи подразделения EUR 21.6B в 2025 г., крупнейшее среди названных целевых компаний. ([источник: chemeurope.com](https://www.chemeurope.com/en/news/1188215/))
+  - Germany · действующий игрок (назван в TARGET_MARKETS) · **VERIFIED** · R10-P13<br>Продажи подразделения Crop Science составили EUR 21.622 млрд в 2025 г.; чистая прибыль группы отрицательна из-за особых судебных расходов. ([источник: bayer.com](https://www.bayer.com/media/en-us/bayer-delivers-upgraded-2025-ambition-projects-solid-2026-focused-on-strategic-priorities/))
+- **Corteva Agriscience** · US · цель аутрича · **SECONDARY** · R1-P11<br>Объявила 1 октября 2025 о намерении разделить направления Seed и Crop Protection на две компании. ([источник: sec.gov](https://www.sec.gov/Archives/edgar/data/1755672/000175567226000004/ctva-20251231.htm))
+  - US · действующий игрок (назван в TARGET_MARKETS) · **SECONDARY** · R10-P14<br>Чистые продажи Seed за FY2025 составили $9,898 млн, Crop Protection - $7,503 млн (зеркало пресс-релиза). ([источник: seekingalpha.com](https://seekingalpha.com/pr/20386889))
+- **Limagrain** · FR · цель аутрича · **VERIFIED** · R1-P12<br>Фермерский кооператив; называет себя 4-й по величине семенной компанией в мире. У «поставщика семенного фонда» в TARGET_MARKETS нет оснований на сайте компании. ([источник: limagrain.com](https://www.limagrain.com/en/news/key-figures-for-limagrain-s-2024-2025-financial-year-and-our-businesses))
+- **BASF Agricultural Solutions** · DE · действующий игрок · **VERIFIED** · R1-P13<br>Продажи сегмента EUR 9.6B в 2025 г. ([источник: basf.com](https://report.basf.com/2025/en/combined-managements-report/basf-groups-business-year/segments/agricultural-solutions.html))
+- **Limagrain / Vilmorin & Cie** · France · действующий игрок (назван в TARGET_MARKETS) · **VERIFIED** · R10-P15<br>Продажи Vilmorin & Cie (публичное семенное подразделение) в FY2024-25 составили 1,949 млн евро; Vegetable Seeds выросли, Field Seeds снизились. ([источник: vilmorincie.com](https://api.vilmorincie.com/uploads/2024_2025_Annual_results_VCO_EN_5951b9b7f2.pdf))
+- **Corteva, Inc.** · US · действующий игрок (назван в TARGET_MARKETS) · **VERIFIED** · R20-P12<br>Публичная компания в сфере семян и защиты растений; купила Stoller и Symborg (биологические препараты). Последняя строка выручки в данных R20: R20-258. ([источник: sec.gov](https://data.sec.gov/api/xbrl/companyfacts/CIK0001755672.json))
+- **FMC Corporation** · US · действующий игрок (назван в TARGET_MARKETS) · **VERIFIED** · R20-P13<br>Публичная компания в сфере защиты растений; годовая отчётность в SEC XBRL. Последняя строка выручки в данных R20: R20-268. ([источник: sec.gov](https://data.sec.gov/api/xbrl/companyfacts/CIK0000037785.json))
 
 ## Рассчитано скриптом
 
@@ -208,5 +208,9 @@
 [← Назад: Культивируемое мясо и клеточное питание](cultured_meat.ru.md) · [Все целевые вертикали](../VERTICALS.ru.md) · [Дальше: Вертикальные фермы →](vertical_farming.ru.md)
 
 [↑ Наверх](#)
+
+**Последнее обновление:** 2026-12-30 · [EN](agri_inputs.md) · [RU](agri_inputs.ru.md)
+
+**Поддержать:** если эта работа для вас ценна — [asrp.tech/ru/patrons](https://asrp.tech/ru/patrons)
 
 <!-- nav-footer:end -->

@@ -91,10 +91,10 @@ class FolderPagesTest(unittest.TestCase):
                 page = open(os.path.join(ROOT, nav.ext("docs/market/markets/" + m["market_id"], lang)), encoding="utf-8").read()
                 self.assertIn("DIRECTION_DEBATES" + (".ru.md#" if lang == "ru" else ".md#"), page)
 
-    def test_root_readmes_state_the_number_of_markets(self):
+    def test_list_of_pages_states_the_number_of_markets(self):
         import market_data as md
         n = len(md.load("MARKET_REGISTRY.csv"))
-        for f, word in (("README.md", "%d markets"), ("README.ru.md", "%d рынкам")):
+        for f, word in (("docs/README.md", "%d markets"), ("docs/README.ru.md", "%d рынкам")):
             self.assertIn(word % n, open(os.path.join(ROOT, f), encoding="utf-8").read())
 
 
@@ -108,7 +108,7 @@ class HeaderFooterTest(unittest.TestCase):
         first = head.split("\n")[0]
         self.assertIn("probiotics.ru.md", first)
         self.assertTrue(first.endswith(nav.START) and head.endswith(nav.END))
-        self.assertIn("[Target verticals](../VERTICALS.md) · **Probiotics**", head)
+        self.assertIn("[Target verticals](../VERTICALS.md) → **Probiotics**", head)
         self.assertIn("[← Previous: Pharma](pharma.md) · [All target verticals](../VERTICALS.md) · [Next: Neurotech →](neurotech_bci.md)", head)
         self.assertIn("- [Figures](#figures)", head)
         self.assertTrue(foot.startswith(nav.FSTART) and foot.endswith(nav.FEND))
@@ -144,6 +144,69 @@ class HeaderFooterTest(unittest.TestCase):
             self.assertEqual(text.count(nav.START), 1)
             self.assertEqual(text.count(nav.FSTART), 1)
             self.assertIn("- [Section](#section)", text)
+
+    def test_refresh_keeps_the_title_when_the_body_has_a_code_comment(self):
+        """A `# comment` in a code block is not a heading: it once replaced the title of the methodology page."""
+        with tempfile.TemporaryDirectory() as base:
+            body = "\nBody.\n\n## Reproduce\n\n```\n# validate the registers\npython3 tools/market_data.py\n```\n"
+            write(base, "docs/market/P.md", "**English | [Русский](P.ru.md)**\n\n[← x](y)\n\n<div align=\"center\">\n\n# Real title\n\n</div>\n" + body)
+            fn = lambda h2s, title: (nav.nav_header("docs/market/P.md", title, "Purpose.", h2s, crumb_name="P"), nav.nav_footer("docs/market/P.md"))
+            for _ in range(3):          # the fault showed on the second run, when the title sits inside the header region
+                nav.refresh_file(base, "docs/market/P.md", fn)
+            text = open(os.path.join(base, "docs/market/P.md"), encoding="utf-8").read()
+            self.assertEqual([t for lv, t, _ in nav.headings(text) if lv == 1], ["Real title"])
+            self.assertEqual(nav.page_title(text), "Real title")
+
+    def test_market_pages_have_a_real_title(self):
+        """No page of the market folder is titled by a line of code."""
+        import glob
+        for f in sorted(glob.glob(os.path.join(ROOT, "docs/market/**/*.md"), recursive=True)):
+            text = open(f, encoding="utf-8").read()
+            h1 = [t for lv, t, _ in nav.headings(text) if lv == 1]
+            self.assertEqual(len(h1), 1, f)
+            self.assertNotRegex(h1[0], r"^[a-z]", f)
+
+
+class EvidenceTest(unittest.TestCase):
+    def test_valuation_references_point_to_the_reviewed_edition(self):
+        from pathlib import Path
+        import re
+
+        base = ("https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/"
+                "blob/284ece38dccbe66ae58b2f65ec7cbcb69ecc51a4/docs/VALUATION.md#L")
+        references = []
+        for suffix in (".md", ".ru.md"):
+            page = Path(ROOT, "docs/market/VALUATION_RECONCILIATION" + suffix).read_text(encoding="utf-8")
+            labels = re.findall(r"\x60VAL:(\d+(?:-\d+)?)\x60", page)
+            self.assertEqual(len(labels), 110)
+            self.assertIn("147", labels)  # ASRP.art is item 12, not line 12.
+            for label in set(labels):
+                code = chr(96) + "VAL:" + label + chr(96)
+                self.assertEqual(page.count(f"[{code}]({base}{label.replace('-', '-L')})"), labels.count(label))
+            references.append(labels)
+        self.assertEqual(*references)
+
+    def test_player_groups_retain_every_record_and_source(self):
+        import collections
+        from pathlib import Path
+        import build_market_pages as market
+
+        records = collections.defaultdict(list)
+        for row in market.md.load("MARKET_PLAYERS.csv"):
+            records[row["market_id"]].append(row)
+        for lang in ("ru", "en"):
+            for key, rows in records.items():
+                page = Path(ROOT, nav.ext("docs/market/markets/" + key, lang)).read_text(encoding="utf-8")
+                section = page.split("## " + market.T[lang]["players"] + "\n", 1)[1].split("\n## ", 1)[0]
+                for row in rows:
+                    self.assertEqual(section.count("- **" + market.cell(row["player"]) + "** · "), 1)
+                    token = f'**{row["status"]}** · {row["id"]}<br>'
+                    self.assertEqual(section.count(token), 1, row["id"])
+                    head, fact = section.split(token)
+                    if row["source_url"]:
+                        self.assertIn("](" + row["source_url"] + ")", fact.splitlines()[0])
+                    if row["outcome"] in ("wound_down", "bankrupt_or_ch11"):
+                        self.assertNotIn("действующий игрок" if lang == "ru" else "incumbent", head.splitlines()[-1])
 
 
 if __name__ == "__main__":

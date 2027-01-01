@@ -1,0 +1,5218 @@
+{
+ "about": "Pages behind the ten doors, in reading order. Read by tools/build_doors.py. facts and strip items: icon, stage, [word, line, phrase of the page the fact rests on]. next: a page, or door:<id>. neighbours: a page without this frame that the list of the door still shows, after the page named.",
+ "doors": {
+  "company": {
+   "ASRP_IN_FIVE_MINUTES": {
+    "icon": "~clock",
+    "scene": "perception",
+    "stage": null,
+    "next": "AT_A_GLANCE",
+    "ru": {
+     "head": [
+      "Пределы",
+      "восприятия"
+     ],
+     "sub": "От наблюдения к измерению",
+     "desc": "Луч пересекает радужку и шкалу прибора. Что из субъективного опыта можно измерить?",
+     "reason": "Вы узнали, чем занимается ASRP. Дальше: чем подтверждены эти слова.",
+     "hdesc": "Циферблат с пятью отметками: нейрон, микросхема, атом, ДНК и искривлённая поверхность. Это указатель тем, а не скорость чтения. Вокруг пять проектов ASRP: ASRP.science, Arcanum12th и ASRP.media работают, ASRP.art построена, Inspira-X в разработке."
+    },
+    "en": {
+     "head": [
+      "Limits of",
+      "perception"
+     ],
+     "sub": "From observation to measurement",
+     "desc": "A beam crosses an iris and an instrument scale. Which aspects of subjective experience can we measure?",
+     "reason": "You know what ASRP does. Next: what backs these words.",
+     "hdesc": "A dial with five marks: a neuron, a chip, an atom, DNA and a curved surface. It points to topics, not to reading speed. Around it are five ASRP projects: ASRP.science, Arcanum12th and ASRP.media are running, ASRP.art is built, Inspira-X is in development."
+    },
+    "facts": [
+     {
+      "icon": "flask",
+      "stage": "works",
+      "ru": [
+       "Исследования",
+       "11 статей и отчётов",
+       "11 публикаций и отчётов"
+      ],
+      "en": [
+       "Research",
+       "11 papers and reports",
+       "11 publications"
+      ]
+     },
+     {
+      "icon": "cap",
+      "stage": "works",
+      "ru": [
+       "Школа",
+       "14 курсов и диплом",
+       "14 курсов от 1 480"
+      ],
+      "en": [
+       "School",
+       "14 courses, a diploma",
+       "14 courses"
+      ]
+     },
+     {
+      "icon": "brush",
+      "stage": "dev",
+      "ru": [
+       "Искусство и вещи",
+       "картины, приборы",
+       "Приборы и вещи"
+      ],
+      "en": [
+       "Art and things",
+       "paintings, devices",
+       "devices"
+      ]
+     },
+     {
+      "icon": "moon",
+      "stage": "plan",
+      "ru": [
+       "Экономика сознания",
+       "автор и цена для идеи",
+       "у сна, идеи или картины будут запись, автор и цена"
+      ],
+      "en": [
+       "Economy of mind",
+       "an author and a price",
+       "author"
+      ]
+     }
+    ],
+    "header": "header-asrp-in-five-minutes"
+   },
+   "AT_A_GLANCE": {
+    "icon": "~eye",
+    "scene": "evidence",
+    "stage": null,
+    "next": "STATUS_TODAY",
+    "ru": {
+     "head": [
+      "Основания",
+      "для выводов"
+     ],
+     "sub": "Источники и документы",
+     "desc": "Под увеличением — связь утверждения с документом, по которому его можно проверить.",
+     "reason": "Вы увидели, чем подтверждены слова. Дальше: что из этого уже построено.",
+     "hdesc": "Объектив выделяет одну запись среди документов. В профиле ASRP приведены ссылки на публикации и реестры, по которым можно проверить отдельные утверждения."
+    },
+    "en": {
+     "head": [
+      "Evidence for",
+      "our claims"
+     ],
+     "sub": "Sources and documents",
+     "desc": "A magnified link connects a claim to the document a reader can check.",
+     "reason": "You have seen what backs the words. Next: how much of it is already built.",
+     "hdesc": "A lens singles out one record. The ASRP profile links to publications and registration records so readers can check individual claims."
+    },
+    "facts": [
+     {
+      "icon": "flask",
+      "stage": null,
+      "ru": [
+       "14 исследований",
+       "5 открытых репозиториев",
+       "14 исследований в 8 семействах, у 5 из них публичный"
+      ],
+      "en": [
+       "14 studies",
+       "5 public repositories",
+       "14 studies in 8 families, 5 of them with a public repository"
+      ]
+     },
+     {
+      "icon": "page",
+      "stage": null,
+      "ru": [
+       "11 публикаций",
+       "и отчётов",
+       "11 публикаций и отчётов"
+      ],
+      "en": [
+       "11 publications",
+       "and reports",
+       "lists 11 publications and reports in all"
+      ]
+     },
+     {
+      "icon": "seal",
+      "stage": null,
+      "ru": [
+       "7 заявок",
+       "в 6 семействах",
+       "Есть 7 заявок в 6 семействах, ни одна не выдана"
+      ],
+      "en": [
+       "7 applications",
+       "in 6 families",
+       "The 7 applications in 6 families: none granted"
+      ]
+     },
+     {
+      "icon": "globe",
+      "stage": null,
+      "ru": [
+       "4 сервиса",
+       "в сети, 2 кв. 2026",
+       "4 публичных сервиса в сети"
+      ],
+      "en": [
+       "4 services",
+       "online, Q2 2026",
+       "4 public services online"
+      ]
+     }
+    ],
+    "header": "header-at-a-glance"
+   },
+   "STATUS_TODAY": {
+    "icon": "~check",
+    "scene": "readiness",
+    "stage": null,
+    "next": "HOW_PROJECTS_CONNECT",
+    "ru": {
+     "head": [
+      "Четыре стадии",
+      "готовности"
+     ],
+     "sub": "От плана до запуска",
+     "desc": "Четыре конструкции показывают разницу между планом, разработкой, готовой системой и работающим сервисом.",
+     "reason": "Вы увидели, что построено. Дальше: как эти части помогают друг другу.",
+     "hdesc": "Ступени показывают четыре стадии готовности проекта от плана до работающего сервиса. Высота ступени не указывает срок разработки."
+    },
+    "en": {
+     "head": [
+      "Four stages",
+      "of readiness"
+     ],
+     "sub": "From plan to launch",
+     "desc": "Four structures distinguish a plan, work in progress, a completed build and a live service.",
+     "reason": "You have seen what is built. Next: how these parts help one another.",
+     "hdesc": "The steps represent four stages of readiness from a plan to a live service. Their height does not indicate development time."
+    },
+    "facts": [
+     {
+      "icon": "check",
+      "stage": "works",
+      "ru": [
+       "Работает",
+       "действует сейчас",
+       "механизм действует сейчас"
+      ],
+      "en": [
+       "Running",
+       "works now",
+       "the mechanism works now"
+      ]
+     },
+     {
+      "icon": "box",
+      "stage": "built",
+      "ru": [
+       "Построено",
+       "сделано в коде",
+       "сделано в коде и включается решением владельца"
+      ],
+      "en": [
+       "Built",
+       "done in code",
+       "done in code and switched on by the owner's decision"
+      ]
+     },
+     {
+      "icon": "wrench",
+      "stage": "dev",
+      "ru": [
+       "В разработке",
+       "делается",
+       "«в разработке» — делается"
+      ],
+      "en": [
+       "In development",
+       "being made",
+       "that it is being made"
+      ]
+     },
+     {
+      "icon": "flag",
+      "stage": "plan",
+      "ru": [
+       "План",
+       "решение принято",
+       "решение принято, но сборка ещё не начата"
+      ],
+      "en": [
+       "Planned",
+       "decided on",
+       "decided on but not being built yet"
+      ]
+     }
+    ],
+    "header": "header-status-today"
+   },
+   "HOW_PROJECTS_CONNECT": {
+    "icon": "~link",
+    "scene": "junction",
+    "stage": null,
+    "next": "ECOSYSTEM",
+    "ru": {
+     "head": [
+      "Связи проектов",
+      "ASRP"
+     ],
+     "sub": "Действующие и планируемые",
+     "desc": "На схеме пересекаются маршруты исследований, школы и искусства. Пунктир обозначает планы.",
+     "reason": "Вы увидели связи между проектами. Дальше: каждый проект по отдельности.",
+     "hdesc": "Вокруг исследовательского центра на схеме расположены шесть проектов. Их связывают публикации, данные и разработки ASRP."
+    },
+    "en": {
+     "head": [
+      "Project links",
+      "across ASRP"
+     ],
+     "sub": "Current and proposed links",
+     "desc": "Research, education and art intersect. Dashed lines indicate plans.",
+     "reason": "You have seen the links between the projects. Next: each project on its own.",
+     "hdesc": "Six projects surround a research hub. They share ASRP publications, data and technology."
+    },
+    "facts": [
+     {
+      "icon": "cap",
+      "stage": "works",
+      "ru": [
+       "Исследования",
+       "становятся курсами",
+       "исследования становятся курсами"
+      ],
+      "en": [
+       "Studies",
+       "become courses",
+       "studies become courses"
+      ]
+     },
+     {
+      "icon": "page",
+      "stage": "works",
+      "ru": [
+       "Исследования",
+       "публикует журнал",
+       "их публикуют"
+      ],
+      "en": [
+       "Studies",
+       "are published",
+       "studies are published"
+      ]
+     },
+     {
+      "icon": "moon",
+      "stage": "works",
+      "ru": [
+       "Бот школы",
+       "ведёт дневник снов",
+       "а бот школы ведёт дневник снов"
+      ],
+      "en": [
+       "The school's bot",
+       "keeps a dream diary",
+       "the school's bot keeps a dream diary"
+      ]
+     },
+     {
+      "icon": "map",
+      "stage": null,
+      "ru": [
+       "72 связи",
+       "в планах или строятся",
+       "ещё 72 в планах или строятся"
+      ],
+      "en": [
+       "72 links",
+       "planned or being built",
+       "92 links"
+      ]
+     }
+    ],
+    "header": "header-how-projects-connect"
+   },
+   "ECOSYSTEM": {
+    "icon": "~graph",
+    "scene": "architecture",
+    "stage": null,
+    "next": "ROADMAP",
+    "ru": {
+     "head": [
+      "Архитектура",
+      "экосистемы"
+     ],
+     "sub": "Проекты и общие сервисы",
+     "desc": "Научные и прикладные проекты опираются на общую инфраструктуру ASRP.",
+     "reason": "Вы увидели все ветви. Дальше: в каком порядке они должны расти.",
+     "hdesc": "Вокруг общего центра расположены проекты из разных кластеров ASRP. На карте видны связи исследований, технологий, образования и медиа."
+    },
+    "en": {
+     "head": [
+      "Ecosystem",
+      "architecture"
+     ],
+     "sub": "Projects and shared services",
+     "desc": "Research and applied projects share the ASRP infrastructure.",
+     "reason": "You have seen every branch. Next: the order in which they are meant to grow.",
+     "hdesc": "The central node links examples from different ASRP clusters, including research, technology, education and media."
+    },
+    "facts": [
+     {
+      "icon": "key",
+      "stage": null,
+      "ru": [
+       "Один аккаунт",
+       "зовётся ASRP ID",
+       "Аккаунт называется ASRP ID"
+      ],
+      "en": [
+       "One account",
+       "called ASRP ID",
+       "ASRP ID"
+      ]
+     },
+     {
+      "icon": "graph",
+      "stage": "plan",
+      "ru": [
+       "Сеть GMS",
+       "сны, прогнозы, права",
+       "GMS — это вся сеть, которую строит ASRP"
+      ],
+      "en": [
+       "The GMS network",
+       "dreams, forecasts, rights",
+       "GMS is the whole network that ASRP is building"
+      ]
+     },
+     {
+      "icon": "seal",
+      "stage": null,
+      "ru": [
+       "7 заявок",
+       "в 6 семействах",
+       "7 патентных заявок в 6 семействах"
+      ],
+      "en": [
+       "7 applications",
+       "in 6 families",
+       "7 patent applications in 6 families"
+      ]
+     },
+     {
+      "icon": "flask",
+      "stage": null,
+      "ru": [
+       "14 исследований",
+       "в 8 семействах",
+       "14 исследований в 8 семействах"
+      ],
+      "en": [
+       "14 studies",
+       "in 8 families",
+       "14 studies in 8 families"
+      ]
+     }
+    ],
+    "header": "header-ecosystem"
+   },
+   "ROADMAP": {
+    "icon": "~map",
+    "scene": "rollout",
+    "stage": null,
+    "next": "TEAM",
+    "ru": {
+     "head": [
+      "Пять этапов",
+      "развития"
+     ],
+     "sub": "План II квартала 2026 года",
+     "desc": "Ступени исходного плана обозначают последовательность целей. Текущая стадия каждого проекта указана отдельно.",
+     "reason": "Вы увидели, куда идёт компания. Дальше: кто её ведёт.",
+     "hdesc": "Точки на условном рельефе обозначают будущую карту EcoMonitor. Сейчас доступна демонстрационная версия. Публикация карты с реальными наблюдениями входит в планы проекта."
+    },
+    "en": {
+     "head": [
+      "Five phases",
+      "of development"
+     ],
+     "sub": "The Q2 2026 plan",
+     "desc": "The steps show the intended sequence. Each project’s current status is reported separately.",
+     "reason": "You have seen where the company is going. Next: who leads it.",
+     "hdesc": "Points on a schematic landscape illustrate the planned EcoMonitor map. A demo is available. Publishing a map with real observations is a future step."
+    },
+    "facts": [
+     {
+      "icon": "flag",
+      "stage": null,
+      "ru": [
+       "5 этапов",
+       "от науки к фарме",
+       "от научного доказательства к фарме"
+      ],
+      "en": [
+       "5 phases",
+       "from science to pharma",
+       "from research proof-of-concept to pharma"
+      ]
+     },
+     {
+      "icon": "cap",
+      "stage": "works",
+      "ru": [
+       "14 курсов",
+       "уже в продаже",
+       "14 курсов в продаже"
+      ],
+      "en": [
+       "14 courses",
+       "already on sale",
+       "14 courses on sale"
+      ]
+     },
+     {
+      "icon": "star",
+      "stage": "dev",
+      "ru": [
+       "Кристалл DAAT",
+       "запуск 12 января 2027",
+       "кристалл DAAT 12 января 2027"
+      ],
+      "en": [
+       "DAAT crystal",
+       "launch 12 January 2027",
+       "12 January 2027"
+      ]
+     },
+     {
+      "icon": "wave",
+      "stage": "dev",
+      "ru": [
+       "Inspira-X",
+       "запуск 13 апреля 2027",
+       "Inspira-X 13 апреля 2027"
+      ],
+      "en": [
+       "Inspira-X",
+       "launch 13 April 2027",
+       "13 April 2027"
+      ]
+     }
+    ],
+    "strip": {
+     "ru": "Пять этапов плана 2 квартала 2026",
+     "en": "Five phases of the Q2 2026 plan",
+     "items": [
+      [
+       "flask",
+       null,
+       [
+        "0–3 месяца",
+        "проверка эффекта"
+       ],
+       [
+        "0–3 months",
+        "test the effect"
+       ]
+      ],
+      [
+       "coin",
+       null,
+       [
+        "3–9 месяцев",
+        "цель: выручка"
+       ],
+       [
+        "3–9 months",
+        "target: revenue"
+       ]
+      ],
+      [
+       "plate",
+       null,
+       [
+        "6–18 месяцев",
+        "питание, MVP"
+       ],
+       [
+        "6–18 months",
+        "nutrition MVP"
+       ]
+      ],
+      [
+       "bulb",
+       null,
+       [
+        "12–24 месяца",
+        "нейросистемы"
+       ],
+       [
+        "12–24 months",
+        "neurosystems"
+       ]
+      ],
+      [
+       "heart",
+       null,
+       [
+        "2+ года",
+        "фарма, клиника"
+       ],
+       [
+        "2+ years",
+        "pharma, clinics"
+       ]
+      ]
+     ]
+    },
+    "header": "header-roadmap"
+   },
+   "TEAM": {
+    "icon": "~person",
+    "scene": "leadership",
+    "stage": null,
+    "next": "LEGAL_ENTITIES",
+    "ru": {
+     "head": [
+      "Руководство",
+      "ASRP"
+     ],
+     "sub": "Наука, технологии, стратегия",
+     "desc": "Три направления ответственности — биомедицинские исследования, технологии и стратегия развития.",
+     "reason": "Вы узнали, кто за что отвечает. Дальше: через какие юридические лица работает ASRP.",
+     "hdesc": "Три вершины схемы обозначают руководство альянсом, биомедицинскую инженерию и технологическое развитие ASRP."
+    },
+    "en": {
+     "head": [
+      "ASRP",
+      "leadership"
+     ],
+     "sub": "Science, technology and strategy",
+     "desc": "Three responsibilities meet here — biomedical research, technology and strategy.",
+     "reason": "You know who is responsible for what. Next: the legal entities ASRP works through.",
+     "hdesc": "The three vertices represent executive leadership, biomedical engineering and technology at ASRP."
+    },
+    "facts": [
+     {
+      "icon": "flask",
+      "stage": null,
+      "ru": [
+       "Валерия Овсянникова",
+       "основатель, CBE",
+       "**Валерия Овсянникова**<br>Основатель и главный биомедицинский инженер ASRP (CBE)"
+      ],
+      "en": [
+       "Valeria Ovseannicova",
+       "Founder, CBE",
+       "**Valeria Ovseannicova**<br>Founder and Chief Biomedical Engineer of ASRP (CBE)"
+      ]
+     },
+     {
+      "icon": "code",
+      "stage": null,
+      "ru": [
+       "Михаил Капустин",
+       "сооснователь, CTO",
+       "**Михаил Капустин**<br>Сооснователь и технический директор ASRP (CTO)"
+      ],
+      "en": [
+       "Mykhailo Kapustin",
+       "Co-Founder, CTO",
+       "**Mykhailo Kapustin**<br>Co-founder and Chief Technology Officer of ASRP (CTO)"
+      ]
+     },
+     {
+      "icon": "bulb",
+      "stage": null,
+      "ru": [
+       "Денис Банченко",
+       "основатель, CEO",
+       "**Денис Банченко**<br>Основатель и генеральный директор ASRP (CEO)"
+      ],
+      "en": [
+       "Denis Banchenko",
+       "Founder & CEO",
+       "**Denis Banchenko**<br>Founder and Chief Executive Officer of ASRP (CEO)"
+      ]
+     }
+    ],
+    "header": "header-team"
+   },
+   "LEGAL_ENTITIES": {
+    "icon": "~seal",
+    "scene": "jurisdictions",
+    "stage": null,
+    "next": "QUARTERLY_REPORTS",
+    "ru": {
+     "head": [
+      "Две юрисдикции",
+      "ASRP"
+     ],
+     "sub": "США и Казахстан",
+     "desc": "Метки US и KZ обозначают страны регистрации двух компаний ASRP.",
+     "reason": "Вы узнали, через какие компании работает ASRP. Дальше: квартальные отчёты, записи о том, как всё выглядело раньше.",
+     "hdesc": "На временной шкале отмечены регистрации ASRP LLC во Флориде в 2017 году и ТОО «ПНИР» в Казахстане в 2024 году."
+    },
+    "en": {
+     "head": [
+      "Two ASRP",
+      "jurisdictions"
+     ],
+     "sub": "United States and Kazakhstan",
+     "desc": "US and KZ mark the two countries where ASRP companies are registered.",
+     "reason": "You know the companies ASRP works through. Next: the quarterly reports, records of how things looked earlier.",
+     "hdesc": "The timeline shows the registration of ASRP LLC in Florida in 2017 and PNIR LLP in Kazakhstan in 2024."
+    },
+    "facts": [
+     {
+      "icon": "doc2",
+      "stage": null,
+      "ru": [
+       "ASRP LLC",
+       "Флорида, с 2017 года",
+       "**ASRP LLC** (Флорида, с 2017 года)"
+      ],
+      "en": [
+       "ASRP LLC",
+       "Florida, since 2017",
+       "**ASRP LLC** (Florida, registered in 2017)"
+      ]
+     },
+     {
+      "icon": "doc2",
+      "stage": null,
+      "ru": [
+       "ТОО ПНИР",
+       "Байконур, с 2024 года",
+       "**ТОО ПНИР** в Казахстане (Байконур, 2024)"
+      ],
+      "en": [
+       "ТОО ПНИР",
+       "Baikonur, since 2024",
+       "27 January 2024"
+      ]
+     },
+     {
+      "icon": "seal",
+      "stage": null,
+      "ru": [
+       "7 заявок",
+       "поданы изобретателями",
+       "поданы самими изобретателями"
+      ],
+      "en": [
+       "7 applications",
+       "filed by the inventors",
+       "7 applications in 6 families"
+      ]
+     },
+     {
+      "icon": "page",
+      "stage": null,
+      "ru": [
+       "Годовые отчёты",
+       "поданы за 2024–2026",
+       "2024 (подан 10 июня 2025) · 2025 (подан 10 июня 2025) · 2026 (подан 28 февраля 2026)"
+      ],
+      "en": [
+       "Annual reports",
+       "filed for 2024–2026",
+       "2024 (filed 10 Jun 2025) · 2025 (filed 10 Jun 2025) · 2026 (filed 28 Feb 2026)"
+      ]
+     }
+    ],
+    "header": "header-legal-entities"
+   },
+   "QUARTERLY_REPORTS": {
+    "icon": "~shelf",
+    "scene": "reporting",
+    "stage": null,
+    "next": "HISTORY_2026Q2",
+    "ru": {
+     "head": [
+      "Квартальные",
+      "отчёты"
+     ],
+     "sub": "Первая запись — II квартал 2026",
+     "desc": "В годовом календаре выделен II квартал 2026 года. К этому периоду относится первый отчёт.",
+     "reason": "Вы знаете, где лежат отчёты. Дальше: первый из них, Q2 2026.",
+     "hdesc": "Стопка папок и листов; на верхнем листе метка «Q2 2026». По отчёту Q2 2026 можно восстановить планы ASRP на тот момент."
+    },
+    "en": {
+     "head": [
+      "Quarterly",
+      "reports"
+     ],
+     "sub": "First entry in Q2 2026",
+     "desc": "The calendar highlights Q2 2026, the period covered by the first report.",
+     "reason": "You know where the reports are. Next: the first of them, Q2 2026.",
+     "hdesc": "A stack of folders and sheets; the top sheet carries the label \"Q2 2026\". The Q2 2026 report preserves the plans ASRP had at that point."
+    },
+    "facts": [
+     {
+      "icon": "doc2",
+      "stage": null,
+      "ru": [
+       "1 отчёт",
+       "Q2 2026",
+       "В первом отчёте за Q2 2026"
+      ],
+      "en": [
+       "1 report",
+       "Q2 2026",
+       "Our first report preserves the nine original diagrams from Q2 2026"
+      ]
+     },
+     {
+      "icon": "chart",
+      "stage": null,
+      "ru": [
+       "9 схем",
+       "в архивном обзоре",
+       "девяти схем"
+      ],
+      "en": [
+       "9 figures",
+       "in the archive review",
+       "nine figures"
+      ]
+     },
+     {
+      "icon": "check",
+      "stage": null,
+      "ru": [
+       "Сегодня",
+       "на отдельной странице",
+       "Что построено сегодня"
+      ],
+      "en": [
+       "Today",
+       "on its own page",
+       "What is built today"
+      ]
+     }
+    ],
+    "header": "header-quarterly-reports"
+   },
+   "HISTORY_2026Q2": {
+    "icon": "~shelf",
+    "scene": "archive",
+    "stage": null,
+    "next": "door:research",
+    "ru": {
+     "head": [
+      "Архив схем",
+      "за II квартал"
+     ],
+     "sub": "Апрель — июнь 2026 года",
+     "desc": "Девять схем фиксируют состояние экосистемы и планы на конец II квартала 2026 года.",
+     "reason": "Вы прошли все страницы о компании. Дальше: какие вопросы она исследует.",
+     "hdesc": "Разомкнутые дуги вокруг кристалла обозначают план измерений с участием человека из архивной схемы DAAT за второй квартал 2026 года."
+    },
+    "en": {
+     "head": [
+      "Q2 diagram",
+      "archive"
+     ],
+     "sub": "April to June 2026",
+     "desc": "Nine diagrams preserve the state of the ecosystem and its plans at the end of Q2 2026.",
+     "reason": "You have read every page about the company. Next: the questions it studies.",
+     "hdesc": "Open arcs around the crystal illustrate the proposed study of human responses in the archived Q2 2026 DAAT diagram."
+    },
+    "facts": [
+     {
+      "icon": "chart",
+      "stage": null,
+      "ru": [
+       "9 рисунков",
+       "без изменений",
+       "Здесь без изменений хранятся девять рисунков"
+      ],
+      "en": [
+       "9 figures",
+       "kept unchanged",
+       "It keeps the nine figures"
+      ]
+     },
+     {
+      "icon": "clock",
+      "stage": null,
+      "ru": [
+       "Q2 2026",
+       "запись того времени",
+       "запись, а не текущее состояние"
+      ],
+      "en": [
+       "Q2 2026",
+       "a record of that time",
+       "a record, not the current state"
+      ]
+     },
+     {
+      "icon": "link",
+      "stage": null,
+      "ru": [
+       "Что теперь",
+       "ссылка у рисунка",
+       "по ссылкам под каждым рисунком"
+      ],
+      "en": [
+       "What is true now",
+       "linked at each figure",
+       "under each figure"
+      ]
+     }
+    ],
+    "header": "header-history-2026q2"
+   }
+  },
+  "research": {
+   "RESEARCH_AND_IP": {
+    "icon": "~seal",
+    "scene": "research_ip",
+    "stage": null,
+    "next": "whitepaper/README",
+    "ru": {
+     "head": [
+      "Публикации",
+      "и заявки"
+     ],
+     "sub": "Данные исследований и права",
+     "desc": "Публикация описывает результаты работы. В заявке авторы формулируют, на что претендуют как изобретатели.",
+     "reason": "Вы узнали, что изучает ASRP и какие заявки подала. Дальше: сами статьи.",
+     "hdesc": "Две дуги связывают модели GMS и GFS. Статья 2025 года описывает их архитектуру без экспериментальных данных."
+    },
+    "en": {
+     "head": [
+      "Papers and",
+      "applications"
+     ],
+     "sub": "Research and IP records",
+     "desc": "A paper reports findings. An application describes what its inventors claim.",
+     "reason": "You know what ASRP studies and which applications it has filed. Next: the papers themselves.",
+     "hdesc": "Two arcs connect GMS and GFS. The 2025 paper describes their architecture and reports no experimental data."
+    },
+    "facts": [
+     {
+      "icon": "page",
+      "stage": null,
+      "ru": [
+       "11 публикаций",
+       "и отчётов",
+       "11 публикаций и отчётов"
+      ],
+      "en": [
+       "11 publications",
+       "and reports",
+       "11 publications and reports"
+      ]
+     },
+     {
+      "icon": "moon",
+      "stage": null,
+      "ru": [
+       "366 снов",
+       "в исследовании 2024 года",
+       "учтено 366 снов"
+      ],
+      "en": [
+       "366 dreams",
+       "in the 2024 study",
+       "counts 366 dreams"
+      ]
+     },
+     {
+      "icon": "seal",
+      "stage": null,
+      "ru": [
+       "7 заявок",
+       "поданы, 6 семейств",
+       "Семь патентных заявок в шести семействах"
+      ],
+      "en": [
+       "7 applications",
+       "filed, 6 families",
+       "Seven patent applications in six families"
+      ]
+     },
+     {
+      "icon": "pencil",
+      "stage": null,
+      "ru": [
+       "3 регистрации",
+       "авторских прав в США",
+       "3 регистрации (произведения, не патенты)"
+      ],
+      "en": [
+       "3 US copyrights",
+       "registered",
+       "3 registrations (works, not patents)"
+      ]
+     }
+    ],
+    "header": "header-research-and-ip"
+   },
+   "whitepaper/README": {
+    "icon": "~page",
+    "scene": "bibliography",
+    "stage": null,
+    "next": "PRODUCT_JOURNAL",
+    "ru": {
+     "head": [
+      "Научные работы",
+      "ASRP"
+     ],
+     "sub": "Авторы, версии и источники",
+     "desc": "Восемь работ из исходного перечня. Для каждой указаны авторы и доступные версии.",
+     "reason": "Вы увидели, что уже опубликовано. Дальше: наш собственный журнал и три его статьи.",
+     "hdesc": "На временной шкале отмечены три публикации о сознании. В 2023 году вышла работа об экономической модели, в 2024 году — исследование дневников снов, в 2025 году — журнальная статья об архитектуре GMS и GFS."
+    },
+    "en": {
+     "head": [
+      "ASRP research",
+      "papers"
+     ],
+     "sub": "Authors, versions and sources",
+     "desc": "Eight papers from the original list, with their authors and available versions.",
+     "reason": "You have seen what is published. Next: our own journal and its three papers.",
+     "hdesc": "The timeline marks three papers on consciousness. The economic model appeared in 2023, the dream diary study in 2024 and the journal article on the GMS and GFS architecture in 2025."
+    },
+    "facts": [
+     {
+      "icon": "page",
+      "stage": null,
+      "ru": [
+       "8 работ",
+       "на ResearchGate",
+       "8 работ на ResearchGate"
+      ],
+      "en": [
+       "8 works",
+       "on ResearchGate",
+       "8 works on ResearchGate"
+      ]
+     },
+     {
+      "icon": "shelf",
+      "stage": null,
+      "ru": [
+       "11 публикаций",
+       "в Научном хабе",
+       "11 публикаций и отчётов"
+      ],
+      "en": [
+       "11 publications",
+       "in the Research Hub",
+       "11 publications and reports"
+      ]
+     },
+     {
+      "icon": "link",
+      "stage": null,
+      "ru": [
+       "10 с DOI",
+       "можно сослаться",
+       "у 10 есть DOI"
+      ],
+      "en": [
+       "10 with a DOI",
+       "ready to cite",
+       "10 have a DOI"
+      ]
+     },
+     {
+      "icon": "graph",
+      "stage": null,
+      "ru": [
+       "GMS и GFS",
+       "статья, январь 2025",
+       "*Journal of Investment Banking and Finance*, январь 2025"
+      ],
+      "en": [
+       "GMS and GFS",
+       "article, January 2025",
+       "*Journal of Investment Banking and Finance*, January 2025"
+      ]
+     }
+    ],
+    "header": "header-whitepaper-readme"
+   },
+   "PRODUCT_JOURNAL": {
+    "icon": "science",
+    "scene": "papers",
+    "stage": "works",
+    "next": "PRODUCT_FBHFS",
+    "ru": {
+     "head": [
+      "Три публикации",
+      "ASRP.science"
+     ],
+     "sub": "Наблюдение, гипотеза, опыт",
+     "desc": "001 — пилот с дыханием, 002 — теоретическая модель, 003 — экспериментальные серии по гиперболическому полю.",
+     "reason": "Вы прочитали, что измерено в трёх статьях журнала. Дальше: одна из самых смелых гипотез.",
+     "hdesc": "На развороте журнала указан DOI отчёта о гиперболическом поле. По идентификатору 10.66082/asrp-2026-003 можно найти публикацию и сослаться на неё."
+    },
+    "en": {
+     "head": [
+      "Three papers in",
+      "ASRP.science"
+     ],
+     "sub": "Evidence and hypotheses",
+     "desc": "001 covers the breathing pilot, 002 a theoretical model and 003 the hyperbolic field studies.",
+     "reason": "You have read what the three papers of the journal measured. Next: one of the boldest hypotheses.",
+     "hdesc": "An open journal displays the field report’s DOI. Readers can locate and cite the publication using 10.66082/asrp-2026-003."
+    },
+    "facts": [
+     {
+      "icon": "page",
+      "stage": "works",
+      "ru": [
+       "3 статьи",
+       "у каждой свой DOI",
+       "Вышли три статьи"
+      ],
+      "en": [
+       "3 articles",
+       "each with its own DOI",
+       "Three articles are out"
+      ]
+     },
+     {
+      "icon": "globe",
+      "stage": "works",
+      "ru": [
+       "15 языков",
+       "интерфейса сайта",
+       "Сайт журнала с интерфейсом на 15 языках"
+      ],
+      "en": [
+       "15 languages",
+       "of the site interface",
+       "A journal site with 15 interface languages"
+      ]
+     },
+     {
+      "icon": "seal",
+      "stage": "works",
+      "ru": [
+       "10.66082",
+       "свой префикс DOI",
+       "под собственным префиксом ASRP — 10.66082"
+      ],
+      "en": [
+       "10.66082",
+       "ASRP's own DOI prefix",
+       "under ASRP's own prefix, 10.66082"
+      ]
+     },
+     {
+      "icon": "key",
+      "stage": "works",
+      "ru": [
+       "38 инструментов",
+       "для автора и его ИИ",
+       "Доступно 38 инструментов"
+      ],
+      "en": [
+       "38 tools",
+       "for authors and their AI",
+       "It has 38 tools"
+      ]
+     }
+    ],
+    "header": "header-product-journal"
+   },
+   "PRODUCT_FBHFS": {
+    "icon": "fbhfs",
+    "scene": "field",
+    "stage": "plan",
+    "next": "PRODUCT_BIOPHOTONIC",
+    "ru": {
+     "head": [
+      "Гиперболическое",
+      "поле"
+     ],
+     "sub": "Три серии наблюдений",
+     "desc": "Условная геометрия поля и три объекта наблюдения — плазма, дрожжи и растения. Эффект поля не установлен.",
+     "reason": "Вы увидели гипотезу о поле. Дальше: вопрос о свете, который излучает живая ткань.",
+     "hdesc": "Поверхность на рисунке иллюстрирует геометрическую гипотезу FBHFS. Распределение физического поля не измерено. Связь геометрии с изменениями в образцах предстоит проверить."
+    },
+    "en": {
+     "head": [
+      "Hyperbolic",
+      "field"
+     ],
+     "sub": "Three observational series",
+     "desc": "A schematic surface and three subjects of study — plasma, yeast and plants. A field effect has not been established.",
+     "reason": "You have seen the hypothesis about a field. Next: a question about the light of living tissue.",
+     "hdesc": "The surface illustrates the FBHFS geometry hypothesis. The physical field distribution has not been measured. Its relationship to changes in samples remains to be tested."
+    },
+    "facts": [
+     {
+      "icon": "gear",
+      "stage": "plan",
+      "ru": [
+       "7 частей",
+       "в системе",
+       "В системе семь частей"
+      ],
+      "en": [
+       "7 parts",
+       "in the system",
+       "The system has seven parts"
+      ]
+     },
+     {
+      "icon": "flask",
+      "stage": null,
+      "ru": [
+       "990 изображений",
+       "дрожжи, 2026 год",
+       "990 изображений"
+      ],
+      "en": [
+       "990 images",
+       "yeast, 2026",
+       "990 images"
+      ]
+     },
+     {
+      "icon": "drop",
+      "stage": null,
+      "ru": [
+       "101 фотография",
+       "плазма крови, 2026",
+       "101 фотография"
+      ],
+      "en": [
+       "101 photographs",
+       "blood plasma, 2026",
+       "101 photographs"
+      ]
+     },
+     {
+      "icon": "seal",
+      "stage": null,
+      "ru": [
+       "Заявка подана",
+       "8 ноября 2025",
+       "подана в Казпатент 8 ноября 2025 года"
+      ],
+      "en": [
+       "Application filed",
+       "8 November 2025",
+       "was filed with Kazpatent on 8 November 2025"
+      ]
+     }
+    ],
+    "strip": {
+     "ru": "Четыре шага проверки",
+     "en": "Four steps of the test",
+     "items": [
+      [
+       "wave",
+       null,
+       [
+        "1. Измерить",
+        "сам излучатель"
+       ],
+       [
+        "1. Measure",
+        "the emitter itself"
+       ]
+      ],
+      [
+       "box",
+       null,
+       [
+        "2. Сравнить",
+        "с макетом без поля"
+       ],
+       [
+        "2. Compare",
+        "with a dummy"
+       ]
+      ],
+      [
+       "key",
+       null,
+       [
+        "3. Закодировать",
+        "образцы"
+       ],
+       [
+        "3. Code",
+        "the samples"
+       ]
+      ],
+      [
+       "rings",
+       null,
+       [
+        "4. Повторить",
+        "в другой лаборатории"
+       ],
+       [
+        "4. Repeat",
+        "in another laboratory"
+       ]
+      ]
+     ]
+    },
+    "header": "header-product-fbhfs"
+   },
+   "PRODUCT_BIOPHOTONIC": {
+    "icon": "biophotonic",
+    "scene": "detector",
+    "stage": "plan",
+    "next": "PRODUCT_UAP_STUDY",
+    "ru": {
+     "head": [
+      "Биофотонная",
+      "регистрация"
+     ],
+     "sub": "До восьми каналов",
+     "desc": "Предложенная схема регистрации сверхслабого излучения глаза. Связь с ритмами мозга предстоит проверить.",
+     "reason": "Вы увидели, как можно проверить идею о свете. Дальше: как изучают предмет, о котором спорят.",
+     "hdesc": "В предлагаемом опыте оптический сигнал глаза сравнят с сигналом искусственной модели при одинаковых условиях наблюдения. Измерений пока нет."
+    },
+    "en": {
+     "head": [
+      "Biophoton",
+      "detection"
+     ],
+     "sub": "Up to eight channels",
+     "desc": "Concept for detecting ultraweak light from the eye. A relationship with brain rhythms remains to be tested.",
+     "reason": "You have seen how an idea about light can be tested. Next: how a disputed object is studied.",
+     "hdesc": "The proposed experiment would compare optical signals from an eye and an artificial model under the same conditions. No measurements are available yet."
+    },
+    "facts": [
+     {
+      "icon": "eye",
+      "stage": "plan",
+      "ru": [
+       "Без касания",
+       "система не светит сама",
+       "ни к чему не прикасается и ничем не светит"
+      ],
+      "en": [
+       "No contact",
+       "it shines nothing",
+       "would touch nothing and shine nothing"
+      ]
+     },
+     {
+      "icon": "box",
+      "stage": "plan",
+      "ru": [
+       "3 варианта",
+       "очки, шлем, установка",
+       "В заявке описаны три варианта"
+      ],
+      "en": [
+       "3 forms",
+       "glasses, headset, unit",
+       "The application describes three forms"
+      ]
+     },
+     {
+      "icon": "chart",
+      "stage": "plan",
+      "ru": [
+       "До 8 каналов",
+       "в лаборатории",
+       "до восьми каналов"
+      ],
+      "en": [
+       "Up to 8 channels",
+       "in the laboratory",
+       "up to eight channels"
+      ]
+     },
+     {
+      "icon": "seal",
+      "stage": null,
+      "ru": [
+       "Заявка подана",
+       "8 ноября 2025",
+       "подана в Казпатент 8 ноября 2025 года"
+      ],
+      "en": [
+       "Application filed",
+       "8 November 2025",
+       "was filed with Kazpatent on 8 November 2025"
+      ]
+     }
+    ],
+    "strip": {
+     "ru": "Как мог бы пройти первый опыт",
+     "en": "How a first test could run",
+     "items": [
+      [
+       "moon",
+       null,
+       [
+        "Тёмная комната",
+        "без лишнего света"
+       ],
+       [
+        "A dark room",
+        "no other light"
+       ]
+      ],
+      [
+       "star",
+       null,
+       [
+        "Счётчик",
+        "считает фотоны"
+       ],
+       [
+        "A counter",
+        "counts photons"
+       ]
+      ],
+      [
+       "wave",
+       null,
+       [
+        "ЭЭГ",
+        "в тот же момент"
+       ],
+       [
+        "An EEG",
+        "at the same moment"
+       ]
+      ],
+      [
+       "eye",
+       null,
+       [
+        "Сравнение",
+        "с искусственным глазом"
+       ],
+       [
+        "Comparison",
+        "with an artificial eye"
+       ]
+      ]
+     ]
+    },
+    "header": "header-product-biophotonic"
+   },
+   "PRODUCT_UAP_STUDY": {
+    "icon": "uap",
+    "scene": "sightings",
+    "stage": "works",
+    "next": "PRODUCT_ECOMONITOR",
+    "ru": {
+     "head": [
+      "Сопоставление",
+      "свидетельств"
+     ],
+     "sub": "Положение и направление",
+     "desc": "Две точки наблюдения и разные направления взгляда. Геометрия условная, конкретный случай не реконструирован.",
+     "reason": "Вы увидели, как проверяют необычное. Дальше: карта, на которую соберут обычные наблюдения.",
+     "hdesc": "Знак исследования UAP в центре и три знака вокруг него: документ, часы и глаз. Мы разделяем архивные документы, их интерпретации и данные наблюдений. В хабе 11 направлений; собственная сессия была одна."
+    },
+    "en": {
+     "head": [
+      "Comparing",
+      "observations"
+     ],
+     "sub": "Position and direction",
+     "desc": "Two viewpoints and lines of sight illustrate a comparison. The geometry is hypothetical.",
+     "reason": "You have seen how the unusual is checked. Next: a map meant to collect ordinary observations.",
+     "hdesc": "The sign of the UAP study in the centre and three signs around it: a document, a clock and an eye. We separate archived documents from interpretations and observational data. The hub has 11 strands; there has been one session of our own."
+    },
+    "facts": [
+     {
+      "icon": "shelf",
+      "stage": "works",
+      "ru": [
+       "11 направлений",
+       "в одном хабе",
+       "Хаб из 11 направлений"
+      ],
+      "en": [
+       "11 tracks",
+       "in one hub",
+       "Hub of 11 tracks"
+      ]
+     },
+     {
+      "icon": "globe",
+      "stage": "works",
+      "ru": [
+       "Открыто всем",
+       "публичный хаб",
+       "публичный хаб, который может прочитать каждый"
+      ],
+      "en": [
+       "Open to all",
+       "a public hub",
+       "a public hub"
+      ]
+     },
+     {
+      "icon": "rings",
+      "stage": null,
+      "ru": [
+       "Эксперимент",
+       "групповая сессия",
+       "одна групповая сессия восприятия"
+      ],
+      "en": [
+       "An experiment",
+       "a group session",
+       "one group session of perception"
+      ]
+     },
+     {
+      "icon": "cap",
+      "stage": "dev",
+      "ru": [
+       "Курс",
+       "для инженеров",
+       "Курс «Реверс-инжиниринг UAP»"
+      ],
+      "en": [
+       "A course",
+       "for engineers",
+       "UAP Reverse Engineering course"
+      ]
+     }
+    ],
+    "header": "header-product-uap-study"
+   },
+   "PRODUCT_ECOMONITOR": {
+    "icon": "eco",
+    "scene": "river",
+    "stage": "dev",
+    "next": "door:media",
+    "ru": {
+     "head": [
+      "Одна река,",
+      "две территории"
+     ],
+     "sub": "Общая карта EcoMonitor",
+     "desc": "Река пересекает границу карты. Наблюдения по обе стороны можно сопоставить по координатам.",
+     "reason": "Вы прошли все страницы этой двери. Дальше: кто рассказывает об исследованиях.",
+     "hdesc": "В поле зрения спутника попадают два поста наблюдения по разные стороны границы. Местность условная. В демоверсии EcoMonitor показан принцип сопоставления данных."
+    },
+    "en": {
+     "head": [
+      "One river,",
+      "two territories"
+     ],
+     "sub": "EcoMonitor’s shared map",
+     "desc": "A river crosses a boundary. Coordinates allow observations on either side to be compared.",
+     "reason": "You have read every page behind this door. Next: who tells the world about the studies.",
+     "hdesc": "A satellite view spans two observation stations on opposite sides of a border. The landscape is illustrative. EcoMonitor is at the demo stage."
+    },
+    "facts": [
+     {
+      "icon": "map",
+      "stage": "works",
+      "ru": [
+       "Демоверсия",
+       "в браузере",
+       "Демоверсия в браузере"
+      ],
+      "en": [
+       "A demo",
+       "in the browser",
+       "Demo in the browser"
+      ]
+     },
+     {
+      "icon": "code",
+      "stage": "dev",
+      "ru": [
+       "Новая версия",
+       "на технике ASRP",
+       "Новая версия на той же технической основе"
+      ],
+      "en": [
+       "A new version",
+       "on ASRP's own base",
+       "New version on the same technical base"
+      ]
+     },
+     {
+      "icon": "wave",
+      "stage": null,
+      "ru": [
+       "Открытые данные",
+       "воздух и погода",
+       "Открытые данные о воздухе, погоде и землетрясениях"
+      ],
+      "en": [
+       "Open data",
+       "air and weather",
+       "Open data on air, weather and earthquakes"
+      ]
+     },
+     {
+      "icon": "globe",
+      "stage": "plan",
+      "ru": [
+       "Открытая карта",
+       "первый шаг",
+       "Первый шаг — открытая карта"
+      ],
+      "en": [
+       "An open map",
+       "the first step",
+       "The first step is an open map"
+      ]
+     }
+    ],
+    "header": "header-product-ecomonitor"
+   }
+  },
+  "media": {
+   "PRODUCT_MEDIA": {
+    "icon": "media",
+    "scene": "interview",
+    "stage": "works",
+    "next": "MEDIA_AND_CHANNELS",
+    "ru": {
+     "head": [
+      "Интервью",
+      "ASRP.media"
+     ],
+     "sub": "От записи к публикации",
+     "desc": "Редакция переводит устное интервью в текст, на который можно сослаться.",
+     "reason": "Вы узнали, как мы рассказываем о науке широкому читателю. Дальше: каналы и то, как один материал становится постом и видео.",
+     "hdesc": "Рядом с условной моделью атома стоит обозначение московия. В интервью о применении элемента 115 исследователь из Дубны объясняет, как мало времени живут полученные атомы."
+    },
+    "en": {
+     "head": [
+      "ASRP.media",
+      "interviews"
+     ],
+     "sub": "From recording to publication",
+     "desc": "The editorial team turns a recorded interview into a citable text.",
+     "reason": "You have seen how we tell a general reader about science. Next: the channels, and how one piece becomes a post and a video.",
+     "hdesc": "A schematic atom appears alongside the symbol for moscovium. Asked about potential uses of element 115, a researcher in Dubna describes the short lifetimes of the atoms produced."
+    },
+    "facts": [
+     {
+      "icon": "seal",
+      "stage": "works",
+      "ru": [
+       "Лицензия СМИ",
+       "Казахстан, 2024 год",
+       "С 2024 года у него есть казахстанская лицензия СМИ"
+      ],
+      "en": [
+       "Media licence",
+       "Kazakhstan, 2024",
+       "It has held a Kazakhstan media licence since 2024"
+      ]
+     },
+     {
+      "icon": "chat",
+      "stage": "works",
+      "ru": [
+       "18 интервью",
+       "и 9 статей в каталоге",
+       "18 интервью, 9 статей"
+      ],
+      "en": [
+       "18 interviews",
+       "9 articles in catalogue",
+       "18 interviews, 9 articles"
+      ]
+     },
+     {
+      "icon": "moon",
+      "stage": "works",
+      "ru": [
+       "20 материалов",
+       "об осознанных снах",
+       "ASRP.media выпустило 20 материалов об осознанных сновидениях"
+      ],
+      "en": [
+       "20 pieces",
+       "on lucid dreams",
+       "ASRP.media published 20 pieces on lucid dreaming"
+      ]
+     },
+     {
+      "icon": "pencil",
+      "stage": "works",
+      "ru": [
+       "29 инструментов",
+       "для автора и его ИИ",
+       "Доступно 29 инструментов"
+      ],
+      "en": [
+       "29 tools",
+       "for authors and their AI",
+       "It has 29 tools"
+      ]
+     }
+    ],
+    "header": "header-product-media"
+   },
+   "MEDIA_AND_CHANNELS": {
+    "icon": "~chat",
+    "scene": "distribution",
+    "stage": null,
+    "next": "VIDEO",
+    "ru": {
+     "head": [
+      "Одно исследование,",
+      "разные аудитории"
+     ],
+     "sub": "Статья, интервью, видео, курс",
+     "desc": "Призма разделяет одну тему на форматы для разных аудиторий.",
+     "reason": "Вы увидели, где ASRP ведёт каналы. Дальше: какой фильм сейчас готовится.",
+     "hdesc": "От передатчика расходятся три сигнала. Редакция подбирает текст, видео или аудио в зависимости от темы исследования и аудитории."
+    },
+    "en": {
+     "head": [
+      "One study,",
+      "different audiences"
+     ],
+     "sub": "Paper, interview, video, course",
+     "desc": "A prism separates one research topic into formats for different audiences.",
+     "reason": "You have seen where ASRP runs its channels. Next: the film that is being made.",
+     "hdesc": "A transmitter sends out three signals. The editorial team chooses text, video or audio to suit the research topic and audience."
+    },
+    "facts": [
+     {
+      "icon": "link",
+      "stage": null,
+      "ru": [
+       "16 каналов",
+       "ссылки проверены",
+       "Все 16 URL каналов"
+      ],
+      "en": [
+       "16 channels",
+       "links checked",
+       "All 16 channel URLs"
+      ]
+     },
+     {
+      "icon": "play",
+      "stage": null,
+      "ru": [
+       "6 014 человек",
+       "TikTok, июнь 2026",
+       "6 014 подписчиков"
+      ],
+      "en": [
+       "6,014 followers",
+       "TikTok, June 2026",
+       "6 014 followers"
+      ]
+     },
+     {
+      "icon": "eye",
+      "stage": null,
+      "ru": [
+       "27 тыс.",
+       "просмотров на YouTube",
+       "27 тыс. просмотров"
+      ],
+      "en": [
+       "27K views",
+       "on YouTube",
+       "27 K views"
+      ]
+     },
+     {
+      "icon": "shelf",
+      "stage": null,
+      "ru": [
+       "5 каналов YouTube",
+       "лекции, искусство, мода",
+       "5 YouTube"
+      ],
+      "en": [
+       "5 YouTube channels",
+       "lectures, art, fashion",
+       "5 YouTube"
+      ]
+     }
+    ],
+    "header": "header-media-and-channels"
+   },
+   "VIDEO": {
+    "icon": "~play",
+    "scene": "storyboard",
+    "stage": "dev",
+    "next": "door:school",
+    "ru": {
+     "head": [
+      "Фильм об ASRP",
+      "в подготовке"
+     ],
+     "sub": "Замысел и материалы",
+     "desc": "Эскиз раскадровки будущего фильма. Изображения условные, монтаж ещё предстоит.",
+     "reason": "Вы узнали, о чём будет фильм. Дальше: где этому учат.",
+     "hdesc": "Три кадра киноленты обозначают исследования, образование и искусство. Пока фильм готовится, связи этих направлений можно изучить по карте проектов ASRP."
+    },
+    "en": {
+     "head": [
+      "An ASRP film",
+      "in preparation"
+     ],
+     "sub": "Concept and source material",
+     "desc": "A storyboard concept for the proposed film. These are illustrative frames.",
+     "reason": "You have seen what the film will be about. Next: where this is taught.",
+     "hdesc": "Three film frames represent research, education and art. While the film is in preparation, the ASRP project map shows how these areas connect."
+    },
+    "facts": [
+     {
+      "icon": "flask",
+      "stage": null,
+      "ru": [
+       "Исследования",
+       "в центре фильма",
+       "исследования ASRP связаны с проектами группы"
+      ],
+      "en": [
+       "Research",
+       "at the centre of the film",
+       "how ASRP’s research shapes its projects"
+      ]
+     },
+     {
+      "icon": "rings",
+      "stage": null,
+      "ru": [
+       "Проекты",
+       "вокруг исследований",
+       "как эти проекты могут приносить доход"
+      ],
+      "en": [
+       "Projects",
+       "around the research",
+       "how those projects can generate income"
+      ]
+     },
+     {
+      "icon": "clock",
+      "stage": null,
+      "ru": [
+       "Пять минут",
+       "на чтение о главном",
+       "ASRP за пять минут"
+      ],
+      "en": [
+       "Five minutes",
+       "to read the main thing",
+       "ASRP in five minutes"
+      ]
+     }
+    ],
+    "header": "header-video"
+   }
+  },
+  "school": {
+   "SCHOOL": {
+    "icon": "education",
+    "scene": "courses",
+    "stage": "works",
+    "next": "ROLES",
+    "ru": {
+     "head": [
+      "Программы",
+      "Arcanum12th"
+     ],
+     "sub": "14 курсов в продаже",
+     "desc": "Из 14 курсов в продаже четыре программы подготовлены полностью, десять выпускаются поэтапно.",
+     "reason": "Вы увидели, чему здесь учат. Дальше: кем можно стать.",
+     "hdesc": "Открытая книга объединяет направления школы Arcanum12th. В каталоге 15 программ, из них 14 в продаже."
+    },
+    "en": {
+     "head": [
+      "Arcanum12th",
+      "programmes"
+     ],
+     "sub": "14 courses on sale",
+     "desc": "Of the 14 courses on sale, four have complete programmes and ten are being released in stages.",
+     "reason": "You have seen what to learn. Next: who you can become.",
+     "hdesc": "An open book connects the areas taught at Arcanum12th. The school lists 15 programmes, 14 of which are on sale."
+    },
+    "facts": [
+     {
+      "icon": "cap",
+      "stage": "works",
+      "ru": [
+       "14 курсов",
+       "в продаже",
+       "Записаться на 14 из них можно"
+      ],
+      "en": [
+       "14 courses",
+       "on sale",
+       "Readers can enrol in 14 of them"
+      ]
+     },
+     {
+      "icon": "medal",
+      "stage": "works",
+      "ru": [
+       "Диплом",
+       "и аккредитация",
+       "ASRP аккредитует выпускника и выдаёт ему диплом школы"
+      ],
+      "en": [
+       "A diploma",
+       "and accreditation",
+       "ASRP accredits graduates and issues a school diploma"
+      ]
+     },
+     {
+      "icon": "coin",
+      "stage": "built",
+      "ru": [
+       "80 %",
+       "внешнему автору",
+       "80 % автору, 20 % платформе"
+      ],
+      "en": [
+       "80%",
+       "to an outside author",
+       "80% share for the author and 20% for the platform"
+      ]
+     },
+     {
+      "icon": "page",
+      "stage": "works",
+      "ru": [
+       "68 текстов",
+       "читать бесплатно",
+       "лежат 68 текстов"
+      ],
+      "en": [
+       "68 texts",
+       "free to read",
+       "holds 68 texts"
+      ]
+     }
+    ],
+    "strip": {
+     "ru": "Пять ступеней инженерной лестницы",
+     "en": "Five steps of the engineering ladder",
+     "items": [
+      [
+       "box",
+       null,
+       [
+        "1. Схемы",
+        "микроэлектроника"
+       ],
+       [
+        "1. Circuits",
+        "microelectronics"
+       ]
+      ],
+      [
+       "code",
+       null,
+       [
+        "2. Устройства",
+        "встроенные системы"
+       ],
+       [
+        "2. Devices",
+        "embedded systems"
+       ]
+      ],
+      [
+       "clock",
+       null,
+       [
+        "3. RTOS",
+        "реальное время"
+       ],
+       [
+        "3. RTOS",
+        "real time"
+       ]
+      ],
+      [
+       "wave",
+       null,
+       [
+        "4. Протоколы",
+        "и телеметрия"
+       ],
+       [
+        "4. Protocols",
+        "and telemetry"
+       ]
+      ],
+      [
+       "gear",
+       null,
+       [
+        "5. Роботы",
+        "или безопасность"
+       ],
+       [
+        "5. Robots",
+        "or security"
+       ]
+      ]
+     ]
+    },
+    "header": "header-page-school"
+   },
+   "ROLES": {
+    "icon": "~key",
+    "scene": "roles",
+    "stage": null,
+    "next": "door:gms",
+    "ru": {
+     "head": [
+      "Участие",
+      "в проектах ASRP"
+     ],
+     "sub": "16 ролей и условия отбора",
+     "desc": "Шестнадцать отметок вокруг участника обозначают роли. Условия отбора зависят от проекта.",
+     "reason": "Вы нашли свою роль. Дальше: что можно сделать со сном, который вы запомнили.",
+     "hdesc": "Сечения условного объекта иллюстрируют задачу инженера в исследовании UAP. По наблюдаемой форме ещё нельзя установить устройство объекта. Программа подготовки инженеров в разработке."
+    },
+    "en": {
+     "head": [
+      "Roles in ASRP",
+      "projects"
+     ],
+     "sub": "16 roles and entry criteria",
+     "desc": "Sixteen markers represent participant roles. Eligibility depends on the project.",
+     "reason": "You have found your role. Next: what can be done with a dream you remember.",
+     "hdesc": "Sections of an illustrative object show an engineering problem in UAP research. Its visible shape alone cannot reveal its construction. The training programme is in development."
+    },
+    "facts": [
+     {
+      "icon": "pencil",
+      "stage": "built",
+      "ru": [
+       "Автор",
+       "80 % с продажи",
+       "с каждой продажи 80 % получает автор"
+      ],
+      "en": [
+       "Author",
+       "80% of each sale",
+       "the author receives 80% of each sale"
+      ]
+     },
+     {
+      "icon": "cap",
+      "stage": "works",
+      "ru": [
+       "Студент",
+       "курс и диплом",
+       "После курса школа аккредитует вас и выдаёт диплом"
+      ],
+      "en": [
+       "Student",
+       "a course, a diploma",
+       "After a course the school accredits you and issues a diploma"
+      ]
+     },
+     {
+      "icon": "moon",
+      "stage": "works",
+      "ru": [
+       "Сновидец",
+       "дневник в боте",
+       "Записываете сны в дневник в боте школы"
+      ],
+      "en": [
+       "Dreamer",
+       "a diary in the bot",
+       "Write your dreams into the diary in the school bot"
+      ]
+     },
+     {
+      "icon": "question",
+      "stage": "works",
+      "ru": [
+       "Журналист",
+       "1 274 факта",
+       "В памяти компании 1 274 факта"
+      ],
+      "en": [
+       "Journalist",
+       "1,274 facts",
+       "The company memory holds 1,274 facts"
+      ]
+     }
+    ],
+    "header": "header-roles"
+   }
+  },
+  "gms": {
+   "PRODUCT_GMS": {
+    "icon": "gms",
+    "scene": "record",
+    "stage": "plan",
+    "next": "PRODUCT_GFS",
+    "ru": {
+     "head": [
+      "Состояние, запись",
+      "и авторство"
+     ],
+     "sub": "Архитектура GMS",
+     "desc": "В модели GMS личный опыт, его описание и сведения об авторе образуют разные уровни записи.",
+     "reason": "Вы узнали, как задумана сеть. Дальше: как её часть, GFS, должна сравнивать сны с событиями.",
+     "hdesc": "Профиль головы из светящихся линий и лист записи с рисунком и знаком защиты; их соединяет тонкая дуга. В GMS мы планируем связать запись с её автором и условиями доступа."
+    },
+    "en": {
+     "head": [
+      "Experience, record",
+      "and authorship"
+     ],
+     "sub": "The GMS architecture",
+     "desc": "The GMS model distinguishes an experience, its description and the identity of its author.",
+     "reason": "You have seen how the network is designed. Next: how its part, GFS, is meant to compare dreams with events.",
+     "hdesc": "A head in profile drawn with glowing lines and a sheet of a record with a picture and a protection mark; a thin arc joins them. We plan to link each GMS record with its author and terms of access."
+    },
+    "facts": [
+     {
+      "icon": "pencil",
+      "stage": "works",
+      "ru": [
+       "Дневник снов",
+       "вход в сеть",
+       "дневник: работает"
+      ],
+      "en": [
+       "Dream diary",
+       "the way in",
+       "diary: running"
+      ]
+     },
+     {
+      "icon": "graph",
+      "stage": "plan",
+      "ru": [
+       "Сама сеть",
+       "база и права",
+       "Global Mental System как сеть в планах"
+      ],
+      "en": [
+       "The network",
+       "database and rights",
+       "The Global Mental System is planned as a network"
+      ]
+     },
+     {
+      "icon": "key",
+      "stage": "plan",
+      "ru": [
+       "Решает автор",
+       "оставить или передать",
+       "Автор оставляет запись себе, продаёт целиком или даёт лицензию"
+      ],
+      "en": [
+       "The author decides",
+       "to keep or pass on",
+       "The author keeps the record, sells it in full or gives a licence"
+      ]
+     },
+     {
+      "icon": "page",
+      "stage": null,
+      "ru": [
+       "Пять статей",
+       "с 2023 по 2025 год",
+       "Пять статей ведут идею от дневника снов к сети"
+      ],
+      "en": [
+       "Five papers",
+       "from 2023 to 2025",
+       "Five papers take the idea from a dream diary to a network"
+      ]
+     }
+    ],
+    "strip": {
+     "ru": "Пять статей по порядку",
+     "en": "Five papers in order",
+     "items": [
+      [
+       "eye",
+       null,
+       [
+        "2023",
+        "осознанные сны"
+       ],
+       [
+        "2023",
+        "lucid dreams"
+       ]
+      ],
+      [
+       "coin",
+       null,
+       [
+        "Август 2023",
+        "рынок снов"
+       ],
+       [
+        "August 2023",
+        "a dream market"
+       ]
+      ],
+      [
+       "rings",
+       null,
+       [
+        "Январь 2024",
+        "синхронизация"
+       ],
+       [
+        "January 2024",
+        "synchronisation"
+       ]
+      ],
+      [
+       "chart",
+       null,
+       [
+        "Июль 2024",
+        "прогноз по снам"
+       ],
+       [
+        "July 2024",
+        "forecasting"
+       ]
+      ],
+      [
+       "graph",
+       null,
+       [
+        "Январь 2025",
+        "GMS и GFS"
+       ],
+       [
+        "January 2025",
+        "GMS and GFS"
+       ]
+      ]
+     ]
+    },
+    "header": "header-product-gms"
+   },
+   "PRODUCT_GFS": {
+    "icon": "gfs",
+    "scene": "forecast",
+    "stage": "dev",
+    "next": "PRODUCT_EXCHANGE",
+    "ru": {
+     "head": [
+      "Прогноз",
+      "до события"
+     ],
+     "sub": "Правило проверки GFS",
+     "desc": "Отметка времени отделяет исходный прогноз от последующей записи о событии.",
+     "reason": "Вы узнали, как сон сравнивают с новостями. Дальше: где автор сможет предложить свою запись.",
+     "hdesc": "Глобус и люди под ним; от каждого человека к глобусу идёт дуга света. Это образ сети, которую мы проектируем: прогноз строится по записям многих участников, и вклад каждого нужно уметь оценить. Рисунок не показывает реальные данные, проверенный прогноз или выплаты. Вокруг пять проектов: Arcanum12th работает, «Капуста» построена, GFS в разработке, GMS и ASRP.exchange в планах."
+    },
+    "en": {
+     "head": [
+      "A forecast before",
+      "the event"
+     ],
+     "sub": "The GFS evaluation rule",
+     "desc": "A timestamp separates the original forecast from the later event record.",
+     "reason": "You have seen how a dream is set beside the news. Next: where an author could offer a record.",
+     "hdesc": "A globe with people beneath it; an arc of light runs from each person to the globe. It is an image of the network we are designing: a forecast is built from the records of many participants, and each contribution has to be assessed. The picture shows no real data, no tested forecast and no payouts. Around it are five projects: Arcanum12th is running, Kapusta is built, GFS is in development, GMS and ASRP.exchange are planned."
+    },
+    "facts": [
+     {
+      "icon": "pencil",
+      "stage": "works",
+      "ru": [
+       "Дневник снов",
+       "в боте школы",
+       "человек записывает сон в дневник в боте школы"
+      ],
+      "en": [
+       "Dream diary",
+       "in the school's bot",
+       "the person writes the dream into the diary in the school bot"
+      ]
+     },
+     {
+      "icon": "key",
+      "stage": "built",
+      "ru": [
+       "API-ключи",
+       "тарифы и подписки",
+       "API-ключи: построено"
+      ],
+      "en": [
+       "API keys",
+       "plans, subscriptions",
+       "API keys: built"
+      ]
+     },
+     {
+      "icon": "chart",
+      "stage": "dev",
+      "ru": [
+       "Прогнозы",
+       "для компаний и людей",
+       "которые смогут купить компании, государства и люди"
+      ],
+      "en": [
+       "Forecasts",
+       "for firms and people",
+       "forecasts that companies, states and people could buy"
+      ]
+     },
+     {
+      "icon": "graph",
+      "stage": "dev",
+      "ru": [
+       "Модель маркеров",
+       "места, люди, предметы",
+       "маркеры: места, людей, предметы, компании"
+      ],
+      "en": [
+       "Marker model",
+       "places, people, objects",
+       "an algorithm takes markers out of each text: places, people, objects, companies"
+      ]
+     }
+    ],
+    "header": "header-product-gfs"
+   },
+   "PRODUCT_EXCHANGE": {
+    "icon": "exchange",
+    "scene": "licence",
+    "stage": "plan",
+    "next": "PRODUCT_KAPUSTA",
+    "ru": {
+     "head": [
+      "Права на запись",
+      "в ASRP.exchange"
+     ],
+     "sub": "Проект биржи",
+     "desc": "По замыслу автор сможет сохранить запись, передать права или выдать лицензию.",
+     "reason": "Вы узнали, что должно продаваться на бирже. Дальше: чем сеть благодарит автора.",
+     "hdesc": "Три карточки каталога: символ Таро, пейзаж из сна и пластика движения. Замок под ними обозначает разрешение правообладателя: записью можно пользоваться только на условиях автора. Биржа в планах: она не построена, и на ней ничего не продаётся."
+    },
+    "en": {
+     "head": [
+      "Rights to records",
+      "on ASRP.exchange"
+     ],
+     "sub": "Exchange concept",
+     "desc": "In the proposed model, authors can retain a record, transfer rights or grant a licence.",
+     "reason": "You have seen what the exchange is meant to list. Next: how the network thanks an author.",
+     "hdesc": "Three catalogue cards: a Tarot symbol, a landscape from a dream and a study of movement. The lock beneath them stands for the rights holder's permission: a record may be used only on the author's terms. The exchange is planned: it has not been built and nothing is sold on it."
+    },
+    "facts": [
+     {
+      "icon": "person",
+      "stage": "plan",
+      "ru": [
+       "Автор",
+       "оставить или продать",
+       "продать все права или дать лицензию"
+      ],
+      "en": [
+       "The author",
+       "keep, sell or license",
+       "to sell all the rights or to grant a licence"
+      ]
+     },
+     {
+      "icon": "cart",
+      "stage": "plan",
+      "ru": [
+       "Покупатель",
+       "ищет идею или образ",
+       "люди, которым нужна идея или образ"
+      ],
+      "en": [
+       "The buyer",
+       "needs an idea or image",
+       "people looking for an idea or an image"
+      ]
+     },
+     {
+      "icon": "box",
+      "stage": "plan",
+      "ru": [
+       "Каталог",
+       "сны, прогнозы, искусство",
+       "сны, прогнозы, искусство и другие работы"
+      ],
+      "en": [
+       "The catalogue",
+       "dreams, forecasts, art",
+       "Authors would offer dreams, forecasts, art and other works"
+      ]
+     },
+     {
+      "icon": "page",
+      "stage": null,
+      "ru": [
+       "Две статьи",
+       "описывают замысел",
+       "Две опубликованные статьи"
+      ],
+      "en": [
+       "Two papers",
+       "describe the design",
+       "Two published papers"
+      ]
+     }
+    ],
+    "header": "header-product-exchange"
+   },
+   "PRODUCT_KAPUSTA": {
+    "icon": "kapusta",
+    "scene": "contribution",
+    "stage": "built",
+    "next": "PRODUCT_DRIFT",
+    "ru": {
+     "head": [
+      "Учёт вклада",
+      "участника"
+     ],
+     "sub": "Внутренний баланс школы",
+     "desc": "Записи об активности участника связаны с балансом в боте школы. Денежного курса у единиц нет.",
+     "reason": "Вы узнали, как благодарят одного человека. Дальше: что могут делать сны целой команды.",
+     "hdesc": "Три светящиеся пластины одна над другой, над верхней — круг со знаком листа. За активность в боте участникам школы начисляют единицы внутреннего баланса."
+    },
+    "en": {
+     "head": [
+      "Participant",
+      "contributions"
+     ],
+     "sub": "Internal school balance",
+     "desc": "Activity entries contribute to a balance in the school bot. The units have no exchange rate.",
+     "reason": "You have seen how one person is thanked. Next: what the dreams of a whole team could do.",
+     "hdesc": "Three glowing plates one above another, and over the top one a circle with the sign of a leaf. The school credits an internal balance for participation in its bot."
+    },
+    "facts": [
+     {
+      "icon": "coin",
+      "stage": "built",
+      "ru": [
+       "Баланс",
+       "за активность в боте",
+       "«Капуста» за активность в боте"
+      ],
+      "en": [
+       "Balance",
+       "for activity in the bot",
+       "Kapusta for activity in the bot"
+      ]
+     },
+     {
+      "icon": "check",
+      "stage": "dev",
+      "ru": [
+       "Оплата подписок",
+       "тем же балансом",
+       "Тем же балансом платят за подписку"
+      ],
+      "en": [
+       "Subscriptions",
+       "paid from the balance",
+       "The same balance is used for a subscription"
+      ]
+     },
+     {
+      "icon": "medal",
+      "stage": "plan",
+      "ru": [
+       "Награда",
+       "автору за вклад",
+       "Автор получает «Капусту» за вклад"
+      ],
+      "en": [
+       "Reward",
+       "for a contribution",
+       "An author gets Kapusta for a contribution"
+      ]
+     },
+     {
+      "icon": "chart",
+      "stage": "plan",
+      "ru": [
+       "Рейтинг",
+       "за точный вклад",
+       "Точный вклад повышает статус человека"
+      ],
+      "en": [
+       "Rating",
+       "for accuracy",
+       "Accurate contributions raise a person's status"
+      ]
+     }
+    ],
+    "header": "header-product-kapusta"
+   },
+   "PRODUCT_DRIFT": {
+    "icon": "drift",
+    "scene": "synchrony",
+    "stage": "plan",
+    "next": "door:art",
+    "ru": {
+     "head": [
+      "Синхронность",
+      "в команде"
+     ],
+     "sub": "Исследовательский замысел",
+     "desc": "Условные сигналы трёх участников совмещены по времени. Это схема будущего сравнения, экспериментальных данных пока нет.",
+     "reason": "Вы прошли все страницы этой двери. Дальше: вещи, которые вырастают из таких идей.",
+     "hdesc": "Лодка с двумя гребцами, от вёсел расходятся линии общего ритма. Гребцы показывают совместную работу команды; исследований на гребцах мы не проводили и не заявляем. Вопрос платформы — гипотеза: связана ли согласованность дыхания и сигналов мозга участников с результатом команды. Платформа в планах."
+    },
+    "en": {
+     "head": [
+      "Team synchrony",
+      "in ASRP.drift"
+     ],
+     "sub": "Proposed research",
+     "desc": "Three illustrative signals share a time axis. This is a proposed comparison, with no experimental data yet.",
+     "reason": "You have read every page behind this door. Next: the objects that grow out of such ideas.",
+     "hdesc": "A boat with two rowers; lines of a shared rhythm spread from the oars. The rowers stand for a team working together; we have not carried out and do not claim any study of rowers. The platform's question is a hypothesis: whether the agreement of the participants' breathing and brain signals is linked to the team's result. The platform is planned."
+    },
+    "facts": [
+     {
+      "icon": "drop",
+      "stage": "plan",
+      "ru": [
+       "1. Стресс",
+       "снять напряжение",
+       "учится снимать напряжение перед работой"
+      ],
+      "en": [
+       "1. Stress",
+       "calm down before work",
+       "learns to calm down before the work"
+      ]
+     },
+     {
+      "icon": "moon",
+      "stage": "plan",
+      "ru": [
+       "2. Общие сны",
+       "дневники на одну тему",
+       "ведёт дневники снов на общие темы"
+      ],
+      "en": [
+       "2. Shared dreams",
+       "diaries on one theme",
+       "keeps dream diaries on shared themes"
+      ]
+     },
+     {
+      "icon": "chart",
+      "stage": "plan",
+      "ru": [
+       "3. Прогноз",
+       "ИИ читает сигналы",
+       "модель ИИ читает сигналы команды"
+      ],
+      "en": [
+       "3. Forecast",
+       "AI reads the signals",
+       "an AI model reads the signals of the team"
+      ]
+     },
+     {
+      "icon": "page",
+      "stage": null,
+      "ru": [
+       "366 снов",
+       "в статье 2024 года",
+       "8 человек, 366 снов"
+      ],
+      "en": [
+       "366 dreams",
+       "in the 2024 paper",
+       "8 people, 366 dreams"
+      ]
+     }
+    ],
+    "header": "header-product-drift"
+   }
+  },
+  "art": {
+   "PRODUCT_ART": {
+    "icon": "art",
+    "scene": "assessors",
+    "stage": "built",
+    "next": "GOODS_AND_CROWDFUNDING",
+    "ru": {
+     "head": [
+      "Экспертиза",
+      "произведения"
+     ],
+     "sub": "Три независимые оценки",
+     "desc": "Три эксперта рассматривают одну работу. Их оценки входят в паспорт произведения.",
+     "reason": "Вы узнали, как продаётся картина. Дальше: какие ещё вещи делает ASRP и когда они выйдут.",
+     "hdesc": "Два зрителя независимо рассматривают картину до знакомства с рассказом художницы. Кривые условны. Опубликованных результатов нет. Сходный отклик сам по себе не доказывает, что зрители пережили состояние художницы."
+    },
+    "en": {
+     "head": [
+      "Assessment",
+      "of an artwork"
+     ],
+     "sub": "Three independent reviews",
+     "desc": "Three experts review one work. Their assessments form part of its record.",
+     "reason": "You have seen how a painting is sold. Next: which other things ASRP makes and when they come out.",
+     "hdesc": "Two viewers look at a painting independently before reading the artist’s account. The traces are illustrative. No results have been published. Similar responses alone would not establish that the viewers shared the artist’s experience."
+    },
+    "facts": [
+     {
+      "icon": "coin",
+      "stage": "built",
+      "ru": [
+       "80 %",
+       "цены получает автор",
+       "80 % получает автор"
+      ],
+      "en": [
+       "80%",
+       "goes to the author",
+       "80% goes to the author"
+      ]
+     },
+     {
+      "icon": "eye",
+      "stage": "built",
+      "ru": [
+       "Три эксперта",
+       "судят независимо",
+       "Три эксперта пишут заключения отдельно"
+      ],
+      "en": [
+       "Three experts",
+       "judge separately",
+       "Three experts report separately"
+      ]
+     },
+     {
+      "icon": "seal",
+      "stage": "built",
+      "ru": [
+       "Сертификат",
+       "с QR-кодом",
+       "сертификат оценки с QR-кодом"
+      ],
+      "en": [
+       "A certificate",
+       "with a QR code",
+       "an assessment certificate with a QR code"
+      ]
+     },
+     {
+      "icon": "key",
+      "stage": "built",
+      "ru": [
+       "49 инструментов",
+       "для автора и его ИИ",
+       "Доступно 49 инструментов"
+      ],
+      "en": [
+       "49 tools",
+       "for authors and their AI",
+       "It has 49 tools"
+      ]
+     }
+    ],
+    "strip": {
+     "ru": "Шесть шагов работы от паспорта до выплаты",
+     "en": "Six steps of a work, from passport to payout",
+     "items": [
+      [
+       "pencil",
+       null,
+       [
+        "1. Паспорт",
+        "от автора"
+       ],
+       [
+        "1. Passport",
+        "from the author"
+       ]
+      ],
+      [
+       "eye",
+       null,
+       [
+        "2. Оценка",
+        "три эксперта"
+       ],
+       [
+        "2. Review",
+        "three experts"
+       ]
+      ],
+      [
+       "seal",
+       null,
+       [
+        "3. Сертификат",
+        "с QR-кодом"
+       ],
+       [
+        "3. Certificate",
+        "with a QR code"
+       ]
+      ],
+      [
+       "cart",
+       null,
+       [
+        "4. Продажа",
+        "работа на сайте"
+       ],
+       [
+        "4. Listing",
+        "offered for sale"
+       ]
+      ],
+      [
+       "coin",
+       null,
+       [
+        "5. Оплата",
+        "20 % платформе"
+       ],
+       [
+        "5. Payment",
+        "20% to platform"
+       ]
+      ],
+      [
+       "person",
+       null,
+       [
+        "6. Выплата",
+        "её проверяют"
+       ],
+       [
+        "6. Payout",
+        "double-checked"
+       ]
+      ]
+     ]
+    },
+    "header": "header-product-art"
+   },
+   "GOODS_AND_CROWDFUNDING": {
+    "icon": "~box",
+    "scene": "campaigns",
+    "stage": "dev",
+    "next": "PRODUCT_DAAT_CRYSTAL",
+    "ru": {
+     "head": [
+      "Пять кампаний",
+      "на 2027 год"
+     ],
+     "sub": "План краудфандинга",
+     "desc": "В плане запусков — кристалл DAAT, принты, Inspira-X, учебные карты и инженерный набор.",
+     "reason": "Вы увидели календарь запусков. Дальше: вещь, которая открывает его в январе.",
+     "hdesc": "В раскрытом футляре два пояса Inspira-X и ссылка на статью 001 в ASRP.science. Рабочий образец тренажёра существует. Статью о пилотном исследовании планируем включить в комплект. На рисунке показан вариант упаковки."
+    },
+    "en": {
+     "head": [
+      "Five campaigns",
+      "planned for 2027"
+     ],
+     "sub": "Crowdfunding schedule",
+     "desc": "Planned launches include the DAAT crystal, prints, Inspira-X, learning cards and an engineering kit.",
+     "reason": "You have seen the launch calendar. Next: the object that opens it in January.",
+     "hdesc": "An open case holds two Inspira-X belts and a reference to ASRP.science paper 001. A working prototype exists. Including the pilot paper is planned. The packaging is a design concept."
+    },
+    "facts": [
+     {
+      "icon": "medal",
+      "stage": "dev",
+      "ru": [
+       "Кристалл DAAT",
+       "кампания подготовлена",
+       "кампания подготовлена"
+      ],
+      "en": [
+       "DAAT crystal",
+       "campaign prepared",
+       "campaign prepared"
+      ]
+     },
+     {
+      "icon": "wave",
+      "stage": "dev",
+      "ru": [
+       "Inspira-X",
+       "есть рабочий образец",
+       "есть рабочий образец"
+      ],
+      "en": [
+       "Inspira-X",
+       "a working unit exists",
+       "a working unit exists"
+      ]
+     },
+     {
+      "icon": "star",
+      "stage": "dev",
+      "ru": [
+       "Карты Таро",
+       "учебные карты готовы",
+       "карты готовы"
+      ],
+      "en": [
+       "Tarot cards",
+       "study cards are ready",
+       "cards ready"
+      ]
+     },
+     {
+      "icon": "play",
+      "stage": "dev",
+      "ru": [
+       "138 файлов",
+       "аудиопрограмм",
+       "138 аудиофайлов"
+      ],
+      "en": [
+       "138 files",
+       "of audio programs",
+       "138 audio files"
+      ]
+     }
+    ],
+    "header": "header-goods-and-crowdfunding"
+   },
+   "PRODUCT_DAAT_CRYSTAL": {
+    "icon": "daat",
+    "scene": "paired_crystals",
+    "stage": "dev",
+    "next": "PRODUCT_INSPIRA_X",
+    "ru": {
+     "head": [
+      "Условия роста",
+      "кристалла DAAT"
+     ],
+     "sub": "Проект парного сравнения",
+     "desc": "Для сравнения отклика планируют использовать два кристалла, выращенных при включённом и выключенном излучателе.",
+     "reason": "Вы увидели вещь для коллекции. Дальше: прибор для занятий дыханием.",
+     "hdesc": "Диск, сложенный из граней, которые расходятся от центра слоями. Грани и слои роста — условная иллюстрация, а не фотография кристалла и не результат измерения его структуры. Вопрос — гипотеза: как условия роста влияют на структуру диска из медного купороса. Таких сравнений ещё не было."
+    },
+    "en": {
+     "head": [
+      "DAAT crystal",
+      "growth conditions"
+     ],
+     "sub": "Proposed paired comparison",
+     "desc": "The proposed comparison uses crystals grown with the emitter switched on and off.",
+     "reason": "You have seen an object for a collection. Next: a device for breathing practice.",
+     "hdesc": "A disc made of facets that spread from the centre in layers. The facets and the growth layers are a schematic illustration, not a photograph of the crystal and not the result of measuring its structure. The question is a hypothesis: how growth conditions shape the structure of a copper sulphate disc. No such comparison has been made yet."
+    },
+    "facts": [
+     {
+      "icon": "medal",
+      "stage": "dev",
+      "ru": [
+       "32 номера",
+       "во всей серии",
+       "В серии 32 штуки"
+      ],
+      "en": [
+       "32 numbers",
+       "in the whole series",
+       "The series has 32 pieces"
+      ]
+     },
+     {
+      "icon": "coin",
+      "stage": null,
+      "ru": [
+       "3 500 долларов",
+       "цена по прайс-листу",
+       "Цена по прайс-листу — 3 500 долларов"
+      ],
+      "en": [
+       "USD 3,500",
+       "list price",
+       "The list price is USD 3,500"
+      ]
+     },
+     {
+      "icon": "clock",
+      "stage": null,
+      "ru": [
+       "С 2020 года",
+       "одна линия кристаллов",
+       "Одна линия с 2020 года"
+      ],
+      "en": [
+       "Since 2020",
+       "one line of crystals",
+       "One line since 2020"
+      ]
+     },
+     {
+      "icon": "rocket",
+      "stage": "plan",
+      "ru": [
+       "12 января 2027",
+       "старт кампании",
+       "12 января 2027"
+      ],
+      "en": [
+       "12 January 2027",
+       "campaign start",
+       "12 January 2027"
+      ]
+     }
+    ],
+    "header": "header-product-daat-crystal"
+   },
+   "PRODUCT_INSPIRA_X": {
+    "icon": "inspira",
+    "scene": "breathing",
+    "stage": "dev",
+    "next": "PRODUCT_DANCE",
+    "ru": {
+     "head": [
+      "Дыхание в двух",
+      "каналах"
+     ],
+     "sub": "Замысел Inspira-X",
+     "desc": "Датчики на груди и животе регистрируют движения при дыхании. Линии иллюстрируют принцип измерения.",
+     "reason": "Вы увидели прибор для дыхания. Дальше: как можно записать само движение.",
+     "hdesc": "Корпус с двумя поясами, на груди и на животе, и экран с двумя кривыми. Кривые схематичные: они поясняют, как устроена обратная связь, и не являются записями участников. Исходные записи первого опыта не опубликованы. Inspira-X — тренажёр для хорошего самочувствия, а не медицинское изделие."
+    },
+    "en": {
+     "head": [
+      "Two channels",
+      "of respiration"
+     ],
+     "sub": "Inspira-X design",
+     "desc": "Chest and abdominal sensors track breathing movements. The traces illustrate the measurement principle.",
+     "reason": "You have seen a breathing device. Next: how a movement itself can be written down.",
+     "hdesc": "A torso with two belts, on the chest and on the belly, and a screen with two traces. The traces are schematic: they explain how the feedback works and are not participants' recordings. The raw recordings of the first trial have not been published. Inspira-X is a trainer for well-being, not a medical device."
+    },
+    "facts": [
+     {
+      "icon": "wave",
+      "stage": "dev",
+      "ru": [
+       "22 методики",
+       "ведёт устройство",
+       "по 22 дыхательным методикам"
+      ],
+      "en": [
+       "22 methods",
+       "guided by the device",
+       "through 22 breathing methods"
+      ]
+     },
+     {
+      "icon": "wrench",
+      "stage": "dev",
+      "ru": [
+       "Образец",
+       "уже работает",
+       "есть рабочий образец"
+      ],
+      "en": [
+       "A working unit",
+       "already exists",
+       "a working unit exists"
+      ]
+     },
+     {
+      "icon": "page",
+      "stage": null,
+      "ru": [
+       "77 человек",
+       "в исследовании",
+       "77 человек, 4 недели"
+      ],
+      "en": [
+       "77 people",
+       "in the study",
+       "77 people, 4 weeks"
+      ]
+     },
+     {
+      "icon": "rocket",
+      "stage": "plan",
+      "ru": [
+       "13 апреля 2027",
+       "старт кампании",
+       "13 апреля 2027"
+      ],
+      "en": [
+       "13 April 2027",
+       "campaign start",
+       "13 April 2027"
+      ]
+     }
+    ],
+    "header": "header-product-inspira-x"
+   },
+   "PRODUCT_DANCE": {
+    "icon": "dance",
+    "scene": "gesture",
+    "stage": "plan",
+    "next": "PRODUCT_FASHION",
+    "ru": {
+     "head": [
+      "Движение пальцев",
+      "и активность мозга"
+     ],
+     "sub": "Гипотеза ASRP.dance",
+     "desc": "Проект сопоставляет задачу для пальцев с будущей регистрацией ЭЭГ. Сигналы на схеме условные.",
+     "reason": "Вы узнали, как можно записать движение. Дальше: одежда, которую ASRP хочет вырастить.",
+     "hdesc": "Рука выполняет жест из последовательности движений. Пунктир между кончиками пальцев и головой в шапочке ЭЭГ обозначает вопрос: связаны ли движение и активность мозга. Данных опыта на рисунке нет; обратная связь через BCI (нейроинтерфейс) в планах."
+    },
+    "en": {
+     "head": [
+      "Finger movement",
+      "and brain activity"
+     ],
+     "sub": "ASRP.dance hypothesis",
+     "desc": "A finger movement task is paired with a proposed EEG recording. The signals are illustrative.",
+     "reason": "You have seen how a movement can be written down. Next: clothing that ASRP wants to grow.",
+     "hdesc": "A hand makes a gesture from a sequence of movements. The dotted line between the fingertips and a head in an EEG cap marks the question: are the movement and brain activity linked. The drawing shows no experimental data; feedback through a BCI (brain–computer interface) is planned."
+    },
+    "facts": [
+     {
+      "icon": "star",
+      "stage": null,
+      "ru": [
+       "Три традиции",
+       "толтеки, Гурджиев, дервиши",
+       "пасах толтеков, движениях Гурджиева, танцах дервишей"
+      ],
+      "en": [
+       "Three traditions",
+       "Toltec, Gurdjieff, dervish",
+       "Toltec passes, Gurdjieff movements, dervish dances"
+      ]
+     },
+     {
+      "icon": "person",
+      "stage": "plan",
+      "ru": [
+       "Танцоры",
+       "запись под своим именем",
+       "чтобы движение было записано с их именем"
+      ],
+      "en": [
+       "Dancers",
+       "a record in their name",
+       "who want their movement recorded with their name on it"
+      ]
+     },
+     {
+      "icon": "key",
+      "stage": "plan",
+      "ru": [
+       "Студии",
+       "лицензия на протокол",
+       "получить лицензию на проверенный протокол"
+      ],
+      "en": [
+       "Studios",
+       "a licence for a protocol",
+       "could license a checked protocol"
+      ]
+     }
+    ],
+    "strip": {
+     "ru": "Четыре шага, все в планах",
+     "en": "Four steps, all planned",
+     "items": [
+      [
+       "pencil",
+       "plan",
+       [
+        "1. Запись",
+        "человек и движение"
+       ],
+       [
+        "1. Record",
+        "a person, a movement"
+       ]
+      ],
+      [
+       "wave",
+       "plan",
+       [
+        "2. Повтор",
+        "танцоры и датчики"
+       ],
+       [
+        "2. Repeat",
+        "dancers and sensors"
+       ]
+      ],
+      [
+       "cap",
+       "plan",
+       [
+        "3. Сертификат",
+        "выдаёт школа"
+       ],
+       [
+        "3. Certificate",
+        "from the school"
+       ]
+      ],
+      [
+       "key",
+       "plan",
+       [
+        "4. Лицензия",
+        "даёт автор"
+       ],
+       [
+        "4. Licence",
+        "from the author"
+       ]
+      ]
+     ]
+    },
+    "header": "header-product-dance"
+   },
+   "PRODUCT_FASHION": {
+    "icon": "fashion",
+    "scene": "fibres",
+    "stage": "plan",
+    "next": "PRODUCT_BODY_FOOD",
+    "ru": {
+     "head": [
+      "Структура",
+      "живой ткани"
+     ],
+     "sub": "Концепция ASRP.fashion",
+     "desc": "Ветвящаяся структура переходит в переплетение нитей. Это эскиз будущего материала.",
+     "reason": "Вы увидели одежду. Дальше: идея питания, подобранного под одного человека.",
+     "hdesc": "Платье и увеличенный фрагмент одной его складки: переплетение, в которое вросли ветви. Увеличенное переплетение — эскиз будущей ткани, а не снимок образца: образца ткани нет, опытов не было. Вопрос проекта — гипотеза: может ли ткань оставаться живой после пошива и стирки."
+    },
+    "en": {
+     "head": [
+      "Structure of",
+      "a living textile"
+     ],
+     "sub": "ASRP.fashion concept",
+     "desc": "A branching structure becomes a weave in this concept for a future material.",
+     "reason": "You have seen the clothing. Next: the idea of food chosen for one person.",
+     "hdesc": "A dress and an enlarged fragment of one of its folds: a weave with branches grown into it. The enlarged weave is a sketch of a future fabric, not an image of a sample: there is no sample of the fabric and no experiments have been run. The project's question is a hypothesis: could a fabric stay alive after sewing and washing."
+    },
+    "facts": [
+     {
+      "icon": "person",
+      "stage": "plan",
+      "ru": [
+       "Три линии",
+       "танец, сон, каждый день",
+       "Три линии"
+      ],
+      "en": [
+       "Three lines",
+       "dance, night, every day",
+       "Three lines"
+      ]
+     },
+     {
+      "icon": "leaf",
+      "stage": "plan",
+      "ru": [
+       "Живые ткани",
+       "растения и грибы",
+       "живые ткани, выращенные из растений, бактерий и грибов"
+      ],
+      "en": [
+       "Living textiles",
+       "plants and fungi",
+       "fabrics grown from plants, bacteria and fungi"
+      ]
+     },
+     {
+      "icon": "page",
+      "stage": null,
+      "ru": [
+       "Черновые страницы",
+       "уже в каталоге",
+       "уже есть черновые страницы трёх линий одежды"
+      ],
+      "en": [
+       "Draft pages",
+       "already in catalogue",
+       "already has draft pages for three clothing lines"
+      ]
+     },
+     {
+      "icon": "pencil",
+      "stage": "plan",
+      "ru": [
+       "Дизайнеры",
+       "первые коллекции",
+       "небольшие коллекции с дизайнерами"
+      ],
+      "en": [
+       "Designers",
+       "the first collections",
+       "small collections with designers"
+      ]
+     }
+    ],
+    "header": "header-product-fashion"
+   },
+   "PRODUCT_BODY_FOOD": {
+    "icon": "bfs",
+    "scene": "nutrition",
+    "stage": "plan",
+    "next": "door:earn",
+    "ru": {
+     "head": [
+      "Геном, микрофлора",
+      "и рацион"
+     ],
+     "sub": "Проект Body Food System",
+     "desc": "Проект ставит вопрос о связи данных человека с подбором рациона. Метод ещё предстоит проверить.",
+     "reason": "Вы увидели все вещи за этой дверью. Дальше: как они и всё остальное приносят деньги.",
+     "hdesc": "Профиль человека, спираль ДНК, условное изображение микрофлоры и тарелка соединены пунктиром. Пунктир показывает исходный вопрос Дениса Банченко: помогут ли данные о геноме и микрофлоре подобрать питание одному человеку. Готового способа подбирать рацион у нас нет, исследований такого подбора мы не проводили. Это не медицинский совет."
+    },
+    "en": {
+     "head": [
+      "Genome, gut flora",
+      "and diet"
+     ],
+     "sub": "Body Food System concept",
+     "desc": "The project asks how individual data might inform a diet. The method has yet to be tested.",
+     "reason": "You have seen everything behind this door. Next: how these things and the rest bring in money.",
+     "hdesc": "A person's profile, a DNA helix, a schematic picture of the microbiota and a plate are joined by dotted lines. The dotted lines show Denis Banchenko's original question: could data on the genome and the microbiota help choose food for one person. We have no ready way of choosing a diet and have run no study of such a choice. This is not medical advice."
+    },
+    "facts": [
+     {
+      "icon": "seal",
+      "stage": null,
+      "ru": [
+       "Авторское право",
+       "США, 2018 год",
+       "зарегистрированное в 2018 году"
+      ],
+      "en": [
+       "US copyright",
+       "registered in 2018",
+       "registered in 2018"
+      ]
+     },
+     {
+      "icon": "cap",
+      "stage": null,
+      "ru": [
+       "Два курса",
+       "с этим именем",
+       "Имя стоит в названиях двух работающих курсов"
+      ],
+      "en": [
+       "Two courses",
+       "carry the name",
+       "The name stands in the titles of two running courses"
+      ]
+     },
+     {
+      "icon": "person",
+      "stage": "plan",
+      "ru": [
+       "Личный план",
+       "по генетическим данным",
+       "выбирать еду помогали бы генетические данные человека"
+      ],
+      "en": [
+       "A personal plan",
+       "from genetic data",
+       "a person's genetic data would help to choose their food"
+      ]
+     }
+    ],
+    "header": "header-product-body-food"
+   }
+  },
+  "earn": {
+   "MONEY_WHEEL": {
+    "icon": "~wheel",
+    "scene": "payment",
+    "stage": null,
+    "next": "WHAT_ASRP_SELLS",
+    "ru": {
+     "head": [
+      "Четыре вида",
+      "сделок"
+     ],
+     "sub": "Два действуют сегодня",
+     "desc": "Собственные курсы и заказы на разработку действуют. Продажи внешних авторов и подписка на прогнозы предусмотрены моделью.",
+     "reason": "Вы увидели, откуда приходят деньги. Дальше: полный список того, что продаётся.",
+     "hdesc": "Пять знаков показывают путь от первого знакомства с публикацией до покупки и возможного финансирования следующего исследования. Ниже отдельно приведена исходная схема основателя с шестью станциями."
+    },
+    "en": {
+     "head": [
+      "Four transaction",
+      "types"
+     ],
+     "sub": "Two are active today",
+     "desc": "Course sales and commissioned work are active. External sales and forecast subscriptions are proposed.",
+     "reason": "You have seen where money comes from. Next: the full list of what is sold.",
+     "hdesc": "Five symbols trace a path from a first encounter with a publication to a purchase and potential funding for further research. The founder’s original six-station model is shown separately below."
+    },
+    "facts": [
+     {
+      "icon": "cap",
+      "stage": "works",
+      "ru": [
+       "Покупают у нас",
+       "14 курсов от 1 480 $",
+       "14 курсов в продаже, от 1 480 до 9 990 долларов"
+      ],
+      "en": [
+       "Buy from us",
+       "14 courses, from $1,480",
+       "14 courses on sale, USD 1,480 to 9,990"
+      ]
+     },
+     {
+      "icon": "brush",
+      "stage": "built",
+      "ru": [
+       "Покупают через нас",
+       "80 % получает автор",
+       "80 % получает автор"
+      ],
+      "en": [
+       "Buy through us",
+       "80% goes to the author",
+       "80% goes to the author"
+      ]
+     },
+     {
+      "icon": "wrench",
+      "stage": "works",
+      "ru": [
+       "Заказывают нам",
+       "разработку по договору",
+       "Контрактная разработка"
+      ],
+      "en": [
+       "Order from us",
+       "contract engineering",
+       "Contract engineering"
+      ]
+     },
+     {
+      "icon": "key",
+      "stage": "plan",
+      "ru": [
+       "Платят за доступ",
+       "это будет позже",
+       "позже будут платить за доступ"
+      ],
+      "en": [
+       "Pay for access",
+       "this comes later",
+       "later, pay for access"
+      ]
+     }
+    ],
+    "header": "header-money-wheel"
+   },
+   "WHAT_ASRP_SELLS": {
+    "icon": "~cart",
+    "scene": "catalogue_status",
+    "stage": null,
+    "next": "PRODUCT_LINES",
+    "ru": {
+     "head": [
+      "38 продуктов",
+      "и услуг"
+     ],
+     "sub": "Стадии на 30 декабря 2026",
+     "desc": "Работают 4 позиции, построены 3, в разработке 11, запланированы 20.",
+     "reason": "Вы увидели весь список. Дальше: восемь кругов, по которым должны ходить деньги.",
+     "hdesc": "Веер карт иллюстрирует замысел учебной колоды Таро. Запуск намечен на июнь 2027 года. Цена пока не назначена."
+    },
+    "en": {
+     "head": [
+      "38 products",
+      "and services"
+     ],
+     "sub": "Status on 30 December 2026",
+     "desc": "Four are live, three built, eleven in development and twenty planned.",
+     "reason": "You have seen the whole list. Next: the eight circles money is meant to travel.",
+     "hdesc": "A fan of cards illustrates the concept for a Tarot teaching deck. Its launch is planned for June 2027. No price has been set."
+    },
+    "facts": [
+     {
+      "icon": "cart",
+      "stage": "works",
+      "ru": [
+       "4 позиции",
+       "доступны сегодня",
+       "Работает — 4"
+      ],
+      "en": [
+       "4 items",
+       "available today",
+       "Running: 4"
+      ]
+     },
+     {
+      "icon": "key",
+      "stage": "built",
+      "ru": [
+       "3 позиции",
+       "включит владелец",
+       "построено — 3"
+      ],
+      "en": [
+       "3 items",
+       "the owner switches on",
+       "built: 3"
+      ]
+     },
+     {
+      "icon": "wrench",
+      "stage": "dev",
+      "ru": [
+       "11 позиций",
+       "делаются",
+       "в разработке — 11"
+      ],
+      "en": [
+       "11 items",
+       "being made",
+       "in development: 11"
+      ]
+     },
+     {
+      "icon": "map",
+      "stage": "plan",
+      "ru": [
+       "20 позиций",
+       "решение принято",
+       "в планах — 20"
+      ],
+      "en": [
+       "20 items",
+       "decided on",
+       "planned: 20"
+      ]
+     }
+    ],
+    "header": "header-what-asrp-sells"
+   },
+   "PRODUCT_LINES": {
+    "icon": "~graph",
+    "scene": "loops",
+    "stage": null,
+    "next": "CHAINS",
+    "ru": {
+     "head": [
+      "Восемь контуров",
+      "экосистемы"
+     ],
+     "sub": "Что возвращается в науку",
+     "desc": "Восемь контуров связаны с исследованиями. Пунктир обозначает ещё не завершённый цикл.",
+     "reason": "Вы увидели замысел целиком. Дальше: какие его части уже работают вместе.",
+     "hdesc": "Восемь контуров экосистемы ASRP в модели из технического задания Дениса Банченко. Пунктир обозначает предполагаемый возврат ресурсов в исследования. Стадии проектов указаны в описании каждого контура."
+    },
+    "en": {
+     "head": [
+      "Eight loops",
+      "in the ecosystem"
+     ],
+     "sub": "What returns to research",
+     "desc": "Eight loops connect to research. Dashed paths indicate incomplete cycles.",
+     "reason": "You have seen the whole design. Next: which of its parts already work together.",
+     "hdesc": "Eight cycles in the ASRP ecosystem model described in Denis Banchenko’s specification. The dotted line shows how resources could return to research. Each loop below lists the stages of its projects."
+    },
+    "facts": [
+     {
+      "icon": "rings",
+      "stage": null,
+      "ru": [
+       "8 контуров",
+       "модель основателя",
+       "Восемь замкнутых кругов"
+      ],
+      "en": [
+       "8 contours",
+       "the founder's model",
+       "Eight closed loops"
+      ]
+     },
+     {
+      "icon": "map",
+      "stage": null,
+      "ru": [
+       "6 дорог",
+       "для одного человека",
+       "Шесть дорог"
+      ],
+      "en": [
+       "6 roads",
+       "for one person",
+       "Six roads"
+      ]
+     },
+     {
+      "icon": "medal",
+      "stage": "works",
+      "ru": [
+       "Диплом",
+       "после любого курса",
+       "аккредитуют и выдают диплом"
+      ],
+      "en": [
+       "A diploma",
+       "after any course",
+       "diploma"
+      ]
+     },
+     {
+      "icon": "coin",
+      "stage": "built",
+      "ru": [
+       "80 %",
+       "автору с продажи",
+       "автор получает 80 %"
+      ],
+      "en": [
+       "80%",
+       "to the author",
+       "80%"
+      ]
+     }
+    ],
+    "header": "header-product-lines"
+   },
+   "CHAINS": {
+    "icon": "~link",
+    "scene": "chains",
+    "stage": null,
+    "next": "PATHS_TO_MONEY_PRODUCTS",
+    "ru": {
+     "head": [
+      "Семь цепочек",
+      "проектов"
+     ],
+     "sub": "Связи и подтверждения",
+     "desc": "Каждое звено обозначает отдельный разбор. Связь между событиями требует подтверждения.",
+     "reason": "Вы увидели, что уже связано. Дальше: как каждый продукт должен дойти до покупателя.",
+     "hdesc": "Одиннадцать секторов условной звёздной карты представляют направления исследования UAP. Школа опубликовала серию текстов в 2021 году. В 2026 году в открытом исследовании собраны архивы, анализ и материалы собственной сессии."
+    },
+    "en": {
+     "head": [
+      "Seven project",
+      "sequences"
+     ],
+     "sub": "Links and evidence",
+     "desc": "Each link represents a separate case. Connections between events require evidence.",
+     "reason": "You have seen what is already linked. Next: how each product is meant to reach its buyer.",
+     "hdesc": "Eleven sectors of a stylised sky chart represent the strands of the UAP study. School essays appeared in 2021. By 2026 the open study included archives, analysis and records from a session conducted by ASRP."
+    },
+    "facts": [
+     {
+      "icon": "link",
+      "stage": null,
+      "ru": [
+       "7 цепочек",
+       "разобраны по шагам",
+       "семь таких цепочек"
+      ],
+      "en": [
+       "7 chains",
+       "step by step",
+       "seven such chains"
+      ]
+     },
+     {
+      "icon": "page",
+      "stage": "works",
+      "ru": [
+       "20 материалов",
+       "о снах, 2023 год",
+       "двадцать материалов об осознанных сновидениях"
+      ],
+      "en": [
+       "20 pieces",
+       "on dreams, 2023",
+       "twenty pieces on lucid dreams"
+      ]
+     },
+     {
+      "icon": "moon",
+      "stage": "works",
+      "ru": [
+       "3 740 долларов",
+       "курс о сновидениях",
+       "10 модулей, 3 740 долларов"
+      ],
+      "en": [
+       "USD 3,740",
+       "the dream course",
+       "10 modules, USD 3,740"
+      ]
+     },
+     {
+      "icon": "shelf",
+      "stage": "works",
+      "ru": [
+       "Открытая память",
+       "по номеру факта",
+       "Любой номер можно найти в открытой памяти ASRP"
+      ],
+      "en": [
+       "Open memory",
+       "by fact number",
+       "ASRP's open memory"
+      ]
+     }
+    ],
+    "header": "header-chains"
+   },
+   "PATHS_TO_MONEY_PRODUCTS": {
+    "icon": "~cart",
+    "scene": "products",
+    "stage": null,
+    "next": "PATHS_TO_MONEY_RESEARCH",
+    "ru": {
+     "head": [
+      "Продукты",
+      "и платформы"
+     ],
+     "sub": "Девять моделей продаж",
+     "desc": "В центре — предмет сделки. Девять примеров показывают, как он зависит от продукта и покупателя.",
+     "reason": "Вы увидели пути продуктов. Дальше: пути исследований.",
+     "hdesc": "На ярлыке обозначены курсы, искусство и медиа. У каждого направления свои покупатели, предложения и каналы продаж. Стадии готовности различаются."
+    },
+    "en": {
+     "head": [
+      "Products",
+      "and platforms"
+     ],
+     "sub": "Nine commercial models",
+     "desc": "The transaction is at the centre. Nine examples illustrate how it varies by product and buyer.",
+     "reason": "You have seen the paths of the products. Next: the paths of the research.",
+     "hdesc": "A tag groups courses, art and media. Each has distinct buyers, offers, sales channels and stages of readiness."
+    },
+    "facts": [
+     {
+      "icon": "cap",
+      "stage": "works",
+      "ru": [
+       "14 курсов",
+       "уже в продаже",
+       "14 курсов в продаже по цене 1 480–9 990 долларов"
+      ],
+      "en": [
+       "14 courses",
+       "already on sale",
+       "14 courses on sale"
+      ]
+     },
+     {
+      "icon": "brush",
+      "stage": "built",
+      "ru": [
+       "ASRP.art",
+       "проверяют три эксперта",
+       "Три эксперта проверяют правила и документы"
+      ],
+      "en": [
+       "ASRP.art",
+       "three experts check",
+       "Three experts check rules and documents"
+      ]
+     },
+     {
+      "icon": "flag",
+      "stage": "works",
+      "ru": [
+       "Баннеры",
+       "в статьях ASRP.media",
+       "баннеры на статьях работают"
+      ],
+      "en": [
+       "Banners",
+       "in ASRP.media articles",
+       "banners on articles run"
+      ]
+     },
+     {
+      "icon": "medal",
+      "stage": "dev",
+      "ru": [
+       "Кристалл DAAT",
+       "серия из 32 штук",
+       "серия из 32"
+      ],
+      "en": [
+       "DAAT crystal",
+       "a series of 32",
+       "a series of 32"
+      ]
+     }
+    ],
+    "header": "header-paths-to-money-products"
+   },
+   "PATHS_TO_MONEY_RESEARCH": {
+    "icon": "~flask",
+    "scene": "research_paths",
+    "stage": null,
+    "next": "door:partners",
+    "ru": {
+     "head": [
+      "От исследования",
+      "к договору"
+     ],
+     "sub": "Четыре направления",
+     "desc": "UAP, плазма крови, растения и прогнозирование. Пунктиром показан возможный переход к заказу.",
+     "reason": "Вы увидели пути исследований. Дальше: как присоединиться к этой работе.",
+     "hdesc": "Детали условного механизма разнесены вдоль одной оси. Это иллюстрация метода обратного проектирования. Открытое исследование UAP носит описательный характер."
+    },
+    "en": {
+     "head": [
+      "From research",
+      "to a contract"
+     ],
+     "sub": "Four proposed routes",
+     "desc": "UAP, plasma, crops and forecasting. Dashed lines indicate potential contracts.",
+     "reason": "You have seen the paths of the research. Next: how to join this work.",
+     "hdesc": "The parts of an illustrative mechanism are separated along one axis to show the idea of reverse engineering. The open UAP study is descriptive."
+    },
+    "facts": [
+     {
+      "icon": "eye",
+      "stage": "works",
+      "ru": [
+       "UAP",
+       "открытый репозиторий",
+       "Репозиторий UAP_Reverse_Engineering_Study опубликован"
+      ],
+      "en": [
+       "UAP",
+       "an open repository",
+       "UAP_Reverse_Engineering_Study"
+      ]
+     },
+     {
+      "icon": "drop",
+      "stage": "works",
+      "ru": [
+       "Плазма крови",
+       "открытый репозиторий",
+       "Репозиторий Hyperbolic_Field_BloodPlasma_Study публичный"
+      ],
+      "en": [
+       "Blood plasma",
+       "an open repository",
+       "Hyperbolic_Field_BloodPlasma_Study"
+      ]
+     },
+     {
+      "icon": "leaf",
+      "stage": "works",
+      "ru": [
+       "Растения",
+       "открытый репозиторий",
+       "Репозиторий Hyperbolic_Field_Agricultural_Study публичный"
+      ],
+      "en": [
+       "Plants",
+       "an open repository",
+       "Hyperbolic_Field_Agricultural_Study"
+      ]
+     },
+     {
+      "icon": "chart",
+      "stage": "dev",
+      "ru": [
+       "Прогнозы GFS",
+       "поток в разработке",
+       "Поток прогнозов в разработке"
+      ],
+      "en": [
+       "GFS forecasts",
+       "in the making",
+       "in development"
+      ]
+     }
+    ],
+    "header": "header-paths-to-money-research"
+   }
+  },
+  "partners": {
+   "PARTNERSHIPS_AND_TERMS": {
+    "icon": "~rings",
+    "scene": "collaboration",
+    "stage": null,
+    "next": "FUNDING",
+    "ru": {
+     "head": [
+      "Пять форм",
+      "сотрудничества"
+     ],
+     "sub": "Предложения и условия",
+     "desc": "Пять групп участников — авторы, учёные, компании и инвесторы, медиа и госсектор.",
+     "reason": "Вы узнали, что ASRP предлагает и что ищет. Дальше: на что она живёт.",
+     "hdesc": "Пять групп участников на схеме соответствуют пяти предложениям о сотрудничестве. Для каждой группы указаны условия участия и предмет обсуждения."
+    },
+    "en": {
+     "head": [
+      "Five forms",
+      "of collaboration"
+     ],
+     "sub": "Offers and terms",
+     "desc": "Five groups include authors, scientists, business and investors, media and the public sector.",
+     "reason": "You have seen what ASRP offers and seeks. Next: what it lives on.",
+     "hdesc": "Five groups correspond to five forms of collaboration. Each entry describes the offer and terms of participation."
+    },
+    "facts": [
+     {
+      "icon": "cap",
+      "stage": null,
+      "ru": [
+       "Авторам курсов",
+       "аудитория, платформа",
+       "Аудитория, платформа, продвижение"
+      ],
+      "en": [
+       "Course authors",
+       "audience and platform",
+       "Audience, platform, promotion"
+      ]
+     },
+     {
+      "icon": "flask",
+      "stage": null,
+      "ru": [
+       "Учёным",
+       "журнал и DOI",
+       "регистрация DOI"
+      ],
+      "en": [
+       "Researchers",
+       "a journal and a DOI",
+       "DOI registration"
+      ]
+     },
+     {
+      "icon": "box",
+      "stage": null,
+      "ru": [
+       "Бизнесу",
+       "пилотные проекты",
+       "Пилотные проекты"
+      ],
+      "en": [
+       "Business",
+       "pilot projects",
+       "Pilot projects"
+      ]
+     },
+     {
+      "icon": "play",
+      "stage": null,
+      "ru": [
+       "Медиа",
+       "эксклюзивные темы",
+       "Эксклюзивный контент, темы"
+      ],
+      "en": [
+       "Media",
+       "exclusive topics",
+       "Exclusive content, topics"
+      ]
+     }
+    ],
+    "header": "header-partnerships-and-terms"
+   },
+   "FUNDING": {
+    "icon": "~heart",
+    "scene": "funding",
+    "stage": null,
+    "next": "TRACK_RECORD",
+    "ru": {
+     "head": [
+      "Финансирование",
+      "исследований"
+     ],
+     "sub": "Семь исходных направлений",
+     "desc": "В исходной модели семь источников. Выделена действующая поддержка меценатов. У остальных направлений разные стадии.",
+     "reason": "Вы увидели, откуда приходит поддержка. Дальше: что ASRP уже сделала.",
+     "hdesc": "Семь линий ведут к исследованиям. Меценатская поддержка уже действует. Работа над грантами и лицензированием продолжается."
+    },
+    "en": {
+     "head": [
+      "Research",
+      "funding"
+     ],
+     "sub": "Seven original sources",
+     "desc": "The original model lists seven sources. Active patron support is highlighted. Other routes are at different stages.",
+     "reason": "You have seen where support comes from. Next: what ASRP has already done.",
+     "hdesc": "Seven funding routes lead to research. Patron support is active. Work on grants and licensing is ongoing."
+    },
+    "facts": [
+     {
+      "icon": "heart",
+      "stage": "works",
+      "ru": [
+       "Меценатство",
+       "7 уровней поддержки",
+       "7 уровней"
+      ],
+      "en": [
+       "Patronage",
+       "7 levels of support",
+       "7 tiers"
+      ]
+     },
+     {
+      "icon": "coin",
+      "stage": "works",
+      "ru": [
+       "Разовая помощь",
+       "ссылка работает",
+       "донат-линк уже работает"
+      ],
+      "en": [
+       "A one-off gift",
+       "the link works",
+       "donate link already live"
+      ]
+     },
+     {
+      "icon": "wrench",
+      "stage": "works",
+      "ru": [
+       "Разработка",
+       "для внешних клиентов",
+       "программы для внешних клиентов"
+      ],
+      "en": [
+       "Engineering",
+       "for outside clients",
+       "software built for outside clients"
+      ]
+     },
+     {
+      "icon": "rocket",
+      "stage": "plan",
+      "ru": [
+       "Краудфандинг",
+       "с 12 января 2027",
+       "кристалл DAAT 12 января 2027"
+      ],
+      "en": [
+       "Crowdfunding",
+       "from 12 January 2027",
+       "DAAT crystal 12 January 2027"
+      ]
+     }
+    ],
+    "header": "header-funding"
+   },
+   "TRACK_RECORD": {
+    "icon": "~shelf",
+    "scene": "history",
+    "stage": null,
+    "next": "OUTREACH",
+    "ru": {
+     "head": [
+      "История проектов",
+      "ASRP"
+     ],
+     "sub": "Девять случаев с 2017 года",
+     "desc": "Девять отметок соответствуют девяти случаям. Расстояния между ними условны.",
+     "reason": "Вы увидели, что уже было. Дальше: с кем ASRP говорит за своими стенами.",
+     "hdesc": "От баннера в статье ASRP.media пунктир ведёт к вопросу о подтверждении платежа. По словам владельца, ASRP получила комиссию за продажу. Запись о выплате не опубликована."
+    },
+    "en": {
+     "head": [
+      "ASRP track record",
+      "since 2017"
+     ],
+     "sub": "Nine cases",
+     "desc": "Nine markers represent nine cases. Spacing is schematic.",
+     "reason": "You have seen what has happened. Next: who ASRP talks to outside its walls.",
+     "hdesc": "A dotted line leads from an ASRP.media banner to a question about payment evidence. The owner reported a sales commission. No payment record has been published."
+    },
+    "facts": [
+     {
+      "icon": "shelf",
+      "stage": null,
+      "ru": [
+       "9 случаев",
+       "удачных и нет",
+       "Девять задокументированных случаев"
+      ],
+      "en": [
+       "9 cases",
+       "good and bad",
+       "Nine documented cases"
+      ]
+     },
+     {
+      "icon": "seal",
+      "stage": null,
+      "ru": [
+       "С 2017 года",
+       "компания во Флориде",
+       "10 октября зарегистрирована компания во Флориде"
+      ],
+      "en": [
+       "Since 2017",
+       "a Florida company",
+       "On 10 October the company was registered in Florida"
+      ]
+     },
+     {
+      "icon": "page",
+      "stage": null,
+      "ru": [
+       "2023–2024",
+       "статьи о снах",
+       "2023–2024"
+      ],
+      "en": [
+       "2023–2024",
+       "papers on dreams",
+       "2023–2024"
+      ]
+     },
+     {
+      "icon": "flask",
+      "stage": null,
+      "ru": [
+       "2025–2026",
+       "опыты и журнал",
+       "Первые опыты с гиперболическим полем"
+      ],
+      "en": [
+       "2025–2026",
+       "pilots and a journal",
+       "Hyperbolic field pilots"
+      ]
+     }
+    ],
+    "header": "header-track-record"
+   },
+   "OUTREACH": {
+    "icon": "~chat",
+    "scene": "outreach",
+    "stage": null,
+    "next": "TARGET_MARKETS",
+    "ru": {
+     "head": [
+      "От публикации",
+      "к контакту"
+     ],
+     "sub": "Три записи в журнале",
+     "desc": "Три записи об откликах на материалы ASRP. Открытые концы линий показывают, что договоры не заключены.",
+     "reason": "Вы увидели, как начинается разговор. Дальше: с кем ASRP хочет поговорить ещё.",
+     "hdesc": "Воронка показывает предполагаемый путь от публикации до обращения к специалисту. Данных о числе переходов между этапами нет."
+    },
+    "en": {
+     "head": [
+      "From publication",
+      "to contact"
+     ],
+     "sub": "Three outreach records",
+     "desc": "Three records of responses to ASRP material. The open ends indicate that no agreements were signed.",
+     "reason": "You have seen how a conversation starts. Next: who else ASRP wants to talk to.",
+     "hdesc": "The funnel illustrates a proposed route from publication to contacting a specialist. Counts for the transitions between stages are unavailable."
+    },
+    "facts": [
+     {
+      "icon": "chat",
+      "stage": null,
+      "ru": [
+       "3 случая",
+       "разобраны по шагам",
+       "Три кейса ниже"
+      ],
+      "en": [
+       "3 cases",
+       "step by step",
+       "three cases logged below"
+      ]
+     },
+     {
+      "icon": "code",
+      "stage": null,
+      "ru": [
+       "Открытые данные",
+       "репозиторий до письма",
+       "открытый научный репозиторий"
+      ],
+      "en": [
+       "Open data",
+       "a repository first",
+       "open scientific repository"
+      ]
+     },
+     {
+      "icon": "person",
+      "stage": null,
+      "ru": [
+       "Частные лица",
+       "имена не названы",
+       "имя и ссылка на пост не публикуются"
+      ],
+      "en": [
+       "Private people",
+       "are not named",
+       "name and post link withheld"
+      ]
+     }
+    ],
+    "header": "header-outreach"
+   },
+   "TARGET_MARKETS": {
+    "icon": "~map",
+    "scene": "markets",
+    "stage": null,
+    "next": "VALUATION_SUMMARY",
+    "ru": {
+     "head": [
+      "Целевые рынки",
+      "ASRP"
+     ],
+     "sub": "Восемь отраслей и питание",
+     "desc": "Восемь отраслей и связь с Body Food System. Указанные компании рассматриваются как возможные заказчики.",
+     "reason": "Вы увидели, куда ASRP смотрит. Дальше: как считают, чего всё это может стоить.",
+     "hdesc": "Колосья и грибы обозначают одно из направлений поиска. В аграрном списке указаны компании, которым ASRP могла бы предложить сотрудничество. Наличие компании в списке не подтверждает переговоры."
+    },
+    "en": {
+     "head": [
+      "ASRP target",
+      "markets"
+     ],
+     "sub": "Eight sectors and nutrition",
+     "desc": "Eight sectors and their connection to Body Food System. The companies are prospective clients.",
+     "reason": "You have seen where ASRP is looking. Next: how people work out what all this may be worth.",
+     "hdesc": "Grain and mushrooms illustrate one target sector. The list identifies agricultural companies ASRP may approach. Inclusion does not imply that talks have begun."
+    },
+    "facts": [
+     {
+      "icon": "map",
+      "stage": null,
+      "ru": [
+       "9 направлений",
+       "от еды до спорта",
+       "Спортивное питание"
+      ],
+      "en": [
+       "9 directions",
+       "from food to sport",
+       "Sports nutrition"
+      ]
+     },
+     {
+      "icon": "link",
+      "stage": null,
+      "ru": [
+       "Компании",
+       "со ссылками на сайты",
+       "ссылки на их сайты даны"
+      ],
+      "en": [
+       "Companies",
+       "with links to their sites",
+       "their websites are linked"
+      ]
+     },
+     {
+      "icon": "chart",
+      "stage": null,
+      "ru": [
+       "Цифры рынков",
+       "с источниками",
+       "Цифры из источников по этому рынку"
+      ],
+      "en": [
+       "Market figures",
+       "with sources",
+       "Sourced figures for this market"
+      ]
+     }
+    ],
+    "header": "header-target-markets"
+   },
+   "VALUATION_SUMMARY": {
+    "icon": "~eye",
+    "scene": "valuation",
+    "stage": null,
+    "next": "VALUATION",
+    "ru": {
+     "head": [
+      "Четыре подхода",
+      "к оценке"
+     ],
+     "sub": "Разные объекты расчёта",
+     "desc": "Четыре линзы обозначают разные основания оценки. Полученные суммы нельзя складывать.",
+     "reason": "Вы увидели короткую форму. Дальше: полная модель с методами и источниками.",
+     "hdesc": "Четыре линзы показывают затраты на создание активов, исследовательские программы, сценарии капитализации и прогноз продаж. Эти показатели нельзя суммировать."
+    },
+    "en": {
+     "head": [
+      "Four views",
+      "of value"
+     ],
+     "sub": "Different measures",
+     "desc": "Each lens represents a different valuation basis. The amounts cannot be added together.",
+     "reason": "You have seen the short form. Next: the full model with its methods and sources.",
+     "hdesc": "Four lenses distinguish asset development costs, research programmes, valuation scenarios and sales projections. These measures cannot be added together."
+    },
+    "facts": [
+     {
+      "icon": "pencil",
+      "stage": null,
+      "ru": [
+       "Модель",
+       "внутренний расчёт",
+       "Внутренние модели"
+      ],
+      "en": [
+       "A model",
+       "internal estimates",
+       "Internal models"
+      ]
+     },
+     {
+      "icon": "eye",
+      "stage": null,
+      "ru": [
+       "4 линзы",
+       "их не складывают",
+       "Четыре линзы никогда не суммируются"
+      ],
+      "en": [
+       "4 lenses",
+       "never added up",
+       "four lenses"
+      ]
+     },
+     {
+      "icon": "seal",
+      "stage": null,
+      "ru": [
+       "7 заявок",
+       "поданы в 6 семействах",
+       "7 заявок в 6 семействах"
+      ],
+      "en": [
+       "7 applications",
+       "filed, in 6 families",
+       "7 applications in 6 families"
+      ]
+     }
+    ],
+    "header": "header-valuation-summary"
+   },
+   "VALUATION": {
+    "icon": "~chart",
+    "scene": "scenarios",
+    "stage": null,
+    "next": "door:tech",
+    "ru": {
+     "head": [
+      "Сценарии",
+      "оценки ASRP"
+     ],
+     "sub": "Активы и допущения",
+     "desc": "Основание модели — известные активы. Верхние уровни зависят от будущих событий. Это сценарии, а не рыночные цены.",
+     "reason": "Вы увидели, как считают потенциал. Дальше: на какой технике всё это держится.",
+     "hdesc": "Первая ступень показывает исходную оценку. Пунктиром обозначены сценарии, в том числе оформление прав на AION и первый платный пилот."
+    },
+    "en": {
+     "head": [
+      "ASRP valuation",
+      "scenarios"
+     ],
+     "sub": "Assets and assumptions",
+     "desc": "Known assets form the base. Higher levels depend on future events. These are scenarios rather than market prices.",
+     "reason": "You have seen how the potential is counted. Next: the technology underneath.",
+     "hdesc": "The first step marks the baseline valuation. Dashed steps show scenarios including securing rights to AION and a first paid pilot."
+    },
+    "facts": [
+     {
+      "icon": "pencil",
+      "stage": null,
+      "ru": [
+       "Модель",
+       "потенциал, не цена",
+       "потенциал, не реализованная стоимость"
+      ],
+      "en": [
+       "A model",
+       "potential, not a price",
+       "potential, not realized"
+      ]
+     },
+     {
+      "icon": "eye",
+      "stage": null,
+      "ru": [
+       "4 линзы",
+       "четыре разных вопроса",
+       "Это четыре разных вопроса"
+      ],
+      "en": [
+       "4 lenses",
+       "four different questions",
+       "four different questions"
+      ]
+     },
+     {
+      "icon": "shelf",
+      "stage": null,
+      "ru": [
+       "Данные",
+       "открыты в файлах",
+       "Машиночитаемые данные"
+      ],
+      "en": [
+       "Data",
+       "open, in files",
+       "Machine-readable data"
+      ]
+     },
+     {
+      "icon": "link",
+      "stage": null,
+      "ru": [
+       "Источники",
+       "названы в конце",
+       "Источники"
+      ],
+      "en": [
+       "Sources",
+       "listed at the end",
+       "Sources"
+      ]
+     }
+    ],
+    "header": "header-valuation"
+   }
+  },
+  "tech": {
+   "TECH_BACKBONE": {
+    "icon": "~key",
+    "scene": "identity",
+    "stage": null,
+    "next": "AION_AND_AGENTS",
+    "ru": {
+     "head": [
+      "Общий аккаунт",
+      "ASRP ID"
+     ],
+     "sub": "Пять сайтов экосистемы",
+     "desc": "Пять сайтов используют единую учётную запись ASRP ID.",
+     "reason": "Сайты ASRP соединяет общий аккаунт. А работу над ними и над остальными проектами мы ведём в собственном командном центре, AION: о нём следующая страница.",
+     "hdesc": "Две половины разъёма показывают, как новый продукт подключается к asrp.tech. Продукт регистрирует товары и цены, а учётная запись и оплата общие."
+    },
+    "en": {
+     "head": [
+      "One ASRP ID",
+      "across five sites"
+     ],
+     "sub": "Shared account",
+     "desc": "Five sites share an ASRP ID account.",
+     "reason": "A shared account connects ASRP's sites. We run the work on them and on our other projects in our own command centre, AION: the next page is about it.",
+     "hdesc": "Two halves of a connector illustrate how a product integrates with asrp.tech. Each product registers its items and prices and uses shared accounts and payments."
+    },
+    "facts": [
+     {
+      "icon": "key",
+      "stage": "works",
+      "ru": [
+       "ASRP ID",
+       "один вход на пять сайтов",
+       "получает ASRP ID"
+      ],
+      "en": [
+       "ASRP ID",
+       "one login for five sites",
+       "receives an ASRP ID"
+      ]
+     },
+     {
+      "icon": "globe",
+      "stage": "works",
+      "ru": [
+       "5 продуктов",
+       "уже работают вместе",
+       "Так вместе работают пять продуктов"
+      ],
+      "en": [
+       "5 products",
+       "already work together",
+       "Five products work together"
+      ]
+     },
+     {
+      "icon": "cart",
+      "stage": "built",
+      "ru": [
+       "Общая оплата",
+       "через Stripe или PayPal",
+       "Stripe или PayPal"
+      ],
+      "en": [
+       "One checkout",
+       "through Stripe or PayPal",
+       "Stripe or PayPal"
+      ]
+     },
+     {
+      "icon": "coin",
+      "stage": "built",
+      "ru": [
+       "80 % — автору",
+       "20 % — платформе",
+       "Автор или продавец получает 80 %, платформа — 20 %"
+      ],
+      "en": [
+       "80% to the author",
+       "20% to the platform",
+       "receives 80% and the platform 20%"
+      ]
+     }
+    ],
+    "header": "header-tech-backbone"
+   },
+   "AION_AND_AGENTS": {
+    "icon": "~gear",
+    "scene": "mission",
+    "stage": null,
+    "next": "CONTRACT_ENGINEERING",
+    "ru": {
+     "head": [
+      "Архитектура",
+      "AION"
+     ],
+     "sub": "Внутренний прототип",
+     "desc": "Условная схема инженерной задачи. Человек определяет цель, AION применяет правила, результат проходит отдельную проверку.",
+     "reason": "AION и агенты пока работают только на саму ASRP. Но её инженеры пишут программы и для других компаний: какие, рассказывает следующая страница.",
+     "hdesc": "Модель дрона с камерой в разобранном виде и её проекция на плоскость. На этом примере мы показали часть процесса проектирования в AION. Работоспособность конструкции в показе не проверялась; полный цикл проектирования пока в проекте."
+    },
+    "en": {
+     "head": [
+      "AION",
+      "architecture"
+     ],
+     "sub": "Internal prototype",
+     "desc": "A person sets the goal, AION applies the rules and a separate reviewer checks the result.",
+     "reason": "AION and the agents work only for ASRP itself so far. Its engineers also write software for other companies: the next page shows what kind.",
+     "hdesc": "A model of a camera drone in an exploded view and its projection onto a plane. With this example we demonstrated part of the design process in AION. The demonstration did not test whether the design works; the full design cycle is still a project."
+    },
+    "facts": [
+     {
+      "icon": "flag",
+      "stage": "plan",
+      "ru": [
+       "Цель",
+       "вести сложные проекты",
+       "записан в спецификации, не построен"
+      ],
+      "en": [
+       "The goal",
+       "run complex projects",
+       "written in the specification, not built"
+      ]
+     },
+     {
+      "icon": "code",
+      "stage": "works",
+      "ru": [
+       "Прототип",
+       "помогает своей команде",
+       "действующий внутренний прототип, не сертифицирован"
+      ],
+      "en": [
+       "A prototype",
+       "helps the ASRP team",
+       "working internal prototype, not certified"
+      ]
+     },
+     {
+      "icon": "person",
+      "stage": "works",
+      "ru": [
+       "915 ИИ-агентов",
+       "у каждого своя роль",
+       "915"
+      ],
+      "en": [
+       "915 AI agents",
+       "each with its own role",
+       "915"
+      ]
+     },
+     {
+      "icon": "wrench",
+      "stage": "works",
+      "ru": [
+       "204 инструмента",
+       "для авторов с ИИ",
+       "204 инструмента"
+      ],
+      "en": [
+       "204 tools",
+       "for authors who use AI",
+       "204 tools"
+      ]
+     }
+    ],
+    "header": "header-aion-and-agents"
+   },
+   "CONTRACT_ENGINEERING": {
+    "icon": "~wrench",
+    "scene": "contracts",
+    "stage": null,
+    "next": "door:repos",
+    "ru": {
+     "head": [
+      "Инженерные",
+      "заказы ASRP"
+     ],
+     "sub": "Два принятых проекта",
+     "desc": "Программа для телефонных звонков и платформа ИИ-агентов. По обоим проектам заказчики подписали документы о приёмке.",
+     "reason": "Вы узнали, какие программы делает ASRP. Где лежат её открытые исследования и записи, показывает следующая дверь.",
+     "hdesc": "Два документа обозначают проекты, по которым есть подтверждение приёмки работ заказчиками."
+    },
+    "en": {
+     "head": [
+      "Engineering",
+      "contracts"
+     ],
+     "sub": "Two accepted projects",
+     "desc": "Call software and an AI agent platform. Both clients signed acceptance documents.",
+     "reason": "You have seen what software ASRP makes. The next door shows where its open research and records are kept.",
+     "hdesc": "Two documents represent projects with customer acceptance records."
+    },
+    "facts": [
+     {
+      "icon": "check",
+      "stage": null,
+      "ru": [
+       "2 проекта",
+       "завершены и подписаны",
+       "По двум завершённым проектам есть подписанные документы"
+      ],
+      "en": [
+       "2 projects",
+       "finished and signed",
+       "Two finished engagements are backed by signed documents"
+      ]
+     },
+     {
+      "icon": "chat",
+      "stage": null,
+      "ru": [
+       "Телефония",
+       "звонки и голосовой ИИ",
+       "Облачная телефония"
+      ],
+      "en": [
+       "Telephony",
+       "calls and voice AI",
+       "Cloud telephony"
+      ]
+     },
+     {
+      "icon": "gear",
+      "stage": null,
+      "ru": [
+       "ИИ-агенты",
+       "для работы в офисе",
+       "Платформа ИИ-агентов"
+      ],
+      "en": [
+       "AI agents",
+       "for office work",
+       "AI-agent platform"
+      ]
+     },
+     {
+      "icon": "shelf",
+      "stage": null,
+      "ru": [
+       "2 примера",
+       "открыты для чтения",
+       "два обезличенных кейса"
+      ],
+      "en": [
+       "2 examples",
+       "open to read",
+       "two anonymised cases"
+      ]
+     }
+    ],
+    "header": "header-contract-engineering"
+   }
+  },
+  "repos": {
+   "WHERE_THINGS_ARE": {
+    "icon": "~shelf",
+    "scene": "archives",
+    "stage": null,
+    "next": "graph/README",
+    "ru": {
+     "head": [
+      "Репозитории",
+      "и источники"
+     ],
+     "sub": "Где искать материалы ASRP",
+     "desc": "Указатель ведёт к материалам исследований, публикациям, курсам, разработкам и общей памяти.",
+     "reason": "Список показывает, где что лежит. А как люди, проекты и статьи связаны между собой, удобнее смотреть на карте.",
+     "hdesc": "Компас обозначает указатель репозиториев с научными данными, учебными материалами и редакционными архивами ASRP."
+    },
+    "en": {
+     "head": [
+      "Repositories",
+      "and sources"
+     ],
+     "sub": "Finding ASRP materials",
+     "desc": "The index leads to research materials, papers, courses, engineering work and shared memory.",
+     "reason": "The list shows where things are. To see how people, projects and papers are connected, a map is easier.",
+     "hdesc": "A compass marks the directory of ASRP repositories for scientific data, course materials and editorial archives."
+    },
+    "facts": [
+     {
+      "icon": "flask",
+      "stage": "works",
+      "ru": [
+       "5 исследований",
+       "код, данные и метод",
+       "Открытые репозитории исследований (5)"
+      ],
+      "en": [
+       "5 studies",
+       "code, data and method",
+       "Public study repositories (5)"
+      ]
+     },
+     {
+      "icon": "page",
+      "stage": "works",
+      "ru": [
+       "Архив прессы",
+       "что писали об ASRP",
+       "архив прессы"
+      ],
+      "en": [
+       "Press archive",
+       "what was written of ASRP",
+       "press archive"
+      ]
+     },
+     {
+      "icon": "shelf",
+      "stage": "works",
+      "ru": [
+       "Общая память",
+       "факты с источниками",
+       "общая память ASRP"
+      ],
+      "en": [
+       "Shared memory",
+       "facts with sources",
+       "shared memory"
+      ]
+     },
+     {
+      "icon": "code",
+      "stage": "works",
+      "ru": [
+       "Файлы для ИИ",
+       "коротко об ASRP",
+       "ASRP на одном экране для языковых моделей"
+      ],
+      "en": [
+       "Files for AI",
+       "ASRP in brief",
+       "ASRP on one screen for language models"
+      ]
+     }
+    ],
+    "header": "header-where-things-are"
+   },
+   "graph/README": {
+    "icon": "~graph",
+    "scene": "clusters",
+    "stage": null,
+    "next": "MEMORY_FACTS",
+    "ru": {
+     "head": [
+      "Граф экосистемы",
+      "ASRP"
+     ],
+     "sub": "147 узлов и 246 связей",
+     "desc": "Условный фрагмент показывает принцип группировки узлов. Полный граф доступен в интерактивном просмотрщике.",
+     "reason": "Карта показывает связи. Откуда взята каждая цифра об ASRP, можно проверить на следующей странице.",
+     "hdesc": "Круговая схема графа: все 147 узлов и 246 связей взяты из файла данных графа, каждая дуга объединяет узлы одного из 16 типов. Светом выделены пять связей, входящих в узел Global Mental System (GMS). Это архив на Q2 2026: схема не утверждает, что эти связи действуют сегодня."
+    },
+    "en": {
+     "head": [
+      "ASRP ecosystem",
+      "graph"
+     ],
+     "sub": "147 nodes and 246 links",
+     "desc": "An illustrative fragment shows how nodes form clusters. The interactive viewer contains the full graph.",
+     "reason": "The map shows connections. The next page lets you check where each figure about ASRP comes from.",
+     "hdesc": "A circular drawing of the graph: all 147 nodes and 246 connections come from the graph's data file, and each arc groups the nodes of one of 16 types. Light traces the five connections that lead into the Global Mental System (GMS) node. This is an archive as of Q2 2026: the drawing does not claim that these connections operate today."
+    },
+    "facts": [
+     {
+      "icon": "rings",
+      "stage": null,
+      "ru": [
+       "147 узлов",
+       "люди, проекты, статьи",
+       "147 сущностей"
+      ],
+      "en": [
+       "147 knots",
+       "people, projects, papers",
+       "147 entities"
+      ]
+     },
+     {
+      "icon": "link",
+      "stage": null,
+      "ru": [
+       "246 связей",
+       "кто с чем связан",
+       "246 связей"
+      ],
+      "en": [
+       "246 links",
+       "what connects to what",
+       "246 connections"
+      ]
+     },
+     {
+      "icon": "globe",
+      "stage": "works",
+      "ru": [
+       "В браузере",
+       "без регистрации",
+       "Для просмотра аккаунт не нужен"
+      ],
+      "en": [
+       "In the browser",
+       "no sign-up",
+       "No account required to view"
+      ]
+     },
+     {
+      "icon": "chat",
+      "stage": "works",
+      "ru": [
+       "2 языка",
+       "русский и английский",
+       "двуязычный EN ⇄ RU"
+      ],
+      "en": [
+       "2 languages",
+       "English and Russian",
+       "bilingual EN ⇄ RU"
+      ]
+     }
+    ],
+    "header": "header-graph-readme"
+   },
+   "MEMORY_FACTS": {
+    "icon": "~check",
+    "scene": "provenance",
+    "stage": null,
+    "next": "OLD_README_LINKS",
+    "ru": {
+     "head": [
+      "От утверждения",
+      "к источнику"
+     ],
+     "sub": "Сверка с общей памятью",
+     "desc": "Связь утверждения на странице с записью в памяти помогает сверить формулировку и источник.",
+     "reason": "Теперь понятно, на чём держатся цифры. А если вы пришли по старой ссылке, следующая страница подскажет новый адрес.",
+     "hdesc": "Слои показывают связь утверждения с записью общей памяти и документом. У записи указаны источник, дата и статус."
+    },
+    "en": {
+     "head": [
+      "From claim",
+      "to source"
+     ],
+     "sub": "Shared memory checks",
+     "desc": "Linking a page claim to its memory record lets readers check the wording and source.",
+     "reason": "You know now what the figures rest on. If you came by an old link, the next page gives the new address.",
+     "hdesc": "The layers link a claim to its shared memory record and source document. Each record includes a source, date and status."
+    },
+    "facts": [
+     {
+      "icon": "flask",
+      "stage": null,
+      "ru": [
+       "14 исследований",
+       "в общем списке",
+       "Исследования: 14 в реестре"
+      ],
+      "en": [
+       "14 studies",
+       "in the shared list",
+       "14 in the"
+      ]
+     },
+     {
+      "icon": "page",
+      "stage": null,
+      "ru": [
+       "11 работ",
+       "статьи и отчёты",
+       "Публикации: 11 работ"
+      ],
+      "en": [
+       "11 works",
+       "papers and reports",
+       "11 works"
+      ]
+     },
+     {
+      "icon": "seal",
+      "stage": null,
+      "ru": [
+       "7 заявок",
+       "поданы в 6 семействах",
+       "Патентные заявки: 7 в 6 семействах"
+      ],
+      "en": [
+       "7 applications",
+       "filed, in 6 families",
+       "7 in 6 families"
+      ]
+     },
+     {
+      "icon": "code",
+      "stage": null,
+      "ru": [
+       "5 открытых",
+       "исследований из 14",
+       "Публичные исследования: 5 из 14"
+      ],
+      "en": [
+       "5 open",
+       "studies out of 14",
+       "5 of 14"
+      ]
+     }
+    ],
+    "header": "header-memory-facts"
+   },
+   "OLD_README_LINKS": {
+    "icon": "~out",
+    "scene": "redirect",
+    "stage": null,
+    "next": "RECOMMENDATIONS",
+    "ru": {
+     "head": [
+      "Указатель",
+      "прежних разделов"
+     ],
+     "sub": "Старые и новые адреса",
+     "desc": "Прежний раздел и его нынешнее расположение связаны прямым переходом.",
+     "reason": "Переезд завершён. Что ещё стоит поправить в архивах ASRP, проверили её ИИ-агенты.",
+     "hdesc": "Линии связывают прежние разделы главной страницы с их нынешними адресами. Указатель охватывает ноябрьскую и декабрьскую версии 2026 года."
+    },
+    "en": {
+     "head": [
+      "Previous sections",
+      "and their locations"
+     ],
+     "sub": "Old and new addresses",
+     "desc": "The index links an earlier section to its current location.",
+     "reason": "The move is done. ASRP's AI agents have checked what else in its archives needs fixing.",
+     "hdesc": "Lines connect former homepage sections with their current locations. The directory covers the November and December 2026 versions."
+    },
+    "facts": [
+     {
+      "icon": "page",
+      "stage": null,
+      "ru": [
+       "Декабрь 2026",
+       "разделы и новые адреса",
+       "Главная страница декабря 2026"
+      ],
+      "en": [
+       "December 2026",
+       "sections, new addresses",
+       "Main page of December 2026"
+      ]
+     },
+     {
+      "icon": "doc2",
+      "stage": null,
+      "ru": [
+       "Ноябрь 2026",
+       "ещё более ранняя версия",
+       "Главная страница ноября 2026"
+      ],
+      "en": [
+       "November 2026",
+       "an earlier version",
+       "Main page of November 2026"
+      ]
+     },
+     {
+      "icon": "shelf",
+      "stage": null,
+      "ru": [
+       "Старые версии",
+       "сохранены в архиве",
+       "архивная версия"
+      ],
+      "en": [
+       "Old versions",
+       "kept in the archive",
+       "archived version"
+      ]
+     }
+    ],
+    "header": "header-old-readme-links"
+   },
+   "RECOMMENDATIONS": {
+    "icon": "~eye",
+    "scene": "priorities",
+    "stage": null,
+    "next": "MONEY_ENGINE_TZ",
+    "ru": {
+     "head": [
+      "Рекомендации",
+      "по проектам"
+     ],
+     "sub": "17 архивов, 14 предложений",
+     "desc": "Изучены 17 архивов. Три группы срочности включают 6, 5 и 3 рекомендации.",
+     "reason": "Вы увидели, что советуют агенты. Дальше: задание основателя, по которому нарисована схема денег.",
+     "hdesc": "Столбцы показывают, как распределены 14 рекомендаций. У шести высокий приоритет, у пяти средний и у трёх низкий."
+    },
+    "en": {
+     "head": [
+      "Project",
+      "recommendations"
+     ],
+     "sub": "17 archives, 14 proposals",
+     "desc": "Seventeen archives were reviewed. The three priority groups contain six, five and three recommendations.",
+     "reason": "You have seen what the agents advise. Next: the founder's task from which the money scheme was drawn.",
+     "hdesc": "The columns group 14 recommendations by priority. Six rank high, five medium and three low."
+    },
+    "facts": [
+     {
+      "icon": "box",
+      "stage": null,
+      "ru": [
+       "17 архивов",
+       "проверены 1 декабря",
+       "17 локальных клонов"
+      ],
+      "en": [
+       "17 archives",
+       "checked on 1 December",
+       "17 local clones"
+      ]
+     },
+     {
+      "icon": "pencil",
+      "stage": null,
+      "ru": [
+       "14 советов",
+       "что исправить и зачем",
+       "**14.**"
+      ],
+      "en": [
+       "14 pieces of advice",
+       "what to fix and why",
+       "**14.**"
+      ]
+     },
+     {
+      "icon": "flag",
+      "stage": null,
+      "ru": [
+       "3 степени",
+       "от срочного к мелочам",
+       "🟢 низкий"
+      ],
+      "en": [
+       "3 levels",
+       "from urgent to minor",
+       "🟢 low"
+      ]
+     }
+    ],
+    "header": "header-recommendations"
+   },
+   "MONEY_ENGINE_TZ": {
+    "icon": "~pencil",
+    "scene": "specification",
+    "stage": null,
+    "next": "MAINTAINERS",
+    "ru": {
+     "head": [
+      "Модель восьми",
+      "контуров"
+     ],
+     "sub": "ТЗ от 1 декабря 2026 года",
+     "desc": "Восемь петель показывают замысел Дениса Банченко. Возврат ресурсов в исследования предстоит реализовать.",
+     "reason": "Вы увидели задание основателя. Как всё это собирается и обновляется, описано на следующей странице.",
+     "hdesc": "Две петли соединяют исследование и разработку. В модели ASRP продолжить исследования помогают новые данные, специалисты, репутация и заказы."
+    },
+    "en": {
+     "head": [
+      "Eight feedback",
+      "loops"
+     ],
+     "sub": "Brief of 1 December 2026",
+     "desc": "Eight loops illustrate Denis Banchenko’s proposal. Returning resources to research is an objective.",
+     "reason": "You have seen the founder's task. The next page describes how it is all put together and kept up to date.",
+     "hdesc": "Two loops link research and development. In the ASRP model, data, people, reputation and orders can support further research."
+    },
+    "facts": [
+     {
+      "icon": "rings",
+      "stage": null,
+      "ru": [
+       "8 контуров",
+       "это модель",
+       "восьми замкнутым контурам"
+      ],
+      "en": [
+       "8 contours",
+       "this is a model",
+       "eight closed loops"
+      ]
+     },
+     {
+      "icon": "person",
+      "stage": null,
+      "ru": [
+       "Денис Банченко",
+       "автор задания",
+       "Денис Банченко (CEO)"
+      ],
+      "en": [
+       "Denis Banchenko",
+       "wrote the brief",
+       "Denis Banchenko (Founder & CEO)"
+      ]
+     },
+     {
+      "icon": "clock",
+      "stage": null,
+      "ru": [
+       "1 декабря 2026",
+       "дата задания",
+       "2026-12-01"
+      ],
+      "en": [
+       "1 December 2026",
+       "date of the brief",
+       "2026-12-01"
+      ]
+     }
+    ],
+    "header": "header-money-engine-tz"
+   },
+   "MAINTAINERS": {
+    "icon": "~wrench",
+    "scene": "build",
+    "stage": null,
+    "next": "KNOWLEDGE_LAYER",
+    "ru": {
+     "head": [
+      "Сборка",
+      "и проверка"
+     ],
+     "sub": "Страницы репозитория",
+     "desc": "При сборке проверяются исходные данные, связи страниц и итоговые материалы.",
+     "reason": "Вы увидели, как устроены эти страницы. А зачем ASRP открывает свои записи всем, рассказывает последняя страница за этой дверью.",
+     "hdesc": "Окно терминала и отметка проверки обозначают этапы сопровождения репозитория. Руководство описывает сборку навигации, схем и файлов данных."
+    },
+    "en": {
+     "head": [
+      "Build and review",
+      "of the pages"
+     ],
+     "sub": "Repository maintenance",
+     "desc": "The build checks source data, page links and generated material.",
+     "reason": "You have seen how these pages are made. The last page behind this door explains why ASRP opens its records to everyone.",
+     "hdesc": "A terminal and a check mark illustrate repository maintenance. The guide covers rebuilding navigation, diagrams and data files."
+    },
+    "facts": [
+     {
+      "icon": "map",
+      "stage": null,
+      "ru": [
+       "Карта папок",
+       "что где лежит",
+       "Структура репозитория"
+      ],
+      "en": [
+       "Map of folders",
+       "what is where",
+       "Repository structure"
+      ]
+     },
+     {
+      "icon": "gear",
+      "stage": null,
+      "ru": [
+       "Программы",
+       "собирают страницы",
+       "tools/build_nav.py"
+      ],
+      "en": [
+       "Programs",
+       "put pages together",
+       "tools/build_nav.py"
+      ]
+     },
+     {
+      "icon": "check",
+      "stage": null,
+      "ru": [
+       "Проверки",
+       "ищут потери и ошибки",
+       "tests/test_hub.py"
+      ],
+      "en": [
+       "Checks",
+       "look for losses and errors",
+       "tests/test_hub.py"
+      ]
+     }
+    ],
+    "header": "header-maintainers"
+   },
+   "KNOWLEDGE_LAYER": {
+    "icon": "~bulb",
+    "scene": "memory",
+    "stage": null,
+    "next": "door:company",
+    "ru": {
+     "head": [
+      "Общая память",
+      "для людей и ИИ"
+     ],
+     "sub": "Девять открытых хабов",
+     "desc": "Девять хабов связаны с общей памятью. Человек и ИИ могут обратиться к одним и тем же материалам.",
+     "reason": "Это последняя страница за десятью дверями. С первой двери можно начать знакомство с людьми и историей компании.",
+     "hdesc": "Девять открытых хабов связаны с общей памятью. В записях о работе ASRP можно найти ссылки на источники."
+    },
+    "en": {
+     "head": [
+      "Shared memory",
+      "for people and AI"
+     ],
+     "sub": "Nine public hubs",
+     "desc": "Nine hubs connect to shared memory. People and AI can consult the same material.",
+     "reason": "This is the last page behind the ten doors. The first door is a good place to meet the people and the history of the company.",
+     "hdesc": "Nine public hubs connect to shared memory. Records about ASRP projects include links to their sources."
+    },
+    "facts": [
+     {
+      "icon": "shelf",
+      "stage": "works",
+      "ru": [
+       "9 архивов",
+       "открыты для всех",
+       "в девяти открытых репозиториях"
+      ],
+      "en": [
+       "9 archives",
+       "open to everyone",
+       "nine open repositories"
+      ]
+     },
+     {
+      "icon": "link",
+      "stage": "works",
+      "ru": [
+       "1 274 факта",
+       "у каждого есть источник",
+       "1 274 факта"
+      ],
+      "en": [
+       "1,274 facts",
+       "each with a source",
+       "1,274 facts"
+      ]
+     },
+     {
+      "icon": "person",
+      "stage": "works",
+      "ru": [
+       "10 справок",
+       "для разных читателей",
+       "для десяти типов читателей"
+      ],
+      "en": [
+       "10 short guides",
+       "for different readers",
+       "for ten kinds of reader"
+      ]
+     },
+     {
+      "icon": "heart",
+      "stage": "works",
+      "ru": [
+       "Бесплатно",
+       "читать и проверять",
+       "Доступ к ним бесплатный"
+      ],
+      "en": [
+       "Free",
+       "to read and to check",
+       "Access is free"
+      ]
+     }
+    ],
+    "header": "header-knowledge-layer"
+   }
+  }
+ },
+ "neighbours": {
+  "MARKET_ANALYSIS": {
+   "door": "partners",
+   "after": "TARGET_MARKETS",
+   "icon": "~chart"
+  }
+ }
+}

@@ -1,0 +1,162 @@
+{
+  "cultured_meat": {
+    "project": "docs/PRODUCT_FBHFS",
+    "ru": "ASRP рассматривает производителей культивируемого мяса как возможных партнёров для проверки [гипотезы о влиянии гиперболического поля на рост клеток]({project}), но по ресторанным продажам трудно судить о спросе на такую технологию.",
+    "en": "ASRP sees cultured meat producers as potential partners to study [whether a hyperbolic field affects cell growth]({project}), but restaurant sales tell us little about demand for such a technology."
+  },
+  "agri_inputs": {
+    "project": "docs/PRODUCT_FBHFS",
+    "ru": "Чтобы производители семян могли оценить [наблюдения ASRP за ростом растений]({project}), нужны сопоставимые данные об урожайности с разных полей.",
+    "en": "Seed producers would need comparable yield data from multiple sites to assess [ASRP’s observations of plant growth]({project})."
+  },
+  "vertical_farming": {
+    "project": "docs/PRODUCT_FBHFS",
+    "ru": "Прежде чем обсуждать [исследование ASRP о росте растений]({project}) с операторами вертикальных ферм, стоит выяснить, меняется ли урожай при тех же затратах электроэнергии.",
+    "en": "A practical question for vertical farm operators considering [ASRP’s plant research]({project}) is whether yields would change for the same amount of electricity."
+  },
+  "mushrooms_mycoprotein": {
+    "project": "docs/PRODUCT_FBHFS",
+    "ru": "Среди возможных партнёров ASRP по [исследованию гиперболического поля]({project}) есть и грибные фермы, и производители микопротеина, поэтому их рынки стоит рассматривать отдельно.",
+    "en": "Both mushroom farms and mycoprotein producers are potential partners for [ASRP’s hyperbolic field research]({project}), but they serve different markets."
+  },
+  "microalgae": {
+    "project": "docs/PRODUCT_FBHFS",
+    "ru": "Для [исследований гиперболического поля]({project}) ASRP рассматривает возможных партнёров в узком сегменте отрасли — среди производителей спирулины и пигментов из микроводорослей.",
+    "en": "For its [hyperbolic field research]({project}), ASRP is considering potential partners in a narrow segment of the algae industry — producers of spirulina and microalgal pigments."
+  },
+  "pharma": {
+    "project": "docs/PRODUCT_FBHFS",
+    "ru": "Фармацевтические компании могли бы заинтересоваться [гипотезой ASRP о влиянии поля на ткани]({project}), но у группы пока нет независимых подтверждений лечебного эффекта.",
+    "en": "Pharmaceutical companies might take an interest in [ASRP’s hypothesis about the effect of a field on tissue]({project}), but the group has no independent evidence of a therapeutic benefit."
+  },
+  "dietary_supplements": {
+    "project": "docs/PRODUCT_FBHFS",
+    "ru": "Производитель ингредиентов мог бы заинтересоваться [исследованиями ASRP о гиперболическом поле]({project}), если бы они показали измеримое изменение качества сырья для добавок.",
+    "en": "An ingredient supplier might take an interest in [ASRP’s hyperbolic field research]({project}) if it showed a measurable change in the quality of supplement ingredients."
+  },
+  "probiotics": {
+    "project": "docs/TARGET_MARKETS",
+    "anchor_ru": "фарма-бад-и-пробиотики",
+    "anchor_en": "pharma-supplements--probiotics",
+    "ru": "ASRP рассматривает производителей добавок и продуктов питания как возможных партнёров для [изучения пробиотиков]({project}), поэтому в обзоре сопоставлены оценки обоих рынков.",
+    "en": "ASRP sees supplement and food producers as potential partners for [research on probiotics]({project}), so the review compares estimates covering both markets."
+  },
+  "neurotech_bci": {
+    "project": "docs/PRODUCT_INSPIRA_X",
+    "ru": "Дыхательный тренажёр ASRP [Inspira-X]({project}) регистрирует движения грудной клетки и живота, поэтому оценки рынка устройств, считывающих сигналы мозга, мало говорят о спросе на него.",
+    "en": "ASRP’s [Inspira-X]({project}) breathing trainer tracks chest and abdominal movement, so market estimates for devices that read brain signals say little about demand for it."
+  },
+  "gut_health_beverages": {
+    "project": "docs/TARGET_MARKETS",
+    "anchor_ru": "функциональные-напитки-для-жкт",
+    "anchor_en": "gut-healing-functional-beverages",
+    "ru": "Иск покупателей к производителю напитков показывает, почему для любых заявлений о пользе [напитков, которые предлагает изучить ASRP]({project}), потребуются собственные доказательства.",
+    "en": "A dispute over a drink’s digestive benefits illustrates why [ASRP’s functional beverage concept]({project}) would need evidence of its own before the group could claim a health benefit."
+  },
+  "defense_rd": {
+    "project": "docs/PRODUCT_UAP_STUDY",
+    "ru": "Чтобы оценить возможности финансирования [исследования ASRP о неопознанных явлениях]({project}), важно выяснить, какие работы допускают к конкурсу и как отбирают заявки.",
+    "en": "To assess funding prospects for [ASRP’s study of unidentified anomalous phenomena]({project}), the first questions are which projects qualify and how proposals are selected."
+  },
+  "wound_care": {
+    "project": "docs/TARGET_MARKETS",
+    "anchor_ru": "военные-технологии-заживления",
+    "anchor_en": "military--defense-wound-healing",
+    "ru": "ASRP рассматривает [возможность исследования заживления ран]({project}), но по общим расходам на лечение нельзя оценить спрос на будущую разработку.",
+    "en": "ASRP is [considering research on wound healing]({project}), but total treatment costs reveal little about demand for a future technology."
+  },
+  "sports_nutrition": {
+    "project": "docs/TARGET_MARKETS",
+    "anchor_ru": "спортивное-питание--протеин-и-восстановление",
+    "anchor_en": "sports-nutrition--protein--recovery",
+    "ru": "Прежде чем проверять [гипотезу ASRP об усвоении белка и восстановлении после тренировок]({project}), полезно понять, что уже известно об эффекте обычных белковых добавок.",
+    "en": "[ASRP’s hypothesis about protein absorption and recovery after exercise]({project}) raises a question about what researchers already know about the effects of ordinary protein supplements."
+  },
+  "personalized_nutrition": {
+    "project": "docs/PRODUCT_BODY_FOOD",
+    "ru": "На примере ZOE можно разобрать, за что клиенты платят в сервисах персонального питания, пока [Body Food System]({project}) у ASRP существует только как концепция.",
+    "en": "ZOE illustrates what customers pay for in a personalised nutrition service while ASRP’s [Body Food System]({project}) is still a concept."
+  },
+  "education_online": {
+    "project": "docs/SCHOOL",
+    "ru": "Для оценки спроса на курсы школы ASRP [Arcanum12th]({project}) важно различать тех, кто записался, тех, кто начал учиться, и тех, кто оплатил курс.",
+    "en": "To gauge demand for courses at ASRP’s [Arcanum12th school]({project}), it helps to distinguish enrolments, students who start the course and paying students."
+  },
+  "scholarly_publishing": {
+    "project": "docs/PRODUCT_JOURNAL",
+    "ru": "Чтобы оценить экономику журнала [ASRP.science]({project}), нужно отдельно рассмотреть расходы издателя на регистрацию статей и возможный доход от платных публикаций.",
+    "en": "Assessing the finances of [ASRP.science]({project}) means separating the publisher’s cost of registering articles from potential income from publication fees."
+  },
+  "digital_media_ads": {
+    "project": "docs/PRODUCT_MEDIA",
+    "ru": "При оценке рекламных доходов [ASRP.media]({project}) и канала ASRP на YouTube стоит учитывать, как YouTube делит выручку с авторами разных форматов видео.",
+    "en": "An assessment of advertising opportunities for [ASRP.media]({project}) and ASRP’s YouTube channel needs to account for how YouTube shares revenue across video formats."
+  },
+  "forecasting_prediction": {
+    "project": "docs/PRODUCT_GFS",
+    "ru": "Для будущих пользователей [системы прогнозирования GFS]({project}) важно, можно ли проверить, что ASRP зафиксировала прогноз до события, и затем сравнить его с результатом.",
+    "en": "Prospective users of [ASRP’s Global Forecasting System]({project}) would need to verify when a forecast was recorded and compare it with what happened afterwards."
+  },
+  "blood_plasma_biomed": {
+    "project": "docs/PRODUCT_FBHFS",
+    "ru": "Чтобы понять, кому могут быть полезны [наблюдения ASRP за образцами плазмы]({project}), важно различать исследование свойств крови и производство препаратов из неё.",
+    "en": "To understand who might use [ASRP’s observations of plasma samples]({project}), it helps to distinguish research on blood properties from the manufacture of plasma products."
+  },
+  "fermentation_yeast": {
+    "project": "docs/PRODUCT_FBHFS",
+    "ru": "О возможном интересе производителей дрожжей к [лабораторным наблюдениям ASRP]({project}) трудно судить по общей выручке компаний, которые работают сразу в нескольких отраслях.",
+    "en": "Sales figures for companies serving several industries reveal little about yeast producers’ interest in [ASRP’s laboratory observations]({project})."
+  },
+  "aquaculture_caviar": {
+    "project": "docs/ECOSYSTEM",
+    "anchor_ru": "исследовательские-репозитории",
+    "anchor_en": "research-repositories",
+    "ru": "В [проекте ASRP об икре рыб]({project}) речь идёт о развитии эмбрионов, поэтому для него важнее понять потребности рыбопитомников, чем объём продаж пищевой икры.",
+    "en": "[ASRP’s proposed fish egg study]({project}) concerns embryonic development, so hatcheries’ needs are more relevant to the project than sales of caviar for consumption."
+  },
+  "ai": {
+    "project": "docs/AION_AND_AGENTS",
+    "ru": "В системе [AION]({project}) команда ASRP работает с локальными и облачными моделями, а сравнение тарифов помогает оценить стоимость обращения к облачной модели.",
+    "en": "ASRP uses both local and cloud models in [AION]({project}), and comparing rates helps estimate the cost of a request to a cloud model."
+  },
+  "art_market": {
+    "project": "docs/PRODUCT_ART",
+    "ru": "Для оценки возможностей онлайн-площадки [ASRP.art]({project}) важно понять, какая часть сделок у дилеров и аукционных домов проходит через интернет.",
+    "en": "To assess the prospects for [ASRP.art]({project}), it helps to know what share of dealers’ and auction houses’ sales takes place online."
+  },
+  "sleep_dream_economy": {
+    "project": "docs/SCHOOL",
+    "ru": "Курс осознанных сновидений в [школе ASRP]({project}) относится к образовательным услугам, поэтому по продажам товаров для сна трудно судить о спросе на него.",
+    "en": "The lucid dreaming course at [ASRP’s school]({project}) is an educational service, so sales of sleep products are a poor guide to demand for the course."
+  },
+  "wellness_corporate": {
+    "project": "docs/PRODUCT_DRIFT",
+    "ru": "Работодателю, который рассматривает [проект командных тренировок ASRP.drift]({project}), одних данных о подписках недостаточно, чтобы судить о результатах команды.",
+    "en": "An employer considering [ASRP.drift, a proposed team training platform]({project}), would need more than subscription figures to judge its effect on team performance."
+  },
+  "cognitive_wearables_crystals": {
+    "project": "docs/PRODUCT_DAAT_CRYSTAL",
+    "ru": "Цены на носимые устройства дают лишь косвенный ориентир для [кристалла DAAT]({project}), который ASRP готовит к продаже как предмет искусства.",
+    "en": "Wearable device prices offer only a rough comparison for the [DAAT Crystal]({project}), which ASRP is preparing to sell as an artwork."
+  },
+  "tokens_nft_crypto": {
+    "project": "docs/PRODUCT_EXCHANGE",
+    "ru": "Для будущей площадки [ASRP.exchange]({project}) важен вопрос, как различается спрос на отдельные авторские работы и на серии цифровых объектов.",
+    "en": "For the proposed [ASRP.exchange]({project}) marketplace, one question is how demand for individual works compares with demand for collections of digital items."
+  },
+  "biomaterials_fashion": {
+    "project": "docs/PRODUCT_FASHION",
+    "ru": "История Mylo ставит перед [ASRP.fashion]({project}) практический вопрос — сколько будет стоить выпуск нового материала в объёмах, нужных производителям одежды?",
+    "en": "The history of Mylo raises a practical question for [ASRP.fashion]({project}) — what would it cost to produce a new material at the scale clothing manufacturers need?"
+  },
+  "ecommerce_crowdfunding": {
+    "project": "docs/PRODUCT_INSPIRA_X",
+    "ru": "Готовясь к сбору средств на первую партию [дыхательных тренажёров Inspira-X]({project}), ASRP может сравнить условия запуска других устройств на краудфандинговых площадках.",
+    "en": "As ASRP prepares to raise funds for its first batch of [Inspira-X breathing trainers]({project}), other device launches offer examples of how crowdfunding campaigns are structured."
+  },
+  "premium_chocolate": {
+    "project": "docs/GOODS_AND_CROWDFUNDING",
+    "ru": "Цена [шоколада ASRP]({project}) ещё не установлена, но по котировкам какао уже можно проследить, как менялась стоимость одного из основных ингредиентов.",
+    "en": "ASRP has yet to set a retail price for [its chocolate]({project}), but cocoa prices show how the cost of a key ingredient has changed."
+  }
+}

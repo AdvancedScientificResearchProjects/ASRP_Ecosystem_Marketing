@@ -1,6 +1,6 @@
 **[English](wound_care.md) | Русский** <!-- nav:start -->
 
-[← Экосистема ASRP](../../../README.ru.md) · [Указатель документации](../../README.ru.md) · [Хаб анализа рынков](../../MARKET_ANALYSIS.ru.md) · [Целевые вертикали](../VERTICALS.ru.md) · **Заживление ран (военное и гражданское)**
+[Экосистема ASRP](../../../README.ru.md) → [Партнёрам и меценатам](../../sections/PARTNERS_AND_PATRONS.ru.md) → [Хаб анализа рынков](../../MARKET_ANALYSIS.ru.md) → [Целевые вертикали](../VERTICALS.ru.md) → **Заживление ран (военное и гражданское)**
 
 <div align="center">
 
@@ -8,7 +8,13 @@
 
 </div>
 
-На этой странице собрано то, что реестры содержат по этому рынку: цифры из источников со статусом, ключевые игроки, противоположные точки зрения, зафиксированные пробелы в данных и, где они написаны, выводы для ASRP, помеченные как суждение, а не данные. Страница для тех, кому нужны данные по одному рынку в одном месте; у каждой цифры есть идентификатор строки реестра.
+ASRP рассматривает [возможность исследования заживления ран](../../TARGET_MARKETS.ru.md#военные-технологии-заживления), но по общим расходам на лечение нельзя оценить спрос на будущую разработку.
+
+<picture><source media="(max-width: 600px)" srcset="../../assets/sections/header-market-markets-wound-care-mobile.ru.svg"><img src="../../assets/sections/header-market-markets-wound-care.ru.svg" width="100%" alt="Сумма расходов в рассматриваемой выборке Medicare включает медицинские услуги. Для оценки затрат на расходные материалы нужны отдельные данные."></picture>
+
+*Сумма расходов в рассматриваемой выборке Medicare включает медицинские услуги. Для оценки затрат на расходные материалы нужны отдельные данные.*
+
+По коду рядом с числом можно найти запись в реестре данных. Замечания к материалам ASRP и рекомендации относятся к версии репозитория от 8 декабря 2026 года. С тех пор часть страниц обновилась.
 
 > Сгенерировано скриптом [`tools/build_market_pages.py`](../../../tools/build_market_pages.py) из [`data/`](../data/). Вручную не редактировать. Дата обращения записана в каждой строке (2026-12-07 и 2026-12-08).
 
@@ -44,7 +50,7 @@
 
 По мнениям: CMS ожидает, что изменение оплаты в CY2026 сократит расходы Medicare на заменители кожи почти на 90% [R11-V04]. Coloplast ожидает, что её объединённое подразделение будет расти органическими темпами около двузначных, опираясь на клинические данные и биологические продукты из рыбьей кожи [R11-V05]. Organogenesis прогнозирует выручку 2026 года на 25-38% ниже 2025 года [R17-V03], а MiMedx прогнозирует ниже 2025 года, ожидая при этом в более долгосрочной перспективе роста на низком двузначном уровне [R17-V04]. Оценки двух агентств на 2025 год различаются, а рост у них 4.86% против 9.4% [R11-V06]; методика ни одного из них не опубликована. Скептические позиции — у регуляторов и плательщиков; оптимистичные — у прогнозов компаний и агентств.
 
-<picture><source media="(max-width: 600px)" srcset="../../assets/market/market-wound-care-mobile.ru.svg"><img src="../../assets/market/market-wound-care.ru.svg" alt="Заживление ран (военное и гражданское)"></picture>
+<picture><source media="(max-width: 600px)" srcset="../../assets/market/market-wound-care-mobile.ru.svg"><img src="../../assets/market/market-wound-care.ru.svg" width="100%" alt="Заживление ран (военное и гражданское)"></picture>
 
 <details><summary>Описание рисунка</summary>
 
@@ -201,32 +207,32 @@
 
 ## Ключевые игроки
 
-*В каждой записи: игрок · страна · роль · [статус](../MARKET_METHODOLOGY.ru.md#3-словарь-статусов); ниже — один факт с источником.*
+*В обзоре представлены и организации за пределами [перечня целей ASRP](../../TARGET_MARKETS.ru.md). [Статус](../MARKET_METHODOLOGY.ru.md#3-словарь-статусов) относится к отдельной записи. Роль указана на дату источника.*
 
 *По статусам: VERIFIED 14 · SECONDARY 3 · UNKNOWN 1. Остальные записи свёрнуты ниже: нажмите, чтобы открыть.*
 
-- **Smith+Nephew** · UK · действующий игрок · **VERIFIED**<br>Франшиза Advanced Wound Management, USD 1,793m в 2025 г. [R6-008]. ([источник: sec.gov](https://www.sec.gov/Archives/edgar/data/845982/000110465926021793/snn-20260302x6k.htm))
-- **Solventum** · US · действующий игрок · **VERIFIED**<br>Advanced Wound Care USD 1,883m в 2025 г.; закрыла приобретение Acera Surgical в Dec 2025 (выдержка из поиска). ([источник: solventum.com](https://investors.solventum.com/_assets/_f02aff1ea640dc378f9fb90c6f2920f6/solventum/db/3734/35330/earnings_release/SOLV_4Q25_Earnings+press+release_02262026_vF.pdf))
-- **Convatec** · UK · действующий игрок · **VERIFIED**<br>Выручка AWC $753m; продукт-заменитель кожи InnovaMatrix пострадал от изменения CMS. ([источник: convatecgroup.com](https://www.convatecgroup.com/siteassets/investors/convatec-fy25-results-press-release.pdf))
-- **Coloplast (Kerecis)** · DK · действующий игрок · **SECONDARY**<br>Купила Kerecis за сумму до USD 1.3bn; Kerecis интегрирована в бизнес-направление Advanced Wound Care. ([источник: biospace.com](https://www.biospace.com/coloplast-announces-agreement-to-acquire-kerecis-and-raises-long-term-growth-expectations))
-- **Organogenesis** · US · действующий игрок · **SECONDARY**<br>Заменители кожи; прогноз выручки на 2026 г. снижен на 25-38% после изменения выплат CMS. ([источник: finviz.com](https://finviz.com/news/324223/organogenesis-holdings-inc-reports-fourth-quarter-2025-financial-results-posts-record-revenue))
+- **Smith+Nephew** · UK · действующий игрок · **VERIFIED** · R6-P08<br>Франшиза Advanced Wound Management, USD 1,793m в 2025 г. [R6-008]. ([источник: sec.gov](https://www.sec.gov/Archives/edgar/data/845982/000110465926021793/snn-20260302x6k.htm))
+- **Solventum** · US · действующий игрок · **VERIFIED** · R6-P09<br>Advanced Wound Care USD 1,883m в 2025 г.; закрыла приобретение Acera Surgical в декабре 2025 (выдержка из поиска). ([источник: solventum.com](https://investors.solventum.com/_assets/_f02aff1ea640dc378f9fb90c6f2920f6/solventum/db/3734/35330/earnings_release/SOLV_4Q25_Earnings+press+release_02262026_vF.pdf))
+- **Convatec** · UK · действующий игрок · **VERIFIED** · R6-P10<br>Выручка AWC $753m; продукт-заменитель кожи InnovaMatrix пострадал от изменения CMS. ([источник: convatecgroup.com](https://www.convatecgroup.com/siteassets/investors/convatec-fy25-results-press-release.pdf))
+- **Coloplast (Kerecis)** · DK · действующий игрок · **SECONDARY** · R6-P11<br>Купила Kerecis за сумму до USD 1.3bn; Kerecis интегрирована в бизнес-направление Advanced Wound Care. ([источник: biospace.com](https://www.biospace.com/coloplast-announces-agreement-to-acquire-kerecis-and-raises-long-term-growth-expectations))
+- **Organogenesis** · US · действующий игрок · **SECONDARY** · R6-P12<br>Заменители кожи; прогноз выручки на 2026 г. снижен на 25-38% после изменения выплат CMS. ([источник: finviz.com](https://finviz.com/news/324223/organogenesis-holdings-inc-reports-fourth-quarter-2025-financial-results-posts-record-revenue))
 
 <details>
-<summary><b>Ещё 13 игроков</b> — игрок, страна, роль, факт</summary>
+<summary><b>Ещё 12 игроков</b> — игрок, страна, роль, факт</summary>
 
-- **MiMedx** · US · действующий игрок · **SECONDARY**<br>Продукты-заменители кожи/плацентарные продукты; прогноз чистых продаж на 2026 г. $340-360m против $419m в 2025 г. ([источник: finviz.com](https://finviz.com/news/322369/mimedx-announces-record-fourth-quarter-and-full-year-2025-operating-and-financial-results))
-- **CMS (Centers for Medicare & Medicaid Services)** · US · регулятор · **VERIFIED**<br>CY2026 PFS оплачивает заменители кожи как сопутствующие расходные материалы по единой ставке; CMS ожидает сокращения расходов примерно на 90%. ([источник: cms.gov](https://www.cms.gov/newsroom/press-releases/cms-modernizes-payment-accuracy-significantly-cuts-spending-waste))
-- **Mölnlycke Health Care** · SE · действующий игрок · **UNKNOWN**<br>Крупный игрок в сфере ухода за ранами; показатели годового отчёта не получены.
-- **Mölnlycke Health Care** · SE · действующий игрок · **VERIFIED**<br>Wound Care - её крупнейшая бизнес-область [R11-023]. ([источник: molnlycke.com](https://www.molnlycke.com/globalassets/global/annual-reports/molnlycke_annual_report_2025-digital.pdf))
-- **Coloplast** · DK · действующий игрок · **VERIFIED**<br>Подразделение Wound & Tissue Repair (Advanced Wound Dressings + Biologics/Kerecis) [R11-026..028]; ожидает примерно двузначного органического роста в период Impact4. ([источник: xbrl.org](https://filings.xbrl.org/529900NN7SOJ5QG82X67/2025-09-30/ESEF/DK/0/Coloplast-2025-09-30-en/reports/Coloplast-2025-09-30-en.xhtml))
-- **FDA (CDRH/CBER)** · US · регулятор · **VERIFIED**<br>Раневые повязки: Class I освобождены, только если нет лекарственного, биологического или животного материала; тканевые продукты по 361 или 351 [R11-029..031]. ([источник: fda.gov](https://www.fda.gov/media/70689/download))
-- **MTEC / US Army (USAISR, USAMMDA)** · US · источник финансирования · **VERIFIED**<br>Консорциум, выпускающий RPP по ожогам и ранам для USAISR/USAMMDA [R11-033..035]. ([источник: mtec-sc.org](https://mtec-sc.org/solicitations/far-forward-burn-treatment))
-- **MediWound** · IL · претендент · **VERIFIED**<br>Получила потолок MTEC для лечения ожогов вблизи фронта [R11-023]. ([источник: mtec-sc.org](https://mtec-sc.org/solicitations/far-forward-burn-treatment))
-- **Organogenesis Holdings** · US · действующий игрок (назван в TARGET_MARKETS) · **VERIFIED**<br>Публичная компания в сфере регенеративной медицины и ухода за ранами; годовая отчётность в SEC XBRL. Последняя строка выручки в данных R20: R20-168. ([источник: sec.gov](https://data.sec.gov/api/xbrl/companyfacts/CIK0001661181.json))
-- **MiMedx Group** · US · действующий игрок (назван в TARGET_MARKETS) · **VERIFIED**<br>Публичная компания, выпускающая средства для ухода за ранами на основе плацентарной ткани; годовая отчётность в SEC XBRL. Последняя строка выручки в данных R20: R20-184. ([источник: sec.gov](https://data.sec.gov/api/xbrl/companyfacts/CIK0001376339.json))
-- **Solventum Corporation** · US · действующий игрок (назван в TARGET_MARKETS) · **VERIFIED**<br>Публичная компания в сфере здравоохранения, выделенная из 3M; годовая отчётность в SEC XBRL. Последняя строка выручки в данных R20: R20-206. ([источник: sec.gov](https://data.sec.gov/api/xbrl/companyfacts/CIK0001964738.json))
-- **Kerecis (Coloplast)** · IS · претендент (назван в TARGET_MARKETS) · **VERIFIED**<br>Биопрепараты из рыбьей кожи для ухода за ранами; куплена Coloplast, сделка закрыта 2023-08-31 по данным Coloplast (не открывалось). См. R20-1308. ([источник: kerecis.com](https://www.kerecis.com/coloplast-announces-agreement-to-acquire-kerecis-and-raises-long-term-growth-expectations/))
-- **US FDA (CDRH)** · US · регулятор · **VERIFIED**<br>Публикует график сборов MDUFA на FY2027 (1 октября 2026 г. - 30 сентября 2027 г.), включая сборы за 510(k), De Novo и PMA. ([источник: fda.gov](https://www.fda.gov/industry/fda-user-fee-programs/medical-device-user-fee-amendments-mdufa-fees))
+- **MiMedx** · US · действующий игрок · **SECONDARY** · R6-P13<br>Продукты-заменители кожи/плацентарные продукты; прогноз чистых продаж на 2026 г. $340-360m против $419m в 2025 г. ([источник: finviz.com](https://finviz.com/news/322369/mimedx-announces-record-fourth-quarter-and-full-year-2025-operating-and-financial-results))
+- **CMS (Centers for Medicare & Medicaid Services)** · US · регулятор · **VERIFIED** · R6-P14<br>CY2026 PFS оплачивает заменители кожи как сопутствующие расходные материалы по единой ставке; CMS ожидает сокращения расходов примерно на 90%. ([источник: cms.gov](https://www.cms.gov/newsroom/press-releases/cms-modernizes-payment-accuracy-significantly-cuts-spending-waste))
+- **Mölnlycke Health Care** · SE · действующий игрок · **UNKNOWN** · R6-P15<br>Крупный игрок в сфере ухода за ранами; показатели годового отчёта не получены.
+  - SE · действующий игрок · **VERIFIED** · R11-P08<br>Wound Care - её крупнейшая бизнес-область [R11-023]. ([источник: molnlycke.com](https://www.molnlycke.com/globalassets/global/annual-reports/molnlycke_annual_report_2025-digital.pdf))
+- **Coloplast** · DK · действующий игрок · **VERIFIED** · R11-P09<br>Подразделение Wound & Tissue Repair (Advanced Wound Dressings + Biologics/Kerecis) [R11-026..028]; ожидает примерно двузначного органического роста в период Impact4. ([источник: xbrl.org](https://filings.xbrl.org/529900NN7SOJ5QG82X67/2025-09-30/ESEF/DK/0/Coloplast-2025-09-30-en/reports/Coloplast-2025-09-30-en.xhtml))
+- **FDA (CDRH/CBER)** · US · регулятор · **VERIFIED** · R11-P10<br>Раневые повязки: Class I освобождены, только если нет лекарственного, биологического или животного материала; тканевые продукты по 361 или 351 [R11-029..031]. ([источник: fda.gov](https://www.fda.gov/media/70689/download))
+- **MTEC / US Army (USAISR, USAMMDA)** · US · источник финансирования · **VERIFIED** · R11-P11<br>Консорциум, выпускающий RPP по ожогам и ранам для USAISR/USAMMDA [R11-033..035]. ([источник: mtec-sc.org](https://mtec-sc.org/solicitations/far-forward-burn-treatment))
+- **MediWound** · IL · претендент · **VERIFIED** · R11-P12<br>Получила потолок MTEC для лечения ожогов вблизи фронта [R11-023]. ([источник: mtec-sc.org](https://mtec-sc.org/solicitations/far-forward-burn-treatment))
+- **Organogenesis Holdings** · US · действующий игрок (назван в TARGET_MARKETS) · **VERIFIED** · R20-P09<br>Публичная компания в сфере регенеративной медицины и ухода за ранами; годовая отчётность в SEC XBRL. Последняя строка выручки в данных R20: R20-168. ([источник: sec.gov](https://data.sec.gov/api/xbrl/companyfacts/CIK0001661181.json))
+- **MiMedx Group** · US · действующий игрок (назван в TARGET_MARKETS) · **VERIFIED** · R20-P10<br>Публичная компания, выпускающая средства для ухода за ранами на основе плацентарной ткани; годовая отчётность в SEC XBRL. Последняя строка выручки в данных R20: R20-184. ([источник: sec.gov](https://data.sec.gov/api/xbrl/companyfacts/CIK0001376339.json))
+- **Solventum Corporation** · US · действующий игрок (назван в TARGET_MARKETS) · **VERIFIED** · R20-P11<br>Публичная компания в сфере здравоохранения, выделенная из 3M; годовая отчётность в SEC XBRL. Последняя строка выручки в данных R20: R20-206. ([источник: sec.gov](https://data.sec.gov/api/xbrl/companyfacts/CIK0001964738.json))
+- **Kerecis (Coloplast)** · IS · претендент (назван в TARGET_MARKETS) · **VERIFIED** · R20-P34<br>Биопрепараты из рыбьей кожи для ухода за ранами; куплена Coloplast, сделка закрыта 2023-08-31 по данным Coloplast (не открывалось). См. R20-1308. ([источник: kerecis.com](https://www.kerecis.com/coloplast-announces-agreement-to-acquire-kerecis-and-raises-long-term-growth-expectations/))
+- **US FDA (CDRH)** · US · регулятор · **VERIFIED** · R21-P01<br>Публикует график сборов MDUFA на FY2027 (1 октября 2026 г. - 30 сентября 2027 г.), включая сборы за 510(k), De Novo и PMA. ([источник: fda.gov](https://www.fda.gov/industry/fda-user-fee-programs/medical-device-user-fee-amendments-mdufa-fees))
 
 </details>
 
@@ -289,5 +295,9 @@
 [← Назад: Оборонные НИОКР](defense_rd.ru.md) · [Все целевые вертикали](../VERTICALS.ru.md) · [Дальше: Спортивное питание →](sports_nutrition.ru.md)
 
 [↑ Наверх](#)
+
+**Последнее обновление:** 2026-12-30 · [EN](wound_care.md) · [RU](wound_care.ru.md)
+
+**Поддержать:** если эта работа для вас ценна — [asrp.tech/ru/patrons](https://asrp.tech/ru/patrons)
 
 <!-- nav-footer:end -->

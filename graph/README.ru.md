@@ -1,16 +1,25 @@
 **[English](README.md) | Русский**
 
-[← Экосистема ASRP](../README.ru.md) · [Указатель документации](../docs/README.ru.md)
-
-<div align="center">
+[Экосистема ASRP](../README.ru.md) → [Память и хабы](../docs/sections/REPOSITORIES.ru.md) → **Интерактивный граф**
 
 # Экосистема ASRP — Интерактивный граф
 
-</div>
+<!-- section-nav:start -->
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
 
-> Статусы и цифры на этой странице приведены на 2 квартал 2026, если не указана другая дата, и даны со слов проекта; независимо они не перепроверялись.
+<picture><source media="(max-width: 600px)" srcset="../docs/assets/sections/header-graph-readme-mobile.ru.svg"><img src="../docs/assets/sections/header-graph-readme.ru.svg" width="100%" alt="Круговая схема графа: все 147 узлов и 246 связей взяты из файла данных графа, каждая дуга объединяет узлы одного из 16 типов. Светом выделены пять связей, входящих в узел Global Mental System (GMS). Это архив на Q2 2026: схема не утверждает, что эти связи действуют сегодня."></picture>
 
----
+*Круговая схема графа: все 147 узлов и 246 связей взяты из файла данных графа, каждая дуга объединяет узлы одного из 16 типов. Светом выделены пять связей, входящих в узел Global Mental System (GMS). Это архив на Q2 2026: схема не утверждает, что эти связи действуют сегодня.*
+
+<picture><source media="(max-width: 600px)" srcset="../docs/assets/sections/facts-graph-readme-mobile.ru.svg"><img src="../docs/assets/sections/facts-graph-readme.ru.svg" width="100%" alt="Главное. 147 узлов: люди, проекты, статьи; 246 связей: кто с чем связан; В браузере: без регистрации (работает); 2 языка: русский и английский (работает)"></picture>
+
+**На этой странице:** [Что внутри](#что-внутри) · [Вариант 1 — Открыть живую версию](#вариант-1--открыть-живую-версию) · [Вариант 2 — Запустить локально](#вариант-2--запустить-локально) · [Вариант 3 — Импорт в Kumu.io для размещённой карты, которой можно делиться](#вариант-3--импорт-в-kumuio-для-размещённой-карты-которой-можно-делиться) · [Структура графа](#структура-графа) · [Обновление графа](#обновление-графа) · [Для чего это полезно](#для-чего-это-полезно) · [Заметки / открытые вопросы](#заметки--открытые-вопросы) · [Поддержать](#поддержать) · [Куда дальше](#куда-дальше)
+
+<!-- section-nav:end -->
+
+На интерактивной карте можно проследить связи между людьми, проектами и публикациями ASRP. Найдите проект по названию и выберите его на карте.
+
+> Статусы и цифры на этой странице приведены на 2 квартал 2026, если не указана другая дата, и даны со слов проекта; независимо они не перепроверялись. Данные графа описывают 2 квартал 2026; текущая картина того, как ASRP зарабатывает, — [Колесо денег](../docs/MONEY_WHEEL.ru.md).
 
 > 🌐 **Живая ссылка:** **<https://asrp-graph.surge.sh/preview.html>** — открывается на любом устройстве, без регистрации.
 >
@@ -29,6 +38,10 @@ README.md          — этот файл
 ```
 
 ## Вариант 1 — Открыть живую версию
+
+<picture><source media="(max-width: 600px)" srcset="../docs/assets/sections/open-graph-readme-mobile.ru.svg"><img src="../docs/assets/sections/open-graph-readme.ru.svg" width="100%" alt="Условный фрагмент показывает принцип группировки узлов. Полный граф доступен в интерактивном просмотрщике."></picture>
+
+*Условный фрагмент показывает принцип группировки узлов. Полный граф доступен в интерактивном просмотрщике.*
 
 **<https://asrp-graph.surge.sh/preview.html>**
 
@@ -67,24 +80,39 @@ python3 -m http.server 8765
 
 ## Структура графа
 
-| Тип | Кол-во | Что это |
-|---|---:|---|
-| `project` | 26 | Все продукты ASRP как узлы графа: рабочие (4), в активной разработке (13 узлов; в списке компонентов 12), планируемые (3), исследовательские репозитории (6 узлов; Научный хаб ASRP насчитывает 14 исследований в 8 семействах, 5 публичных) |
-| `channel` | 24 | Соцканалы — TikTok / YouTube / Telegram / LinkedIn / Facebook / X / IG / RG |
-| `institution` | 21 | DARPA, Tesla, NIH/NCI, DoE/LANL, Stanford, Cortical Labs, NSWC IHD, VA, Boeing, JINR Dubna и др. |
-| `person · external` | 11 | Контакты в NSWC IHD, Стэнфорде (2), NIH/NCI и Cortical Labs — по ролям (частные лица не называются) |
-| `person · team` | 10 | Руководящая команда (Ovseannicova, Kapustin, Bilovodenko, Savelev, Sepehri, Grivtsova, Banchenko) |
-| `patent` | 9 | 6 национальных заявок KZ из Научного хаба ASRP (ни одна не выдана; 7-я, PCT/KZ2026/000010, считается отозванной, узла нет) + записи GMS и Banchenko-Technology + 1 из 3 регистраций авторского права США (произведения, не патенты) |
-| `publication` | 8 | 8 канонических работ ASRP на ResearchGate — подмножество ResearchGate из 11 публикаций и отчётов Научного хаба, 10 с DOI (Inspira-X, BCI report, GMS/GFS, Grivtsova, Forecasting, Dream-sync, Banchenko-Market, Lucid-dream induction) |
-| `outreach` | 8 | Cortical Labs, NSWC IHD, лаборатория Стэнфорда, NCI SBIR, DoE first-read (вывод), лог инвесторов — контакты, не партнёрства |
-| `funding-source` | 7 | Меценаты, инвесторы, краудфандинг, госконтракты, гранты, партнёрские комиссии, прямые продажи |
-| `theory-anchor` | 5 | Гипотеза временной десинхронизации, фреймворк 3D-Time, таксономия Channel-19/21, статья о гиперболической дисперсии |
-| `cluster` | 5 | Группы целевых компаний: клеточное мясо, big-pharma / функциональное питание, биореакторы / производители водорослей, семена и агро-инпуты, спортивное питание |
-| `event` | 4 | Theta Hackathon Berlin, AstanaHub Pitch Battle, ECP-2026-04-04 |
-| `legal-entity` | 3 | US LLC (Флорида) + KZ ТОО ПНИР + UK-юрлицо (ликвидировано в 2019) |
-| `tooling-class` | 3 | Классы инструментов контент-фабрики: AI-производство видео, мультиплатформенная публикация, почасовая автоматизация Pinterest |
-| `accreditation` | 2 | Доступ к порталу DARPA BAA + Tesla Business Program |
-| `legal-disclosure` | 1 | Пункт об UBO |
+<sub>Тип · Кол-во · Что это</sub>
+
+<img align="left" width="64" src="../docs/assets/sections/in-box-repos-116.svg" alt=""> **`project`** · 26<br>*Что это:* Все продукты ASRP как узлы графа: рабочие (4), в активной разработке (13 узлов; в списке компонентов 12), планируемые (3), исследовательские репозитории (6 узлов; Научный хаб ASRP насчитывает 14 исследований в 8 семействах, 5 публичных)<br clear="left">
+
+<img align="left" width="64" src="../docs/assets/sections/in-chat-repos.svg" alt=""> **`channel`** · 24<br>*Что это:* Соцканалы — TikTok / YouTube / Telegram / LinkedIn / Facebook / X / IG / RG<br clear="left">
+
+<img align="left" width="64" src="../docs/assets/sections/in-shelf-repos.svg" alt=""> **`institution`** · 21<br>*Что это:* DARPA, Tesla, NIH/NCI, DoE/LANL, Stanford, Cortical Labs, NSWC IHD, VA, Boeing, JINR Dubna и др.<br clear="left">
+
+<img align="left" width="64" src="../docs/assets/sections/in-globe-repos.svg" alt=""> **`person · external`** · 11<br>*Что это:* Контакты в NSWC IHD, Стэнфорде (2), NIH/NCI и Cortical Labs — по ролям (частные лица не называются)<br clear="left">
+
+<img align="left" width="64" src="../docs/assets/sections/in-person-repos-92.svg" alt=""> **`person · team`** · 10<br>*Что это:* Участники и соавторы на Q2 2026. На 30 декабря 2026 года в команде трое: Banchenko, Ovseannicova, Kapustin. Соавторы статей: Bilovodenko, Savelev, Sepehri, Grivtsova. Участники команды того времени: Zmiienko, Kryliuk, Gromyko<br clear="left">
+
+<img align="left" width="64" src="../docs/assets/sections/in-seal-repos-116.svg" alt=""> **`patent`** · 9<br>*Что это:* 6 национальных заявок KZ из Научного хаба ASRP (ни одна не выдана; 7-я, PCT/KZ2026/000010, считается отозванной, узла нет) + записи GMS и Banchenko-Technology + 1 из 3 регистраций авторского права США (произведения, не патенты)<br clear="left">
+
+<img align="left" width="64" src="../docs/assets/sections/in-page-repos-116.svg" alt=""> **`publication`** · 8<br>*Что это:* 8 канонических работ ASRP на ResearchGate — подмножество ResearchGate из 11 публикаций и отчётов Научного хаба, 10 с DOI (Inspira-X, BCI report, GMS/GFS, Grivtsova, Forecasting, Dream-sync, Banchenko-Market, Lucid-dream induction)<br clear="left">
+
+<img align="left" width="64" src="../docs/assets/sections/in-out-repos.svg" alt=""> **`outreach`** · 8<br>*Что это:* Cortical Labs, NSWC IHD, лаборатория Стэнфорда, NCI SBIR, DoE first-read (вывод), лог инвесторов — контакты, не партнёрства<br clear="left">
+
+<img align="left" width="64" src="../docs/assets/sections/in-coin-repos.svg" alt=""> **`funding-source`** · 7<br>*Что это:* Меценаты, инвесторы, краудфандинг, госконтракты, гранты, партнёрские комиссии, прямые продажи<br clear="left">
+
+<img align="left" width="64" src="../docs/assets/sections/in-bulb-repos.svg" alt=""> **`theory-anchor`** · 5<br>*Что это:* Гипотеза временной десинхронизации, фреймворк 3D-Time, таксономия Channel-19/21, статья о гиперболической дисперсии<br clear="left">
+
+<img align="left" width="64" src="../docs/assets/sections/in-map-repos-92.svg" alt=""> **`cluster`** · 5<br>*Что это:* Группы целевых компаний: клеточное мясо, big-pharma / функциональное питание, биореакторы / производители водорослей, семена и агро-инпуты, спортивное питание<br clear="left">
+
+<img align="left" width="64" src="../docs/assets/sections/in-clock-repos.svg" alt=""> **`event`** · 4<br>*Что это:* Theta Hackathon Berlin, AstanaHub Pitch Battle, ECP-2026-04-04<br clear="left">
+
+<img align="left" width="64" src="../docs/assets/sections/in-doc2-repos.svg" alt=""> **`legal-entity`** · 3<br>*Что это:* US LLC (Флорида) + KZ ТОО ПНИР + UK-юрлицо (ликвидировано в 2019)<br clear="left">
+
+<img align="left" width="64" src="../docs/assets/sections/in-gear-repos.svg" alt=""> **`tooling-class`** · 3<br>*Что это:* Классы инструментов контент-фабрики: AI-производство видео, мультиплатформенная публикация, почасовая автоматизация Pinterest<br clear="left">
+
+<img align="left" width="64" src="../docs/assets/sections/in-medal-repos.svg" alt=""> **`accreditation`** · 2<br>*Что это:* Доступ к порталу DARPA BAA + Tesla Business Program<br clear="left">
+
+<img align="left" width="64" src="../docs/assets/sections/in-eye-repos.svg" alt=""> **`legal-disclosure`** · 1<br>*Что это:* Пункт об UBO<br clear="left">
 
 Числа посчитаны по `asrp_kumu.json` 17 ноября 2026.
 
@@ -116,10 +144,39 @@ python3 build_blueprint.py
 - **Лог инвесторского аутрича**: узел-заглушка есть в графе; заполнить, когда Denis пришлёт исходный список контактов фондов/частных лиц.
 - **Mewery Brno**: включён как заглушка до подтверждения Denis, что чешского партнёра по клеточному мясу можно называть публично.
 
----
-
 ## Поддержать
 
 Если этот граф помогает вам разобраться с ASRP — для разговора с инвесторами, OSINT-работы, партнёрских питчей — поддержите работу за ним. Уровни меценатства финансируют лаборатории, open-source инструменты и поддержание этого графа в двуязычном виде.
 
 → **<https://asrp.tech/en/patrons>** · **<https://asrp.tech/ru/patrons>** · **<https://asrp.tech/ru/donate/asrp>** (Inspira-X pre-launch)
+
+<!-- page-nav:start -->
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+## Куда дальше
+
+Карта показывает связи. Откуда взята каждая цифра об ASRP, можно проверить на следующей странице. **[Цифры и их источники →](../docs/MEMORY_FACTS.ru.md)**
+
+<a href="../docs/MEMORY_FACTS.ru.md"><picture><source media="(max-width: 600px)" srcset="../docs/assets/sections/go-memory-facts-mobile.ru.svg"><img src="../docs/assets/sections/go-memory-facts.ru.svg" width="100%" alt="Цифры и их источники"></picture></a>
+
+**Ещё за этой дверью**
+
+<a href="../docs/WHERE_THINGS_ARE.ru.md"><img src="../docs/assets/sections/mini-where-things-are.ru.svg" width="148" alt="Все открытые репозитории"></a> <img src="../docs/assets/sections/here-graph-readme.ru.svg" width="148" alt="Интерактивный граф (вы здесь)"> <a href="../docs/MEMORY_FACTS.ru.md"><img src="../docs/assets/sections/mini-memory-facts.ru.svg" width="148" alt="Цифры и их источники"></a> <a href="../docs/OLD_README_LINKS.ru.md"><img src="../docs/assets/sections/mini-old-readme-links.ru.svg" width="148" alt="Старые ссылки"></a> <a href="../docs/RECOMMENDATIONS.ru.md"><img src="../docs/assets/sections/mini-recommendations.ru.svg" width="148" alt="Проверка репозиториев"></a> <a href="../docs/MONEY_ENGINE_TZ.ru.md"><img src="../docs/assets/sections/mini-money-engine-tz.ru.svg" width="148" alt="Техзадание основателя"></a> <a href="../docs/MAINTAINERS.ru.md"><img src="../docs/assets/sections/mini-maintainers.ru.svg" width="148" alt="Для сопровождающих"></a> <a href="../docs/KNOWLEDGE_LAYER.ru.md"><img src="../docs/assets/sections/mini-knowledge-layer.ru.svg" width="148" alt="Открытые знания для ИИ"></a>
+
+[Все открытые репозитории](../docs/WHERE_THINGS_ARE.ru.md) · **Интерактивный граф** · [Цифры и их источники](../docs/MEMORY_FACTS.ru.md) · [Старые ссылки](../docs/OLD_README_LINKS.ru.md) · [Проверка репозиториев](../docs/RECOMMENDATIONS.ru.md) · [Техзадание основателя](../docs/MONEY_ENGINE_TZ.ru.md) · [Для сопровождающих](../docs/MAINTAINERS.ru.md) · [Открытые знания для ИИ](../docs/KNOWLEDGE_LAYER.ru.md)
+
+**Вернуться к двери:** [Память и хабы](../docs/sections/REPOSITORIES.ru.md)
+
+<a href="../docs/sections/REPOSITORIES.ru.md"><picture><source media="(max-width: 600px)" srcset="../docs/assets/sections/gate-repos-mobile.ru.svg"><img src="../docs/assets/sections/gate-repos.ru.svg" width="100%" alt="Память и хабы"></picture></a>
+
+**Все десять дверей:** [Об ASRP](../docs/sections/COMPANY.ru.md) · [Исследования и патенты](../docs/sections/RESEARCH.ru.md) · [Медиа](../docs/sections/MEDIA_AND_JOURNAL.ru.md) · [Школа](../docs/sections/SCHOOL.ru.md) · [Экономика сознания](../docs/sections/GMS_AND_GFS.ru.md) · [Искусство, приборы, вещи](../docs/sections/ART_AND_GOODS.ru.md) · [Как мы зарабатываем](../docs/sections/HOW_ASRP_EARNS.ru.md) · [Партнёрам и меценатам](../docs/sections/PARTNERS_AND_PATRONS.ru.md) · [Технологии и ИИ](../docs/sections/TECHNOLOGY_AND_AI.ru.md) · [Память и хабы](../docs/sections/REPOSITORIES.ru.md)
+
+[Главная страница](../README.ru.md) · [Все страницы](../docs/README.ru.md)
+
+---
+
+**Последнее обновление:** 2026-12-30 · [↑ Наверх](#экосистема-asrp--интерактивный-граф) · [EN](README.md) · [RU](README.ru.md)
+
+**Поддержать:** если эта работа для вас ценна — [asrp.tech/ru/patrons](https://asrp.tech/ru/patrons)
+
+<!-- page-nav:end -->

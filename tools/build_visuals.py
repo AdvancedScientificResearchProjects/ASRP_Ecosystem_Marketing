@@ -361,6 +361,12 @@ ICONS = {
                           "<path d='M32 18v30'/>", "whitepapers"),
     "report": (AMBER, "<rect x='16' y='14' width='32' height='38' rx='4'/><path d='M25 14v-3h14v3M23 28l4 4 7-8M23 42h18M38 28h4'/>",
                "verification report"),
+    "compass": (TEAL, "<circle cx='32' cy='32' r='18'/><path d='M39 25l-4 10-10 4 4-10z'/>", "first time here"),
+    "school": (TEAL, "<path d='M32 17l21 9-21 9-21-9z'/><path d='M20 31v10c0 3 6 6 12 6s12-3 12-6V31M53 26v12'/>", "school"),
+    "network": (VIOLET, "<path d='M42 38a14 14 0 1 1-14-20 11 11 0 0 0 14 20z'/><circle cx='44' cy='20' r='3'/><circle cx='51' cy='30' r='2.5'/>"
+                        "<path d='M46 22.5l3.5 5.5'/>", "dreams and forecasts"),
+    "chip": (GREEN, "<rect x='20' y='20' width='24' height='24' rx='4'/><rect x='28' y='28' width='8' height='8' rx='2'/>"
+                    "<path d='M26 20v-7M38 20v-7M26 51v-7M38 51v-7M20 26h-7M20 38h-7M51 26h-7M51 38h-7'/>", "technology and AI"),
     "archive": (MUTED, "<rect x='12' y='14' width='40' height='11' rx='3'/><path d='M16 25v25h32V25M26 34h12'/>", "archive"),
 }
 

@@ -24,6 +24,7 @@ class EcosystemMap(unittest.TestCase):
         name = eco["hubs"][0]["repo"]
         for lang in ("en", "ru"):
             self.assertNotIn(name, be.readme_block(eco, lang))
+            self.assertNotIn(name, be.page_block(eco, lang))
         self.assertNotIn(name, be.llms_txt(meta, eco))
         self.assertNotIn(name, be.jsonld(meta, eco))
 

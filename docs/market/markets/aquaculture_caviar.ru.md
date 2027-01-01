@@ -1,6 +1,6 @@
 **[English](aquaculture_caviar.md) | Русский** <!-- nav:start -->
 
-[← Экосистема ASRP](../../../README.ru.md) · [Указатель документации](../../README.ru.md) · [Хаб анализа рынков](../../MARKET_ANALYSIS.ru.md) · [Направления экосистемы](../ECOSYSTEM_DIRECTIONS.ru.md) · **Аквакультура и икра**
+[Экосистема ASRP](../../../README.ru.md) → [Партнёрам и меценатам](../../sections/PARTNERS_AND_PATRONS.ru.md) → [Хаб анализа рынков](../../MARKET_ANALYSIS.ru.md) → [Направления экосистемы](../ECOSYSTEM_DIRECTIONS.ru.md) → **Аквакультура и икра**
 
 <div align="center">
 
@@ -8,7 +8,13 @@
 
 </div>
 
-На этой странице собрано то, что реестры содержат по этому рынку: цифры из источников со статусом, ключевые игроки, противоположные точки зрения, зафиксированные пробелы в данных и, где они написаны, выводы для ASRP, помеченные как суждение, а не данные. Страница для тех, кому нужны данные по одному рынку в одном месте; у каждой цифры есть идентификатор строки реестра.
+В [проекте ASRP об икре рыб](../../ECOSYSTEM.ru.md#исследовательские-репозитории) речь идёт о развитии эмбрионов, поэтому для него важнее понять потребности рыбопитомников, чем объём продаж пищевой икры.
+
+<picture><source media="(max-width: 600px)" srcset="../../assets/sections/header-market-markets-aquaculture-caviar-mobile.ru.svg"><img src="../../assets/sections/header-market-markets-aquaculture-caviar.ru.svg" width="100%" alt="По данным EUMOFA, на тонну икры приходится около 20 тонн мяса осетровых. Каждый силуэт на схеме обозначает тонну мяса."></picture>
+
+*По данным EUMOFA, на тонну икры приходится около 20 тонн мяса осетровых. Каждый силуэт на схеме обозначает тонну мяса.*
+
+По коду рядом с числом можно найти запись в реестре данных. Замечания к материалам ASRP и рекомендации относятся к версии репозитория от 8 декабря 2026 года. С тех пор часть страниц обновилась.
 
 > Сгенерировано скриптом [`tools/build_market_pages.py`](../../../tools/build_market_pages.py) из [`data/`](../data/). Вручную не редактировать. Дата обращения записана в каждой строке (2026-12-07 и 2026-12-08).
 
@@ -107,13 +113,13 @@
 
 ## Ключевые игроки
 
-*В каждой записи: игрок · страна · роль · [статус](../MARKET_METHODOLOGY.ru.md#3-словарь-статусов); ниже — один факт с источником.*
+*В обзоре представлены и организации за пределами [перечня целей ASRP](../../TARGET_MARKETS.ru.md). [Статус](../MARKET_METHODOLOGY.ru.md#3-словарь-статусов) относится к отдельной записи. Роль указана на дату источника.*
 
-- **Kaluga Queen / Hangzhou Qiandaohu Xunlong Sci-Tech Co., Ltd** · CN · действующий игрок · **SECONDARY**<br>Крупнейший производитель икры по собственным данным и по доле продаж, приведённой CIC; слушание о листинге на HKEX пройдено, листинг отмечен 2026-06-30. ([источник: finanznachrichten.de](https://www.finanznachrichten.de/nachrichten-2026-06/68902908-hangzhou-qiandaohu-xunlong-sci-tech-co-ltd-the-rise-of-chinese-caviar-kaluga-queen-enters-a-new-chapter-following-hkex-listing-011.htm))
-- **Benchmark Genetics (salmon egg and genetics supplier)** · NO · действующий игрок · **VERIFIED**<br>Продана Benchmark Holdings plc компании Novo Holdings 2025-03-31; с 2025-04-01 работает как частная компания (более не сегмент листингованной группы, поэтому публичных данных по объёмам яиц нет). ([источник: bmkgenetics.com](https://www.bmkgenetics.com/benchmark-genetics-2025-a-year-of-transformation-and-growth/))
-- **Kaluga Queen / Hangzhou Qiandaohu Xunlong Sci-tech** · China · действующий игрок (назван в TARGET_MARKETS) · **VERIFIED**<br>Проспект от 2026-06-22, код акции 06715; выручка 2025 г. RMB 769,006 тыс., 292 тонны икры, 36.1% мирового объёма продаж по CIC. ([источник: hkexnews.hk](https://www.hkexnews.hk/listedco/listconews/sehk/2026/0622/2026062200025.pdf))
-- **Unnamed competitors A-D in CIC ranking (China ~65 t; Poland ~50 t; Italy ~35 t; France ~25 t)** · various · претендент · **VERIFIED**<br>Проспект анонимизирует следующие четыре компании по икре; Company C описана как некотирующаяся, Италия, икра с 1992 г. ([источник: hkexnews.hk](https://www.hkexnews.hk/listedco/listconews/sehk/2026/0622/2026062200025.pdf))
-- **Mowi ASA** · NO · действующий игрок (назван в TARGET_MARKETS) · **VERIFIED**<br>Производитель лосося (сопоставимая компания в аквакультуре); результат profitable по операционному EBIT. См. R27-122. ([источник: mowi.com](https://mowi.com/news/a-record-fourth-quarter-ends-a-record-year-for-mowi/))
+- **Kaluga Queen / Hangzhou Qiandaohu Xunlong Sci-Tech Co., Ltd** · CN · действующий игрок · **SECONDARY** · R2-P11<br>Крупнейший производитель икры по собственным данным и по доле продаж, приведённой CIC; слушание о листинге на HKEX пройдено, листинг отмечен 2026-06-30. ([источник: finanznachrichten.de](https://www.finanznachrichten.de/nachrichten-2026-06/68902908-hangzhou-qiandaohu-xunlong-sci-tech-co-ltd-the-rise-of-chinese-caviar-kaluga-queen-enters-a-new-chapter-following-hkex-listing-011.htm))
+- **Benchmark Genetics (salmon egg and genetics supplier)** · NO · Роль в период наблюдения — участник рынка · **VERIFIED** · R2-P12<br>Продана Benchmark Holdings plc компании Novo Holdings 2025-03-31; с 2025-04-01 работает как частная компания (более не сегмент листингованной группы, поэтому публичных данных по объёмам яиц нет). ([источник: bmkgenetics.com](https://www.bmkgenetics.com/benchmark-genetics-2025-a-year-of-transformation-and-growth/))
+- **Kaluga Queen / Hangzhou Qiandaohu Xunlong Sci-tech** · China · действующий игрок (назван в TARGET_MARKETS) · **VERIFIED** · R15-P12<br>Проспект от 2026-06-22, код акции 06715; выручка 2025 г. RMB 769,006 тыс., 292 тонны икры, 36.1% мирового объёма продаж по CIC. ([источник: hkexnews.hk](https://www.hkexnews.hk/listedco/listconews/sehk/2026/0622/2026062200025.pdf))
+- **Unnamed competitors A-D in CIC ranking (China ~65 t; Poland ~50 t; Italy ~35 t; France ~25 t)** · various · претендент · **VERIFIED** · R15-P13<br>Проспект анонимизирует следующие четыре компании по икре; Company C описана как некотирующаяся, Италия, икра с 1992 г. ([источник: hkexnews.hk](https://www.hkexnews.hk/listedco/listconews/sehk/2026/0622/2026062200025.pdf))
+- **Mowi ASA** · NO · действующий игрок (назван в TARGET_MARKETS) · **VERIFIED** · R27-P08<br>Производитель лосося (сопоставимая компания в аквакультуре); результат profitable по операционному EBIT. См. R27-122. ([источник: mowi.com](https://mowi.com/news/a-record-fourth-quarter-ends-a-record-year-for-mowi/))
 
 ## Рассчитано скриптом
 
@@ -167,5 +173,9 @@
 [← Назад: Дрожжи и промышленная ферментация](fermentation_yeast.ru.md) · [Все направления экосистемы](../ECOSYSTEM_DIRECTIONS.ru.md) · [Дальше: Искусственный интеллект →](ai.ru.md)
 
 [↑ Наверх](#)
+
+**Последнее обновление:** 2026-12-30 · [EN](aquaculture_caviar.md) · [RU](aquaculture_caviar.ru.md)
+
+**Поддержать:** если эта работа для вас ценна — [asrp.tech/ru/patrons](https://asrp.tech/ru/patrons)
 
 <!-- nav-footer:end -->

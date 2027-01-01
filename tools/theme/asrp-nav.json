@@ -1,0 +1,13 @@
+{
+  "name": "asrp-nav",
+  "version": 1,
+  "note": "Canvas of the drawn pictures of the sections and of the navigation cards: one background, one glow and one frame for every section. The colour of a section stays in its icon only. Stage colours, legends and the colours of drawn objects are not part of this file.",
+  "canvas": ["#1a1b48", "#030716", "#0b1233"],
+  "glow": "#7c3aed",
+  "glow_opacity": ".14",
+  "frame": "#7dd3fc",
+  "frame_opacity": ".35",
+  "arrow": "#c4b5fd",
+  "text2": "#c3cde0",
+  "icon_on_canvas": {"#818cf8": "#abaaff"}
+}

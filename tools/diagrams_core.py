@@ -378,8 +378,8 @@ DATA = {
     "en": {
         "title": "ASRP data flow: raw biosignals → analytics → outputs",
         "desc": ("Data design; what runs and what is a concept is marked. Sources: Arcanum12th courses "
-                 "(extrasensory and expanded cognitive perception, TORO, bodybuilding; students upload on enrolment "
-                 "genetics, EEG, GSR, ANS data and a medical workup; data upload stated, not verified) and "
+                 "(extrasensory and expanded cognitive perception, TORO, bodybuilding; planned, "
+                 "only with separate consent: genetics, EEG, GSR and ANS data; none of it is collected today) and "
                  "Arcanum12th_BOT (dream journal, biosensor stream, users worldwide; live, stated). Both feed the "
                  "analytical layer (AI classification and pattern matching, Kapustin Dream Match Search AI Model, "
                  "Banchenko Algorithm Extended; stated, not verified). Outputs: scientific publications (8 on "
@@ -394,8 +394,8 @@ DATA = {
         "tag": "ASRP · DATA FLOW",
         "cols": ["SOURCES", "ANALYSIS", "OUTPUTS", "RATING"],
         "courses": ("Arcanum12th courses", ["perception · TORO · bodybuilding",
-                                            "on enrolment: genetics · EEG · GSR · ANS · medical workup"],
-                    [("stated", "data upload: stated")]),
+                                            "planned, by consent: genetics · EEG · GSR · ANS"],
+                    [("plan", "not collected today")]),
         "bot": ("Arcanum12th_BOT", ["dream journal · biosensor stream · users worldwide"], [("live", "live (stated)")]),
         "layer": ("Analytical layer", ["AI classification · pattern matching", "Kapustin Dream Match Search AI Model",
                                        "Banchenko Algorithm Extended"], [("stated", "stated, not verified")]),
@@ -416,8 +416,8 @@ DATA = {
     "ru": {
         "title": "Поток данных ASRP: сырые биосигналы → аналитика → результаты",
         "desc": ("Схема данных; отмечено, что работает, а что — концепция. Источники: курсы Arcanum12th "
-                 "(экстрасенсорное и расширенное когнитивное восприятие, ТОРО, бодибилдинг; при записи студенты "
-                 "загружают генетику, ЭЭГ, КГР, данные ВНС и анализы; загрузка данных заявлена, не проверена) и "
+                 "(экстрасенсорное и расширенное когнитивное восприятие, ТОРО, бодибилдинг; в планах, "
+                 "только с отдельного согласия: генетика, ЭЭГ, КГР и данные ВНС; сегодня ничего из этого не собирают) и "
                  "Arcanum12th_BOT (дневник снов, биосенсорный поток, пользователи по всему миру; работает, "
                  "заявлено). Оба питают аналитический слой (AI-классификация и поиск паттернов, Kapustin Dream "
                  "Match Search AI Model, Banchenko Algorithm Extended; заявлено, не проверено). Результаты: "
@@ -432,8 +432,8 @@ DATA = {
         "tag": "ASRP · ПОТОК ДАННЫХ",
         "cols": ["ИСТОЧНИКИ", "АНАЛИЗ", "РЕЗУЛЬТАТЫ", "РЕЙТИНГ"],
         "courses": ("Курсы Arcanum12th", ["восприятие · ТОРО · бодибилдинг",
-                                          "при записи: генетика · ЭЭГ · КГР · ВНС · анализы"],
-                    [("stated", "загрузка данных: заявлено")]),
+                                          "план, с согласия: генетика · ЭЭГ · КГР · ВНС"],
+                    [("plan", "сегодня не собирают")]),
         "bot": ("Arcanum12th_BOT", ["дневник снов · биосенсорный поток · пользователи по всему миру"],
                 [("live", "работает (заявлено)")]),
         "layer": ("Аналитический слой", ["AI-классификация · поиск паттернов", "Kapustin Dream Match Search AI Model",

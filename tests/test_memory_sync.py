@@ -35,6 +35,12 @@ class MemorySyncTest(unittest.TestCase):
         problems, _ = sync.run(claims_override=claims)
         self.assertTrue(any("needle" in p for p in problems), problems)
 
+    def test_missing_hub_needle_fails(self):
+        claims = copy.deepcopy(self._claims())
+        next(c for c in claims["claims"] if c.get("hub"))["hub"]["needle_ru"] = "фраза, которой нет"
+        problems, _ = sync.run(claims_override=claims)
+        self.assertTrue(any("hub needle" in p for p in problems), problems)
+
 
 if __name__ == "__main__":
     unittest.main()

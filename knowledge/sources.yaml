@@ -1071,7 +1071,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - docs/ECOSYSTEM.md:134
+  - docs/ECOSYSTEM.md:138
   as_of: '2026-12-09'
   checked: '2026-12-11'
   origin: agent:2026-12-09:run-ecosystem-map-0101
@@ -1711,7 +1711,7 @@ sources:
   file: null
   sha256: null
   cited_in:
-  - docs/ECOSYSTEM.md:140
+  - docs/ECOSYSTEM.md:144
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-ecosystem-map-0101

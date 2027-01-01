@@ -1,6 +1,6 @@
 **[English](pharma.md) | Русский** <!-- nav:start -->
 
-[← Экосистема ASRP](../../../README.ru.md) · [Указатель документации](../../README.ru.md) · [Хаб анализа рынков](../../MARKET_ANALYSIS.ru.md) · [Целевые вертикали](../VERTICALS.ru.md) · **Фарма и биопроизводство**
+[Экосистема ASRP](../../../README.ru.md) → [Партнёрам и меценатам](../../sections/PARTNERS_AND_PATRONS.ru.md) → [Хаб анализа рынков](../../MARKET_ANALYSIS.ru.md) → [Целевые вертикали](../VERTICALS.ru.md) → **Фарма и биопроизводство**
 
 <div align="center">
 
@@ -8,7 +8,13 @@
 
 </div>
 
-На этой странице собрано то, что реестры содержат по этому рынку: цифры из источников со статусом, ключевые игроки, противоположные точки зрения, зафиксированные пробелы в данных и, где они написаны, выводы для ASRP, помеченные как суждение, а не данные. Страница для тех, кому нужны данные по одному рынку в одном месте; у каждой цифры есть идентификатор строки реестра.
+Фармацевтические компании могли бы заинтересоваться [гипотезой ASRP о влиянии поля на ткани](../../PRODUCT_FBHFS.ru.md), но у группы пока нет независимых подтверждений лечебного эффекта.
+
+<picture><source media="(max-width: 600px)" srcset="../../assets/sections/header-market-markets-pharma-mobile.ru.svg"><img src="../../assets/sections/header-market-markets-pharma.ru.svg" width="100%" alt="На двух блистерах 46 отметок. Каждая обозначает один новый препарат, который CDER одобрил в 2025 году."></picture>
+
+*На двух блистерах 46 отметок. Каждая обозначает один новый препарат, который CDER одобрил в 2025 году.*
+
+По коду рядом с числом можно найти запись в реестре данных. Замечания к материалам ASRP и рекомендации относятся к версии репозитория от 8 декабря 2026 года. С тех пор часть страниц обновилась.
 
 > Сгенерировано скриптом [`tools/build_market_pages.py`](../../../tools/build_market_pages.py) из [`data/`](../data/). Вручную не редактировать. Дата обращения записана в каждой строке (2026-12-07 и 2026-12-08).
 
@@ -96,12 +102,12 @@
 
 ## Ключевые игроки
 
-*В каждой записи: игрок · страна · роль · [статус](../MARKET_METHODOLOGY.ru.md#3-словарь-статусов); ниже — один факт с источником.*
+*В обзоре представлены и организации за пределами [перечня целей ASRP](../../TARGET_MARKETS.ru.md). [Статус](../MARKET_METHODOLOGY.ru.md#3-словарь-статусов) относится к отдельной записи. Роль указана на дату источника.*
 
-- **Lonza** · CH · действующий игрок · **VERIFIED**<br>Крупный CDMO; продажи непрерывающегося CDMO за FY2025 CHF 6.5 bn. ([источник: sgx.com](https://links.sgx.com/1.0.0/corporate-announcements/JX40DSPFWE3XG83V/873318_20260128_News%20Release_Lonza%20Full-Year%20Results%202025_FINAL_SGX.pdf))
-- **US FDA CDER** · US · регулятор · **VERIFIED**<br>Одобрила 46 новых лекарств в 2025 г. ([источник: fda.gov](https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025))
-- **Sartorius AG (Bioprocess Solutions)** · DE · действующий игрок · **VERIFIED**<br>Bioprocess Solutions - более трёх четвертей продаж группы; расходные материалы, такие как фильтры и одноразовые пакеты, составляют значительное большинство подразделения. ([источник: investegate.co.uk](https://www.investegate.co.uk/announcement/eqs/sartorius-ag-pref-shs--0nir/eqs-news-sartorius-achieves-considerable-pro-/9403231))
-- **Danaher Corporation (Biotechnology segment, Cytiva / Pall)** · US · действующий игрок · **VERIFIED**<br>Сегмент Biotechnology - биопроцессинговое направление; 10-K ожидает продолжения роста расходных материалов за счёт спроса на моноклональные антитела в 2026 г. ([источник: sec.gov](https://www.sec.gov/Archives/edgar/data/313616/000031361626000062/dhr-20251231.htm))
+- **Lonza** · CH · действующий игрок · **VERIFIED** · R3-P22<br>Крупный CDMO; продажи непрерывающегося CDMO за FY2025 CHF 6.5 млрд. ([источник: sgx.com](https://links.sgx.com/1.0.0/corporate-announcements/JX40DSPFWE3XG83V/873318_20260128_News%20Release_Lonza%20Full-Year%20Results%202025_FINAL_SGX.pdf))
+- **US FDA CDER** · US · регулятор · **VERIFIED** · R3-P23<br>Одобрила 46 новых лекарств в 2025 г. ([источник: fda.gov](https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025))
+- **Sartorius AG (Bioprocess Solutions)** · DE · действующий игрок · **VERIFIED** · R13-P05<br>Bioprocess Solutions - более трёх четвертей продаж группы; расходные материалы, такие как фильтры и одноразовые пакеты, составляют значительное большинство подразделения. ([источник: investegate.co.uk](https://www.investegate.co.uk/announcement/eqs/sartorius-ag-pref-shs--0nir/eqs-news-sartorius-achieves-considerable-pro-/9403231))
+- **Danaher Corporation (Biotechnology segment, Cytiva / Pall)** · US · действующий игрок · **VERIFIED** · R13-P06<br>Сегмент Biotechnology - биопроцессинговое направление; 10-K ожидает продолжения роста расходных материалов за счёт спроса на моноклональные антитела в 2026 г. ([источник: sec.gov](https://www.sec.gov/Archives/edgar/data/313616/000031361626000062/dhr-20251231.htm))
 
 ## Рассчитано скриптом
 
@@ -141,5 +147,9 @@
 [← Назад: Биореакторы: спирулина, хлорелла, микроводоросли](microalgae.ru.md) · [Все целевые вертикали](../VERTICALS.ru.md) · [Дальше: БАД и нутриентные ингредиенты →](dietary_supplements.ru.md)
 
 [↑ Наверх](#)
+
+**Последнее обновление:** 2026-12-30 · [EN](pharma.md) · [RU](pharma.ru.md)
+
+**Поддержать:** если эта работа для вас ценна — [asrp.tech/ru/patrons](https://asrp.tech/ru/patrons)
 
 <!-- nav-footer:end -->

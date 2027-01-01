@@ -1,12 +1,16 @@
 **[English](BEYOND_MARKET_SIZE.md) | Русский** <!-- nav:start -->
 
-[← Экосистема ASRP](../../README.ru.md) · [Указатель документации](../README.ru.md) · [Хаб анализа рынков](../MARKET_ANALYSIS.ru.md) · **За пределами размера рынка**
+[Экосистема ASRP](../../README.ru.md) → [Партнёрам и меценатам](../sections/PARTNERS_AND_PATRONS.ru.md) → [Хаб анализа рынков](../MARKET_ANALYSIS.ru.md) → **За пределами размера рынка**
 
 <div align="center">
 
 # Экосистема ASRP — анализ рынков: за пределами размера рынка
 
 </div>
+
+<picture><source media="(max-width: 600px)" srcset="../assets/sections/header-market-beyond-market-size-mobile.ru.svg"><img src="../assets/sections/header-market-beyond-market-size.ru.svg" width="100%" alt="Шесть направлений анализа охватывают спрос, каналы продаж, аудитории, капитал, правовые риски и горизонт до 2030 года."></picture>
+
+*Шесть направлений анализа охватывают спрос, каналы продаж, аудитории, капитал, правовые риски и горизонт до 2030 года.*
 
 На этой странице шесть частей, выходящих за размер рынка: спрос, правила платформ и каналы, аудитории, капитал, юридический риск и запланированные события до 2030 года. Страница для тех, кому нужны данные с источниками за списком этих частей на хабе.
 
@@ -28,7 +32,7 @@
 
 ### A. Спрос: что люди уже делают и за что платят
 
-<picture><source media="(max-width: 600px)" srcset="../assets/market/market-adjacent-demand-mobile.ru.svg"><img src="../assets/market/market-adjacent-demand.ru.svg" alt="Доли взрослых, которые уже делают смежное"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/market/market-adjacent-demand-mobile.ru.svg"><img src="../assets/market/market-adjacent-demand.ru.svg" width="100%" alt="Доли взрослых, которые уже делают смежное"></picture>
 
 <details><summary>Описание рисунка</summary>
 
@@ -60,7 +64,7 @@
 
 ### B. Как достичь покупателей: правила платформ, маркетплейсы, краудфандинг и стоимость привлечения
 
-<picture><source media="(max-width: 600px)" srcset="../assets/market/market-platform-rules-mobile.ru.svg"><img src="../assets/market/market-platform-rules.ru.svg" alt="Правила площадок по категориям товаров"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/market/market-platform-rules-mobile.ru.svg"><img src="../assets/market/market-platform-rules.ru.svg" width="100%" alt="Правила площадок по категориям товаров"></picture>
 
 <details><summary>Описание рисунка</summary>
 
@@ -116,7 +120,7 @@
 
 ### D. Капитал: гранты, венчурные деньги, цены сделок и юнит-экономика
 
-<picture><source media="(max-width: 600px)" srcset="../assets/market/market-funding-routes-mobile.ru.svg"><img src="../assets/market/market-funding-routes.ru.svg" alt="Маршруты финансирования по юрисдикциям"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/market/market-funding-routes-mobile.ru.svg"><img src="../assets/market/market-funding-routes.ru.svg" width="100%" alt="Маршруты финансирования по юрисдикциям"></picture>
 
 <details><summary>Описание рисунка</summary>
 
@@ -124,7 +128,7 @@
 
 </details>
 
-<picture><source media="(max-width: 600px)" srcset="../assets/market/market-deals-mobile.ru.svg"><img src="../assets/market/market-deals.ru.svg" alt="Цены сделок в реестрах"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/market/market-deals-mobile.ru.svg"><img src="../assets/market/market-deals.ru.svg" width="100%" alt="Цены сделок в реестрах"></picture>
 
 <details><summary>Описание рисунка</summary>
 
@@ -132,7 +136,7 @@
 
 </details>
 
-<picture><source media="(max-width: 600px)" srcset="../assets/market/market-time-series-mobile.ru.svg"><img src="../assets/market/market-time-series.ru.svg" alt="Ряды из первичных источников"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/market/market-time-series-mobile.ru.svg"><img src="../assets/market/market-time-series.ru.svg" width="100%" alt="Ряды из первичных источников"></picture>
 
 <details><summary>Описание рисунка</summary>
 
@@ -188,7 +192,7 @@
 
 ### F. Горизонт 2027–2030: запланированные события и обозначенные прогнозы
 
-<picture><source media="(max-width: 600px)" srcset="../assets/market/market-horizon-mobile.ru.svg"><img src="../assets/market/market-horizon.ru.svg" alt="Датированные правила и сроки программ"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/market/market-horizon-mobile.ru.svg"><img src="../assets/market/market-horizon.ru.svg" width="100%" alt="Датированные правила и сроки программ"></picture>
 
 <details><summary>Описание рисунка</summary>
 
@@ -223,5 +227,9 @@
 **Связанные страницы:** [Хаб анализа рынков](../MARKET_ANALYSIS.ru.md) · [Карта папки](README.ru.md) · [Шестнадцать выводов](FINDINGS.ru.md) · [За пределами размера рынка](BEYOND_MARKET_SIZE.ru.md) · [Методология](MARKET_METHODOLOGY.ru.md) · [Дебаты по направлениям](DIRECTION_DEBATES.ru.md) · [Сегменты продуктов](PRODUCT_SEGMENTS.ru.md) · [Оценка стоимости и реестры](VALUATION_RECONCILIATION.ru.md) · [Реестры данных](data/README.ru.md)
 
 [↑ Наверх](#)
+
+**Последнее обновление:** 2026-12-30 · [EN](BEYOND_MARKET_SIZE.md) · [RU](BEYOND_MARKET_SIZE.ru.md)
+
+**Поддержать:** если эта работа для вас ценна — [asrp.tech/ru/patrons](https://asrp.tech/ru/patrons)
 
 <!-- nav-footer:end -->

@@ -1,12 +1,16 @@
 **English | [Русский](CLAIM_CHECKS_AND_SCENARIOS.ru.md)** <!-- nav:start -->
 
-[← ASRP Ecosystem](../../README.md) · [Documentation index](../README.md) · [Market analysis hub](../MARKET_ANALYSIS.md) · **Claim checks and scenarios**
+[ASRP ecosystem](../../README.md) → [For partners and patrons](../sections/PARTNERS_AND_PATRONS.md) → [Market analysis hub](../MARKET_ANALYSIS.md) → **Claim checks and scenarios**
 
 <div align="center">
 
 # ASRP Ecosystem — Market Analysis: Claim Checks and Scenarios
 
 </div>
+
+<picture><source media="(max-width: 600px)" srcset="../assets/sections/header-market-claim-checks-and-scenarios-mobile.en.svg"><img src="../assets/sections/header-market-claim-checks-and-scenarios.en.svg" width="100%" alt="Each layer represents ten articles in scenario S01. The figures of 10, 50 and 200 paid articles per year illustrate revenue scenarios rather than actual publication counts."></picture>
+
+*Each layer represents ten articles in scenario S01. The figures of 10, 50 and 200 paid articles per year illustrate revenue scenarios rather than actual publication counts.*
 
 This page sets statements made in the repository against sourced figures and lists scenarios built on stated assumptions. Scenarios illustrate scale; they are not forecasts. It is for readers who want to see where the repository's figures meet the registers.
 
@@ -55,7 +59,7 @@ These are the project's statements, not market data. Each gets an id `C…` so t
 
 </details>
 
-<picture><source media="(max-width: 600px)" srcset="../assets/market/market-claim-check-results-mobile.en.svg"><img src="../assets/market/market-claim-check-results.en.svg" alt="The 19 repository claims by the status the repository gives them and by check result"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/market/market-claim-check-results-mobile.en.svg"><img src="../assets/market/market-claim-check-results.en.svg" width="100%" alt="The 19 repository claims by the status the repository gives them and by check result"></picture>
 
 <details><summary>Figure description</summary>
 
@@ -67,7 +71,7 @@ Repository claims by status in the repository and by check result. judgement: no
 
 ## Claim checks
 
-Each entry sets a repository claim against a sourced figure. Discrepancies are shown; the existing documents are not rewritten.
+Each entry sets a repository claim against a sourced figure. Discrepancies are shown; the existing documents are not rewritten. The entries describe the repository pages as of the date of the analysis, 8 December 2026; some pages have been corrected since. For example, the art-market figure of entry D44 on the products page has been replaced by the Art Basel and UBS estimate, USD 59.6 billion for 2025.
 
 *Each entry: row id · market · result; then what is measured; then the formula; then the input values; then the note.*
 
@@ -350,5 +354,9 @@ Every entry uses at least one assumption (`A…`) or repository model input (`C�
 **Related:** [Market analysis hub](../MARKET_ANALYSIS.md) · [Folder map](README.md) · [Sixteen findings](FINDINGS.md) · [Beyond market size](BEYOND_MARKET_SIZE.md) · [Methodology](MARKET_METHODOLOGY.md) · [Direction debates](DIRECTION_DEBATES.md) · [Product segments](PRODUCT_SEGMENTS.md) · [Valuation reconciliation](VALUATION_RECONCILIATION.md) · [Data registers](data/README.md)
 
 [↑ Back to top](#)
+
+**Last updated:** 2026-12-30 · [EN](CLAIM_CHECKS_AND_SCENARIOS.md) · [RU](CLAIM_CHECKS_AND_SCENARIOS.ru.md)
+
+**Support:** if this work is valuable to you — [asrp.tech/en/patrons](https://asrp.tech/en/patrons)
 
 <!-- nav-footer:end -->

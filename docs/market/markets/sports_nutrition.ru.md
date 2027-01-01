@@ -1,6 +1,6 @@
 **[English](sports_nutrition.md) | Русский** <!-- nav:start -->
 
-[← Экосистема ASRP](../../../README.ru.md) · [Указатель документации](../../README.ru.md) · [Хаб анализа рынков](../../MARKET_ANALYSIS.ru.md) · [Целевые вертикали](../VERTICALS.ru.md) · **Спортивное питание**
+[Экосистема ASRP](../../../README.ru.md) → [Партнёрам и меценатам](../../sections/PARTNERS_AND_PATRONS.ru.md) → [Хаб анализа рынков](../../MARKET_ANALYSIS.ru.md) → [Целевые вертикали](../VERTICALS.ru.md) → **Спортивное питание**
 
 <div align="center">
 
@@ -8,7 +8,13 @@
 
 </div>
 
-На этой странице собрано то, что реестры содержат по этому рынку: цифры из источников со статусом, ключевые игроки, противоположные точки зрения, зафиксированные пробелы в данных и, где они написаны, выводы для ASRP, помеченные как суждение, а не данные. Страница для тех, кому нужны данные по одному рынку в одном месте; у каждой цифры есть идентификатор строки реестра.
+Прежде чем проверять [гипотезу ASRP об усвоении белка и восстановлении после тренировок](../../TARGET_MARKETS.ru.md#спортивное-питание--протеин-и-восстановление), полезно понять, что уже известно об эффекте обычных белковых добавок.
+
+<picture><source media="(max-width: 600px)" srcset="../../assets/sections/header-market-markets-sports-nutrition-mobile.ru.svg"><img src="../../assets/sections/header-market-markets-sports-nutrition.ru.svg" width="100%" alt="Метаанализ объединил 49 испытаний приёма белка на фоне силовых тренировок. Число относится к исследованиям, а не к участникам."></picture>
+
+*Метаанализ объединил 49 испытаний приёма белка на фоне силовых тренировок. Число относится к исследованиям, а не к участникам.*
+
+По коду рядом с числом можно найти запись в реестре данных. Замечания к материалам ASRP и рекомендации относятся к версии репозитория от 8 декабря 2026 года. С тех пор часть страниц обновилась.
 
 > Сгенерировано скриптом [`tools/build_market_pages.py`](../../../tools/build_market_pages.py) из [`data/`](../data/). Вручную не редактировать. Дата обращения записана в каждой строке (2026-12-07 и 2026-12-08).
 
@@ -161,29 +167,29 @@
 
 ## Ключевые игроки
 
-*В каждой записи: игрок · страна · роль · [статус](../MARKET_METHODOLOGY.ru.md#3-словарь-статусов); ниже — один факт с источником.*
+*В обзоре представлены и организации за пределами [перечня целей ASRP](../../TARGET_MARKETS.ru.md). [Статус](../MARKET_METHODOLOGY.ru.md#3-словарь-статусов) относится к отдельной записи. Роль указана на дату источника.*
 
 *По статусам: VERIFIED 7 · SECONDARY 4 · UNKNOWN 4. Остальные записи свёрнуты ниже: нажмите, чтобы открыть.*
 
-- **Glanbia Performance Nutrition** · IE · цель аутрича · **VERIFIED**<br>Сегмент Performance Nutrition у Glanbia продолжает работать и отчитывается о выручке за FY2025 и марже, сниженной рекордной стоимостью сыворотки; продала непрофильные бренды SlimFast и Body & Fit. ([источник: investegate.co.uk](https://www.investegate.co.uk/announcement/rns/glanbia-cdi---glb/glanbia-full-year-2025-results/9445349))
-- **Abbott Laboratories (Nutrition)** · US · цель аутрича · **SECONDARY**<br>Abbott Nutrition - крупный бизнес медицинского и потребительского питания, преимущественно детского и взрослого, сокращающийся в Q4 2025; не является специалистом по спортивному питанию. ([источник: mediaroom.com](https://abbott.mediaroom.com/2026-01-22-Abbott-Reports-Fourth-Quarter-and-Full-Year-2025-Results-Issues-2026-Financial-Outlook))
-- **dsm-firmenich (Health, Nutrition & Care)** · NL/CH · цель аутрича · **VERIFIED**<br>dsm-firmenich остаётся поставщиком ингредиентов; HNC включает БАД и питание для раннего возраста; Animal Nutrition & Health отчуждается (по сводке поиска). ([источник: dsm-firmenich.com](https://annualreport.dsm-firmenich.com/2025/financial-statements/consolidated-financial-statements/notes/net-sales-and-costs.html))
-- **BellRing Brands (Premier Protein, Dymatize)** · US · действующий игрок · **VERIFIED**<br>Листингованная компания по протеиновым коктейлям и порошкам, чистые продажи за FY2025 выросли на 16.1%. ([источник: bellring.com](https://bellring.com/news/bellring-brands-reports-results-fourth-quarter-and-fiscal-year-5))
-- **The Simply Good Foods Company** · US · действующий игрок · **SECONDARY**<br>Владелец Quest и OWYN; бренд Atkins обесценен. ([источник: sec.gov](https://www.sec.gov/Archives/edgar/data/1702744/000170274425000043/a991_pressreleasexq4x2025.htm))
+- **Glanbia Performance Nutrition** · IE · цель аутрича · **VERIFIED** · R4-P01<br>Сегмент Performance Nutrition у Glanbia продолжает работать и отчитывается о выручке за FY2025 и марже, сниженной рекордной стоимостью сыворотки; продала непрофильные бренды SlimFast и Body & Fit. ([источник: investegate.co.uk](https://www.investegate.co.uk/announcement/rns/glanbia-cdi---glb/glanbia-full-year-2025-results/9445349))
+- **Abbott Laboratories (Nutrition)** · US · цель аутрича · **SECONDARY** · R4-P02<br>Abbott Nutrition - крупный бизнес медицинского и потребительского питания, преимущественно детского и взрослого, сокращающийся в Q4 2025; не является специалистом по спортивному питанию. ([источник: mediaroom.com](https://abbott.mediaroom.com/2026-01-22-Abbott-Reports-Fourth-Quarter-and-Full-Year-2025-Results-Issues-2026-Financial-Outlook))
+- **dsm-firmenich (Health, Nutrition & Care)** · NL/CH · цель аутрича · **VERIFIED** · R4-P03<br>dsm-firmenich остаётся поставщиком ингредиентов; HNC включает БАД и питание для раннего возраста; Animal Nutrition & Health отчуждается (по сводке поиска). ([источник: dsm-firmenich.com](https://annualreport.dsm-firmenich.com/2025/financial-statements/consolidated-financial-statements/notes/net-sales-and-costs.html))
+- **BellRing Brands (Premier Protein, Dymatize)** · US · действующий игрок · **VERIFIED** · R4-P04<br>Листингованная компания по протеиновым коктейлям и порошкам, чистые продажи за FY2025 выросли на 16.1%. ([источник: bellring.com](https://bellring.com/news/bellring-brands-reports-results-fourth-quarter-and-fiscal-year-5))
+- **The Simply Good Foods Company** · US · действующий игрок · **SECONDARY** · R4-P05<br>Владелец Quest и OWYN; бренд Atkins обесценен. ([источник: sec.gov](https://www.sec.gov/Archives/edgar/data/1702744/000170274425000043/a991_pressreleasexq4x2025.htm))
+  - US · действующий игрок (назван в TARGET_MARKETS) · **VERIFIED** · R20-P08<br>Публичная компания, выпускающая питательные снеки; в 2024 г. купила OWYN. Последняя строка выручки в данных R20: R20-096. ([источник: sec.gov](https://data.sec.gov/api/xbrl/companyfacts/CIK0001702744.json))
 
 <details>
-<summary><b>Ещё 10 игроков</b> — игрок, страна, роль, факт</summary>
+<summary><b>Ещё 8 игроков</b> — игрок, страна, роль, факт</summary>
 
-- **Herbalife** · US · действующий игрок · **SECONDARY**<br>Компания прямых продаж в сфере питания; также приобретатель фирмы персонализированных добавок Bioniq (March 2026). ([источник: businesswire.com](https://businesswire.com/news/home/20260218518159/en/Herbalife-Delivers-Fourth-Quarter-and-Full-Year-Net-Sales-Growth-Net-Sales-and-Adjusted-EBITDA1-Exceed-Guidance))
-- **Informed Sport (LGC)** · GB · платформа · **VERIFIED**<br>Схема сертификации антидопингового тестирования партий, широко используемая для спортивных добавок. ([источник: wetestyoutrust.com](https://sport.wetestyoutrust.com/what-informed-sport))
-- **Nestlé Health Science (Orgain, Vital Proteins)** · CH · действующий игрок · **UNKNOWN**<br>Не изучалось по первичному источнику в этой сессии.
-- **THG Nutrition (Myprotein)** · GB · действующий игрок · **UNKNOWN**<br>Не изучалось по первичному источнику в этой сессии.
-- **Science in Sport plc** · GB · действующий игрок · **UNKNOWN**<br>Не изучалось по первичному источнику в этой сессии.
-- **Celsius Holdings** · US · действующий игрок · **UNKNOWN**<br>Не изучалось по первичному источнику в этой сессии.
-- **Glanbia** · IE · действующий игрок · **VERIFIED**<br>Маржа Performance Nutrition 13.0% в FY2025 при рекордных затратах на сырьё из сыворотки. ([источник: glanbia.com](https://www.glanbia.com/media/press-releases/full-year-2025-results))
-- **BellRing Brands** · US · действующий игрок (назван в TARGET_MARKETS) · **VERIFIED**<br>Публичная компания, выпускающая протеиновые коктейли; годовая отчётность в SEC XBRL. Последняя строка выручки в данных R20: R20-078. ([источник: sec.gov](https://data.sec.gov/api/xbrl/companyfacts/CIK0001772016.json))
-- **The Simply Good Foods Company** · US · действующий игрок (назван в TARGET_MARKETS) · **VERIFIED**<br>Публичная компания, выпускающая питательные снеки; в 2024 г. купила OWYN. Последняя строка выручки в данных R20: R20-096. ([источник: sec.gov](https://data.sec.gov/api/xbrl/companyfacts/CIK0001702744.json))
-- **Science in Sport plc** · GB · претендент (назван в TARGET_MARKETS) · **SECONDARY**<br>Заголовки RNS показывают, что scheme of arrangement вступила в силу 16 июня 2025 г., торги на AIM приостановлены, а листинг отменён 17 июня 2025 г. — т. е. компания стала частной/приобретена; покупатель не установлен (не читался). ([источник: investegate.co.uk](https://www.investegate.co.uk/company/SIS))
+- **Herbalife** · US · действующий игрок · **SECONDARY** · R4-P06<br>Компания прямых продаж в сфере питания; также приобретатель фирмы персонализированных добавок Bioniq (март 2026). ([источник: businesswire.com](https://businesswire.com/news/home/20260218518159/en/Herbalife-Delivers-Fourth-Quarter-and-Full-Year-Net-Sales-Growth-Net-Sales-and-Adjusted-EBITDA1-Exceed-Guidance))
+- **Informed Sport (LGC)** · GB · платформа · **VERIFIED** · R4-P07<br>Схема сертификации антидопингового тестирования партий, широко используемая для спортивных добавок. ([источник: wetestyoutrust.com](https://sport.wetestyoutrust.com/what-informed-sport))
+- **Nestlé Health Science (Orgain, Vital Proteins)** · CH · Роль в период наблюдения — участник рынка · **UNKNOWN** · R4-P08<br>Не изучалось по первичному источнику в этой сессии.
+- **THG Nutrition (Myprotein)** · GB · действующий игрок · **UNKNOWN** · R4-P09<br>Не изучалось по первичному источнику в этой сессии.
+- **Science in Sport plc** · GB · Роль в период наблюдения — участник рынка · **UNKNOWN** · R4-P10<br>Не изучалось по первичному источнику в этой сессии.
+  - GB · претендент (назван в TARGET_MARKETS) · **SECONDARY** · R34-P01<br>Заголовки RNS показывают, что scheme of arrangement вступила в силу 16 июня 2025 г., торги на AIM приостановлены, а листинг отменён 17 июня 2025 г. — т. е. компания стала частной/приобретена; покупатель не установлен (не читался). ([источник: investegate.co.uk](https://www.investegate.co.uk/company/SIS))
+- **Celsius Holdings** · US · действующий игрок · **UNKNOWN** · R4-P11<br>Не изучалось по первичному источнику в этой сессии.
+- **Glanbia** · IE · действующий игрок · **VERIFIED** · R19-P16<br>Маржа Performance Nutrition 13.0% в FY2025 при рекордных затратах на сырьё из сыворотки. ([источник: glanbia.com](https://www.glanbia.com/media/press-releases/full-year-2025-results))
+- **BellRing Brands** · US · действующий игрок (назван в TARGET_MARKETS) · **VERIFIED** · R20-P07<br>Публичная компания, выпускающая протеиновые коктейли; годовая отчётность в SEC XBRL. Последняя строка выручки в данных R20: R20-078. ([источник: sec.gov](https://data.sec.gov/api/xbrl/companyfacts/CIK0001772016.json))
 
 </details>
 
@@ -245,5 +251,9 @@
 [← Назад: Заживление ран (военное и гражданское)](wound_care.ru.md) · [Все целевые вертикали](../VERTICALS.ru.md) · [Дальше: Персонализированное питание →](personalized_nutrition.ru.md)
 
 [↑ Наверх](#)
+
+**Последнее обновление:** 2026-12-30 · [EN](sports_nutrition.md) · [RU](sports_nutrition.ru.md)
+
+**Поддержать:** если эта работа для вас ценна — [asrp.tech/ru/patrons](https://asrp.tech/ru/patrons)
 
 <!-- nav-footer:end -->

@@ -1,6 +1,6 @@
 **[English](art_market.md) | Русский** <!-- nav:start -->
 
-[← Экосистема ASRP](../../../README.ru.md) · [Указатель документации](../../README.ru.md) · [Хаб анализа рынков](../../MARKET_ANALYSIS.ru.md) · [Направления экосистемы](../ECOSYSTEM_DIRECTIONS.ru.md) · **Арт-рынок**
+[Экосистема ASRP](../../../README.ru.md) → [Партнёрам и меценатам](../../sections/PARTNERS_AND_PATRONS.ru.md) → [Хаб анализа рынков](../../MARKET_ANALYSIS.ru.md) → [Направления экосистемы](../ECOSYSTEM_DIRECTIONS.ru.md) → **Арт-рынок**
 
 <div align="center">
 
@@ -8,7 +8,13 @@
 
 </div>
 
-На этой странице собрано то, что реестры содержат по этому рынку: цифры из источников со статусом, ключевые игроки, противоположные точки зрения, зафиксированные пробелы в данных и, где они написаны, выводы для ASRP, помеченные как суждение, а не данные. Страница для тех, кому нужны данные по одному рынку в одном месте; у каждой цифры есть идентификатор строки реестра.
+Для оценки возможностей онлайн-площадки [ASRP.art](../../PRODUCT_ART.ru.md) важно понять, какая часть сделок у дилеров и аукционных домов проходит через интернет.
+
+<picture><source media="(max-width: 600px)" srcset="../../assets/sections/header-market-markets-art-market-mobile.ru.svg"><img src="../../assets/sections/header-market-markets-art-market.ru.svg" width="100%" alt="Слева направо показаны продажи дилеров, публичные торги и частные сделки аукционных домов. Онлайн-продажи входят в эти три канала. Показатели за 2025 год округлены."></picture>
+
+*Слева направо показаны продажи дилеров, публичные торги и частные сделки аукционных домов. Онлайн-продажи входят в эти три канала. Показатели за 2025 год округлены.*
+
+По коду рядом с числом можно найти запись в реестре данных. Замечания к материалам ASRP и рекомендации относятся к версии репозитория от 8 декабря 2026 года. С тех пор часть страниц обновилась. В [нынешней версии](../../PATHS_TO_MONEY_PRODUCTS.ru.md) уже приведена оценка Art Basel и UBS за 2025 год — 59,6 млрд долларов.
 
 > Сгенерировано скриптом [`tools/build_market_pages.py`](../../../tools/build_market_pages.py) из [`data/`](../data/). Вручную не редактировать. Дата обращения записана в каждой строке (2026-12-07 и 2026-12-08).
 
@@ -103,16 +109,16 @@ Art Basel и UBS через Arts Economics оценивают мировые п�
 
 ## Ключевые игроки
 
-*В каждой записи: игрок · страна · роль · [статус](../MARKET_METHODOLOGY.ru.md#3-словарь-статусов); ниже — один факт с источником.*
+*В обзоре представлены и организации за пределами [перечня целей ASRP](../../TARGET_MARKETS.ru.md). [Статус](../MARKET_METHODOLOGY.ru.md#3-словарь-статусов) относится к отдельной записи. Роль указана на дату источника.*
 
-- **Art Basel / UBS (Arts Economics)** · CH · источник финансирования · **VERIFIED**<br>Публикуют ежегодный Art Market Report; 10-й выпуск (2026) подготовила Dr. Clare McAndrew. ([источник: artbasel.com](https://theartmarket.artbasel.com/download/The-Art-Basel-and-UBS-Art-Market-Report-2026-by-Arts-Economics.pdf))
-- **Christie's** · UK/US · действующий игрок · **VERIFIED**<br>Сообщила об общих продажах за 2025 г. $6.2 billion (Arts Economics). ([источник: artbasel.com](https://theartmarket.artbasel.com/download/The-Art-Basel-and-UBS-Art-Market-Report-2026-by-Arts-Economics.pdf))
-- **Sotheby's** · US/UK · действующий игрок · **VERIFIED**<br>Сообщил о продажах за 2025 г. $7.1 billion по всем категориям (Arts Economics). ([источник: artbasel.com](https://theartmarket.artbasel.com/download/The-Art-Basel-and-UBS-Art-Market-Report-2026-by-Arts-Economics.pdf))
-- **Artprice, Artnet, Artsy, Art Loss Register, Verisart, Artory** · - · действующий игрок · **UNKNOWN**<br>Не подтверждено: artprice.com вернул страницу проверки на бота; источники для остальных не открывались.
-- **Hiscox** · UK/Bermuda · источник финансирования (назван в TARGET_MARKETS) · **VERIFIED**<br>Страховщик, публикующий Online Art Trade Report; последний найденный выпуск - 2023 г. (данные 2022 г.). ([источник: hiscoxgroup.com](https://www.hiscoxgroup.com/node/48856))
-- **Artnet AG** · DE · претендент (назван в TARGET_MARKETS) · **VERIFIED**<br>Публичная компания: онлайн-данные об искусстве, медиа и маркетплейс. См. R20-1383. ([источник: artnet.com](https://www.artnet.com/investor-relations/annual-reports/250805_artnet_AnnualReport2024_EN.pdf))
-- **Art Basel & UBS / Arts Economics** · CH · источник финансирования · **VERIFIED**<br>Публикует ежегодный отчёт о рынке искусства. ([источник: artbasel.com](https://www.artbasel.com/news/the-art-basel-and-ubs-global-art-market-report-2026))
-- **Auction Technology Group plc** · GB · претендент (назван в TARGET_MARKETS) · **VERIFIED**<br>Онлайн-маркетплейсы аукционов искусства и антиквариата; убыток до налогообложения за FY2025 после обесценения гудвилла; результат loss_making. См. R27-096. ([источник: fca.org.uk](https://data.fca.org.uk/artefacts/NSM/DirectUpload/NI-000135492/reports/213800U8Q9K2XI3WRE39-2025-09-30-T01.html))
+- **Art Basel / UBS (Arts Economics)** · CH · источник финансирования · **VERIFIED** · R8-P17<br>Публикуют ежегодный Art Market Report; 10-й выпуск (2026) подготовила Dr. Clare McAndrew. ([источник: artbasel.com](https://theartmarket.artbasel.com/download/The-Art-Basel-and-UBS-Art-Market-Report-2026-by-Arts-Economics.pdf))
+- **Christie's** · UK/US · действующий игрок · **VERIFIED** · R8-P18<br>Сообщила об общих продажах за 2025 г. $6.2 млрд (Arts Economics). ([источник: artbasel.com](https://theartmarket.artbasel.com/download/The-Art-Basel-and-UBS-Art-Market-Report-2026-by-Arts-Economics.pdf))
+- **Sotheby's** · US/UK · действующий игрок · **VERIFIED** · R8-P19<br>Сообщил о продажах за 2025 г. $7.1 млрд по всем категориям (Arts Economics). ([источник: artbasel.com](https://theartmarket.artbasel.com/download/The-Art-Basel-and-UBS-Art-Market-Report-2026-by-Arts-Economics.pdf))
+- **Artprice, Artnet, Artsy, Art Loss Register, Verisart, Artory** · - · действующий игрок · **UNKNOWN** · R8-P20<br>Не подтверждено: artprice.com вернул страницу проверки на бота; источники для остальных не открывались.
+- **Hiscox** · UK/Bermuda · источник финансирования (назван в TARGET_MARKETS) · **VERIFIED** · R15-P05<br>Страховщик, публикующий Online Art Trade Report; последний найденный выпуск - 2023 г. (данные 2022 г.). ([источник: hiscoxgroup.com](https://www.hiscoxgroup.com/node/48856))
+- **Artnet AG** · DE · претендент (назван в TARGET_MARKETS) · **VERIFIED** · R20-P37<br>Публичная компания: онлайн-данные об искусстве, медиа и маркетплейс. См. R20-1383. ([источник: artnet.com](https://www.artnet.com/investor-relations/annual-reports/250805_artnet_AnnualReport2024_EN.pdf))
+- **Art Basel & UBS / Arts Economics** · CH · источник финансирования · **VERIFIED** · R18-P16<br>Публикует ежегодный отчёт о рынке искусства. ([источник: artbasel.com](https://www.artbasel.com/news/the-art-basel-and-ubs-global-art-market-report-2026))
+- **Auction Technology Group plc** · GB · претендент (назван в TARGET_MARKETS) · **VERIFIED** · R27-P07<br>Онлайн-маркетплейсы аукционов искусства и антиквариата; убыток до налогообложения за FY2025 после обесценения гудвилла; результат loss_making. См. R27-096. ([источник: fca.org.uk](https://data.fca.org.uk/artefacts/NSM/DirectUpload/NI-000135492/reports/213800U8Q9K2XI3WRE39-2025-09-30-T01.html))
 
 ## Рассчитано скриптом
 
@@ -157,5 +163,9 @@ Art Basel и UBS через Arts Economics оценивают мировые п�
 [← Назад: Искусственный интеллект](ai.ru.md) · [Все направления экосистемы](../ECOSYSTEM_DIRECTIONS.ru.md) · [Дальше: Экономика сна и осознанные сновидения →](sleep_dream_economy.ru.md)
 
 [↑ Наверх](#)
+
+**Последнее обновление:** 2026-12-30 · [EN](art_market.md) · [RU](art_market.ru.md)
+
+**Поддержать:** если эта работа для вас ценна — [asrp.tech/ru/patrons](https://asrp.tech/ru/patrons)
 
 <!-- nav-footer:end -->

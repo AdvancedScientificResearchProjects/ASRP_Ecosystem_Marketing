@@ -1,20 +1,31 @@
-**Русский | [English](RECOMMENDATIONS.md)**
+**[English](RECOMMENDATIONS.md) | Русский**
 
-[← Экосистема ASRP](README.ru.md)
-
-<div align="center">
+[Экосистема ASRP](../README.ru.md) → [Память и хабы](sections/REPOSITORIES.ru.md) → **Рейд агентов — рекомендации по репозиториям**
 
 # Рейд агентов — рекомендации по репозиториям
 
-</div>
+<!-- section-nav:start -->
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
 
-**Что это за страница.** Результат рейда иерархии агентов по всем репозиториям экосистемы (17
-локальных клонов измерены 2026-12-01, см. [Оценка → Карта репо](VALUATION.ru.md#измеренная-оценка-по-репозиториям)):
-аналитические корпуса прошли каждый репозиторий и подготовили рекомендации — что чинить, что
-строить и как каждая правка влияет на оценку. Приоритеты: 🔴 высокий (блокирует стоимость),
-🟡 средний (повышает стоимость), 🟢 низкий (гигиена).
+<picture><source media="(max-width: 600px)" srcset="assets/sections/header-recommendations-mobile.ru.svg"><img src="assets/sections/header-recommendations.ru.svg" width="100%" alt="Столбцы показывают, как распределены 14 рекомендаций. У шести высокий приоритет, у пяти средний и у трёх низкий."></picture>
+
+*Столбцы показывают, как распределены 14 рекомендаций. У шести высокий приоритет, у пяти средний и у трёх низкий.*
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/facts-recommendations-mobile.ru.svg"><img src="assets/sections/facts-recommendations.ru.svg" width="100%" alt="Главное. 17 архивов: проверены 1 декабря; 14 советов: что исправить и зачем; 3 степени: от срочного к мелочам"></picture>
+
+**На этой странице:** [Ключевые находки](#ключевые-находки) · [Статус реализации генератора денег](#статус-реализации-генератора-денег) · [Чего рейд НЕ нашёл](#чего-рейд-не-нашёл) · [Метод](#метод) · [Куда дальше](#куда-дальше)
+
+<!-- section-nav:end -->
+
+ИИ-агенты ASRP проверили все репозитории экосистемы. Для [оценки по репозиториям](VALUATION.ru.md#измеренная-оценка-по-репозиториям) они изучили 17 локальных клонов по состоянию на 2026-12-01. Ниже перечислены предложенные исправления и доработки, а также их возможное влияние на оценку стоимости.
+
+🔴 Высокий приоритет означает, что проблема мешает реализовать стоимость проекта. 🟡 Средний приоритет получили улучшения, способные повысить оценку. 🟢 Низкий приоритет означает обычное обслуживание репозитория.
 
 ## Ключевые находки
+
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-recommendations-mobile.ru.svg"><img src="assets/sections/open-recommendations.ru.svg" width="100%" alt="Изучены 17 архивов. Три группы срочности включают 6, 5 и 3 рекомендации."></picture>
+
+*Изучены 17 архивов. Три группы срочности включают 6, 5 и 3 рекомендации.*
 
 **1.** **ASRP_Time_Machine** · Приоритет: 🔴 высокий
 
@@ -33,12 +44,14 @@
 - *Находка:* Флагманская система прогнозирования невидима для этой оценки — код приватный
 - *Рекомендация:* Опубликовать санитизированную публичную страницу документации (архитектура, метод, примеры выходов) — код может остаться приватным
 - *Влияние на оценку:* Публичная страница GFS превращает строку «не измеримо» в измеренный актив
+- *Обновление, 29 декабря 2026:* Частично решено: публичная страница [GFS](PRODUCT_GFS.ru.md) описывает продукт и его стадию; архитектуру, метод и примеры выходов ещё предстоит опубликовать
 
 **4.** **ASRP.shop / ASRP.market** · Приоритет: 🔴 высокий
 
 - *Находка:* Магазин запланирован, но без репозитория и страниц продуктов
 - *Рекомендация:* Создать репозиторий витрины: страницы продуктов DAAT Crystal ($3 500) и шоколада (€50), счётчик проданных единиц, поток заказа
 - *Влияние на оценку:* Магазин — канал продаж года 1 в модели (модельные сценарии $61–595 тыс., не выручка); без репо его не существует для инвесторов
+- *Обновление, 29 декабря 2026:* Частично решено: [Товары и краудфандинг](GOODS_AND_CROWDFUNDING.ru.md) описывает товары, цены и даты запуска, а [Колесо денег](MONEY_WHEEL.ru.md) показывает, как оплачивается продажа; витрина ещё в разработке
 
 **5.** **Репо гиперкомплексных чисел** · Приоритет: 🟡 средний
 
@@ -69,6 +82,7 @@
 - *Находка:* Планы кампаний есть, но Inspira-X не запущена
 - *Рекомендация:* Запустить кампанию: исследование сделано ($85 тыс. измерено), витрина — рекомендация #4
 - *Влияние на оценку:* Запуск превращает исследование в базовую строку модели (цель $50–250 тыс. — цель, а не доход)
+- *Обновление, 29 декабря 2026:* Даты запуска назначены: кристалл DAAT 12 января 2027, Inspira-X 13 апреля 2027; см. [Товары и краудфандинг](GOODS_AND_CROWDFUNDING.ru.md)
 
 **10.** **ASRP_The_Hypercomplexs_Numbers_and_Hyperbolic_Fields** · Приоритет: 🟢 низкий
 
@@ -102,7 +116,7 @@
 
 ## Статус реализации генератора денег
 
-Принятое направление теперь является графом доказательств, а не отклонённым плоским постером:
+Для «Генератора денег» команда выбрала интерактивную схему вместо статичного плаката. На ней можно проследить связи между проектами, финансовыми потоками и подтверждающими документами.
 
 - [Открыть официальное WebGL-приложение GitHub Pages](https://advancedscientificresearchprojects.github.io/ASRP_Ecosystem_Marketing/) · [исходные файлы](assets/interactive/money-engine/index.html)
 - [EN системная SVG-схема](assets/infographics/money-engine-v2.en.svg) · [SVG финансовых потоков](assets/infographics/money-engine-financial.ru.svg) · [PNG](assets/infographics/money-engine-financial.ru.png)
@@ -122,7 +136,36 @@
 
 ## Метод
 
-Рейд выполнен иерархией агентов ASRP: по-репозиторные аналитические корпуса прошли локальные клоны
-(размеры, git-история, структура, классы контента), оценочный корпус оценил влияние каждой находки,
-ревизионный корпус утвердил список. Измерения за каждым числом живут в
+Одна группа ИИ-агентов ASRP изучила объём, историю изменений в Git, структуру и типы материалов в локальной копии каждого репозитория. Вторая группа оценила влияние каждой находки на стоимость, третья проверила и утвердила список. Исходные измерения доступны в
 [docs/valuation/data/](valuation/data/manifest.json).
+
+<!-- page-nav:start -->
+<!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
+
+## Куда дальше
+
+Вы увидели, что советуют агенты. Дальше: задание основателя, по которому нарисована схема денег. **[Техзадание основателя →](MONEY_ENGINE_TZ.ru.md)**
+
+<a href="MONEY_ENGINE_TZ.ru.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/go-money-engine-tz-mobile.ru.svg"><img src="assets/sections/go-money-engine-tz.ru.svg" width="100%" alt="Техзадание основателя"></picture></a>
+
+**Ещё за этой дверью**
+
+<a href="WHERE_THINGS_ARE.ru.md"><img src="assets/sections/mini-where-things-are.ru.svg" width="148" alt="Все открытые репозитории"></a> <a href="../graph/README.ru.md"><img src="assets/sections/mini-graph-readme.ru.svg" width="148" alt="Интерактивный граф"></a> <a href="MEMORY_FACTS.ru.md"><img src="assets/sections/mini-memory-facts.ru.svg" width="148" alt="Цифры и их источники"></a> <a href="OLD_README_LINKS.ru.md"><img src="assets/sections/mini-old-readme-links.ru.svg" width="148" alt="Старые ссылки"></a> <img src="assets/sections/here-recommendations.ru.svg" width="148" alt="Проверка репозиториев (вы здесь)"> <a href="MONEY_ENGINE_TZ.ru.md"><img src="assets/sections/mini-money-engine-tz.ru.svg" width="148" alt="Техзадание основателя"></a> <a href="MAINTAINERS.ru.md"><img src="assets/sections/mini-maintainers.ru.svg" width="148" alt="Для сопровождающих"></a> <a href="KNOWLEDGE_LAYER.ru.md"><img src="assets/sections/mini-knowledge-layer.ru.svg" width="148" alt="Открытые знания для ИИ"></a>
+
+[Все открытые репозитории](WHERE_THINGS_ARE.ru.md) · [Интерактивный граф](../graph/README.ru.md) · [Цифры и их источники](MEMORY_FACTS.ru.md) · [Старые ссылки](OLD_README_LINKS.ru.md) · **Проверка репозиториев** · [Техзадание основателя](MONEY_ENGINE_TZ.ru.md) · [Для сопровождающих](MAINTAINERS.ru.md) · [Открытые знания для ИИ](KNOWLEDGE_LAYER.ru.md)
+
+**Вернуться к двери:** [Память и хабы](sections/REPOSITORIES.ru.md)
+
+<a href="sections/REPOSITORIES.ru.md"><picture><source media="(max-width: 600px)" srcset="assets/sections/gate-repos-mobile.ru.svg"><img src="assets/sections/gate-repos.ru.svg" width="100%" alt="Память и хабы"></picture></a>
+
+**Все десять дверей:** [Об ASRP](sections/COMPANY.ru.md) · [Исследования и патенты](sections/RESEARCH.ru.md) · [Медиа](sections/MEDIA_AND_JOURNAL.ru.md) · [Школа](sections/SCHOOL.ru.md) · [Экономика сознания](sections/GMS_AND_GFS.ru.md) · [Искусство, приборы, вещи](sections/ART_AND_GOODS.ru.md) · [Как мы зарабатываем](sections/HOW_ASRP_EARNS.ru.md) · [Партнёрам и меценатам](sections/PARTNERS_AND_PATRONS.ru.md) · [Технологии и ИИ](sections/TECHNOLOGY_AND_AI.ru.md) · [Память и хабы](sections/REPOSITORIES.ru.md)
+
+[Главная страница](../README.ru.md) · [Все страницы](README.ru.md)
+
+---
+
+**Последнее обновление:** 2026-12-30 · [↑ Наверх](#рейд-агентов--рекомендации-по-репозиториям) · [EN](RECOMMENDATIONS.md) · [RU](RECOMMENDATIONS.ru.md)
+
+**Поддержать:** если эта работа для вас ценна — [asrp.tech/ru/patrons](https://asrp.tech/ru/patrons)
+
+<!-- page-nav:end -->

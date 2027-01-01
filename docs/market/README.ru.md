@@ -1,12 +1,16 @@
 **[English](README.md) | Русский** <!-- nav:start -->
 
-[← Экосистема ASRP](../../README.ru.md) · [Указатель документации](../README.ru.md) · [Хаб анализа рынков](../MARKET_ANALYSIS.ru.md) · **Карта папки**
+[Экосистема ASRP](../../README.ru.md) → [Партнёрам и меценатам](../sections/PARTNERS_AND_PATRONS.ru.md) → [Хаб анализа рынков](../MARKET_ANALYSIS.ru.md) → **Карта папки**
 
 <div align="center">
 
 # Экосистема ASRP — анализ рынков: карта папки
 
 </div>
+
+<picture><source media="(max-width: 600px)" srcset="../assets/sections/header-market-readme-mobile.ru.svg"><img src="../assets/sections/header-market-readme.ru.svg" width="100%" alt="Два веера представляют 30 обзоров рынков. Слева 14 целевых отраслей, справа 16 направлений экосистемы ASRP."></picture>
+
+*Два веера представляют 30 обзоров рынков. Слева 14 целевых отраслей, справа 16 направлений экосистемы ASRP.*
 
 На этой странице перечислено, что лежит в папке анализа рынков и в каком порядке это открывать. Страница только указывает на другие страницы и их не пересказывает. Она для читателей, открывших папку на GitHub и ищущих маршрут.
 
@@ -97,5 +101,9 @@
 **Связанные страницы:** [Хаб анализа рынков](../MARKET_ANALYSIS.ru.md) · [Карта папки](README.ru.md) · [Шестнадцать выводов](FINDINGS.ru.md) · [За пределами размера рынка](BEYOND_MARKET_SIZE.ru.md) · [Методология](MARKET_METHODOLOGY.ru.md) · [Дебаты по направлениям](DIRECTION_DEBATES.ru.md) · [Сегменты продуктов](PRODUCT_SEGMENTS.ru.md) · [Оценка стоимости и реестры](VALUATION_RECONCILIATION.ru.md) · [Реестры данных](data/README.ru.md)
 
 [↑ Наверх](#)
+
+**Последнее обновление:** 2026-12-30 · [EN](README.md) · [RU](README.ru.md)
+
+**Поддержать:** если эта работа для вас ценна — [asrp.tech/ru/patrons](https://asrp.tech/ru/patrons)
 
 <!-- nav-footer:end -->

@@ -1,6 +1,6 @@
 **[English](microalgae.md) | Русский** <!-- nav:start -->
 
-[← Экосистема ASRP](../../../README.ru.md) · [Указатель документации](../../README.ru.md) · [Хаб анализа рынков](../../MARKET_ANALYSIS.ru.md) · [Целевые вертикали](../VERTICALS.ru.md) · **Биореакторы: спирулина, хлорелла, микроводоросли**
+[Экосистема ASRP](../../../README.ru.md) → [Партнёрам и меценатам](../../sections/PARTNERS_AND_PATRONS.ru.md) → [Хаб анализа рынков](../../MARKET_ANALYSIS.ru.md) → [Целевые вертикали](../VERTICALS.ru.md) → **Биореакторы: спирулина, хлорелла, микроводоросли**
 
 <div align="center">
 
@@ -8,7 +8,13 @@
 
 </div>
 
-На этой странице собрано то, что реестры содержат по этому рынку: цифры из источников со статусом, ключевые игроки, противоположные точки зрения, зафиксированные пробелы в данных и, где они написаны, выводы для ASRP, помеченные как суждение, а не данные. Страница для тех, кому нужны данные по одному рынку в одном месте; у каждой цифры есть идентификатор строки реестра.
+Для [исследований гиперболического поля](../../PRODUCT_FBHFS.ru.md) ASRP рассматривает возможных партнёров в узком сегменте отрасли — среди производителей спирулины и пигментов из микроводорослей.
+
+<picture><source media="(max-width: 600px)" srcset="../../assets/sections/header-market-markets-microalgae-mobile.ru.svg"><img src="../../assets/sections/header-market-markets-microalgae.ru.svg" width="100%" alt="По данным ФАО за 2020 год доля микроводорослей в мировой массе выращенных водорослей была меньше 0,2 %. Увеличенная спираль показывает форму, её площадь не соответствует доле."></picture>
+
+*По данным ФАО за 2020 год доля микроводорослей в мировой массе выращенных водорослей была меньше 0,2 %. Увеличенная спираль показывает форму, её площадь не соответствует доле.*
+
+По коду рядом с числом можно найти запись в реестре данных. Замечания к материалам ASRP и рекомендации относятся к версии репозитория от 8 декабря 2026 года. С тех пор часть страниц обновилась.
 
 > Сгенерировано скриптом [`tools/build_market_pages.py`](../../../tools/build_market_pages.py) из [`data/`](../data/). Вручную не редактировать. Дата обращения записана в каждой строке (2026-12-07 и 2026-12-08).
 
@@ -122,27 +128,21 @@ Earthrise принадлежит DIC с 2005 года, и DIC называет �
 
 ## Ключевые игроки
 
-*В каждой записи: игрок · страна · роль · [статус](../MARKET_METHODOLOGY.ru.md#3-словарь-статусов); ниже — один факт с источником.*
+*В обзоре представлены и организации за пределами [перечня целей ASRP](../../TARGET_MARKETS.ru.md). [Статус](../MARKET_METHODOLOGY.ru.md#3-словарь-статусов) относится к отдельной записи. Роль указана на дату источника.*
 
-*По статусам: VERIFIED 11. Остальные записи свёрнуты ниже: нажмите, чтобы открыть.*
+*По статусам: VERIFIED 11.*
 
-- **Cyanotech Corporation** · US · цель аутрича · **VERIFIED**<br>Работает на Гавайях; предложила обратное дробление акций 400-к-1 в рамках сделки по выводу с биржи по Schedule 13E-3 (Jan 2026) и подала Form 15 2026-02-13, поэтому более не подаёт в SEC формы 10-K/10-Q. ([источник: sec.gov](https://www.sec.gov/Archives/edgar/data/768408/000094787126000021/ss5794632_sc13e3.htm))
-- **Parry Nutraceuticals (Murugappa Group, India)** · IN · действующий игрок · **VERIFIED**<br>Названа Cyanotech прямым конкурентом по спирулине наряду с Earthrise и фермами в Китае. ([источник: sec.gov](https://www.sec.gov/Archives/edgar/data/768408/000143774925020904/cyan20250331_10k.htm))
-- **AlgaTechnologies (Algatech), Kibbutz Ketura, Israel** · IL · цель аутрича · **VERIFIED**<br>С May 2019 принадлежит Solabia Group (80% по данным Globes; оставшиеся 20% в тексте страницы не указаны) - запись в репозитории как независимой целевой компании устарела; Algatech продаёт бренд астаксантина AstaPure и ингредиенты из микроводорослей. ([источник: globes.co.il](https://en.globes.co.il/en/article-1001286782))
-- **DIC Corporation / Earthrise Nutritionals, LLC** · JP / US · цель аутрича · **VERIFIED**<br>Earthrise с 2005 г. является полностью дочерней компанией DIC; DIC заявляет, что DIC Group - крупнейший в мире производитель спирулины, а Earthrise управляет крупнейшей в мире фермой спирулины (заявление компании, независимого подтверждения не найдено). ([источник: earthrise.com](https://www.earthrise.com/history))
-- **Cyanotech Corporation** · US · действующий игрок (назван в TARGET_MARKETS) · **VERIFIED**<br>Завершила обратное/прямое дробление акций для вывода из публичного статуса 2026-02-09 и подала Form 15 2026-02-13; больше не подаёт в SEC годовые и квартальные отчёты. ([источник: sec.gov](https://www.sec.gov/Archives/edgar/data/768408/000094787126000143/ss5948989_sc13e3.htm))
-
-<details>
-<summary><b>Ещё 6 игроков</b> — игрок, страна, роль, факт</summary>
-
-- **Algatech (AlgaTechnologies Ltd) / Solabia Group** · IL / FR · действующий игрок (назван в TARGET_MARKETS) · **VERIFIED**<br>Приобретена Solabia Group, объявлено 2019-05-22; Kibbutz Ketura сохраняет миноритарную долю; финансовые условия не раскрыты. ([источник: biospace.com](https://www.biospace.com/solabia-group-announces-its-acquisition-of-algatech-a-global-leader-in-the-microalgae-industry))
-- **Earthrise Nutritionals (DIC Corporation)** · US / JP · действующий игрок (назван в TARGET_MARKETS) · **VERIFIED**<br>Дочерняя компания DIC в полной собственности; страница DIC сообщает, что выращивает спирулину на открытом воздухе в Калифорнии на 180,000 кв. метров и называет объект крупнейшим в мире. ([источник: earthrise.com](https://www.earthrise.com/article-5))
-- **Cyanotech Corporation** · US · цель аутрича · **VERIFIED**<br>Производитель спирулины / астаксантина; подаёт 10-K, последний финансовый год в данных SEC XBRL закончился 2025-03-31. Последняя строка выручки в данных R20: R20-001. ([источник: sec.gov](https://data.sec.gov/api/xbrl/companyfacts/CIK0000768408.json))
-- **REALM / NECTON-COMPANHIA PORTUGUESA DE CULTURAS MARINHAS SA** · PT · претендент · **VERIFIED**<br>Получатель гранта по схеме Horizon Europe HORIZON-IA (Reusing Effluents from Agriculture to unLock the potential of Microalgae) ([источник: europa.eu](https://cordis.europa.eu/project/id/101060991))
-- **CleanAlgae2Value / SOLMEGIA MONOPROSOPI I.K.E.** · GR · претендент · **VERIFIED**<br>Получатель гранта по схеме Horizon Europe HORIZON-JU-IA (CBE JU) (Demonstrating ... intensified micro-algae bioprocess for food-grade medium value) ([источник: europa.eu](https://cordis.europa.eu/project/id/101213354))
-- **Cyanotech Corporation** · US · цель аутрича · **VERIFIED**<br>Производитель спирулины и астаксантина; чистый убыток в FY2025 и FY2024; результат loss_making. См. R27-106. ([источник: sec.gov](https://www.sec.gov/Archives/edgar/data/768408/000143774925020904/cyan20250331_10k.htm))
-
-</details>
+- **Cyanotech Corporation** · US · цель аутрича · **VERIFIED** · R2-P01<br>Работает на Гавайях; предложила обратное дробление акций 400-к-1 в рамках сделки по выводу с биржи по Schedule 13E-3 (январь 2026) и подала Form 15 2026-02-13, поэтому более не подаёт в SEC формы 10-K/10-Q. ([источник: sec.gov](https://www.sec.gov/Archives/edgar/data/768408/000094787126000021/ss5794632_sc13e3.htm))
+  - US · действующий игрок (назван в TARGET_MARKETS) · **VERIFIED** · R13-P02<br>Завершила обратное/прямое дробление акций для вывода из публичного статуса 2026-02-09 и подала Form 15 2026-02-13; больше не подаёт в SEC годовые и квартальные отчёты. ([источник: sec.gov](https://www.sec.gov/Archives/edgar/data/768408/000094787126000143/ss5948989_sc13e3.htm))
+  - US · цель аутрича · **VERIFIED** · R20-P01<br>Производитель спирулины / астаксантина; подаёт 10-K, последний финансовый год в данных SEC XBRL закончился 2025-03-31. Последняя строка выручки в данных R20: R20-001. ([источник: sec.gov](https://data.sec.gov/api/xbrl/companyfacts/CIK0000768408.json))
+  - US · цель аутрича · **VERIFIED** · R27-P02<br>Производитель спирулины и астаксантина; чистый убыток в FY2025 и FY2024; результат loss_making. См. R27-106. ([источник: sec.gov](https://www.sec.gov/Archives/edgar/data/768408/000143774925020904/cyan20250331_10k.htm))
+- **Parry Nutraceuticals (Murugappa Group, India)** · IN · действующий игрок · **VERIFIED** · R2-P02<br>Названа Cyanotech прямым конкурентом по спирулине наряду с Earthrise и фермами в Китае. ([источник: sec.gov](https://www.sec.gov/Archives/edgar/data/768408/000143774925020904/cyan20250331_10k.htm))
+- **AlgaTechnologies (Algatech), Kibbutz Ketura, Israel** · IL · Роль в период наблюдения — цель аутрича · **VERIFIED** · R2-P03<br>С мая 2019 принадлежит Solabia Group (80% по данным Globes; оставшиеся 20% в тексте страницы не указаны) - запись в репозитории как независимой целевой компании устарела; Algatech продаёт бренд астаксантина AstaPure и ингредиенты из микроводорослей. ([источник: globes.co.il](https://en.globes.co.il/en/article-1001286782))
+- **DIC Corporation / Earthrise Nutritionals, LLC** · JP / US · Роль в период наблюдения — цель аутрича · **VERIFIED** · R2-P04<br>Earthrise с 2005 г. является полностью дочерней компанией DIC; DIC заявляет, что DIC Group - крупнейший в мире производитель спирулины, а Earthrise управляет крупнейшей в мире фермой спирулины (заявление компании, независимого подтверждения не найдено). ([источник: earthrise.com](https://www.earthrise.com/history))
+- **Algatech (AlgaTechnologies Ltd) / Solabia Group** · IL / FR · Роль в период наблюдения — участник рынка (назван в TARGET_MARKETS) · **VERIFIED** · R13-P03<br>Приобретена Solabia Group, объявлено 2019-05-22; Kibbutz Ketura сохраняет миноритарную долю; финансовые условия не раскрыты. ([источник: biospace.com](https://www.biospace.com/solabia-group-announces-its-acquisition-of-algatech-a-global-leader-in-the-microalgae-industry))
+- **Earthrise Nutritionals (DIC Corporation)** · US / JP · Роль в период наблюдения — участник рынка (назван в TARGET_MARKETS) · **VERIFIED** · R13-P04<br>Дочерняя компания DIC в полной собственности; страница DIC сообщает, что выращивает спирулину на открытом воздухе в Калифорнии на 180,000 кв. метров и называет объект крупнейшим в мире. ([источник: earthrise.com](https://www.earthrise.com/article-5))
+- **REALM / NECTON-COMPANHIA PORTUGUESA DE CULTURAS MARINHAS SA** · PT · претендент · **VERIFIED** · R22-P01<br>Получатель гранта по схеме Horizon Europe HORIZON-IA (Reusing Effluents from Agriculture to unLock the potential of Microalgae) ([источник: europa.eu](https://cordis.europa.eu/project/id/101060991))
+- **CleanAlgae2Value / SOLMEGIA MONOPROSOPI I.K.E.** · GR · претендент · **VERIFIED** · R22-P03<br>Получатель гранта по схеме Horizon Europe HORIZON-JU-IA (CBE JU) (Demonstrating ... intensified micro-algae bioprocess for food-grade medium value) ([источник: europa.eu](https://cordis.europa.eu/project/id/101213354))
 
 ## Рассчитано скриптом
 
@@ -199,5 +199,9 @@ Earthrise принадлежит DIC с 2005 года, и DIC называет �
 [← Назад: Грибы и микопротеин](mushrooms_mycoprotein.ru.md) · [Все целевые вертикали](../VERTICALS.ru.md) · [Дальше: Фарма и биопроизводство →](pharma.ru.md)
 
 [↑ Наверх](#)
+
+**Последнее обновление:** 2026-12-30 · [EN](microalgae.md) · [RU](microalgae.ru.md)
+
+**Поддержать:** если эта работа для вас ценна — [asrp.tech/ru/patrons](https://asrp.tech/ru/patrons)
 
 <!-- nav-footer:end -->

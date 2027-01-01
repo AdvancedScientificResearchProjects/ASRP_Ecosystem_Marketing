@@ -24,7 +24,7 @@ for p in sorted(ASSETS.rglob('*.svg')):
     if not row['png']: errors.append(f'{p}: missing PNG twin')
     fonts=[float(x) for x in re.findall(r'font-size=["\']([0-9.]+)',raw)]
     row['min_font']=min(fonts) if fonts else None
-    if fonts and min(fonts)<15: warnings.append(f'{p}: font below 15px ({min(fonts)})')
+    if fonts and min(fonts)<15: warnings.append(f'{p.relative_to(ROOT).as_posix()}: font below 15px ({min(fonts)})')
     rows.append(row)
 interactive=ROOT/'docs/assets/interactive/money-engine'
 for fn in ('index.html','app.js','styles.css'):

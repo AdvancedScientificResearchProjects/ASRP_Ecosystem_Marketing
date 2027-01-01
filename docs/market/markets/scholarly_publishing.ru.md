@@ -1,6 +1,6 @@
 **[English](scholarly_publishing.md) | Русский** <!-- nav:start -->
 
-[← Экосистема ASRP](../../../README.ru.md) · [Указатель документации](../../README.ru.md) · [Хаб анализа рынков](../../MARKET_ANALYSIS.ru.md) · [Направления экосистемы](../ECOSYSTEM_DIRECTIONS.ru.md) · **Научное издательство**
+[Экосистема ASRP](../../../README.ru.md) → [Партнёрам и меценатам](../../sections/PARTNERS_AND_PATRONS.ru.md) → [Хаб анализа рынков](../../MARKET_ANALYSIS.ru.md) → [Направления экосистемы](../ECOSYSTEM_DIRECTIONS.ru.md) → **Научное издательство**
 
 <div align="center">
 
@@ -8,7 +8,13 @@
 
 </div>
 
-На этой странице собрано то, что реестры содержат по этому рынку: цифры из источников со статусом, ключевые игроки, противоположные точки зрения, зафиксированные пробелы в данных и, где они написаны, выводы для ASRP, помеченные как суждение, а не данные. Страница для тех, кому нужны данные по одному рынку в одном месте; у каждой цифры есть идентификатор строки реестра.
+Чтобы оценить экономику журнала [ASRP.science](../../PRODUCT_JOURNAL.ru.md), нужно отдельно рассмотреть расходы издателя на регистрацию статей и возможный доход от платных публикаций.
+
+<picture><source media="(max-width: 600px)" srcset="../../assets/sections/header-market-markets-scholarly-publishing-mobile.ru.svg"><img src="../../assets/sections/header-market-markets-scholarly-publishing.ru.svg" width="100%" alt="Один доллар по тарифу Crossref стоит регистрация статьи текущего выпуска. Издательство отдельно платит ежегодный взнос."></picture>
+
+*Один доллар по тарифу Crossref стоит регистрация статьи текущего выпуска. Издательство отдельно платит ежегодный взнос.*
+
+По коду рядом с числом можно найти запись в реестре данных. Замечания к материалам ASRP и рекомендации относятся к версии репозитория от 8 декабря 2026 года. С тех пор часть страниц обновилась.
 
 > Сгенерировано скриптом [`tools/build_market_pages.py`](../../../tools/build_market_pages.py) из [`data/`](../data/). Вручную не редактировать. Дата обращения записана в каждой строке (2026-12-07 и 2026-12-08).
 
@@ -42,7 +48,7 @@
 
 Мнения расходятся о том, насколько открыта индексируемая система. Clarivate утверждает, что новые журналы могут попасть в Web of Science только по критериям качества, без порога влияния, через индекс новых источников [R14-V07]; это поставщик, описывающий собственный процесс. Правило DOAJ о том, что новый журнал должен показать издательскую историю, задаёт низкий, но реальный порог [R14-V09]. STM и Outsell описывают растущий рынок, на котором быстрее всего растут инструменты для рабочих процессов и обеспечения добросовестности [R18-V08]. С осторожной стороны Richardson с коллегами в PNAS утверждают, что лишь около 25% продукции подозреваемых бумажных фабрик когда-либо будет отозвано и что это подрывает доверие к индексируемым журналам [R14-V06]; PLOS говорит, что система стимулов вокруг научной статьи ущербна, и обязуется отходить от сборов за статьи [R18-V07]; а эпизод Wiley с Hindawi Retraction Watch описывает как стоивший ей $35-40 млн [R14-V08].
 
-<picture><source media="(max-width: 600px)" srcset="../../assets/market/market-scholarly-publishing-mobile.ru.svg"><img src="../../assets/market/market-scholarly-publishing.ru.svg" alt="Научное издательство"></picture>
+<picture><source media="(max-width: 600px)" srcset="../../assets/market/market-scholarly-publishing-mobile.ru.svg"><img src="../../assets/market/market-scholarly-publishing.ru.svg" width="100%" alt="Научное издательство"></picture>
 
 <details><summary>Описание рисунка</summary>
 
@@ -159,31 +165,31 @@
 
 ## Ключевые игроки
 
-*В каждой записи: игрок · страна · роль · [статус](../MARKET_METHODOLOGY.ru.md#3-словарь-статусов); ниже — один факт с источником.*
+*В обзоре представлены и организации за пределами [перечня целей ASRP](../../TARGET_MARKETS.ru.md). [Статус](../MARKET_METHODOLOGY.ru.md#3-словарь-статусов) относится к отдельной записи. Роль указана на дату источника.*
 
 *По статусам: VERIFIED 16 · SECONDARY 1. Остальные записи свёрнуты ниже: нажмите, чтобы открыть.*
 
-- **Springer Nature** · DE/UK · действующий игрок · **VERIFIED**<br>Публичный издатель (IPO 2024); выручка за FY2025 EUR 1,926.4m, более 53% первичных научных статей в открытом доступе. ([источник: springernature.com](https://group.springernature.com/de/group/media/press-releases/fy-2025-results/27849734))
-- **RELX / Elsevier** · UK/NL · действующий игрок · **VERIFIED**<br>Выручка сегмента STM GBP 2,714m при скорректированной операционной марже 38.1% в 2025 г. ([источник: relx.com](https://www.relx.com/~/media/Files/R/RELX-Group/documents/results/results-presentations/2025-results-presentation.pdf))
-- **Wiley** · US · действующий игрок · **VERIFIED**<br>Выручка сегмента Research $1,129.9m за FY2026; специальные выпуски Hindawi приостановлены в Q3 FY2023. ([источник: sec.gov](https://www.sec.gov/Archives/edgar/data/107140/000162828026045111/jwa-20260430.htm))
-- **MDPI** · CH · претендент · **VERIFIED**<br>Более 260,000 статей опубликовано в 2025 г.; все журналы полностью в открытом доступе. ([источник: mdpi.com](https://www.mdpi.com/annual-report-2025))
-- **Frontiers** · CH · претендент · **VERIFIED**<br>Публикует собственный показатель средней APC US$2,511 (подборка June 2024). ([источник: frontiersin.org](https://www.frontiersin.org/about/publishing-fees))
+- **Springer Nature** · DE/UK · действующий игрок · **VERIFIED** · R7-P11<br>Публичный издатель (IPO 2024); выручка за FY2025 EUR 1,926.4m, более 53% первичных научных статей в открытом доступе. ([источник: springernature.com](https://group.springernature.com/de/group/media/press-releases/fy-2025-results/27849734))
+  - DE · действующий игрок (назван в TARGET_MARKETS) · **VERIFIED** · R20-P39<br>Размещена на бирже во Франкфурте в октябре 2024 г. См. R20-1404. ([источник: eqs-news.com](https://www.eqs-news.com/news/ad-hoc/springer-nature-ag-co-kgaa-final-offer-price-for-springer-nature-shares-set-at-e22-50-per-share/4d8e9427-dedb-4cef-a1f9-82867d7226d6))
+- **RELX / Elsevier** · UK/NL · действующий игрок · **VERIFIED** · R7-P12<br>Выручка сегмента STM GBP 2,714m при скорректированной операционной марже 38.1% в 2025 г. ([источник: relx.com](https://www.relx.com/~/media/Files/R/RELX-Group/documents/results/results-presentations/2025-results-presentation.pdf))
+- **Wiley** · US · действующий игрок · **VERIFIED** · R7-P13<br>Выручка сегмента Research $1,129.9m за FY2026; специальные выпуски Hindawi приостановлены в Q3 FY2023. ([источник: sec.gov](https://www.sec.gov/Archives/edgar/data/107140/000162828026045111/jwa-20260430.htm))
+- **MDPI** · CH · претендент · **VERIFIED** · R7-P14<br>Более 260,000 статей опубликовано в 2025 г.; все журналы полностью в открытом доступе. ([источник: mdpi.com](https://www.mdpi.com/annual-report-2025))
+- **Frontiers** · CH · претендент · **VERIFIED** · R7-P15<br>Публикует собственный показатель средней APC US$2,511 (подборка за июнь 2024). ([источник: frontiersin.org](https://www.frontiersin.org/about/publishing-fees))
 
 <details>
-<summary><b>Ещё 12 игроков</b> — игрок, страна, роль, факт</summary>
+<summary><b>Ещё 8 игроков</b> — игрок, страна, роль, факт</summary>
 
-- **DOAJ** · UK · источник финансирования · **VERIFIED**<br>Каталог из 23,888 журналов открытого доступа на момент получения, 14,914 без APC. ([источник: doaj.org](https://doaj.org/api/search/journals/bibjson.apc.has_apc:false?pageSize=1))
-- **Scopus (Elsevier)** · NL · платформа · **VERIFIED**<br>Индекс-привратник: до проверки CSAB требуются ISSN, описание рецензирования, заявление об этике и история публикаций. ([источник: elsevier.com](https://www.elsevier.com/products/scopus/content/content-policy-and-selection))
-- **arXiv** · US · платформа · **VERIFIED**<br>Некоммерческий сервер препринтов; 244,031 новая подача в 2024 г., финансируется членскими взносами, NSF и дарами Simons. ([источник: arxiv.org](https://info.arxiv.org/about/reports/2024_arXiv_annual_report.pdf))
-- **Crossref** · US · платформа · **VERIFIED**<br>Агентство регистрации DOI с членскими взносами по уровням выручки от публикаций; регистрация DOI - инфраструктура, которую использует новый журнал. ([источник: crossref.org](https://www.crossref.org/fees/))
-- **Clarivate (Web of Science)** · US · действующий игрок · **VERIFIED**<br>Коммерческий индекс; новые журналы оцениваются по 24 критериям качества и сначала попадают в ESCI. ([источник: clarivate.com](https://clarivate.com/academia-government/scientific-and-academic-research/research-discovery-and-referencing/web-of-science/web-of-science-core-collection/editorial-selection-process/journal-evaluation-process-selection-criteria/))
-- **DOAJ** · UK · действующий игрок · **VERIFIED**<br>Белый список открытого доступа; для включения нужно не менее пяти исследовательских статей в год и соблюдение Principles of Transparency. ([источник: doaj.org](https://doaj.org/apply/guide/))
-- **Wiley (Hindawi)** · US · действующий игрок · **SECONDARY**<br>Hindawi отозвал более 8,000 статей в 2023 г. и выведен из употребления как бренд по словам CEO Wiley. ([источник: retractionwatch.com](https://retractionwatch.com/2023/12/19/hindawi-reveals-process-for-retracting-more-than-8000-paper-mill-articles/))
-- **John Wiley & Sons** · US · действующий игрок (назван в TARGET_MARKETS) · **VERIFIED**<br>Публичный академический издатель; годовая отчётность в SEC XBRL. Последняя строка выручки в данных R20: R20-640. ([источник: sec.gov](https://data.sec.gov/api/xbrl/companyfacts/CIK0000107140.json))
-- **Springer Nature** · DE · действующий игрок (назван в TARGET_MARKETS) · **VERIFIED**<br>Размещена на бирже во Франкфурте в октябре 2024 г. См. R20-1404. ([источник: eqs-news.com](https://www.eqs-news.com/news/ad-hoc/springer-nature-ag-co-kgaa-final-offer-price-for-springer-nature-shares-set-at-e22-50-per-share/4d8e9427-dedb-4cef-a1f9-82867d7226d6))
-- **PLOS** · US · претендент (назван в TARGET_MARKETS) · **VERIFIED**<br>Некоммерческое издательство открытого доступа; выручка FY2025 $49.2M. ([источник: plos.org](https://plos.org/financial-overview/))
-- **Wiley (Hindawi)** · US · действующий игрок (назван в TARGET_MARKETS) · **VERIFIED**<br>Hindawi приостановил специальные выпуски, закрыл четыре журнала, отозвал более 1,700 статей. ([источник: sec.gov](https://www.sec.gov/Archives/edgar/data/107140/000010714024000114/jwa-20240430.htm))
-- **Clarivate (Web of Science)** · US · платформа (назван в TARGET_MARKETS) · **VERIFIED**<br>Индекс-«фильтр» (gatekeeper), отбирающий журналы по 28 критериям. ([источник: clarivate.com](https://clarivate.com/academia-government/scientific-and-academic-research/research-discovery-and-referencing/web-of-science/web-of-science-core-collection/editorial-selection-process/journal-evaluation-process-selection-criteria/))
+- **DOAJ** · UK · источник финансирования · **VERIFIED** · R7-P16<br>Каталог из 23,888 журналов открытого доступа на момент получения, 14,914 без APC. ([источник: doaj.org](https://doaj.org/api/search/journals/bibjson.apc.has_apc:false?pageSize=1))
+  - UK · действующий игрок · **VERIFIED** · R14-P11<br>Белый список открытого доступа; для включения нужно не менее пяти исследовательских статей в год и соблюдение Principles of Transparency. ([источник: doaj.org](https://doaj.org/apply/guide/))
+- **Scopus (Elsevier)** · NL · платформа · **VERIFIED** · R7-P17<br>Индекс-привратник: до проверки CSAB требуются ISSN, описание рецензирования, заявление об этике и история публикаций. ([источник: elsevier.com](https://www.elsevier.com/products/scopus/content/content-policy-and-selection))
+- **arXiv** · US · платформа · **VERIFIED** · R7-P18<br>Некоммерческий сервер препринтов; 244,031 новая подача в 2024 г., финансируется членскими взносами, NSF и дарами Simons. ([источник: arxiv.org](https://info.arxiv.org/about/reports/2024_arXiv_annual_report.pdf))
+- **Crossref** · US · платформа · **VERIFIED** · R14-P09<br>Агентство регистрации DOI с членскими взносами по уровням выручки от публикаций; регистрация DOI - инфраструктура, которую использует новый журнал. ([источник: crossref.org](https://www.crossref.org/fees/))
+- **Clarivate (Web of Science)** · US · действующий игрок · **VERIFIED** · R14-P10<br>Коммерческий индекс; новые журналы оцениваются по 24 критериям качества и сначала попадают в ESCI. ([источник: clarivate.com](https://clarivate.com/academia-government/scientific-and-academic-research/research-discovery-and-referencing/web-of-science/web-of-science-core-collection/editorial-selection-process/journal-evaluation-process-selection-criteria/))
+  - US · платформа (назван в TARGET_MARKETS) · **VERIFIED** · R18-P12<br>Индекс-«фильтр» (gatekeeper), отбирающий журналы по 28 критериям. ([источник: clarivate.com](https://clarivate.com/academia-government/scientific-and-academic-research/research-discovery-and-referencing/web-of-science/web-of-science-core-collection/editorial-selection-process/journal-evaluation-process-selection-criteria/))
+- **Wiley (Hindawi)** · US · действующий игрок · **SECONDARY** · R14-P12<br>Hindawi отозвал более 8,000 статей в 2023 г. и выведен из употребления как бренд по словам CEO Wiley. ([источник: retractionwatch.com](https://retractionwatch.com/2023/12/19/hindawi-reveals-process-for-retracting-more-than-8000-paper-mill-articles/))
+  - US · действующий игрок (назван в TARGET_MARKETS) · **VERIFIED** · R18-P11<br>Hindawi приостановил специальные выпуски, закрыл четыре журнала, отозвал более 1,700 статей. ([источник: sec.gov](https://www.sec.gov/Archives/edgar/data/107140/000010714024000114/jwa-20240430.htm))
+- **John Wiley & Sons** · US · действующий игрок (назван в TARGET_MARKETS) · **VERIFIED** · R20-P21<br>Публичный академический издатель; годовая отчётность в SEC XBRL. Последняя строка выручки в данных R20: R20-640. ([источник: sec.gov](https://data.sec.gov/api/xbrl/companyfacts/CIK0000107140.json))
+- **PLOS** · US · претендент (назван в TARGET_MARKETS) · **VERIFIED** · R18-P10<br>Некоммерческое издательство открытого доступа; выручка FY2025 $49.2M. ([источник: plos.org](https://plos.org/financial-overview/))
 
 </details>
 
@@ -250,5 +256,9 @@
 [← Назад: Онлайн-образование](education_online.ru.md) · [Все направления экосистемы](../ECOSYSTEM_DIRECTIONS.ru.md) · [Дальше: Цифровые медиа и реклама →](digital_media_ads.ru.md)
 
 [↑ Наверх](#)
+
+**Последнее обновление:** 2026-12-30 · [EN](scholarly_publishing.md) · [RU](scholarly_publishing.ru.md)
+
+**Поддержать:** если эта работа для вас ценна — [asrp.tech/ru/patrons](https://asrp.tech/ru/patrons)
 
 <!-- nav-footer:end -->
